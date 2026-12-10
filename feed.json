@@ -1,5 +1,160 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T12:54:22+09:00",
-  "editions": []
+  "updatedAt": "2026-12-10T13:03:00+09:00",
+  "editions": [
+    {
+      "id": "2026-12-10-morning",
+      "edition": "morning",
+      "title": "朝のニュースダイジェスト",
+      "publishedAt": "2026-12-10T07:00:00+09:00",
+      "markets": "米国（9日終値）ダウ 5万0735ドル（−0.01%）／S&P500 7258（+0.01%）／ナスダック 2万4063（+0.16%）、ドル円 161円11銭前後（10日朝6時）、日経平均（9日終値）5万9354円。FOMCの結果を受けて株は大きく上下しましたが、最後はほぼ前日と同じでした。",
+      "highlight": "注目は今夜（日本時間）に出る米国の11月のCPIです。FRBが来年も利上げを続けると示した直後なので、161円台にあるドル円や、日本の株がどう動くかに関わります。",
+      "articles": [
+        {
+          "id": "2026-12-10-morning-01",
+          "category": "tech",
+          "title": "グーグル、企業向けの「Gemini エージェント」を世界で提供開始",
+          "summary": "グーグルは9日、Google Workspaceに組み込んだAIエージェントの提供を、対象の法人プランで世界に広げ始めました。くり返す作業を任せられる「Minis」が入り、管理者はAnthropicのClaudeも選べます。OpenAIのモデルは今後プレビューで使えるようになる予定で、ほかの会社のモデルも選べる形にしたのが注目点です。",
+          "sources": [
+            {
+              "name": "Google（発表）",
+              "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-02",
+          "category": "tech",
+          "title": "OpenAI、暴力に関わる危ない会話へ早めに対応する機能を導入",
+          "summary": "OpenAIは9日、暴力への強い関心が続く会話について、警告を出す、会話を終わらせる、さらに続けば24時間アカウントを止める、という対応を始めると発表しました。団体のMoonshotと一緒に作ったものです。AIによる被害をどう防ぐかが問われる中での、会社の対応として注目されます。",
+          "sources": [
+            {
+              "name": "OpenAI（発表）",
+              "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-03",
+          "category": "business",
+          "title": "三井物産、6年ぶりに社長が交代。初のエネルギー部門出身",
+          "summary": "三井物産は9日、山口賢一郎専務執行役員が2027年4月1日に社長になり、堀健一社長は代表権のある会長になると発表しました。エネルギー部門の出身者が社長になるのは初めてです（日経）。資源やエネルギーの供給網をどう強くするかが、次の経営の焦点になります。",
+          "sources": [
+            {
+              "name": "三井物産（発表）",
+              "url": "https://www.mitsui.com/jp/ja/release/2026/1254715_15330.html"
+            },
+            {
+              "name": "産経",
+              "url": "https://www.sankei.com/article/20261209-GLK5LSUWSVKVFJKYROU2CT5WMI/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-04",
+          "category": "business",
+          "title": "軍用の自動運転車をつくる米オーバーランドAI、3.6億ドルを調達",
+          "summary": "米オーバーランドAIは、ベンチマークが主導するシリーズBで3億6000万ドル（借り入れ6000万ドルを含む）を集めたと発表し、企業価値は15億ドルです（GeekWire）。集めたお金は大量生産できる工場に使い、生産を2倍以上にするとしています。防衛分野のAIスタートアップに大きなお金が集まっていることを示す例です。",
+          "sources": [
+            {
+              "name": "Overland AI（発表）",
+              "url": "https://www.overland.ai/news/overland-ai-raises-360-million-series-b-to-rapidly-scale-production-of-proven-autonomous-systems"
+            },
+            {
+              "name": "GeekWire",
+              "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-05",
+          "category": "markets",
+          "title": "FRBが0.25%の利上げ。2027年にもう2回の利上げを見込む",
+          "summary": "FRBは9日、全員一致で政策金利を0.25%上げて4.00〜4.25%にし、参加者の予想の中央値は2027年にさらに2回の利上げです（ロイター）。ウォーシュ議長は「インフレはまだ高すぎるが、悪くなっているとは思わない」と述べました。ドル円は一時161円68銭まで円安が進みましたが161円台前半に戻り、今夜の米CPIが次の注目点です。",
+          "sources": [
+            {
+              "name": "時事",
+              "url": "https://www.jiji.com/jc/article?g=int&k=2026121000187"
+            },
+            {
+              "name": "ロイター（Investing.com）",
+              "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-06",
+          "category": "domestic",
+          "title": "広島市の歯科医院で発砲、院長と85歳の患者の2人が死亡",
+          "summary": "9日午前9時15分ごろ、広島市安佐南区の歯科医院で、患者の男（85）が院長（67）を拳銃で撃って死なせ、その後自分も撃って死亡したとみられています（時事・読売）。院内にいたほかの3人にけがはありませんでした。県警は、治療をめぐるトラブルがあった可能性と、銃をどこで手に入れたかを調べています。",
+          "sources": [
+            {
+              "name": "時事",
+              "url": "https://www.jiji.com/jc/article?g=soc&k=2026120900508"
+            },
+            {
+              "name": "読売",
+              "url": "https://www.yomiuri.co.jp/national/incident/20261209-GYT1T00360/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-07",
+          "category": "domestic",
+          "title": "陸上自衛隊員が「私的な訓練」の後に死亡した問題、新しい事実が分かる",
+          "summary": "9月に長野県松本市の山の中で行われた「私的な訓練」に参加した20代の3等陸尉が死亡した問題で、3尉は以前にも同じ訓練に何度か参加し、やめたいと話していたことが分かりました（産経）。読売によると、訓練の後に自分で歩けない状態だったのに、ほかの参加者は病院に運んでいませんでした。警察は、むちや竹刀を押収し、傷害致死の疑いもあるとみて調べています。",
+          "sources": [
+            {
+              "name": "産経",
+              "url": "https://www.sankei.com/article/20261209-HOBBPEBXKRIBRONERMEX6IWOPY/"
+            },
+            {
+              "name": "読売",
+              "url": "https://www.yomiuri.co.jp/national/incident/20261210-GYT1T00021/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-08",
+          "category": "world",
+          "title": "米下院、つなぎ予算を可決。上院は別の案を進め、期限は11日",
+          "summary": "米下院は9日、ほとんどの政府機関の予算を2027年3月19日まで延ばすつなぎ予算を、賛成344・反対74で可決しました（AP）。上院は農業法や国防権限法などをまとめた別の案を進めていますが、手続きの採決は先送りになりました。期限は米東部時間11日（金）午後11時59分（日本時間12日午後1時59分）で、調整がつかなければ政府機関の一部閉鎖もありえます。",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/amp/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-10-morning-09",
+          "category": "world",
+          "title": "ウクライナと米国・欧州、ブリュッセルで「安全の保証」を話し合う",
+          "summary": "ウクライナ・米国・欧州の担当者は9〜11日、ブリュッセルで、停戦後のウクライナの安全を保証する文書や戦後の復興計画について話し合っています。ウクライナのウメロフ氏は今後の交渉の進め方で合意したと話し、米国の特使は「大きな課題が残っている」と述べました（アナドル通信）。ロシアのプーチン大統領は、ドネツクとザポリージャの両州の残りの地域も取ると述べています（ロイター）。",
+          "sources": [
+            {
+              "name": "アナドル通信",
+              "url": "https://aa.com.tr/en/americas/us-envoy-says-significant-challenges-remain-as-partners-discuss-ukraine-security-guarantees/4153664"
+            },
+            {
+              "name": "ロイター（Investing.com）",
+              "url": "https://www.investing.com/news/world-news/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022-5077038"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
