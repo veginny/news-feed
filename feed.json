@@ -1,7 +1,51 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T23:43:20+09:00",
+  "updatedAt": "2026-12-11T00:06:40+09:00",
   "editions": [
+    {
+      "id": "2026-12-11-0010",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T00:10:00+09:00",
+      "markets": "",
+      "highlight": "サムスンとグーグル、Gemini搭載の「インテリジェントアイウェア」を米韓で発売",
+      "articles": [
+        {
+          "id": "2026-12-11-0010-01",
+          "category": "tech",
+          "title": "サムスンとグーグル、Gemini搭載の「インテリジェントアイウェア」を米韓で発売",
+          "summary": "サムスン電子とGoogleは10日、Geminiを搭載したスマートグラス型の「インテリジェントアイウェア」を米国と韓国で発売しました。Gentle MonsterとWarby Parkerのデザイン計34種のうち30種を含むラインアップで、オンラインと店頭で購入できます。\n\nGoogleのブログによると、ハンズフリーでの音声アシスト、70以上の言語のリアルタイム翻訳、Googleアプリの情報に基づく回答などが使えます。サムスンは11月12日に12月10日発売と予告し、予約受け付けを始めていました。日本での発売時期はここで確認できた資料には記載がなく、AI搭載の眼鏡型端末が一般消費者向けに広がるかが今後の注目点です。",
+          "sources": [
+            {
+              "name": "Google（公式ブログ）",
+              "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
+            },
+            {
+              "name": "Samsung Mobile Press",
+              "url": "https://api.samsungmobilepress.com/press-releases/samsung-intelligent-eyewear-december-release-smarter-way-see-world/"
+            }
+          ],
+          "publishedAt": "2026-12-11T00:10:00+09:00"
+        },
+        {
+          "id": "2026-12-11-0010-02",
+          "category": "world",
+          "title": "ベネズエラ政府と野党、米国後押しの第5回協議　選挙実施の見通しは立たず",
+          "summary": "ベネズエラ政府と野党代表団は10日、米国が後押しする協議の第5回会合を開きます。米国務長官はロイターなどによると、協議で年末か来年初めまでに新たな最高裁が生まれ、選挙に近づくとの期待を示しています。\n\nアルジャジーラによると、政府側は国会議長のホルヘ・ロドリゲス氏が代表を務め、野党側は2015年の国会議員で構成されます。マチャド氏やゴンサレス氏ら主要な野党指導者は今回も参加しません。専門家の間では、これまでの協議は政府改革や選挙実施に向けた進展が乏しいとの見方があり、協議が現政権を正当化するとの批判もあります。ベネズエラでは今年1月の米軍の作戦でマドゥロ大統領が拘束され、デルシー・ロドリゲス副大統領が暫定的に統治しています。",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
+            },
+            {
+              "name": "FDD（ロイター報道の要約）",
+              "url": "https://www.fdd.org/overnight-brief/december-10-2026/"
+            }
+          ],
+          "publishedAt": "2026-12-10T12:00:00+09:00"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-2345",
       "edition": "update",
