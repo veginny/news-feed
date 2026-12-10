@@ -1,6 +1,113 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T02:17:44+09:00",
+  "updatedAt": "2026-12-11T03:04:28+09:00",
+  "topics": [
+    {
+      "id": "ai",
+      "label": "人工知能",
+      "icon": "sparkles"
+    },
+    {
+      "id": "semiconductors",
+      "label": "半導体",
+      "icon": "cpu"
+    },
+    {
+      "id": "software",
+      "label": "ソフトウェア・IT",
+      "icon": "laptopcomputer"
+    },
+    {
+      "id": "startups",
+      "label": "スタートアップ",
+      "icon": "briefcase"
+    },
+    {
+      "id": "stocks",
+      "label": "株式・市場",
+      "icon": "chart.line.uptrend.xyaxis"
+    },
+    {
+      "id": "rates_fx",
+      "label": "金利・為替",
+      "icon": "yensign.circle"
+    },
+    {
+      "id": "crypto",
+      "label": "仮想通貨",
+      "icon": "bitcoinsign.circle"
+    },
+    {
+      "id": "real_estate",
+      "label": "不動産",
+      "icon": "building.2"
+    },
+    {
+      "id": "energy",
+      "label": "エネルギー",
+      "icon": "bolt"
+    },
+    {
+      "id": "mobility",
+      "label": "自動車・モビリティ",
+      "icon": "car"
+    },
+    {
+      "id": "space",
+      "label": "宇宙",
+      "icon": "airplane.departure"
+    },
+    {
+      "id": "science",
+      "label": "科学",
+      "icon": "atom"
+    },
+    {
+      "id": "politics",
+      "label": "政治",
+      "icon": "building.columns"
+    },
+    {
+      "id": "security",
+      "label": "防衛・安全保障",
+      "icon": "shield"
+    },
+    {
+      "id": "diplomacy",
+      "label": "外交・国際情勢",
+      "icon": "globe"
+    },
+    {
+      "id": "us",
+      "label": "アメリカ",
+      "icon": "flag"
+    },
+    {
+      "id": "china",
+      "label": "中国",
+      "icon": "flag"
+    },
+    {
+      "id": "disaster",
+      "label": "災害・気象",
+      "icon": "cloud.bolt"
+    },
+    {
+      "id": "baseball",
+      "label": "野球",
+      "icon": "baseball"
+    },
+    {
+      "id": "soccer",
+      "label": "サッカー",
+      "icon": "soccerball"
+    },
+    {
+      "id": "games",
+      "label": "ゲーム",
+      "icon": "gamecontroller"
+    }
+  ],
   "editions": [
     {
       "id": "2026-12-11-0205",
