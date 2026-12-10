@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T07:11:06+09:00",
+  "updatedAt": "2026-12-11T07:41:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,107 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-0740",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T07:40:00+09:00",
+      "markets": "",
+      "highlight": "陸自3等陸尉が「私的訓練」後に死亡、検視要請で発覚　長野県警が集団暴行の可能性も視野に捜査",
+      "articles": [
+        {
+          "id": "2026-12-11-0740-01",
+          "category": "domestic",
+          "title": "陸自3等陸尉が「私的訓練」後に死亡、検視要請で発覚　長野県警が集団暴行の可能性も視野に捜査",
+          "summary": "青森県の弘前駐屯地所属の20代の3等陸尉が、9月19〜22日に長野県松本市の山中で陸自OBや現役隊員らが参加した「私的な訓練」に加わり、青森に戻った翌日に死亡していたことが分かりました。青森県内の医療機関が県警に検視を要請したことで発覚したと、産経新聞や東京新聞が報じています。\n\nテレビ朝日などによると、遺体の全身に傷があり、駐屯地からむちや竹刀が押収されたとされます。長野県警は集団暴行を受けた可能性があるとみて、傷害致死容疑などを視野に捜査しています。日本経済新聞は、3尉が訓練後に一時駐屯地に戻ったものの、病院を受診せず体調が悪化した可能性があると伝えています。経緯や関与した人物の責任については、今後の捜査で明らかになるとみられます。",
+          "sources": [
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261211-B7ENK6437BIDBNON34PCJ4OE64/"
+            },
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/534173"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUD10AEA0Q6A211C2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-11T00:21:00+09:00",
+          "topics": [
+            "security"
+          ]
+        },
+        {
+          "id": "2026-12-11-0740-02",
+          "category": "tech",
+          "title": "Anthropic、「Claude Duet」の待機リストを撤廃し150カ国超で提供　GoogleもGemini Agentを世界展開",
+          "summary": "Anthropicは10日、AIアシスタント機能「Claude Duet」の待機リストを撤廃し、Pro、Max、Ultra、Teamの契約者向けに153カ国で提供を始めたと発表しました。9to5Macなどによると、EEA（欧州経済領域）、英国、スイスは提供対象外のままです。クラウド上のブラウザを使った作業や、先回りしてタスクを進める機能が特徴とされています。\n\nGoogleも9日から、法人向けのGemini Agentの段階的な世界展開を始めています。Google Cloudのブログによれば、Workspaceの顧客に順次提供され、AnthropicのClaudeに加え、OpenAIのモデルも今後利用可能になる予定です。バックグラウンドで継続的に作業するAIエージェントの提供が各社で広がっています。",
+          "sources": [
+            {
+              "name": "Anthropic（Claude）",
+              "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
+            },
+            {
+              "name": "Google Cloud Blog",
+              "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+            }
+          ],
+          "publishedAt": "2026-12-10T22:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ]
+        },
+        {
+          "id": "2026-12-11-0740-03",
+          "category": "domestic",
+          "title": "青学大の原晋監督、来年1月の箱根駅伝を最後に退任へ　後任は4コーチから選ぶ方針",
+          "summary": "青山学院大学陸上部の原晋監督は、2027年1月2・3日の第103回箱根駅伝を最後に監督を退任する意向を表明しました。NHKや日刊スポーツによると、今夏の骨折による入院をきっかけに決断したと説明しています。就任以来、箱根駅伝で9度の総合優勝を果たしました。\n\n退任後は相談役として陸上部を支える予定で、後任は田幸寛史、下田裕太、伊藤雅一、橋本崚の4コーチの中から、箱根駅伝の終了後に選ぶ方針です。正式な発表は大会後になります。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89619"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/hakone-ekiden/news/20261210-GYT1T00322/"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/sports/athletics/news/202612100001725.html"
+            }
+          ],
+          "publishedAt": "2026-12-10T14:00:00+09:00",
+          "topics": []
+        },
+        {
+          "id": "2026-12-11-0740-04",
+          "category": "domestic",
+          "title": "楽天、前ロッテのネフタリ・ソトと契約合意　本塁打王2度の内野手",
+          "summary": "楽天は、今季までロッテでプレーしたネフタリ・ソト内野手と契約に合意しました。サンケイスポーツや日刊スポーツが報じています。ソトはDeNA時代の2018年に41本、2019年に43本を打ち、2年連続で本塁打王に輝いた実績があります。\n\n日刊スポーツによると、楽天の吉井監督とは再会する形になり、チームは打線拡充に向けて積極的に補強を進めています。来季の起用法や打順は今後の春季キャンプなどで固まるとみられます。",
+          "sources": [
+            {
+              "name": "サンケイスポーツ",
+              "url": "https://www.sanspo.com/article/20261211-PLAFNFUF7RNO5MQUNVUAQ3MWY4/"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/baseball/news/202612100001865.html"
+            }
+          ],
+          "publishedAt": "2026-12-11T05:00:00+09:00",
+          "topics": [
+            "baseball"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0710",
       "edition": "update",
