@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T04:07:16+09:00",
+  "updatedAt": "2026-12-11T05:06:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-0505",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T05:05:00+09:00",
+      "markets": "米国（10日終値）ダウ 4万9348ドル（−2.73%）／S&P500 7071.90（−2.57%）／ナスダック100 2万6105（−2.78%）",
+      "highlight": "米国株が大幅下落、S&P500は2.57%安で終了",
+      "articles": [
+        {
+          "id": "2026-12-11-0505-01",
+          "category": "markets",
+          "title": "米国株、CPI後に大幅下落　S&P500は2.57%安、ダウは1300ドル超下げ",
+          "summary": "10日の米国株式市場は主要指数がそろって大きく下落して取引を終えました。集計によるとS&P500は2.57%安の7071.90、ダウ平均は2.73%安の4万9348ドル、ナスダック100は2.78%安で、半導体株指数SOXは3.67%下げました。\n\n11月の消費者物価指数（CPI）が前年同月比3.7%と高止まりしたことや、FRBが前日に利上げを決め2027年にも追加利上げを示したことが重荷になったと報じられています。あわせて、AI向けデータセンター事業者エヌスケールが米ウェストバージニア州の建設計画を資金面の問題で一時停止したことも、AI関連投資への警戒を強めました。AP通信などは「ほぼ総崩れ」と伝えています。今後は利上げ観測とAI投資の持続性が相場の焦点で、11日の日本市場への影響も注目されます。",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://currently.att.yahoo.com/finance/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html?_guc_consent_skip=1796932135"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
+            }
+          ],
+          "publishedAt": "2026-12-11T05:00:00+09:00",
+          "topics": [
+            "stocks",
+            "ai"
+          ]
+        },
+        {
+          "id": "2026-12-11-0505-02",
+          "category": "tech",
+          "title": "スペースX、機密衛星「NROL-53」の打ち上げを延期　11日に再設定",
+          "summary": "スペースXは10日、米国家偵察局（NRO）の機密ペイロードを積んだファルコン9「NROL-53」の打ち上げを見合わせました。カリフォルニア州ヴァンデンバーグ宇宙軍基地の立ち入り禁止海域に船が入ったためで、同社はXで「本日は中止し、11日（金）を目標にする」と発表しています。\n\n新たな打ち上げ時刻は現地11日午前6時（日本時間11日午後11時）以降とされています。NROの衛星打ち上げは詳細が公表されないことが多く、スペースXは近年、安全確保のため海域の管理が打ち上げ運用の重要な要素になっています。",
+          "sources": [
+            {
+              "name": "Starlust",
+              "url": "https://starlust.org/spacex-scrubs-nrol-53-mission-after-errant-boat-enters-keep-out-zone-launch-rescheduled-for-december-11/"
+            },
+            {
+              "name": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+            },
+            {
+              "name": "SpaceX",
+              "url": "https://www.spacex.com/launches/nrol53"
+            }
+          ],
+          "publishedAt": "2026-12-11T03:00:00+09:00",
+          "topics": [
+            "space"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0420",
       "edition": "update",
