@@ -1,7 +1,38 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T00:06:40+09:00",
+  "updatedAt": "2026-12-11T00:34:47+09:00",
   "editions": [
+    {
+      "id": "2026-12-11-0040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T00:40:00+09:00",
+      "markets": "",
+      "highlight": "EU、デジタルユーロ創設で政治合意　2027年後半に試験運用、現金の受け入れ義務も",
+      "articles": [
+        {
+          "id": "2026-12-11-0040-01",
+          "category": "markets",
+          "title": "EU、デジタルユーロ創設で政治合意　2027年後半に試験運用、現金の受け入れ義務も",
+          "summary": "EU理事会と欧州議会は10日、欧州中央銀行（ECB）が発行するデジタルユーロの創設で政治的合意に達したと発表しました。個人にとって原則無料で、オンラインとオフラインの両方で支払いに使え、保有額には上限が設けられます。\n\n欧州の理事会によると、今回の包括案には、店舗や事業者にユーロの紙幣・硬貨の受け入れを原則義務づけ、加盟国に現金を使える環境の確保を求める内容も含まれます。現在のデジタル決済は国際カードブランドなど域外のインフラに依存する面があり、域内の決済の自立性を高めるねらいがあるとされています。2027年後半に12か月の実証試験が始まる予定で、正式な発行時期は法の施行後にECBが決めます。",
+          "sources": [
+            {
+              "name": "EU理事会（プレスリリース）",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261210-TJQHC2RKAFJVDJW4FTECAAAILI/"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOGR1605S0W6A111C2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-10T13:26:00+09:00"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0010",
       "edition": "update",
