@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T08:04:08+09:00",
+  "updatedAt": "2026-12-11T08:38:07+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-0840",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T08:40:00+09:00",
+      "markets": "",
+      "highlight": "EU首脳会議、来年1月後半に延期　スペイン政権移行でウクライナ向け融資の決定も先送り",
+      "articles": [
+        {
+          "id": "2026-12-11-0840-01",
+          "category": "world",
+          "title": "EU首脳会議、来年1月後半に延期　スペイン政権移行でウクライナ向け融資の決定も先送り",
+          "summary": "EUは、17〜18日に予定していた首脳会議を2027年1月後半に延期しました。産経新聞や共同通信によると、スペインのサンチェス首相が、総選挙での敗北を受けた退陣の見通しから、EUの中期予算案の合意に責任を負えないと伝えたことが理由です。ワシントン・ポストは、予算とウクライナ向け資金に関する判断も同時に先送りされたと報じています。\n\nサンチェス首相は11月29日の総選挙後に党首と議員を辞任しましたが、後任が決まるまで暫定首相を務めます。スペインの報道によると、新国会は12月23日に召集され、首相指名の投票は1月になる見通しです。2028〜34年の予算枠組みの法的な合意には、新政権の成立を待つ形になり、ウクライナへの追加融資計画にも不確実性が生じています。",
+          "sources": [
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261211-DIRZILIQ3FJ73GQZZFQMWC7O2A/"
+            },
+            {
+              "name": "The Washington Post",
+              "url": "https://www.washingtonpost.com/world/2026/12/10/eu-abruptly-delays-decision-budget-ukraine-funding/"
+            },
+            {
+              "name": "BBCニュース",
+              "url": "https://www.bbc.com/japanese/articles/cmx28pjj940do"
+            }
+          ],
+          "publishedAt": "2026-12-11T01:00:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ]
+        },
+        {
+          "id": "2026-12-11-0840-02",
+          "category": "domestic",
+          "title": "賃上げ促進税制の扱いで自民・維新に隔たり　2027年度税制改正大綱へ調整続く",
+          "summary": "2027年度の税制改正大綱をめぐり、中小企業向けの「賃上げ促進税制」を延長するかどうかで、自民党と日本維新の会の間に隔たりがあります。NHKによると、両党の税制調査会の幹部は10日に意見交換しましたが、溝は埋まらず、大綱の取りまとめに向けた調整が続いています。\n\n産経新聞によれば、維新の税制調査会は11月、中小企業の賃上げ税制を期限となる今年度末で廃止すべきだと主張しました。一方、経団連の筒井会長は日本経済新聞に対し、廃止や縮小は慎重に検討すべきだとの考えを示しています。租税特別措置の効果や財政への影響をどう評価するかが、与党間の協議の焦点になっています。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89909"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261120-43RW4MUIV5IHDDFKFCWKHANGFQ/?outputType=asynd"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA077Q40X01C26A2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:16:00+09:00",
+          "topics": [
+            "politics"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0805",
       "edition": "update",
