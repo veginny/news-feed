@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:40:23+09:00",
+  "updatedAt": "2026-12-11T07:11:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,110 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-0710",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T07:10:00+09:00",
+      "markets": "",
+      "highlight": "米韓、原子力潜水艦とウラン濃縮・再処理の協議を「速やかに再開」で合意　韓国国家安保室長が表明",
+      "articles": [
+        {
+          "id": "2026-12-11-0710-01",
+          "category": "world",
+          "title": "米韓、原子力潜水艦とウラン濃縮・再処理の協議を「速やかに再開」で合意　韓国国家安保室長が表明",
+          "summary": "訪米中の韓国の魏聖洛（ウィ・ソンラク）国家安保室長は現地時間10日、米韓首脳が合意した共同説明資料に基づく安保分野の協議のうち、韓国の原子力推進潜水艦の建造と、ウラン濃縮・使用済み核燃料の再処理に関する協議を速やかに再開することで米側と合意したと明らかにしました。聯合ニュースによると、今回は韓国側が米国を訪れて協議する形で、6月に米側がソウルを訪れて開いた第1回協議以来、中断していました。具体的な日程は未定です。\n\nKorea Timesは、米朝対話については進展がなかったと伝えています。原子力潜水艦や濃縮・再処理は、核不拡散との兼ね合いで米韓間の調整が続いてきた分野で、今後の協議の進み方が注目されます。",
+          "sources": [
+            {
+              "name": "聯合ニュース（英語版）",
+              "url": "https://en.yna.co.kr/view/AEN20261211000351315"
+            },
+            {
+              "name": "聯合ニュース（韓国語）",
+              "url": "https://www.yna.co.kr/view/AKR20261211005352071"
+            },
+            {
+              "name": "The Korea Times",
+              "url": "https://www.koreatimes.co.kr/world/20261211/s-korea-us-to-resume-nuclear-sub-talks-no-progress-on-us-n-korea-dialogue"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:06:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ]
+        },
+        {
+          "id": "2026-12-11-0710-02",
+          "category": "tech",
+          "title": "Apache HTTP Serverに重大なRCE脆弱性、2.4.72で修正　HTTP/2と逆引きDNSの併用環境が対象",
+          "summary": "Apache HTTP Server 2.4.17〜2.4.71に、HTTP/2と逆引きDNSを併用した環境でリモートコード実行（RCE）につながる重大な脆弱性（CVE-2026-137827）があることが明らかになりました。プロジェクトが公開した2.4.72では、重大1件を含む計14件のセキュリティ修正が行われています（重大1、重要4、中程度4、低5）。\n\nセキュリティ各社の解説では、すぐに更新できない場合の回避策として、HTTP/2の無効化や、設定のRequire hostをRequire ipに変更してHostnameLookupsをOffにする方法が挙げられています。広く使われるウェブサーバーであるため、運用者には2.4.72への更新が優先対応として呼びかけられています。",
+          "sources": [
+            {
+              "name": "Apache HTTP Server Project（脆弱性一覧）",
+              "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+            },
+            {
+              "name": "Apache Software Foundation メーリングリスト",
+              "url": "https://lists.apache.org/thread/lybrz9hzyz79gbdmoy91dzlb050c2lv5"
+            },
+            {
+              "name": "Ostorlab",
+              "url": "https://blog.ostorlab.co/ja/apache-http-server-http2-rce-cve-2026-137827.html"
+            }
+          ],
+          "publishedAt": "2026-12-11T05:00:00+09:00",
+          "topics": [
+            "software"
+          ]
+        },
+        {
+          "id": "2026-12-11-0710-03",
+          "category": "domestic",
+          "title": "「勤務間インターバル」義務化、労使の隔たり大きく議論続く　厚労省審議会",
+          "summary": "勤務を終えてから次の勤務まで一定の休息時間を確保する「勤務間インターバル」について、厚生労働省の労働政策審議会で、労働基準法上の義務とするかどうかの議論が続いています。日本テレビやNHKによると、労使の意見の隔たりは大きく、結論は出ていません。現在は労働時間等設定改善法上の事業主の努力義務にとどまり、導入企業は6.9％で、2028年までに15％以上とする政府目標に届いていません。\n\n読売新聞は、労働時間外の業務連絡を制限する「つながらない権利」の明文化や、14日以上の連続勤務を原則禁止とする案も報じています。働く人の健康確保を重視する立場と、業種によっては対応が難しいとする経営側の立場があり、制度設計の行方が注目されます。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261209de88985"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/d05820526daa48c588183f8670e26c31"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/national/20261209-GYT1T00458/"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:30:00+09:00",
+          "topics": [
+            "politics"
+          ]
+        },
+        {
+          "id": "2026-12-11-0710-04",
+          "category": "business",
+          "title": "営業AI「AIテレアポ」のディグロス、シリーズAで3億円調達　ニッセイ・キャピタルがリード",
+          "summary": "営業支援AI「AIテレアポ」を開発・提供するディグロス（東京都港区）は、ニッセイ・キャピタルをリード投資家とするシリーズAラウンドで3億円を調達したと発表しました。Gazelle Capital、ディー・サイン、Z Venture Capitalも第三者割当増資を引き受け、同社にとって初のエクイティ調達です。\n\n「AIテレアポ」は提供開始から約1年となる2026年9月時点で、年間経常収益（ARR）が数億円規模に達したとしています。調達した資金は組織体制の強化、市場開拓、プロダクト開発に充て、営業現場の人手不足の解消に向けた事業を加速する方針です。",
+          "sources": [
+            {
+              "name": "STRAIGHT PRESS（プレスリリース）",
+              "url": "https://straightpress.jp/company_news/detail?pr=000000018.000137600"
+            },
+            {
+              "name": "素人のゆる経済部（週次調達まとめ）",
+              "url": "https://yurukeizai.tetodo.jp/funding/week/2026-w50/"
+            }
+          ],
+          "publishedAt": "2026-12-11T07:00:00+09:00",
+          "topics": [
+            "startups",
+            "ai"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0640",
       "edition": "update",
