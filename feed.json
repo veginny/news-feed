@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T06:07:17+09:00",
+  "updatedAt": "2026-12-11T06:40:23+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,115 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-0640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T06:40:00+09:00",
+      "markets": "ビットコイン約4万7500ドル（24時間で約5〜6％安）",
+      "highlight": "イスラエル国会、アイゼンコット新政権を信任　賛成58・反対50でネタニヤフ氏は退任",
+      "articles": [
+        {
+          "id": "2026-12-11-0640-01",
+          "category": "world",
+          "title": "イスラエル国会、アイゼンコット新政権を信任　賛成58・反対50でネタニヤフ氏は退任",
+          "summary": "イスラエル国会（クネセト）は10日、元参謀総長のガディ・アイゼンコット氏が率いる新政権の信任案を採決し、賛成58、反対50、棄権11で可決しました。アイゼンコット氏は第15代首相に就任し、ベンヤミン・ネタニヤフ氏は退任しました。読売新聞やNHKは約4年ぶりの政権交代と伝えています。\n\n新政権は最大野党を中心とする連立で発足しました。ガザやイランなどをめぐる中東情勢が続く中、新首相の外交・安全保障政策や、連立内の調整が今後の焦点になります。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00061/"
+            },
+            {
+              "name": "BBC News アラビア語",
+              "url": "https://www.bbc.com/arabic/articles/c38x021ykrp7o"
+            }
+          ],
+          "publishedAt": "2026-12-11T05:49:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ]
+        },
+        {
+          "id": "2026-12-11-0640-02",
+          "category": "tech",
+          "title": "NVIDIA、海外のAI半導体を「レンタル方式」に　所有権を保持し密輸・横流しを防止",
+          "summary": "NVIDIAは、海外の地域クラウド事業者向けにAI半導体搭載システムを売り切るのではなく、全寿命期間にわたり所有権を保持してレンタル方式で提供する方針を示しました。日本経済新聞やブルームバーグ系の報道によると、GPUの設置場所と最終的な利用者を把握し、必要に応じて米商務省の許可を得る仕組みとすることで、中国への密輸や横流しを防ぐ狙いです。\n\n米国は先端半導体の対中輸出を規制していますが、第三国経由の流出が問題視されてきました。NVIDIAは先に、販売先にAI半導体の追跡ツールの利用を義務づける動きも報じられており、規制対応を製品の提供形態に組み込む流れが強まっています。クラウド事業者の調達コストや契約形態への影響が注目されます。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOGN10D3S0Q6A211C2000000/"
+            },
+            {
+              "name": "TBS CROSS DIG with Bloomberg",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3149750"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261211006900091?section=international%2Fnorth-america"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:00:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai"
+          ]
+        },
+        {
+          "id": "2026-12-11-0640-03",
+          "category": "domestic",
+          "title": "メガソーラーの廃棄計画、事前届出を義務化へ　パネル50トン以上の廃棄が対象",
+          "summary": "政府は、使用済み太陽光パネルを一度に50トン以上廃棄する事業者に、廃棄実施計画の事前届出を義務づける方針です。NHKによると、1MW級のメガソーラーの大半が対象となります。産経新聞などによれば、同一発電所の廃止や更新を分割しても一定期間内の重量を合算する案で、届出の受理後は原則30日間は廃棄できません。\n\n太陽光パネルは今後、設置から20〜30年を迎えて大量廃棄が見込まれ、不法投棄や適正処理が課題になっています。環境省の資料では、政省令・告示は2027年春、施行は同年秋から冬が予定されています。事業者の負担と再資源化の促進をどう両立させるかが焦点です。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89897"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261030-7N2DVQCEDROD5N2OSKS5JERUVU/"
+            },
+            {
+              "name": "環境省（施行スケジュール）",
+              "url": "https://www.env.go.jp/council/content/03recycle03/000439094.pdf"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:12:00+09:00",
+          "topics": [
+            "energy"
+          ]
+        },
+        {
+          "id": "2026-12-11-0640-04",
+          "category": "markets",
+          "title": "ビットコイン、4万8000ドル割れ　FRB利上げと米CPI後にドル高・金利上昇",
+          "summary": "暗号資産ビットコインは11日、約4万7500ドル前後まで下落し、24時間で5〜6％台の下げとなりました。各社の報道によると、米連邦準備制度理事会（FRB）が0.25％の利上げを決め、2027年にも追加利上げの可能性を示したことに加え、米11月CPIが総合3.7％、コア2.9％とインフレの粘着性を示したことが重しとなりました。\n\nドル高と長期金利の上昇でリスク資産から資金が流出し、レバレッジ取引の清算も重なったと分析されています。取引所への純流入が約2年ぶりの規模になったとの報告もあり、売り圧力への警戒が出ています。直近の買い手の平均取得価格とされる4万7600ドル前後が、次の下値の目安として注目されています。",
+          "sources": [
+            {
+              "name": "CoinMarketCap",
+              "url": "https://coinmarketcap.com/academy/ja/article/bitcoin-price-below-50k-fed-two-more-hikes"
+            },
+            {
+              "name": "Bitcoin.com News",
+              "url": "https://news.bitcoin.com/ja/market-updates/frb-no-riage-to-3-7-percent-no-cpi-ga-shijo-ni-omoku-noshikari-bitcoin-no-kakaku-wa-48000-doru-wo-shitamawarimashita/"
+            },
+            {
+              "name": "BigGo ファイナンス",
+              "url": "https://finance.biggo.jp/news/344159d3-2049-468b-ae12-3c3e6054b429"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:40:00+09:00",
+          "topics": [
+            "crypto",
+            "rates_fx"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0610",
       "edition": "update",
