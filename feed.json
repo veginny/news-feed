@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T05:06:06+09:00",
+  "updatedAt": "2026-12-11T06:07:17+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,116 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-0610",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T06:10:00+09:00",
+      "markets": "日経平均先物58,460円（-2.61%）、ドル円161円71銭前後",
+      "highlight": "日経平均先物は2.6％安の5万8460円、ドル円は161円台後半　SQ日の東京市場は米株安を受け下落見通し",
+      "articles": [
+        {
+          "id": "2026-12-11-0610-01",
+          "category": "markets",
+          "title": "日経平均先物は2.6％安の5万8460円、ドル円は161円台後半　SQ日の東京市場は米株安を受け下落見通し",
+          "summary": "11日早朝時点で、大阪取引所の日経平均先物（27年3月物）は5万8460円と前日比1570円（2.61％）安で推移しています。10日の東京市場で日経平均株価は5万9814円04銭（前日比459円高）で取引を終えており、先物の水準は現物の終値を1,300円超下回っています。米国市場では米CPI発表後に利上げ観測が強まったことなどでNYダウが前日比1496ドル（2.94％）安の4万9238ドルとなっています。\n\n11日は株価指数先物・オプション12月物の特別清算指数（SQ）算出日にあたります。10日午後の市場では、メジャーSQを見据えて海外短期筋などから思惑的な買いが入りやすいとの見方が相場を支えていました。為替は6時時点で1ドル＝161円71銭前後です。米株安と金利動向を受けた寄り付き後の値動きが注目されます。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/markets/stocks/?page=2"
+            },
+            {
+              "name": "河北新報（為替相場）",
+              "url": "https://kahoku.news/articles/knp2026121102000007.html"
+            },
+            {
+              "name": "SBI新生銀行 マーケット情報（日経QUICKニュース）",
+              "url": "https://trust.sbishinseibank.co.jp/market/?intcid=taku_snavi_15"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:10:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ]
+        },
+        {
+          "id": "2026-12-11-0610-02",
+          "category": "tech",
+          "title": "AWS、顧客のデータセンターでClaudeやOpenAIのモデルを使える「AI Factories」を強化",
+          "summary": "米アマゾン・ウェブ・サービス（AWS）は、顧客のデータセンター内にAWSがAI基盤を構築・運用するサービス「AWS AI Factories」で、米AnthropicのClaudeと米OpenAIのモデルを利用できるようにしました。これまで主にクラウド経由でしか使えなかったモデルを、顧客の自社環境で推論まで完結させて利用できるのが特徴です。Amazon Bedrock経由で提供され、ClaudeのOpus、Sonnet、Haikuが挙げられています。\n\n日経クロステックは、データの保管場所や利用方法に厳しい制約がある公共や金融の企業にとって、AI活用の幅が広がると報じています。一方、利用できるOpenAIモデルの具体名や対象地域は公開されておらず、AWSなどへの問い合わせが必要とされています。企業向けAIで「データを外に出さない」運用の需要が高まる中、主要クラウドと主要AI企業の組み合わせが広がる動きとして注目されます。",
+          "sources": [
+            {
+              "name": "AWS",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+            },
+            {
+              "name": "日経クロステック",
+              "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/"
+            },
+            {
+              "name": "Amazon（aboutamazon.com）",
+              "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+            }
+          ],
+          "publishedAt": "2026-12-11T05:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ]
+        },
+        {
+          "id": "2026-12-11-0610-03",
+          "category": "business",
+          "title": "AI向け検索のExaが5億ドル調達、評価額70億ドル　7カ月で3倍",
+          "summary": "AIエージェント向けの検索基盤を手がける米Exaが、シリーズDで5億ドルを調達したと発表しました。評価額は70億ドルで、TechCrunchによると7カ月前の約3倍です。リード投資家はMenlo Venturesで、同社は自社ブログでも公表しています。\n\nExaはウェブや独自データをAPIで検索・取得できる仕組みを提供し、AIアプリケーションやエージェントが最新情報を扱うための基盤として使われています。生成AIの普及で、人間向けの検索とは別に、AIが直接利用する検索インフラへの需要が高まっていることが背景にあります。同じ時期にはAmcaの9.6億ドルの資金調達パッケージやRogoの4億ドルのシリーズEなども報じられ、AI関連の大型調達が続いています。",
+          "sources": [
+            {
+              "name": "Exa（公式ブログ）",
+              "url": "https://exa.ai/blog/announcing-series-d"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+            },
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
+            }
+          ],
+          "publishedAt": "2026-12-10T08:00:00+09:00",
+          "topics": [
+            "startups",
+            "ai"
+          ]
+        },
+        {
+          "id": "2026-12-11-0610-04",
+          "category": "world",
+          "title": "米上院、つなぎ予算案を11日採決へ　3月19日までの政府資金を確保、下院は344対74で可決",
+          "summary": "米上院は日本時間11日の期限を前に、下院が可決したつなぎ予算案の採決に臨む見通しです。法案はほとんどの連邦機関の資金を2027年3月19日まで手当てし、立法府、軍事建設、退役軍人省については通年の予算を盛り込んでいます。下院では344対74で可決されました。\n\nAP通信などによると、上院民主党の支持は得られる見通しとされています。一方で、イラン戦争に関する制限が盛り込まれていないことを理由に反対する議員もいます。可決されれば、期限切れに伴う政府機関の一部閉鎖は回避される見込みです。連邦政府の資金切れは行政サービスや市場心理にも影響しうるため、採決の結果が注目されます。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd"
+            },
+            {
+              "name": "USA Today",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/10/senate-vote-government-funding-shutdown/93174824007/"
+            },
+            {
+              "name": "Roll Call",
+              "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+            }
+          ],
+          "publishedAt": "2026-12-10T23:00:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0505",
       "edition": "update",
