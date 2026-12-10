@@ -1,7 +1,101 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T22:39:05+09:00",
+  "updatedAt": "2026-12-10T23:07:03+09:00",
   "editions": [
+    {
+      "id": "2026-12-10-2310",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-10T23:10:00+09:00",
+      "markets": "",
+      "highlight": "安保関連費、5年間で80兆円超の方向で調整　31年度にGDP比3％程度（共同通信が報道）",
+      "articles": [
+        {
+          "id": "2026-12-10-2310-01",
+          "category": "domestic",
+          "title": "安保関連費、5年間で80兆円超の方向で調整　31年度にGDP比3％程度（共同通信が報道）",
+          "summary": "共同通信は10日、政府が安全保障関連3文書の改定で示す2027年度から5年間の防衛費と関連経費の総額を、80兆円超とする調整に入ったと報じました。2031年度にはGDP比3％程度になる見通しとされています。\n\nNHKなどによると、防衛費そのものは60兆円台後半、財政投融資を含めて約70兆円とする案も出ています。一方、財務省は50兆円台を主張してきたと伝えられており、防衛省と財務省・官邸の間で綱引きが続いてきました。財源は当面増税せず、歳出改革や税収増で賄う方向で検討されています。有識者会議は11日に報告書をまとめる予定で、最終的な金額と財源は高市首相の判断が焦点です。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15361163.html"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698"
+            },
+            {
+              "name": "TBS NEWS DIG（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/acffd06a5ff7ddcbc59805dd54fa6576d527b33e"
+            }
+          ],
+          "publishedAt": "2026-12-10T21:00:00+09:00"
+        },
+        {
+          "id": "2026-12-10-2310-02",
+          "category": "domestic",
+          "title": "全銀協、不正アクセスで延べ約12万4千人分の個人情報が流出した恐れ　借り入れ情報8千人分も",
+          "summary": "全国銀行協会は10日、全国銀行個人信用情報センターの本人申告・本人開示システムが9日に不正アクセスを受け、延べ約12万4千人分の氏名、住所、生年月日、連絡先、勤務先などが流出した可能性があると発表しました。このうち約8千人分は借り入れ情報も流出した恐れがあります。\n\n本人確認書類については、対象人数を確認中とされています。全銀協は関連サービスを休止しており、11日に記者会見を開くと報じられています。信用情報は金融取引に直結するため、流出範囲の確定や原因、再発防止策の説明が今後の注目点です。",
+          "sources": [
+            {
+              "name": "共同通信（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261210-UKPXY5J3DVKPZKFUFJGP2CFYUU/"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUB10BRQ0Q6A211C2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-10T22:17:00+09:00"
+        },
+        {
+          "id": "2026-12-10-2310-03",
+          "category": "world",
+          "title": "米上院、包括予算案の審議入りを否決　下院可決のつなぎ予算に焦点、11日の期限迫る",
+          "summary": "米上院は、つなぎ予算に国防・農業などの政策を束ねた包括案の審議入り動議を45対50で否決しました。可決には60票が必要でした。\n\n一方、米下院は2027年3月19日までの単純なつなぎ予算案を可決済みで、これは否決されていません。上院は下院案の採決に方向を転換しており、Roll Callは政府閉鎖のリスクは和らいだと伝えています。ただし、11日深夜の資金期限までに上院の可決と大統領署名が必要で、政府閉鎖を回避できるかはなお不透明だと報じられています。",
+          "sources": [
+            {
+              "name": "Bloomberg Government",
+              "url": "https://news.bgov.com/bloomberg-government-news/senate-fails-to-advance-megabill-after-house-passes-own-stopgap"
+            },
+            {
+              "name": "Roll Call",
+              "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/"
+            },
+            {
+              "name": "ニューズウィーク日本版",
+              "url": "https://www.newsweekjapan.jp/articles/-/342805"
+            }
+          ],
+          "publishedAt": "2026-12-10T23:10:00+09:00"
+        },
+        {
+          "id": "2026-12-10-2310-04",
+          "category": "tech",
+          "title": "グーグル、企業向け「Geminiエージェント」を世界で提供開始　Claudeなど他社モデルも選択可能に",
+          "summary": "Googleは9日、企業向けの「Geminiエージェント」をWebとモバイルで世界に広げ始めたと発表しました。Google Workspaceに組み込まれ、Jira、Microsoft 365、Salesforce、Slackなどと連携します。\n\n定型業務を任せる「minis」はプレビュー提供で、個人用は本人の権限で動き、チーム用は専用のWorkspaceアカウントとメールを持つ設計です。管理者が有効にすれば、AnthropicのClaude Opus 5.5やSonnet 5.5も使え、OpenAIのモデルは来週プレビューの予定と報じられています。他社モデルも選べる点が、企業向けAI市場での競争の焦点になりそうです。",
+          "sources": [
+            {
+              "name": "Google（公式ブログ）",
+              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            },
+            {
+              "name": "Google Cloud公式ブログ",
+              "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent?hl=ja"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
+            }
+          ],
+          "publishedAt": "2026-12-10T12:00:00+09:00"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-2240",
       "edition": "update",
