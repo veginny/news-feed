@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T23:11:02+09:00",
+  "updatedAt": "2026-12-11T23:35:22+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-2340",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T23:40:00+09:00",
+      "markets": "",
+      "highlight": "スペースX、米国家偵察局の機密衛星「NROL-53」をファルコン9で打ち上げ",
+      "articles": [
+        {
+          "id": "2026-12-11-2340-01",
+          "category": "world",
+          "title": "スペースX、米国家偵察局の機密衛星「NROL-53」をファルコン9で打ち上げ　第1段は15回目の飛行",
+          "summary": "スペースXは日本時間11日午後11時（米西部時間午前6時）ごろ、米カリフォルニア州のヴァンデンバーグ宇宙軍基地からファルコン9ロケットで、米国家偵察局（NRO）の「NROL-53」ミッションを打ち上げました。打ち上げは当初10日の予定でしたが、24時間延期されていました。\n\nスペースXの公式ページによると、第1段ブースターは今回が15回目の飛行で、以前にSentinel-6BやNROL-136などを打ち上げており、打ち上げ後は基地内の着陸地点LZ-4への帰還が予定されています。搭載物は機密扱いで詳細は公表されていませんが、宇宙専門メディアは打ち上げの軌道傾斜角から、逆行軌道に向かうレーダー画像衛星の可能性を指摘しています（推測の域を出ません）。民間の再使用ロケットが政府の偵察衛星を継続的に運ぶ体制が定着しつつあることを示す打ち上げです。",
+          "sources": [
+            {
+              "name": "SpaceX（公式ミッションページ）",
+              "url": "https://www.spacex.com/launches/nrol53"
+            },
+            {
+              "name": "Space Rocket Now",
+              "url": "https://spacerightnow.com/launches/falcon-9-block-5-nrol-53"
+            },
+            {
+              "name": "UchUchU（打ち上げ一覧）",
+              "url": "https://uchuchu.tech/launches/2026-12/"
+            }
+          ],
+          "publishedAt": "2026-12-11T23:00:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "imageUrl": "https://www.spacex.com/assets/images/share.jpg"
+        },
+        {
+          "id": "2026-12-11-2340-02",
+          "category": "business",
+          "title": "AI金融ツールのRogo、シリーズEで4億ドルを調達　評価額37.5億ドル、年間経常収益は1億ドル超",
+          "summary": "投資銀行などに向けたAI金融分析ツールを手がける米スタートアップのRogoは、ベッセマー・ベンチャー・パートナーズとゼネラル・カタリストが主導するシリーズEで4億ドルを調達し、評価額が37.5億ドルになったと発表しました。4月に発表した1.6億ドルのシリーズC（評価額は約20億ドルと報じられていました）から8カ月での調達です。\n\n同社によると、年間経常収益（ARR）は1億ドルを超え、1月からほぼ6倍に伸びました。顧客は500社超で、ロスチャイルドやジェフリーズ、ラザード、野村などが含まれます。既存投資家のセコイアやスライブ・キャピタルのほか、パーシング・スクエアなども参加しました。生成AIの企業向け市場で、実際の契約収益に裏づけられた成長が投資家の判断材料になっていることを示す事例です。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+            },
+            {
+              "name": "PR Newswire（Rogo発表）",
+              "url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
+            },
+            {
+              "name": "Axios Pro",
+              "url": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e"
+            }
+          ],
+          "publishedAt": "2026-12-11T06:09:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-2310",
       "edition": "update",
