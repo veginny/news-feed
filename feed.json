@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T22:36:00+09:00",
+  "updatedAt": "2026-12-11T23:11:02+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,59 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-2310",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T23:10:00+09:00",
+      "markets": "日経平均（11日大引け）5万7564円（−3.76%）、ドル円161円18銭前後（22時50分）、米10年債利回り4.89〜4.90%台、NY原油は77ドル台。",
+      "highlight": "JTと米アルトリア、英インペリアル・ブランズへの共同買収提案へ　5兆円超",
+      "articles": [
+        {
+          "id": "2026-12-11-2310-01",
+          "category": "business",
+          "title": "JTと米アルトリア、英インペリアル・ブランズに共同で買収提案へ　地域で事業を分け合う案、時価総額5兆円超",
+          "summary": "日本たばこ産業（JT）が、米国で「マルボロ」を扱うアルトリア・グループと共同で、英たばこ大手インペリアル・ブランズに年内にも買収提案をする方針を固めたと、日本経済新聞が11日に報じました。ロイターによると、日経アジアは関係者の話として、提案は早ければ今月中に出る可能性があり、事業を地域ごとに分ける案が検討されていると伝えています。\n\n報道では、JTが米州やアフリカ、アジアなど、アルトリアが欧州や流通事業を取得する案が軸とされています。2社は財務負担を抑え、各国・地域の競争法に抵触しないようにする狙いだとされています。インペリアルの時価総額は10日のロンドン市場終値で約265億ポンド（約5兆円超）です。ロイターによると、同社株は11日に約3%上昇しました。\n\nアルトリアは先月、インペリアルへの買収提案を検討していると公表しており、英国の買収ルールでは12月24日までに正式提案をするか断念するかを決める必要があります。JT、インペリアルはコメントを控えており、現時点では報道段階で、条件や価格は確定していません。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC27AUO0X21C26A1000000/"
+            },
+            {
+              "name": "Reuters（investing.com転載）",
+              "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-plan-joint-takeover-bid-for-uks-imperial-brands-nikkei-asia-reports-5081998"
+            },
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner"
+            }
+          ],
+          "publishedAt": "2026-12-11T19:00:00+09:00",
+          "topics": [],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4018399011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=dc963c0868ccd68c0a35d6fad81ba178"
+        },
+        {
+          "id": "2026-12-11-2310-02",
+          "category": "markets",
+          "title": "米株先物は小動き、AI関連の急落後にチップ株が反発　利上げ警戒は残る",
+          "summary": "ロイターによると、11日の米国市場は寄り付き前、株価指数先物が小動きでした。10日はAI向けインフラの資金調達への懸念から主要3指数がそろって約3%下落し、この日はマイクロン（+2.9%）やブロードコム（+1.4%）など半導体株が寄り前に一部値を戻しました。午前8時14分（米東部時間）時点で、ダウ先物は45ドル安（−0.09%）、S&P500先物はほぼ横ばい、ナスダック100先物は0.24%高でした。\n\n市場では、AIの建設・データセンター投資を支える債務への不安が続いています。エヌビディア出資の英エヌスケールが米国のデータセンター建設を一時停止したことなども材料視されています。また、FRBのウォーシュ議長が前日の0.25ポイント利上げ後にインフレは「高すぎる」と述べ、2027年も利上げが続くとの観測が根強い状況です。11月の米CPIは前年比3.7%上昇でした。\n\n個別では、ゲームストップが株式数を2倍超に増やす計画で13.8%下落、RHは決算が予想を下回り6.9%下げました。一方、JPモルガンが投資判断を上げたエアビーアンドビーとロブロックスは上昇しました。原油は米下院のイラン戦争制限決議を受けて5%超下げています。主要指数は週間で大幅安となる見通しです。",
+          "sources": [
+            {
+              "name": "Reuters（investing.com転載）",
+              "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
+            },
+            {
+              "name": "日本経済新聞 外為17時",
+              "url": "https://www.nikkei.com/article/DGXZQOFL115W00R11C26A2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-11T22:14:00+09:00",
+          "topics": [
+            "stocks"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-2240",
       "edition": "update",
