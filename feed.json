@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:38:42+09:00",
+  "updatedAt": "2026-12-12T07:04:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,82 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-0710",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T07:10:00+09:00",
+      "markets": "",
+      "highlight": "ウクライナ南部ザポリージャ州でバス2台が攻撃され25人死亡",
+      "articles": [
+        {
+          "id": "2026-12-12-0710-01",
+          "category": "world",
+          "title": "ウクライナ南部ザポリージャ州でバス2台が攻撃され25人死亡　ゼレンスキー氏「意図的な攻撃」、救助隊への再攻撃も",
+          "summary": "ウクライナ南部ザポリージャ州で11日、路線バスとミニバスがロシア軍に攻撃され、計25人が死亡、子どもを含む16人が負傷しました。ウクライナのメディアによると、路線バスで20人、ミニバスで5人が亡くなっています。ゼレンスキー大統領はSNSで「常軌を逸した野蛮な攻撃」と非難し、救助に駆け付けた人を狙い時間差で同じ場所を攻撃する「ダブルタップ」もあったとしています。\n\nウクライナでは10月にもミニバス2台が滑空爆弾で攻撃され33人が死亡し、今月2日にはハルキウ中心部のバスターミナルへの攻撃で少なくとも6人が死亡しました。今回の攻撃はトランプ米大統領が、プーチン大統領が年末年始の一時停戦に合意したと表明した同じ日に起きました。ロシア側の説明は今回の取材範囲では確認できていません。",
+          "sources": [
+            {
+              "name": "テレ朝NEWS",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554651.html"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/russia-hits-ukraine-buses-killing-25-putin-agrees-holiday-truce"
+            }
+          ],
+          "publishedAt": "2026-12-12T01:34:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+        },
+        {
+          "id": "2026-12-12-0710-02",
+          "category": "domestic",
+          "title": "愛媛・佐田岬沖で訓練中の小型機が墜落、3人不明　海保が部品発見海域を中心に捜索",
+          "summary": "国土交通省は11日、大分空港を離陸後に消息を絶った小型機が愛媛県の佐田岬沖の海上に墜落したと断定し、航空事故に認定しました。機体はパイロット訓練のため3人が搭乗しており、3人は行方不明です。NHKによると、海上保安庁は機体の一部とみられる部品が見つかった海域を中心に、12日も捜索を続けています。\n\n運輸安全委員会は事故調査官3人を指名しました。離陸から約10分で消息が分からなくなったとされ、今後は捜索とあわせて、墜落の原因の調査が焦点になります。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482"
+            },
+            {
+              "name": "共同通信（愛媛新聞）",
+              "url": "https://www.ehime-np.co.jp/article/ky2026121101003091"
+            },
+            {
+              "name": "テレ朝NEWS",
+              "url": "https://news.tv-asahi.co.jp/latest/"
+            }
+          ],
+          "publishedAt": "2026-12-12T05:36:00+09:00",
+          "topics": [],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90482/20261211de90482_E0000268421_1_l.jpg"
+        },
+        {
+          "id": "2026-12-12-0710-03",
+          "category": "tech",
+          "title": "クラウドフレア、自社開発のAI推論エンジン「Infire」をオープンソース化　新モデルへの対応が追いつかず新規利用は停止",
+          "summary": "クラウドフレアは11日、Rustで開発したAI推論エンジン「Infire」をApache 2.0ライセンスで公開しました。同社は「研究用の参照実装」と位置づけ、新規の展開には使わず、今後はオープンソースのSGLangとvLLMを土台にするとしています。Infireは新しいモデルへの対応が「1世代遅れ」になっているといいます。\n\n同社の自社テストでは、Kimi K2.7 CodeでSGLangより入力の処理が最大44%、出力が最大14%速く、プロンプトの処理と回答の生成を別サーバーに分ける構成では、遅い応答の単語あたりの時間が約3分の1になったとしています。ただし、数字は同社の測定です。同社は、新モデルへの追随に時間を取られ新しい試みに回せなかったと説明し、今後はエージェントと周辺ツールに注力する方針です。",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/cloudflare-open-sources-infire-rust-inference-engine"
+            }
+          ],
+          "publishedAt": "2026-12-12T01:43:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://media.thenextweb.com/2026/12/glowing-globe-gpu-chip-server-isometric-illustration.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-0640",
       "edition": "update",
