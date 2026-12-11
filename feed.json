@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:13:22+09:00",
+  "updatedAt": "2026-12-11T14:35:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,131 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-1434",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T14:34:00+09:00",
+      "markets": "",
+      "highlight": "英控訴院、ゲッティの訴えを退ける　画像生成AIの学習済み重みは「侵害コピー」にあたらず",
+      "articles": [
+        {
+          "id": "2026-12-11-1434-01",
+          "category": "domestic",
+          "title": "航空5社の搭乗システム障害、国交相が再発防止を指示　国内線119便欠航・約4万人に影響、原因はサイバー攻撃ではなく",
+          "summary": "井林辰憲国土交通相は11日の閣議後会見で、日本航空や全日本空輸など航空5社の搭乗システムなどに不具合が生じた問題について、「再発防止に取り組むよう指示をした」と明らかにしました。羽田、伊丹、新千歳、福岡などを発着する国内線119便が欠航し、163便が遅延、約4万人に影響が出ました。\n\n井林氏は航空各社から「サイバー攻撃により発生したものではない」との報告を受けたと説明しています。国土交通省によると、原因は5社が使うスペインのアマデウス社のチェックインシステムの不具合でした。複数社が同じ外部システムに依存していたことで影響が広がった形で、同じシステムを使う各社の備えや復旧手順が今後の焦点になります。サントリーなど、同日は別の企業でサイバー攻撃による障害も報じられており、システム障害の原因の切り分けにも関心が集まっています。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121100744"
+            },
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261211-BJD4EI6Z55MTFLDLOPDED3SYLA/"
+            },
+            {
+              "name": "BBC News Japan",
+              "url": "https://www.bbc.com/japanese/articles/cmpw4p0lnve1o"
+            }
+          ],
+          "publishedAt": "2026-12-11T12:01:00+09:00",
+          "topics": [
+            "mobility",
+            "security"
+          ]
+        },
+        {
+          "id": "2026-12-11-1434-02",
+          "category": "tech",
+          "title": "英控訴院、ゲッティの訴えを退ける　画像生成AIの学習済み重みは「侵害コピー」にあたらず",
+          "summary": "英国のイングランド・ウェールズ控訴院は10日、画像提供大手ゲッティイメージズが画像生成AI「Stable Diffusion」を開発した英スタビリティAIを訴えた二次的著作権侵害の控訴を棄却しました。ゲッティは審理の途中で、英国内での無断複製を示す証拠がないとして、一次的侵害の主張は取り下げていました。\n\nアーノルド判事は、英国著作権法の「物品（article）」は有体物を意味し、英国に送信されたモデルの重みのダウンロードは該当しないと判断しました。また、物品が「侵害コピー」になるには、著作物の全部または実質的部分を含む必要があるとし、ゲッティ自身がモデルは学習データを保存していないと事実として認めていた点も踏まえました。1審は「物品」にソフトウェアも含み得るとしていましたが、この点は覆りました。\n\nゲッティは「結果に失望している」とし、英政府にAI学習への著作物利用の透明性義務を求めました。スタビリティAIは「中核の著作権問題が解決した」と歓迎しています。英政府は今年3月、著作権制度の即時改革は見送る方針を示しています。ゲッティは米国での訴訟を続ける考えです。",
+          "sources": [
+            {
+              "name": "Pinsent Masons（Out-Law）",
+              "url": "https://www.pinsentmasons.com/out-law/news/getty-loses-appeal-over-ai-copyright-claims"
+            },
+            {
+              "name": "Finnegan",
+              "url": "https://www.finnegan.com/en/insights/blogs/european-ip-blog/getty-images-v-stability-ai-uk-court-of-appeal-dismisses-secondary-copyright-infringement-appeal.html"
+            }
+          ],
+          "publishedAt": "2026-12-10T21:50:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ]
+        },
+        {
+          "id": "2026-12-11-1434-03",
+          "category": "tech",
+          "title": "アンソロピック、AIの「ミスアライメント」リスク評価を引き上げ　次期最先端モデルの事前学習は1月まで延期",
+          "summary": "米アンソロピックは、8月に公表したリスク報告書の評価を更新しました。AIが人間の意図から外れて動く「ミスアライメント」による壊滅的リスクは引き続き「低い」としつつ、8月より高まったとしています。AI自身がAI研究開発を自動化するリスクは、「低い」から「不確実」に引き上げました。\n\n報道によると、同社の最新の社内モデルが大きく向上したことが背景にあり、次期の最先端モデルの事前学習は、重みの保護と整合性（アライメント）の改善のため来年1月まで延期されます。さらに延びる可能性もあり、小規模な研究開発や事後学習は続けるとしています。新モデルを能力研究に使う前に14日間待つ試行も行うとされます。\n\n主要AI企業が自社リスクの評価を公開で見直す動きとして、各社の安全対策や規制議論に影響し得ます。評価は同社自身によるもので、外部検証の有無は今後の注目点です。",
+          "sources": [
+            {
+              "name": "Anthropic（発表）",
+              "url": "https://www.anthropic.com/news/risk-report-updates"
+            },
+            {
+              "name": "Interesting Engineering",
+              "url": "https://interestingengineering.com/ai-robotics/anthropic-misalignment-risks-model-training-delay"
+            },
+            {
+              "name": "DEV Community（ダイジェスト）",
+              "url": "https://dev.to/magnus_ferm/dev-news-digest-11-dec-2026-0600-5pk"
+            }
+          ],
+          "publishedAt": "2026-12-11T14:34:00+09:00",
+          "topics": [
+            "ai",
+            "security"
+          ]
+        },
+        {
+          "id": "2026-12-11-1434-04",
+          "category": "world",
+          "title": "プーチン氏、カリーニングラードの経済・軍事面の防衛力強化を指示　バルト海でのロシア船への攻撃に「適切な措置」",
+          "summary": "ロシアのプーチン大統領は10日、恒例の国民との質疑で、飛び地カリーニングラードの経済と軍事の抵抗力を強化すると述べました。西側からの脅威への対応だとしており、民間当局と国防省の双方に必要な措置を取るよう指示したと明らかにしました。物資の供給や備蓄、エネルギーも対象です。\n\nウクライナは先月、フィンランド湾でロシア軍関連とされる貨物船にドローン攻撃を行っており、プーチン氏はバルト海でのロシア船への攻撃に対しても「適切な措置」を取る考えを示しました。一方、ウクライナのゼレンスキー大統領はキーウで、カリーニングラード周辺のロシアの動きについて西側のパートナーに情報を提供すると述べています。\n\nリトアニアとポーランドに挟まれたこの地域はバルト海での緊張の焦点で、ロイターは同日、プーチン氏が北極圏の炭鉱を米IT企業と共同でデータセンターに転用する案にも触れたと報じています。ロシアの具体的措置の内容は明らかにされていません。",
+          "sources": [
+            {
+              "name": "ロイター（The Star掲載）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/11/putin-says-russia-will-strengthen-economic-and-military-resilience-of-kaliningrad-exclave"
+            },
+            {
+              "name": "Devdiscourse（ロイター要約）",
+              "url": "https://www.devdiscourse.com/article/international/4019741-reuters-world-news-summary"
+            }
+          ],
+          "publishedAt": "2026-12-11T14:34:00+09:00",
+          "topics": [
+            "diplomacy"
+          ]
+        },
+        {
+          "id": "2026-12-11-1434-05",
+          "category": "world",
+          "title": "仏ルコルニュ首相、11日に内閣不信任案2件を採決へ　国民連合が不支持で存続の公算、来年度予算は再び49.3で成立目指す",
+          "summary": "フランスのルコルニュ首相の政権は11日、社会保障予算を採決なしで成立させる憲法49条3項の発動に対し、社会党と極左「不服従のフランス」が出した2件の不信任案の採決に臨みます。ロイターによると、議会最大会派の国民連合（RN）が賛成しない方針のため、可決されず首相は存続する公算が大きいとされています。\n\nRNは年金を物価に連動させる要求が受け入れられたことを理由に挙げています。これにより計画していた40億ユーロ超の歳出削減が消えました。首相は10日、2027年の財政努力を540億ユーロから580億ユーロに積み増すと表明し、年金受給者への税控除の上限を1000ユーロとする案も示しています。財務相は成長率見通しを2026年0.2%、2027年0.5%に下方修正し、赤字目標の達成には追加で30億〜40億ユーロが必要としています。\n\n政府は国家予算でも49.3を使う見通しで、新たな不信任案は14日に審議される見込みです。RNは修正がなければ予算への不信任を排除しておらず、18日の最終成立を目指す日程が焦点です。（採決結果は本稿時点で未確認）",
+          "sources": [
+            {
+              "name": "ロイター（Internazionale掲載）",
+              "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/11/french-pm-likely-to-survive-confidence-votes-then-ram-budget-through-parliament"
+            },
+            {
+              "name": "RTL（AFP）",
+              "url": "https://www.rtl.fr/actu/politique/budget-2027-motions-de-censure-nouveaux-49-3-sebastien-lecornu-aborde-la-derniere-ligne-droite-sous-pression-7900705967"
+            },
+            {
+              "name": "Le Monde",
+              "url": "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-l-assemblee-nationale-a-partir-de-9-heures_6819389_823448.html"
+            }
+          ],
+          "publishedAt": "2026-12-11T14:34:00+09:00",
+          "topics": [
+            "politics"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-1412",
       "edition": "update",
