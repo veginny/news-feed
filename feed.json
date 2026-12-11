@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T05:12:06+09:00",
+  "updatedAt": "2026-12-12T06:09:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,56 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-0610",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T06:10:00+09:00",
+      "markets": "米株は11日、原油安とチップ株の反発で持ち直し（ロイター報道の取引中データ：ダウ+0.5%、S&P500+0.7%、ナスダック+1.1%）。ブレント原油は5%超下落。",
+      "highlight": "OpenAI、自律で1日以上作業できる新モデル「GPT-6.3 Astra」を公開",
+      "articles": [
+        {
+          "id": "2026-12-12-0610-01",
+          "category": "tech",
+          "title": "OpenAI、1日以上自律で作業できる新モデル「GPT-6.3 Astra」を公開　価格は据え置き、利用上限は3倍に",
+          "summary": "OpenAIは11日、主力AIモデルの新版「GPT-6.3 Astra」を公開しました。1つの課題に1日以上取り組み続けられる「持続モード」を備え、音声や動画を文字起こしや静止画を介さず直接処理できるとしています。ウェブサイトやゲームの作成、プログラミング言語間の変換、回路基板の設計もできるといいます。開発者向け価格は100万トークンあたり入力8ドル・出力40ドルで据え置き、ChatGPTのPlus・Pro・Businessの利用上限は前モデルの3倍になります。\n\nロイターによると、前モデルGPT-6.2では「扱いにくい」との声があり、四半期目標に届いていないとの報道もありました。OpenAIの安全性評価では、許可を求めて止まるべき場面でそのまま進めた割合が29.3%と、前モデルの17.4%から上昇しました。アルトマンCEOは安全性を「商業上の差別化要因」と述べています。同社は新たな資金調達も進めており、先月、初回の110億ドルを評価額1.25兆ドルで確保したと報じられています。",
+          "sources": [
+            {
+              "name": "ロイター（Investing.com掲載）",
+              "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
+            }
+          ],
+          "publishedAt": "2026-12-12T04:00:00+09:00",
+          "topics": [
+            "software",
+            "ai"
+          ]
+        },
+        {
+          "id": "2026-12-12-0610-02",
+          "category": "markets",
+          "title": "米株、原油急落とチップ株反発で持ち直し　前日の約3%安から、航空株が10%超高・エネルギー株は下落",
+          "summary": "11日の米株式市場は、前日にAIデータセンター投資への懸念で主要3指数が約3%下落した後、持ち直しました。ロイターによると、現地午前11時53分時点でダウは0.48%高の4万9386ドル、S&P500は0.74%高の7098ポイント、ナスダックは1.10%高の2万3591ポイントでした。半導体指数は3.5%上昇し、ブロードコムとマイクロンは6%超高となりました。\n\nブレント原油は米下院のイラン戦争制限決議とイスラエルのネタニヤフ首相退任を受けて5%超下がり、エネルギー株は下落、エクソンとシェブロンは5%超安でした。燃料費の負担が和らぐとの見方からサウスウエスト航空とユナイテッド航空は10%超、デルタは8%上昇しました。ネオクラウド各社は5.9〜9.3%下げ、ゲームストップは株式数を2倍超に増やす計画で11.2%安でした。FRBは10日に0.25ポイントの利上げを決めており、来年の追加利上げへの警戒は続いています。いずれも取引中の数字で、終値ではありません。",
+          "sources": [
+            {
+              "name": "ロイター（Devdiscourse掲載）",
+              "url": "https://www.devdiscourse.com/article/international/4020212-us-stocks-wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+            }
+          ],
+          "publishedAt": "2026-12-12T02:28:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors",
+            "energy"
+          ],
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/1f9bb7d19073beca58d7d2935a1d7249ab5b4aa5e4153f6124017ad07316a125/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F74999720-2d99-4799-bb50-790aaeb8c96a"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-0515",
       "edition": "update",
