@@ -137,7 +137,8 @@
             }
           ],
           "publishedAt": "2026-12-11T14:43:00+09:00",
-          "topics": []
+          "topics": [],
+          "imageUrl": "https://www.sankei.com/resizer/v2/XRKWOUGEINJITJEKNDWWXNNZME.jpg?auth=84c1d383e0adfbcc92faae852ec4c18ce0a587788b8780fdad73194f72b79949&quality=50&focal=617%2C1104&width=1200&height=675"
         },
         {
           "id": "2026-12-11-2140-02",
@@ -162,7 +163,8 @@
           "topics": [
             "stocks",
             "software"
-          ]
+          ],
+          "imageUrl": "https://internet.watch.impress.co.jp/img/iw/list/2164/133/01.jpg"
         },
         {
           "id": "2026-12-11-2140-03",
@@ -183,7 +185,8 @@
           "topics": [
             "ai",
             "science"
-          ]
+          ],
+          "imageUrl": "https://e-acc.ai/og/reports/daily/2026-12-11.png?lang=en"
         }
       ]
     },
@@ -218,7 +221,8 @@
           "topics": [
             "politics",
             "security"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at64S_o.jpg"
         },
         {
           "id": "2026-12-11-2105-02",
@@ -246,7 +250,8 @@
           "publishedAt": "2026-12-11T20:33:00+09:00",
           "topics": [
             "mobility"
-          ]
+          ],
+          "imageUrl": "https://wieck-nissanao-production.s3.amazonaws.com/photos/e66bb773beb9d148a5e38d6b39973ba49b5c5754/thumbnail-720x404.jpg"
         },
         {
           "id": "2026-12-11-2105-03",
@@ -272,7 +277,8 @@
             }
           ],
           "publishedAt": "2026-12-11T20:22:00+09:00",
-          "topics": []
+          "topics": [],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90429/20261211de90429_E0000267713_1_l.jpg"
         },
         {
           "id": "2026-12-11-2105-04",
@@ -296,7 +302,8 @@
           "publishedAt": "2026-12-11T20:24:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "imageUrl": "https://images.rtl.fr/~c/2000v2000/rtl/www/1871459-l-assemblee-nationale-lors-du-vote-du-budget-de-la-secu-le-9-decembre-2025.jpg"
         }
       ]
     },
@@ -331,7 +338,8 @@
           "topics": [
             "diplomacy",
             "security"
-          ]
+          ],
+          "imageUrl": "https://media.interfax.com.ua/media/thumbs/images/2026/12/dqshp/V_JswlwyLMgR.jpg"
         },
         {
           "id": "2026-12-11-2045-02",
@@ -353,7 +361,8 @@
             "energy",
             "us",
             "politics"
-          ]
+          ],
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/5d65bd9f8754dc7641d82251c4c475c68c5131c524fb6f3daf512dedcd677237/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F1e62d818b56839806bc94949c07977c1.jpg_up.jpg"
         },
         {
           "id": "2026-12-11-2045-03",
@@ -377,7 +386,8 @@
           "publishedAt": "2026-12-11T20:04:00+09:00",
           "topics": [
             "diplomacy"
-          ]
+          ],
+          "imageUrl": "https://i.cbc.ca/ais/621fd6e7-bef5-4bc7-bffd-6c484e0f092c,1796952065230/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
         },
         {
           "id": "2026-12-11-2045-04",
@@ -397,7 +407,8 @@
           "publishedAt": "2026-12-11T15:16:00+09:00",
           "topics": [
             "software"
-          ]
+          ],
+          "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--_00ApCAd--/t_tohu-badge-facebook/f_auto/q_auto/4JZK4GJ_nsq_episode_image_reserve_bamk_png"
         }
       ]
     },
@@ -431,7 +442,8 @@
           "topics": [
             "politics"
           ],
-          "id": "2026-12-11-2005-01"
+          "id": "2026-12-11-2005-01",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89911/20261211de89911_E0000264840_1_l.jpg"
         },
         {
           "category": "business",
@@ -517,7 +529,8 @@
             "software",
             "china"
           ],
-          "id": "2026-12-11-2005-05"
+          "id": "2026-12-11-2005-05",
+          "imageUrl": "https://i.gzn.jp/img/2026/12/11/qwen-svg/00_m.png"
         }
       ]
     },
@@ -552,7 +565,8 @@
           "topics": [
             "politics",
             "security"
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261211-GYT1I00124-1.jpg?type=ogp"
         },
         {
           "id": "2026-12-11-1945-02",
@@ -577,7 +591,8 @@
           "topics": [
             "energy",
             "stocks"
-          ]
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/TYOJ5RBIEZNUFATM43IRHW5HY4.jpg?auth=cc861c9abcdce900095d3a2e47e4c185f7aaf97e2b7fa2cbf4f8b0928b4b34b1&quality=50&focal=1416%2C922&width=1200&height=675"
         },
         {
           "id": "2026-12-11-1945-03",
@@ -603,7 +618,8 @@
             "china",
             "us",
             "diplomacy"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at56S_ogp.jpg"
         },
         {
           "id": "2026-12-11-1945-04",
@@ -627,7 +643,8 @@
           "publishedAt": "2026-12-11T19:10:00+09:00",
           "topics": [
             "science"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90236/20261211de90236_E0000179126_1_l.jpg"
         },
         {
           "id": "2026-12-11-1945-05",
@@ -647,7 +664,8 @@
           "publishedAt": "2026-12-11T12:11:00+09:00",
           "topics": [
             "space"
-          ]
+          ],
+          "imageUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1bb000e4b03ebf7465644f.jpeg"
         }
       ]
     },
@@ -701,7 +719,8 @@
           ],
           "publishedAt": "2026-12-11T18:05:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1915-02"
+          "id": "2026-12-11-1915-02",
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds71_ogp.jpg"
         }
       ]
     },
@@ -733,7 +752,8 @@
           ],
           "publishedAt": "2026-12-11T18:22:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1845-01"
+          "id": "2026-12-11-1845-01",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261211k0000m010030000c.jpg"
         },
         {
           "category": "markets",
@@ -747,7 +767,8 @@
           ],
           "publishedAt": "2026-12-11T17:28:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1845-02"
+          "id": "2026-12-11-1845-02",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211084.jpg"
         },
         {
           "category": "world",
@@ -761,7 +782,8 @@
           ],
           "publishedAt": "2026-12-11T18:20:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1845-03"
+          "id": "2026-12-11-1845-03",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211090.jpg"
         }
       ]
     },
@@ -795,7 +817,8 @@
           "topics": [
             "software"
           ],
-          "id": "2026-12-11-1810-01"
+          "id": "2026-12-11-1810-01",
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at28S_o.jpg"
         },
         {
           "category": "business",
@@ -817,7 +840,8 @@
             "ai",
             "stocks"
           ],
-          "id": "2026-12-11-1810-02"
+          "id": "2026-12-11-1810-02",
+          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/35215/228/35215-228-a02fa4c4cf25d3aeac9694350f0177e9-2000x1333.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         }
       ]
     },
@@ -852,7 +876,8 @@
             "stocks",
             "semiconductors"
           ],
-          "id": "2026-12-11-1740-01"
+          "id": "2026-12-11-1740-01",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89944/20261211de89944_E0000265783_1_l.jpg"
         },
         {
           "category": "tech",
@@ -877,7 +902,8 @@
             "ai",
             "semiconductors"
           ],
-          "id": "2026-12-11-1740-02"
+          "id": "2026-12-11-1740-02",
+          "imageUrl": "https://www.sankei.com/resizer/v2/AHRA3LKPHZJZJIYEEMMRPOIIDQ.jpg?auth=5b38533c226536826a5df7eda88898f2f30b8d56413d57d90ca93be054a64857&quality=50&smart=true&width=1200&height=675"
         },
         {
           "category": "world",
@@ -891,7 +917,8 @@
           ],
           "publishedAt": "2026-12-11T09:20:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1740-03"
+          "id": "2026-12-11-1740-03",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211031.jpg"
         }
       ]
     },
@@ -925,7 +952,8 @@
           "topics": [
             "software"
           ],
-          "id": "2026-12-11-1710-01"
+          "id": "2026-12-11-1710-01",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4013948010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=2c448349c0422a3caabe288cc64a183f"
         },
         {
           "category": "domestic",
@@ -947,7 +975,8 @@
           ],
           "publishedAt": "2026-12-11T14:12:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1710-02"
+          "id": "2026-12-11-1710-02",
+          "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/9/1200/img_59b7a120962f21fcd80f59604519e322706222.jpg"
         },
         {
           "category": "domestic",
@@ -969,7 +998,8 @@
           ],
           "publishedAt": "2026-12-11T14:55:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1710-03"
+          "id": "2026-12-11-1710-03",
+          "imageUrl": "https://image.gallery.play.jp/rnb-news/articles/e0f04b62599440b1a966ef8cf69b6f4e/7d4d9a2f-4b9d-4eb0-a68b-c6b596065fb6.jpg?w=1200"
         }
       ]
     },
@@ -999,7 +1029,8 @@
           "topics": [
             "stocks"
           ],
-          "id": "2026-12-11-1645-01"
+          "id": "2026-12-11-1645-01",
+          "imageUrl": "https://biz.chosun.com/resizer/v2/WOZW5VOUYRMGDEHHC43RAD4WC4.jpg?auth=dda31ff5f0a55c60bf6ec3e4bd0d2489550dbb1198f552cad57ae49891268401&width=1200&height=630&smart=true"
         },
         {
           "category": "tech",
@@ -1016,7 +1047,8 @@
             "ai",
             "software"
           ],
-          "id": "2026-12-11-1645-02"
+          "id": "2026-12-11-1645-02",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003946/10014442/2048"
         },
         {
           "category": "tech",
@@ -1033,7 +1065,8 @@
             "ai",
             "software"
           ],
-          "id": "2026-12-11-1645-03"
+          "id": "2026-12-11-1645-03",
+          "imageUrl": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003940/10014421/2048"
         },
         {
           "category": "business",
@@ -1053,7 +1086,8 @@
           "topics": [
             "software"
           ],
-          "id": "2026-12-11-1645-04"
+          "id": "2026-12-11-1645-04",
+          "imageUrl": "https://ai.watch.impress.co.jp/img/aiw/list/2164/105/00.jpg"
         }
       ]
     },
@@ -1079,7 +1113,8 @@
           "topics": [
             "space"
           ],
-          "id": "2026-12-11-1615-01"
+          "id": "2026-12-11-1615-01",
+          "imageUrl": "https://sorae.info/wp-content/uploads/2026/12/mpo-mmo-separation-esa-2026-12-11-1.jpg"
         },
         {
           "category": "domestic",
@@ -1093,7 +1128,8 @@
           ],
           "publishedAt": "2026-12-11T15:12:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1615-02"
+          "id": "2026-12-11-1615-02",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01269629-fnn-000-2-thumb.jpg?exp=10800"
         },
         {
           "category": "world",
@@ -1111,7 +1147,8 @@
           ],
           "publishedAt": "2026-12-11T04:43:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1615-03"
+          "id": "2026-12-11-1615-03",
+          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/7/a/1200w/img_7a0a549a774a95d7f939edc93b39d55d434571.jpg"
         },
         {
           "category": "markets",
@@ -1132,7 +1169,8 @@
             "stocks",
             "semiconductors"
           ],
-          "id": "2026-12-11-1615-04"
+          "id": "2026-12-11-1615-04",
+          "imageUrl": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/11/35603134.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=838&sl=W&fw=1050&exp=3600"
         }
       ]
     },
@@ -1164,7 +1202,8 @@
           ],
           "publishedAt": "2026-12-11T10:10:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1540-01"
+          "id": "2026-12-11-1540-01",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/mainichi/m_mainichi-20261211k0000m010029000c.jpg"
         },
         {
           "category": "world",
@@ -1186,7 +1225,8 @@
           ],
           "publishedAt": "2026-12-11T11:57:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1540-02"
+          "id": "2026-12-11-1540-02",
+          "imageUrl": "https://media.internazionale.it/images/2026/12/08/365781-hd.jpeg"
         },
         {
           "category": "business",
@@ -1200,7 +1240,8 @@
           ],
           "publishedAt": "2026-12-11T05:44:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1540-03"
+          "id": "2026-12-11-1540-03",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89875/20261210de89875_E0000264574_1_l.jpg"
         }
       ]
     },
@@ -1252,7 +1293,8 @@
           ],
           "publishedAt": "2026-12-11T05:30:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1510-02"
+          "id": "2026-12-11-1510-02",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211009.jpg"
         },
         {
           "category": "tech",
@@ -1273,7 +1315,8 @@
             "software",
             "ai"
           ],
-          "id": "2026-12-11-1510-03"
+          "id": "2026-12-11-1510-03",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
         },
         {
           "category": "business",
@@ -1293,7 +1336,8 @@
           "topics": [
             "startups"
           ],
-          "id": "2026-12-11-1510-04"
+          "id": "2026-12-11-1510-04",
+          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/41883/490/41883-490-b81dfa3504ad2689cfc39bd9b72b4114-3024x1744.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         }
       ]
     },
@@ -1328,7 +1372,8 @@
           "topics": [
             "mobility",
             "security"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds64_ogp.jpg"
         },
         {
           "id": "2026-12-11-1434-02",
@@ -1349,7 +1394,8 @@
           "topics": [
             "ai",
             "software"
-          ]
+          ],
+          "imageUrl": "https://www.pinsentmasons.com/-/media/images/seo-social-media/editorial-use-only/litigation-arbitration/royal-courts-of-justice-london-view-from-across-the-road_digital---seosocialeditorial-image.jpg?rev=2003c9cbf8a74a309996c9707c907478"
         },
         {
           "id": "2026-12-11-1434-03",
@@ -1374,7 +1420,8 @@
           "topics": [
             "ai",
             "security"
-          ]
+          ],
+          "imageUrl": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
         },
         {
           "id": "2026-12-11-1434-04",
@@ -1394,7 +1441,8 @@
           "publishedAt": "2026-12-11T14:34:00+09:00",
           "topics": [
             "diplomacy"
-          ]
+          ],
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/11/4257283.jpg"
         },
         {
           "id": "2026-12-11-1434-05",
@@ -1418,7 +1466,8 @@
           "publishedAt": "2026-12-11T14:34:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "imageUrl": "https://media.internazionale.it/images/2026/12/11/366082-hd.jpeg"
         }
       ]
     },
@@ -1474,7 +1523,8 @@
           ],
           "publishedAt": "2026-12-11T12:59:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1412-02"
+          "id": "2026-12-11-1412-02",
+          "imageUrl": "https://static.tokyo-np.co.jp/image/article/size1/4/5/1/8/451897c0a211cb5998b72ecc2cd8719e_1.jpg"
         },
         {
           "category": "domestic",
@@ -1496,7 +1546,8 @@
           ],
           "publishedAt": "2026-12-11T12:07:00+09:00",
           "topics": [],
-          "id": "2026-12-11-1412-03"
+          "id": "2026-12-11-1412-03",
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202611/20261110at72S_ogp.jpg"
         },
         {
           "category": "tech",
@@ -1520,7 +1571,8 @@
           "topics": [
             "software"
           ],
-          "id": "2026-12-11-1412-04"
+          "id": "2026-12-11-1412-04",
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/200107-nsa-fort-meade-2015-ac-908p-511a95.jpg"
         }
       ]
     },
@@ -1547,7 +1599,8 @@
           "topics": [
             "energy",
             "stocks"
-          ]
+          ],
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211051.jpg"
         },
         {
           "id": "2026-12-11-1338-02",
@@ -1565,7 +1618,8 @@
             "us",
             "energy",
             "diplomacy"
-          ]
+          ],
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211046.jpg"
         },
         {
           "id": "2026-12-11-1338-03",
@@ -1581,7 +1635,8 @@
           "publishedAt": "2026-12-11T13:05:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at70S_o.jpg"
         },
         {
           "id": "2026-12-11-1338-04",
@@ -1602,7 +1657,8 @@
           "topics": [
             "space",
             "science"
-          ]
+          ],
+          "imageUrl": "https://sorae.info/wp-content/uploads/2026/12/mmx-orochi-jaxa-2026-12-11-2.jpg"
         },
         {
           "id": "2026-12-11-1338-05",
@@ -1624,7 +1680,8 @@
             "software",
             "ai",
             "security"
-          ]
+          ],
+          "imageUrl": "https://www.salesforce.com/jp/news/wp-content/uploads/sites/21/2026/12/824_1126_T24_Salesforce-Brings-Context-Identity-and-Security-Together_v2_120126.jpg"
         }
       ]
     },
@@ -1654,7 +1711,8 @@
           "publishedAt": "2026-12-11T09:34:00+09:00",
           "topics": [
             "stocks"
-          ]
+          ],
+          "imageUrl": "https://www.sojitz.com/news/news_file/file/thumb_20261211.webp"
         },
         {
           "id": "2026-12-11-1309-02",
@@ -1679,7 +1737,8 @@
           "topics": [
             "crypto",
             "startups"
-          ]
+          ],
+          "imageUrl": "https://storage.googleapis.com/studio-design-asset-files/projects/4BqNm3zPOr/s-1200x628_v-fms_webp_0aca76dc-b209-4287-a107-e0b4fe4bc59c.jpg"
         },
         {
           "id": "2026-12-11-1309-03",
@@ -1701,7 +1760,8 @@
             "rates_fx",
             "us",
             "politics"
-          ]
+          ],
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211007.jpg"
         },
         {
           "id": "2026-12-11-1309-04",
@@ -1717,7 +1777,8 @@
           "publishedAt": "2026-12-11T06:53:00+09:00",
           "topics": [
             "us"
-          ]
+          ],
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211015.jpg"
         },
         {
           "id": "2026-12-11-1309-05",
@@ -1734,7 +1795,8 @@
           "topics": [
             "us",
             "politics"
-          ]
+          ],
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211012.jpg"
         }
       ]
     },
@@ -1766,7 +1828,8 @@
             }
           ],
           "publishedAt": "2026-12-11T11:44:00+09:00",
-          "topics": []
+          "topics": [],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90036/20261211de90036_E0000265359_1_l.jpg"
         },
         {
           "id": "2026-12-11-1239-02",
@@ -1791,7 +1854,8 @@
           "topics": [
             "stocks",
             "rates_fx"
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261211-GYT1I00028-1.jpg?type=ogp"
         },
         {
           "id": "2026-12-11-1239-03",
@@ -1816,7 +1880,8 @@
           "topics": [
             "software",
             "security"
-          ]
+          ],
+          "imageUrl": "https://japannews.yomiuri.co.jp/wp-content/uploads/2026/12/2026-12-11T002916Z_1177863833_RC2C0PA1OQL5_RTRMADP_3_MICROSOFT-CYBERSECURITY.jpg"
         },
         {
           "id": "2026-12-11-1239-04",
@@ -1837,7 +1902,8 @@
           "topics": [
             "ai",
             "software"
-          ]
+          ],
+          "imageUrl": "https://assets.claude.com/fc85f6bedfcf8916dc82ae0ec0863577381db6bc.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop"
         },
         {
           "id": "2026-12-11-1239-05",
@@ -1861,7 +1927,8 @@
           "publishedAt": "2026-12-11T11:33:00+09:00",
           "topics": [
             "diplomacy"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89964/20261211de89964_E0000264831_1_l.jpg"
         }
       ]
     },
@@ -1896,7 +1963,8 @@
             "stocks",
             "semiconductors"
           ],
-          "id": "2026-12-11-1204-01"
+          "id": "2026-12-11-1204-01",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4015863011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=9e61330848256115a41b8d4f3e6b5838"
         },
         {
           "category": "tech",
@@ -1913,7 +1981,8 @@
             "software",
             "ai"
           ],
-          "id": "2026-12-11-1204-02"
+          "id": "2026-12-11-1204-02",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800"
         },
         {
           "category": "world",
@@ -1936,7 +2005,8 @@
             "security",
             "china"
           ],
-          "id": "2026-12-11-1204-03"
+          "id": "2026-12-11-1204-03",
+          "imageUrl": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-10T175116Z_2_LYNXMPEMB923I_RTROPTP_4_CHINA-CYBERSECURITY.jpg"
         },
         {
           "category": "world",
@@ -1960,7 +2030,8 @@
           "topics": [
             "diplomacy"
           ],
-          "id": "2026-12-11-1204-04"
+          "id": "2026-12-11-1204-04",
+          "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image770x420cropped.jpg"
         },
         {
           "category": "domestic",
@@ -2016,7 +2087,8 @@
           "publishedAt": "2026-12-11T10:14:00+09:00",
           "topics": [
             "software"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at28S_o.jpg"
         },
         {
           "id": "2026-12-11-1138-02",
@@ -2042,7 +2114,8 @@
             "ai",
             "semiconductors",
             "us"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at18S_o.jpg"
         },
         {
           "id": "2026-12-11-1138-03",
@@ -2066,7 +2139,8 @@
           "publishedAt": "2026-12-11T11:13:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at88S_o.jpg"
         },
         {
           "id": "2026-12-11-1138-04",
@@ -2090,7 +2164,8 @@
           "publishedAt": "2026-12-10T21:08:00+09:00",
           "topics": [
             "china"
-          ]
+          ],
+          "imageUrl": "https://www.chosun.com/resizer/v2/P2WRRDJPXJPNVGIMBQKTO266CY.jpg?auth=0e77f01edce299405024fd52840ae66553ae6559e6a3d2e15f0c3c70dd1b8f93&width=1200&height=630&smart=true"
         },
         {
           "id": "2026-12-11-1138-05",
@@ -2110,7 +2185,8 @@
           "publishedAt": "2026-12-11T07:10:00+09:00",
           "topics": [
             "space"
-          ]
+          ],
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg"
         }
       ]
     },
@@ -2144,7 +2220,8 @@
           "publishedAt": "2026-12-11T06:09:00+09:00",
           "topics": [
             "diplomacy"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
         },
         {
           "id": "2026-12-11-1108-02",
@@ -2170,7 +2247,8 @@
             "ai",
             "stocks",
             "semiconductors"
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds47_o.jpg"
         },
         {
           "id": "2026-12-11-1108-03",
@@ -2194,7 +2272,8 @@
           "publishedAt": "2026-12-11T09:54:00+09:00",
           "topics": [
             "software"
-          ]
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/7VEKG5PG4NKFLEXQ2TNF6A2SH4.jpg?auth=98b009f8795160503a297e4555aae465f716ad12bbc6a1606e2f71076c22b5b1&quality=50&smart=true&width=1200&height=675"
         },
         {
           "id": "2026-12-11-1108-04",
@@ -2216,7 +2295,8 @@
             }
           ],
           "publishedAt": "2026-12-11T09:13:00+09:00",
-          "topics": []
+          "topics": [],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds49_o.jpg"
         }
       ]
     },
@@ -2252,7 +2332,8 @@
             "stocks",
             "politics"
           ],
-          "id": "2026-12-11-1042-01"
+          "id": "2026-12-11-1042-01",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211036.jpg"
         },
         {
           "category": "world",
@@ -2270,7 +2351,8 @@
             "politics",
             "security"
           ],
-          "id": "2026-12-11-1042-02"
+          "id": "2026-12-11-1042-02",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211031.jpg"
         },
         {
           "category": "world",
@@ -2286,7 +2368,8 @@
           "topics": [
             "diplomacy"
           ],
-          "id": "2026-12-11-1042-03"
+          "id": "2026-12-11-1042-03",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211024.jpg"
         },
         {
           "category": "tech",
@@ -2307,7 +2390,8 @@
             "space",
             "science"
           ],
-          "id": "2026-12-11-1042-04"
+          "id": "2026-12-11-1042-04",
+          "imageUrl": "https://sorae.info/wp-content/uploads/2026/12/mpo-mmo-separation-esa-2026-12-11-1.jpg"
         },
         {
           "category": "tech",
@@ -2324,7 +2408,8 @@
             "space",
             "science"
           ],
-          "id": "2026-12-11-1042-05"
+          "id": "2026-12-11-1042-05",
+          "imageUrl": "https://japan.cnet.com/storage/2026/12/11/776b1786a383346859dbf2edfb06afcc/large.jpg"
         }
       ]
     },
@@ -2358,7 +2443,8 @@
           "publishedAt": "2026-12-11T05:00:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261211-GYT1I00026-1.jpg?type=ogp"
         },
         {
           "id": "2026-12-11-1010-02",
@@ -2383,7 +2469,8 @@
           "topics": [
             "ai",
             "software"
-          ]
+          ],
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg"
         },
         {
           "id": "2026-12-11-1010-03",
@@ -2408,7 +2495,8 @@
           "topics": [
             "ai",
             "software"
-          ]
+          ],
+          "imageUrl": "https://developers.openai.com/og/api/docs/deprecations.png"
         }
       ]
     },
@@ -2443,7 +2531,8 @@
           "topics": [
             "stocks",
             "semiconductors"
-          ]
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014962011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.18&fp-y=0.74&h=630&w=1200&s=8e7ba5815ce6e6423419fa48e9bf0ec5"
         },
         {
           "id": "2026-12-11-0945-02",
@@ -2468,7 +2557,8 @@
           "topics": [
             "stocks",
             "mobility"
-          ]
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4011082010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=ccb13ada289c1e5002687a0aaea197be"
         }
       ]
     },
@@ -2502,7 +2592,8 @@
           "publishedAt": "2026-12-11T07:21:00+09:00",
           "topics": [
             "rates_fx"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89925/20261211de89925_E0000264416_1_l.jpg"
         },
         {
           "id": "2026-12-11-0910-02",
@@ -2526,7 +2617,8 @@
           "publishedAt": "2026-12-11T07:57:00+09:00",
           "topics": [
             "ai"
-          ]
+          ],
+          "imageUrl": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81d7d37670e2a07c/6b1a9b97d0ef4363fe4ed7eb/social-main.jpg?branch=production&width=2133&quality=75&auto=webp&crop=16:9"
         },
         {
           "id": "2026-12-11-0910-03",
@@ -2551,7 +2643,8 @@
           "topics": [
             "startups",
             "ai"
-          ]
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
         }
       ]
     },
@@ -2586,7 +2679,8 @@
           "topics": [
             "diplomacy",
             "politics"
-          ]
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/M2N7BJYZNBJM7AQIB2BAKFNJ3I.jpg?auth=f80231ec72b4b6d2dd6f6feb1af74d38fe2d7eeff039e37ae158597c388d896c&quality=50&focal=942%2C1581&width=1200&height=675"
         },
         {
           "id": "2026-12-11-0840-02",
@@ -2610,7 +2704,8 @@
           "publishedAt": "2026-12-11T06:16:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89909/20261211de89909_E0000264270_1_l.jpg"
         }
       ]
     },
@@ -2644,7 +2739,8 @@
           "publishedAt": "2026-12-11T06:00:00+09:00",
           "topics": [
             "science"
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261211-GYT1I00045-1.jpg?type=ogp"
         },
         {
           "id": "2026-12-11-0805-02",
@@ -2668,7 +2764,8 @@
           "publishedAt": "2026-12-11T07:22:00+09:00",
           "topics": [
             "baseball"
-          ]
+          ],
+          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554348_1200.jpg"
         },
         {
           "id": "2026-12-11-0805-03",
@@ -2693,7 +2790,8 @@
           "topics": [
             "ai",
             "semiconductors"
-          ]
+          ],
+          "imageUrl": "https://media.datacenterdynamics.com/media/images/OpenAI_Stargate_Milam_County_Free.2e16d0ba.fill-1200x630.jpg"
         },
         {
           "id": "2026-12-11-0805-04",
@@ -2715,7 +2813,8 @@
             }
           ],
           "publishedAt": "2026-12-10T23:00:00+09:00",
-          "topics": []
+          "topics": [],
+          "imageUrl": "https://www.nikkansports.com/sports/figure/news/img/202612100001993-w500_0.jpg"
         }
       ]
     },
@@ -2749,7 +2848,8 @@
           "publishedAt": "2026-12-11T00:21:00+09:00",
           "topics": [
             "security"
-          ]
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/5XUOA3HEUFNFXEBCKDTTHXVSPI.jpg?auth=4d158d8c4fa68b9c205bfb122ffc057b89e8d76ebbc22a2e7984b2e36de3df7b&quality=50&focal=3334%2C1415&width=1200&height=675"
         },
         {
           "id": "2026-12-11-0740-02",
@@ -2774,7 +2874,8 @@
           "topics": [
             "ai",
             "software"
-          ]
+          ],
+          "imageUrl": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og"
         },
         {
           "id": "2026-12-11-0740-03",
@@ -2796,7 +2897,8 @@
             }
           ],
           "publishedAt": "2026-12-10T14:00:00+09:00",
-          "topics": []
+          "topics": [],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89619/20261210de89619_E0000261562_1_l.jpg"
         },
         {
           "id": "2026-12-11-0740-04",
@@ -2816,7 +2918,8 @@
           "publishedAt": "2026-12-11T05:00:00+09:00",
           "topics": [
             "baseball"
-          ]
+          ],
+          "imageUrl": "https://www.sanspo.com/resizer/v2/TZTWKD2ZD5PTPFXJNF5GOQNVVQ.jpg?auth=3f1debf1c80f7bf0afe722dc4fc9411172eddddd242cd36f95bfa94057bd74fd&quality=50&focal=1257%2C503&width=1200&height=675"
         }
       ]
     },
@@ -2851,7 +2954,8 @@
           "topics": [
             "diplomacy",
             "security"
-          ]
+          ],
+          "imageUrl": "https://img4.yna.co.kr/etc/inner/EN/2026/12/11/AEN20261211000351315_01_i_P4.jpg"
         },
         {
           "id": "2026-12-11-0710-02",
@@ -2875,7 +2979,8 @@
           "publishedAt": "2026-12-11T05:00:00+09:00",
           "topics": [
             "software"
-          ]
+          ],
+          "imageUrl": "https://blog.ostorlab.co/static/img/2026-12-09_apache_http_server_http2_rce_cve_2026_137827/cover.png"
         },
         {
           "id": "2026-12-11-0710-03",
@@ -2899,7 +3004,8 @@
           "publishedAt": "2026-12-11T06:30:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88985/20261209de88985_E0000257449_1_l.jpg"
         },
         {
           "id": "2026-12-11-0710-04",
@@ -2955,7 +3061,8 @@
           "topics": [
             "diplomacy",
             "politics"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
         },
         {
           "id": "2026-12-11-0640-02",
@@ -2980,7 +3087,8 @@
           "topics": [
             "semiconductors",
             "ai"
-          ]
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014442010122026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.66&fp-y=0.37&h=630&w=1200&s=e390a26d53e42c4b83627581ed3aff30"
         },
         {
           "id": "2026-12-11-0640-03",
@@ -3004,7 +3112,8 @@
           "publishedAt": "2026-12-11T06:12:00+09:00",
           "topics": [
             "energy"
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89897/20261210de89897_E0000264266_1_l.jpg"
         },
         {
           "id": "2026-12-11-0640-04",
@@ -3029,7 +3138,8 @@
           "topics": [
             "crypto",
             "rates_fx"
-          ]
+          ],
+          "imageUrl": "https://academy-public.coinmarketcap.com/optimized-uploads/f9c027011a1a43e7968e371869938d02.jpeg"
         }
       ]
     },
@@ -3089,7 +3199,8 @@
           "topics": [
             "ai",
             "software"
-          ]
+          ],
+          "imageUrl": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/topm.jpg?20220512"
         },
         {
           "id": "2026-12-11-0610-03",
@@ -3114,7 +3225,8 @@
           "topics": [
             "startups",
             "ai"
-          ]
+          ],
+          "imageUrl": "https://exa.imgix.net/site/blog/announcing-series-d/cover-v2.png?auto=compress&w=1200&h=630&fit=crop&fm=jpg&q=85"
         },
         {
           "id": "2026-12-11-0610-04",
@@ -3139,7 +3251,8 @@
           "topics": [
             "us",
             "politics"
-          ]
+          ],
+          "imageUrl": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/10/USAT/93175182007-20261208-t-201659-z-154233980-rc-2-u-3-pazxnbi-rtrmadp-3-usacongress.JPG?crop=6499,3656,x0,y348&width=3200&height=1801&format=pjpg&auto=webp"
         }
       ]
     },
@@ -3174,7 +3287,8 @@
           "topics": [
             "stocks",
             "ai"
-          ]
+          ],
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/c5f2088ae5b7470e70d00ac5ffab06306cfca9ed58efd3ff3d141d281e5bc6ec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0d11572d-83cd-4597-a514-45d8ddd169d6"
         },
         {
           "id": "2026-12-11-0505-02",
@@ -3198,7 +3312,8 @@
           "publishedAt": "2026-12-11T03:00:00+09:00",
           "topics": [
             "space"
-          ]
+          ],
+          "imageUrl": "https://media.pubninja.com/articles/brand-7/covers/1796928456230_9975143def88.jpg"
         }
       ]
     },
@@ -3229,7 +3344,8 @@
             }
           ],
           "publishedAt": "2026-12-10T23:48:00+09:00",
-          "id": "2026-12-11-0420-01"
+          "id": "2026-12-11-0420-01",
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds40_o.jpg"
         },
         {
           "category": "world",
@@ -3246,7 +3362,8 @@
             }
           ],
           "publishedAt": "2026-12-10T11:27:00+09:00",
-          "id": "2026-12-11-0420-02"
+          "id": "2026-12-11-0420-02",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg"
         }
       ]
     },
@@ -3273,7 +3390,8 @@
               "url": "https://www.jiji.com/jc/article?g=eco&k=2026121100044"
             }
           ],
-          "publishedAt": "2026-12-11T00:47:00+09:00"
+          "publishedAt": "2026-12-11T00:47:00+09:00",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014352010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.1&fp-y=0.38&h=630&w=1200&s=9d6c9a01d3b677bae84a28ada0ab167d"
         }
       ]
     },
@@ -3300,7 +3418,8 @@
               "url": "https://en.yna.co.kr/view/AEN20261210009953315"
             }
           ],
-          "publishedAt": "2026-12-11T00:11:00+09:00"
+          "publishedAt": "2026-12-11T00:11:00+09:00",
+          "imageUrl": "https://news.ntv.co.jp/gimage/n24/articles/480f2e4a8c2f4b76a5f51864e078f813/07463870-c431-45f4-a80e-c2c2bf1a4e25.png?w=1200"
         }
       ]
     },
@@ -3323,7 +3442,8 @@
             }
           ],
           "publishedAt": "2026-12-10T19:29:00+09:00",
-          "id": "2026-12-11-0105-01"
+          "id": "2026-12-11-0105-01",
+          "imageUrl": "https://img3.yna.co.kr/photo/yna/YH/2026/11/04/PYH2026110409050001300_P4.jpg"
         },
         {
           "category": "domestic",
@@ -3340,7 +3460,8 @@
             }
           ],
           "publishedAt": "2026-12-10T21:12:00+09:00",
-          "id": "2026-12-11-0105-02"
+          "id": "2026-12-11-0105-02",
+          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554316_1200.jpg"
         }
       ]
     },
@@ -3371,7 +3492,8 @@
               "url": "https://www.nikkei.com/article/DGXZQOGR1605S0W6A111C2000000/"
             }
           ],
-          "publishedAt": "2026-12-10T13:26:00+09:00"
+          "publishedAt": "2026-12-10T13:26:00+09:00",
+          "imageUrl": "https://www.sankei.com/resizer/v2/P2VXV2G6JJJ23B42IMKH3LZKFU.jpg?auth=0dd1f182f34eb55bd22b1caa754d86a2eac7ecf72b9a182448b00efc5c102b55&quality=50&focal=1230%2C1292&width=1200&height=675"
         }
       ]
     },
@@ -3398,7 +3520,8 @@
               "url": "https://api.samsungmobilepress.com/press-releases/samsung-intelligent-eyewear-december-release-smarter-way-see-world/"
             }
           ],
-          "publishedAt": "2026-12-11T00:10:00+09:00"
+          "publishedAt": "2026-12-11T00:10:00+09:00",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_BKlV3It.width-1300.png"
         },
         {
           "id": "2026-12-11-0010-02",
@@ -3415,7 +3538,8 @@
               "url": "https://www.fdd.org/overnight-brief/december-10-2026/"
             }
           ],
-          "publishedAt": "2026-12-10T12:00:00+09:00"
+          "publishedAt": "2026-12-10T12:00:00+09:00",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T180843Z_1431793930_RC2G4PAB4G1A_RTRMADP_3_VENEZUELA-PRISONERS-OPPOSITION-1796851095.jpg?resize=1920%2C1440"
         }
       ]
     },
@@ -3446,7 +3570,8 @@
               "url": "https://www.nikkei.com/article/DGXZQOUC102C90Q6A211C2000000/"
             }
           ],
-          "publishedAt": "2026-12-10T16:21:00+09:00"
+          "publishedAt": "2026-12-10T16:21:00+09:00",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4009438010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=17d5a9fdcf0ae009b1d71b28e2be34c3"
         },
         {
           "id": "2026-12-10-2345-02",
@@ -3467,7 +3592,8 @@
               "url": "https://www.newsweekjapan.jp/articles/-/342798"
             }
           ],
-          "publishedAt": "2026-12-10T23:26:00+09:00"
+          "publishedAt": "2026-12-10T23:26:00+09:00",
+          "imageUrl": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png"
         }
       ]
     },
@@ -3498,7 +3624,8 @@
               "url": "https://news.yahoo.co.jp/articles/acffd06a5ff7ddcbc59805dd54fa6576d527b33e"
             }
           ],
-          "publishedAt": "2026-12-10T21:00:00+09:00"
+          "publishedAt": "2026-12-10T21:00:00+09:00",
+          "imageUrl": "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg"
         },
         {
           "id": "2026-12-10-2310-02",
@@ -3519,7 +3646,8 @@
               "url": "https://www.nikkei.com/article/DGXZQOUB10BRQ0Q6A211C2000000/"
             }
           ],
-          "publishedAt": "2026-12-10T22:17:00+09:00"
+          "publishedAt": "2026-12-10T22:17:00+09:00",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000289-kyodonews-000-18-view.jpg?exp=10800"
         },
         {
           "id": "2026-12-10-2310-03",
@@ -3540,7 +3668,8 @@
               "url": "https://www.newsweekjapan.jp/articles/-/342805"
             }
           ],
-          "publishedAt": "2026-12-10T23:10:00+09:00"
+          "publishedAt": "2026-12-10T23:10:00+09:00",
+          "imageUrl": "https://news-api.bgov.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F61%2F77%2F7355d49e4213865b94652534d4e5%2F475455259.jpg&width=1200&height=630&fit=cover&removeAnimation=true"
         },
         {
           "id": "2026-12-10-2310-04",
@@ -3561,7 +3690,8 @@
               "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
             }
           ],
-          "publishedAt": "2026-12-10T12:00:00+09:00"
+          "publishedAt": "2026-12-10T12:00:00+09:00",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png"
         }
       ]
     },
@@ -3613,7 +3743,8 @@
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUB076VX0X01C26A2000000/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
         },
         {
           "id": "2026-12-10-2140-02",
@@ -3647,7 +3778,8 @@
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUC107PR0Q6A211C2000000/"
             }
-          ]
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4011846010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=2d3a2c85c53ff80d26e515f924b57a9e"
         },
         {
           "id": "2026-12-10-2110-02",
@@ -3659,7 +3791,8 @@
               "name": "財経新聞",
               "url": "https://www.zaikei.co.jp/article/20261210/881466.html"
             }
-          ]
+          ],
+          "imageUrl": "https://www.zaikei.co.jp/files/general/20261210081136n940big.jpg"
         },
         {
           "id": "2026-12-10-2110-03",
@@ -3701,7 +3834,8 @@
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?g=flash&k=2026121001168"
             }
-          ]
+          ],
+          "imageUrl": "https://static.hokkaido-np.co.jp/image/article/size1/3/e/5/1/3e5136b174a870f391eae49ff0a92dc1_1.webp?20261211215110"
         },
         {
           "id": "2026-12-10-2040-02",
@@ -3713,7 +3847,8 @@
               "name": "Ukrinform（ウクライナ国営通信）",
               "url": "https://www.ukrinform.net/rubric-polytics/4193541-ukraine-us-and-european-partners-agree-on-positions-for-further-talks-umerov-says.html"
             }
-          ]
+          ],
+          "imageUrl": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1774357589-165.jpg"
         }
       ]
     },
@@ -3739,7 +3874,8 @@
               "name": "NHKニュース",
               "url": "https://news.web.nhk/newsweb/na/nd-20261210de89722"
             }
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00208-1.jpg?type=ogp"
         }
       ]
     },
@@ -3787,7 +3923,8 @@
               "name": "ロイター（dメニューニュース配信）",
               "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261210055?fm=latestnews"
             }
-          ]
+          ],
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261210055.jpg"
         },
         {
           "id": "2026-12-10-1910-02",
@@ -3799,7 +3936,8 @@
               "name": "日テレNEWS NNN",
               "url": "https://news.ntv.co.jp/category/weather/dac779046aae45a49e3cb13cda564e71"
             }
-          ]
+          ],
+          "imageUrl": "https://news.ntv.co.jp/gimage/n24/articles/14a368b21ecd43478d33049f5ce2883d/a74a34cb-1264-439c-aa28-6a9bb016e5e2.jpg?w=1200"
         }
       ]
     },
@@ -3821,7 +3959,8 @@
               "name": "東京新聞（共同通信配信）",
               "url": "https://www.tokyo-np.co.jp/article/534106"
             }
-          ]
+          ],
+          "imageUrl": "https://static.tokyo-np.co.jp/image/article/size1/1/d/7/f/1d7fa56927a3618687b8bad5d96e0d9c_1.jpg"
         },
         {
           "id": "2026-12-10-1840-02",
@@ -3849,7 +3988,8 @@
               "name": "ロボトラック（プレスリリース／PR TIMES）",
               "url": "https://prtimes.jp/main/html/rd/p/000000020.000159893.html"
             }
-          ]
+          ],
+          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/159893/20/159893-20-c1e830b998013ad0e2f8d3458ba88b82-1200x680.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         },
         {
           "id": "2026-12-10-1840-04",
@@ -3891,7 +4031,8 @@
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?g=flash&k=2026121001132"
             }
-          ]
+          ],
+          "imageUrl": "https://img4.yna.co.kr/etc/inner/JP/2026/12/10/AJP20261210003700882_01_i_P4.jpg"
         },
         {
           "id": "2026-12-10-1830-02",
@@ -3911,7 +4052,8 @@
               "name": "時事通信",
               "url": "https://sp.m.jiji.com/article/show/3929124"
             }
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00307-1.jpg?type=ogp"
         },
         {
           "id": "2026-12-10-1830-03",
@@ -3927,7 +4069,8 @@
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?g=pol&k=2026121001035"
             }
-          ]
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4010602010122026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.57&fp-y=0.39&h=630&w=1200&s=d8a5266ffdaa8138d44597c130a09733"
         },
         {
           "id": "2026-12-10-1830-04",
@@ -3943,7 +4086,8 @@
               "name": "建設通信新聞",
               "url": "https://www.kensetsunews.com/sokuho/1321100"
             }
-          ]
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4011846010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=2d3a2c85c53ff80d26e515f924b57a9e"
         },
         {
           "id": "2026-12-10-1830-05",
@@ -3963,7 +4107,8 @@
               "name": "ロイター（StreetInsider）",
               "url": "https://www.streetinsider.com/Reuters/Japanese+same-sex+couples+vow+to+fight+for+marriage+equality+as+Supreme+Court+sets+March+hearings/27458701.html"
             }
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at56S_ogp.jpg"
         },
         {
           "id": "2026-12-10-1830-06",
@@ -3979,7 +4124,8 @@
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?g=int&k=2026121000855"
             }
-          ]
+          ],
+          "imageUrl": "https://www.metoffice.gov.uk/api/images/file/planet-earth-atmosphere-viewed-from-space-1024x512.jpg?prefix=images&prefix=images"
         }
       ]
     },
@@ -4009,7 +4155,8 @@
               "name": "聯合ニュース（Yonhap）",
               "url": "https://en.yna.co.kr/view/AEN20261210009900315"
             }
-          ]
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89623/20261210de89623_E0000003942_1_l.jpg"
         }
       ]
     },
@@ -4055,7 +4202,8 @@
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUB076VX0X01C26A2000000/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
         },
         {
           "id": "2026-12-10-1500-03",
@@ -4087,7 +4235,8 @@
               "name": "創業手帳",
               "url": "https://sogyotecho.jp/news/20261210tradom/"
             }
-          ]
+          ],
+          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/110792/56/110792-56-453234c64973e8fedb53c2c5cb6add34-1200x630.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
         }
       ]
     },
@@ -4113,7 +4262,8 @@
               "name": "産経新聞",
               "url": "https://www.sankei.com/article/20261203-ZSGR4BXYAFIO5E46GFDOB6IJQM/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00055-1.jpg?type=ogp"
         },
         {
           "id": "2026-12-10-1200-02",
@@ -4133,7 +4283,8 @@
               "name": "時事通信",
               "url": "https://www.jiji.com/jc/article?g=int&k=2026121000472"
             }
-          ]
+          ],
+          "imageUrl": "https://content.rollcall.com/app/uploads/2026/12/thune_BC_017_120826.jpg"
         },
         {
           "id": "2026-12-10-1200-03",
@@ -4153,7 +4304,8 @@
               "name": "北海道新聞",
               "url": "https://www.hokkaido-np.co.jp/article/1423874/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00186-1.jpg?type=ogp"
         },
         {
           "id": "2026-12-10-1200-04",
@@ -4169,7 +4321,8 @@
               "name": "CNA（ロイター配信）",
               "url": "https://www.channelnewsasia.com/business/meta-loses-court-fight-in-data-spat-eu-antitrust-regulators-6686811"
             }
-          ]
+          ],
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--G3r68QYp--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T104343Z_4_LYNXMPEMB90R7_RTROPTP_3_EU-META-PLATFORMS-TECH.JPG?itok=nncaiIPa"
         }
       ]
     },
@@ -4199,7 +4352,8 @@
               "name": "日本経済新聞",
               "url": "https://www.nikkei.com/article/DGXZQOUB095KA0Z01C26A2000000/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210ax06S_o.jpg"
         },
         {
           "id": "2026-12-10-0900-02",
@@ -4219,7 +4373,8 @@
               "name": "NHKニュース",
               "url": "https://news.web.nhk/newsweb/na/nd-20261210de89367"
             }
-          ]
+          ],
+          "imageUrl": "https://car.watch.impress.co.jp/img/car/list/2163/513/014.jpg"
         },
         {
           "id": "2026-12-10-0900-03",
@@ -4235,7 +4390,8 @@
               "name": "CNET Japan",
               "url": "https://japan.cnet.com/article/35256111/"
             }
-          ]
+          ],
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill"
         }
       ]
     },
@@ -4261,7 +4417,8 @@
               "name": "Axios",
               "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
             }
-          ]
+          ],
+          "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png"
         },
         {
           "id": "2026-12-10-morning-02",
@@ -4277,7 +4434,8 @@
               "name": "CNBC",
               "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
             }
-          ]
+          ],
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
         },
         {
           "id": "2026-12-10-morning-03",
@@ -4293,7 +4451,8 @@
               "name": "産経",
               "url": "https://www.sankei.com/article/20261209-GLK5LSUWSVKVFJKYROU2CT5WMI/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/O2ZN4YYPMJHALIW3KA6NWG6EFE.jpg?auth=c10442758186a7ee9eceac8a083479b70c4bbdfa371508ab23f6d3c62afa3470&quality=50&focal=653%2C657&width=1200&height=675"
         },
         {
           "id": "2026-12-10-morning-04",
@@ -4309,7 +4468,8 @@
               "name": "GeekWire",
               "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
             }
-          ]
+          ],
+          "imageUrl": "https://cdn.geekwire.com/wp-content/uploads/2026/12/overlandAI.jpeg"
         },
         {
           "id": "2026-12-10-morning-05",
@@ -4325,7 +4485,8 @@
               "name": "ロイター（Investing.com）",
               "url": "https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
             }
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210ax02S_o.jpg"
         },
         {
           "id": "2026-12-10-morning-06",
@@ -4341,7 +4502,8 @@
               "name": "読売",
               "url": "https://www.yomiuri.co.jp/national/incident/20261209-GYT1T00360/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261209at22S_o.jpg"
         },
         {
           "id": "2026-12-10-morning-07",
@@ -4357,7 +4519,8 @@
               "name": "読売",
               "url": "https://www.yomiuri.co.jp/national/incident/20261210-GYT1T00021/"
             }
-          ]
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/EZOOC5RWXZP7RKVK6IZEPN2NVI.jpg?auth=8176e9102e26c829bc92465c72021bc209dbc9fdd4231c213f86c555aeac0ab3&quality=50&smart=true&width=1200&height=675"
         },
         {
           "id": "2026-12-10-morning-08",
@@ -4373,7 +4536,8 @@
               "name": "The Hill",
               "url": "https://thehill.com/homenews/house/6269240-house-passes-bipartisan-stopgap-measure/amp/"
             }
-          ]
+          ],
+          "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/johnsonmike_072226gn06_w.jpg?w=1280"
         },
         {
           "id": "2026-12-10-morning-09",
@@ -4389,7 +4553,8 @@
               "name": "ロイター（Investing.com）",
               "url": "https://www.investing.com/news/world-news/putin-vows-to-take-two-ukrainian-regions-russia-has-struggled-to-conquer-since-2022-5077038"
             }
-          ]
+          ],
+          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/09/thumbs_b_c_d816b79cd5631831a6e9a392bd9237ea.jpg"
         }
       ]
     }
