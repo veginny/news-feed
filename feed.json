@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T00:07:30+09:00",
+  "updatedAt": "2026-12-12T00:36:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,37 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-0040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T00:40:00+09:00",
+      "markets": "",
+      "highlight": "シスコ、AIセキュリティ新興のCrimson Rayを買収",
+      "articles": [
+        {
+          "id": "2026-12-12-0040-01",
+          "category": "tech",
+          "title": "シスコ、ステルス状態のAIセキュリティ企業Crimson Rayを買収　Splunkに統合、今年4件目",
+          "summary": "米シスコシステムズは、AIを使ったセキュリティ運用ツールを手がける新興企業Crimson Rayを買収しました。買収額は公表されていません。Splunk担当のカマル・ハティ上級副社長がLinkedInへの投稿で明らかにしたと、SDxCentralが報じています。\n\nCrimson Rayは今年6月に設立された創業約半年の企業で、散在するセキュリティ情報を1つの作業画面に集約し、調査の手順を再利用できる監査向けのAIエージェントに変える仕組みを開発してきました。チームはSplunkに加わり、「人間の管理下にあるエージェント型セキュリティ運用」の開発を進める方針です。シスコの今年の買収は、4月のGalileo、5月のAstrix Security、6月のWideField Securityに続く4件目で、いずれもSplunkへの統合が目的とされています。顧客数など事業の詳細は公開情報が少なく、買収の完了時期も今回の報道では明らかになっていません。",
+          "sources": [
+            {
+              "name": "SDxCentral",
+              "url": "https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/"
+            },
+            {
+              "name": "Unite.AI",
+              "url": "https://www.unite.ai/ja/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations/"
+            }
+          ],
+          "publishedAt": "2026-12-12T00:40:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "imageUrl": "https://media.datacenterdynamics.com/media/images/1774453458542.2e16d0ba.fill-1200x630.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-0010",
       "edition": "update",
