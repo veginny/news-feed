@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T08:38:07+09:00",
+  "updatedAt": "2026-12-11T09:07:34+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-0910",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T09:10:00+09:00",
+      "markets": "ドル円161円台（NYで一時161円74銭、約4カ月半ぶり円安）",
+      "highlight": "円相場が一時1ドル＝161円74銭、約4カ月半ぶり円安水準　米CPI後の利上げ観測でドル買い",
+      "articles": [
+        {
+          "id": "2026-12-11-0910-01",
+          "category": "markets",
+          "title": "円相場が一時1ドル＝161円74銭、約4カ月半ぶり円安水準　米CPI後の利上げ観測でドル買い",
+          "summary": "10日のニューヨーク外国為替市場で円相場は下落し、一時1ドル＝161円74銭まで売られて、約4カ月半ぶりの円安・ドル高水準となりました。NHKや日本経済新聞、時事通信などが伝えています。米11月消費者物価指数（CPI）がインフレ圧力の根強さを示し、米連邦準備制度理事会（FRB）の追加利上げ観測が強まったことに加え、米株安を背景にドル買いが加速しました。\n\n産経新聞は、日米の金利差拡大を意識した円売り・ドル買いが優勢だったと報じています。11日朝の東京市場でも161円台後半から前半で推移しています。円安が進むと輸入物価の上昇などを通じて国内経済に影響するため、政府・日銀の対応や今後の米金融政策の見通しが注目されます。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89925"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOFL1108P0R11C26A2000000/"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261211-4GTKPCAJJBMJNFDSABFFJLUNFY/"
+            }
+          ],
+          "publishedAt": "2026-12-11T07:21:00+09:00",
+          "topics": [
+            "rates_fx"
+          ]
+        },
+        {
+          "id": "2026-12-11-0910-02",
+          "category": "tech",
+          "title": "米タイム誌の「今年の人」にアンソロピックのアモデイCEO　AIの可能性とリスクを訴え",
+          "summary": "米タイム誌は10日、2026年の「今年の人」に、AI開発企業アンソロピックの共同創業者でCEOのダリオ・アモデイ氏を選んだと発表しました。読売新聞によると、AI業界からの選出は2年連続です。\n\n時事通信などによると、選定理由として、新たな知能の形を切り開き、AIの可能性とリスクの両方を訴えながら、時代を画する開発競争をけん引したことが挙げられています。タイム誌は同日、選出の背景を説明する記事も公開しました。AIの能力向上と安全性、規制のあり方をめぐる議論が続く中で、業界の主要な経営者が選ばれた形です。",
+          "sources": [
+            {
+              "name": "TIME",
+              "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00057/"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=int&k=2026121100227"
+            }
+          ],
+          "publishedAt": "2026-12-11T07:57:00+09:00",
+          "topics": [
+            "ai"
+          ]
+        },
+        {
+          "id": "2026-12-11-0910-03",
+          "category": "business",
+          "title": "AIエージェント管理のRunlayer、9000万ドルのシリーズB　評価額8.5億ドル、ナデラ氏らも出資",
+          "summary": "企業向けAIエージェントのセキュリティ・ガバナンスを手がける米Runlayerが、ICONIQ主導で9000万ドルのシリーズBを調達しました。TechCrunchやThe Next Webによると、評価額は8億5000万ドルで、累計調達額は1億3200万ドルに達します。マイクロソフトのサティア・ナデラ氏、ムスタファ・スレイマン氏、ジェフ・ウェイナー氏のほか、Anthropic、OpenAI、Datadogの関係者らも出資に加わりました。\n\n企業がAIエージェントを業務に導入する動きが広がる中、権限管理や監査といった「制御層」への需要が高まっていることが背景です。同じ10日には、エンタープライズIT刷新を支援する米Conductも1億ドルのシリーズBを評価額13.5億ドルで調達しており、AI周辺インフラへの投資が続いています。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+            },
+            {
+              "name": "PR Newswire（Runlayer）",
+              "url": "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella"
+            }
+          ],
+          "publishedAt": "2026-12-11T03:00:00+09:00",
+          "topics": [
+            "startups",
+            "ai"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0840",
       "edition": "update",
