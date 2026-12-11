@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T06:09:44+09:00",
+  "updatedAt": "2026-12-12T06:38:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-0640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T06:40:00+09:00",
+      "markets": "米国（11日終値）ダウ 4万8994ドル（−0.31%）／S&P500 7066（+0.28%）／ナスダック 2万3588（+1.09%）、日経平均先物（12日6時）5万8580円（+820円）、ドル円161円37銭前後。",
+      "highlight": "米上院、つなぎ予算の最終採決が遅れ、短時間の政府機関閉鎖の可能性も",
+      "articles": [
+        {
+          "id": "2026-12-12-0640-01",
+          "category": "world",
+          "title": "米上院、つなぎ予算の最終採決が遅れる　共和党議員が夏時間廃止の採決を要求、短時間の閉鎖の可能性も",
+          "summary": "米上院は11日、下院が可決した3月19日までのつなぎ予算案を進める手続き採決を85対14で可決しました。ただ、最終採決の前に最大30時間の討論が残っており、共和党のリック・スコット議員が通年の夏時間を定める法案の採決を求めて審議短縮に同意していないと報じられています（USAトゥデー、CNBC）。全員の同意が得られなければ最終採決は12日（土）夕方以降になり、期限の11日深夜を過ぎる数時間の資金失効が起きる可能性があります。\n\nNBCは、この場合も連邦政府の業務への実質的な影響はほとんどないとしています。法案は多くの機関の予算を3月19日まで延ばし、立法府・軍事建設・退役軍人省は会計年度末の9月30日までとします。民主党は、イラン戦争への資金停止を求める修正案が阻まれた一方で、1月3日に両院で多数派になった後に交渉する方が有利だとして賛成に回りました。可決すればトランプ大統領が署名する見通しです。",
+          "sources": [
+            {
+              "name": "NBCニュース",
+              "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
+            },
+            {
+              "name": "USAトゥデー",
+              "url": "https://www.usatoday.com/story/news/politics/2026/12/11/congress-avert-shutdown-governmetn-funding/93191093007/"
+            },
+            {
+              "name": "ABCニュース",
+              "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+            }
+          ],
+          "publishedAt": "2026-12-12T05:08:00+09:00",
+          "topics": [],
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
+        },
+        {
+          "id": "2026-12-12-0640-02",
+          "category": "markets",
+          "title": "日経平均先物は5万8580円、前日比820円高　米株は小幅まちまち、12日の東京休場前の週明けは慎重姿勢も",
+          "summary": "日経平均先物（12日午前6時）は5万8580円で、日経平均の11日終値（5万7564円、2249円安）を上回って推移しています（日経）。11日の米株式市場は、前日の急落からの反発が限られ、ダウは154ドル安の4万8994ドル、ナスダックは1.09%高の2万3588、S&P500は0.28%高の7066で終えました（CNBC、時事）。原油価格の下落と、AIデータセンター関連株の持ち直しが支えになりました。\n\nそれでも週間ではダウとS&P500が2週連続で下げ、3%超下落しています。FRBが先週利上げと2027年の追加利上げ見通しを示し、11月の米CPIも3.7%上昇と高止まりしたことが重荷です。日経は14〜18日について、AI・半導体株中心に荒い値動きが続くとみており、米マイクロンの決算と日銀の政策決定に注目しています。ドル円は161円台前半で推移しています。",
+          "sources": [
+            {
+              "name": "日本経済新聞（マーケット）",
+              "url": "https://www.nikkei.com/markets/"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/market?g=stock&p=nyc"
+            }
+          ],
+          "publishedAt": "2026-12-12T06:10:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+        },
+        {
+          "id": "2026-12-12-0640-03",
+          "category": "tech",
+          "title": "スターシップ第16回飛行、早くても20日に　ハワイ周辺の警報区域の通知が更新",
+          "summary": "スペースXの大型ロケット「スターシップ」の第16回飛行は、早くても12月20日になる見通しです。NASASpaceflightが11日に伝えたもので、ハワイ周辺の再突入想定区域に関する航空警報（NOTAM）が、開始日を20日とする新しいものに差し替えられました（Starship Desk）。以前は16日ごろとの見方がありました。スペースXは公式に日付を発表していません。\n\nFAAの警報では、日本の福岡飛行情報区を含む西太平洋の区域が、20〜27日の毎日23:45〜03:16（UTC）に設定されています。ただしこれは危険区域の通知で、打ち上げ日そのものではありません。次の飛行はスターリンクV3衛星を載せた軌道飛行になるとされ、スペースXは来年1月末にフロリダ州のケネディ宇宙センターからの初の打ち上げも目指しています。",
+          "sources": [
+            {
+              "name": "Starship Desk",
+              "url": "https://starshipdesk.com/flights/F16/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/"
+            },
+            {
+              "name": "USAトゥデー",
+              "url": "https://www.usatoday.com/story/tech/space/2026/12/11/spacex-starship-florida-booster-flight-test-16/93142555007/"
+            }
+          ],
+          "publishedAt": "2026-12-12T05:05:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "imageUrl": "https://starshipdesk.com/media/og/flight-F16.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-0610",
       "edition": "update",
