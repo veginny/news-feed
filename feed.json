@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T09:41:22+09:00",
+  "updatedAt": "2026-12-11T10:04:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-1010",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T10:10:00+09:00",
+      "markets": "",
+      "highlight": "消費税減税法案、11日午後に参院特別委で首相出席の質疑　採決日程は与野党が対立、会期延長の公算大",
+      "articles": [
+        {
+          "id": "2026-12-11-1010-01",
+          "category": "domestic",
+          "title": "消費税減税法案、11日午後に参院特別委で首相出席の質疑　採決日程は与野党が対立、会期延長の公算大",
+          "summary": "食料品の消費税減税法案をめぐり、高市首相は11日午後の参院特別委員会に出席し、質疑に臨みます。TBS NEWS DIGによると、約1時間の質疑で、複数の会派の議員が質問に立つ予定です。\n\n日本経済新聞や読売新聞によると、与党は11日に特別委で採決し、本会議に緊急上程する日程を野党に提案しました。野党側は判断を保留し、立憲民主党は採決の条件として、12日に首相が出席する予算委員会の集中審議を求めましたが、与党は応じられないと回答したとされます。12日に会期末を迎える臨時国会について、政府・与党は23日までの延長で調整しており、11日に衆院本会議で議決する方針です。与党は参院で過半数を持たないものの、国会法の規定で会期延長は衆院の議決で決められます。",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/politics/20261211-GYT1T00025/"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA105OW0Q6A211C2000000/"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121000623"
+            }
+          ],
+          "publishedAt": "2026-12-11T05:00:00+09:00",
+          "topics": [
+            "politics"
+          ]
+        },
+        {
+          "id": "2026-12-11-1010-02",
+          "category": "tech",
+          "title": "Google、音声認識モデル「Gemini Transcribe 1」とリアルタイム版を発表　最大8時間の録音、88言語に対応",
+          "summary": "Googleは10日、音声文字起こしモデル「Gemini Transcribe 1」と「Gemini Transcribe Live 1」を発表しました。Googleの公式ブログによると、Transcribe 1は最大8時間の録音済み音声を文字起こしでき、単語単位のタイムスタンプを付けられます。15分未満の録音では最大8人の話者を区別できます。\n\nTranscribe Live 1は、音声エージェント向けのリアルタイムのストリーミング文字起こしを提供し、8kHzの電話音声にも対応して88言語をサポートします。どちらも最大1000語のカスタム語彙を指定でき、Gemini APIとGoogle AI Studioで利用できます。会議録音やコールセンターなど、音声データを扱う業務での利用が想定されます。",
+          "sources": [
+            {
+              "name": "Google公式ブログ",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+            },
+            {
+              "name": "Google AI Studio（Gemini API）",
+              "url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1"
+            },
+            {
+              "name": "Google DeepMind（モデルカード）",
+              "url": "https://deepmind.google/models/model-cards/gemini-transcribe-1/"
+            }
+          ],
+          "publishedAt": "2026-12-10T12:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ]
+        },
+        {
+          "id": "2026-12-11-1010-03",
+          "category": "tech",
+          "title": "OpenAI、GPT-5とo3系のAPI提供を11日に終了　移行先は「gpt-6.2-sol」",
+          "summary": "OpenAIのAPI向け非推奨情報ページによると、gpt-5、gpt-5-mini、gpt-5-nano、o3などのモデルのAPI提供が2026年12月11日に終了し、以降はこれらのモデル名を指定したリクエストが失敗します。開発者向けの解説記事は、移行先として「gpt-6.2-sol」を挙げています。o3-proについては、Responses APIでreasoningのモードをproに設定して移行する方法が紹介されています。\n\nAPIで旧モデルを使い続けているサービスは、応答内容、遅延、コストが変わりうるため、本番に切り替える前に代表的なプロンプトで検証することが推奨されています。AIモデルの世代交代が速く、API利用者に定期的な移行作業が生じていることを示す動きです。",
+          "sources": [
+            {
+              "name": "OpenAI API ドキュメント（Deprecations）",
+              "url": "https://developers.openai.com/api/docs/deprecations"
+            },
+            {
+              "name": "CyberNative",
+              "url": "https://cybernative.ai/guides/gpt-5-o3-shutdown-date-december-2026/"
+            },
+            {
+              "name": "Digital Applied",
+              "url": "https://www.digitalapplied.com/blog/gpt-5-o3-api-shutdown-december-11-migration"
+            }
+          ],
+          "publishedAt": "2026-12-11T00:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-11-0945",
       "edition": "update",
