@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T16:10:31+09:00",
+  "updatedAt": "2026-12-11T16:37:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-1645",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T16:45:00+09:00",
+      "markets": "ドル円 161円台後半まで円安（一時161.72円）",
+      "highlight": "円が一時161円72銭、約4カ月ぶり円安水準　財務相「必要なら大胆な措置」と介入を示唆",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "円が一時161円72銭、約4カ月ぶり円安水準　財務相「必要なら大胆な措置」と介入を示唆",
+          "summary": "11日の東京外国為替市場で円相場は一時1ドル=161円72銭をつけ、約4カ月ぶりの円安水準となりました。日本経済新聞を引用した朝鮮ビズの報道によると、前日発表の米11月消費者物価指数（CPI）が前年同月比3.7％上昇し、米連邦準備理事会（FRB）の追加利上げ観測が強まったことがドル買い・円売りを促しました。\n\n片山財務相は同日の記者会見で「必要であれば、いつでもちゅうちょなく大胆な措置を取る」と述べ、三村財務官も「過度な動きは当然是正される」と発言しました。片山氏は3日にベッセント米財務長官と為替問題を協議したとも説明しています。発言後、円は一時161円39銭まで戻したものの、午後2時ごろには161円60銭前後に再び下落しました。日銀は17〜18日の会合で政策金利を1.25％程度から1.5％程度に引き上げる見通しと伝えられており、利上げが実施されれば今年3回目となります。日銀は原油高と円安による物価上振れを懸念していると報じられています。",
+          "sources": [
+            {
+              "name": "朝鮮ビズ（日本経済新聞を引用）",
+              "url": "https://biz.chosun.com/jp/jp-international/2026/12/11/NLIKHXIDWJDUDIHV6TE7SPO73M/"
+            },
+            {
+              "name": "財経新聞（東京為替）",
+              "url": "https://www.zaikei.co.jp/article/20261211/881881.html"
+            }
+          ],
+          "publishedAt": "2026-12-11T15:28:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "id": "2026-12-11-1645-01"
+        },
+        {
+          "category": "tech",
+          "title": "米メタ、AIエージェント「Muse」にアドビなど7社との連携を追加　PhotoshopやAcrobatの機能を呼び出し可能に",
+          "summary": "米メタは10日（現地時間）、パーソナルAIエージェント「Muse」の中小企業向け機能「Muse for Small Business」に、アドビなど7社のサービスとの連携機能（コネクタ）を追加すると発表しました。アドビも同日、「Adobe for Muse」を発表し、まず米国で提供を始め、順次ほかの地域へ広げるとしています。\n\nITmedia NEWSによると、Museのエージェントは Adobe Express、Photoshop、Lightroom、Acrobat の機能を呼び出せ、たとえば複数の商品写真の明るさや色味をまとめて整え、ユーザーの承認を得てInstagramに投稿できます。アドビ以外のコネクタは Gusto、Hootsuite、HubSpot、Xero、Zendesk 向けで、Airtable向けも近く対応します。メタは、投稿や送信、支出はユーザーの承認なしには行わないとしています。アドビは同日、AnthropicのClaude向けコネクタの更新や、Microsoft Copilot向けコネクタの提供開始も説明しており、AIエージェントから業務ソフトを操作する連携が各社で広がっています。",
+          "sources": [
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/"
+            }
+          ],
+          "publishedAt": "2026-12-11T11:14:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "id": "2026-12-11-1645-02"
+        },
+        {
+          "category": "tech",
+          "title": "マイクロソフトのAIモデル「MAI Code 2.1」、コーディング性能がGPT-6.2 Astra並みに　コストは約10分の1と第三者評価",
+          "summary": "モデル評価会社のArtificial Analysisは10日（現地時間）、米マイクロソフトのAIモデル「MAI Code 2.1」のコーディング性能が、米OpenAIの「GPT-6.2 Astra」並みだと報告しました。ITmedia AI＋によると、同社のコーディングベンチマーク「Coding Agent Index」で、MAI Code 2.1とGitHub Copilotの組み合わせは53ポイントを獲得し、GPT-6.2 AstraとCodexの組み合わせと同点でした。\n\n「Gemini 4 Neon」「Claude Fable 5.2」「Claude Opus 5.5」には及ばないものの、価格が100万トークン当たり入力0.5ドル、出力2.5ドルのため、タスク当たりのコストは大幅に安いと評価されています。ただしこの価格は「プロモーション価格」で、期間終了後の価格はマイクロソフトから発表されていません。同社は公式Xで、まもなくGitHub Copilotと「Microsoft Foundry」で提供すると説明しています。",
+          "sources": [
+            {
+              "name": "ITmedia AI＋",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
+            }
+          ],
+          "publishedAt": "2026-12-11T09:38:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "id": "2026-12-11-1645-03"
+        },
+        {
+          "category": "business",
+          "title": "LINE WORKS、生成AI基盤「AiStudio」の料金を刷新　ID数課金から組織単位の月額9800円〜に",
+          "summary": "LINE WORKSは11日、同社サービスと連携する生成AIプラットフォーム「LINE WORKS AiStudio」の料金プランを刷新し、機能も更新したと発表しました。従来のユーザー数（ID数）に応じた料金体系をやめ、企業・組織単位で月額9800円（税別）から使える「チーム」プランを含む3つのプランを用意しました。\n\nAI Watchによると、500万トークン（質問約700回分）を追加するオプションは、年額契約で月額4500円、月額契約で5000円、単月追加で5500円です（いずれも税別）。機能面では、アシスタントを作らずに使える「AIツールメニュー」（画像生成、文章の書き換え）、アシスタント一覧の検索バーとお気に入り、画像アップロードへの対応、LINE WORKS Drive のフォルダ選択などが加わりました。利用できるAIモデルはGPT-6.2 Sol、GPT-6.1 Terra、GPT-6 Luna、Gemini 4 Argon、Gemini 4 Hydrogenから選べます。小規模導入から全社展開まで、規模に応じた選択肢を広げる狙いとみられます。",
+          "sources": [
+            {
+              "name": "AI Watch（Impress）",
+              "url": "https://ai.watch.impress.co.jp/docs/news/2164105.html"
+            },
+            {
+              "name": "LINE WORKS（ニュースリリース）",
+              "url": "https://line-works.com/pr/20261211/"
+            }
+          ],
+          "publishedAt": "2026-12-11T16:04:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "id": "2026-12-11-1645-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-1615",
       "edition": "update",
