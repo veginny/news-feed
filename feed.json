@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T21:41:34+09:00",
+  "updatedAt": "2026-12-11T22:12:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,75 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-2210",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T22:10:00+09:00",
+      "markets": "",
+      "highlight": "高市首相、2027〜31年度の防衛費を総額66.3兆円程度と表明　関連経費込みで90兆円程度、2031年度はGDP比約3％",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "高市首相、2027〜31年度の防衛費を総額66.3兆円程度と表明　関連経費込みで90兆円程度、2031年度はGDP比約3％",
+          "summary": "高市早苗首相は11日夜、首相官邸で記者団に、2027年度から5年間の防衛費の総額を66兆3000億円程度とする方針を明らかにしました。安全保障関連3文書の改定に向けた有識者会議の報告書を受け取った後の発言で、現行の防衛力整備計画（5年間で約43兆円）から約23兆円の増額が必要と判断したと説明しています（フジテレビ系FNN、時事通信）。\n\n首相は、防衛費に関連経費を加えた安全保障関連経費が5年間で90兆円程度となり、2031年度には約20兆円、現在のGDP見込み比で約3％に達するとの見通しも示しました。同日昼までの報道では「70兆円弱」で最終調整とされており、具体的な総額が首相自身の口から示された形です。財源については有識者会議の報告書が、国債発行を前提とすべきでないとの考えを示しており、今後は税や歳出の見直しなど、どう賄うかが焦点になります。",
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1170041"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://sp.m.jiji.com/article/show/3930587"
+            }
+          ],
+          "publishedAt": "2026-12-11T21:52:00+09:00",
+          "topics": [],
+          "id": "2026-12-11-2210-01",
+          "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
+        },
+        {
+          "category": "world",
+          "title": "インドネシア、新副大統領にアムラン農相が就任　ギブラン氏辞任の空席を埋める、国民協議会が合意で選出",
+          "summary": "インドネシアの国民協議会（MPR）は11日、アムラン・スライマン農相（58）を新副大統領に選出し、同日、プラボウォ大統領の前で宣誓が行われました。11月12日に学歴を巡る問題でギブラン前副大統領が辞任して空席となっていたポストで、任期は2029年までです。大統領が11月23日に指名した2人の候補のうち、もう一人のスギオノ調整相が譲り、投票なしの合意で決まりました（CNA）。\n\nアムラン氏は南スラウェシ州出身の実業家で、ジョコ前政権から農相を務め、食料安全保障政策を主導してきました。時事通信は、2024年大統領選でプラボウォ氏を資金面で支援したとされる新興財閥会長の親族であり、2029年の再選を目指すとみられるプラボウォ氏にとって政治基盤を強める狙いもありそうだと伝えています。副大統領の辞任はインドネシア独立後で2例目で、政権発足から約2年での異例の交代となりました。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?g=int&k=2026121101401"
+            },
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/asia/indonesia-vice-president-andi-amran-sulaiman-6683521"
+            }
+          ],
+          "publishedAt": "2026-12-11T20:19:00+09:00",
+          "topics": [],
+          "id": "2026-12-11-2210-02",
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--24L4SVfO--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/11/res_7640.jpg?itok=j7_05Q2w"
+        },
+        {
+          "category": "tech",
+          "title": "Python用JSONライブラリ「orjson」に未修正の重大な脆弱性　Trail of BitsとOpenAIが公表、修正版なしで代替への移行を推奨",
+          "summary": "セキュリティ企業Trail of Bitsは10日、高速なPython用JSONライブラリ「orjson」に、修正版が存在しない重大な脆弱性があると公表しました。OpenAIの研究者も独立に問題を発見し、共同で開示しています。解析時のキー・キャッシュが弱いハッシュに依存しているため、細工したキー名で権限情報（例：adminフラグ）を書き換えられ、リクエストをまたいで影響が残るとされます（CVE-2026-111182、2.0.10〜3.13.0）。直接依存は約3000、間接依存は約1.7万パッケージ、ダウンロードは1日約800万回です。\n\n公表によると、8月から開発者に連絡を試みたものの十分な応答がなく、期限の11月17日を過ぎても修正されませんでした。両者は標準のjsonモジュールかpydantic_coreへの移行を勧めており、すぐに移せない場合の暫定策として、Trail of Bitsが2027年5月31日まで保守する互換フォーク「meteorjson」を用意しています。古い版へのダウングレードは対策にならないとしています。",
+          "sources": [
+            {
+              "name": "Trail of Bits（公表）",
+              "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+            },
+            {
+              "name": "NVD（CVE-2026-111182）",
+              "url": "https://nvd.nist.gov/vuln/detail/cve-2026-111182"
+            }
+          ],
+          "publishedAt": "2026-12-11T22:10:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "id": "2026-12-11-2210-03",
+          "imageUrl": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-2140",
       "edition": "update",
