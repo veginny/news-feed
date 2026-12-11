@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T04:06:35+09:00",
+  "updatedAt": "2026-12-12T05:12:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-0515",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T05:15:00+09:00",
+      "markets": "",
+      "highlight": "アイゼンコット新首相、就任初日に軍の増強を表明　超正統派の徴兵問題が連立の火種に",
+      "articles": [
+        {
+          "id": "2026-12-12-0515-01",
+          "category": "world",
+          "title": "アイゼンコット新首相、就任初日に軍の増強を表明　超正統派の徴兵免除が連立の火種に",
+          "summary": "イスラエルのガディ・アイゼンコット新首相は11日、就任後初の終日を迎え、ガザで戦死した息子ガルさんの追悼式に出席した後、前任のネタニヤフ氏（現野党党首）と引き継ぎのため会談した。ロイターによると、首相は式典で軍の規模と予備役を拡大するために全力を尽くすと述べ、「兵役をめぐる政治的取引で妥協する人間ではない」と語った。\n\n新政権は右派、超正統派、中道、左派が混在する少数連立で、10日夜の信任投票を乗り切った。最大の対立点は超正統派の若者への徴兵で、多くの連立パートナーが義務化を求める一方、信任投票で支えとなった「統一トーラー・ユダヤ連合（UTJ）」は反対している。首相は同党を取り込むため、神学校の常勤学生を兵役から免除する連立合意を今週結んでおり、他の連立内から反発が出ている。イスラエル軍はガザ、ヨルダン川西岸、レバノン、シリアで作戦を続けており、兵力確保と連立の安定をどう両立させるかが、新政権の最初の試金石となる。",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00061/"
+            },
+            {
+              "name": "CNN.co.jp",
+              "url": "https://www.cnn.co.jp/world/35256185.html"
+            }
+          ],
+          "publishedAt": "2026-12-11T23:30:00+09:00",
+          "topics": [],
+          "imageUrl": "https://www.reuters.com/resizer/v2/2S6VGGWX2BK3VK57JUV36SHO34.jpg?auth=2cd9b4d474dd4de5c38e09ef305f035324530de8b3d08ee0de54626adb1f3ab3&height=1005&width=1920&quality=80&smart=true"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-0400",
       "edition": "update",
