@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T11:40:05+09:00",
+  "updatedAt": "2026-12-11T12:05:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,127 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-1204",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T12:04:00+09:00",
+      "markets": "日経平均は前引け5万7888円（1925円安、3.22%安）。ドル円は161円台半ば。",
+      "highlight": "日経平均、前引けは1925円安の5万7888円　米AI投資懸念で半導体株中心に売り、値下がり銘柄は8割超",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "日経平均、前引けは1925円安の5万7888円　米AI投資懸念で半導体株中心に売り、値下がり銘柄は8割超",
+          "summary": "11日午前の東京株式市場で日経平均株価は大幅に反落し、前引けは前日比1925円92銭（3.22%）安の5万7888円12銭でした。一時は2000円を超えて下げる場面がありました。東証プライムでは値下がり銘柄が1240、値上がりが270と、値下がり銘柄が8割を超えています。\n\n日本経済新聞によると、前日の米市場でAI投資を巡る不透明感から主要指数が大きく下がったことを受け、アドバンテストやソフトバンクグループなどAI・半導体関連を中心に売りが広がりました。株探によると、日経平均を最も押し下げたのはアドバンテストで約264円分でした。TOPIXも2.50%安、ドル円は161円台半ばで推移しています。上期決算が好感されたタイミーはストップ高となった一方、月次が失望を誘ったトライアルHDは急落しました。後場に下げ幅を戻せるかが注目されます。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOFL111OT0R11C26A2000000/"
+            },
+            {
+              "name": "株探（みんかぶ）",
+              "url": "https://minkabu.jp/news/4682832"
+            },
+            {
+              "name": "トレーダーズ・ウェブ",
+              "url": "https://www.traders.co.jp/market_jp/wadai"
+            }
+          ],
+          "publishedAt": "2026-12-11T11:38:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "id": "2026-12-11-1204-01"
+        },
+        {
+          "category": "tech",
+          "title": "Chrome上のGemini、保存した「スキル」を自動適用　チャットで作成、参照ファイルの追加も可能に",
+          "summary": "Googleは10日（米国時間）、ChromeのGeminiで、再利用できる指示の集まりである「スキル」の機能を拡充したと発表しました。ページやタスクに関連するスキルをGeminiが判断して自動適用するほか、Geminiとの対話でスキルを作成でき、指示に加えて参照ファイルも追加できます。\n\nTechCrunchによると、たとえば文章サンプルに基づくスキルを作っておけば、メールの下書き時に自動で使われるといいます。自動適用はスキルごとにオン・オフでき、手動で実行することも可能です。更新はGemini in Chromeが使える地域・言語のデスクトップ版ユーザー向けに順次提供されます。Geminiを単なるチャットボットから、利用者の作業の流れを理解して支援するアシスタントに近づける動きで、ブラウザーAI競争の一環です。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+            }
+          ],
+          "publishedAt": "2026-12-11T03:49:00+09:00",
+          "topics": [
+            "software",
+            "ai"
+          ],
+          "id": "2026-12-11-1204-02"
+        },
+        {
+          "category": "world",
+          "title": "米空軍、基盤ソフト配信基盤「Platform One」へのアクセスを制限　中国製コード発見の報告後、国防総省は「計画的な更新」",
+          "summary": "ロイターは10日、米空軍が主力のソフトウェア配信基盤「Platform One」へのアクセスを制限したと、関係者2人の話として報じました。国家安全保障分野のAI企業アメリカン・インテリジェンスが11月ごろ、一部のプログラムに中国製コードが含まれていると軍に伝えていたといいます。ただしロイターは、制限が同発見によるものかは確認できていません。\n\n国防総省は「非機密ネットワークの計画的で高度に調整された更新」であり、重要任務や機密網への影響はないと説明しています。同社が11月27日に公表した文章によると、アリババ、テンセント、ファーウェイ、百度のモジュールに依存するコンテナイメージが22件あり、中国クラウド向け機能に由来するコードとされています。これは依存関係の問題で、悪意あるバックドアや侵害の証拠ではないとの見方も報じられています。空軍が2カ月で重要IT基盤を制限するのは2度目で、ソフトウェア供給網の管理が焦点です。",
+          "sources": [
+            {
+              "name": "Air Force Times（ロイター配信）",
+              "url": "https://www.airforcetimes.com/news/your-air-force/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/"
+            },
+            {
+              "name": "American Intelligence",
+              "url": "https://www.americanintelligence.com/news/iron-bank-supply-chain-findings"
+            }
+          ],
+          "publishedAt": "2026-12-11T04:35:00+09:00",
+          "topics": [
+            "software",
+            "us",
+            "security",
+            "china"
+          ],
+          "id": "2026-12-11-1204-03"
+        },
+        {
+          "category": "world",
+          "title": "コンゴ民主共和国のエボラ確定患者が1万3000人超に　武装勢力の攻撃で対応難航、WHOは人道休戦を要請",
+          "summary": "コンゴ民主共和国政府のデータによると、エボラ出血熱の確定患者は13,037人、死者は6,495人に達しました（ロイター報道）。記録上2番目に大きい流行とされ、保健施設への攻撃や戦闘が対応を妨げています。\n\nWHOは9日の国連安全保障理事会への報告で、戦闘で保健区域との接触が絶たれ、監視・検査・安全な埋葬が滞っていると説明しました。保健施設への攻撃は119件確認されたとしており、対応要員が安全に現地入りできるよう6カ月間の人道休戦を求めています。感染拡大の抑制には治安の確保が前提となっており、安保理がどう対応するかが今後の焦点です。",
+          "sources": [
+            {
+              "name": "Arab News（ロイター）",
+              "url": "https://www.arabnews.com/world/congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response"
+            },
+            {
+              "name": "国連ニュース",
+              "url": "https://news.un.org/en/story/2026/12/1168970"
+            },
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+            }
+          ],
+          "publishedAt": "2026-12-11T05:24:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "id": "2026-12-11-1204-04"
+        },
+        {
+          "category": "domestic",
+          "title": "宮城の山中で見つかった女性2人の遺体、1人は静岡県掛川市の女子大学生（19）と判明　神奈川県警",
+          "summary": "宮城県七ヶ宿町の山中で見つかった女性2人の遺体のうち、身元が分かっていなかった1人が、静岡県掛川市の女子大学生（19）と判明しました。NHKやTBSなどによると、歯型などから特定され、9月13日から家族と連絡が取れなくなっていたということです。\n\n事件は神奈川県警が捜査しています。もう1人は女子高校生と報じられています。2人がどのような経緯で山中に至ったのか、死因などの詳細は報道時点で明らかになっておらず、今後の捜査の進展が注目されます。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/pl/news-nwa-main-nationwide"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/list/latest"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/new/society"
+            }
+          ],
+          "publishedAt": "2026-12-11T11:00:00+09:00",
+          "topics": [],
+          "id": "2026-12-11-1204-05"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-1138",
       "edition": "update",
