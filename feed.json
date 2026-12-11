@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:39:35+09:00",
+  "updatedAt": "2026-12-11T14:13:22+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-11-1412",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-11T14:12:00+09:00",
+      "markets": "日経平均（11日）一時2000円超安、5万8000円割れ。ドル円は161円台後半。",
+      "highlight": "AI投資の資金調達懸念で世界株安、ナスダック3%超下落　エヌビディア系ネットスケールが米データセンター工事を一時停止",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "AI投資の資金調達懸念で世界株安、ナスダック3%超下落　エヌビディア系ネットスケールが米データセンター工事を一時停止",
+          "summary": "ロイターによると、10日の米国株は急落し、ダウ平均は1586.58ドル（3.13%）安の4万9148.59ドル、S&P500は2.91%安、ナスダック総合は3.03%安となりました。引き金の一つは、エヌビディアが出資する英ネットスケールが、資金調達を進める間、米ウェストバージニア州のデータセンター工事を一時停止すると明らかにしたことです。データセンター向け機材を手がけるキャタピラーは7.8%下げ、エヌビディアも5.5%下落しました。\n\n11日のアジア市場にも売りが波及し、ロイターは韓国KOSPIが4.6%、台湾株が5%、日経平均が3%下落したと伝えています。一方で安全資産とされる債券とドルが買われ、円は1ドル=161円台後半で推移しています。地元メディアによると、ネットスケールは資金調達を2027年1〜3月期に完了させ、その後に工事を再開する見通しです。市場では、AI投資が収益に結びつく前に支出が鈍るリスクを意識する声が出ています。",
+          "sources": [
+            {
+              "name": "ロイター（Investing.com配信）",
+              "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+            },
+            {
+              "name": "WV MetroNews",
+              "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+            },
+            {
+              "name": "ロイター（Devdiscourse配信）",
+              "url": "https://www.devdiscourse.com/article/international/4019716-global-markets-stocks-sell-off-with-ai-shares-bonds-get-safe-haven-bid"
+            }
+          ],
+          "publishedAt": "2026-12-11T14:12:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "id": "2026-12-11-1412-01"
+        },
+        {
+          "category": "domestic",
+          "title": "就職活動の選考開始を3カ月前倒し、卒業1年前の3月へ　政府が調整、2028年度卒から",
+          "summary": "政府が大学生の採用選考開始時期を現行ルールより3カ月前倒しして3月とする方向で調整していることが11日、分かりました。共同通信によると、2028年度の卒業生からが対象で、卒業の1年以上前に就職活動が始まります。内定日も3カ月早め、7月以降とする案です。\n\n現行の政府ルールは選考開始が卒業年度の6月、正式な内定日が10月1日以降です。外資系企業を中心に先行採用が広がり、ルールの形骸化が指摘されていました。日本経済新聞は、政府が経済団体への「要請」をやめて「目安」にする方向だとも伝えています。企業の人材確保につながる一方、就活の長期化で学生が学業に充てる時間が減る懸念も出ています。政府は近く関係省庁の連絡会議で見直し案を示す予定です。",
+          "sources": [
+            {
+              "name": "共同通信（東京新聞デジタル）",
+              "url": "https://www.tokyo-np.co.jp/article/534278"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA118SY0R11C26A1000000/"
+            },
+            {
+              "name": "内閣官房",
+              "url": "https://www.cas.go.jp/jp/seisaku/shushoku_katsudou_yousei/index.html"
+            }
+          ],
+          "publishedAt": "2026-12-11T12:59:00+09:00",
+          "topics": [],
+          "id": "2026-12-11-1412-02"
+        },
+        {
+          "category": "domestic",
+          "title": "非核三原則「持ち込ませず」に例外明記する政府案、自民安保調査会で反対・慎重論相次ぐ",
+          "summary": "自民党安全保障調査会は11日、安保関連3文書の年内改定に向けた幹部会合を開き、非核三原則の在り方を議論しました。政府は、核の一時寄港や領域通過を認めなければ国民を守れない緊急事態が起きた場合には「政府が厳正に決断し、国民に説明する」と国家安全保障戦略に明記する案を検討しており、共同通信によると、出席者から反対や慎重な検討を求める意見が相次ぎました。\n\n出席者の一人は、日本が核政策を転換したと中国の宣伝戦に利用される恐れがあるとして「ばかげた選択だ」と述べたと伝えられています。一方、四国新聞の速報によると、高市首相は同日、例外規定について予断を控える考えを示しました。年末までの改定に向け、与党内の調整が難航する可能性があります。",
+          "sources": [
+            {
+              "name": "共同通信（東京新聞デジタル）",
+              "url": "https://www.tokyo-np.co.jp/article/534269"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=pol&k=2026111001129"
+            },
+            {
+              "name": "四国新聞（共同配信の速報一覧）",
+              "url": "https://www.shikoku-np.co.jp/flash/archive.aspx"
+            }
+          ],
+          "publishedAt": "2026-12-11T12:07:00+09:00",
+          "topics": [],
+          "id": "2026-12-11-1412-03"
+        },
+        {
+          "category": "tech",
+          "title": "米サイバー軍のネットワークに外国勢力が侵入と米NBC報道　中国系ハッカーを疑う関係者、AIハッキングツール派生版の使用も",
+          "summary": "米NBCニュースは10日、米サイバー軍の内部ネットワーク2つに外国の敵対勢力が侵入したと報じました（ロイター報道による）。NBCは主体を特定していません。ネクストゴブ（Nextgov/FCW）は関係者2人の話として、中国政府系ハッカーが疑われ、AIを使った侵入テスト用の枠組み「Artex」の派生版が使われた可能性があると伝えています。どのデータにアクセスされたか、被害範囲は不明です。\n\nサイバー軍の問い合わせは国防総省の担当部署に回され、同省からのコメントは記事掲載時点で得られていません。米政府機関では最近、CIA、国家情報長官室、財務省、FBIなどでも侵入が相次いで報じられています。国防総省は別件で、一部のソフトウェア開発基盤について「計画的な更新」だと説明しています。AIがサイバー攻撃の規模と速度を高めているとの懸念が背景にあります。",
+          "sources": [
+            {
+              "name": "NBCニュース",
+              "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"
+            },
+            {
+              "name": "Nextgov/FCW",
+              "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/"
+            },
+            {
+              "name": "ロイター（Investing.com配信）",
+              "url": "https://www.investing.com/news/world-news/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-5080029"
+            }
+          ],
+          "publishedAt": "2026-12-11T08:06:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "id": "2026-12-11-1412-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-1338",
       "edition": "update",
