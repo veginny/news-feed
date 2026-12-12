@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T09:34:21+09:00",
+  "updatedAt": "2026-12-12T10:09:48+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,105 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1010",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T10:10:00+09:00",
+      "markets": "米国株は反発、SOXは4.2％高。ダウは3日続落の4万8993.88ドル、円相場は161円33〜43銭（NY、11日）。",
+      "highlight": "OpenAI、「GPT-6.3 Astra」を発表　動画・音声を直接理解、6.2の約3倍の利用枠",
+      "articles": [
+        {
+          "id": "2026-12-12-1010-01",
+          "category": "tech",
+          "title": "OpenAI、「GPT-6.3 Astra」を発表　動画・音声を直接理解、6.2の約3倍の利用枠",
+          "summary": "米OpenAIは11日（現地時間）、フラッグシップAIモデル「GPT-6.3 Astra」を発表しました。11月17日公開の「GPT-6.2 Astra」の後継で、動画と音声をトークンとして直接処理でき、声のトーンや背景音、細かな動きも把握できるとしています。ChatGPTのPlus、Pro、Business、Enterprise、Eduで段階的に提供され、Plus、Pro、Businessでは同じ利用枠でGPT-6.2 Astraの約3倍使えます。\n\nOpenAIの公表では、自律的なコーディングを測る「Terminal-Bench 4.1」で67.3％と、AnthropicのClaude Fable 5.2（65.8％）やGoogleのGemini 4 Neon（61.2％）を上回りました。一方、総合指標の「AA Intelligence Index v5.0.2」ではFable 5.2（64.8）が6.3 Astra（64.0）を上回っています。CodexとResponses APIには数時間から1日以上自律的に作業を続ける「Persistent mode」も加わり、AI各社の開発競争と利用コストの動向が注目されます。",
+          "sources": [
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+            }
+          ],
+          "publishedAt": "2026-12-12T09:26:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048"
+        },
+        {
+          "id": "2026-12-12-1010-02",
+          "category": "markets",
+          "title": "米国株、ナスダックとS&P500が反発　半導体株が4.2％高、FRB高官は2027年の追加利上げに言及",
+          "summary": "11日の米国株式市場は、ナスダック総合とS&P総合500種が反発して取引を終えました。前日のハイテク株の売りが行き過ぎだったとの見方や原油安が支えとなり、フィラデルフィア半導体株指数（SOX）は前日の4.7％安から4.2％高に戻しました。エヌビディアも1.4％上昇しましたが、週間では下落分を取り戻せていません。\n\n一方、ダウ工業株30種平均は共同通信によると154.71ドル安の4万8993.88ドルと3日続落でした。FRBのクック理事は、インフレ率の高止まりが今週のFOMCでの0.25ポイント利上げを支持した理由だと説明し、さらなる利上げが必要になるとの考えを示し、終盤にかけて上げ幅が縮みました。10日のAI関連株の急落は、エヌビディアが出資する英エヌスケールが米データセンターの建設を一時停止したことが材料でした。ニューヨーク外国為替市場の円相場は1ドル＝161円33〜43銭でした。",
+          "sources": [
+            {
+              "name": "ロイター（dメニューニュース）",
+              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261212020"
+            },
+            {
+              "name": "共同通信（四国新聞）",
+              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
+            }
+          ],
+          "publishedAt": "2026-12-12T06:25:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors",
+            "rates_fx"
+          ],
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212020.jpg"
+        },
+        {
+          "id": "2026-12-12-1010-03",
+          "category": "world",
+          "title": "ロシアとウクライナ、年末年始とロシア正教会のクリスマスに一時停戦で合意　トランプ氏が両首脳と相次ぎ協議",
+          "summary": "トランプ米大統領は11日、ロシアのプーチン大統領と電話協議し、ウクライナ侵攻について12月31日〜1月2日と1月6〜8日に一時停戦することで合意したとSNSに投稿しました。12月24〜26日の停戦も要請し、検討が進められているとしています。ウクライナのゼレンスキー大統領も約50分間トランプ氏と協議し、停戦を支持すると表明しました。通話にはウィトコフ、クシュナー両特使とルビオ国務長官も加わったとキーウ・インディペンデントが報じています。\n\nゼレンスキー氏は「停戦後に再び戦争に戻る事態は避けたい」とし、恒久的な和平交渉につなげたい考えを示しました。朝日新聞は、これまでの停戦合意でも双方が違反を主張することが多く、実効性は不透明だと伝えています。プーチン氏は協議でロシア側の呼びかけで45分間行われ、米国で逮捕されたロシア国営テレビの記者が解放されると説明しました。",
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDC74CSVDCUHBI03ZM.html"
+            },
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+            },
+            {
+              "name": "共同通信（四国新聞）",
+              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
+            }
+          ],
+          "publishedAt": "2026-12-12T07:21:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "imageUrl": "https://imgopt.asahi.com/ogp/AS20261212000802_comm.jpg"
+        },
+        {
+          "id": "2026-12-12-1010-04",
+          "category": "world",
+          "title": "キーウの爆弾テロ、ゼレンスキー氏が容疑者を特定と発表　ロシアと関係する退役軍人、ポーランド経由で出国と説明",
+          "summary": "ウクライナのゼレンスキー大統領は11日、首都キーウ中心部で軍幹部ら4人が死亡した爆弾テロの組織者とみられる容疑者を特定したと発表しました。容疑者はロシアと多数の関係を持ち、占領地に資産もある軍の退役者で、爆発の際にはポーランドへ出国し、その後ポーランドからベラルーシ経由で国外へ移送されたとされています。保安局（SBU）のポクラド長官が捜査の初期結果を報告したといいます。\n\nゼレンスキー氏は英スカイニュースの取材で、爆弾はTNTを使ったもので、犠牲者は将官1人、現役将校2人、元将校1人だったと述べ、実行犯はロシアのために動いていたとしています。これらはウクライナ側の説明で、ロシア側の反応はここで取り上げた報道では確認できていません。「SBUにはこの攻撃に対応する権利がある」とも語っており、停戦を巡る動きの中で捜査と対応が注目されます。",
+          "sources": [
+            {
+              "name": "New Voice of Ukraine",
+              "url": "https://english.nv.ua/nation/zelenskyy-kyiv-terror-suspect-fled-via-poland-belarus-50667424.html"
+            },
+            {
+              "name": "共同通信（四国新聞）",
+              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
+            }
+          ],
+          "publishedAt": "2026-12-12T07:45:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "imageUrl": "https://static.nv.ua/shared/system/Article/posters/003/419/738/original/ba05ddc2e609556834288abea6be5194.png?q=85&stamp=20261212002927&f=webp"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-0935",
       "edition": "update",
