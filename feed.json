@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T17:11:06+09:00",
+  "updatedAt": "2026-12-12T17:37:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,121 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1740",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T17:40:00+09:00",
+      "markets": "",
+      "highlight": "セルビア・ベオグラード近郊の爆発物工場で大規模爆発　約700人負傷、消防士ら死亡、バリッチ全住民に避難命令",
+      "articles": [
+        {
+          "category": "world",
+          "title": "セルビア・ベオグラード近郊の爆発物工場で大規模爆発　約700人負傷、消防士ら死亡、バリッチ全住民に避難命令",
+          "summary": "セルビアの首都ベオグラードの南西約30キロにあるバリッチの国営「プルヴァ・イスクラ」爆発物工場で、12日未明（現地時間午前3時過ぎ）に大規模な爆発が起き、その後も連続して爆発が続きました。同国内務省の緊急事態対応部門トップのルカ・チャウシッチ氏は、約700人が負傷し、消防士1人を含む死者が出たと説明しました。BBCによると、600人以上がベオグラードの医療機関で治療を受け、ほぼすべての住宅が損壊したとされています。\n\n当局は、工場内のもう一つの区画に大量の爆薬が保管されており延焼すれば被害が拡大しかねないとして、バリッチ全域の住民にバスでオブレノバツの学校などへ避難するよう命じ、オブレノバツ自治体には非常事態が宣言されました。爆発の原因は分かっていません。当局は大気質の測定を続けており、周辺住民には窓を閉めて屋内にとどまるよう呼びかけています。死者数や負傷者の状況は今後変わる可能性があります。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/live/cv5y1kekj08jt"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/hundreds-injured-evacuations-ordered-after-blasts-near-belgrade"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/hundreds-injured-after-huge-blast-at-serbian-explosives-factory/a-80206839"
+            }
+          ],
+          "publishedAt": "2026-12-12T17:24:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "id": "2026-12-12-1740-01",
+          "imageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f70a/live/b92f0530-f602-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "category": "tech",
+          "title": "米メリーランド州、AI駆使のサイバー攻撃で非常事態宣言　失業保険ポータルが停止、全米十数州で被害",
+          "summary": "米メリーランド州のムーア知事は11日、AIを使ったとされるサイバー攻撃が相次いでいるとして、州として非常事態を宣言しました。州の失業保険システム「BEACON」は攻撃を受けて停止し、新規の申請や週ごとの受給認定ができない状態が続いており、復旧の見通しは示されていません。AP通信によると、この1週間で失業給付や支払いのシステムが止まる被害は十数州に及び、連邦政府が調査しています。\n\n州の発表は、攻撃者が高度なAIツールで脆弱性を見つけて悪用する速さが防御側を上回りつつあると説明し、外部の技術支援を得にくい事情も挙げています。非常事態により、州は規則の迅速な変更や資源の動員が可能になります。別に、会計大手デロイトの米国法人は、9月21日の不正アクセスで従業員の給与記録に含まれる個人情報が影響を受けたと明らかにしましたが、顧客や顧客のシステムへの影響はないとしています。",
+          "sources": [
+            {
+              "name": "メリーランド州知事室",
+              "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581"
+            }
+          ],
+          "publishedAt": "2026-12-12T17:40:00+09:00",
+          "topics": [
+            "security",
+            "ai"
+          ],
+          "id": "2026-12-12-1740-02"
+        },
+        {
+          "category": "tech",
+          "title": "OpenAI、新主力モデル「GPT-6.3 Astra」を公開　音声・動画の理解に対応、API価格は据え置き",
+          "summary": "OpenAIは11日（米国時間）、新しい主力モデル「GPT-6.3 Astra」を公開しました。ChatGPTのPlus、Pro、Business、Edu、Enterpriseの各プランとCodexで順次提供し、APIでは「gpt-6.3-astra」として使えます。同社の発表では、コーディングや視覚デザイン、専門業務の各種ベンチマークで前世代を上回り、Terminal-Bench 4.1では67.3%と、比較対象に挙げたGoogleの「Gemini 4 Neon」やAnthropicの「Claude Fable 5.2」より高い値を示したとしています。\n\n初めて音声や映像（動き）を直接理解できるようになり、動画や音声ファイルをそのまま渡して質問できます。API価格は従来のGPT-6.2 Astraと同じで、入力100万トークンあたり8ドル、出力は40ドルです。ChatGPT有料プランの利用上限は従来モデルの3倍に引き上げられました。ベンチマークは同社が公表した数字で、第三者による検証結果とは異なる点に留意が必要です。",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
+            },
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-unveils-new-astra-ai-model-after-backlash-to-prior-update"
+            }
+          ],
+          "publishedAt": "2026-12-12T04:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "id": "2026-12-12-1740-03",
+          "imageUrl": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+        },
+        {
+          "category": "business",
+          "title": "ネットフリックス、2030・34年サッカーW杯の米国放映権を獲得と報道　総額35億〜40億ドル、フォックスは落札逃す",
+          "summary": "ブルームバーグやCNBCなどは11日、動画配信大手ネットフリックスが2030年と2034年のFIFA男子ワールドカップの米国での放映権（英語・スペイン語）を獲得したと報じました。金額は関係者の話として35億〜40億ドル程度で、CNBCは約38億ドルとし、フォックスやアマゾンを大きく上回る入札だったとしています。フォックスは声明で、FIFAから放映権を保持できないと伝えられたと明らかにし、「有料の壁の向こうに隠せばアクセスが下がる」と懸念を示しました。ネットフリックスとFIFAはコメントしていません。\n\n試合はネットフリックスの全プランで視聴できる見通しで、飲食店などでの無料の公共視聴も計画されているといいます。男子大会の放映が米国で配信大手の有料サービスに移るのは初めてとされます。2026年大会はフォックスが約4.85億ドルとされる権利料で放送しており、金額は大幅に跳ね上がりました。なお、一部試合を地上波に再許諾するかは未定とCNBCは伝えています。",
+          "sources": [
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+            },
+            {
+              "name": "Variety",
+              "url": "https://variety.com/2026/tv/news/netflix-fifa-world-cup-streaming-rights-2030-2034-1236972516/"
+            },
+            {
+              "name": "ブルームバーグ",
+              "url": "https://www.ndtvprofit.com/business/netflix-wins-rights-to-fifa-mens-world-cup-outbidding-fox-12453258"
+            }
+          ],
+          "publishedAt": "2026-12-12T02:56:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "id": "2026-12-12-1740-04",
+          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255057&w=1920&h=1080"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-1710",
       "edition": "update",
