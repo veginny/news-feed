@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T09:08:31+09:00",
+  "updatedAt": "2026-12-12T09:34:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,110 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-0935",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T09:35:00+09:00",
+      "markets": "",
+      "highlight": "漫才コンビ「宮川大助・花子」の宮川花子さんが死去、72歳　多発性骨髄腫で闘病、通夜は13日・葬儀は14日",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "漫才コンビ「宮川大助・花子」の宮川花子さんが死去、72歳　多発性骨髄腫で闘病、通夜は13日・葬儀は14日",
+          "summary": "夫婦漫才「宮川大助・花子」の宮川花子さん（本名・松下美智代さん）が11日、多発性骨髄腫のため亡くなりました。72歳でした。大阪市出身で、大阪府警を退職後の昭和49年に「チャンバラトリオ」に入門し、54年に夫の大助さんと現在のコンビを結成。早口で夫を圧倒する「かかあ天下」の漫才で人気を集めました。産経新聞によると、通夜は13日午後7時、葬儀・告別式は14日正午に大阪府寝屋川市の京阪典礼会館で行われ、喪主は大助さんが務めます。\n\n花子さんは令和元年に多発性骨髄腫と診断されて活動を休止し、5年5月に車いすで漫才の舞台に復帰しました。今年6月に大阪府八尾市の寄席小屋「喜楽亭」に出たのが夫婦最後の漫才の舞台になりました。上方漫才大賞を2度受賞し、平成29年には夫婦で紫綬褒章を受章しています。吉本興業も訃報を発表しています。",
+          "sources": [
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261212-ACJOYAX2BFMRNAH64Y6AYBMV6A/"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb"
+            },
+            {
+              "name": "毎日新聞（吉本興業発表文）",
+              "url": "https://mainichi.jp/articles/20261212/spp/sp0/006/117000c"
+            }
+          ],
+          "publishedAt": "2026-12-12T09:04:00+09:00",
+          "topics": [],
+          "id": "2026-12-12-0935-01",
+          "imageUrl": "https://www.sankei.com/resizer/v2/DK3FPUO22ZOU5OTHHHZS3QE2WI.jpg?auth=bf32f2bf33d651adfb04b61223ac351d366055fd1136340766f4a5c436f489af&quality=50&focal=345%2C293&width=1200&height=675"
+        },
+        {
+          "category": "world",
+          "title": "ルビオ米国務長官、2027年初めに退任して大統領選へ動く可能性か　ABC報道、国務省は「根拠のない憶測」と否定",
+          "summary": "米ABCニュースは10日、複数の関係者の話として、ルビオ国務長官の2027年の日程が、年明け数カ月以内に政権を離れて大統領選に向けた活動を始める可能性を想定して組まれていると報じました。一部の外国訪問の日程が前倒しされ、退任前に外交日程を終えられるようにしているほか、スタッフは実績を訴えるメッセージの調整や、10月にギリシャで行った「西洋文明の擁護」演説に続く演説の準備も進めているといいます。\n\nルビオ氏は国務長官と大統領補佐官（国家安全保障担当）を兼ねており、9日には「両方の仕事を大変気に入っている。それ以外をする計画はない」と述べています。国務省のジョンソン次官補は報道を「匿名の情報源による根拠のない憶測」と否定しました。ABCによれば、仮に出馬するとしても、2027年の最初の数週間は現職にとどまる見通しです。側近のホラー国務省顧問が近く退任することも、こうした見方の背景にあります。",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/rubios-plans-early-2027-leave-door-open-presidential/story?id=138831341"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/flash/"
+            },
+            {
+              "name": "Al Arabiya English",
+              "url": "https://english.alarabiya.net/News/united-states/2026/12/11/rubio-could-leave-trump-admin-in-early-2027-to-launch-presidential-bid-report"
+            }
+          ],
+          "publishedAt": "2026-12-12T08:26:00+09:00",
+          "topics": [
+            "us",
+            "politics",
+            "diplomacy"
+          ],
+          "id": "2026-12-12-0935-02",
+          "imageUrl": "https://i.abcnewsfe.com/a/f06cba03-e6aa-4cea-be04-92146402fa03/rubio-1-gty-er-261210_1796943612355_hpMain_16x9.jpg?w=1600"
+        },
+        {
+          "category": "world",
+          "title": "イスラエル新政権のリーベルマン国防相、入植者の「行政拘禁」を復活へ　ヨルダン川西岸での暴力に対策、裁判なしの拘束を再開",
+          "summary": "イスラエルのリーベルマン新国防相は11日、軍幹部との会合で、ヨルダン川西岸でパレスチナ人を襲撃した疑いのあるユダヤ人過激派に対し、起訴や裁判なしで拘束できる「行政拘禁」を再び使うと表明しました。この措置はカッツ前国防相が約2年前にユダヤ人への適用をやめていました。タイムズ・オブ・イスラエルによると、リーベルマン氏は「ごく一部の無法者がイスラエル支持の拠点である入植地を傷つけている」と述べ、入植地の指導者とも会って協力を求める考えです。\n\n西岸では入植者による襲撃が増え、最近はキリスト教の礼拝所への攻撃もあって国内外の批判が強まっていました。一方、行政拘禁は裁判なしの拘束という点で、パレスチナ人への適用を含め人権面の議論があります。リーベルマン氏はこのほか、超正統派を含む連立与党の意向と高等裁判所の判断の双方に沿う新たな徴兵法を進める意向や、空軍から独立したミサイル部隊の創設構想も示しました。",
+          "sources": [
+            {
+              "name": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/liberman-renews-administrative-detention-for-extremist-jews-to-tackle-settler-violence/"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/middle-east/incoming-israeli-defense-chief-reinstates-administrative-detention-for-violent-settlers-3016112"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/flash/"
+            }
+          ],
+          "publishedAt": "2026-12-12T08:54:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "id": "2026-12-12-0935-03"
+        },
+        {
+          "category": "domestic",
+          "title": "北斎「神奈川沖浪裏」の版画が4.7億円で落札　パリの競売、日本の版画として世界最高額",
+          "summary": "パリのオークションハウス「オテル・ドゥルオー」は11日、葛飾北斎の「富嶽三十六景 神奈川沖浪裏」の版画が競売にかけられ、274万3280ユーロ（約4億7740万円）で落札されたと発表しました。日本の版画として競売での世界最高額で、予想価格は50万〜60万ユーロでした。落札者は明らかになっていません。\n\n「大波」の名で世界的に知られるこの作品は1830年代初頭の制作で、大きさは縦26.1センチ、横38.6センチ。フランスの個人コレクションに数十年間収蔵されていました。ル・モンドなど仏メディアも落札を伝えており、浮世絵への国際的な評価の高さを示す結果となりました。",
+          "sources": [
+            {
+              "name": "東京新聞（共同通信）",
+              "url": "https://www.tokyo-np.co.jp/article/534492"
+            },
+            {
+              "name": "ル・モンド",
+              "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html"
+            }
+          ],
+          "publishedAt": "2026-12-12T08:48:00+09:00",
+          "topics": [],
+          "id": "2026-12-12-0935-04",
+          "imageUrl": "https://img.lemde.fr/2026/12/11/0/0/7981/5320/1440/960/60/0/7924b0f_upload-1-8rkdgnqg3qyo-afp-20250618-62uc9gb-v2-highres-francejapanartmuseumhokusai.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-0910",
       "edition": "update",
