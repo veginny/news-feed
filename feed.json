@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:09:07+09:00",
+  "updatedAt": "2026-12-13T05:06:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-0510",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T05:10:00+09:00",
+      "markets": "",
+      "highlight": "トランプ氏、ゼレンスキー氏との電話協議を「良い雰囲気」と説明　FTは緊迫したやり取りと報道",
+      "articles": [
+        {
+          "id": "2026-12-13-0510-01",
+          "category": "world",
+          "title": "トランプ氏、ゼレンスキー氏との電話は「良い雰囲気」と説明　FTは「モスクワ訪問を促した」と報道",
+          "summary": "トランプ米大統領は12日、前日にウクライナのゼレンスキー大統領と電話で協議したことを認め、雰囲気は「とても良かった」と記者団に語りました。一方で、ロシアとウクライナが和平で合意に至っていないことへのいら立ちも示し、「合意をまとめ、署名し、終わらせなければならない。毎月2万5000人が死亡している戦争だ」と述べたと、ロイター通信が伝えています。\n\n英紙フィナンシャル・タイムズ（FT）は、約50分間の電話が緊迫したものだったと報じました。同紙によると、トランプ氏はゼレンスキー氏が和平努力を妨げていると非難し、プーチン大統領と直接交渉するためモスクワを訪れるよう促したとされます。ロイターはFTの報道として伝えており、詳細は独自には確認されていません。ロシア紙レンタ・ルーは、ラブロフ外相が「プーチン氏と会談したいならモスクワに来る必要がある」と述べ、安全は保証すると語ったと伝えています。ウィットコフ特使は約2年にわたり終戦交渉を試みてきましたが、大きな進展はなく、プーチン氏は今週、戦闘の継続と支配地域の拡大を表明しています。年末年始の一時停戦で合意した直後の動きとして、和平の行方が注目されます。",
+          "sources": [
+            {
+              "name": "Reuters（The Star配信）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/13/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports"
+            },
+            {
+              "name": "Lenta.ru",
+              "url": "https://lenta.ru/news/2026/12/12/long-mnogo-raz-nastaival-chto-on-ne-verit-tramp-raskritikoval-pozitsiyu-kieva-i-prizval-zelenskogo-poehat-v-moskvu/"
+            },
+            {
+              "name": "Kommersant",
+              "url": "https://www.kommersant.ru/doc/9183555"
+            }
+          ],
+          "publishedAt": "2026-12-13T03:15:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "storyId": "ukraine-ceasefire-attacks",
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/13/4259973.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-0410",
       "edition": "update",
@@ -8173,6 +8210,15 @@
   ],
   "stories": [
     {
+      "id": "ukraine-ceasefire-attacks",
+      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
+      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
+      "category": "world",
+      "updatedAt": "2026-12-13T03:15:00+09:00",
+      "articleCount": 16,
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
       "id": "israel-new-government",
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
@@ -8207,15 +8253,6 @@
       "updatedAt": "2026-12-12T13:39:00+09:00",
       "articleCount": 9,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-    },
-    {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
-      "category": "world",
-      "updatedAt": "2026-12-12T08:16:00+09:00",
-      "articleCount": 15,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
