@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T19:12:39+09:00",
+  "updatedAt": "2026-12-12T19:40:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,61 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1945",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T19:45:00+09:00",
+      "markets": "",
+      "highlight": "ANA、マイル会員サイトにシステム不具合　特典航空券の予約・変更ができず、日経はサイバー攻撃の有無も調査と報道",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "ラグビーのリーグワン開幕　連覇狙う神戸はトヨタに28-43で敗戦、埼玉は11トライで浦安に76-7",
+          "summary": "ラグビーのNTTリーグワンが12日に開幕しました。1部で2連覇を目指す神戸スティーラーズは、本拠地のノエビアスタジアム神戸で昨季9位のトヨタヴェルブリッツに28-43で敗れ、黒星発進となりました。前半は14-15の1点差でしたが、後半にトヨタが4トライを重ねて突き放し、共同主将の彦坂圭克選手は2トライを挙げました。\n\n他の試合では、埼玉が計11トライで浦安に76-7と大勝し、BR東京は東京SGに29-19で勝ちました。2季ぶりの優勝を狙う武蔵は、三重から移転した栃木と21-21で引き分けています。1部は12チームが各18試合のレギュラーシーズンを戦い、上位6チームがプレーオフに進みます。決勝は来年6月6日の予定です。",
+          "sources": [
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261212-RJC2YFSGLVO7ZOOWD6ESGNLE3Q/"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/sports/a7935a8018b7493796647280489bc20d"
+            }
+          ],
+          "publishedAt": "2026-12-12T17:39:00+09:00",
+          "topics": [],
+          "id": "2026-12-12-1945-01",
+          "imageUrl": "https://www.sankei.com/resizer/v2/WTB3T4CXRZMW3CZYDAXM2V7TTQ.jpg?auth=5d6132594ac6cae067716c90cd3ef19da2748b2a96afeb92e41d9948807490b6&quality=50&focal=2535%2C1052&width=1200&height=675"
+        },
+        {
+          "category": "business",
+          "title": "ANA、マイル会員サイトにシステム不具合　特典航空券の予約・変更ができず、日経はサイバー攻撃の有無も調査と報道",
+          "summary": "全日本空輸（ANA）は12日、システムの不具合でウェブサイトとアプリのANAマイレージクラブ（AMC）会員専用ページが利用できなくなっていると明らかにしました。Aviation Wireによると、特典航空券やアップグレード、「シニア」「ユース」「ANAカード優待割引」の運賃は、ウェブとアプリで新規予約・変更・払い戻しができず、新規予約は電話でも受け付けていません。\n\n通常の航空券の予約やチェックインは、ログアウトした状態であれば予約番号や航空券番号から手続きできます。予約や搭乗時にマイルを積算できないため、復旧後か搭乗後に事後登録するよう案内しており、満席便での空港でのアップグレード待ちも使えません。日本経済新聞は、サイバー攻撃の有無も調べていると報じています。ANAは復旧次第、ウェブサイトで告知するとしています。",
+          "sources": [
+            {
+              "name": "Aviation Wire",
+              "url": "https://www.aviationwire.jp/archives/356323"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC121NA0S6A211C2000000/"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/economy/20261212-GYT1T00281/"
+            }
+          ],
+          "publishedAt": "2026-12-12T13:04:00+09:00",
+          "topics": [
+            "security",
+            "mobility"
+          ],
+          "id": "2026-12-12-1945-02",
+          "imageUrl": "https://www.aviationwire.jp/wp-content/uploads/2021/05/210331_0080_ana_logo-720.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-1915",
       "edition": "update",
