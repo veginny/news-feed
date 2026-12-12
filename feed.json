@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:35:26+09:00",
+  "updatedAt": "2026-12-12T23:11:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,88 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-2310",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T23:10:00+09:00",
+      "markets": "",
+      "highlight": "英原子力公社（UKAEA）にサイバー攻撃、マイクロソフト系サービスを停止　影響は来週まで続く見通し",
+      "articles": [
+        {
+          "category": "world",
+          "title": "英原子力公社（UKAEA）にサイバー攻撃、マイクロソフト系サービスを停止　影響は来週まで続く見通し",
+          "summary": "核融合研究を担う英国原子力公社（UKAEA）は、10日（水）に発生したサイバーインシデントを受け、メールやTeamsなどマイクロソフトのサービスへのアクセスを予防措置として止めています。UKAEAは「施設や活動の安全は保たれている」と説明し、国家サイバーセキュリティセンター（NCSC）や外部の専門家と対応を進めています。12日には、被害は封じ込められ、段階的に通常運用へ戻す作業が進んでいると述べました。\n\nフィナンシャル・タイムズによると、職員には影響が来週まで続く可能性が伝えられ、業務に支障が出るおそれも知らされています。サンデー・タイムズが最初に報じました。原因や攻撃者は公表されていません。NCSCは10日、マイクロソフトの.NET Framework関連の重大な脆弱性が実際に悪用されているとして、英国の組織に対策を促していましたが、UKAEAの件との関係は明らかにされていません。",
+          "sources": [
+            {
+              "name": "UKAEA（発表）",
+              "url": "https://www.ukaea.org/news/incident-update/"
+            },
+            {
+              "name": "The Independent",
+              "url": "https://www.independent.co.uk/news/uk/home-news/uk-atomic-energy-authority-nuclear-data-breach-b3101598.html"
+            },
+            {
+              "name": "Times of India（FT報道の引用）",
+              "url": "https://timesofindia.indiatimes.com/world/uk/cyber-incident-hits-uks-nuclear-fusion-agency-forcing-shutdown-of-microsoft-services/articleshow/136681234.cms"
+            }
+          ],
+          "publishedAt": "2026-12-12T22:01:00+09:00",
+          "topics": [
+            "security",
+            "energy"
+          ],
+          "id": "2026-12-12-2310-01",
+          "imageUrl": "https://static.independent.co.uk/2026/12/12/12/1249928654..?trim=0,0,0,0&width=1200&height=800&crop=1200:800"
+        },
+        {
+          "category": "world",
+          "title": "独SPD、シュベーズィヒ氏を党首候補に全会一致で指名　共同党首の相手は本人が提案へ",
+          "summary": "ドイツの中道左派・社会民主党（SPD）の幹部会と党執行部は12日、メクレンブルク＝フォアポンメルン州のマヌエラ・シュベーズィヒ首相を、共同党首の一人として全会一致で指名しました。もう一人の共同党首は、シュベーズィヒ氏がクリングバイル現党首（副首相兼財務相）と協議して提案する権限を持ちます。独メディアによると、SPDは次の水曜日に人事案を示す予定です。\n\nクリングバイル氏は11日、再選を目指さないと表明しました。10月にはバス氏が閣僚と共同党首を辞任しており、党は来年1月16〜17日にブレーメンで開く党大会で新執行部を選びます。これまでに名乗りを上げた人物はハイル元労働相などに限られ、有力な候補探しが続いています。メルツ首相率いる連立で下位パートナーのSPDにとって、党の立て直しが課題です。",
+          "sources": [
+            {
+              "name": "Reuters（Straits Times転載）",
+              "url": "https://www.straitstimes.com/world/europe/eastern-german-state-premier-nominated-to-lead-struggling-centre-left-spd"
+            },
+            {
+              "name": "tagesschau.de",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/spd-schwesig-soll-vorschlag-fuer-ihren-co-chef-machen/100277168.html"
+            }
+          ],
+          "publishedAt": "2026-12-12T21:03:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "id": "2026-12-12-2310-02",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/4d00a064f9b238944c012b1e834aaac8e2c865249b9ea092e5d219d1f13a0eb7?t=og"
+        },
+        {
+          "category": "domestic",
+          "title": "国民民主党、参院「合区」解消へ憲法改正条文案　各都道府県から改選ごとに最低1人",
+          "summary": "国民民主党が、参院選で隣接県を一つの選挙区とする「合区」の解消に向けてまとめた憲法改正の条文案が12日、共同通信の取材で明らかになりました。憲法47条を改め、都道府県などの広域地方公共団体を選挙区とする場合に、改選ごとに少なくとも1人を選べると定めます。92条も改正し、広域の地方公共団体を事実上、都道府県と位置づける内容です。\n\n党は、2025年参院選の「1票の格差」を違憲状態とした11月の最高裁判決を受け、玉木雄一郎代表が合区解消を含む選挙制度の見直しを「喫緊の課題」と主張してきました。党は近く改憲案を正式決定し、議論につなげたい考えです。投票価値の平等と地域代表の確保をどう両立させるかが、今後の論点になります。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15369814.html"
+            },
+            {
+              "name": "東京新聞（共同配信）",
+              "url": "https://www.tokyo-np.co.jp/article/534535"
+            }
+          ],
+          "publishedAt": "2026-12-12T17:08:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "id": "2026-12-12-2310-03",
+          "imageUrl": "https://img.cf.47news.jp/public/photo/52812d7274952f4c2727d938b6ffe771/photo.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-2240",
       "edition": "update",
