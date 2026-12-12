@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T13:40:56+09:00",
+  "updatedAt": "2026-12-12T14:12:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,196 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1425",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T14:25:00+09:00",
+      "markets": "",
+      "highlight": "FRBのウォラー理事、トランプ氏の利下げ要請メールを「読んで削除した」　FOMCの判断に影響なしと説明",
+      "articles": [
+        {
+          "id": "2026-12-12-1425-01",
+          "category": "markets",
+          "title": "FRBのウォラー理事、トランプ氏の利下げ要請メールを「読んで削除した」　FOMCの判断に影響なしと説明",
+          "summary": "米連邦準備制度理事会（FRB）のウォラー理事は11日、トランプ大統領が連邦公開市場委員会（FOMC）の前に利下げを求めて理事らへ送ったメールを受け取ったと認め、「読んで削除した」と述べました。American Bankerによると、ウォラー氏はメールの内容は大統領のこれまでの主張を繰り返したもので、委員会の決定に影響はなかったと説明しています。共同通信も同日、金利見通しへの影響はないとの見方を伝えています。\n\n背景には、FRBが今月のFOMCで来年も利上げ姿勢を示した一方、大統領は一貫して利下げを求めてきたという構図があります。中央銀行の独立性と政権の働きかけをめぐる議論は市場でも注目されており、今後のFRB高官の発言や、来週以降の金融政策をめぐる報道が焦点になります。",
+          "sources": [
+            {
+              "name": "American Banker",
+              "url": "https://www.americanbanker.com/news/fed-s-waller-says-trump-email-didn-t-change-rate-outlook"
+            },
+            {
+              "name": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/international-trade/feds-waller-says-he-read-trumps-email-and-then-deleted-it-1"
+            },
+            {
+              "name": "西日本新聞（共同通信配信）",
+              "url": "https://www.nishinippon.co.jp/today/"
+            }
+          ],
+          "publishedAt": "2026-12-12T11:41:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us",
+            "politics"
+          ],
+          "imageUrl": "https://www.americanbanker.com/wp-content/uploads/sites/4/2025/08/391603461.jpg?resize=1200,630"
+        },
+        {
+          "id": "2026-12-12-1425-02",
+          "category": "world",
+          "title": "トランプ氏、米で拘束のロシア国営テレビ記者の釈放を決定　プーチン氏が明らかに、ICEの収容者データベースから名前が消える",
+          "summary": "ロシアのプーチン大統領は10日、トランプ米大統領から、今月2日に米国土安全保障省に拘束されたロシア第1チャンネルのミハイル・アキンチェンコ記者を釈放する決定をしたと伝えられたと語りました。キーウ・インディペンデントによると、ロシア外務省は拘束を「挑発」「違法」と非難し、報復措置を警告していました。その後、ロシアの報道機関は、記者の名前が米移民税関執行局（ICE）の収容者データベースから消えたと伝えています。\n\n米当局は拘束の理由を公表しておらず、ICEが関与していることから入管法違反の可能性が指摘されています。プーチン氏は、ロシアが米国民を条件なしで釈放した対応への「相互的な措置」だと説明しました。トランプ氏は11日、プーチン氏との電話協議で年末年始の一時停戦と捕虜交換でも合意したと発表しており、米ロ間の対話が続く中での動きとして注目されます。",
+          "sources": [
+            {
+              "name": "Kyiv Independent",
+              "url": "https://kyivindependent.com/trump-to-release-russian-state-tv-reporter-detained-in-us-putin-says/"
+            },
+            {
+              "name": "Anadolu Agency",
+              "url": "https://aa.com.tr/en/eurasia/putin-says-trump-has-agreed-to-release-detained-russian-journalist-in-us/4156424"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
+            }
+          ],
+          "publishedAt": "2026-12-12T10:51:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2308443580_20261211-183613.jpg"
+        },
+        {
+          "id": "2026-12-12-1425-03",
+          "category": "business",
+          "title": "EU環境相理事会、排出量取引制度（ETS）改革で合意できず　イタリアやポーランドなどが議長国案に反対",
+          "summary": "EUの環境相理事会は11日、域内の排出量取引制度（ETS）の見直しをめぐり、アイルランド議長国の妥協案での合意に至りませんでした。Euronewsによると、議長国は4回にわたり調整を試みましたが、イタリアが反対し、ヴィシェグラード・グループ（ポーランドなど）、ギリシャ、ルーマニアも同調しました。主な争点は、エネルギー多消費産業への無償排出枠をどの速さで減らすか、枠を維持するための条件、炭素収入の使途の管理です。\n\nイタリアのピケット・フラティン環境・エネルギー相は、制度が「脱工業化」につながってはならないと主張しました。同国では電気料金の高騰で重工業の生産が来年1月15日まで止まっています。一方、フランスとオランダは無償枠の拡大が制度や産業転換の財源を弱めると警告しました。交渉は来年から議長国を務めるリトアニアに引き継がれ、欧州議会が16日に予定していた本会議採決も、中道右派の欧州人民党（EPP）内の反発で延期されています。",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+            },
+            {
+              "name": "EU理事会",
+              "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
+            },
+            {
+              "name": "ロイター（Devdiscourse配信）",
+              "url": "https://www.devdiscourse.com/article/international/4020312-eu-ministers-fail-to-reach-deal-on-revision-of-carbon-market"
+            }
+          ],
+          "publishedAt": "2026-12-12T08:51:00+09:00",
+          "topics": [
+            "energy",
+            "politics"
+          ],
+          "imageUrl": "https://images.euronews.com/articles/stories/10/03/07/84/1200x675_cmsv2_32ae59e5-e002-5af9-9232-f89dd0dd6171-10030784.jpg"
+        },
+        {
+          "id": "2026-12-12-1425-04",
+          "category": "domestic",
+          "title": "日中韓文化相会合、2024年を最後に途絶える　高市首相の台湾有事発言をきっかけとした日中関係の悪化が背景",
+          "summary": "日本、中国、韓国の文化担当閣僚が文化交流の拡大を話し合う「日中韓文化相会合」が、2024年を最後に開かれていません。西日本新聞（共同通信配信）は12日、高市早苗首相の台湾有事をめぐる発言をきっかけとした日中関係の悪化が背景にあるとして、再開が長引くとの懸念を伝えました。\n\n日本経済新聞などの報道によると、2025年11月にマカオで予定されていた会合について、中国側は首相の発言が「3国協力の基盤と雰囲気を壊した」として日本に延期を通知し、「当面開催しない」としていました。日中韓の枠組みは首脳級や閣僚級の会合が相次いで滞っており、再開の時期は示されていません。日本政府は対話の窓口は開いているとの立場ですが、双方の主張には隔たりがあります。",
+          "sources": [
+            {
+              "name": "西日本新聞（共同通信配信）",
+              "url": "https://www.nishinippon.co.jp/item/1571077/"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUD207P70Q5A121C2000000/"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOGM208D00Q5A121C2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-12T13:16:00+09:00",
+          "topics": [
+            "diplomacy",
+            "china",
+            "politics"
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO2248242020112025000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=4d748f6fcc5f1494059dd0c8aa9c8559"
+        },
+        {
+          "id": "2026-12-12-1425-05",
+          "category": "domestic",
+          "title": "武豊騎手がJRA通算4700勝　史上初、57歳で達成　阪神2Rのスマートソラーレで",
+          "summary": "日本中央競馬会（JRA）の武豊騎手（57）が12日、阪神競馬場の第2レース（2歳未勝利・芝1400m）でスマートソラーレに騎乗して勝ち、JRA史上初となる通算4700勝を達成しました。産経新聞によると、通算2万6012戦目での到達です。\n\n武騎手は1987年3月1日に初騎乗し、同月7日に初勝利を挙げました。来年3月で58歳になります。「40年かけて一つ一つ積み重ねてきた数字なので非常にうれしい。多くの馬と人に恵まれ、周りに助けられてここまで来た。もっともっと伸ばしていきたい」と話しました。日刊スポーツによると、勝利後には「これも通過点」との趣旨のコメントも出ています。",
+          "sources": [
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261212-L5W7NUYKD5JJJCTNYHBFQAHLMI/"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/keiba/news/202612120000453.html"
+            },
+            {
+              "name": "netkeiba",
+              "url": "https://news.netkeiba.com/?no=351791&pid=news_view"
+            }
+          ],
+          "publishedAt": "2026-12-12T12:06:00+09:00",
+          "topics": [],
+          "imageUrl": "https://www.sankei.com/resizer/v2/I6FTEJ4UBRMCPBWMESFY7YWHNA.jpg?auth=f6a61a78897e3bfc980a5847538ca3b850191e4c4a668a5e1930bbea2ba1d0f6&quality=50&focal=2483%2C925&width=1200&height=675"
+        },
+        {
+          "id": "2026-12-12-1425-06",
+          "category": "tech",
+          "title": "「The Game Awards 2026」で新作発表が相次ぐ　『The Duskbloods』は2027年3月18日発売、『アーマード・コア』新作も2027年に",
+          "summary": "米ロサンゼルスで開かれたゲームの祭典「The Game Awards 2026」では、多数の新作が発表されました。ゲームニュースのまとめサイト「カンソクジョ」によると、フロム・ソフトウェアの新作『The Duskbloods』は2027年3月18日発売で、『Injustice 3』は同年4月27日、『ロード オブ ザ フォールン II』は4月30日の発売です。『バイオハザード RE:ベロニカ』は2027年秋発売と伝えられています。\n\nPlayStation.Blogは、バンダイナムコの『ARMORED CORE PRISONER'S VIGIL』が2027年にPS5で発売されると紹介し、『Back 4 Blood 2』は2027年5月27日発売予定としています。スクウェア・エニックスは『キングダム ハーツIV』の最新トレーラーを公開し、2027年後期の発売予定を示しました。2027年に向けて大型タイトルが集中する構図で、年明け以降の発売スケジュールに注目が集まります。",
+          "sources": [
+            {
+              "name": "PlayStation.Blog",
+              "url": "https://blog.ja.playstation.com/2026/12/11/20261211-tga-2026-recap-o/"
+            },
+            {
+              "name": "カンソクジョ",
+              "url": "https://kansokujo.pompopo.com/2026/12/12/am"
+            },
+            {
+              "name": "スクウェア・エニックス",
+              "url": "https://www.jp.square-enix.com/kingdom/information/game/18489.html"
+            }
+          ],
+          "publishedAt": "2026-12-12T07:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "imageUrl": "https://blog.ja.playstation.com/tachyon/sites/7/2026/12/002e2adb256c97d015220ba1a4451de736c0c739.jpg"
+        },
+        {
+          "id": "2026-12-12-1425-07",
+          "category": "markets",
+          "title": "ビットコイン、12日は4万7000ドル台で反発　前日比1〜2％高、国内では770万円前後",
+          "summary": "暗号資産ビットコインは12日、米ドル建てで4万7400〜4万7600ドル前後で推移し、24時間で1〜2％上昇しました。CoinMarketCapによると日本円では1BTCあたり約765万円で、MONEY BOXは午後1時50分時点で国内取引所の価格を768万円前後（前日終値は753万円台）としています。\n\n価格サイトKinzanのデータでは、9日の終値は5万ドル超でしたが、10日には4万6900ドル台まで下げ、その後は4万7000ドル前後で推移しています。11日には米CPI後のFRB追加利上げ観測やドル高・金利上昇を受けて4万8000ドルを割り込んでいました。足元は小幅な戻りにとどまっており、来週の日銀会合や米金利の動向が引き続き材料となります。",
+          "sources": [
+            {
+              "name": "CoinMarketCap",
+              "url": "https://coinmarketcap.com/ja/converter/bitcoin/jpy/"
+            },
+            {
+              "name": "MONEY BOX",
+              "url": "https://moneybox.jp/virtualmoney/detail.php?u=bitcoin"
+            },
+            {
+              "name": "Kinzan",
+              "url": "https://kinzan.io/markets/crypto/btc-usd/"
+            }
+          ],
+          "publishedAt": "2026-12-12T13:50:00+09:00",
+          "topics": [
+            "crypto",
+            "rates_fx"
+          ],
+          "imageUrl": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=a8f187a"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-1345",
       "edition": "update",
