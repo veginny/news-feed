@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T22:05:05+09:00",
+  "updatedAt": "2026-12-12T22:35:26+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,112 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-2240",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T22:40:00+09:00",
+      "markets": "",
+      "highlight": "トランプ氏、イスラエルのアイゼンコット新首相をホワイトハウスに招待　新政権は入植者の行政拘束を復活へ",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "政府主催の拉致問題シンポジウム、木原官房長官「手段を選ばず取り組む」　家族会は日朝首脳会談を訴え",
+          "summary": "政府は12日、北朝鮮による日本人拉致問題に関するシンポジウムを東京都内で開きました。拉致問題担当相を兼ねる木原稔官房長官は、被害者や家族の高齢化を踏まえ「解決には一刻の猶予もない」と述べ、「高市内閣が拉致問題を扱う最後の政権であらなければならない」という覚悟で、あらゆる手段を尽くすと強調しました。時事通信によると、高市首相が意欲を示す日朝首脳会談についても「現在も積極的に働き掛けを続けている」と明らかにしました。\n\n家族会代表で横田めぐみさんの弟の拓也さん（58）は「日朝首脳会談の開催しか手がない」と述べ、被害者の一括帰国の実現を訴えました。有本恵子さんの姉の北谷昌子さん（70）は「帰国を諦めたことは一度もない」と語り、来場者に支援を求めました。シンポジウムは10日に始まった北朝鮮人権侵害問題啓発週間（16日まで）の関連行事で、被害者の帰国が実現しない中、政府と家族会がそろって首脳間の協議の重要性を訴えた形です。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261212de90607"
+            },
+            {
+              "name": "産経新聞",
+              "url": "https://www.sankei.com/article/20261212-BVL3MPUKAZLW5H5WFRRM2PKUYY/"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121200475"
+            }
+          ],
+          "publishedAt": "2026-12-12T16:20:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ],
+          "id": "2026-12-12-2240-01",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90607/20261212de90607_E0000268889_1_l.jpg"
+        },
+        {
+          "category": "world",
+          "title": "アフリカ・ウガンダ、ソマリアに残る空軍要員を即時撤収へ　ヘリ墜落で13人死亡、2国間協定の派兵が終了",
+          "summary": "ウガンダ軍は12日、ソマリアに残る空軍の要員を直ちに撤収させると発表しました。ソマリア南部で11日に起きたヘリコプター墜落事故で13人が死亡し、ソマリア国防省によるとウガンダ人パイロット2人も含まれています。ロイター通信によると、撤収によりイスラム過激派アルシャバブと戦うための、ウガンダとソマリアの2国間協定に基づく派兵が終わります。\n\nウガンダは先月からこの枠組みの部隊の撤収を始めており、今回の決定は最終段階にあたります。軍報道官は、2国間の取り決めで派遣された全要員が去ると説明しました。一方、アフリカ連合（AU）の枠組みで駐留する別のウガンダ部隊が対象かどうかは声明では触れていません。事故の原因はまだ報じられておらず、ソマリアの対アルシャバブ作戦への影響が焦点になります。",
+          "sources": [
+            {
+              "name": "ロイター（The Star掲載）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/12/uganda-to-withdraw-remaining-air-crew-from-somalia-after-helicopter-crash-military-says"
+            },
+            {
+              "name": "Daily Monitor（ウガンダ）",
+              "url": "https://www.monitor.co.ug/uganda/news/national/two-ugandan-pilots-killed-in-somalia-chopper-crash-as-updf-orders-full-bilateral-pullout-11247750"
+            }
+          ],
+          "publishedAt": "2026-12-12T22:01:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "id": "2026-12-12-2240-02",
+          "imageUrl": "https://cdn.thestar.com.my/Themes/img/newTsol_logo_socmedia.png"
+        },
+        {
+          "category": "world",
+          "title": "トランプ氏、イスラエルのアイゼンコット新首相をホワイトハウスに招待　新政権は入植者の行政拘束を復活へ",
+          "summary": "AP通信によると、トランプ米大統領は、イスラエル国会が11日に新政権を承認しネタニヤフ氏が退任したのを受けた電話協議で、アイゼンコット新首相をホワイトハウスに招きました。時期は未定です。アイゼンコット氏は両国の「深い友情」を強調し、定期的に緊密に連絡を取り合うことで一致したとしています。ネタニヤフ前政権下で米国との関係は冷え込み、トランプ氏は11月に年40億ドルの援助を2027年から止める可能性を示していました。\n\n新政権は12日、ヨルダン川西岸での入植者による暴力への対応に着手し、リーベルマン新国防相が、暴力で告発された入植者を起訴なしで拘束できる行政拘束の運用を復活させると発表しました。信任投票は賛成58、反対50で、過半数には届かない少数与党の政権です。APによると、アイゼンコット氏はイランやレバノン、ガザでの戦争の継続を支持し、パレスチナとの2国家解決をめぐる交渉の再開にも反対の立場で、ネタニヤフ氏は野党として政権を倒すと表明しています。",
+          "sources": [
+            {
+              "name": "Arab News（AP配信）",
+              "url": "https://www.arabnews.com/middle-east/trump-invites-israels-eisenkot-to-the-white-house-as-both-sides-seek-to-mend-ties-3016176"
+            },
+            {
+              "name": "Times of Israel（ライブブログ）",
+              "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
+            }
+          ],
+          "publishedAt": "2026-12-12T22:40:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "storyId": "israel-new-government",
+          "id": "2026-12-12-2240-03"
+        },
+        {
+          "category": "tech",
+          "title": "中国系ハッカー集団がAIフレームワーク「ARTEX」で約290組織を標的に　クラウドストライクが調査結果を更新",
+          "summary": "米サイバーセキュリティ大手クラウドストライクは10日、中国系とされる攻撃者「VAPOR PANDA」が、公開されているAI攻撃用フレームワーク「ARTEX」を使い、約60の国・地域の約290組織を標的にしたとする調査結果を公表しました。標的は政府省庁や外務省、防衛、半導体、製薬、重要鉱物、通信、米シンクタンクなどです。10月公表時は200超の組織とされていました。数字は標的にした組織の数で、侵入が確認された数ではありません。\n\n同社によると、AIエージェントが複数の標的に並行して侵入を試み、自らコードを書き、脆弱性をその場で調べながら動きました。確認できた範囲で、LLMの呼び出しは少なくとも約36万回、速いケースでは6〜16時間で標的の1つでコードを実行できたといいます。操作したのは1人とみられ、約200件の短い中国語の指示を出していたとされ、使われたLLMは主にDeepSeekでした。AIで攻撃の規模と速度が上がる一方、防御側にも対応が求められるとしています。",
+          "sources": [
+            {
+              "name": "CrowdStrike",
+              "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896"
+            },
+            {
+              "name": "Cybersecuritynews",
+              "url": "https://cybersecuritynews.com/artex-ai/"
+            }
+          ],
+          "publishedAt": "2026-12-12T22:40:00+09:00",
+          "topics": [
+            "security",
+            "ai",
+            "china"
+          ],
+          "id": "2026-12-12-2240-04",
+          "imageUrl": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-2210",
       "edition": "update",
@@ -7648,6 +7754,15 @@
   ],
   "stories": [
     {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
+      "category": "world",
+      "updatedAt": "2026-12-12T22:40:00+09:00",
+      "articleCount": 6,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げ観測と円安",
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。円相場は11日に一時1ドル＝161円台後半と約4カ月ぶりの円安水準となり、財務相は必要なら措置を取る考えを示しました。会合に向けた市場の見方が注目されます。",
@@ -7673,15 +7788,6 @@
       "updatedAt": "2026-12-12T13:39:00+09:00",
       "articleCount": 9,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-    },
-    {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
-      "category": "world",
-      "updatedAt": "2026-12-12T08:54:00+09:00",
-      "articleCount": 5,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
       "id": "ukraine-ceasefire-attacks",
