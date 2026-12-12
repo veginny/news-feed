@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T15:40:39+09:00",
+  "updatedAt": "2026-12-12T16:10:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,121 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1610",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T16:10:00+09:00",
+      "markets": "",
+      "highlight": "津田塾大の萱野稔人教授、愛知県知事選に立候補表明　現職の大村知事は5選を目指す",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "津田塾大の萱野稔人教授、愛知県知事選に立候補表明　現職の大村知事は5選を目指す",
+          "summary": "津田塾大の萱野稔人教授（56）は12日、名古屋市内で記者会見を開き、任期満了に伴う来年の愛知県知事選に立候補すると表明しました。共同通信が伝えました。萱野氏は岡崎市出身で、公共哲学が専門です。名古屋の民放番組などにコメンテーターとして出演しています。\n\n知事選は2027年1月21日告示、2月7日投開票の予定で、日本経済新聞が伝えています。中日新聞によると、現職の大村秀章知事（66）は5選を目指しており、自民、国民民主、立憲民主、公明の各党に推薦を求めています。自民党の県議団は大村氏を支持する方針でまとまっていますが、萱野氏は自民党や国民民主党にも支援を求めていたとされます。党本部の対応が与野党の相乗り構図にどう影響するかが、今後の焦点です。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15369476.html"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOFD105H40Q6A211C2000000/"
+            },
+            {
+              "name": "中日新聞",
+              "url": "https://www.chunichi.co.jp/article/1351859"
+            }
+          ],
+          "publishedAt": "2026-12-12T15:14:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "id": "2026-12-12-1610-01",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4010529010122026000000-2.jpg?auto=compress&bg=FFFF&fill=blur&fit=fill&fm=jpg&h=630&w=1200&s=27a7262c42a7e271d9c7675a8877a635"
+        },
+        {
+          "category": "world",
+          "title": "米原子力空母ジョージ・ワシントン、横須賀に帰港　5月出港、対イラン作戦で海上封鎖の任務",
+          "summary": "米海軍の原子力空母ジョージ・ワシントンが12日午前、拠点とする神奈川県の横須賀基地に帰港しました。5月下旬の出港から約7カ月ぶりです。産経新聞（共同配信）によると、太平洋や南シナ海での活動を経て8月に中東へ移り、11月まで対イランの海上封鎖などの任務にあたりました。艦長のニコラス・デリオ大佐は乗組員の献身に誇りを示したと伝えられています。\n\n米海軍の説明では、同艦は来春ごろまで停泊してメンテナンスに入り、艦載機は岩国基地と厚木基地に戻りました。前方展開の空母が中東に派遣されたため、西太平洋の海軍戦力が手薄になっているとの指摘が出ていました。USNIニュースは、通常の約90日間の哨戒を年2回行う運用に比べて前例のない長さだったと伝えています。",
+          "sources": [
+            {
+              "name": "産経ニュース（共同）",
+              "url": "https://www.sankei.com/article/20261212-QSWUTIPGLBIGJFRQKVZI4OOQRU/"
+            },
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554733.html"
+            },
+            {
+              "name": "USNI News",
+              "url": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol"
+            }
+          ],
+          "publishedAt": "2026-12-12T13:39:00+09:00",
+          "topics": [
+            "security",
+            "us",
+            "diplomacy"
+          ],
+          "storyId": "iran-war-hormuz-oil",
+          "id": "2026-12-12-1610-02",
+          "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+        },
+        {
+          "category": "world",
+          "title": "米ウィスコンシン州ミルウォーキーのイスラム教施設で銃撃、1人死亡　警察は「イスラム教徒社会への標的型攻撃」",
+          "summary": "米ウィスコンシン州ミルウォーキーのイスラム教施設「イスラミック・ダワ・センター」で11日午後1時15分ごろ（現地時間）、銃撃があり、1人が死亡、1人が負傷しました。警察のジェフリー・ノーマン本部長は、イスラム教徒社会を狙った標的型の攻撃だとの見方を示しました。礼拝が行われていた時間帯で、容疑者は車から降りるとすぐに発砲したといいます。\n\nCBSニュースなどによると、容疑者は19歳の男で、鉤十字（スワスチカ）のついた防弾装備を身に着け、複数の銃を所持していました。現場にいた別の武装した人物が発砲して容疑者を制止し、容疑者は病院で死亡しました。警察はこの人物の行動で被害の拡大が防がれたと述べ、ABCニュースは施設の関係者だと伝えています。亡くなったのは21歳のデビッド・オルストンさんと家族が説明しています。当局関係者は、容疑者がネオナチ思想に言及する文章を投稿し、銃撃をライブ配信しようとしたと説明しており、捜査が続いています。",
+          "sources": [
+            {
+              "name": "CBSニュース",
+              "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro"
+            }
+          ],
+          "publishedAt": "2026-12-12T10:42:00+09:00",
+          "topics": [
+            "us",
+            "security"
+          ],
+          "id": "2026-12-12-1610-03",
+          "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/e3cdb22c-2fcf-4f96-a270-4e399f02bee9/thumbnail/1200x630/7be87bd99f419508001998b32f171d08/ap26345777674491.jpg"
+        },
+        {
+          "category": "world",
+          "title": "FIFA、米政権の意向でW杯前に警備責任者を解任と英紙報道　インファンティノ会長も承認、和解金は約6700万円",
+          "summary": "国際サッカー連盟（FIFA）が米トランプ政権の意向を受け、今夏のワールドカップ北中米3カ国大会の前に警備責任者を解任していたと、11日に英紙テレグラフとタイムズが報じました。産経新聞（共同配信）によると、警備責任者のデービッド・シーザー氏はバイデン前政権時代に国土安全保障省で働いていました。両者の関係を懸念したトランプ政権高官が解任を指示し、インファンティノ会長も承認したと、内部告発者のメールに記されていたということです。\n\n2025年に解任されたシーザー氏は「政治的な信条に基づく差別」を理由にFIFAを提訴し、計約41万5000ドル（約6700万円）の和解金を受け取ったと報じられています。W杯では、米国選手が受けた出場停止処分をめぐり、トランプ氏がインファンティノ会長に電話で見直しを求めたことを明らかにしており、FIFAの政治的中立性を疑問視する批判が出ていました。FIFAや米政権の反応は、報道の時点では確認できていません。",
+          "sources": [
+            {
+              "name": "産経ニュース（共同）",
+              "url": "https://www.sankei.com/article/20261212-JRFYZWUL3FKJTDAFREUJHG274M/"
+            },
+            {
+              "name": "テレグラフ",
+              "url": "https://www.telegraph.co.uk/football/2026/12/11/infantino-sacked-world-cup-security-official-orders-trump/"
+            },
+            {
+              "name": "タイムズ",
+              "url": "https://www.thetimes.com/sport/football/article/fifa-sacked-world-cup-official-under-orders-from-trump-adminstration-86p9j5m3s"
+            }
+          ],
+          "publishedAt": "2026-12-12T15:30:00+09:00",
+          "topics": [
+            "soccer",
+            "us"
+          ],
+          "id": "2026-12-12-1610-04",
+          "imageUrl": "https://www.sankei.com/resizer/v2/NO5OFY5DBVMLDAZU7EEZBIU4AQ.jpg?auth=c4107280891af2bdc8bdff9771d11df83621a1df9b056ee7cdeb106c4b53958b&quality=50&focal=1466%2C601&width=1200&height=675"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-1540",
       "edition": "update",
@@ -6869,6 +6984,15 @@
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261212at37S_ogp.jpg"
     },
     {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
+      "category": "world",
+      "updatedAt": "2026-12-12T13:39:00+09:00",
+      "articleCount": 9,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
       "id": "israel-new-government",
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
@@ -6894,15 +7018,6 @@
       "updatedAt": "2026-12-12T07:24:00+09:00",
       "articleCount": 8,
       "imageUrl": "https://cdn.image.st-hatena.com/image/scale/a78eb9db3fff9c2d3433c818d79cb918dc7181f9/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgaitamesk%2F20250206%2F20250206181331.jpg"
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
-      "category": "world",
-      "updatedAt": "2026-12-12T07:13:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://www.iranintl.com/images/ii/og-fallback.jpg"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
