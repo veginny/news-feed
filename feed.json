@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T14:12:42+09:00",
+  "updatedAt": "2026-12-12T14:35:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,149 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1440",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T14:40:00+09:00",
+      "markets": "",
+      "highlight": "エヌビディア、地域クラウド向けAIシステムの所有権を保持へ　対中流出対策で実質リース型に、最新「ベラ・ルービン」から適用",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "エヌビディア、地域クラウド向けAIシステムの所有権を保持へ　対中流出対策で実質リース型に、最新「ベラ・ルービン」から適用",
+          "summary": "米エヌビディアのジェンスン・ファンCEOは10日（米国時間）、米下院情報委員会の非公開公聴会向けに用意した声明で、地域クラウド事業者に提供するAIシステムについて、同社が耐用期間を通じて所有権を保持する新たな枠組みを採ると明らかにしました。同社は定期的な現地検査と、GPUの識別・所在を確認する「Fleet Intelligence」の導入、利用者（エンドユーザー）の開示、必要な米商務省の許可取得をクラウド事業者に求めます。最新世代の「ベラ・ルービン」から、直ちにこの枠組みでのみ提供するとしています。\n\nファン氏は声明で、同社製チップが中国に流出した事案を認めたうえで、「所有していないシステムはクラウド事業者が転売できない」と述べ、司法省が摘発した「メガスピード」をめぐる問題への対応になると説明しました。米司法省は先週、同社のサーバーを中国向けに転用する共謀の罪で3人を起訴したと報じられています。韓国メディアは、小規模クラウド事業者の初期投資負担が減る一方、サムスン電子やSKハイニックスのメモリー需要の見通しには不確実性もあると伝えており、今後は米議会や商務省との調整が注目されます。",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+            },
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
+            },
+            {
+              "name": "朝鮮日報（英語版）",
+              "url": "https://www.chosun.com/english/industry-en/2026/12/12/Q7ULHBKRJVF47NOAAEE3IN6AWU/"
+            },
+            {
+              "name": "Semiconductor Engineering",
+              "url": "https://semiengineering.com/chip-industry-week-in-review-167/"
+            }
+          ],
+          "publishedAt": "2026-12-12T00:45:00+09:00",
+          "topics": [
+            "ai",
+            "semiconductors",
+            "security"
+          ],
+          "id": "2026-12-12-1440-01",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200"
+        },
+        {
+          "category": "world",
+          "title": "中国の探査機「天問2号」、小惑星カモオアレワで試料採取　日米に続き3カ国目、帰還カプセルは2027年11月に地球へ",
+          "summary": "中国国家航天局（CNSA）は、探査機「天問2号」が5日に地球近傍の小惑星「カモオアレワ（2016 HO3）」の表面から試料を採取したと発表しました。直径約20メートルのこの天体は地球の準衛星として知られ、探査機は自転に合わせて降下し、ブラシと高速ガス噴射で物質を集めて再上昇したと伝えられています。小惑星の試料回収は、日本の「はやぶさ」「はやぶさ2」、米国の「オシリス・レックス」に続く3カ国目です。\n\n米メディアのユニバース・トゥデイによると、探査機は今後数カ月観測を続け、来年4月に帰路につき、2027年11月の地球近傍通過時に試料カプセルを分離する予定です。その後は主小惑星帯の活動小惑星311P/パンスターズへ向かい、2035年の到着を目指します。カモオアレワは月から飛び出した破片との説があり、試料の分析でその起源が明らかになるか注目されます。",
+          "sources": [
+            {
+              "name": "Universe Today",
+              "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
+            },
+            {
+              "name": "新華社（日本語）",
+              "url": "https://jp.news.cn/20261205/56442b4a2561478f989ad310defd7f96/c.html"
+            },
+            {
+              "name": "sorae",
+              "url": "https://sorae.info/space/20261207-tianwen-2.html"
+            }
+          ],
+          "publishedAt": "2026-12-12T11:05:00+09:00",
+          "topics": [
+            "space",
+            "science",
+            "china"
+          ],
+          "id": "2026-12-12-1440-02",
+          "imageUrl": "https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg"
+        },
+        {
+          "category": "domestic",
+          "title": "なでしこジャパン、女子W杯2027はG組でオランダ・メキシコ・アルジェリアと同組　初戦は6月28日のメキシコ戦",
+          "summary": "2027年サッカー女子ワールドカップ（ブラジル、6月24日開幕）の1次リーグ組み合わせ抽選会が11日（日本時間12日）、リオデジャネイロで行われ、FIFAランク5位のなでしこジャパンはG組に入り、オランダ（同9位）、メキシコ（同28位）、アルジェリア（同73位）と同組になりました。日本はポット1に入っていました。\n\n日本サッカー協会（JFA）などによると、日程は6月28日にメキシコ、7月3日にオランダ、7月8日にアルジェリアとの対戦です。スポーツ報知によると、過去の対戦成績はオランダに4勝1分け4敗、メキシコに8勝1分け1敗で、アルジェリアとは初対戦になります。日本は2011年ドイツ大会以来の優勝を目指しており、前回2023年大会は8強でした。",
+          "sources": [
+            {
+              "name": "スポーツ報知",
+              "url": "https://hochi.news/articles/20261212-OHT1T51004.html"
+            },
+            {
+              "name": "日本サッカー協会（JFA）",
+              "url": "https://jfa.jp/nadeshikojapan/womensworldcup2027/news/00037154/"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3151110"
+            }
+          ],
+          "publishedAt": "2026-12-12T02:40:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "id": "2026-12-12-1440-03",
+          "imageUrl": "https://hochi.news/images/2026/12/12/20261212-OHT1I51013-C.jpg"
+        },
+        {
+          "category": "domestic",
+          "title": "プロ野球、オフの戦力外・移籍が相次ぐ　オリックスが楽天戦力外の入江大樹を育成獲得、日本ハムは清宮虎多朗と育成再契約",
+          "summary": "オリックスは12日、楽天を戦力外となった入江大樹内野手（24）を育成選手として獲得したと発表しました。背番号は133で、一塁から三塁まで守れるユーティリティー選手です。2020年ドラフト5位で楽天に入団し、今季は自己最多の17試合に出場して打率2割8厘でした。球団本部長は「内野を全部守れる貴重な選手」と評価しています。\n\n日本ハムも同日、今オフに戦力外となっていた最速161キロ右腕の清宮虎多朗投手（26）と育成選手契約を結んだと発表し、背番号は115です。同投手は今年7月に支配下登録され、8月に2年ぶりの1軍登板を果たしていました。このほか、現役ドラフトで中日から移籍したオリックスの仲地礼亜投手は背番号67で入団会見を行い、広島からFAで加入したソフトバンクの森下暢仁投手も12日に入団会見に臨むなど、各球団の来季に向けた陣容づくりが進んでいます。",
+          "sources": [
+            {
+              "name": "日刊スポーツ（入江）",
+              "url": "https://www.nikkansports.com/baseball/news/202612120000488.html"
+            },
+            {
+              "name": "日刊スポーツ（清宮）",
+              "url": "https://www.nikkansports.com/baseball/news/202612120000645.html"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261212-4XO57GZF2VJF3AMGLNPMTKA4FE/"
+            },
+            {
+              "name": "サンスポ",
+              "url": "https://www.sanspo.com/sports/baseball/npb/"
+            }
+          ],
+          "publishedAt": "2026-12-12T13:48:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "id": "2026-12-12-1440-04",
+          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612120000488-w500_0.jpg"
+        },
+        {
+          "category": "business",
+          "title": "首都圏の中古マンション、成約件数は8カ月連続減・価格は7カ月連続下落　東京23区では値下げしても売れにくい状況",
+          "summary": "東日本不動産流通機構（レインズ）が10日に発表した2026年11月の首都圏中古マンション市場動向によると、成約件数は3,386件で前年同月比23.7％減と8カ月連続で前年を下回りました。1戸あたり平均成約価格は4,752万円（同8.7％下落）、1平方メートルあたり単価は75万800円（同8.7％下落）で、いずれも7カ月連続の下落です。一方、新規登録は1万9,276件（同31.4％増）、在庫は5万6,074件（同29.9％増）と積み上がっています。\n\n12日にはマイナビニュースが、マンションリサーチの調査として、東京23区で売出価格の値下げ率が都心5区だけでなく周辺18区でも上昇し、販売日数も長期化していると報じました。足立区や江戸川区でも在庫が増加に転じており、同調査は住宅ローン金利の上昇や購入者の借入可能額との乖離、価格下落への警戒感が取引を抑えている可能性を指摘しています。今後の市況の行方が注目されます。",
+          "sources": [
+            {
+              "name": "東京都宅建協会（レインズ発表の紹介）",
+              "url": "https://www.tokyo-takken.or.jp/re-port/83600"
+            },
+            {
+              "name": "マイナビニュース",
+              "url": "https://news.mynavi.jp/premium/article/20261212-5471939/"
+            }
+          ],
+          "publishedAt": "2026-12-12T07:00:00+09:00",
+          "topics": [
+            "real_estate"
+          ],
+          "id": "2026-12-12-1440-05",
+          "imageUrl": "https://news.mynavi.jp/premium/article/20261212-5471939/ogp_images/ogp.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-1425",
       "edition": "update",
