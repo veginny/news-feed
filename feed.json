@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T02:12:02+09:00",
+  "updatedAt": "2026-12-13T03:11:48+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-0315",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T03:15:00+09:00",
+      "markets": "",
+      "highlight": "EU環境相理事会、排出量取引制度の改革で合意できず　イタリアが阻止少数派を主導",
+      "articles": [
+        {
+          "id": "2026-12-13-0315-01",
+          "category": "world",
+          "title": "EU、排出量取引制度（ETS）の改革で合意できず　イタリアが阻止少数派を主導、協議は来年に持ち越し",
+          "summary": "EU加盟国の環境相は12日未明（現地時間）、域内の排出量取引制度（ETS）の改革案で合意に至りませんでした。ロイター通信によると、イタリアが阻止少数派を主導して、議長国アイルランドの妥協案の承認を妨げました。ETSは発電所や工場、航空・海運会社に二酸化炭素の排出に見合う排出枠の購入を求める制度で、EU域内の排出量の約4割をカバーします。改革案は欧州委員会が7月に提案し、制度を2030年代に延長してEUの2040年に純排出90%削減の目標と整合させることを狙っています。\n\nイタリア首相府は、妥協案が欧州企業の競争力を守るには不十分だと判断したと説明しました。ピケット・フラティン環境相は、時間を求めることは脱炭素目標を弱めることではなく、各国の利害を考慮して目標を達成するためだと述べました。報道によると、無償排出枠の廃止時期や維持の条件などが争点でした。協議は2027年にやり直しとなり、複数の加盟国で予定される選挙が交渉をさらに難しくする可能性があります。EUの気候政策では、産業界から費用や競争力への影響を指摘する声が強まっています。",
+          "sources": [
+            {
+              "name": "Reuters（FMT配信）",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/13/italy-derails-eu-attempt-to-overhaul-carbon-market"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+            },
+            {
+              "name": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/pichetto-litalia-ferma-il-dossier-ets-guidando-le-minoranze-di-blocco_b5c648b1-c193-469b-b031-ed397ac0a8a1.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T00:04:00+08:00",
+          "topics": [
+            "energy",
+            "politics"
+          ],
+          "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/05/a367ad7d-italian-prime-minister-giorgia-meloni-22052025.webp"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-0215",
       "edition": "update",
