@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T10:09:48+09:00",
+  "updatedAt": "2026-12-12T10:40:17+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T10:42:00+09:00",
+      "markets": "",
+      "highlight": "ウクライナ南部ザポリージャで路線バス2台が攻撃、25人死亡　ゼレンスキー氏は「残虐かつ常軌を逸した攻撃」と非難",
+      "articles": [
+        {
+          "id": "2026-12-12-1040-01",
+          "category": "world",
+          "title": "ウクライナ南部ザポリージャで路線バス2台が攻撃、25人死亡　ゼレンスキー氏は「残虐かつ常軌を逸した攻撃」と非難",
+          "summary": "ウクライナ南部ザポリージャで11日、路線バスなどがロシア軍に相次いで攻撃されました。読売新聞はキーウ・インディペンデントの報道として、少なくとも25人が死亡し16人が負傷したと伝えています。TBSによると、ウクライナ非常事態庁がバス2台への攻撃による被害を発表しました。ゼレンスキー大統領はSNSで「まったくもって無分別で野蛮な攻撃だ」とロシアを非難しています。\n\nロシア側の説明は、ここで確認した報道には見当たりません。トランプ米大統領が両首脳と協議して年末年始などの一時停戦で合意した（ウクライナ側は支持を表明）のと同じ日に起きた攻撃で、停戦の実効性や、今後の和平協議への影響が注目されます。",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/world/20261212-GYT1T00082/"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3152787"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1170095"
+            }
+          ],
+          "publishedAt": "2026-12-12T08:16:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261212-GYT1I00084-1.jpg?type=ogp"
+        },
+        {
+          "id": "2026-12-12-1040-02",
+          "category": "world",
+          "title": "米中央軍、対イラン海上封鎖で商船170隻を迂回　ホルムズ海峡の通航は開戦前より約8割少ない状態",
+          "summary": "米中央軍（CENTCOM）は11日、イランに対する海上封鎖を「厳格に執行している」とXに投稿し、これまでに商船170隻を迂回させたと明らかにしました。英海事貿易機関（UKMTO）が11日に公表した週次の概況では、ホルムズ海峡の船舶通航は紛争前の水準より約80％少ない状態が続いています。中央軍はUSS デケーターの艦上から飛び立つ哨戒ヘリの映像も公開しました。\n\n米国は海運業界との会合でも海峡の通航増加を促しており、ジェトロは業界が慎重な姿勢だと伝えています。米エネルギー省のライト長官は、機雷の問題は「ゼロリスクではない」と述べたと中国メディアが報じました。原油の主要な輸送路の混乱が続くため、エネルギー価格や海運コストへの影響が引き続き焦点です。",
+          "sources": [
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
+            },
+            {
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/202612115232"
+            },
+            {
+              "name": "ジェトロ",
+              "url": "https://www.jetro.go.jp/biznews/2026/12/40b48cc67a0c1e61.html"
+            }
+          ],
+          "publishedAt": "2026-12-12T07:13:00+09:00",
+          "topics": [
+            "energy",
+            "us",
+            "security"
+          ],
+          "imageUrl": "https://www.iranintl.com/images/ii/og-fallback.jpg"
+        },
+        {
+          "id": "2026-12-12-1040-03",
+          "category": "markets",
+          "title": "来週は日銀会合で0.25％利上げが焦点　ドル円は161円台、円安けん制発言も相次ぐ",
+          "summary": "外為どっとコム総合研究所の見通しによると、来週の日銀金融政策決定会合では0.25％の利上げ（政策金利1.50％へ）がほぼ確実視されています。11日の東京市場でドル円は161.35円前後〜161.71円前後の狭い範囲で推移し、日経平均は2249円43銭安の5万7564円61銭で終えました。エヌスケールのデータセンター建設一時停止を受け、AI・半導体関連株が売られたためです。\n\n11日午前には三村財務官が「行き過ぎた動きは当然是正される」と述べ、片山財務相も「必要があればいつでも躊躇なく果断な措置を取る」と強調しました。米11月CPIでインフレの高止まりが意識され、来年1月会合での米利上げ確率は8割弱まで高まっているとされます。会合後に円売りが強まれば162円台で介入警戒が高まる、というのが同研究所の見方ですが、予測であり結果は確定していません。",
+          "sources": [
+            {
+              "name": "外為どっとコム マネ育チャンネル",
+              "url": "https://www.gaitame.com/media/entry/2026/12/11/185040"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOFL1109GTR11C26A2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-11T18:50:00+09:00",
+          "topics": [
+            "rates_fx",
+            "stocks"
+          ],
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/a78eb9db3fff9c2d3433c818d79cb918dc7181f9/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgaitamesk%2F20250206%2F20250206181331.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-1010",
       "edition": "update",
