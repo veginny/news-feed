@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T01:09:07+09:00",
+  "updatedAt": "2026-12-13T02:12:02+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,69 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-0215",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T02:15:00+09:00",
+      "markets": "",
+      "highlight": "ベルギーのデ・ウェーフェル首相が辞任、国王が受理",
+      "articles": [
+        {
+          "id": "2026-12-13-0215-01",
+          "category": "world",
+          "title": "ベルギーのデ・ウェーフェル首相が辞任、国王が受理　2027年度予算で連立が合意できず",
+          "summary": "ベルギーのバルト・デ・ウェーフェル首相（N-VA）が12日、2027年度予算の枠組みで5党連立が合意に至らなかったとして辞任し、フィリップ国王がこれを受理しました。政権は暫定の職務執行内閣となり、新政権が発足するまで暫定予算で運営されます。報道によると、2029年までに財政赤字を約100億ユーロ削減する案をめぐり調整がつかず、ブリュッセル・タイムズ紙は社会党系のヴォーリットと改革運動（MR）が交渉の停滞要因として名指しされたと伝えています。\n\n連立の組み替えも理論上は可能ですが、公式発表では検討が示されておらず、2027年前半の早期総選挙が有力との見方が出ています。同紙が引く世論調査では、総選挙になればMRとN-VAが議席を減らす可能性があるとされます。ベルギーは新政権の発足に長い時間がかかってきた歴史があり、財政再建の遅れが続くことが懸念されます。",
+          "sources": [
+            {
+              "name": "Brussels Times",
+              "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
+            },
+            {
+              "name": "POLITICO Europe",
+              "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/"
+            }
+          ],
+          "publishedAt": "2026-12-13T02:15:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "imageUrl": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/12/GettyImages-2308299313-scaled.jpg"
+        },
+        {
+          "id": "2026-12-13-0215-02",
+          "category": "world",
+          "title": "トランプ氏、G20に合わせ習主席と少人数の夕食会　米高官「発表は見込まず」、貿易休戦の延長が焦点",
+          "summary": "米ホワイトハウスは12日、トランプ大統領が米フロリダ州マイアミで開かれるG20首脳会議に合わせ、習近平国家主席を少人数の二国間夕食会に招くと発表しました。アナトリア通信によると、夕食会は火曜日夜にトランプ氏のドラル・マイアミ・リゾートで開かれ、先月の深圳での昼食会への返礼と位置づけられています。ホワイトハウス報道官代理は、深圳の時と同様に「発表は見込んでいない」と述べました。\n\n米政府高官は記者団に、来年1月10日に期限を迎える米中の貿易休戦について、中国による米農産物の購入増加や重要鉱物の供給維持の取り組みを踏まえ、「延長しない理由はない」との期待を示しました。夕食会は現行の通商合意の「現状確認」になる見通しで、AIも一般的な形で話題になりうるとされます。輸出規制は交渉対象ではなく国内問題だとも述べ、中国で拘束された米国人の解放を引き続き重視する考えも示しました。",
+          "sources": [
+            {
+              "name": "アナトリア通信",
+              "url": "https://aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
+            },
+            {
+              "name": "Reuters（Investing.com配信）",
+              "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"
+            }
+          ],
+          "publishedAt": "2026-12-13T02:15:00+09:00",
+          "topics": [
+            "us",
+            "china",
+            "diplomacy"
+          ],
+          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_cb666c9a439e3a9d6dd358571f46a0ba.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-0110",
       "edition": "update",
