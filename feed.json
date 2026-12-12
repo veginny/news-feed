@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T07:34:38+09:00",
+  "updatedAt": "2026-12-13T08:13:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-0815",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T08:15:00+09:00",
+      "markets": "",
+      "highlight": "カナダとインドが自由貿易協定の交渉妥結を発表",
+      "articles": [
+        {
+          "id": "2026-12-13-0815-01",
+          "category": "world",
+          "title": "カナダとインド、自由貿易協定の交渉妥結を発表　関税を貿易の95%超で削減・撤廃、モディ首相のカナダ訪問中",
+          "summary": "カナダのカーニー首相は12日、訪問中のインドのモディ首相との会談にあわせ、インドとの自由貿易協定（包括的経済連携協定、CEPA）の交渉が妥結したと発表しました。AP通信によると、貿易額の95%超を対象に関税を引き下げるか撤廃する内容です。\n\nインドの経済紙ミントなどによると、カナダ側は関税品目の97.77%（貿易額の99.64%）で関税を撤廃し、インド側は品目の約84%で関税を引き下げ、うち約77%を最長10年かけて無税にします。正式な署名は2027年になる見込みです。両国は近年、外交関係が冷え込んでいましたが、今回の妥結は関係改善と貿易の多角化を進める動きとして注目されています。米国の関税政策が各国の通商戦略に影響を与えるなか、他国との協定を急ぐ流れの一つとも言えます。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
+            },
+            {
+              "name": "Mint",
+              "url": "https://www.livemint.com/economy/india-canada-free-trade-agreement-bilateral-trade-india-exports-11797003524330.html"
+            },
+            {
+              "name": "CBC",
+              "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
+            }
+          ],
+          "publishedAt": "2026-12-13T07:00:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/600x338/PTI06-18-2025-000030B-0_1750220653430_1797040468023_CUYL_d78b32f9-5f43-4579-97f1-6b22450531a3_m2Hi.jpg"
+        },
+        {
+          "id": "2026-12-13-0815-02",
+          "category": "world",
+          "title": "テルアビブで新政権への抗議デモと支持集会が同時開催　ネタニヤフ氏が参加呼びかけ、警察は16人を逮捕",
+          "summary": "イスラエルの商都テルアビブで12日夜、10日に発足したアイゼンコット新政権への抗議デモと支持集会が同時に開かれました。共同通信とAFP通信によると、アラブ系政党の協力を得て発足した新政権を批判するネタニヤフ前首相が動画で参加を呼びかけ、数千人が集まりました。\n\nAFPによると、デモ参加者の一部は高速道路を封鎖し、警察は放水で解散させました。警察は「暴力的な騒乱や投石、警察官への暴行」を理由に16人を逮捕したと発表しています。デモでは「アラブ人に死を」という声が上がったとAFPやハーレツが伝えました。数百メートル先の「人質広場」では、支持者が「変革に賛成、憎しみには反対」と書かれた横断幕を掲げて政権発足を祝いました。政権交代後のイスラエル社会の分断が表れた形で、新政権は連立の運営という課題を抱えています。",
+          "sources": [
+            {
+              "name": "産経ニュース（共同通信）",
+              "url": "https://www.sankei.com/article/20261213-R24PTMWAMFLKLA5Y4MXJJTY45I/"
+            },
+            {
+              "name": "Al-Monitor（AFP）",
+              "url": "https://www.al-monitor.com/originals/2026/12/thousands-join-tel-aviv-rallies-and-against-new-israeli-government"
+            }
+          ],
+          "publishedAt": "2026-12-13T07:10:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://www.sankei.com/resizer/v2/VNY2VJSAL5IJVN7A7WZCLES6GM.jpg?auth=7c1a54a83ff2183e53e2d655dbd76f8adab6025c566bb0b5dd4e590888689319&quality=50&focal=3131%2C1329&width=1200&height=675"
+        },
+        {
+          "id": "2026-12-13-0815-03",
+          "category": "domestic",
+          "title": "東京・足立区の環七交差点でトラックと乗用車が衝突、6人けが　乗用車の複数人が逃走後に警察署へ出頭、ひき逃げ事件として捜査",
+          "summary": "13日午前1時前、東京都足立区大谷田の環状7号線の交差点で、対向してきた乗用車が右折しようとしたトラックに衝突する事故がありました。警視庁によると、トラックを運転していた30代の男性と、乗用車に乗っていた10代を含む5人の計6人がけがをして病院に搬送されました。\n\n乗用車には定員を超える6人以上が乗っていたとみられ、複数人が現場から逃走しましたが、その後、警察署に出頭してきたということです（フジテレビ、日本テレビ）。警視庁は、ひき逃げ事件として出頭した人物から詳しく事情を聴き、事故の詳しい原因を調べています。けがの程度は報道の時点では明らかになっていません。",
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/dcaddf85cfc9496b85f8551108ae49b3"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1170487"
+            }
+          ],
+          "publishedAt": "2026-12-13T06:40:00+09:00",
+          "topics": [],
+          "imageUrl": "https://news.ntv.co.jp/images/society-thumbnail.jpg"
+        },
+        {
+          "id": "2026-12-13-0815-04",
+          "category": "domestic",
+          "title": "プレミアリーグ、リバプール対リーズは0-0　田中碧が先発し80分間プレー、守備と左サイドからのクロスで存在感",
+          "summary": "イングランド・プレミアリーグ第15節が12日（現地時間）に行われ、リバプールとリーズが0-0で引き分けました。FOOTBALL ZONEによると、国際日程の過密なリバプールは序盤から動きが重く、リーズが試合を優位に進めましたが、ガクポやイサクらの決定機を含め、双方とも得点に至りませんでした。\n\n日本代表の田中碧はボランチで先発し、後半35分に交代するまで80分間プレーしました。中盤の守備に加え、後半には左サイドから決定的なクロスを送ったと伝えられています。この結果、両チームは勝ち点1を分け合いました。同じ週末、ドイツ1部ではボルシアMG対フランクフルトが2-2で引き分け、堂安律は後半29分から途中出場しましたが得点やアシストはありませんでした。",
+          "sources": [
+            {
+              "name": "FOOTBALL ZONE（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/bc8153c8c5d9afc58f42e3b3aa2a6161041de24c"
+            },
+            {
+              "name": "共同通信（dメニューニュース）",
+              "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/sports/kyodo_nor-2026121301000118?fm=latestnews"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/GCO2026121301000134.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T07:04:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00690321-soccermzw-000-4-view.jpg?exp=10800"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-0745",
       "edition": "update",
@@ -8534,6 +8636,15 @@
   ],
   "stories": [
     {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
+      "category": "world",
+      "updatedAt": "2026-12-13T07:10:00+09:00",
+      "articleCount": 7,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
@@ -8550,15 +8661,6 @@
       "updatedAt": "2026-12-13T05:42:00+09:00",
       "articleCount": 8,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
-    },
-    {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
-      "category": "world",
-      "updatedAt": "2026-12-12T22:40:00+09:00",
-      "articleCount": 6,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
       "id": "boj-hike-yen-weakness",
