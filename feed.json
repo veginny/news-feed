@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T12:07:46+09:00",
+  "updatedAt": "2026-12-12T12:34:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,56 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-12-1245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-12T12:45:00+09:00",
+      "markets": "",
+      "highlight": "日立、Sakana AIとサイバー防御で提携　重要インフラの脆弱性対策にAIを活用、セキュリティー売上高を30年代前半に5000億円へ",
+      "articles": [
+        {
+          "id": "2026-12-12-1245-01",
+          "category": "business",
+          "title": "日立、Sakana AIとサイバー防御で提携　重要インフラの脆弱性対策にAIを活用、セキュリティー売上高を30年代前半に5000億円へ",
+          "summary": "日立製作所は11日、AI開発のSakana AI（東京・港）とサイバー防御分野で提携すると発表しました。日経新聞によると、Sakana AIの専門モデル「Sakana Fugu Cyber」と日立の制御システムの知見を組み合わせ、金融システムや送配電設備などの重要インフラで、脆弱性の発見から影響分析、修復までを支援します。2027年春公開予定の新モデル「Sakana Sawara」でも協業し、国内で安全に運用できる「ソブリン（主権）AI」の基盤としての活用を検討します。\n\n日立はサイバーセキュリティー事業の売上高を30年代前半にも現在の約2倍の5000億円へ引き上げる目標を示し、専門人材も150人から500人に増やす計画です。同社は米アンソロピックや米オープンAIとも連携しており、用途に応じて各社のAIを使い分けて顧客に提供する構えです。重要インフラへのAI活用が、防御と国産AI基盤の両面で進む動きとして注目されます。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC113CP0R11C26A2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-11T16:10:00+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "software"
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4017724011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.52&fp-y=0.3&h=630&w=1200&s=ed77e4c150379027fd995faa6622fa84"
+        },
+        {
+          "id": "2026-12-12-1245-02",
+          "category": "business",
+          "title": "スマホ端末の値引き「4万4000円上限」見直しへ　ドコモ・KDDI・ソフトバンクは緩和を要望、楽天モバイルは反対",
+          "summary": "総務省の専門委員会は12月1日、電気通信事業法第27条の3に基づく端末割引規制を議論し、現在は原則4万4000円までとされる上限の見直しが焦点になりました。ITmediaによると、ドコモは割引を12カ月に分割する案や、ARPU×営業利益率を毎月割り引く案を提示しました。KDDIは料金プランと連動した割引で、最大48カ月の割引期間に合理性があるとしています。\n\nソフトバンクは端末価格の上昇で現行上限では販売数量が下がると懸念し、海外では規制が少ないとして「原則規制なし」を提案しました。一方、楽天モバイルは通信と端末の一体提供に反対し、料金プランに連動させると不適切な勧誘や料金水準の上昇につながると主張しています。SIMのみ契約では、最大2万2000円の利益を最長1年で分割提供する見直しが2027年2月の施行を目指して準備されています。",
+          "sources": [
+            {
+              "name": "ITmedia Mobile",
+              "url": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html"
+            },
+            {
+              "name": "ケータイ Watch",
+              "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2161743.html"
+            }
+          ],
+          "publishedAt": "2026-12-10T19:26:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "imageUrl": "https://image.itmedia.co.jp/mobile/articles/2612/10/cover_news093.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-1215",
       "edition": "update",
