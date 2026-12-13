@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T04:13:50+09:00",
+  "updatedAt": "2026-12-14T05:11:08+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0510",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T05:10:00+09:00",
+      "markets": "",
+      "highlight": "中国の習近平主席がG20出席のため米マイアミに到着、15日夜にトランプ氏と今年4回目の首脳会談へ",
+      "articles": [
+        {
+          "id": "2026-12-14-0510-01",
+          "category": "world",
+          "title": "中国の習近平主席、G20出席のため米マイアミに到着　15日夜にトランプ氏と今年4回目の首脳会談、トランプ氏の出迎えはなし",
+          "summary": "中国の習近平国家主席は13日（現地時間）、主要20か国・地域首脳会議（G20サミット）に出席するため、米フロリダ州マイアミに到着しました。中国国営の新華社通信が伝え、共同通信は日本時間14日午前1時36分に報じました。習氏の訪米には、蔡奇・中央書記局書記や王毅外相、何立峰副首相らが同行しています。\n\nトランプ米大統領と習氏は、G20最終日の15日夜（日本時間16日朝）に、今年4回目となる首脳会談を予定しています。読売新聞によると、両首脳は来年1月10日に期限が迫る関税措置や重要鉱物の輸出規制をめぐる「貿易戦争」の休戦延長や、AIのリスク管理などについて協議する見通しです。香港英字紙サウスチャイナ・モーニングポストによると、空港でトランプ氏自身による出迎えはなく、読売新聞は今回が国賓訪問ではないことが理由とみられると伝えています。休戦延長について合意が発表されるかどうかが焦点です。",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/world/20261214-GYT1T00004/"
+            },
+            {
+              "name": "共同通信（沖縄タイムス）",
+              "url": "https://www.okinawatimes.co.jp/articles/-/1987753"
+            },
+            {
+              "name": "朝鮮ビズ",
+              "url": "https://biz.chosun.com/jp/jp-international/2026/12/14/ENIYDVI35ZDTRGAYKJHVYCMTN4/"
+            }
+          ],
+          "publishedAt": "2026-12-14T01:36:00+09:00",
+          "topics": [
+            "china",
+            "us",
+            "diplomacy"
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261214-GYT1I00005-1.jpg?type=ogp"
+        },
+        {
+          "id": "2026-12-14-0510-02",
+          "category": "world",
+          "title": "久保建英が今季初のフル出場でPK獲得、ソシエダがヘタフェに2-0　リーグ戦4連敗を止める",
+          "summary": "スペイン1部リーグ第16節で、日本代表MF久保建英が所属するレアル・ソシエダは現地時間13日、ホームでヘタフェに2-0で勝ちました。久保は2試合連続で先発し、今季初めてフル出場しました。\n\n前半36分にカルロス・ソレールが先制点を挙げました。後半、久保がペナルティーエリア内に侵入して相手のハンドを誘い、PKを獲得。これをミケル・オヤルサバルが決めて2-0としました。ソシエダはリーグ戦の4連敗を止め、ヨーロッパリーグに続く公式戦連勝となりました。次節、ソシエダは19日にアウェーでバルセロナと対戦します。",
+          "sources": [
+            {
+              "name": "DAZN News（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/3d171cf70dcee0ef12ea28de1bcd78628711e8c1"
+            },
+            {
+              "name": "サッカーダイジェストWeb",
+              "url": "https://www.soccerdigestweb.com/news/detail/id=200821"
+            }
+          ],
+          "publishedAt": "2026-12-14T04:27:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00010005-dazn-000-1-view.jpg?exp=10800"
+        },
+        {
+          "id": "2026-12-14-0510-03",
+          "category": "domestic",
+          "title": "静岡・三島市長選、新人で元県議の伊丹雅治氏が初当選　5選を目指した現職・豊岡氏を破る、投票率は52.69%",
+          "summary": "任期満了に伴う静岡県三島市長選挙は13日に投開票され、無所属新人で元県議の伊丹雅治氏（50）が初当選しました。静岡朝日テレビによると、伊丹氏は1万7425票を獲得し、5選を目指した現職の豊岡武士氏（1万2187票）、元市議の石井真人氏（1万1572票）、元市議の本間雄次郎氏（4349票）を破りました。投票率は52.69%で、前回の44.97%を7.72ポイント上回りました。\n\n静岡新聞によると、伊丹氏は自民党県連の推薦などを受けて組織戦を展開し、ふるさと納税の返礼品強化による市の「稼ぐ力」の向上や、三島駅南北自由通路の実現、世代交代などを訴えました。朝日新聞は、老朽化した市役所本庁舎の移転建設計画が最大の争点だったと伝えています。",
+          "sources": [
+            {
+              "name": "静岡朝日テレビ",
+              "url": "https://look.satv.co.jp/content_news/politics_economic/105506"
+            },
+            {
+              "name": "静岡新聞",
+              "url": "https://news.at-s.com/article/2119443"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de90998"
+            }
+          ],
+          "publishedAt": "2026-12-13T23:24:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://look.satv.co.jp/wp/wp-content/uploads/2026/12/e1e860335fee34bfc7a867058be804d7.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-0425",
       "edition": "update",
@@ -10010,119 +10093,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0505",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T05:05:00+09:00",
-      "markets": "米国（10日終値）ダウ 4万9348ドル（−2.73%）／S&P500 7071.90（−2.57%）／ナスダック100 2万6105（−2.78%）",
-      "highlight": "米国株が大幅下落、S&P500は2.57%安で終了",
-      "articles": [
-        {
-          "id": "2026-12-11-0505-01",
-          "category": "markets",
-          "title": "米国株、CPI後に大幅下落　S&P500は2.57%安、ダウは1300ドル超下げ",
-          "summary": "10日の米国株式市場は主要指数がそろって大きく下落して取引を終えました。集計によるとS&P500は2.57%安の7071.90、ダウ平均は2.73%安の4万9348ドル、ナスダック100は2.78%安で、半導体株指数SOXは3.67%下げました。\n\n11月の消費者物価指数（CPI）が前年同月比3.7%と高止まりしたことや、FRBが前日に利上げを決め2027年にも追加利上げを示したことが重荷になったと報じられています。あわせて、AI向けデータセンター事業者エヌスケールが米ウェストバージニア州の建設計画を資金面の問題で一時停止したことも、AI関連投資への警戒を強めました。AP通信などは「ほぼ総崩れ」と伝えています。今後は利上げ観測とAI投資の持続性が相場の焦点で、11日の日本市場への影響も注目されます。",
-          "sources": [
-            {
-              "name": "Yahoo Finance",
-              "url": "https://currently.att.yahoo.com/finance/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html?_guc_consent_skip=1796932135"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
-            }
-          ],
-          "publishedAt": "2026-12-11T05:00:00+09:00",
-          "topics": [
-            "stocks",
-            "ai"
-          ],
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/c5f2088ae5b7470e70d00ac5ffab06306cfca9ed58efd3ff3d141d281e5bc6ec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0d11572d-83cd-4597-a514-45d8ddd169d6",
-          "storyId": "markets-ai-funding-fed-hikes"
-        },
-        {
-          "id": "2026-12-11-0505-02",
-          "category": "tech",
-          "title": "スペースX、機密衛星「NROL-53」の打ち上げを延期　11日に再設定",
-          "summary": "スペースXは10日、米国家偵察局（NRO）の機密ペイロードを積んだファルコン9「NROL-53」の打ち上げを見合わせました。カリフォルニア州ヴァンデンバーグ宇宙軍基地の立ち入り禁止海域に船が入ったためで、同社はXで「本日は中止し、11日（金）を目標にする」と発表しています。\n\n新たな打ち上げ時刻は現地11日午前6時（日本時間11日午後11時）以降とされています。NROの衛星打ち上げは詳細が公表されないことが多く、スペースXは近年、安全確保のため海域の管理が打ち上げ運用の重要な要素になっています。",
-          "sources": [
-            {
-              "name": "Starlust",
-              "url": "https://starlust.org/spacex-scrubs-nrol-53-mission-after-errant-boat-enters-keep-out-zone-launch-rescheduled-for-december-11/"
-            },
-            {
-              "name": "Spaceflight Now",
-              "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
-            },
-            {
-              "name": "SpaceX",
-              "url": "https://www.spacex.com/launches/nrol53"
-            }
-          ],
-          "publishedAt": "2026-12-11T03:00:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "imageUrl": "https://media.pubninja.com/articles/brand-7/covers/1796928456230_9975143def88.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-0420",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T04:20:00+09:00",
-      "markets": "",
-      "highlight": "トランプ氏、来年1月期限の米中貿易休戦を「延長する」　来週のG20で習主席と会談へ",
-      "articles": [
-        {
-          "category": "world",
-          "title": "トランプ氏、来年1月期限の米中貿易休戦を「延長する」　来週のG20で習主席と会談へ",
-          "summary": "トランプ米大統領は10日、ホワイトハウスで記者団に、2027年1月10日に期限を迎える中国との貿易戦争の「休戦」について、「延長する。さらに良い条件にするつもりだ」と述べました。中国との関係は「非常に良好」とし、中国が米国産大豆を大量に購入することをすでに約束していると主張しました。延長幅などの詳細には触れていません（日本経済新聞）。\n\n休戦は、米中が関税の引き上げなどを見送ることで合意した取り決めです。14〜15日に米フロリダ州で開かれるG20首脳会議にあわせ、トランプ氏は習近平国家主席と今年4回目となる首脳会談を行う予定で、休戦の扱いが主要テーマになるとみられます。日経は、延長幅などをめぐって米中間に意見の隔たりがあると伝えており、閣僚級協議も含めて詰める見通しです。中国側の反応は今回の報道では確認できていません。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121001482"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554321.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOGN10CTB0Q6A211C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-10T23:48:00+09:00",
-          "id": "2026-12-11-0420-01",
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds40_o.jpg"
-        },
-        {
-          "category": "world",
-          "title": "プーチン氏、年末の大規模会見でウクライナ戦争の終結時期示さず　東部ドンバス制圧は「不可避」と主張",
-          "summary": "ロシアのプーチン大統領は10日、恒例の年末の記者会見・国民との直接対話に臨み、ウクライナ戦争がいつ終わるのか問われても時期を示しませんでした。AFPによると、ドネツク州全域を制圧する方針を示し、「その後どうするかは複数の要因を踏まえて決める」と述べました。BBCは、戦闘のペースは「加速している」とし、東部ドンバスの制圧は「不可避」だと語ったと伝えています。「西側の支援者が支援をやめれば、紛争は数カ月で終わる」とも述べました。\n\nプーチン氏は今年だけでドネツク州でのウクライナの支配地域が18%から8%に減ったと主張しましたが、BBCは独立した推計ではウクライナが約20%を支配しており、ロシアの進軍は軍の説明より遅いと指摘しています。AFPによれば、カリーニングラード飛び地の防衛強化や核戦力の誇示にも言及し、NATOの欧州での展開縮小を含む「欧州安全保障」の広範な合意を米欧に求める姿勢も続けています。米国主導の和平協議は再開したものの停滞しており、次回日程は決まっていません。",
-          "sources": [
-            {
-              "name": "AFP",
-              "url": "https://www.afp.com/en/putin-gives-no-timeline-end-ukraine-war-marathon-news-conference"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cxvg2mq375leo"
-            }
-          ],
-          "publishedAt": "2026-12-10T11:27:00+09:00",
-          "id": "2026-12-11-0420-02",
-          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/8c61/live/6402a670-f4d6-11f1-a177-cdd300155b36.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10305,7 +10275,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
       "category": "world",
       "updatedAt": "2026-12-13T19:32:00+09:00",
-      "articleCount": 19,
+      "articleCount": 18,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -10332,7 +10302,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-13T13:53:00+09:00",
-      "articleCount": 16,
+      "articleCount": 15,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
