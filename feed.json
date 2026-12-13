@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T00:11:15+09:00",
+  "updatedAt": "2026-12-14T00:43:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0045",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T00:45:00+09:00",
+      "markets": "",
+      "highlight": "「消せない広告」への苦情が急増　NHKが報道、背景にクリック報酬型のネット広告の収益構造",
+      "articles": [
+        {
+          "id": "2026-12-14-0045-01",
+          "category": "domestic",
+          "title": "「消せない広告」への苦情が急増　NHKが報道、背景にクリック報酬型のネット広告の収益構造",
+          "summary": "NHKは14日、閉じるボタンが見つからない、押しにくいなどの「消せない広告」への苦情が急増していると報じました。見出しでは、背景にネット広告の収益構造があると指摘しています。日本広告審査機構（JARO）に寄せられた2025年度の苦情は1万2000件を超えて過去最多となり、その6割以上がネット広告に関するものだったと、TBSラジオが伝えています。\n\n日経新聞やTBSラジオによると、広告が押されるだけで掲載サイトに0.数円の報酬が入り、誘導先で契約や購入があれば数千円の報酬が出る仕組みがあり、短期の収益を優先して閉じにくい設計が使われやすいとされます。広告配信は入札で自動的に決まるため、サイト側が中身を選びにくい面もあります。日本には閉じるボタンの見せ方など画面設計そのものを規制する法律がなく、現状は業界の自主規制に頼っています。消費者庁は特定商取引法の見直しを検討しており、意見募集を行っていました。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide"
+            },
+            {
+              "name": "TBSラジオ",
+              "url": "https://www.tbsradio.jp/articles/113562/"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUD078P40X00C26A9000000/"
+            }
+          ],
+          "publishedAt": "2026-12-14T00:27:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg"
+        },
+        {
+          "id": "2026-12-14-0045-02",
+          "category": "domestic",
+          "title": "リーグワン第1節、静岡が東京ベイに33-32で逆転勝ち　東京ベイは終了間際のトライもゴールを外す",
+          "summary": "ラグビーのNTTリーグワン2026-27は13日、秩父宮ラグビー場で第1節が行われ、ヤマハ発動機の静岡ブルーレヴズが昨季準優勝のクボタスピアーズ船橋・東京ベイを33-32で下しました。スポーツ報知によると、東京ベイは前半を17-12でリードし、後半5分にはWTB根塚洸雅選手のハットトリックとなるトライで22-12と差を広げました。\n\n静岡は後半16分と20分に連続トライで26-22と逆転し、25分にもトライを加えて33-22としました。東京ベイは後半31分と40分にトライを返して1点差まで迫りましたが、40分のトライ後のゴールキックは決まらず、そのまま試合は終わりました。サンスポは静岡の日野剛志選手の逆転トライなどを伝えています。12日の開幕戦では前季王者の神戸がトヨタに敗れており、昨季上位勢が苦戦する立ち上がりとなっています。",
+          "sources": [
+            {
+              "name": "スポーツ報知",
+              "url": "https://hochi.news/articles/20261213-OHT1T51154.html"
+            },
+            {
+              "name": "サンスポ",
+              "url": "https://www.sanspo.com/article/20261213-EXY75WYXMRNVFHTZQMFMHW6ZYQ/"
+            },
+            {
+              "name": "リーグワン公式",
+              "url": "https://league-one.jp/schedule/"
+            }
+          ],
+          "publishedAt": "2026-12-13T16:33:00+09:00",
+          "topics": [],
+          "imageUrl": "https://hochi.news/images/2026/12/13/20261213-OHT1I51251-C.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-0010",
       "edition": "update",
@@ -10036,38 +10094,6 @@
           "id": "2026-12-11-0105-02",
           "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554316_1200.jpg",
           "storyId": "consumption-tax-cut"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-0040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T00:40:00+09:00",
-      "markets": "",
-      "highlight": "EU、デジタルユーロ創設で政治合意　2027年後半に試験運用、現金の受け入れ義務も",
-      "articles": [
-        {
-          "id": "2026-12-11-0040-01",
-          "category": "markets",
-          "title": "EU、デジタルユーロ創設で政治合意　2027年後半に試験運用、現金の受け入れ義務も",
-          "summary": "EU理事会と欧州議会は10日、欧州中央銀行（ECB）が発行するデジタルユーロの創設で政治的合意に達したと発表しました。個人にとって原則無料で、オンラインとオフラインの両方で支払いに使え、保有額には上限が設けられます。\n\n欧州の理事会によると、今回の包括案には、店舗や事業者にユーロの紙幣・硬貨の受け入れを原則義務づけ、加盟国に現金を使える環境の確保を求める内容も含まれます。現在のデジタル決済は国際カードブランドなど域外のインフラに依存する面があり、域内の決済の自立性を高めるねらいがあるとされています。2027年後半に12か月の実証試験が始まる予定で、正式な発行時期は法の施行後にECBが決めます。",
-          "sources": [
-            {
-              "name": "EU理事会（プレスリリース）",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261210-TJQHC2RKAFJVDJW4FTECAAAILI/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOGR1605S0W6A111C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-10T13:26:00+09:00",
-          "imageUrl": "https://www.sankei.com/resizer/v2/P2VXV2G6JJJ23B42IMKH3LZKFU.jpg?auth=0dd1f182f34eb55bd22b1caa754d86a2eac7ecf72b9a182448b00efc5c102b55&quality=50&focal=1230%2C1292&width=1200&height=675"
         }
       ]
     },
