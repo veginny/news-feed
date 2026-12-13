@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T10:12:52+09:00",
+  "updatedAt": "2026-12-13T10:42:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1050",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T10:50:00+09:00",
+      "markets": "",
+      "highlight": "バンス米副大統領、G20を前に企業幹部へ「グローバリズムの時代は終わった」",
+      "articles": [
+        {
+          "id": "2026-12-13-1050-01",
+          "category": "world",
+          "title": "バンス米副大統領、G20関連の経済人会合で「グローバリズムの時代は終わった」　移民政策を擁護、AIの利益は労働者にも分配を要請",
+          "summary": "バンス米副大統領は12日、フロリダ州ドラルのトランプ・ナショナル・ドラルで開かれたG20関連のビジネス・ラウンドテーブルに出席し、フォーチュン100の企業幹部らを前に「グローバリズムの時代は終わった」と述べました。AP通信によると、バンス氏はトランプ大統領の移民政策を擁護し、民主党議員にも国境開放や外国人労働者に頼るビザ制度への懐疑が広がっていると指摘したうえで、トランプ氏が議論に勝ったとして、40年前のレーガン元大統領になぞらえました。\n\nNBCニュースによると、バンス氏は成長率だけでは国民が恩恵を実感できているかは分からないと述べ、賃金は外国人を安く雇うことではなく米国人労働者と企業の交渉で決まるべきだとして、これらの政策を貫く考えを「経済愛国主義」と表現しました。政権が重視するAI（超知能）への期待にも触れ、その利益が経営陣だけでなく労働者にも行き渡るよう企業に求めたとされます。APは、バンス氏が10月にマイクロソフトなどを永住権の企業スポンサー制度の対象から外したことにも触れています。G20首脳会議は14〜15日に同じフロリダ州で開かれ、米国が自国中心の姿勢を強めるなかでの発言として、各国の受け止めが注目されます。NBCは2028年の大統領選出馬をめぐる臆測にも言及しています。",
+          "sources": [
+            {
+              "name": "AP通信（PBS NewsHour掲載）",
+              "url": "https://www.pbs.org/newshour/politics/watch-the-era-of-globalism-is-over-vance-tells-business-leaders-in-florida-ahead-of-g20-summit"
+            },
+            {
+              "name": "NBCニュース",
+              "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/vance-tells-us-executives-g20-era-globalism-over"
+            }
+          ],
+          "publishedAt": "2026-12-13T09:00:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261212-vance-g20-florida-ww-1457-978043.jpg"
+        },
+        {
+          "id": "2026-12-13-1050-02",
+          "category": "domestic",
+          "title": "兵庫・佐用町の養鶏場で火事、鶏舎1棟が全焼しひな約2万羽が焼ける　けが人なし、出火当時は無人",
+          "summary": "13日午前4時過ぎ、兵庫県佐用町西徳久の養鶏場「カワフジ佐用農場」から炎が出ていると、近くに住む56歳の女性から119番通報がありました。神戸新聞NEXTによると、県警たつの署が調べたところ、木造2階建ての鶏舎1棟が全焼し、食肉用のひな約2万羽が焼けました。けが人はなく、出火当時、養鶏場は無人だったということです。\n\nこの養鶏場には鶏舎が4棟あり、火災が起きた建物には、ひなの飼育に使う暖房器具が24台設置されていました。警察は詳しい出火原因を調べています。NHKも13日午前10時すぎにこの火災を伝えました。冬場は暖房の使用が増える時期で、暖房器具が原因かどうかは、現時点では明らかになっていません。",
+          "sources": [
+            {
+              "name": "神戸新聞NEXT",
+              "url": "https://www.kobe-np.co.jp/news/jiken/202612/0021132109.shtml"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90761"
+            },
+            {
+              "name": "47NEWS",
+              "url": "https://www.47news.jp/15371958.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T08:55:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "imageUrl": "https://i.kobe-np.co.jp/news/jiken/202612/img/a_21132110.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1020",
       "edition": "update",
