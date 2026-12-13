@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T23:10:54+09:00",
+  "updatedAt": "2026-12-13T23:43:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-2341",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T23:41:00+09:00",
+      "markets": "",
+      "highlight": "茨城県議選、全議席が確定　自民は10人が落選し目標の「全員当選」ならず",
+      "articles": [
+        {
+          "id": "2026-12-13-2341-01",
+          "category": "domestic",
+          "title": "茨城県議選、全議席が確定　自民は10人が落選し目標の「全員当選」ならず",
+          "summary": "任期満了に伴う茨城県議選（定数62）は13日夜に全議席が確定しました。共同通信によると、自民党は10人が落選し、目標としていた公認候補の全員当選は実現しませんでした。茨城県選管の集計では、投票率は39.69%でした。\n\n今回は32選挙区に99人が立候補し、うち10選挙区は無投票で計18人の当選が先に決まっていました。朝日新聞によると、県議会最大会派の自民は、改選前に3分の2にあたる41議席を占めており、2月の衆院選の勢いを維持できるかが焦点でした。国民民主党は県南のつくば市でも初めて候補を擁立し、参政党は前回に続く2度目の挑戦で県議会初議席をめざしていました。各党の最終的な獲得議席数は、確定値の公表を待つ必要があります。",
+          "sources": [
+            {
+              "name": "共同通信（下野新聞）",
+              "url": "https://www.shimotsuke.co.jp/articles/-/1477152"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVCW3CT9VCWOXIE00CM.html"
+            },
+            {
+              "name": "茨城県",
+              "url": "https://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/r8kengisen/r8kengisokuho.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T22:53:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://www.shimotsuke.co.jp/common/soon/images/digital/ogp-image.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-2310",
       "edition": "update",
