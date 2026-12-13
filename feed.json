@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T23:43:09+09:00",
+  "updatedAt": "2026-12-14T00:11:15+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0010",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T00:10:00+09:00",
+      "markets": "",
+      "highlight": "神奈川・逗子市長選、元市議の高野毅氏が初当選　投票率は46.36%",
+      "articles": [
+        {
+          "id": "2026-12-14-0010-01",
+          "category": "domestic",
+          "title": "神奈川・逗子市長選、元市議の高野毅氏が初当選　新人4人の争い、投票率は46.36%で過去2番目の低さ",
+          "summary": "神奈川県逗子市長選は13日に投開票され、無所属新人で元市議の高野毅氏（54）が初当選を確実にしました。産経ニュースによると、得票は高野氏が9807票、元市議の菊池俊一氏（56）が6327票、元市議の加藤秀子氏（63）が5590票、医療法人理事長の田宮秀次郎氏（76）が548票でした。いずれも無所属の新人4人による争いでした。\n\n投票率は46.36%で、前回2022年の51.07%を4.71ポイント下回り、朝日新聞によると1984年以降で2番目の低さです。神奈川新聞などによると、高野氏は退任する桐ケ谷覚市長の路線を引き継ぐ立場で、堅実な財政運営や自治体間の広域連携による事業費の削減、不登校の児童へのサポートなどを訴えました。菊池氏は総合病院の誘致、加藤氏は50億円の財源創出を掲げていました。",
+          "sources": [
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261213-A5JJPDPFGNOUDEYDB3QZGY2V64/"
+            },
+            {
+              "name": "神奈川新聞（カナロコ）",
+              "url": "https://www.kanaloco.jp/news/government/electiondata/article-1328553.html"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDF3R4QVDFULOB013M.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T23:20:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/DYHDT7ULD5C2PFPQNR7WFVZVRI.jpg?auth=77a86cbd9d23cce45b5a8f1581028e46099c9327647d6c5c16947c6eeeedb68a&quality=50&focal=639%2C318&width=1200&height=675"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-2341",
       "edition": "update",
@@ -10037,107 +10072,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0010",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T00:10:00+09:00",
-      "markets": "",
-      "highlight": "サムスンとグーグル、Gemini搭載の「インテリジェントアイウェア」を米韓で発売",
-      "articles": [
-        {
-          "id": "2026-12-11-0010-01",
-          "category": "tech",
-          "title": "サムスンとグーグル、Gemini搭載の「インテリジェントアイウェア」を米韓で発売",
-          "summary": "サムスン電子とGoogleは10日、Geminiを搭載したスマートグラス型の「インテリジェントアイウェア」を米国と韓国で発売しました。Gentle MonsterとWarby Parkerのデザイン計34種のうち30種を含むラインアップで、オンラインと店頭で購入できます。\n\nGoogleのブログによると、ハンズフリーでの音声アシスト、70以上の言語のリアルタイム翻訳、Googleアプリの情報に基づく回答などが使えます。サムスンは11月12日に12月10日発売と予告し、予約受け付けを始めていました。日本での発売時期はここで確認できた資料には記載がなく、AI搭載の眼鏡型端末が一般消費者向けに広がるかが今後の注目点です。",
-          "sources": [
-            {
-              "name": "Google（公式ブログ）",
-              "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/"
-            },
-            {
-              "name": "Samsung Mobile Press",
-              "url": "https://api.samsungmobilepress.com/press-releases/samsung-intelligent-eyewear-december-release-smarter-way-see-world/"
-            }
-          ],
-          "publishedAt": "2026-12-11T00:10:00+09:00",
-          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/social_share_BKlV3It.width-1300.png"
-        },
-        {
-          "id": "2026-12-11-0010-02",
-          "category": "world",
-          "title": "ベネズエラ政府と野党、米国後押しの第5回協議　選挙実施の見通しは立たず",
-          "summary": "ベネズエラ政府と野党代表団は10日、米国が後押しする協議の第5回会合を開きます。米国務長官はロイターなどによると、協議で年末か来年初めまでに新たな最高裁が生まれ、選挙に近づくとの期待を示しています。\n\nアルジャジーラによると、政府側は国会議長のホルヘ・ロドリゲス氏が代表を務め、野党側は2015年の国会議員で構成されます。マチャド氏やゴンサレス氏ら主要な野党指導者は今回も参加しません。専門家の間では、これまでの協議は政府改革や選挙実施に向けた進展が乏しいとの見方があり、協議が現政権を正当化するとの批判もあります。ベネズエラでは今年1月の米軍の作戦でマドゥロ大統領が拘束され、デルシー・ロドリゲス副大統領が暫定的に統治しています。",
-          "sources": [
-            {
-              "name": "Al Jazeera",
-              "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
-            },
-            {
-              "name": "FDD（ロイター報道の要約）",
-              "url": "https://www.fdd.org/overnight-brief/december-10-2026/"
-            }
-          ],
-          "publishedAt": "2026-12-10T12:00:00+09:00",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T180843Z_1431793930_RC2G4PAB4G1A_RTRMADP_3_VENEZUELA-PRISONERS-OPPOSITION-1796851095.jpg?resize=1920%2C1440"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-2345",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T23:45:00+09:00",
-      "markets": "米11月CPIは前年比3.7％で予想通り、米10年債利回り4.96％台、ドル円は161.30円まで上昇。",
-      "highlight": "伊藤忠、エア・ウォーターに950億円出資　議決権12.62％の筆頭株主に",
-      "articles": [
-        {
-          "id": "2026-12-10-2345-01",
-          "category": "business",
-          "title": "伊藤忠、エア・ウォーターに950億円出資　議決権12.62％の筆頭株主に",
-          "summary": "伊藤忠商事は10日、経営再建中の産業ガス大手エア・ウォーターと資本業務提携契約を結んだと発表しました。総額950億円を投じ、第三者割当増資を引き受けるとともに、既存株主から株式を取得します。\n\nロイターによると、増資は普通株式1715万2100株を1株3060円で引き受けるもので、払い込み総額は約525億円です。これに先立ち、旧村上ファンド系のアクティビストの野村絢氏ら既存株主から計1387万3900株（約425億円相当）を市場外の相対取引で取得します。完了後、伊藤忠は議決権の12.62％を持つ筆頭株主となり、最大18.5％をめどに追加取得する方針です。比率が20％に達すれば持分法適用関連会社とすることも検討するとされ、産業ガス販売での協業も含め、再建の行方が注目されます。",
-          "sources": [
-            {
-              "name": "ロイター（Yahoo!ファイナンス）",
-              "url": "https://finance.yahoo.co.jp/news/detail/43fb2012b734298d02c23867fb0027a5b62f8dc9"
-            },
-            {
-              "name": "伊藤忠商事（プレスリリース）",
-              "url": "https://www.itochu.co.jp/ja/news/press/2026/261210.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC102C90Q6A211C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-10T16:21:00+09:00",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4009438010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=17d5a9fdcf0ae009b1d71b28e2be34c3"
-        },
-        {
-          "id": "2026-12-10-2345-02",
-          "category": "markets",
-          "title": "米CPI後にドル一段高、米10年債利回り4.96％台　来年1月のFRB追加利上げ観測が強まる",
-          "summary": "日本時間10日夜に発表された米11月消費者物価指数（CPI）は前年比3.7％、コア指数は2.9％で、いずれも市場予想と一致しました。前月比は0.1％の低下で、前回の0.4％上昇からマイナスに転じています。\n\nザイFXによると、結果は予想通りだったものの米10年債利回りが4.96％台まで上昇し、ドル買いが進みました。ドル円は発表直後に161円台前半で上下した後、161.30円まで本日高値を更新し、ユーロドルは1.0821ドルまで安値を更新しました。NY外為市場では、インフレ圧力が根強いとして来年1月のFRB追加利上げ観測が強まり、ドルが一段高になったと伝えられています。FRBは9日に0.25％ポイントの利上げを決めたばかりで、日銀の17〜18日の会合とあわせ、日米の金融政策の差が為替に与える影響が焦点です。",
-          "sources": [
-            {
-              "name": "ザイFX！（ドル円、強含み）",
-              "url": "https://zai.diamond.jp/articles/-/500576"
-            },
-            {
-              "name": "ザイFX！（2026年12月10日 FX・為替ニュース）",
-              "url": "https://zai.diamond.jp/category/zaifxnews"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター NY市場サマリー）",
-              "url": "https://www.newsweekjapan.jp/articles/-/342798"
-            }
-          ],
-          "publishedAt": "2026-12-10T23:26:00+09:00",
-          "imageUrl": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png",
-          "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10347,7 +10281,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-13T13:53:00+09:00",
-      "articleCount": 18,
+      "articleCount": 17,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
