@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:35:46+09:00",
+  "updatedAt": "2026-12-13T18:11:56+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,142 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1810",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T18:10:00+09:00",
+      "markets": "",
+      "highlight": "米中間選挙の下院、全435議席が確定　民主党260議席は1990年以来、共和党は175議席",
+      "articles": [
+        {
+          "category": "world",
+          "title": "米中間選挙の下院、全435議席が確定　民主党260議席は1990年以来、共和党は175議席",
+          "summary": "11月3日の米中間選挙のうち、過半数に届く候補がいなかった南部ルイジアナ州の2選挙区で12日に決選投票が行われ、米メディアはいずれも共和党候補が勝利したと伝えました。これで下院は全議席が確定し、野党・民主党が260議席、与党・共和党が175議席となりました。民主党の260議席は、267議席を得た1990年の選挙以来の水準だと報じられています。\n\n上院は無所属を含む民主党系が非改選分を合わせて56議席で、民主党は来年1月招集の新議会で上下両院の多数派を握ります。産経新聞によると、民主党は予算案や法案の審議を主導し、トランプ大統領と一族の資産増加をめぐる調査にも着手する方針で、トランプ氏は拒否権で妥協を迫る構えだとしています。朝日新聞は、イラン戦争やガソリン高などの物価高が結果に影響したと分析しています。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90845"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261213-XLMKYRBILVIRJNWJWJOM7MDDZ4/"
+            },
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554899.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T14:09:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "id": "2026-12-13-1810-01",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90845/20261213de90845_E0000270166_1_l.jpg"
+        },
+        {
+          "category": "world",
+          "title": "米連邦地裁、トランプ政権のワシントン・ゴルフ場閉鎖を差し止め　「安全上の理由は口実」と判断",
+          "summary": "米連邦地裁のアナ・レイエス判事は12日夜（米東部時間）、首都ワシントンのイースト・ポトマック公園とゴルフ場について、訴訟の間は閉鎖せず運営を続けるよう政権に命じる仮差し止めを出しました。トランプ大統領は同ゴルフ場を大会向けの本格的なコースに改修する計画を進めており、政権は護岸の劣化による洪水など安全上の理由で閉鎖が必要だと主張してきました。\n\nNBCニュースによると、判事は政権の閉鎖理由を「口実」と判断し、公園全体の閉鎖が必要だとの主張にも同意しませんでした。原告の歴史保存団体と地元ゴルファーは、改修計画を進めるための閉鎖だと訴えています。内務省は12月31日の首都計画委員会に事業計画の承認を求めており、今後の手続きが注目されます。",
+          "sources": [
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d"
+            },
+            {
+              "name": "POLITICO",
+              "url": "https://www.politico.com/news/2026/12/13/east-potomac-golf-course-ruling"
+            }
+          ],
+          "publishedAt": "2026-12-13T14:10:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "id": "2026-12-13-1810-02",
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg"
+        },
+        {
+          "category": "domestic",
+          "title": "日本原燃、六ケ所再処理工場の完成目標を2年程度延期へ　28回目、操業開始時期も先送り",
+          "summary": "日本原燃が青森県六ケ所村に建設中の使用済み核燃料再処理工場について、2026年度中としていた完成目標を2年程度延期する方向で調整していることが13日、関係者への取材で分かりました。延期は28回目で、27年度としていた操業開始時期も先送りされます。共同通信によると、14日の原子力規制委員会の審査会合を踏まえて工程を固め、年内に県や村に示す方針です。\n\n再処理工場は使用済み燃料からウランやプルトニウムを取り出して再利用する核燃料サイクル政策の中核施設で、1993年に着工し、当初は97年の完成予定でした。青森県の宮下宗一郎知事は、完成の見通しが立たないことを理由に、むつ市の中間貯蔵施設への追加搬入を認めず、実現性の高い新工程を示すよう求めていました。朝日新聞は、延期幅は審査会合を踏まえて前後する可能性があり、各地の原発にたまる使用済み燃料の受け入れを通じて原発の運転に影響する可能性もあると伝えています。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15373606.html"
+            },
+            {
+              "name": "東京新聞（共同）",
+              "url": "https://www.tokyo-np.co.jp/article/534658"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDD2198VDDULFA01XM.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T17:04:00+09:00",
+          "topics": [
+            "energy"
+          ],
+          "id": "2026-12-13-1810-03",
+          "imageUrl": "https://img.cf.47news.jp/public/photo/36d9c9427e1d8ab7e228336f7645a66d/photo.jpg"
+        },
+        {
+          "category": "domestic",
+          "title": "自民・鈴木幹事長、消費税減税法案と衆院定数削減法案の今国会成立を改めて強調　会期は23日まで",
+          "summary": "自民党の鈴木俊一幹事長は13日、盛岡市で開かれた党の会合で、食料品の消費税減税法案と、衆院比例代表の定数を31議席削減する法案について、「結果を出す意味からも成立させなければいけない」と述べました。いずれも先の衆院選で公約に掲げた内容だと説明し、今月23日までに延長した会期内の成立を目指す考えを示しました。\n\n消費税減税法案は11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しており、採決は14日に予定されています。民主改革の会の後藤祐一国対委員長は13日のBSテレ東の番組で、高市首相と野党党首による党首討論が会期末の23日に行われるとの見通しを示しました。鈴木氏は来年度予算編成についても、高市政権で最初の本格的な自前の予算編成だとして取り組む姿勢を述べました。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://topics.smt.docomo.ne.jp/article/tbs/politics/tbs-3153916"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/pl/news-nwa-politics-nationwide"
+            },
+            {
+              "name": "福島民友（共同）",
+              "url": "http://cms.minyu-net.com/newspack"
+            }
+          ],
+          "publishedAt": "2026-12-13T17:42:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "storyId": "consumption-tax-cut",
+          "id": "2026-12-13-1810-04",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/tbs/m_tbs-3153916.jpg"
+        },
+        {
+          "category": "domestic",
+          "title": "高市首相とEU委員長、経済安全保障の協力深化で合意へ　G20に合わせ会談、EV優遇策も焦点",
+          "summary": "時事通信は13日、高市首相とフォンデアライエン欧州委員長が経済安全保障分野での協力を深めることで合意する見通しだと速報しました。両首脳はマイアミで開かれるG20サミットに合わせて会談する予定で、高市首相は13日午後に羽田空港から出発します。\n\nNHKによると、会談では、EUが検討している域内製の電気自動車を優遇する策が主要な議題になる見通しです。日本政府は、日本の自動車メーカーの車にもEU域内製と同等の扱いを求め、貿易や投資を妨げる措置を避けることの重要性を訴えるとしています。協議の開始で一致する可能性があり、首相は会談の成果をまとめた文書の発出も検討していると伝えられています。",
+          "sources": [
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=flash&k=2026121300361"
+            },
+            {
+              "name": "NHK WORLD-JAPAN",
+              "url": "https://www3.nhk.or.jp/nhkworld/news/20261213de90801/"
+            }
+          ],
+          "publishedAt": "2026-12-13T17:44:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics",
+            "mobility"
+          ],
+          "id": "2026-12-13-1810-05",
+          "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90801_E0000270163_L.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1740",
       "edition": "update",
@@ -9791,6 +9927,15 @@
   ],
   "stories": [
     {
+      "id": "consumption-tax-cut",
+      "title": "消費税減税法案と国会会期延長",
+      "summary": "飲食料品の消費税率を引き下げる法案は、11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しています。臨時国会は会期を23日まで延長し、本会議の採決は14日に行われる予定です。法案の扱いをめぐる与野党の対応が焦点です。",
+      "category": "domestic",
+      "updatedAt": "2026-12-13T17:42:00+09:00",
+      "articleCount": 9,
+      "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01269629-fnn-000-2-thumb.jpg?exp=10800"
+    },
+    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
@@ -9852,15 +9997,6 @@
       "updatedAt": "2026-12-12T06:48:00+09:00",
       "articleCount": 18,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "consumption-tax-cut",
-      "title": "消費税減税法案と国会会期延長",
-      "summary": "飲食料品の消費税率を引き下げる法案は、11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しています。臨時国会は会期を23日まで延長し、本会議の採決は14日に行われる予定です。法案の扱いをめぐる与野党の対応が焦点です。",
-      "category": "domestic",
-      "updatedAt": "2026-12-11T23:14:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01269629-fnn-000-2-thumb.jpg?exp=10800"
     }
   ]
 }
