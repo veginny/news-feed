@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T16:38:40+09:00",
+  "updatedAt": "2026-12-13T17:10:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,83 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1710",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T17:10:00+09:00",
+      "markets": "",
+      "highlight": "アストラゼネカ、肥満症薬の米ライズムを約100億ドルで買収へ　FT報道",
+      "articles": [
+        {
+          "id": "2026-12-13-1710-01",
+          "category": "business",
+          "title": "アストラゼネカ、米ライズム・ファーマシューティカルズを約100億ドルで買収へ　FTが報道、来週にも発表の可能性",
+          "summary": "英製薬大手アストラゼネカが、希少な肥満症の治療薬を手がける米ライズム・ファーマシューティカルズを約100億ドルで買収する交渉の最終段階にあると、英フィナンシャル・タイムズ（FT）が13日に報じました。ロイターによると、FTは両社が10月の提示額（約100億ドル）をわずかに上積みした条件を協議していると伝えており、ウォール街の複数の銀行から多額の融資枠も確保済みで、早ければ来週にも発表される可能性があるとしています。FTは「交渉が合意に至る保証はなく、時期も変わりうる」としており、アストラゼネカはロイターの取材にコメントを控え、ライズムは回答していません。\n\nロイターは11月、アストラゼネカが非拘束の提案として、成功報酬を含め1株最大134ドルを示したと報じていました。買収は、同社が2021年に390億ドルで取得した希少疾患部門アレクシオンを通じて進められる見通しです。ライズムの「イムシブリー（Imcivree）」は、今年3月に米食品医薬品局（FDA）が脳の損傷による希少な肥満症へ適応を広げた治療薬で、成立すれば同社は急成長する肥満症薬分野に足場を築くことになります。現時点で正式な発表はなく、いずれも報道ベースの情報です。",
+          "sources": [
+            {
+              "name": "ロイター（The Hindu BusinessLine転載）",
+              "url": "https://www.thehindubusinessline.com/companies/astrazeneca-nears-deal-to-buy-obesity-drugmakerrhythm-for-10-billion-ft-reports/article71810143.ece"
+            },
+            {
+              "name": "ロイター（11月4日）",
+              "url": "https://www.investing.com/news/stock-market-news/astrazeneca-made-10-billion-offer-for-obesity-drugmaker-rhythm-sources-say-5001694"
+            }
+          ],
+          "publishedAt": "2026-12-13T15:49:00+09:00",
+          "topics": [
+            "startups"
+          ],
+          "imageUrl": "https://bl-i.thgim.com/public/incoming/jfo0xz/article71810149.ece/alternates/LANDSCAPE_1200/2026-12-13T060507Z_914543902_RC2U6PAH3GLU_RTRMADP_3_RHYTHM-PHARMS-M-A-ASTRAZENECA.JPG"
+        },
+        {
+          "id": "2026-12-13-1710-02",
+          "category": "domestic",
+          "title": "皇室典範改正に「愛子さまの皇位継承」求める声続く　APが抗議活動を報道、署名は12万筆超",
+          "summary": "米AP通信は13日、今年7月に成立した改正皇室典範が男系男子による皇位継承を維持し、天皇陛下の長女・愛子さまが皇位継承の対象から外れたことをめぐり、支持者の抗議活動が続いていると報じました。APは、高市首相が男系継承を維持する新ルールを進めたことに、愛子さまのファンが衝撃を受けていると伝えています。\n\n改正皇室典範は7月17日に参院本会議で可決・成立し、10月24日に施行されました。読売新聞や産経新聞によると、女性皇族は結婚後も皇族の身分を保持でき、旧宮家の男系男子が皇族の養子となることが可能になりました。東京新聞によると、5日には東京都心で約170人が「愛子さまを皇太子に」と訴えるデモ行進を行い、市民団体は来年1月に京都で女性天皇をめぐるシンポジウムを開く予定です。デモの主催側は、共同通信が法成立後に実施した世論調査で女性天皇容認が81％だったと紹介しています。一方、制度は男系継承の維持を前提に設計されており、与野党や有識者の間でも意見が分かれています。今後は、改正法に盛り込まれた見直しの規定や国会での議論の行方が焦点です。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/japan-monarchy-emperor-aiko-takaichi-politics-right-wing-e02aef112dd236c4657c0aee72beb908"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20260717-C65RP5ZUJ5HB7EDYQ3PFPTA5DE/"
+            },
+            {
+              "name": "東京新聞",
+              "url": "https://www.tokyo-np.co.jp/article/532926"
+            }
+          ],
+          "publishedAt": "2026-12-13T17:07:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/RX2OMEVMMRLJNMTG5E22JVKFOU.jpg?auth=16a689c004f414a75d274c415398d09679012716b695351f98fc6003cc9ff3f4&quality=50&smart=true&width=1200&height=675"
+        },
+        {
+          "id": "2026-12-13-1710-03",
+          "category": "markets",
+          "title": "サウジのキングダム・ホールディング、リヤド銀行17％を約143億リヤルで取得へ　PIFと拘束力のない覚書",
+          "summary": "サウジアラビアの投資会社キングダム・ホールディングは、同国の政府系ファンド（PIF）が保有するリヤド銀行株17％（6億8000万株）を、1株21リヤル、総額142.8億リヤル（約38億ドル）で取得する可能性について、12日にPIFと覚書を結んだとサウジ取引所（タダウル）に開示しました。ロイターなどが13日に伝えています。\n\n覚書に法的拘束力はなく、有効期間は3カ月です。実現には最終的な株式売買契約の締結と、規制当局や社内の承認が必要で、条件が変わる可能性もあるとしています。アルガーム（Argaam）の試算では、提示価格は10日終値（20.61リヤル）に1.9％上乗せした水準で、実現すればPIFの持ち株比率は21.75％から4.75％に下がり、キングダム・ホールディングが筆頭株主になります。資金は、米国や英国、中国など海外投資の一部売却などで賄う方針で、PIFはキングダム・ホールディングの株式16.865％を持つ関連当事者である点も開示されています。",
+          "sources": [
+            {
+              "name": "Argaam",
+              "url": "https://www.argaam.com/en/article/articledetail/id/1960585"
+            },
+            {
+              "name": "Forbes Middle East",
+              "url": "https://forbesmiddleeast.com/money/banking-finance/kingdom-holding-to-acquire-17-stake-in-riyad-bank-from-pif-for-%2438b"
+            }
+          ],
+          "publishedAt": "2026-12-13T17:10:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "imageUrl": "https://argaamplus.s3.amazonaws.com/3865a042-7c4d-4975-bcdd-573e05d5fbc2.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1640",
       "edition": "update",
@@ -9448,37 +9525,6 @@
             }
           ],
           "imageUrl": "https://www.metoffice.gov.uk/api/images/file/planet-earth-atmosphere-viewed-from-space-1024x512.jpg?prefix=images&prefix=images"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-1640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T16:40:00+09:00",
-      "markets": "",
-      "highlight": "北朝鮮が10日午後、弾道ミサイルの可能性があるものを発射。防衛省は落下したと推定",
-      "articles": [
-        {
-          "id": "2026-12-10-1640-01",
-          "category": "world",
-          "title": "北朝鮮、弾道ミサイルの可能性があるものを発射　防衛省は「すでに落下」と推定",
-          "summary": "防衛省は10日、北朝鮮から弾道ミサイルの可能性があるものが発射されたと発表しました。NHKによると、同省は午後4時すぎの時点で、すでに落下したと推定されるとし、日本への影響について情報収集を進めています。海上保安庁は航行中の船舶に注意を呼びかけています。\n\n韓国軍の合同参謀本部は、東海（日本海）方向に少なくとも1発の未詳の発射体が発射されたのを探知し、種類や飛行距離を分析中だと明らかにしました（聯合ニュース）。韓国軍は前日の9日にも、北朝鮮が複数の短距離弾道ミサイルを試射したと評価しており、2日続けての発射となる可能性があります。北朝鮮は通常、国営メディアでミサイル試験を発表しますが、9日の発射については、まだ報じていません。今後は、発射の種類や射程の詳細、日米韓の対応、北朝鮮側の発表が焦点になります。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89623"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121000993"
-            },
-            {
-              "name": "聯合ニュース（Yonhap）",
-              "url": "https://en.yna.co.kr/view/AEN20261210009900315"
-            }
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89623/20261210de89623_E0000003942_1_l.jpg"
         }
       ]
     },
