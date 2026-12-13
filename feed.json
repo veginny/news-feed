@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T17:10:51+09:00",
+  "updatedAt": "2026-12-13T17:35:46+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,100 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1740",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T17:40:00+09:00",
+      "markets": "",
+      "highlight": "プーチン氏、G20サミットにオンライン参加へ　ゼレンスキー氏は招待されず、露大統領報道官も確認",
+      "articles": [
+        {
+          "category": "world",
+          "title": "プーチン氏、G20サミットにオンライン参加へ　ゼレンスキー氏は招待されず、露大統領報道官も確認",
+          "summary": "トランプ米大統領は12日、14〜15日に米フロリダ州で開かれるG20サミットに、ロシアのプーチン大統領がオンラインで参加すると記者団に述べました。トランプ氏は「ズーム経由になる。どうなるかはまだ分からないが、何とかする」と語り、プーチン氏には対面での出席も打診したものの辞退されたと、アルジャジーラ（AFP・AP・ロイター配信）は伝えています。ロシアのペスコフ大統領報道官は13日、RIA通信に対し、オンライン参加の技術的な詳細を主催側と詰めていると述べ、参加を確認しました。ラブロフ外相は現地に出席する予定です。\n\n一方、ウクライナのゼレンスキー大統領は英スカイニュースの取材で、招待されていないことに不満を示し、「ウクライナが招かれないなら、世界の議題の中心にないということだ」と述べました。読売新聞によると、トランプ氏は「ウクライナはG20のメンバーではない」と説明しています。ゼレンスキー氏はX上で、トランプ氏と約50分間電話で協議し、米大統領が提案した年末年始の一時停戦を受け入れたこと、捕虜交換が近く行われる見通しであることも明らかにしました。サミットでは、ウクライナ戦争、貿易、エネルギーなどが議題になる見込みです。",
+          "sources": [
+            {
+              "name": "アルジャジーラ（AFP・AP・ロイター配信）",
+              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+            },
+            {
+              "name": "RIA通信",
+              "url": "https://ria.ru/20261213/peskov-2138069182.html"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/world/20261213-GYT1T00096/"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=flash&k=2026121300332"
+            }
+          ],
+          "publishedAt": "2026-12-13T16:49:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "storyId": "ukraine-ceasefire-attacks",
+          "id": "2026-12-13-1740-01",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440"
+        },
+        {
+          "category": "world",
+          "title": "トランプ氏、G20でベトナムと通商合意に署名へ　習近平氏との夕食会は15日、米政権は「発表の予定なし」と期待を抑制",
+          "summary": "ホワイトハウスは12日、トランプ米大統領が14〜15日のG20サミット中にベトナムとの通商協定に署名すると明らかにしました。ロイターによると、米側はインドとの同様の協議も進展しているとしていますが、米中関係をめぐる発表は予定されていないとしています。トランプ氏は、サミット最終日の15日夜に習近平国家主席と夕食をともにする予定です。\n\nアルジャジーラ（AFP・AP・ロイター配信）によると、ホワイトハウスのケリー副報道官は夕食会について「発表は予定していない」と述べ、米当局者は突破口への期待を抑えています。今年4回目となる両首脳の会談は、米中の貿易休戦の延長につながる可能性が指摘される一方、エヌビディアをめぐる中国のスパイ疑惑など個別の問題は議題にならない見通しだと伝えられています。メキシコ、カナダとの合意は見込まれていません。米国は今回でG20の輪番議長国を終え、来年は英国が議長を務めます。",
+          "sources": [
+            {
+              "name": "ロイター（Devdiscourse転載）",
+              "url": "https://www.devdiscourse.com/article/international/4020483-reuters-world-news-summary"
+            },
+            {
+              "name": "アルジャジーラ（AFP・AP・ロイター配信）",
+              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T08:53:00+09:00",
+          "topics": [
+            "us",
+            "china",
+            "diplomacy"
+          ],
+          "id": "2026-12-13-1740-02",
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440"
+        },
+        {
+          "category": "tech",
+          "title": "米カリフォルニア州のニューサム知事、AIの緊急停止ガイダンス策定や暗号強化を州機関に命令　新たな法律なしに停止権限は生じず",
+          "summary": "カリフォルニア州のニューサム知事は11日、先端AIモデルの緊急停止に備えた指針づくりなどを州機関に指示する行政命令（N-16-26）に署名しました。CBSサクラメントによると、州緊急事態管理局が緊急時にモデルを停止するためのガイドラインを作成し、政府運営庁がAI開発者に報告を求め得る「AIによる研究開発の自動化」に関する指標案をまとめます。AIが自らより高性能な後継モデルを設計する「再帰的自己改善（RSI）」への上限設定をめぐる議論の材料にする狙いです。\n\n命令は州技術局に、72時間以内に州の各機関へ脆弱な暗号方式の廃止と、AIや量子コンピューターによる攻撃に耐える方式への置き換えを指示するよう求めています。ただ、同命令自体は停止権限やRSIの上限を創設するものではなく、実施には新たな立法が必要だと州知事室の発表やCBSは説明しています。9月の行政命令に基づく専門家報告（11月公表）を受けたもので、今週にはマクナーニー州上院議員が、安全対策が整うまで自己改善型AIの一部開発を一時停止する法案を提出しました。",
+          "sources": [
+            {
+              "name": "カリフォルニア州知事室",
+              "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+            },
+            {
+              "name": "CBSサクラメント",
+              "url": "https://www.cbsnews.com/sacramento/news/california-ai-emergency-shutdown-safeguards-newsom-order/"
+            },
+            {
+              "name": "POLITICO",
+              "url": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254"
+            }
+          ],
+          "publishedAt": "2026-12-12T05:35:00+09:00",
+          "topics": [
+            "ai",
+            "security"
+          ],
+          "id": "2026-12-13-1740-03",
+          "imageUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1710",
       "edition": "update",
@@ -9697,6 +9791,15 @@
   ],
   "stories": [
     {
+      "id": "ukraine-ceasefire-attacks",
+      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
+      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
+      "category": "world",
+      "updatedAt": "2026-12-13T16:49:00+09:00",
+      "articleCount": 18,
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
       "id": "defense-budget-66t",
       "title": "防衛費66.3兆円と財源議論",
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
@@ -9722,15 +9825,6 @@
       "updatedAt": "2026-12-13T07:10:00+09:00",
       "articleCount": 7,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
-      "category": "world",
-      "updatedAt": "2026-12-13T05:47:00+09:00",
-      "articleCount": 17,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
       "id": "us-stopgap-budget",
