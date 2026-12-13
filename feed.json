@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T05:11:08+09:00",
+  "updatedAt": "2026-12-14T06:14:29+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,155 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0610",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T06:14:07+09:00",
+      "markets": "",
+      "highlight": "イスラエルのラピド新外相、国際的地位の回復に意欲　EU委員長もアイゼンコット首相と電話会談し関係改善に前向き",
+      "articles": [
+        {
+          "id": "2026-12-14-0610-01",
+          "category": "world",
+          "title": "イスラエルのラピド新外相、国際的地位の回復に意欲　EU委員長もアイゼンコット首相と電話会談し「関係をリセットする用意」",
+          "summary": "イスラエルのラピド新外相は13日、エルサレムで演説し、アラブ諸国や米欧との関係修復、パレスチナ自治区ガザの和平計画の履行に向けて「変わる時が来た」と述べ、国際的地位の回復に意欲を示しました。共同通信によると、ラピド氏はヨルダン川西岸で深刻化しているユダヤ人入植者による暴力について「こうした行為を終わらせる」と語る一方、パレスチナ国家の樹立は「安全保障上可能ではない」として、今後数年間での実現に否定的な見方を示しました。TBS（ブルームバーグ配信）によると、ラピド氏は外務省の引き継ぎ式で、イスラエルが「史上最大の外交危機に直面している」と指摘し、スペインへの大使復帰とアイルランド大使館の再開を目指す考えも明らかにしています。\n\n同じ13日には、EUのフォンデアライエン欧州委員長がアイゼンコット首相と電話会談し、祝意を伝えました。フォンデアライエン氏はSNSで「欧州も、新たな時代を開きイスラエルとの関係をリセットする用意ができている」と投稿しました。産経新聞（共同配信）によると、アイゼンコット氏は双方の信頼関係を再構築する重要性を強調したうえで、欧州委員会が検討しているイスラエルへの制裁案の取り下げを求め、フォンデアライエン氏を早期にイスラエルへ招きました。10日に発足した新政権が、ネタニヤフ前政権下で深まった国際的孤立をどこまで解消できるかが焦点です。",
+          "sources": [
+            {
+              "name": "共同通信（沖縄タイムス）",
+              "url": "https://www.okinawatimes.co.jp/articles/-/1987772"
+            },
+            {
+              "name": "TBS CROSS DIG with Bloomberg",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3154039?display=1"
+            },
+            {
+              "name": "産経ニュース（共同配信）",
+              "url": "https://www.sankei.com/article/20261214-Z4EZ2CAEVNI73LPHBCN555DAXU/"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:40:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/c/d/1200w/img_cdf5f7e86653f2eb271568f6a309c196145827.jpg"
+        },
+        {
+          "id": "2026-12-14-0610-02",
+          "category": "world",
+          "title": "米中の「AI対話」、G20に合わせた協議計画が頓挫　米国の半導体規制強化に中国側が不信感、FT報道",
+          "summary": "英紙フィナンシャル・タイムズ（FT）は13日、米フロリダ州マイアミで14〜15日に開かれるG20サミットに合わせて模索されていた、米中両国がAIのリスク管理のあり方などを話し合う「AI対話」の協議計画が頓挫したと報じました。読売新聞によると、半導体大手エヌビディアのジェンスン・フアンCEOの問題や、中国企業が第三国のデータセンターを通じてAI向け先端半導体を遠隔利用することを制限する米国の規制強化が影響したとされます。規制強化について米国側から事前の通知がなかったことで、中国政府が不信感を高めているといいます。\n\nAI対話は、今年9月のワシントンでの米中首脳会談で創設が合意されましたが、その後は停滞が続いています。ルビオ国務長官は9日、両国が予備的な協議を実施してきたと説明しましたが、当初11月末までとしていた正式な協議は実現できていない可能性が高いと読売新聞は伝えています。中央通信（台湾）もFTの報道として、先月のAPEC首脳会議前にも対話が予定どおり開かれなかったと伝えています。15日夜（日本時間16日朝）に予定されるトランプ氏と習氏の首脳会談で、AIをめぐる協議が議題になるかが注目されます。",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/economy/20261214-GYT1T00009/"
+            },
+            {
+              "name": "経済日報（中央社）",
+              "url": "https://money.udn.com/money/story/5599/9938090?form=udn_ch2_common3_cate"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:31:00+09:00",
+          "topics": [
+            "ai",
+            "us",
+            "china"
+          ],
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261214-GYT1I00010-1.jpg?type=ogp"
+        },
+        {
+          "id": "2026-12-14-0610-03",
+          "category": "business",
+          "title": "金融庁、金融機関の検査・監督にAIを全面導入へ　年内にも銀行検査向けの「AI統括検査官」を使い始める方針",
+          "summary": "金融庁は、金融機関の検査・監督に人工知能（AI）を全面導入します。日本経済新聞によると、年内にも銀行の検査向けに、現場の職員に助言するAIを使い始める方針で、並行してデータ基盤の整備も進めます。人手に頼る手法を見直し、限られた人材を有効活用する狙いもあるとしています。\n\nまず銀行の検査・監督で使う「AI統括検査官」は、事前に読み込ませた情報をもとに回答する対話型のAIです。「金融機関の検査での成功、失敗事例は」「見逃せない不正の兆候は」といった質問に答える使い方が想定されています。金融監督当局が検査業務にAIをどこまで組み込むかは、金融機関側の対応にも関わるため、導入後の運用が注目されます。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUB30AUB0Q6A131C2000000/"
+            },
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-top-financial-regulator-to-use-ai-inspector-for-oversight"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3958523030112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=acf5f2d3c2fba4073e66ddf89b608710"
+        },
+        {
+          "id": "2026-12-14-0610-04",
+          "category": "world",
+          "title": "セルビアの爆発物工場の爆発、死者14人に　新たに3人の死亡を確認、6000人超が避難生活、原因は不明",
+          "summary": "セルビアの首都ベオグラード近郊バリッチにある国営の爆発物工場「プルバ・イスクラ」で12日未明に起きた連続爆発で、死者は14人になりました。TBSテレビは14日午前4時2分、新たに3人の死亡が確認され、負傷者は1700人以上に上ると伝えました。セルビア政府の発表によると、ダチッチ内相は13日夜、新たに見つかった犠牲者について説明し、14人目はインドネシア国籍の人だとしています。犠牲者には消防士とジャンダルメリヤ（国家憲兵隊）の隊員も含まれます。\n\nBBCによると、6000人を超える住民が自宅に戻れない状態が続いており、セルビアは13日から3日間の服喪に入りました。チュピッチ暫定大統領は、軍と防衛産業の全施設で警備を強化したと説明し、現場の状況は徐々に安定しつつあるものの、残った物質による爆発がなお起きていると述べました。火災はまだ鎮火しておらず、原因の究明は組織犯罪検察が現場検証を始められる状況になってからとなる見通しです。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3154070"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+            },
+            {
+              "name": "セルビア政府",
+              "url": "https://www.srbija.gov.rs/vest/1013979/pronadjena-jos-jedna-osoba-stradala-u-eksploziji-u-baricu.php"
+            }
+          ],
+          "publishedAt": "2026-12-14T04:02:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/5/3/1200w/img_5351315cdfa0137a37cb48c0afb7112d161685.jpg"
+        },
+        {
+          "id": "2026-12-14-0610-05",
+          "category": "world",
+          "title": "鈴木彩艶が今季リーグ戦4度目の無失点、アストン・ビラがコベントリーに6-0　坂元達裕との日本人対決を制し暫定8位に浮上",
+          "summary": "イングランド・プレミアリーグ第15節で、日本代表GK鈴木彩艶が所属するアストン・ビラは現地時間13日、アウェーでコベントリー・シティに6-0で勝ちました。鈴木はフル出場し、今季リーグ戦4度目のクリーンシートを達成しました。コベントリーではMF坂元達裕が先発し、73分までプレーしました。\n\nフットボールチャンネルによると、前半13分にジャクソン、18分にマンザンビが得点し、ビラが2-0で前半を折り返しました。後半はジャクソンが追加点を挙げ、途中出場のアリソンが2得点、終盤にはジャクソンがハットトリックを達成しました。ビラは5勝7分3敗の勝ち点22で暫定8位に浮上し、リーグ戦の連続無敗を11に伸ばしました。同クラブがプレミアリーグで11試合を超える連続無敗を記録したのは、2008〜09年シーズンの13試合以来です。次節は現地時間21日、アウェーでチェルシーと対戦します。",
+          "sources": [
+            {
+              "name": "フットボールチャンネル",
+              "url": "https://www.footballchannel.jp/2026/12/14/post1062446/"
+            },
+            {
+              "name": "フットボールゾーン",
+              "url": "https://www.football-zone.net/archives/690481"
+            }
+          ],
+          "publishedAt": "2026-12-14T04:26:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "imageUrl": "https://www.footballchannel.jp/wordpress/assets/2026/12/GettyImages-2306692933-1.jpg"
+        },
+        {
+          "id": "2026-12-14-0610-06",
+          "category": "world",
+          "title": "DeNA、前アストロズのネルソン・ベラスケス外野手の獲得へ　メジャー通算37本塁打の右の長距離砲、今オフ助っ人第2号",
+          "summary": "DeNAが、前アストロズのネルソン・ベラスケス外野手（27）を獲得することが13日、分かりました。日刊スポーツによると、近日中に発表される予定です。プエルトリコ出身の右の長距離砲で、メジャー通算は246試合に出場し、打率2割8厘、37本塁打、105打点です。前日に契約合意が発表された右腕ヘルナンデスに続く、今オフの助っ人補強第2号となります。\n\nベラスケスは17年のドラフト5巡目でカブスに入り、22年にメジャーデビューしました。今季の平均打球速度はメジャー2位だったと日刊スポーツは伝えています。来季からセ・リーグでもDH制が導入され、デイリースポーツは、残留が決まったエンカーナシオンと合わせて、一方を外野、一方をDHで起用する布陣が組めると報じています。DeNAは今季リーグ最多タイの125本塁打を記録しており、98年以来となるリーグ優勝を目指して補強を進めています。",
+          "sources": [
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/baseball/news/202612130001066.html"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://www.daily.co.jp/baseball/2026/12/14/0021134102.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:00:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130001066-w500_0.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-0510",
       "edition": "update",
@@ -9978,121 +10127,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0610",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T06:10:00+09:00",
-      "markets": "日経平均先物58,460円（-2.61%）、ドル円161円71銭前後",
-      "highlight": "日経平均先物は2.6％安の5万8460円、ドル円は161円台後半　SQ日の東京市場は米株安を受け下落見通し",
-      "articles": [
-        {
-          "id": "2026-12-11-0610-01",
-          "category": "markets",
-          "title": "日経平均先物は2.6％安の5万8460円、ドル円は161円台後半　SQ日の東京市場は米株安を受け下落見通し",
-          "summary": "11日早朝時点で、大阪取引所の日経平均先物（27年3月物）は5万8460円と前日比1570円（2.61％）安で推移しています。10日の東京市場で日経平均株価は5万9814円04銭（前日比459円高）で取引を終えており、先物の水準は現物の終値を1,300円超下回っています。米国市場では米CPI発表後に利上げ観測が強まったことなどでNYダウが前日比1496ドル（2.94％）安の4万9238ドルとなっています。\n\n11日は株価指数先物・オプション12月物の特別清算指数（SQ）算出日にあたります。10日午後の市場では、メジャーSQを見据えて海外短期筋などから思惑的な買いが入りやすいとの見方が相場を支えていました。為替は6時時点で1ドル＝161円71銭前後です。米株安と金利動向を受けた寄り付き後の値動きが注目されます。",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/markets/stocks/?page=2"
-            },
-            {
-              "name": "河北新報（為替相場）",
-              "url": "https://kahoku.news/articles/knp2026121102000007.html"
-            },
-            {
-              "name": "SBI新生銀行 マーケット情報（日経QUICKニュース）",
-              "url": "https://trust.sbishinseibank.co.jp/market/?intcid=taku_snavi_15"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:10:00+09:00",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes"
-        },
-        {
-          "id": "2026-12-11-0610-02",
-          "category": "tech",
-          "title": "AWS、顧客のデータセンターでClaudeやOpenAIのモデルを使える「AI Factories」を強化",
-          "summary": "米アマゾン・ウェブ・サービス（AWS）は、顧客のデータセンター内にAWSがAI基盤を構築・運用するサービス「AWS AI Factories」で、米AnthropicのClaudeと米OpenAIのモデルを利用できるようにしました。これまで主にクラウド経由でしか使えなかったモデルを、顧客の自社環境で推論まで完結させて利用できるのが特徴です。Amazon Bedrock経由で提供され、ClaudeのOpus、Sonnet、Haikuが挙げられています。\n\n日経クロステックは、データの保管場所や利用方法に厳しい制約がある公共や金融の企業にとって、AI活用の幅が広がると報じています。一方、利用できるOpenAIモデルの具体名や対象地域は公開されておらず、AWSなどへの問い合わせが必要とされています。企業向けAIで「データを外に出さない」運用の需要が高まる中、主要クラウドと主要AI企業の組み合わせが広がる動きとして注目されます。",
-          "sources": [
-            {
-              "name": "AWS",
-              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
-            },
-            {
-              "name": "日経クロステック",
-              "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/"
-            },
-            {
-              "name": "Amazon（aboutamazon.com）",
-              "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
-            }
-          ],
-          "publishedAt": "2026-12-11T05:00:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/topm.jpg?20220512"
-        },
-        {
-          "id": "2026-12-11-0610-03",
-          "category": "business",
-          "title": "AI向け検索のExaが5億ドル調達、評価額70億ドル　7カ月で3倍",
-          "summary": "AIエージェント向けの検索基盤を手がける米Exaが、シリーズDで5億ドルを調達したと発表しました。評価額は70億ドルで、TechCrunchによると7カ月前の約3倍です。リード投資家はMenlo Venturesで、同社は自社ブログでも公表しています。\n\nExaはウェブや独自データをAPIで検索・取得できる仕組みを提供し、AIアプリケーションやエージェントが最新情報を扱うための基盤として使われています。生成AIの普及で、人間向けの検索とは別に、AIが直接利用する検索インフラへの需要が高まっていることが背景にあります。同じ時期にはAmcaの9.6億ドルの資金調達パッケージやRogoの4億ドルのシリーズEなども報じられ、AI関連の大型調達が続いています。",
-          "sources": [
-            {
-              "name": "Exa（公式ブログ）",
-              "url": "https://exa.ai/blog/announcing-series-d"
-            },
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
-            },
-            {
-              "name": "Fortune",
-              "url": "https://fortune.com/2026/12/09/exclusive-exa-search-engine-built-for-ai-agents-raises-500-million-series-d/"
-            }
-          ],
-          "publishedAt": "2026-12-10T08:00:00+09:00",
-          "topics": [
-            "startups",
-            "ai"
-          ],
-          "imageUrl": "https://exa.imgix.net/site/blog/announcing-series-d/cover-v2.png?auto=compress&w=1200&h=630&fit=crop&fm=jpg&q=85"
-        },
-        {
-          "id": "2026-12-11-0610-04",
-          "category": "world",
-          "title": "米上院、つなぎ予算案を11日採決へ　3月19日までの政府資金を確保、下院は344対74で可決",
-          "summary": "米上院は日本時間11日の期限を前に、下院が可決したつなぎ予算案の採決に臨む見通しです。法案はほとんどの連邦機関の資金を2027年3月19日まで手当てし、立法府、軍事建設、退役軍人省については通年の予算を盛り込んでいます。下院では344対74で可決されました。\n\nAP通信などによると、上院民主党の支持は得られる見通しとされています。一方で、イラン戦争に関する制限が盛り込まれていないことを理由に反対する議員もいます。可決されれば、期限切れに伴う政府機関の一部閉鎖は回避される見込みです。連邦政府の資金切れは行政サービスや市場心理にも影響しうるため、採決の結果が注目されます。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd"
-            },
-            {
-              "name": "USA Today",
-              "url": "https://www.usatoday.com/story/news/politics/2026/12/10/senate-vote-government-funding-shutdown/93174824007/"
-            },
-            {
-              "name": "Roll Call",
-              "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
-            }
-          ],
-          "publishedAt": "2026-12-10T23:00:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "imageUrl": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/10/USAT/93175182007-20261208-t-201659-z-154233980-rc-2-u-3-pazxnbi-rtrmadp-3-usacongress.JPG?crop=6499,3656,x0,y348&width=3200&height=1801&format=pjpg&auto=webp",
-          "storyId": "us-stopgap-budget"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10261,6 +10295,15 @@
   ],
   "stories": [
     {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
+      "category": "world",
+      "updatedAt": "2026-12-14T05:40:00+09:00",
+      "articleCount": 9,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
       "id": "iran-war-hormuz-oil",
       "title": "イラン情勢とホルムズ海峡・原油価格",
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
@@ -10279,15 +10322,6 @@
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
-      "category": "world",
-      "updatedAt": "2026-12-13T18:45:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
       "id": "consumption-tax-cut",
       "title": "消費税減税法案と国会会期延長",
       "summary": "飲食料品の消費税率を引き下げる法案は、11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しています。臨時国会は会期を23日まで延長し、本会議の採決は14日に行われる予定です。法案の扱いをめぐる与野党の対応が焦点です。",
@@ -10302,7 +10336,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-13T13:53:00+09:00",
-      "articleCount": 15,
+      "articleCount": 14,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -10329,7 +10363,7 @@
       "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、トランプ大統領の署名を経て成立する見通しとなり、政府閉鎖は回避される見込みです。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
       "category": "world",
       "updatedAt": "2026-12-13T05:42:00+09:00",
-      "articleCount": 6,
+      "articleCount": 5,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
     }
   ]
