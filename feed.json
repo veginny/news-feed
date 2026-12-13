@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T19:37:50+09:00",
+  "updatedAt": "2026-12-13T20:09:05+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,121 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-2015",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T20:15:00+09:00",
+      "markets": "",
+      "highlight": "イラン革命防衛隊、ホルムズ海峡でタンカー3隻が機雷に触れ炎上と主張　米軍機の護衛下、独立した確認はなし",
+      "articles": [
+        {
+          "category": "world",
+          "title": "イラン革命防衛隊、ホルムズ海峡でタンカー3隻が機雷に触れ炎上と主張　米軍機の護衛下、独立した確認はなし",
+          "summary": "イラン革命防衛隊（IRGC）海軍は13日、12日夜以降にホルムズ海峡でタンカー3隻が機雷に触れて爆発・炎上したと発表しました。1隻は海峡東部、2隻はオマーン・ムサンダム半島沖のガンナム島北方で、イランが「無許可」とみなす航路を航行していたとしています。米軍機が護衛していたにもかかわらず起きたとし、米軍の無人機MQ-9を新たに1機失ったとも主張しました。船名や乗組員の状況は明らかにされていません。\n\nロイターやアルアラビーヤは、これらの主張を独立して確認できていないと伝えています。IRGCは今月7日にも同様の機雷被害を発表しましたが、国際的な海事当局は裏付けていません。合同海事情報センター（JMIC）は、12月初め以降にホルムズ海峡でタンカー3隻が被弾したとし、商業航行は開戦前を大きく下回り、米国はイラン港湾の海上封鎖を続けていると説明しています。開戦前は世界の石油消費の約5分の1がこの海峡を通っており、航行の自由をめぐる対立が外交交渉の大きな障害になっています。",
+          "sources": [
+            {
+              "name": "Arab News（ロイター）",
+              "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
+            },
+            {
+              "name": "Al Arabiya English",
+              "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
+            },
+            {
+              "name": "Iran International",
+              "url": "https://www.iranintl.com/en/202612131609"
+            }
+          ],
+          "publishedAt": "2026-12-13T18:06:00+09:00",
+          "topics": [
+            "energy",
+            "diplomacy",
+            "security"
+          ],
+          "storyId": "iran-war-hormuz-oil",
+          "id": "2026-12-13-2015-01",
+          "imageUrl": "https://www.iranintl.com/images/ii/og-fallback.jpg"
+        },
+        {
+          "category": "world",
+          "title": "ロシア国防省、オデーサ港と黒海で貨物船3隻を攻撃と発表　ウクライナ側は船舶への攻撃を確認せず",
+          "summary": "ロシア国防省は13日、夜間のドローン攻撃でウクライナ南部オデーサ港の貨物船1隻と、同市北東の黒海上の2隻の計3隻を攻撃したと発表しました。いずれも武器や軍需物資を積んでいたとしています。同省はこのほか、ジトーミル州とチェルニヒウ州の変電所2カ所と、チェルニヒウ州の石油精製・化学製品の工場も攻撃したと主張しています。\n\nロイターは、ロシア側の主張を独立して確認できておらず、ウクライナ側から直ちにコメントはなかったと伝えました。オデーサ軍事行政府のリサク氏は建設中の建物に被害が出たと報告し、国営通信ウクルインフォルムは住宅にも被害があったとしています。今年は黒海で双方による船舶への攻撃が繰り返され、穀物や石油の輸出に影響しています。国連人権高等弁務官事務所は、ロシアが9月下旬からほぼ連日ウクライナのエネルギー施設を攻撃し、今年は停電が例年より早く深刻になっていると指摘しています。年末年始の一時停戦は31日からの予定です。",
+          "sources": [
+            {
+              "name": "The Straits Times（ロイター）",
+              "url": "https://www.straitstimes.com/world/europe/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa"
+            },
+            {
+              "name": "Antigua News",
+              "url": "https://antigua.news/2026/12/13/russia-ukraine-odesa-three-cargo-ships-black-sea"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/defense/2234197"
+            }
+          ],
+          "publishedAt": "2026-12-13T16:40:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "storyId": "ukraine-ceasefire-attacks",
+          "id": "2026-12-13-2015-02",
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/4e77bf2f50f582021268b732c0c75bc468d09bd4549f5672fd2ca6140ad0dada?t=og"
+        },
+        {
+          "category": "world",
+          "title": "セルビア爆発物工場の爆発、死者13人に　暫定大統領が国家安全保障会議を招集、破壊工作の可能性も排除せず",
+          "summary": "セルビアの首都ベオグラード近郊バリッチにある国営防衛・化学企業「プルバ・イスクラ」の爆発物工場の連続爆発で、救助隊は13日、住宅から新たに2人の遺体を見つけ、死者は13人になりました。負傷者は1700人を超え、原因は特定されていません。ロイターによると、チュピッチ暫定大統領は憶測を避けるよう呼びかけ、軍・治安・情報機関の幹部を集めた国家安全保障会議を13日中に開くとしました。3日間の服喪が同日から宣言されています。\n\n退任予定のガシッチ国防相は国営タンユグ通信に「破壊工作の可能性を含め、あらゆる可能性を排除しない」と述べました。治安当局は最近数カ月、ウクライナ向けに武器・弾薬を供給する欧州の防衛企業への脅威について警告していましたが、セルビア政府はウクライナに弾薬を提供していないとしています。ベオグラードの見本市会場が避難者の受け入れ準備を進め、近郊オブレノバツの小学校には300人超が滞在しています。環境への影響を懸念する声も出ています。10月の選挙で学生主導の運動が勝利したものの、新政権は未発足です。",
+          "sources": [
+            {
+              "name": "ロイター（StreetInsider掲載）",
+              "url": "https://www.streetinsider.com/Reuters/Death+toll+from+Serbian+blasts+rises+to+13%2C+government+seeks+cause/27468749.html"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/world-news"
+            },
+            {
+              "name": "共同通信（四国新聞）",
+              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
+            }
+          ],
+          "publishedAt": "2026-12-13T17:59:00+09:00",
+          "topics": [
+            "security",
+            "disaster"
+          ],
+          "id": "2026-12-13-2015-03",
+          "imageUrl": "https://www.shikoku-np.co.jp/img/home.png"
+        },
+        {
+          "category": "domestic",
+          "title": "南岸低気圧、九州南部と伊豆諸島で非常に激しい雨のおそれ　気象庁は土砂災害や河川増水に警戒呼びかけ",
+          "summary": "NHKは13日夜、本州南岸を進む低気圧の影響で、九州南部と伊豆諸島で非常に激しい雨が降るおそれがあると伝えました。13日19時台の時点で、九州南部や奄美、鹿児島県には大雨警報ではなく大雨・土砂災害注意報（警戒レベル2相当）が出ており、気象庁は雨雲が予想以上に発達したり、激しい雨が同じ場所で続いたりした場合には警報級になる可能性があるとしています。\n\n低気圧は13日午後から14日にかけて九州から関東の広い範囲に激しい雨をもたらす見込みで、各地の放送局は警報級の大雨の可能性を伝えています。気象庁は土砂災害、低い土地の浸水、河川の増水に警戒を呼びかけています。最新の警報・注意報の発表状況は気象庁や自治体の情報で確認してください。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90928"
+            },
+            {
+              "name": "NBC長崎放送（dメニューニュース）",
+              "url": "https://topics.smt.docomo.ne.jp/article/nbc/region/nbc-3153449"
+            },
+            {
+              "name": "ウェザーニュース",
+              "url": "https://weathernews.jp/onebox/warn/"
+            }
+          ],
+          "publishedAt": "2026-12-13T19:23:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "id": "2026-12-13-2015-04",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90928/20261213de90928_E0000270644_1_l.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1950",
       "edition": "update",
@@ -9838,32 +9953,6 @@
       ]
     },
     {
-      "id": "2026-12-10-1940",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T19:40:00+09:00",
-      "markets": "",
-      "highlight": "ブロードコム、売上高97%増　AI半導体は245%増で来期見通しも予想上回る",
-      "articles": [
-        {
-          "id": "2026-12-10-1940-01",
-          "category": "tech",
-          "title": "ブロードコム、8〜10月期は売上高97%増　AI半導体が245%増、来期見通しも予想上回る",
-          "summary": "米半導体大手ブロードコムは9日の米市場終了後に8〜10月期（第4四半期）決算を発表しました。売上高は354.4億ドルで前年同期比97%増（市場予想348.8億ドル）、調整後1株利益は3.91ドル（予想3.81ドル）で、いずれも予想を上回りました。AI向け半導体の売上高は223億ドルで245%増でした。時間外取引の株価は318.18ドル（+0.57%）と小幅高でした。\n\n11〜1月期の売上高見通しは約387億ドル（予想372.1億ドル）、うちAI半導体は約260億ドルとしました。1株配当は0.65ドルから0.72ドルに引き上げ、200億ドルの自社株買い枠も設けています。株探ニュースによると、市場ではAI設備投資の持続性への懸念や、グーグルがAI半導体（TPU）の発注先を分散する可能性が警戒されていましたが、グーグルとの供給契約は少なくとも2031年まで続き、2027年にはアンソロピックが最大の顧客になる見込みと伝えられています。10日の東京市場でもAI・半導体関連株の動きに影響しました。",
-          "sources": [
-            {
-              "name": "株探ニュース（minkabu PRESS）",
-              "url": "https://kabutan.jp/news/marketnews/?b=n202612100107"
-            },
-            {
-              "name": "日本経済新聞（東証大引け）",
-              "url": "https://www.nikkei.com/article/DGXZQOFL105RZ0Q6A211C2000000/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10041,6 +10130,15 @@
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
+      "category": "world",
+      "updatedAt": "2026-12-13T18:06:00+09:00",
+      "articleCount": 11,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
       "id": "consumption-tax-cut",
       "title": "消費税減税法案と国会会期延長",
       "summary": "飲食料品の消費税率を引き下げる法案は、11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しています。臨時国会は会期を23日まで延長し、本会議の採決は14日に行われる予定です。法案の扱いをめぐる与野党の対応が焦点です。",
@@ -10055,7 +10153,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
       "category": "world",
       "updatedAt": "2026-12-13T16:49:00+09:00",
-      "articleCount": 18,
+      "articleCount": 19,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -10066,15 +10164,6 @@
       "updatedAt": "2026-12-13T13:53:00+09:00",
       "articleCount": 19,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
-      "category": "world",
-      "updatedAt": "2026-12-13T12:49:00+09:00",
-      "articleCount": 10,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "defense-budget-66t",
