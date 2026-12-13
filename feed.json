@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T02:05:21+09:00",
+  "updatedAt": "2026-12-14T04:12:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0425",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T04:25:00+09:00",
+      "markets": "",
+      "highlight": "イラン革命防衛隊「ホルムズ海峡でタンカー5隻が機雷に触れ炎上」と主張",
+      "articles": [
+        {
+          "id": "2026-12-14-0425-01",
+          "category": "world",
+          "title": "イラン革命防衛隊、ホルムズ海峡でタンカー5隻が機雷に触れたと主張　前回の3隻から拡大、米無人機MQ-9の喪失も",
+          "summary": "イラン革命防衛隊の海軍は、13日未明からホルムズ海峡でタンカー5隻が機雷に触れて炎上したと、2回の声明で主張しました。東部海域で1隻、オマーン・ムサンダム半島沖のガンナム島北方で2隻、さらにケシム島北方などで2隻としています。革命防衛隊は、被害船が同国が「認可していない」航路を使っていたと説明し、米軍機が護衛していた船もあったと述べました。\n\n革命防衛隊はまた、米軍がMQ-9無人機をもう1機失ったとも主張し、指示に従わない船舶には措置を取ると警告しました。ロイターは、これらの主張を独立に確認できていないと伝えています。米側の公式な反応は、確認できた範囲ではまだ出ていません。ホルムズ海峡は世界の原油輸送の要衝で、被害の実態と米国の対応が、原油相場や海運保険、中東情勢の今後を左右する焦点です。",
+          "sources": [
+            {
+              "name": "CNA（ロイター配信）",
+              "url": "https://www.channelnewsasia.com/world/iran-five-tankers-hit-strait-hormuz-6713441"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+            },
+            {
+              "name": "Middle East Eye",
+              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-oil-tankers-exploded-after-hitting-hormuz-naval-mines"
+            }
+          ],
+          "publishedAt": "2026-12-14T00:17:00+09:00",
+          "topics": [
+            "energy",
+            "diplomacy"
+          ],
+          "storyId": "iran-war-hormuz-oil",
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--JDu7eM1g--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Strait_of_Hormuz_5197_.jpg?itok=EJpeq-dt"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-0215",
       "edition": "update",
@@ -10086,63 +10123,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0310",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T03:10:00+09:00",
-      "markets": "NYダウは10日の取引時間中に一時1000ドル超安（AIデータセンター懸念・利上げ観測）",
-      "highlight": "NYダウ、一時1000ドル超安　AIデータセンター投資への懸念とCPI後の利上げ観測",
-      "articles": [
-        {
-          "id": "2026-12-11-0310-01",
-          "category": "markets",
-          "title": "NYダウ、一時1000ドル超安　AIデータセンター投資への懸念とCPI後の利上げ観測",
-          "summary": "10日のニューヨーク株式市場でダウ工業株30種平均は続落して始まり、下げ幅は一時1000ドルを超えました（日経はNQN配信で一時1300ドル超と伝えています）。きっかけの一つは、ブルームバーグなどが9日に報じた、エヌビディアが出資する英新興クラウド企業エヌスケールの米ウェストバージニア州でのデータセンター建設の一時停止です。資金調達が難航しているとされ、AI・半導体関連やネオクラウド銘柄に売りが広がり、構成銘柄では建機のキャタピラーが一時7%安となりました。エヌビディアとアルファベットも下落しました。\n\nあわせて、10日発表の米11月消費者物価指数（CPI）は前年同月比3.7%上昇、コア指数は2.9%上昇で、いずれも市場予想と一致しました。FRBは9日に政策金利を0.25%引き上げており、2027年も複数回の利上げが予想されるため、物価の高止まりと高金利の長期化を意識した売りが消費関連や景気敏感株にも出ています。一方、ブロードコムは9日発表の決算と自社株買い・増配が好感されて上昇しました。AI投資の資金繰りと利上げ局面が重なるなか、日本時間11日の東京市場への影響が注目されます。（取引時間中の動きで、終値は含みません）",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOFL10CML0Q6A211C2000000/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121100044"
-            }
-          ],
-          "publishedAt": "2026-12-11T00:47:00+09:00",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014352010122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.1&fp-y=0.38&h=630&w=1200&s=9d6c9a01d3b677bae84a28ada0ab167d",
-          "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-0205",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T02:06:00+09:00",
-      "markets": "",
-      "highlight": "金与正氏「核保有国の地位は絶対不可侵」　米韓の「非核化」確認に反発",
-      "articles": [
-        {
-          "id": "2026-12-11-0205-01",
-          "category": "world",
-          "title": "金与正氏「核保有国の地位は絶対不可侵」　米韓の「非核化」確認に反発",
-          "summary": "北朝鮮の金正恩総書記の妹、金与正氏は10日、国営メディアを通じて談話を発表し、「核保有国の地位は絶対不可侵だ」と主張しました。米韓の国防当局が7日からの2日間、ワシントンで核抑止力の強化を話し合う核協議グループ（NCG）の会合を開き、「北朝鮮の非核化が変わらぬ共同目標」と確認する共同声明を出したことへの反発です。\n\n金与正氏は、非核化の主張を繰り返すことは米韓の対北朝鮮政策が現実に即して見直されていない証拠だと指摘し、「千回、1万回と『非核化』を合唱しても現実は変えられない」と述べました。談話は、北朝鮮が9日と10日の2日連続で平壌一帯から短距離弾道ミサイルを発射した10日の数時間後に出されました。日本テレビ系は、一連の発射には米韓の安保協力強化への反発とけん制の狙いもあるとの見方を伝えています。14〜15日には米国でG20首脳会議が予定されており、北朝鮮をめぐる各国の対応が注目されます。",
-          "sources": [
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/international/126a11a7976740cea3254b798b6f8725"
-            },
-            {
-              "name": "聯合ニュース（英語版）",
-              "url": "https://en.yna.co.kr/view/AEN20261210009953315"
-            }
-          ],
-          "publishedAt": "2026-12-11T00:11:00+09:00",
-          "imageUrl": "https://news.ntv.co.jp/gimage/n24/articles/480f2e4a8c2f4b76a5f51864e078f813/07463870-c431-45f4-a80e-c2c2bf1a4e25.png?w=1200"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10311,6 +10291,15 @@
   ],
   "stories": [
     {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
+      "category": "world",
+      "updatedAt": "2026-12-14T00:17:00+09:00",
+      "articleCount": 12,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
@@ -10329,15 +10318,6 @@
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
-      "category": "world",
-      "updatedAt": "2026-12-13T18:06:00+09:00",
-      "articleCount": 11,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-    },
-    {
       "id": "consumption-tax-cut",
       "title": "消費税減税法案と国会会期延長",
       "summary": "飲食料品の消費税率を引き下げる法案は、11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しています。臨時国会は会期を23日まで延長し、本会議の採決は14日に行われる予定です。法案の扱いをめぐる与野党の対応が焦点です。",
@@ -10352,7 +10332,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-13T13:53:00+09:00",
-      "articleCount": 17,
+      "articleCount": 16,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
