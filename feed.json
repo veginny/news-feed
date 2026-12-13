@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T10:42:44+09:00",
+  "updatedAt": "2026-12-13T11:10:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1115",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T11:15:00+09:00",
+      "markets": "",
+      "highlight": "英バーナム首相、G20でAI管理の国際ルール作りを提起へ",
+      "articles": [
+        {
+          "id": "2026-12-13-1115-01",
+          "category": "world",
+          "title": "英バーナム首相、G20でAIの「人間による管理」を提起へ　来年の議長国として2027年11月の首脳合意を目指す、米国の反応が焦点",
+          "summary": "ロイター通信によると、英国のアンディ・バーナム首相は13日、G20首脳会議に出席するため米マイアミに向かいました。英国は同会議の後に米国から議長国を引き継ぎ、2027年11月に英マンチェスターでG20首脳会議を開く予定で、バーナム氏は先端AI（フロンティアAI）を人間の管理下に置くための国際ルールを議論の中心に据え、来年の合意を目指す考えです。英首相府の報道官は「人間が管理し続けるという原則に基づいて支持を広げる」と説明しました。\n\nバーナム氏は、人間による管理、開発者の透明性、独立した検証、AIを「良い目的」に使うことの4原則を軸にするとされ、英AIセキュリティ研究所がまとめた安全基準案も持参します。一方、ロイターによると、トランプ米大統領は成長を妨げる規制には反対ですが、先月のCBSの番組で「ガードレール（安全策）は構わない」と述べており、英側は米国を刺激しないよう慎重に進める方針です。中国も世界のAIガバナンスで主導権を取る意向を示しており、米中という二大AI大国の賛同を得られるかが課題とされています。バーナム氏はウクライナ問題も取り上げる考えで、同国が今回の会議に招かれていないことへの懸念にも触れています。",
+          "sources": [
+            {
+              "name": "ロイター（ThePrint配信）",
+              "url": "https://theprint.in/world/britains-burnham-heads-to-g20-with-ambitious-ai-aims/3125113/"
+            },
+            {
+              "name": "英政府（GOV.UK）",
+              "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a"
+            }
+          ],
+          "publishedAt": "2026-12-13T09:30:00+09:00",
+          "topics": [
+            "ai",
+            "diplomacy",
+            "politics"
+          ],
+          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1050",
       "edition": "update",
