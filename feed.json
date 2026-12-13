@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T22:13:21+09:00",
+  "updatedAt": "2026-12-13T23:10:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-2310",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T23:10:00+09:00",
+      "markets": "",
+      "highlight": "バンコクのチャオプラヤ川でフェリーが桟橋に衝突、日本人5人を含む24人負傷　ギア不具合の可能性",
+      "articles": [
+        {
+          "id": "2026-12-13-2310-01",
+          "category": "world",
+          "title": "バンコクのチャオプラヤ川でフェリーが桟橋に衝突、日本人5人を含む24人負傷　ギア不具合の可能性",
+          "summary": "タイの首都バンコクを流れるチャオプラヤ川で13日昼前、渡し船が商業施設「アイコンサイアム」の船着き場に衝突し、日本人5人を含む24人が負傷しました。共同通信が地元メディアの報道として伝えました。現地紙コーラートの報道では、船はサトーン船着き場からアイコンサイアムの1番船着き場へ向かう途中でギア系統が故障し、午前11時35分ごろ4番船着き場に流されたとみられています。\n\n負傷者の内訳は日本人5人、シンガポール人5人、タイ人5人、韓国人4人、マレーシア人2人、フランス人・ミャンマー人・中国人が各1人です。テレビ朝日によると、日本人に重傷者は確認されておらず、タイの日本大使館が詳しい状況を確認中です。警察は防犯カメラの映像などから原因と責任の所在を調べており、運航会社は負傷者の損害を補償する意向を示したということです。タイの運輸副大臣は海事局に原因調査と安全対策の確認を指示したと伝えられています。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15374536.html"
+            },
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554898.html"
+            },
+            {
+              "name": "Khaosod English",
+              "url": "https://www.khaosodenglish.com/news/2026/12/13/ferry-hits-iconsiam-pier-injuring-19-foreign-visitors-and-five-thais/"
+            }
+          ],
+          "publishedAt": "2026-12-13T22:36:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554898_1200.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-2215",
       "edition": "update",
@@ -10068,133 +10103,6 @@
       ]
     },
     {
-      "id": "2026-12-10-2310",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T23:10:00+09:00",
-      "markets": "",
-      "highlight": "安保関連費、5年間で80兆円超の方向で調整　31年度にGDP比3％程度（共同通信が報道）",
-      "articles": [
-        {
-          "id": "2026-12-10-2310-01",
-          "category": "domestic",
-          "title": "安保関連費、5年間で80兆円超の方向で調整　31年度にGDP比3％程度（共同通信が報道）",
-          "summary": "共同通信は10日、政府が安全保障関連3文書の改定で示す2027年度から5年間の防衛費と関連経費の総額を、80兆円超とする調整に入ったと報じました。2031年度にはGDP比3％程度になる見通しとされています。\n\nNHKなどによると、防衛費そのものは60兆円台後半、財政投融資を含めて約70兆円とする案も出ています。一方、財務省は50兆円台を主張してきたと伝えられており、防衛省と財務省・官邸の間で綱引きが続いてきました。財源は当面増税せず、歳出改革や税収増で賄う方向で検討されています。有識者会議は11日に報告書をまとめる予定で、最終的な金額と財源は高市首相の判断が焦点です。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15361163.html"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261208de88698"
-            },
-            {
-              "name": "TBS NEWS DIG（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/acffd06a5ff7ddcbc59805dd54fa6576d527b33e"
-            }
-          ],
-          "publishedAt": "2026-12-10T21:00:00+09:00",
-          "imageUrl": "https://img.cf.47news.jp/public/photo/f305e57ae2677426cb0a020b4b8b5706/photo.jpg",
-          "storyId": "defense-budget-66t"
-        },
-        {
-          "id": "2026-12-10-2310-02",
-          "category": "domestic",
-          "title": "全銀協、不正アクセスで延べ約12万4千人分の個人情報が流出した恐れ　借り入れ情報8千人分も",
-          "summary": "全国銀行協会は10日、全国銀行個人信用情報センターの本人申告・本人開示システムが9日に不正アクセスを受け、延べ約12万4千人分の氏名、住所、生年月日、連絡先、勤務先などが流出した可能性があると発表しました。このうち約8千人分は借り入れ情報も流出した恐れがあります。\n\n本人確認書類については、対象人数を確認中とされています。全銀協は関連サービスを休止しており、11日に記者会見を開くと報じられています。信用情報は金融取引に直結するため、流出範囲の確定や原因、再発防止策の説明が今後の注目点です。",
-          "sources": [
-            {
-              "name": "共同通信（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/6c80f2d4ae7254a91665fac1c20a46efc14c4204"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261210-UKPXY5J3DVKPZKFUFJGP2CFYUU/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUB10BRQ0Q6A211C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-10T22:17:00+09:00",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000289-kyodonews-000-18-view.jpg?exp=10800"
-        },
-        {
-          "id": "2026-12-10-2310-03",
-          "category": "world",
-          "title": "米上院、包括予算案の審議入りを否決　下院可決のつなぎ予算に焦点、11日の期限迫る",
-          "summary": "米上院は、つなぎ予算に国防・農業などの政策を束ねた包括案の審議入り動議を45対50で否決しました。可決には60票が必要でした。\n\n一方、米下院は2027年3月19日までの単純なつなぎ予算案を可決済みで、これは否決されていません。上院は下院案の採決に方向を転換しており、Roll Callは政府閉鎖のリスクは和らいだと伝えています。ただし、11日深夜の資金期限までに上院の可決と大統領署名が必要で、政府閉鎖を回避できるかはなお不透明だと報じられています。",
-          "sources": [
-            {
-              "name": "Bloomberg Government",
-              "url": "https://news.bgov.com/bloomberg-government-news/senate-fails-to-advance-megabill-after-house-passes-own-stopgap"
-            },
-            {
-              "name": "Roll Call",
-              "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill/"
-            },
-            {
-              "name": "ニューズウィーク日本版",
-              "url": "https://www.newsweekjapan.jp/articles/-/342805"
-            }
-          ],
-          "publishedAt": "2026-12-10T23:10:00+09:00",
-          "imageUrl": "https://news-api.bgov.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F61%2F77%2F7355d49e4213865b94652534d4e5%2F475455259.jpg&width=1200&height=630&fit=cover&removeAnimation=true",
-          "storyId": "us-stopgap-budget"
-        },
-        {
-          "id": "2026-12-10-2310-04",
-          "category": "tech",
-          "title": "グーグル、企業向け「Geminiエージェント」を世界で提供開始　Claudeなど他社モデルも選択可能に",
-          "summary": "Googleは9日、企業向けの「Geminiエージェント」をWebとモバイルで世界に広げ始めたと発表しました。Google Workspaceに組み込まれ、Jira、Microsoft 365、Salesforce、Slackなどと連携します。\n\n定型業務を任せる「minis」はプレビュー提供で、個人用は本人の権限で動き、チーム用は専用のWorkspaceアカウントとメールを持つ設計です。管理者が有効にすれば、AnthropicのClaude Opus 5.5やSonnet 5.5も使え、OpenAIのモデルは来週プレビューの予定と報じられています。他社モデルも選べる点が、企業向けAI市場での競争の焦点になりそうです。",
-          "sources": [
-            {
-              "name": "Google（公式ブログ）",
-              "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
-            },
-            {
-              "name": "Google Cloud公式ブログ",
-              "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent?hl=ja"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
-            }
-          ],
-          "publishedAt": "2026-12-10T12:00:00+09:00",
-          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-agent-hero-enterprise-thumbnail.width-1300.png"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-2240",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T22:40:00+09:00",
-      "markets": "",
-      "highlight": "米11月CPI、前年比3.7%で市場予想と一致　コアは2.9%",
-      "articles": [
-        {
-          "id": "2026-12-10-2240-01",
-          "category": "markets",
-          "title": "米11月CPIは前年比3.7%、市場予想と一致　コアCPIは2.9%",
-          "summary": "米労働統計局が日本時間10日夜に発表した11月の消費者物価指数（CPI）は、前年同月比3.7%の上昇で、市場予想と一致しました。変動の大きい食品・エネルギーを除くコアCPIは前年比2.9%で、こちらも予想（2.9%）どおりでした。季節調整後の前月比は0.1%低下（予想も0.1%低下）で、10月の0.4%上昇から下落に転じました。数字はいずれもPANewsが速報として伝えたものです。\n\n背景として、市場ではFOMCが9日に追加利上げを決め、参加者の見通しが2027年にもさらに2回の利上げを示したことを受け、この指標が来年の利上げ観測を左右するとして注目されていました。事前の解説では、ガソリン価格の下落が総合指数を押し下げる一方、コアの財・サービス価格は根強いとの見方もありました。ドル円は10日夕方に161円台前半で推移しており、日銀が17〜18日の会合で利上げを行う方針と報じられるなか、発表後の為替・金利の反応は今後の注目点です。",
-          "sources": [
-            {
-              "name": "PANews（速報）",
-              "url": "https://www.panewslab.com/ja/articles/01a26026-21dd-7007-a298-f62aa0c55c21"
-            },
-            {
-              "name": "MarketEvents JP（事前予想・背景）",
-              "url": "https://marketeventsjp.com/events/us-cpi-2026-11"
-            }
-          ],
-          "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10404,7 +10312,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-13T13:53:00+09:00",
-      "articleCount": 19,
+      "articleCount": 18,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -10413,7 +10321,7 @@
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
       "category": "domestic",
       "updatedAt": "2026-12-13T12:07:00+09:00",
-      "articleCount": 8,
+      "articleCount": 7,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
@@ -10431,7 +10339,7 @@
       "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、トランプ大統領の署名を経て成立する見通しとなり、政府閉鎖は回避される見込みです。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
       "category": "world",
       "updatedAt": "2026-12-13T05:42:00+09:00",
-      "articleCount": 7,
+      "articleCount": 6,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
     }
   ]
