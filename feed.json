@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T12:06:56+09:00",
+  "updatedAt": "2026-12-13T12:36:31+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T12:45:00+09:00",
+      "markets": "",
+      "highlight": "ペプシコ取締役会、ラグアルタCEOの後任候補を検討とWSJ報道",
+      "articles": [
+        {
+          "id": "2026-12-13-1245-01",
+          "category": "business",
+          "title": "ペプシコ取締役会、ラグアルタCEOの後任候補の検討に着手とWSJ報道　北米の不振と物言う株主の圧力、ボトラー再フランチャイズも議論",
+          "summary": "米ウォール・ストリート・ジャーナル（WSJ）は12日、米飲料・スナック大手ペプシコの取締役会が、会長兼CEOのラモン・ラグアルタ氏（63）の後任候補を検討していると報じました。CNBCやロイターが事情を知る関係者の話として伝えたもので、取締役会は社内候補を評価する方針だとされます。あわせて、一部のボトリング事業を地域の独立系ボトラーに移す「再フランチャイズ」など、構造改革も議論しているといいます。\n\n背景には、主力の北米事業の不振があります。同社は10月の第3四半期決算で、通期のコア1株利益の伸び率見通しを従来の「5〜7%」の下限から2.5〜3.5%に引き下げました。第3四半期の売上高は5.6%増の252億7000万ドルでしたが、コア営業利益率は0.35ポイント低下の16.9%でした。米物言う株主のエリオット・インベストメントとの協議を受けて、3年で営業利益率を1ポイント改善する目標を掲げていますが、需要の低迷と原材料高で利益率には圧力が続いています。ペプシコはWSJに対し、経営戦略と後任計画は取締役会が年に複数回議論する通常の議題だと説明しており、後任の決定が出たわけではありません。株価は年初来で約5.8%安で、時価総額は約1826億ドルです。",
+          "sources": [
+            {
+              "name": "CNBC（WSJ報道を引用）",
+              "url": "https://www.cnbc.com/2026/12/12/pepsico-board-ceo-laguarta.html"
+            },
+            {
+              "name": "Investing.com（ロイター/WSJ報道を引用）",
+              "url": "https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag-wsj-5083687"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/world-news/pepsico-board-to-consider-candidates-to-replace-ceo-ramon-laguarta-126121300112_1.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T08:34:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108090665-1737564272272-8qanlU20.jpg?v=1737564393&w=1920&h=1080"
+        },
+        {
+          "id": "2026-12-13-1245-02",
+          "category": "world",
+          "title": "ハイチ首都近郊カルフールで武装集団掃討、住民が船で避難　IOMによると12月1〜9日に2800人超が避難、食料・飲料水不足も",
+          "summary": "ハイチの首都ポルトープランス南西のカルフールで、ハイチ治安部隊とエルサルバドル軍が武装集団への掃討作戦を進めるなか、住民の避難が続いています。ロイターによると、12日には子どもを含む多くの住民が船に乗り込んで市外へ出ました。国際移住機関（IOM）は、12月1〜9日に2800人以上がこの地域から避難したとしています。カルフールは長年武装集団の支配下にあり、首都と南部をつなぐ要衝です。\n\nロイターによると、武装集団が脱出路をふさぎ、民間人が閉じ込められる形になっており、食料や飲料水の不足も深刻化しています。避難先のレオガンは近郊の町ですが、住民からは「知人もいない町で、1〜2か月食べさせてもらった後はどうなるのか」といった不安や、強制的な避難への批判も出ています。AP通信は、多国籍の「ギャング鎮圧部隊」が現地で武装集団と戦っていると伝えています。国連は支援が大きく不足しているとしており、人道状況の悪化が続いています。",
+          "sources": [
+            {
+              "name": "ロイター（Investing.com配信）",
+              "url": "https://www.investing.com/news/world-news/haitians-fleeing-gang-violence-ferried-to-safety-as-fighting-displaces-thousands-5083738"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/haiti-security-evacuation-carrefour-fb94f250eb33c06bffce2424f96b8e18"
+            },
+            {
+              "name": "DW",
+              "url": "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976"
+            }
+          ],
+          "publishedAt": "2026-12-13T08:08:00+09:00",
+          "topics": [],
+          "imageUrl": "https://static.dw.com/image/80210970_6.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1210",
       "edition": "update",
