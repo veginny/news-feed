@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T07:18:25+09:00",
+  "updatedAt": "2026-12-14T07:50:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,164 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0739",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T07:49:56+09:00",
+      "markets": "週明けの日経平均は米ハイテク株高を受け反発が見込まれる。日経平均先物は夜間取引で820円高の5万8580円、ドル円は161円台前半",
+      "highlight": "週明けの日経平均、米ハイテク株高を受け反発か　先物は夜間取引で820円高の5万8580円、きょう日銀短観",
+      "articles": [
+        {
+          "id": "2026-12-14-0739-01",
+          "category": "markets",
+          "title": "週明けの日経平均、米ハイテク株高を受け反発か　先物は夜間取引で820円高の5万8580円、きょう日銀短観",
+          "summary": "日本経済新聞は14日朝の「先読み株式相場」で、前週末の米株式市場でハイテク株が上昇した流れを受け、14日の東京株式市場では主力銘柄を中心に買いが先行しそうで、前週末に急落した日本株には自律反発を見込んだ買いも入りやすいとしている。日経平均は前週末（11日）終値の5万7564円に比べ、1400円ほど高い5万9000円が上値めどになるという。\n\n11日の日経平均は前日比2249円安の5万7564円と大幅に反落した。同日の米国株はまちまちで、ダウ工業株30種平均は154.71ドル安の4万8993.88ドル、ナスダック総合指数は253.62ポイント高の2万3587.96となり、半導体株の戻りが支えになった。大阪取引所の日経平均先物は11日の夜間取引で820円高の5万8580円で引けている。14日は8時50分に日銀短観が発表されるほか、週後半の18日には日銀の金融政策決定会合の結果が予定されている。",
+          "sources": [
+            {
+              "name": "日本経済新聞（先読み株式相場）",
+              "url": "https://www.nikkei.com/article/DGXZQOFL131ZC0T11C26A2000000/"
+            },
+            {
+              "name": "Yahoo!ファイナンス（フィスコ・NY市場動向）",
+              "url": "https://finance.yahoo.co.jp/news/detail/776f370837ecbfabf639775c1134c73da0b92bca"
+            },
+            {
+              "name": "ザイFX！",
+              "url": "https://zai.diamond.jp/articles/-/500672"
+            }
+          ],
+          "publishedAt": "2026-12-14T07:30:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022786013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=c217e3230ee543e8496f4fa9f5909719"
+        },
+        {
+          "id": "2026-12-14-0739-02",
+          "category": "tech",
+          "title": "ミネアポリス連銀カシュカリ総裁、AI業界に「完全なバブル」の兆候は見られない　短期的なつまずきはあり得ると指摘",
+          "summary": "米ミネアポリス地区連銀のニール・カシュカリ総裁は13日（現地時間）、CBSの番組「Face the Nation」で、人工知能（AI）業界が「完全なバブル」に陥っている兆候は現時点で見られないと述べました。現在のAIへの投資急増を1990年代のドットコムバブルになぞらえるかと問われたのに対し、企業はAI技術の有意義な活用方法を見いだし、生産性向上の恩恵を得ていると指摘しました。\n\nカシュカリ氏は「長期的にはAIが米経済を押し上げると楽観し、確信を持てる」と述べた一方、「短期的なつまずきや投資判断の誤りはあるだろうか。それは間違いなくあるだろう」とも語りました。番組では暗号資産について「実際の用途がない」と述べ、AIとは一線を画したとも伝えられています。AI投資の資金調達への懸念から先週は米国や日本のハイテク株が大きく下げており、FRB高官のAIを巡る見方は市場の注目材料の一つとなっています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター配信）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343091"
+            },
+            {
+              "name": "CBS News（Face the Nation 発言録）",
+              "url": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/"
+            },
+            {
+              "name": "The Company Chronicle",
+              "url": "https://thecompanychronicle.com/story/kashkari-ai-not-complete-bubble-not-crypto-december-13-2026"
+            }
+          ],
+          "publishedAt": "2026-12-14T07:00:00+09:00",
+          "topics": [
+            "ai",
+            "stocks"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/d/1200x/img_cda967d36f49a2c5f587af9a6be1261c35696.jpg"
+        },
+        {
+          "id": "2026-12-14-0739-03",
+          "category": "world",
+          "title": "イスラエルのラピド新外相、今後数年内のパレスチナ国家樹立「ない」　安保上非現実的で国内の支持もないと説明",
+          "summary": "イスラエルのラピド新外相は13日、外務省で行われた引き継ぎ式で演説し、「今後数年内にパレスチナ国家が樹立されることはない」と述べました。ラピド氏はアイゼンコット新政権の発足に伴い10日に外相に就任しました。国家樹立について「安全保障の観点から現実的ではなく、（2023年10月7日のハマスによる奇襲以降）イスラエル国内では支持されていない」と説明し、「世界に幻想を売り込むことはしない」とも語ったと報じられています。\n\n一方でラピド氏は、パレスチナ側との問題解決を「慎重に進める」としつつ、「敵はためらわず攻撃する」と強調しました。アラブ首長国連邦（UAE）を拠点とする紙The Nationalによると、ラピド氏はガザの「人道的悲劇」はイスラエルの安全に寄与していないと述べ、ヨルダン川西岸での入植者による暴力に厳しい姿勢で臨む考えも示しました。国際的な地位の回復を掲げる新政権のパレスチナ政策がどう具体化するかが注目されます。",
+          "sources": [
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=int&k=2026121400172"
+            },
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/13/israels-new-foreign-minister-yair-lapid-rules-out-palestinian-state-in-coming-years/"
+            },
+            {
+              "name": "Israel National News",
+              "url": "https://www.israelnationalnews.com/news/438523"
+            }
+          ],
+          "publishedAt": "2026-12-14T06:49:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214at04S_o.jpg"
+        },
+        {
+          "id": "2026-12-14-0739-04",
+          "category": "world",
+          "title": "セルビア、爆発物工場の爆発を受け主要な防衛関連施設の警備を強化　死者は14人、組織犯罪担当の検察が捜査引き継ぐ",
+          "summary": "セルビア当局は13日、首都ベオグラード郊外バリチの爆発物製造工場で起きた爆発を受け、主要な防衛関連施設の警備を強化したと発表しました。ロイターによると、爆発による死者は14人、負傷者は1700人超に上っています。原因は依然として不明で、当局は破壊工作の可能性も排除していないとしています。\n\nチュピッチ大統領代行は、政府や軍、治安・情報機関の幹部が出席した国家安全保障会議の後、「他の防衛産業施設や電力システムの安全が懸念される」として警備水準の引き上げを命じたと述べました。捜査は組織犯罪を担当する検察当局（TOK）が引き継ぎました。アナリストは、爆発で兵器に広く使われるTNT火薬を生産する欧州でも数少ない施設の一つが操業できなくなり、防衛需要で逼迫する域内の供給網に影響が及んでいると指摘しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター配信）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343094"
+            },
+            {
+              "name": "Radio Free Europe/Radio Liberty",
+              "url": "https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T07:06:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/b/1200x/img_abb14cfd195b6307552aa12ffd6cbcf3129800.jpg"
+        },
+        {
+          "id": "2026-12-14-0739-05",
+          "category": "domestic",
+          "title": "「ふたご座流星群」が今夜ピーク　国立天文台は14日23時頃に極大と予想、月明かりの影響少なく好条件",
+          "summary": "三大流星群の一つ「ふたご座流星群」が14日夜に活動の極大を迎えます。国立天文台は、2026年の極大は14日23時頃と予想しており、14日夜から15日明け方にかけて相当多くの流星が見られそうだとしています。14日夜の月は21時頃までに沈むため、それ以降は月明かりの影響がなくなり、絶好の条件で観察できるとしています。\n\n国立天文台によると、空の暗い場所では15日0時から2時頃に1時間あたりおよそ60個の流星が見られる可能性があります。ウェザーニュースは、今夜最も観測のチャンスが大きいのは北海道の太平洋側で、東北から西日本の太平洋側などでも夜が更けるにつれてチャンスが広がる一方、関東の沿岸部や静岡県、日本海側などは雲が残りやすいと伝えています。観察の際は空の広い範囲を見渡し、十分な防寒対策をするよう呼びかけています。",
+          "sources": [
+            {
+              "name": "国立天文台",
+              "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
+            },
+            {
+              "name": "ウェザーニュース",
+              "url": "https://weathernews.jp/news/202612/140021/"
+            },
+            {
+              "name": "日本気象協会 tenki.jp",
+              "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/13/41626.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T07:00:00+09:00",
+          "topics": [
+            "science"
+          ],
+          "imageUrl": "https://www.nao.ac.jp/contents/astro/sky/2026/12/topics02-m.jpg"
+        },
+        {
+          "id": "2026-12-14-0739-06",
+          "category": "domestic",
+          "title": "東京・足立区の12階建てマンション最上階で火事、84歳女性が死亡　約40平方メートル焼け、ほかに複数人がけが",
+          "summary": "13日午後7時20分ごろ、東京都足立区保木間の12階建てマンションで、住人から「隣の部屋から煙が出ている」と119番通報がありました。朝日新聞によると、警視庁はマンション12階の一室から出火したとみており、室内から救出された1人が病院に搬送されましたが、午後9時45分ごろに死亡が確認されました。日テレNEWSは、亡くなったのは火元の部屋に住む80代の女性だと伝えています。\n\n東京消防庁によると、部屋の約40平方メートルが焼け、ほかにも数人がけがをして搬送されました。火は午後10時30分ごろに消し止められました。日テレNEWSによると、同じ部屋に住む80代の男性もけがをしましたが、意識があり命に別条はないといい、警視庁は亡くなった女性の身元の確認を進めるとともに、出火原因を調べています。",
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1170811"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/b8a8672044004dc5940a28bb18d435b2"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3154064"
+            }
+          ],
+          "publishedAt": "2026-12-14T00:56:00+09:00",
+          "topics": [],
+          "imageUrl": "https://fnn.ismcdn.jp/mwimgs/9/5/1200/img_95789adcc00232d89657187d9d967c1e259165.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-0707",
       "edition": "update",
@@ -10083,111 +10241,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0740",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T07:40:00+09:00",
-      "markets": "",
-      "highlight": "陸自3等陸尉が「私的訓練」後に死亡、検視要請で発覚　長野県警が集団暴行の可能性も視野に捜査",
-      "articles": [
-        {
-          "id": "2026-12-11-0740-01",
-          "category": "domestic",
-          "title": "陸自3等陸尉が「私的訓練」後に死亡、検視要請で発覚　長野県警が集団暴行の可能性も視野に捜査",
-          "summary": "青森県の弘前駐屯地所属の20代の3等陸尉が、9月19〜22日に長野県松本市の山中で陸自OBや現役隊員らが参加した「私的な訓練」に加わり、青森に戻った翌日に死亡していたことが分かりました。青森県内の医療機関が県警に検視を要請したことで発覚したと、産経新聞や東京新聞が報じています。\n\nテレビ朝日などによると、遺体の全身に傷があり、駐屯地からむちや竹刀が押収されたとされます。長野県警は集団暴行を受けた可能性があるとみて、傷害致死容疑などを視野に捜査しています。日本経済新聞は、3尉が訓練後に一時駐屯地に戻ったものの、病院を受診せず体調が悪化した可能性があると伝えています。経緯や関与した人物の責任については、今後の捜査で明らかになるとみられます。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261211-B7ENK6437BIDBNON34PCJ4OE64/"
-            },
-            {
-              "name": "東京新聞",
-              "url": "https://www.tokyo-np.co.jp/article/534173"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUD10AEA0Q6A211C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-11T00:21:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/5XUOA3HEUFNFXEBCKDTTHXVSPI.jpg?auth=4d158d8c4fa68b9c205bfb122ffc057b89e8d76ebbc22a2e7984b2e36de3df7b&quality=50&focal=3334%2C1415&width=1200&height=675"
-        },
-        {
-          "id": "2026-12-11-0740-02",
-          "category": "tech",
-          "title": "Anthropic、「Claude Duet」の待機リストを撤廃し150カ国超で提供　GoogleもGemini Agentを世界展開",
-          "summary": "Anthropicは10日、AIアシスタント機能「Claude Duet」の待機リストを撤廃し、Pro、Max、Ultra、Teamの契約者向けに153カ国で提供を始めたと発表しました。9to5Macなどによると、EEA（欧州経済領域）、英国、スイスは提供対象外のままです。クラウド上のブラウザを使った作業や、先回りしてタスクを進める機能が特徴とされています。\n\nGoogleも9日から、法人向けのGemini Agentの段階的な世界展開を始めています。Google Cloudのブログによれば、Workspaceの顧客に順次提供され、AnthropicのClaudeに加え、OpenAIのモデルも今後利用可能になる予定です。バックグラウンドで継続的に作業するAIエージェントの提供が各社で広がっています。",
-          "sources": [
-            {
-              "name": "Anthropic（Claude）",
-              "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
-            },
-            {
-              "name": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
-            },
-            {
-              "name": "Google Cloud Blog",
-              "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
-            }
-          ],
-          "publishedAt": "2026-12-10T22:00:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://claude.com/ja/resources/articles/claude-duet-waitlist-lifted/opengraph-image/og"
-        },
-        {
-          "id": "2026-12-11-0740-03",
-          "category": "domestic",
-          "title": "青学大の原晋監督、来年1月の箱根駅伝を最後に退任へ　後任は4コーチから選ぶ方針",
-          "summary": "青山学院大学陸上部の原晋監督は、2027年1月2・3日の第103回箱根駅伝を最後に監督を退任する意向を表明しました。NHKや日刊スポーツによると、今夏の骨折による入院をきっかけに決断したと説明しています。就任以来、箱根駅伝で9度の総合優勝を果たしました。\n\n退任後は相談役として陸上部を支える予定で、後任は田幸寛史、下田裕太、伊藤雅一、橋本崚の4コーチの中から、箱根駅伝の終了後に選ぶ方針です。正式な発表は大会後になります。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89619"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/hakone-ekiden/news/20261210-GYT1T00322/"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/sports/athletics/news/202612100001725.html"
-            }
-          ],
-          "publishedAt": "2026-12-10T14:00:00+09:00",
-          "topics": [],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89619/20261210de89619_E0000261562_1_l.jpg"
-        },
-        {
-          "id": "2026-12-11-0740-04",
-          "category": "domestic",
-          "title": "楽天、前ロッテのネフタリ・ソトと契約合意　本塁打王2度の内野手",
-          "summary": "楽天は、今季までロッテでプレーしたネフタリ・ソト内野手と契約に合意しました。サンケイスポーツや日刊スポーツが報じています。ソトはDeNA時代の2018年に41本、2019年に43本を打ち、2年連続で本塁打王に輝いた実績があります。\n\n日刊スポーツによると、楽天の吉井監督とは再会する形になり、チームは打線拡充に向けて積極的に補強を進めています。来季の起用法や打順は今後の春季キャンプなどで固まるとみられます。",
-          "sources": [
-            {
-              "name": "サンケイスポーツ",
-              "url": "https://www.sanspo.com/article/20261211-PLAFNFUF7RNO5MQUNVUAQ3MWY4/"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/baseball/news/202612100001865.html"
-            }
-          ],
-          "publishedAt": "2026-12-11T05:00:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "imageUrl": "https://www.sanspo.com/resizer/v2/TZTWKD2ZD5PTPFXJNF5GOQNVVQ.jpg?auth=3f1debf1c80f7bf0afe722dc4fc9411172eddddd242cd36f95bfa94057bd74fd&quality=50&focal=1257%2C503&width=1200&height=675"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10356,6 +10409,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
+      "category": "markets",
+      "updatedAt": "2026-12-14T07:30:00+09:00",
+      "articleCount": 16,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "iran-war-hormuz-oil",
       "title": "イラン情勢とホルムズ海峡・原油価格",
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
@@ -10370,7 +10432,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
       "category": "world",
       "updatedAt": "2026-12-14T06:52:00+09:00",
-      "articleCount": 10,
+      "articleCount": 11,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
@@ -10399,15 +10461,6 @@
       "updatedAt": "2026-12-13T17:42:00+09:00",
       "articleCount": 7,
       "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01269629-fnn-000-2-thumb.jpg?exp=10800"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
-      "category": "markets",
-      "updatedAt": "2026-12-13T13:53:00+09:00",
-      "articleCount": 14,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "defense-budget-66t",
