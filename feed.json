@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T06:47:11+09:00",
+  "updatedAt": "2026-12-14T07:18:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,165 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0707",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T07:18:12+09:00",
+      "markets": "",
+      "highlight": "米中央軍、イランの「ホルムズ海峡でタンカー5隻が機雷に接触」との主張を否定　主要航路は「現在も機雷はない」",
+      "articles": [
+        {
+          "id": "2026-12-14-0707-01",
+          "category": "world",
+          "title": "米中央軍、イランの「ホルムズ海峡でタンカー5隻が機雷に接触」との主張を否定　主要航路は「現在も機雷はない」",
+          "summary": "米中央軍（CENTCOM）は、イラン革命防衛隊がホルムズ海峡でタンカー5隻が機雷に触れて炎上したと主張したことについて、被害を受けた船舶はないとして否定しました。中央軍はXへの投稿で「ホルムズ海峡の国際的に認められた航路を通過中に機雷に接触した船舶は一隻もない」と述べ、「海峡を通る主要航路は全て、今年に入って米軍が機雷を除去しており、現在も機雷はない」と説明しました。\n\n革命防衛隊海軍は13日、2回の声明で、イランが認めていないとする航路を航行していたタンカー計5隻が機雷に接触して炎上したとし、一部は米軍機の護衛を受けていたと主張していました。革命防衛隊はまた、米軍が無人機MQ-9を失い、イラン側がケシム島上空で米無人機MQM-170を捕獲したとも述べていますが、米国防総省と中央軍は無人機についてコメントしていません。ホルムズ海峡は世界の原油輸送の要衝で、双方の主張の食い違いが続く中、通航の実態と原油相場への影響が注目されます。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター配信）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343090"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+            },
+            {
+              "name": "The Straits Times（ロイター配信）",
+              "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
+            }
+          ],
+          "publishedAt": "2026-12-14T06:57:00+09:00",
+          "topics": [
+            "energy",
+            "diplomacy"
+          ],
+          "storyId": "iran-war-hormuz-oil",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/c/1200x/img_3c7ce57af97a55d1a93d727710472cb339616.jpg"
+        },
+        {
+          "id": "2026-12-14-0707-02",
+          "category": "world",
+          "title": "ウクライナのシビハ外相、イスラエルのラピド新外相と初の電話会談　ラピド氏はウクライナの主権・領土保全への支持を改めて表明",
+          "summary": "ウクライナのシビハ外相は13日、イスラエルのラピド外相と初めて電話会談したとXに投稿しました。シビハ氏は、両国が歴史的、人的に固い絆で結ばれているとし、共通の課題に取り組むうえで互いに多くのものを提供できる関係だと強調しました。\n\nシビハ氏は、イスラエルが2022年にロシアの侵攻を受けたウクライナに野戦病院を設置した際のラピド氏の尽力や、ラピド氏が首相在任中にウクライナの主権と領土保全を支持したことへの謝意を伝えました。イスラエルのニュースサイトynetによると、ラピド氏の事務所は、シビハ氏がラピド氏の就任とイスラエルの政権交代を祝ったと説明し、ラピド氏はウクライナの主権と領土の一体性への支持を改めて伝えたとしています。ウクライナ通信のインテルファクスは、シビハ氏が両国の外交関係樹立35周年を前に、関係に新たな弾みをつける機会になるとの考えを示したと伝えています。イスラエル新政権が各国との関係をどう築くかが注目される中での会談です。",
+          "sources": [
+            {
+              "name": "産経ニュース（共同通信）",
+              "url": "https://www.sankei.com/article/20261214-QYSYHOWARBL7DOWUTZV2YJ5ICQ/"
+            },
+            {
+              "name": "ynet",
+              "url": "https://www.ynet.co.il/news/article/bkos4y2g7g"
+            },
+            {
+              "name": "インテルファクス・ウクライナ",
+              "url": "https://interfax.com.ua/news/general/1251501.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T06:52:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://www.ynet.co.il/images/big_defual_image_1024_new.png"
+        },
+        {
+          "id": "2026-12-14-0707-03",
+          "category": "domestic",
+          "title": "スノーボード女子W杯、村瀬心椛がスロープスタイル第1戦を制し今季3戦全勝　2位は五輪覇者の深田茉莉",
+          "summary": "スノーボードのワールドカップ（W杯）は現地時間13日、米コロラド州ブレッケンリッジでスロープスタイル第1戦の決勝が行われ、女子はミラノ・コルティナ冬季五輪銅メダルの村瀬心椛（TOKIOインカラミ）が76.90点で優勝しました。共同通信によると、ビッグエアと合わせて今季W杯3戦全勝で、通算11勝目です。\n\n産経新聞によると、2位はミラノ・コルティナ五輪覇者の深田茉莉（トヨタ自動車）で69.68点、鈴木萌々（キララクエスト）は8位でした。男子は荻原大翔が5位、ミラノ・コルティナ五輪銀メダルの長谷川帝勝（ともにTOKIOインカラミ）が7位、北山博仁（サン）が13位で、ノルウェーのエイビン・シルクフースが初優勝しました。村瀬は今季序盤から安定した成績を続けており、今後のW杯での戦いぶりが注目されます。",
+          "sources": [
+            {
+              "name": "共同通信（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/f477dcf3d339628bb92fe9bd94a0d956fde8d4d7"
+            },
+            {
+              "name": "産経ニュース（共同通信）",
+              "url": "https://www.sankei.com/article/20261214-6SNFFJ62YFIZBPTWNOKZIKKJEQ/"
+            },
+            {
+              "name": "サンスポ（共同通信）",
+              "url": "https://www.sanspo.com/article/20261214-2QH4IVVNYRN5PFY3I3HJS3KMRM/"
+            }
+          ],
+          "publishedAt": "2026-12-14T06:39:00+09:00",
+          "topics": [],
+          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675"
+        },
+        {
+          "id": "2026-12-14-0707-04",
+          "category": "world",
+          "title": "NY市長マムダニ氏、地下鉄で中国人移民の男性が死亡した事件で憎悪犯罪の「証拠なし」　アジア系への抗議集会は全米に広がる",
+          "summary": "米ニューヨークの地下鉄で中国人移民の男性が10代の少年少女に襲われて死亡した事件で、マムダニ市長は13日、「現時点で特定の憎悪の動機があったことを示す証拠はない」と述べ、アジア系市民を狙った憎悪犯罪（ヘイトクライム）との見方に慎重な立場を示しました。共同通信によると、NBCテレビの番組で語りました。\n\nNBCニュースによると、マムダニ氏は、そのことは起訴内容にも表れていると述べました。一方で、事件が市内や全米のアジア系、とりわけ中国系の人々にとって、民族や人種を理由に標的にされてきた経験を共有する契機になっているとも語っています。共同通信によると、AP通信は、12日に死亡した調理師リャン・ジエツァイさん（42）を追悼する集会が全米各地で開かれ、数千人が「アジア系へのヘイトをやめよ」などと声を上げたと伝えました。事件では17歳の少年が殺人罪で起訴され、当時12歳だった少年は家庭裁判所で審理されます。",
+          "sources": [
+            {
+              "name": "共同通信（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/2fe9f83747a0352426aba94b716a9e06026dcf1a"
+            },
+            {
+              "name": "NBC News",
+              "url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261214-6KD5ADSHNFMFFCGQSFLZFVB7GQ/"
+            }
+          ],
+          "publishedAt": "2026-12-14T06:02:00+09:00",
+          "topics": [
+            "us"
+          ],
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000012-kyodonews-000-4-view.jpg?exp=10800"
+        },
+        {
+          "id": "2026-12-14-0707-05",
+          "category": "domestic",
+          "title": "安保3文書の改定、今週与党内の議論が本格化する見通し　自民・維新の作業チームが14日も協議、非核三原則の扱いが焦点",
+          "summary": "政府が年内の改定を目指す安全保障関連3文書について、NHKは14日、自民党と日本維新の会の作業チームがこの日も協議を行うなど、今週は与党内の議論が本格化する見通しだと伝えました。焦点の一つである非核三原則の扱いをめぐっては、自民党と維新の間で温度差が出ているとしています。\n\n西日本新聞によると、政府は非核三原則の「持ち込ませず」について、緊急時の核兵器持ち込みを例外として明記する案への対応を迫られています。時事通信は11日、自民党安全保障調査会の幹部会合で例外明記に慎重な意見が相次ぎ、今回は書き込まずに議論を先送りするよう政府に進言すべきだとの声が強まったと報じました。一方、西日本新聞によると、維新は例外明記案を「意思決定を先送りにするだけ」と批判し、より踏み込んだ書きぶりを求めています。原子力潜水艦の導入をめぐる記述も焦点で、与党協議を経て政府が年内に閣議決定する段取りとされています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90970"
+            },
+            {
+              "name": "西日本新聞",
+              "url": "https://www.nishinippon.co.jp/item/1571136/"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121101092"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:54:00+09:00",
+          "topics": [
+            "politics",
+            "security"
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90970/20261213de90970_E0000270947_1_l.jpg"
+        },
+        {
+          "id": "2026-12-14-0707-06",
+          "category": "tech",
+          "title": "日立、デジタルツインで工場へのサイバー攻撃を模擬演習するサービスへ　2時間以内の防御策立案を目指す",
+          "summary": "日立製作所は、仮想空間上に実在のものを再現する「デジタルツイン」技術を使い、工場のサイバー攻撃対策を模擬演習するサービスを始めます。日本経済新聞によると、攻撃者の侵入経路や被害が広がるリスク、防御策を検証し、2時間以内に防御策を立案することを目指します。\n\n日立は、デジタルツイン上に工場の各種機器やシステム同士のつながりを再現し、被害の波及経路や工場の稼働への影響をシミュレーションする技術を開発しました。社内外の生産現場で実証試験を進めています。Nikkei Asiaも、日立がデジタルツイン技術で工場へのサイバー攻撃を模擬し、防御策を検証するサービスを始める計画だと伝え、自動化が進む生産現場で企業がサイバー防御を固める助けになるとしています。企業への不正アクセスやサイバー攻撃の被害が相次ぐ中、工場の操業を止めずに対策を検討できるかが注目されます。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUC243B30U6A121C2000000/"
+            },
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/spotlight/cybersecurity/hitachi-digital-twin-service-to-help-manufacturers-fortify-cyberdefenses"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:00:00+09:00",
+          "topics": [
+            "security",
+            "software"
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3929332025112026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=e32fd83cdb7f4b34ea58a7c09c154a57"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-0641",
       "edition": "update",
@@ -10029,113 +10188,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0710",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T07:10:00+09:00",
-      "markets": "",
-      "highlight": "米韓、原子力潜水艦とウラン濃縮・再処理の協議を「速やかに再開」で合意　韓国国家安保室長が表明",
-      "articles": [
-        {
-          "id": "2026-12-11-0710-01",
-          "category": "world",
-          "title": "米韓、原子力潜水艦とウラン濃縮・再処理の協議を「速やかに再開」で合意　韓国国家安保室長が表明",
-          "summary": "訪米中の韓国の魏聖洛（ウィ・ソンラク）国家安保室長は現地時間10日、米韓首脳が合意した共同説明資料に基づく安保分野の協議のうち、韓国の原子力推進潜水艦の建造と、ウラン濃縮・使用済み核燃料の再処理に関する協議を速やかに再開することで米側と合意したと明らかにしました。聯合ニュースによると、今回は韓国側が米国を訪れて協議する形で、6月に米側がソウルを訪れて開いた第1回協議以来、中断していました。具体的な日程は未定です。\n\nKorea Timesは、米朝対話については進展がなかったと伝えています。原子力潜水艦や濃縮・再処理は、核不拡散との兼ね合いで米韓間の調整が続いてきた分野で、今後の協議の進み方が注目されます。",
-          "sources": [
-            {
-              "name": "聯合ニュース（英語版）",
-              "url": "https://en.yna.co.kr/view/AEN20261211000351315"
-            },
-            {
-              "name": "聯合ニュース（韓国語）",
-              "url": "https://www.yna.co.kr/view/AKR20261211005352071"
-            },
-            {
-              "name": "The Korea Times",
-              "url": "https://www.koreatimes.co.kr/world/20261211/s-korea-us-to-resume-nuclear-sub-talks-no-progress-on-us-n-korea-dialogue"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:06:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "imageUrl": "https://img4.yna.co.kr/etc/inner/EN/2026/12/11/AEN20261211000351315_01_i_P4.jpg"
-        },
-        {
-          "id": "2026-12-11-0710-02",
-          "category": "tech",
-          "title": "Apache HTTP Serverに重大なRCE脆弱性、2.4.72で修正　HTTP/2と逆引きDNSの併用環境が対象",
-          "summary": "Apache HTTP Server 2.4.17〜2.4.71に、HTTP/2と逆引きDNSを併用した環境でリモートコード実行（RCE）につながる重大な脆弱性（CVE-2026-137827）があることが明らかになりました。プロジェクトが公開した2.4.72では、重大1件を含む計14件のセキュリティ修正が行われています（重大1、重要4、中程度4、低5）。\n\nセキュリティ各社の解説では、すぐに更新できない場合の回避策として、HTTP/2の無効化や、設定のRequire hostをRequire ipに変更してHostnameLookupsをOffにする方法が挙げられています。広く使われるウェブサーバーであるため、運用者には2.4.72への更新が優先対応として呼びかけられています。",
-          "sources": [
-            {
-              "name": "Apache HTTP Server Project（脆弱性一覧）",
-              "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
-            },
-            {
-              "name": "Apache Software Foundation メーリングリスト",
-              "url": "https://lists.apache.org/thread/lybrz9hzyz79gbdmoy91dzlb050c2lv5"
-            },
-            {
-              "name": "Ostorlab",
-              "url": "https://blog.ostorlab.co/ja/apache-http-server-http2-rce-cve-2026-137827.html"
-            }
-          ],
-          "publishedAt": "2026-12-11T05:00:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://blog.ostorlab.co/static/img/2026-12-09_apache_http_server_http2_rce_cve_2026_137827/cover.png"
-        },
-        {
-          "id": "2026-12-11-0710-03",
-          "category": "domestic",
-          "title": "「勤務間インターバル」義務化、労使の隔たり大きく議論続く　厚労省審議会",
-          "summary": "勤務を終えてから次の勤務まで一定の休息時間を確保する「勤務間インターバル」について、厚生労働省の労働政策審議会で、労働基準法上の義務とするかどうかの議論が続いています。日本テレビやNHKによると、労使の意見の隔たりは大きく、結論は出ていません。現在は労働時間等設定改善法上の事業主の努力義務にとどまり、導入企業は6.9％で、2028年までに15％以上とする政府目標に届いていません。\n\n読売新聞は、労働時間外の業務連絡を制限する「つながらない権利」の明文化や、14日以上の連続勤務を原則禁止とする案も報じています。働く人の健康確保を重視する立場と、業種によっては対応が難しいとする経営側の立場があり、制度設計の行方が注目されます。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261209de88985"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/society/d05820526daa48c588183f8670e26c31"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/national/20261209-GYT1T00458/"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:30:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261209de88985/20261209de88985_E0000257449_1_l.jpg"
-        },
-        {
-          "id": "2026-12-11-0710-04",
-          "category": "business",
-          "title": "営業AI「AIテレアポ」のディグロス、シリーズAで3億円調達　ニッセイ・キャピタルがリード",
-          "summary": "営業支援AI「AIテレアポ」を開発・提供するディグロス（東京都港区）は、ニッセイ・キャピタルをリード投資家とするシリーズAラウンドで3億円を調達したと発表しました。Gazelle Capital、ディー・サイン、Z Venture Capitalも第三者割当増資を引き受け、同社にとって初のエクイティ調達です。\n\n「AIテレアポ」は提供開始から約1年となる2026年9月時点で、年間経常収益（ARR）が数億円規模に達したとしています。調達した資金は組織体制の強化、市場開拓、プロダクト開発に充て、営業現場の人手不足の解消に向けた事業を加速する方針です。",
-          "sources": [
-            {
-              "name": "STRAIGHT PRESS（プレスリリース）",
-              "url": "https://straightpress.jp/company_news/detail?pr=000000018.000137600"
-            },
-            {
-              "name": "素人のゆる経済部（週次調達まとめ）",
-              "url": "https://yurukeizai.tetodo.jp/funding/week/2026-w50/"
-            }
-          ],
-          "publishedAt": "2026-12-11T07:00:00+09:00",
-          "topics": [
-            "startups",
-            "ai"
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10304,12 +10356,21 @@
   ],
   "stories": [
     {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
+      "category": "world",
+      "updatedAt": "2026-12-14T06:57:00+09:00",
+      "articleCount": 13,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
       "id": "israel-new-government",
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
       "category": "world",
-      "updatedAt": "2026-12-14T06:20:00+09:00",
-      "articleCount": 9,
+      "updatedAt": "2026-12-14T06:52:00+09:00",
+      "articleCount": 10,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
@@ -10320,15 +10381,6 @@
       "updatedAt": "2026-12-14T06:05:00+09:00",
       "articleCount": 8,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
-      "category": "world",
-      "updatedAt": "2026-12-14T00:17:00+09:00",
-      "articleCount": 12,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "ukraine-ceasefire-attacks",
@@ -10369,7 +10421,7 @@
     {
       "id": "us-stopgap-budget",
       "title": "米つなぎ予算と政府閉鎖の回避",
-      "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、トランプ大統領の署名を経て成立する見通しとなり、政府閉鎖は回避される見込みです。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
+      "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、13日にはトランプ大統領が署名し、成立して政府閉鎖は回避されました。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
       "category": "world",
       "updatedAt": "2026-12-13T05:42:00+09:00",
       "articleCount": 5,
