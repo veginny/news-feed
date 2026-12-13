@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T20:09:05+09:00",
+  "updatedAt": "2026-12-13T20:39:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,145 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-2105",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T21:05:00+09:00",
+      "markets": "",
+      "highlight": "グーグル、AI学習データ企業メルコアとの取引を停止か　フォーブスが報道、中国向け販売をめぐる指摘が波紋",
+      "articles": [
+        {
+          "id": "2026-12-13-2105-01",
+          "category": "tech",
+          "title": "グーグル、AI学習データ企業メルコアとの取引を停止か　フォーブスが報道、中国向け販売をめぐる指摘が波紋",
+          "summary": "米フォーブスは、グーグルがAI向けデータのラベル付けを手がける新興企業メルコア（Mercor）との取引を一時停止したと報じました。メルコアは直近の評価額が約200億ドルとされ、グーグルは最大級の顧客の一つです。関係者は、今回の判断は同社の中国事業とは無関係だと説明したといいます。グーグルの広報はコメントを控え、TechCrunchはメルコアにも取材を申し入れたと伝えています。\n\n発端は、競合のMicro1が公式ブログで、中国のAI企業が米国のモデルの「蒸留」や米国ベンダーの専門家データの購入で米国との差を縮めていると主張したことです。その後、メルコアの従業員を名乗る匿名のXアカウントが、同社が中国企業による蒸留を許していると投稿しました。メルコアのフーディCEOは「指摘は虚偽」とし、蒸留を禁じる厳格な方針があり、中国向けの売り上げは1%未満だと説明しました。同社は英エコノミスト誌に、中国での事業を縮小していると述べたとも報じられています。取引停止の理由や期間は明らかになっておらず、AIの学習データ供給網と米中競争をめぐる議論に影響するかが注目されます。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            },
+            {
+              "name": "Forbes JAPAN",
+              "url": "https://forbesjapan.com/articles/detail/109690"
+            },
+            {
+              "name": "MLQ.ai",
+              "url": "https://mlq.ai/news/google-suspends-work-with-20b-ai-data-labeler-mercor-forbes-reports/"
+            }
+          ],
+          "publishedAt": "2026-12-13T05:50:00+09:00",
+          "topics": [
+            "ai",
+            "startups",
+            "china"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800"
+        },
+        {
+          "id": "2026-12-13-2105-02",
+          "category": "tech",
+          "title": "インド、WhatsAppなどに1月1日からSIM紐づけを義務付け　新規登録が対象、既存利用者も最終的にログアウトの対象に",
+          "summary": "インド通信省は12日、WhatsAppなどのメッセージアプリに対し、来年1月1日から新規アカウントをSIMカードと紐づけた場合に限って登録を認めるよう求めると発表しました。10日には、SIMが抜かれたらアプリが使えなくなる措置を任意とする方針に後退していましたが、今回の声明では、既存利用者についてもアプリが自動チェックを行い、従わない場合は最終的にログアウトさせるとしています。ロイターによると、政府高官は、複数回の通知後も対応しない利用者が対象になるとし、期限は未定だとしています。\n\nこの規則は、オンライン詐欺対策として2025年11月に通信省が提案しました。業界団体や権利団体は「法的な権限を超え、不均衡で、詐欺への効果も乏しい」と反対してきました。インターネット・フリーダム財団のアパー・グプタ氏は「同じ義務を、より緩やかな日程で課すもの」と評しています。インドはWhatsAppにとって最大の市場で、利用者は5億人超とされます。メタは同国で、メッセージの発信元追跡規則をめぐる訴訟も抱えており、企業側には約20日間で機能を整える負担が生じます。",
+          "sources": [
+            {
+              "name": "CNA（ロイター）",
+              "url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096"
+            },
+            {
+              "name": "NDTV",
+              "url": "https://www.ndtv.com/india-news/messaging-apps-must-enforce-sim-binding-from-january-1-centre-12455163"
+            },
+            {
+              "name": "インド政府報道局（PIB）",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812&lang=1&reg=3"
+            }
+          ],
+          "publishedAt": "2026-12-12T23:32:00+09:00",
+          "topics": [
+            "software",
+            "security",
+            "politics"
+          ],
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--pOCes6NM--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T143247Z_1_LYNXMPEMBB0BA_RTROPTP_3_INDIA-BUSINESS.JPG?itok=r92o4YV7"
+        },
+        {
+          "id": "2026-12-13-2105-03",
+          "category": "business",
+          "title": "シーゲイト、2027年のHDD生産分が完売　価格を上げても天井見えず、粗利益率は約20%から約60%へ",
+          "summary": "HDD大手シーゲイト・テクノロジーのジャンルカ・ロマーノ最高財務責任者（CFO）は、バークレイズの技術カンファレンスで、2027年に生産できると見込む数量はすでに顧客と数量・納期・価格を取り決め済みだと述べました。追加で確保できた生産能力は四半期中に高めの価格で提示し、需要の上限を探っているものの、「まだ天井には達していない」としています。\n\n同氏は、業界の需給が14四半期連続で供給不足にあり、粗利益率が約20%から約60%に上がったと説明しました。実績では2023年10〜12月期の23.3%から2026年9月期の57.3%に上昇しています。記憶容量の出荷量は今後2〜3年、年率で20%台半ばの伸びを見込み、熱アシスト磁気記録（HAMR）方式がデータセンター向け出荷の約半分を占める見通しです。一方、電子部品やメモリーのコスト上昇で、1テラバイトあたりのコスト低下率は従来の10%台半ばから直近は5〜6%に鈍っており、同社は値上げで一部を補っています。AI向けデータセンター投資が続くなか、ストレージ供給の逼迫が価格や収益にどう表れるかを示す事例です。",
+          "sources": [
+            {
+              "name": "Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
+            },
+            {
+              "name": "AveNews",
+              "url": "https://www.avenews.am/en/posts/seagate-hard-drive-output-sold-out"
+            },
+            {
+              "name": "Chip Dispatch",
+              "url": "https://chipdispatch.com/articles/seagate-sells-out-hard-drive-output-margins-hit-60"
+            }
+          ],
+          "publishedAt": "2026-12-13T21:05:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai",
+            "stocks"
+          ],
+          "imageUrl": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg"
+        },
+        {
+          "id": "2026-12-13-2105-04",
+          "category": "business",
+          "title": "米テキサス州の送電会社ERCOT、データセンター計画429件中286件に顧客なしと報告　大規模負荷18件・約11.2GW分は審査で不適格",
+          "summary": "テキサス州の電力網を運用するERCOTは、系統接続を求めるデータセンターなどの大規模電力需要計画429件のうち、286件（67%、要求電力の61%）が計算資源の最終顧客を確保していないと報告しました。一部の容量に顧客がいるのは39件（9%）、全量に顧客がいるのは104件（24%）です。大規模案件は中規模案件より顧客が決まっている割合が3倍高い（35%対11%）とも指摘しています。\n\n報告は、アボット知事が8月に命じた監査に基づくもので、過去2年間に半数超の施設が所有者変更を申請していることも明らかにしました。別の分析では、審査の「バッチ・ゼロ」で18件・合計約1万1237MWが、用地確保や設備発注の証明、顧客との拘束力ある契約、財務保証などの要件を満たさず不適格となったとされます。州内ではデータセンターに対し、環境や電気料金、水資源への懸念から住民の反対運動も起きており、次期知事に就くヒノホサ氏は新規許可の一時停止を提案しています。AI向け投資の実需を見極める材料として注目されます。",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/texas-ai-data-centers-ercot-audit-ownership-customers-2026-12"
+            },
+            {
+              "name": "ERCOT（監査報告書）",
+              "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf"
+            },
+            {
+              "name": "MLQ.ai",
+              "url": "https://mlq.ai/news/ercot-286-of-429-texas-data-centers-seeking-power-have-no-customer-yet/"
+            }
+          ],
+          "publishedAt": "2026-12-12T01:36:00+09:00",
+          "topics": [
+            "energy",
+            "ai",
+            "real_estate"
+          ],
+          "imageUrl": "https://i.insider.com/6b1c1c24efeedefff8b7bae8?width=1200&format=jpeg"
+        },
+        {
+          "id": "2026-12-13-2105-05",
+          "category": "tech",
+          "title": "『アンダーグラウンドカジノ』発表、Steam体験版を配信　穴掘り×ギャンブルの最大8人協力ゲーム",
+          "summary": "個人開発者のヤマダ氏は13日、PC（Steam）向けの新作『UNDERGROUND CASINO / アンダーグラウンドカジノ』を発表し、体験版の配信も始めました。火山の噴火で灰に埋もれたカジノを、モグラのギャンブラーとなって掘り出す協力アクションで、ソロから最大8人までの協力プレイに対応します。\n\n土を掘ると出てくるチップを元手に、地中のギャンブルマシンで増やし、制限時間内にノルマ額を稼ぐのが目的です。マシンは35種類以上で、スロットやルーレット、ブラックジャックのほか、クレーンゲームやピンボール、コインプッシャーなどもあります。マシンは7回賭けると爆発し、深部への入口にもなり、深いほど賭け金とリスクが上がります。マルチでは所持金は個別集計ですがノルマは全員の合計で、未達なら全員ゲームオーバーです。ヤマダ氏は『ドキドキAI尋問ゲーム』や『ウーマンコミュニケーション』を手がけた開発者で、協力マルチは初挑戦。発売時期や価格は記事では示されていません。",
+          "sources": [
+            {
+              "name": "AUTOMATON",
+              "url": "https://automaton-media.com/articles/newsjp/20261213-484766/"
+            },
+            {
+              "name": "SAVEPOINT",
+              "url": "https://savepoint.news/?category=new-game"
+            }
+          ],
+          "publishedAt": "2026-12-13T18:39:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484766-header.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-2015",
       "edition": "update",
@@ -9922,33 +10061,6 @@
           ],
           "imageUrl": "https://static.ukrinform.com/photos/2026_03/thumb_files/630_360_1774357589-165.jpg",
           "storyId": "ukraine-ceasefire-attacks"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10-2010",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T20:10:00+09:00",
-      "markets": "",
-      "highlight": "広島の歯科医院で発砲、院長と患者の男が死亡　県警が経緯を捜査",
-      "articles": [
-        {
-          "id": "2026-12-10-2010-01",
-          "category": "domestic",
-          "title": "広島の歯科医院で発砲、院長と患者が死亡　治療を巡るトラブルか、県警が捜査",
-          "summary": "9日午前9時15分ごろ、広島市安佐南区の歯科医院2階の診察室で、院長の男性（67）と患者の男（85）が倒れており、その場で死亡が確認されました。広島県警は、男が院長を拳銃で撃って殺害した後、自殺したとみて、殺人と銃刀法違反の疑いで調べています。男の近くには回転式の拳銃とみられるものが落ちていました。\n\n読売新聞は10日、捜査関係者への取材として、医院関係者が「院長と男が歯の治療を巡ってトラブルになっていた」と県警に説明していると報じました。男は予約をせずに来院し、診察室で院長としばらくやり取りをした後、突然発砲音がしたといいます。NHKも、男が受け付けを済ませ、診察室で院長と2人になったところで発砲したとみられると伝えています。県警は拳銃の入手経路や動機の詳しい経緯を調べる方針とみられます。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/national/incident/20261210-GYT1T00207/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89722"
-            }
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00208-1.jpg?type=ogp"
         }
       ]
     },
