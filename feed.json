@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T06:14:29+09:00",
+  "updatedAt": "2026-12-14T06:47:11+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,129 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0641",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T06:47:00+09:00",
+      "markets": "週明け早朝のドル円は161.30円台で小動き。きょう8時50分に日銀短観（12月調査）が発表される。",
+      "highlight": "トランプ氏、来週フロリダのマール・ア・ラーゴでイスラエルのアイゼンコット首相と会談へ",
+      "articles": [
+        {
+          "id": "2026-12-14-0641-01",
+          "category": "world",
+          "title": "トランプ氏、来週フロリダのマール・ア・ラーゴでイスラエルのアイゼンコット首相と会談へ　首相就任後初の対面会談となる見通し",
+          "summary": "米政府当局者は13日、トランプ大統領が来週、南部フロリダ州の私邸マール・ア・ラーゴでイスラエルのアイゼンコット首相と会談する予定だと、共同通信の取材に述べました。ロイター通信はイスラエルの当局者の話として、会談は12月20日以降の週に行われる見通しだと伝え、米当局者もマール・ア・ラーゴでの開催を確認したと報じています。\n\nアイゼンコット氏は10日、議会の信任を得て少数与党の政権を発足させ、ネタニヤフ前首相に代わって首相に就任しました。ロイターによると、今回の会談は首相就任後、トランプ氏との初の対面会談となります。トランプ氏は就任当日にアイゼンコット氏と電話で祝意を伝えており、アイゼンコット氏はトランプ氏が示したガザ地区の和平計画を尊重し、履行する考えを示しています。新政権が米国との関係をどう築くのか、会談の内容が注目されます。",
+          "sources": [
+            {
+              "name": "共同通信（沖縄タイムス）",
+              "url": "https://www.okinawatimes.co.jp/articles/-/1987782"
+            },
+            {
+              "name": "ロイター（Investing.com）",
+              "url": "https://www.investing.com/news/world-news/israels-eisenkot-expected-to-meet-trump-in-florida-this-month-official-says-5084059"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/trump-eisenkot-israel-us-iran-meeting-1ec8198aa0dc06170c57b356ff1a8742"
+            }
+          ],
+          "publishedAt": "2026-12-14T06:20:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "politics"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png"
+        },
+        {
+          "id": "2026-12-14-0641-02",
+          "category": "business",
+          "title": "独ラインメタルのパッペルガーCEO、日本企業との合弁で欧州などへ防衛装備品を輸出する構想　来年3月までに訪日し政府・企業と協議へ",
+          "summary": "ドイツの防衛最大手ラインメタルのパッペルガー最高経営責任者（CEO）は日本経済新聞のインタビューで、日本企業との合弁事業を通じて欧州などに防衛装備品を輸出する構想を明らかにしました。パッペルガー氏は11月30日、ドイツとオランダの国境近くの生産拠点で取材に応じ、日本を欧州などへの輸出拠点と位置づけました。すでに複数の交渉チームを日本に派遣しており、来年3月までに自ら訪日して日本政府や企業と協議する考えを示しています。\n\n独経済メディアのboerse-expressによると、派遣したチームによる協議は最初の具体的な段階で、合弁事業の設立が決まったわけではありません。同メディアは、ラインメタルが11月初めに2026年の売上高予想を約132億ユーロに引き下げ、11月27日には砲弾の生産能力拡大計画を縮小した一方、2030年の売上高目標は330億〜370億ユーロだとしています。日本の防衛産業にとって、海外大手との協業や輸出のあり方がどう変わるかが焦点です。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOCD08CEX0Y6A201C2000000/"
+            },
+            {
+              "name": "boerse-express",
+              "url": "https://www.boerse-express.com/news/articles/rheinmetall-aktie-chef-will-von-japan-aus-exportieren-971576"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:00:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4001773009122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.15&fp-y=0.45&h=630&w=1200&s=0c7a832e96e8c98d26cdd27918590bca"
+        },
+        {
+          "id": "2026-12-14-0641-03",
+          "category": "markets",
+          "title": "週明け早朝のドル円、161.30円台で小動き　きょう日銀短観、18日に日銀の金融政策決定会合",
+          "summary": "週明け14日早朝のオセアニア市場で、ドル円は目立った動意がなく、161.30円台で推移しました。トレーダーズ・ウェブ（DZHフィナンシャルリサーチ）は14日午前6時5分時点の状況として伝え、ユーロドルは1.0790ドル付近、ユーロ円は174円台前半で取引されているとしています。ザイFX！も同じ内容を配信しました。\n\nドル円は11日に一時1ドル＝161円台後半と、約4カ月ぶりの円安水準をつけ、政府からは為替介入を含めて必要なら措置を取る考えが示されています。きょう14日午前8時50分には日銀短観（12月調査）が発表され、17〜18日には日銀の金融政策決定会合が開かれます。会合では政策金利を1.5%へ引き上げる方向で調整していると報じられており、短観の結果や当局者の発言が為替の材料になるかが注目されます。",
+          "sources": [
+            {
+              "name": "トレーダーズ・ウェブ",
+              "url": "https://www.traderswebfx.jp/news/article/1245719"
+            },
+            {
+              "name": "ザイFX！",
+              "url": "https://zai.diamond.jp/articles/-/500678"
+            }
+          ],
+          "publishedAt": "2026-12-14T06:05:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "storyId": "boj-hike-yen-weakness",
+          "imageUrl": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png"
+        },
+        {
+          "id": "2026-12-14-0641-04",
+          "category": "domestic",
+          "title": "14日の関東、昼頃まで雨で真冬のような寒さ　最高気温は10℃前後、伊豆諸島南部は警報級の大雨のおそれ",
+          "summary": "日本気象協会（tenki.jp）は14日、関東地方では南の海上を進む低気圧や前線の影響で昼頃まで雨が降り続き、北部の標高が高い所では雪になる見込みだと伝えました。最高気温は10℃前後の所が多く、朝からほとんど上がらないうえ、冷たい北よりの風も吹くため、体感的には真冬のような寒さになるとしています。午後は雨の範囲が狭まるものの、沿岸部では夜まで雨の降る所がある見通しです。\n\nウェザーニュースも、関東など東日本では朝の通勤・通学時間帯に雨のピークとなり、冷たい雨で昼間も冬らしい寒さになると伝えました。tenki.jpによると、伊豆諸島南部では昼前にかけて局地的に雷を伴った非常に激しい雨が降り、警報級の大雨となる可能性があり、土砂災害や強風、高波への注意・警戒が呼びかけられています。北海道は真冬日の所が多く、東北も南部を中心に平地で雪やみぞれの所があるとしています。",
+          "sources": [
+            {
+              "name": "日本気象協会 tenki.jp",
+              "url": "https://tenki.jp/forecaster/a_aoyama/2026/12/14/41630.html"
+            },
+            {
+              "name": "ウェザーニュース",
+              "url": "https://weathernews.jp/news/202612/140031"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:30:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "imageUrl": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/416/41630/main/20261214052022/large.jpg"
+        },
+        {
+          "id": "2026-12-14-0641-05",
+          "category": "world",
+          "title": "鎌田大地が先発のクリスタル・パレス、マンUに2-1　マテタが2得点、マンUは公式戦18試合連続失点で19位に",
+          "summary": "イングランド・プレミアリーグ第15節で、日本代表MF鎌田大地が所属するクリスタル・パレスは現地時間13日、ホームでマンチェスター・ユナイテッドに2-1で勝ちました。鎌田は先発してフル出場し、冨安健洋はベンチスタートでした。サッカーキングによると、前半35分と後半59分にジャン＝フィリップ・マテタが決めてパレスがリードし、81分にブライアン・ムベウモに1点を返されましたが、逃げ切りました。\n\nフットボールチャンネルによると、マンUは開幕からリーグ戦15試合連続で失点し、プレミアリーグでのクラブワースト記録を更新しました。公式戦でも1963〜64年シーズン以来となる18試合連続失点です。勝利したパレスは勝ち点を11に伸ばしましたが最下位のままで、勝ち点11の19位マンUと並びました。次節は現地時間20日、パレスがサンダーランド、マンUが首位アーセナルと、いずれもアウェーで対戦します。",
+          "sources": [
+            {
+              "name": "サッカーキング",
+              "url": "https://www.soccer-king.jp/news/world/eng/20261214/2237923.html"
+            },
+            {
+              "name": "フットボールチャンネル",
+              "url": "https://www.footballchannel.jp/2026/12/14/post1062449/"
+            }
+          ],
+          "publishedAt": "2026-12-14T05:54:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "imageUrl": "https://www.soccer-king.jp/wp-content/uploads/2026/12/GettyImages-2309718426.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-0610",
       "edition": "update",
@@ -10013,120 +10136,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T06:40:00+09:00",
-      "markets": "ビットコイン約4万7500ドル（24時間で約5〜6％安）",
-      "highlight": "イスラエル国会、アイゼンコット新政権を信任　賛成58・反対50でネタニヤフ氏は退任",
-      "articles": [
-        {
-          "id": "2026-12-11-0640-01",
-          "category": "world",
-          "title": "イスラエル国会、アイゼンコット新政権を信任　賛成58・反対50でネタニヤフ氏は退任",
-          "summary": "イスラエル国会（クネセト）は10日、元参謀総長のガディ・アイゼンコット氏が率いる新政権の信任案を採決し、賛成58、反対50、棄権11で可決しました。アイゼンコット氏は第15代首相に就任し、ベンヤミン・ネタニヤフ氏は退任しました。読売新聞やNHKは約4年ぶりの政権交代と伝えています。\n\n新政権は最大野党を中心とする連立で発足しました。ガザやイランなどをめぐる中東情勢が続く中、新首相の外交・安全保障政策や、連立内の調整が今後の焦点になります。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00061/"
-            },
-            {
-              "name": "BBC News アラビア語",
-              "url": "https://www.bbc.com/arabic/articles/c38x021ykrp7o"
-            }
-          ],
-          "publishedAt": "2026-12-11T05:49:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg",
-          "storyId": "israel-new-government"
-        },
-        {
-          "id": "2026-12-11-0640-02",
-          "category": "tech",
-          "title": "NVIDIA、海外のAI半導体を「レンタル方式」に　所有権を保持し密輸・横流しを防止",
-          "summary": "NVIDIAは、海外の地域クラウド事業者向けにAI半導体搭載システムを売り切るのではなく、全寿命期間にわたり所有権を保持してレンタル方式で提供する方針を示しました。日本経済新聞やブルームバーグ系の報道によると、GPUの設置場所と最終的な利用者を把握し、必要に応じて米商務省の許可を得る仕組みとすることで、中国への密輸や横流しを防ぐ狙いです。\n\n米国は先端半導体の対中輸出を規制していますが、第三国経由の流出が問題視されてきました。NVIDIAは先に、販売先にAI半導体の追跡ツールの利用を義務づける動きも報じられており、規制対応を製品の提供形態に組み込む流れが強まっています。クラウド事業者の調達コストや契約形態への影響が注目されます。",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOGN10D3S0Q6A211C2000000/"
-            },
-            {
-              "name": "TBS CROSS DIG with Bloomberg",
-              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3149750"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://www.yna.co.kr/view/AKR20261211006900091?section=international%2Fnorth-america"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:00:00+09:00",
-          "topics": [
-            "semiconductors",
-            "ai"
-          ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4014442010122026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.66&fp-y=0.37&h=630&w=1200&s=e390a26d53e42c4b83627581ed3aff30"
-        },
-        {
-          "id": "2026-12-11-0640-03",
-          "category": "domestic",
-          "title": "メガソーラーの廃棄計画、事前届出を義務化へ　パネル50トン以上の廃棄が対象",
-          "summary": "政府は、使用済み太陽光パネルを一度に50トン以上廃棄する事業者に、廃棄実施計画の事前届出を義務づける方針です。NHKによると、1MW級のメガソーラーの大半が対象となります。産経新聞などによれば、同一発電所の廃止や更新を分割しても一定期間内の重量を合算する案で、届出の受理後は原則30日間は廃棄できません。\n\n太陽光パネルは今後、設置から20〜30年を迎えて大量廃棄が見込まれ、不法投棄や適正処理が課題になっています。環境省の資料では、政省令・告示は2027年春、施行は同年秋から冬が予定されています。事業者の負担と再資源化の促進をどう両立させるかが焦点です。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261210de89897"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261030-7N2DVQCEDROD5N2OSKS5JERUVU/"
-            },
-            {
-              "name": "環境省（施行スケジュール）",
-              "url": "https://www.env.go.jp/council/content/03recycle03/000439094.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:12:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261210de89897/20261210de89897_E0000264266_1_l.jpg"
-        },
-        {
-          "id": "2026-12-11-0640-04",
-          "category": "markets",
-          "title": "ビットコイン、4万8000ドル割れ　FRB利上げと米CPI後にドル高・金利上昇",
-          "summary": "暗号資産ビットコインは11日、約4万7500ドル前後まで下落し、24時間で5〜6％台の下げとなりました。各社の報道によると、米連邦準備制度理事会（FRB）が0.25％の利上げを決め、2027年にも追加利上げの可能性を示したことに加え、米11月CPIが総合3.7％、コア2.9％とインフレの粘着性を示したことが重しとなりました。\n\nドル高と長期金利の上昇でリスク資産から資金が流出し、レバレッジ取引の清算も重なったと分析されています。取引所への純流入が約2年ぶりの規模になったとの報告もあり、売り圧力への警戒が出ています。直近の買い手の平均取得価格とされる4万7600ドル前後が、次の下値の目安として注目されています。",
-          "sources": [
-            {
-              "name": "CoinMarketCap",
-              "url": "https://coinmarketcap.com/academy/ja/article/bitcoin-price-below-50k-fed-two-more-hikes"
-            },
-            {
-              "name": "Bitcoin.com News",
-              "url": "https://news.bitcoin.com/ja/market-updates/frb-no-riage-to-3-7-percent-no-cpi-ga-shijo-ni-omoku-noshikari-bitcoin-no-kakaku-wa-48000-doru-wo-shitamawarimashita/"
-            },
-            {
-              "name": "BigGo ファイナンス",
-              "url": "https://finance.biggo.jp/news/344159d3-2049-468b-ae12-3c3e6054b429"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:40:00+09:00",
-          "topics": [
-            "crypto",
-            "rates_fx"
-          ],
-          "imageUrl": "https://academy-public.coinmarketcap.com/optimized-uploads/f9c027011a1a43e7968e371869938d02.jpeg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10299,9 +10308,18 @@
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
       "category": "world",
-      "updatedAt": "2026-12-14T05:40:00+09:00",
+      "updatedAt": "2026-12-14T06:20:00+09:00",
       "articleCount": 9,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
+      "id": "boj-hike-yen-weakness",
+      "title": "日銀の利上げ観測と円安",
+      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。円相場は11日に一時1ドル＝161円台後半と約4カ月ぶりの円安水準となり、財務相は必要なら措置を取る考えを示しました。会合に向けた市場の見方が注目されます。",
+      "category": "markets",
+      "updatedAt": "2026-12-14T06:05:00+09:00",
+      "articleCount": 8,
+      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
       "id": "iran-war-hormuz-oil",
@@ -10347,15 +10365,6 @@
       "updatedAt": "2026-12-13T12:07:00+09:00",
       "articleCount": 7,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
-    },
-    {
-      "id": "boj-hike-yen-weakness",
-      "title": "日銀の利上げ観測と円安",
-      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。円相場は11日に一時1ドル＝161円台後半と約4カ月ぶりの円安水準となり、財務相は必要なら措置を取る考えを示しました。会合に向けた市場の見方が注目されます。",
-      "category": "markets",
-      "updatedAt": "2026-12-13T08:43:00+09:00",
-      "articleCount": 7,
-      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
       "id": "us-stopgap-budget",
