@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T09:38:00+09:00",
+  "updatedAt": "2026-12-13T10:12:52+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,88 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1020",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T10:20:00+09:00",
+      "markets": "",
+      "highlight": "OpenAIが11月の売上目標を大きく下回ったとWSJが報道",
+      "articles": [
+        {
+          "id": "2026-12-13-1020-01",
+          "category": "tech",
+          "title": "OpenAI、11月の売上目標を未達とWSJ報道　企業向け製品は目標を42%下回る、新モデル「GPT-6.3 Astra」で立て直しへ",
+          "summary": "米ウォール・ストリート・ジャーナル（WSJ）は、OpenAIが11月の売上目標の大半を達成できず、夏から初秋にかけての成長が大きく鈍ったと報じました。TechCrunchとブルームバーグによると、企業向け製品の売上は目標を42%下回り、法人向け売上は前月比で1%の伸びにとどまった一方、消費者向けは6%増でした。個人向けの有料プランも目標に届かず、大手広告主の支出を伸ばすのにも苦戦しているとされ、GitHubやJane Streetなど主要顧客の利用額が大きく減ったとも伝えられています。\n\nWSJは先に、11月末時点の年換算売上が約500億ドルで頭打ちになっていると報じていました。TechCrunchは減速の背景として、今年前半の値下げと、評価が分かれた「GPT-6.2」の公開を挙げています。サム・アルトマンCEOは「6.2には人々が気に入らない点があった」と認めたと伝えられ、11日に公開した「GPT-6.3 Astra」で巻き返しを図る構えです。報道は同社の公式発表ではなく、OpenAI側の説明は記事では確認できていません。同社は2027年前半の新規株式公開（IPO）を視野に入れているとも報じられており、AI投資の採算をめぐる市場の見方にも関わる話題です。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+            },
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+            },
+            {
+              "name": "Dealroom News",
+              "url": "https://dealroom.co/news/181284-openai-missed-november-sales-targets-across-its-business-as-it-eyes-an-i/"
+            }
+          ],
+          "publishedAt": "2026-12-13T02:27:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
+        },
+        {
+          "id": "2026-12-13-1020-02",
+          "category": "world",
+          "title": "谷川萌々子、女子ブンデスで4人を抜いて今季4点目　バイエルンは開幕12連勝、リーグ無敗記録は「54」に",
+          "summary": "サッカーの女子ブンデスリーガ第12節が日本時間12日に行われ、バイエルンがニュルンベルクを5-0で下しました。ダブルボランチで先発した日本代表MFの谷川萌々子は、3-0で迎えた72分、ペナルティーエリア手前で縦パスを受けると相手4人をかわし、左足で右下隅にシュートを決めました。ABEMA de DAZNによると、現地実況は「天性のテクニックの持ち主」と称賛しています。谷川は74分までプレーしました。\n\nこの得点で谷川の今季リーグ戦成績は12試合4ゴール2アシストとなりました。バイエルンは開幕12戦12勝とし、一昨シーズンから続くブンデスリーガ無敗記録を「54」に伸ばして、男女を通じたクラブ新記録を更新したと伝えられています。スポーティングニュースは、半年後に開幕する2027年女子W杯で日本代表の中心を担う存在としても期待が高まっていると報じました。",
+          "sources": [
+            {
+              "name": "テレビ朝日（ABEMA de DAZN）",
+              "url": "https://news.tv-asahi.co.jp/news_sports/articles/900206536.html"
+            },
+            {
+              "name": "スポーティングニュース",
+              "url": "https://www.sportingnews.com/jp/soccer/news/20261212-soccer-japanwomennationalteam-tanikawamomoko-goal/293bcf0d2b78a09891da0da4"
+            }
+          ],
+          "publishedAt": "2026-12-12T21:15:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "imageUrl": "https://news.tv-asahi.co.jp/img/default_1920.jpg"
+        },
+        {
+          "id": "2026-12-13-1020-03",
+          "category": "domestic",
+          "title": "放し飼い卵は「うまみ」、ケージ卵は「クリーミー」　同じ餌でも飼育環境で味に違い、東京農工大などが発表",
+          "summary": "東京農工大学などの研究グループは、同じ餌を食べていてもニワトリの飼育環境によって卵の味の特徴が変わることがわかったと発表し、NHKが13日朝に伝えました。研究では、環境を管理した同じ部屋にケージと平飼い（ケージフリー）の両方を設け、同一の飼料を与えて5年間検証し、人の舌による官能評価と代謝産物などの網羅的な解析を組み合わせました。\n\n大学のリリースによると、ケージ飼いは活動量が制限されて脂質代謝が高まり、卵黄の長鎖脂肪酸が増えてクリーミーさが強まり、プリンのような加工でその特徴が際立ちます。一方で、苦味やオフフレーバーの元になる二次胆汁酸も増え、好みを下げる要因になっていました。平飼いは活動量が増えてアミノ酸代謝が高まり、卵白に旨味や甘味に関わるアミノ酸が増えて、茶碗蒸しにするとうまみやなめらかさが目立ちました。研究は英科学誌npj Science of Foodに8月27日付で掲載されました。平飼い卵は価格が高くなりがちで、味や栄養の付加価値を科学的に示した点が、動物福祉と食の関係を考える材料になるとしています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90751"
+            },
+            {
+              "name": "東京農工大学（プレスリリース）",
+              "url": "https://www.tuat.ac.jp/outline/disclosure/pressrelease/2026/20260831_02.html"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOSG114GB0R10C26A9000000/"
+            }
+          ],
+          "publishedAt": "2026-12-13T09:24:00+09:00",
+          "topics": [
+            "science"
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90751/20261213de90751_E0000269943_1_l.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-0945",
       "edition": "update",
