@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T15:39:03+09:00",
+  "updatedAt": "2026-12-13T16:06:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,157 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1610",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T16:10:00+09:00",
+      "markets": "日経平均は週間3.97%安の5万7564円、ドル円は161円台",
+      "highlight": "全日空で不正アクセス、ANAカーゴは国内貨物の受け付けを全面停止　日本郵便・ヤマトも一部で配達遅れ",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "全日空で不正アクセス、ANAカーゴは国内貨物の受け付けを全面停止　日本郵便・ヤマトも一部で配達遅れ",
+          "summary": "全日本空輸は13日、不正アクセスによる被害を防ぐ予防的措置として、会員情報に基づきオンラインで航空券の予約などができるサービスを12日午前から停止していることを明らかにしました。共同通信によると、運航への影響は出ていません。\n\nANAカーゴの公式発表では、システム不具合を調べた結果、一部システムで不正アクセスの試みが確認されたとして、国内貨物システム「ANA FLY CARGO!」「ANA My Cargo」の利用を一時停止しています。全空港で貨物の予約・受託を全面停止中で、すでに受託した貨物の一部は予定便に搭載できず各空港に滞留しているといいます。共同通信は、日本郵便やヤマト運輸、佐川急便が一部の荷物の配達に遅れが出る見込みと明らかにしたと伝えました。ANAカーゴは、サービス再開時にウェブサイトで知らせるとしています。",
+          "sources": [
+            {
+              "name": "ANA Cargo（公式発表）",
+              "url": "https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html"
+            },
+            {
+              "name": "南日本新聞（共同通信配信）",
+              "url": "https://373news.com/news/national/flash/list"
+            },
+            {
+              "name": "日本郵便",
+              "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/021014492328.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T15:57:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "id": "2026-12-13-1610-01",
+          "imageUrl": "https://www.post.japanpost.jp/assets/images/ogp.jpg"
+        },
+        {
+          "category": "world",
+          "title": "G20首脳会議が14日開幕　米は議題を経済成長・エネルギー・AIに絞る、15日に米中首脳会談の見通し",
+          "summary": "米フロリダ州マイアミ近郊で14〜15日、20カ国・地域（G20）首脳会議が開かれます。議長国の米国は、規制緩和による経済成長、エネルギー供給、AIなど先端技術を主要議題に絞りました。ホワイトハウスのケリー副報道官は12日、「米国はG20を本来の使命に戻している」と記者団に語ったと産経新聞が伝えています。\n\n時事通信によると、トランプ大統領と中国の習近平国家主席は会議に合わせて今年4回目の会談を行う見通しで、来年1月10日が期限の貿易戦争の「休戦」延長が焦点です。朝日新聞は、イラン情勢やウクライナ問題、気候変動対策は公式議題の柱になっていないと報じました。時事通信は、米中の対立などから首脳宣言の採択は難航が予想されると伝えています。日本からは高市首相が出席し、共同通信によると、トランプ氏はプーチン露大統領もオンラインで参加すると12日に語りました。",
+          "sources": [
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261213-UN3N57XXJ5JXBOGD2EIS3REMBQ/"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121200446"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDD6J3JVDDUHBI02WM.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T14:55:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "china"
+          ],
+          "id": "2026-12-13-1610-02",
+          "imageUrl": "https://www.sankei.com/resizer/v2/PMG37G4O7ZNCHLC5SMMZDZUI74.jpg?auth=05fe5a86b8a183556631782702671383c42bc4ff2f8ac664c3a112843881fb4e&quality=50&focal=1275%2C962&width=1200&height=675"
+        },
+        {
+          "category": "markets",
+          "title": "日経平均は週間約4%安、18日に日銀会合　ドル円は161円台、介入警戒続く",
+          "summary": "11日の日経平均株価は前日比2249円43銭（3.76%）安の5万7564円61銭で取引を終え、週間では2380円12銭（3.97%）安と3週ぶりに下落しました。AI関連投資の資金面への懸念や米金利の高止まりが意識されたと各社は伝えています。TOPIXは3779.24でした。\n\nドル円は11日のニューヨークで161円37銭で引け、週間では3週連続で上昇しました。OANDA証券によると、FOMCが0.25%の利上げを決め、2027年末の政策金利見通しの中央値を4.6%に引き上げたことなどが背景で、11日には一時161円74銭と7月30日以来の高値をつけました。片山財務相は11日、必要な場合はちゅうちょなく果断な措置をとると述べたと報じられています。\n\n来週は14日に日銀短観、17〜18日に日銀の金融政策決定会合があり、政策金利を1.25%から1.5%に引き上げるとの見方が強まっています（OIS市場の織り込みは約97%）。12月の会合で利上げが決まれば、年3回の利上げとなります。",
+          "sources": [
+            {
+              "name": "OANDA証券",
+              "url": "https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261213/"
+            },
+            {
+              "name": "Alumina モーニングブリーフィング",
+              "url": "https://alumina-ai.jp/morning/"
+            },
+            {
+              "name": "Fisco（investing.com）",
+              "url": "https://jp.investing.com/news/forex-news/article-1788243"
+            }
+          ],
+          "publishedAt": "2026-12-13T08:43:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "storyId": "boj-hike-yen-weakness",
+          "id": "2026-12-13-1610-03",
+          "imageUrl": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/weekly-usdjpy-20261213-20261213083215.png"
+        },
+        {
+          "category": "tech",
+          "title": "現代自・起亜、ソウル上岩のレベル4自動運転タクシーに配車基盤「Shucle」　15日から市民向けサービス",
+          "summary": "現代自動車・起亜は13日、ソウル市麻浦区上岩洞の自動運転試験運行地区で新たに導入されるレベル4の自動運転タクシーサービスに、AIを活用したモビリティープラットフォーム「Shucle（シャクル）」を適用し、15日から市民向けのサービスを始めると発表しました。朝鮮日報系のChosunBizが伝えました。\n\n乗客はアプリで車両を呼び、ドアの解錠、乗車、降車まで運転者の助けなしに操作できるといいます。運行管理システムは乗降地点の管理や配車を自動で行い、走行中は車両の位置や状態をリアルタイムで監視し、異常時には自動運転技術企業と連携して対応を支援するとしています。9月にソウル市の「自動運転自動車運送プラットフォーム民間事業者」に選ばれたことに伴う取り組みで、同社は今月末に江南地域の深夜のレベル3自動運転タクシーにも適用を広げる計画です。",
+          "sources": [
+            {
+              "name": "ChosunBiz（日本語版）",
+              "url": "https://biz.chosun.com/jp/jp-industry/2026/12/13/2WUD4SGGKJGQFFAQEDMGWKAHLA/"
+            }
+          ],
+          "publishedAt": "2026-12-13T13:38:00+09:00",
+          "topics": [
+            "mobility",
+            "ai"
+          ],
+          "id": "2026-12-13-1610-04",
+          "imageUrl": "https://biz.chosun.com/resizer/v2/QBJFK77SL5FP3NLEMC4I5CIQO4.jpg?auth=ffa9766629b561b980357e2510c71f42c3e6b6dc61237c596fa651cc5bd2442a&width=1200&height=630&smart=true"
+        },
+        {
+          "category": "domestic",
+          "title": "阪神ジュベナイルフィリーズ、ジーティーマイカが無傷の3連勝　前川恭子調教師がJRA女性調教師初のG1制覇",
+          "summary": "13日に阪神競馬場で行われた2歳牝馬のG1、第78回阪神ジュベナイルフィリーズ（芝1600メートル）は、1番人気のジーティーマイカ（前川恭子厩舎、松山弘平騎手）が優勝しました。新馬戦、中京2歳ステークスに続く無傷の3連勝で、勝ち時計は1分33秒3でした。日刊スポーツによると、最内枠から道中は中団のインを追走し、直線で外を伸びたシルバーウィルに半馬身差をつけました。\n\n開業2年目の前川調教師は4度目のG1挑戦での初勝利で、JRAの女性調教師としては史上初のG1制覇です。共同通信も速報で伝えています。松山騎手は昨年のスターアニスに続く勝利で、阪神JFの連覇は史上4人目とされています。",
+          "sources": [
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/keiba/news/202612130000680.html"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDF0DQ3VDFUTQP00BM.html"
+            },
+            {
+              "name": "南日本新聞（共同通信配信）",
+              "url": "https://373news.com/news/national/flash/list"
+            }
+          ],
+          "publishedAt": "2026-12-13T15:43:00+09:00",
+          "topics": [],
+          "id": "2026-12-13-1610-05",
+          "imageUrl": "https://www.nikkansports.com/keiba/news/img/202612130000680-w500_0.jpg"
+        },
+        {
+          "category": "domestic",
+          "title": "J1第19節、横浜FMが長崎に1-0　前半アディショナルタイムに谷村が決勝点",
+          "summary": "明治安田J1リーグ第19節は13日に各地で行われ、日産スタジアムの横浜F・マリノス対V・ファーレン長崎は、横浜FMが1-0で勝ちました。Jリーグ公式記録によると、前半45分+2分、天野純の右コーナーキックに合わせて谷村海那がペナルティエリア中央から右足で決めました。入場者数は2万7602人でした。\n\n横浜FMはリーグ戦14試合無敗で臨んだものの直近2試合が引き分けで、3試合ぶりの白星です。長崎は就任2戦目の齊藤俊秀監督のもと、7試合未勝利で降格圏にあり、新体制初勝利はなりませんでした。同日は広島対鹿島などが行われ、日刊スポーツの速報ではこの記事の時点で複数の試合が進行中でした。",
+          "sources": [
+            {
+              "name": "Jリーグ公式",
+              "url": "https://www.jleague.jp/match/j1/2026/121302/"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/soccer/news/202607280001127.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T15:51:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "id": "2026-12-13-1610-06",
+          "imageUrl": "https://www.nikkansports.com/soccer/news/img/202607280001127-w500_0.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1540",
       "edition": "update",
@@ -9406,6 +9557,15 @@
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
+      "id": "boj-hike-yen-weakness",
+      "title": "日銀の利上げ観測と円安",
+      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。円相場は11日に一時1ドル＝161円台後半と約4カ月ぶりの円安水準となり、財務相は必要なら措置を取る考えを示しました。会合に向けた市場の見方が注目されます。",
+      "category": "markets",
+      "updatedAt": "2026-12-13T08:43:00+09:00",
+      "articleCount": 9,
+      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
+    },
+    {
       "id": "israel-new-government",
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
@@ -9431,15 +9591,6 @@
       "updatedAt": "2026-12-13T05:42:00+09:00",
       "articleCount": 7,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
-    },
-    {
-      "id": "boj-hike-yen-weakness",
-      "title": "日銀の利上げ観測と円安",
-      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。円相場は11日に一時1ドル＝161円台後半と約4カ月ぶりの円安水準となり、財務相は必要なら措置を取る考えを示しました。会合に向けた市場の見方が注目されます。",
-      "category": "markets",
-      "updatedAt": "2026-12-12T16:47:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
       "id": "iran-war-hormuz-oil",
