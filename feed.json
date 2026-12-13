@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T16:06:47+09:00",
+  "updatedAt": "2026-12-13T16:38:40+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,109 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T16:40:00+09:00",
+      "markets": "",
+      "highlight": "クルーズ船「飛鳥II」、相模湾で発電機室から出火し一時漂流　1341人にけがなし、13日の出航は中止",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "クルーズ船「飛鳥II」、相模湾で発電機室から出火し一時漂流　1341人にけがなし、13日の出航は中止",
+          "summary": "横須賀海上保安部は13日、大型クルーズ船「飛鳥II」が12日午後9時40分ごろ、神奈川県藤沢市の江の島から南西約24キロの海上でエンジンが使えなくなり、相模湾で一時漂流したと発表しました。運航する郵船クルーズによると、主発電機のある室内から出火して一部の電源が使えなくなり、乗員の消火で鎮火しました。13日午前5時10分ごろにエンジンが復旧し、船は自力で横浜港へ向かいました。乗客832人と乗組員509人の計1341人にけがはなく、油の流出も確認されていないということです。\n\n同社は13日に横浜から予定していた出航を中止するとしています。出火の原因は海上保安部などが調べています。",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/national/incident/20261213-GYT1T00102/"
+            },
+            {
+              "name": "テレビ朝日",
+              "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554872.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
+            }
+          ],
+          "publishedAt": "2026-12-13T10:25:00+09:00",
+          "topics": [],
+          "id": "2026-12-13-1640-01",
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261213-GYT1I00104-1.jpg?type=ogp"
+        },
+        {
+          "category": "domestic",
+          "title": "京都駅南のイオンモールKYOTOで不審物、一時避難誘導と交通規制　けが人なく、午後4時過ぎに規制解除",
+          "summary": "13日午後、京都市南区のイオンモールKYOTOの敷地内で不審物が見つかり、京都府警が周辺の交通を規制して客らの避難誘導にあたりました。JX通信社の情報収集では、府警の爆発物処理班が出動する様子が確認されたと伝えられています。\n\n京都新聞によると、京都市消防局はけが人はないとみており、午後4時過ぎに規制はすべて解除されました。館内では「封鎖中の区画がある」との放送もありましたが、現時点で不審物の中身や、事件性の有無についての警察の発表は確認できていません。現場は京都駅の南側で、日曜の午後で多くの買い物客が訪れていました。",
+          "sources": [
+            {
+              "name": "京都新聞",
+              "url": "https://www.kyoto-np.co.jp/articles/-/1843638"
+            },
+            {
+              "name": "FNNプライムオンライン（関西テレビ）",
+              "url": "https://www.fnn.jp/articles/-/1170554"
+            },
+            {
+              "name": "NewsDigest（JX通信社）",
+              "url": "https://newsdigest.jp/news/1c015fc9-9650-405d-a376-a25030b92787"
+            }
+          ],
+          "publishedAt": "2026-12-13T15:07:00+09:00",
+          "topics": [],
+          "id": "2026-12-13-1640-02",
+          "imageUrl": "https://kyoto-np.ismcdn.jp/mwimgs/0/2/1200wm/img_023dad32f976bb9e7f299f0e034960e21635289.jpg"
+        },
+        {
+          "category": "tech",
+          "title": "メタ、14日からWhatsAppで汎用AIアシスタントを禁止　英当局は調査開始、米新興「Instinct」は欧州などでのみ継続",
+          "summary": "メタは12月14日から、WhatsApp Business APIで「汎用AIアシスタント」を使うことを認めない方針です。メタの広報はEngadgetに「汎用AIアシスタントはWhatsApp Business APIの利用が認められていない」と説明しました。個人向けAIエージェントを提供する米新興企業Instinctの創業者は、同社のサービスは欧州、ブラジル、トルコでは引き続きWhatsAppで使えるが、それ以外の多くの国では使えなくなるとXで明らかにしました。\n\nこの措置をめぐっては規制当局が動いています。英競争・市場庁（CMA）は9日、メタが競合のAIエージェントを締め出す一方で自社のAIを推していることが支配的地位の乱用にあたるかどうかの調査を始めたと発表しました。欧州委員会も今年、第三者のAIチャットボットを認めるようメタに命じています。メタは英当局に対し、WhatsApp Business APIはこうしたチャットボットの主要な流通経路ではないと反論しています。禁止は14日に始まるため、対象サービスは他のチャット経路などへの移行を求められます。",
+          "sources": [
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+            },
+            {
+              "name": "英CMA（GOV.UK）",
+              "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0"
+            }
+          ],
+          "publishedAt": "2026-12-11T07:50:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "id": "2026-12-13-1640-03",
+          "imageUrl": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg"
+        },
+        {
+          "category": "tech",
+          "title": "『Path of Exile 2』が正式版1.0に　アーリーアクセスを終了し基本プレイ無料、第5・第6幕と新クラスを追加",
+          "summary": "Grinding Gear Games（GGG）は日本時間12日、アクションRPG『Path of Exile 2』をアーリーアクセスから正式版1.0に移行しました。PC、PS5、Xbox Series X|S、macOSで基本プレイ無料のクライアントが利用でき、物語の第5幕と第6幕、新クラス2種と3つのアセンション（上位職）、新リーグ「Conquerors of Wraeclast」が加わりました。\n\nGGGによると、プレイヤーは10クラスから選べ、26のアセンションクラスと6つのエンドゲームの物語が用意されています。大規模なバランス調整も含まれ、開始に合わせてTwitchドロップや新しい支援者パックも公開されました。本作は2024年12月にアーリーアクセスが始まっており、約2年を経ての正式リリースです。",
+          "sources": [
+            {
+              "name": "RPG Site",
+              "url": "https://www.rpgsite.net/news/21936-path-of-exile-2-now-available-free-to-play-1-0-download"
+            },
+            {
+              "name": "Steam News（GGG）",
+              "url": "https://store.steampowered.com/news/app/2694490/view/698779962638862661"
+            }
+          ],
+          "publishedAt": "2026-12-12T01:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "id": "2026-12-13-1640-04",
+          "imageUrl": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21936/original/path-of-exile-2-full-release-free-download.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1610",
       "edition": "update",
