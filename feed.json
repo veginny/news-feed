@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T18:44:33+09:00",
+  "updatedAt": "2026-12-13T19:10:04+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,107 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1920",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T19:20:00+09:00",
+      "markets": "米S&P500は最高値から9.6%安（11日終値）、WTI原油は77.20ドル（−5.75%）、ブレントは84.77ドル（−6%）。",
+      "highlight": "イスラエル・テルアビブで新政権への抗議集会と支持集会　ネタニヤフ前首相が参加呼びかけ、高速道路封鎖で30人前後を逮捕",
+      "articles": [
+        {
+          "category": "world",
+          "title": "イスラエル・テルアビブで新政権への抗議集会と支持集会　ネタニヤフ前首相が参加呼びかけ、高速道路封鎖で30人前後を逮捕",
+          "summary": "イスラエルの商都テルアビブで12日夜、10日に発足したアイゼンコット新政権に反対する集会と、支持する集会がそれぞれ開かれました。反対集会はネタニヤフ前首相が動画で参加を呼びかけたもので、地元メディアによると数千人が集まり、右派のベングビール前国家安全保障相も加わりました。共同通信によると、一部の参加者は高速道路に入って車両の通行を妨げ、警察は警察官への暴力行為などで30人を逮捕したと発表しました。タイムズ・オブ・イスラエルは32人の逮捕と警察官5人の負傷、ジェルサレム・ポストは当初の発表として16人の逮捕を伝えており、報道で人数に差があります。\n\nネタニヤフ氏は「立ち上がり、声を上げよ」と述べ、与党連合をつくった新政権を批判しました。現場では「アラブ人に死を」といった叫びも報じられ、治安相のゴラン氏は「暴力の扇動は越えてはならない一線」と非難しました。一方、野党リクードは警察の対応を「選択的な取り締まり」と批判し、警察は否定しています。近くの「人質広場」では、人質の家族らが「変革に賛成、憎しみには反対」を掲げて新政権を支持する集会を開きました。アイゼンコット氏はアラブ系政党の協力を得た少数与党政権で、国内の分断への対応が当面の焦点です。",
+          "sources": [
+            {
+              "name": "日本経済新聞（共同）",
+              "url": "https://www.nikkei.com/article/DGXZQOCB131HE0T11C26A2000000/"
+            },
+            {
+              "name": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
+            },
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951"
+            }
+          ],
+          "publishedAt": "2026-12-13T18:45:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "storyId": "israel-new-government",
+          "id": "2026-12-13-1920-01",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022585013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.59&fp-y=0.71&h=630&w=1200&s=352df94949c806555e22cc6370c9dc82"
+        },
+        {
+          "category": "markets",
+          "title": "米株、ハイテク主導で週間下落　S&P500は最高値から9.6%安、来週はオラクル・マイクロン決算とラトニック商務長官の証言に注目",
+          "summary": "ロイターによると、米株式市場は11日までの週に主要指数が大きく下げ、10月以来の下落基調に戻りました。S&P500は金曜日の終値で10月6日の史上最高値から9.6%低く、年初来の上昇率は3.2%に縮小しました。連邦準備制度理事会（FRB）が予想通り利上げした一方、来年のさらなる利上げの可能性を示したことが重荷になりました。AIインフラ投資の持続性への不安も続き、英ネビウスなどと並ぶAIデータセンター事業者のエヌスケールが米ウェストバージニア州の建設を一時停止したとの報道が不安を強めたとされます。\n\n来週は、14日にオラクル、17日にマイクロン・テクノロジーが決算を発表するほか、小売売上高や卸売物価などの経済指標が控えます。17日にはラトニック商務長官が上院銀行委員会で輸出管理について証言する予定で、エヌビディアを巡る問題の余波が注目されています。レイモンド・ジェームズのストラテジストは「市場は『悪いことが起きる』ことを織り込んでおり、センチメントが変わるまで持続的な反発は難しい」と述べています。",
+          "sources": [
+            {
+              "name": "ロイター（Business Standard配信）",
+              "url": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html"
+            },
+            {
+              "name": "ロイター（Investing.com配信、BIS関連）",
+              "url": "https://www.investing.com/news/economy-news/ai-market-selloff-healthy-development-central-bank-body-bis-says-5070708"
+            }
+          ],
+          "publishedAt": "2026-12-13T13:53:00+09:00",
+          "topics": [
+            "stocks",
+            "ai",
+            "semiconductors"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "id": "2026-12-13-1920-02",
+          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/09/thumb/fitandfill/1200X628/1736440628-4272.jpg"
+        },
+        {
+          "category": "markets",
+          "title": "原油先物が6%急落、8月以来の安値　ブレント84.77ドル、イスラエル新政権発足でイラン情勢の緊張緩和を織り込む",
+          "summary": "11日のニューヨーク原油先物は大幅に下落し、北海ブレント先物は1バレル84.77ドル（5.41ドル、6%安）、米国産WTIは77.20ドル（4.71ドル、5.75%安）で取引を終え、ともに8月以来の安値となりました。ロイターによると、米国の在庫増加や米経済の減速懸念に加え、政治面の動きが相場を押し下げました。米下院が議会の承認がない限り対イラン戦争を止めるよう求める決議を僅差で可決したこと、10日にイスラエルでネタニヤフ氏に代わりアイゼンコット氏が首相に就任したことが、緊張緩和の期待につながりました。\n\n週間ではブレントが6%超、WTIが7%超下落し、2週連続の下げとなる見通しです。SEBの商品アナリストは、イスラエルの単独でのイラン攻撃のリスクが後退したとの見方を示しました。一方で、中東での船舶への攻撃が激化していることは供給見通しの不確実性として残っており、別のアナリストは「市場は平和そのものではなく、平和の可能性を織り込んでいる」と指摘しています。ホルムズ海峡を通る原油の流れが正常化するかが引き続き焦点です。",
+          "sources": [
+            {
+              "name": "ロイター（Business Standard配信）",
+              "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html"
+            }
+          ],
+          "publishedAt": "2026-12-13T12:49:00+09:00",
+          "topics": [
+            "energy",
+            "diplomacy"
+          ],
+          "storyId": "iran-war-hormuz-oil",
+          "id": "2026-12-13-1920-03",
+          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/12/thumb/fitandfill/1200X628/1791827567-0417.jpg"
+        },
+        {
+          "category": "world",
+          "title": "ブンデス、ドルトムントが4-2で首位維持　ボルシアMGは堂安のフランクフルトと2-2、宇野フル出場でシャルケは今季2勝目",
+          "summary": "ドイツ・ブンデスリーガ第13節の6試合が11〜12日に行われました。首位ドルトムントはアウクスブルクに前半だけで4点を奪い、4-2で勝って勝ち点30としました。13日に試合を残す2位バイエルンが勝っても勝ち点29のため、第13節終了時点の首位が確定しました。5位ライプツィヒはケルンに1-4で敗れ、2試合で計7失点を喫しています。\n\n日本人選手では、宇野禅斗と町野修斗が先発したボルシアMGが、堂安律が74分から出場したフランクフルトと2-2で引き分け、勝ち点6で最下位のままです。共同通信によると宇野はフル出場、町野は後半18分までプレーしました。シャルケはハンブルガーSVに3-1で勝ち、今季2勝目で16位のまま自動降格圏との差を3に広げました。プレミアでは、田中碧が後半35分まで出たリーズがリバプールと0-0で引き分けています。13日にはマインツ対フライブルク、ホッフェンハイム対バイエルンなども予定されています。",
+          "sources": [
+            {
+              "name": "フットボールチャンネル",
+              "url": "https://www.footballchannel.jp/2026/12/13/post1062380/"
+            },
+            {
+              "name": "産経ニュース（共同）",
+              "url": "https://www.sankei.com/article/20261213-GAAZYQCNXBJNTKCYJTKJBBW5VY/"
+            }
+          ],
+          "publishedAt": "2026-12-13T16:05:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "id": "2026-12-13-1920-04",
+          "imageUrl": "https://www.footballchannel.jp/wordpress/assets/2026/11/7966bae78213db11914ad7af893f8431-1.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1845",
       "edition": "update",
@@ -9682,42 +9783,6 @@
       ]
     },
     {
-      "id": "2026-12-10-1910",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T19:10:00+09:00",
-      "markets": "",
-      "highlight": "米政権、アウディの米新工場に関税緩和案　共和党上院議員が明らかに",
-      "articles": [
-        {
-          "id": "2026-12-10-1910-01",
-          "category": "world",
-          "title": "米政権、アウディの米新工場向けに関税緩和案を提示　共和党上院議員が明らかに",
-          "summary": "ロイターによると、トランプ米政権は、独フォルクスワーゲン傘下のアウディがジョージア州に建設する約40億ドル規模の組立工場について、関税措置の緩和案の詳細を示しました。共和党のモレノ上院議員（オハイオ州選出）が9日に明らかにしたもので、「アウディには条件案が提示されている」と述べました。\n\nこの工場は年間20万台のSUVを生産する計画で、ロイターは10月、自動車メーカーに生産の米国移管を促すプログラムの一環として、政権が大幅な関税軽減を約束したと報じていました。モレノ氏によると、詳細はトランプ大統領が近く出す大統領令で明らかになる見通しで、このプログラムは投資を発表したホンダ、トヨタ、メルセデス・ベンツなども支援するとしています。アウディはコメントを控え、米商務省からもコメントは得られていません。日本の自動車メーカーにも関わる制度のため、大統領令の内容が注目されます。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース配信）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261210055?fm=latestnews"
-            }
-          ],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261210055.jpg"
-        },
-        {
-          "id": "2026-12-10-1910-02",
-          "category": "domestic",
-          "title": "10日は広範囲で雨、札幌は真冬日　東京は日中10度ほどで秋以降最も低い最高気温に",
-          "summary": "日本テレビの天気予報（10日朝掲載）によると、10日は午後にかけて関東から九州にかけて広く雨となり、北日本や関東は年末年始の頃の寒さとなる見込みです。日中の予想最高気温は札幌が氷点下2度で真冬日、仙台が7度、東京が10度で前日より4度低く、東京や仙台は秋以降で最も低い最高気温になりそうです。\n\n11日は関東・東海の雨が朝までに止み、日中は晴れ間も出る見通しです。一方、北海道では夕方以降に雪が降り出すところがあり、日本海側では12〜13日の週末も雪が降りやすいとしています。近畿・山陽・四国・九州は12日（土）は晴れるところが多いものの、13日（日）は下り坂で午後から雨が降り出しそうです。最新の予報は気象庁や各地の気象台の発表で確認してください。",
-          "sources": [
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/weather/dac779046aae45a49e3cb13cda564e71"
-            }
-          ],
-          "imageUrl": "https://news.ntv.co.jp/gimage/n24/articles/14a368b21ecd43478d33049f5ce2883d/a74a34cb-1264-439c-aa28-6a9bb016e5e2.jpg?w=1200"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9886,6 +9951,15 @@
   ],
   "stories": [
     {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
+      "category": "world",
+      "updatedAt": "2026-12-13T18:45:00+09:00",
+      "articleCount": 8,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
       "id": "consumption-tax-cut",
       "title": "消費税減税法案と国会会期延長",
       "summary": "飲食料品の消費税率を引き下げる法案は、11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しています。臨時国会は会期を23日まで延長し、本会議の採決は14日に行われる予定です。法案の扱いをめぐる与野党の対応が焦点です。",
@@ -9902,6 +9976,24 @@
       "updatedAt": "2026-12-13T16:49:00+09:00",
       "articleCount": 18,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
+      "category": "markets",
+      "updatedAt": "2026-12-13T13:53:00+09:00",
+      "articleCount": 19,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
+      "category": "world",
+      "updatedAt": "2026-12-13T12:49:00+09:00",
+      "articleCount": 10,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "defense-budget-66t",
@@ -9922,15 +10014,6 @@
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
-      "category": "world",
-      "updatedAt": "2026-12-13T07:10:00+09:00",
-      "articleCount": 7,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
       "id": "us-stopgap-budget",
       "title": "米つなぎ予算と政府閉鎖の回避",
       "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、トランプ大統領の署名を経て成立する見通しとなり、政府閉鎖は回避される見込みです。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
@@ -9938,24 +10021,6 @@
       "updatedAt": "2026-12-13T05:42:00+09:00",
       "articleCount": 7,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。こうした動きなどを背景に、原油先物は8月以来の安値をつけました。",
-      "category": "world",
-      "updatedAt": "2026-12-12T13:39:00+09:00",
-      "articleCount": 9,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
-      "category": "markets",
-      "updatedAt": "2026-12-12T06:48:00+09:00",
-      "articleCount": 18,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     }
   ]
 }
