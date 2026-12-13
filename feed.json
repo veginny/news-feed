@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T11:38:53+09:00",
+  "updatedAt": "2026-12-13T12:06:56+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-13-1210",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-13T12:10:00+09:00",
+      "markets": "",
+      "highlight": "全中駅伝女子、岡山・京山が史上2校目の4連覇",
+      "articles": [
+        {
+          "id": "2026-12-13-1210-01",
+          "category": "domestic",
+          "title": "全中駅伝女子、岡山の京山が史上2校目の4連覇　2区で首位に立ち42分06秒（速報値）、中西彩葉主将は個人3連覇",
+          "summary": "滋賀県の希望が丘文化公園で13日に開かれた第34回全国中学校駅伝の女子（5区間12km）で、岡山市立京山中学校が42分06秒（速報値）で優勝し、4連覇を達成しました。月刊陸上競技の月陸Onlineと日刊スポーツによると、4連覇は2017年に5連覇を果たした京都市立桂中以来、史上2校目です。48チームが出場し、京山は1区の山内優芽選手（2年）が首位と19秒差の7位でたすきをつなぎました。\n\n2区の永井瑛茉選手（3年）が中継所の手前で首位に立ち、6人抜きで2位と2秒差の先頭に出ると、3区の中西彩葉主将（3年）以下が後続を引き離し、リードを守り切りました。中西選手は個人で史上3人目の「個人3連覇」を果たしたとされます。京山は11月の県予選でも全区間で区間賞を取り、5分18秒の大差で優勝していました。男子の部は午後0時15分にスタートしています。",
+          "sources": [
+            {
+              "name": "月陸Online（月刊陸上競技）",
+              "url": "https://www.rikujyokyogi.co.jp/archives/225225"
+            },
+            {
+              "name": "日刊スポーツ（dメニューニュース配信）",
+              "url": "https://topics.smt.docomo.ne.jp/article/nikkansports/sports/f-sp-tp0-261213-202612130000368"
+            },
+            {
+              "name": "全国中学校駅伝大会（公式サイト）",
+              "url": "https://zenkokuekiden-shiga.jp/"
+            }
+          ],
+          "publishedAt": "2026-12-13T11:52:00+09:00",
+          "topics": [],
+          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-1145",
       "edition": "update",
@@ -8775,94 +8808,6 @@
       ]
     },
     {
-      "id": "2026-12-10-1200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-10T12:00:00+09:00",
-      "markets": "",
-      "highlight": "安保関連費、2031年度にGDP比3％へ　防衛費5年総額は60兆円台で調整",
-      "articles": [
-        {
-          "id": "2026-12-10-1200-01",
-          "category": "domestic",
-          "title": "安保関連費、2031年度にGDP比3％へ　防衛費5年総額は60兆円台で調整",
-          "summary": "政府は、今月に改定する安全保障関連3文書で、2031年度に防衛費と関連予算を合わせた「安全保障関連費」を国内総生産（GDP）比3％の水準にすると打ち出す方針を固めました。現行文書の2％からの引き上げで、複数の政府関係者が明らかにしたと読売新聞が報じ、安保関連費の中核となる防衛費については、2027〜31年度の5年間の総額を60兆円台とする方向で調整しており、高市首相が近く最終判断する見通しです。\n\n読売によると、内閣府の今年7月時点の試算ではGDPは約689兆円で、3％は約20.6兆円にあたり、2026年度の安保関連費（約10.6兆円）のほぼ倍増となります。防衛省は当初、5年で約80兆円が必要と試算し、財務省は50兆円台の査定を示していました（産経新聞）。高市首相は大幅な増税には慎重な考えを示しており、財源の制約の中でどこまで増額するかが焦点です。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00040/"
-            },
-            {
-              "name": "産経新聞",
-              "url": "https://www.sankei.com/article/20261203-ZSGR4BXYAFIO5E46GFDOB6IJQM/"
-            }
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00055-1.jpg?type=ogp",
-          "storyId": "defense-budget-66t"
-        },
-        {
-          "id": "2026-12-10-1200-02",
-          "category": "world",
-          "title": "米上院、下院が可決したつなぎ予算の審議へ　政府閉鎖の期限は11日",
-          "summary": "米上院は、つなぎ予算に国防権限法案や農業法案などを組み込んだ包括案の審議に進むための手続き採決で、賛成45・反対50となり、必要な60票に届きませんでした。これを受けて上院のスーン共和党院内総務は、下院が9日に賛成344・反対74で可決した、2027年3月19日までのつなぎ予算案の審議に切り替えました。現行予算の期限は米東部時間11日（日本時間12日午後1時59分）です。\n\n民主党は包括案について、イランへの攻撃的な軍事作戦や港湾封鎖への資金を制限する条項を求めていましたが、トランプ政権との調整はまとまりませんでした。トランプ大統領は、民主党が政府機関の閉鎖を招けば海外の駐留米軍を「撤収せざるを得なくなる」とし、「日本や韓国にも影響する」とSNSに投稿しました（共同通信）。上院は下院案を審議にかける手続きを整えましたが、最終採決は週末にずれ込む可能性があります。",
-          "sources": [
-            {
-              "name": "Roll Call",
-              "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
-            },
-            {
-              "name": "産経新聞（共同通信配信）",
-              "url": "https://www.sankei.com/article/20261210-PJ5SFUHOJVN5NJD4JWNL436AW4/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121000472"
-            }
-          ],
-          "imageUrl": "https://content.rollcall.com/app/uploads/2026/12/thune_BC_017_120826.jpg",
-          "storyId": "us-stopgap-budget"
-        },
-        {
-          "id": "2026-12-10-1200-03",
-          "category": "domestic",
-          "title": "ロシア拘束の北海道新聞記者、勾留3カ月延長　木原官房長官「極めて遺憾」",
-          "summary": "ロシア・モスクワのレフォルトボ地区裁判所は9日、スパイ容疑で拘束されている北海道新聞の今井裕紀記者について、勾留期間を2027年3月13日まで約3カ月延長することを決めました。当初の期限は12月12日で、今井記者は判決に先立ち、報道陣に向かって「私は北海道新聞のジャーナリストであり、それ以外の何者でもない」と語りました。\n\n木原稔官房長官は10日午前の記者会見で、勾留延長について「極めて遺憾だ」と述べ、即時解放、人道的配慮、公平・公正な取り扱いを引き続き強く求めるとしました。時事通信によると、在ロシア日本大使館はロシア側に「受け入れられない」と抗議しています。今井記者は10月13日にロシア連邦保安局（FSB）に拘束されたと発表され、高市首相は11月18日にプーチン大統領と直接対話して即時解放を要請していました。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261210-GYT1T00184/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121000687"
-            },
-            {
-              "name": "北海道新聞",
-              "url": "https://www.hokkaido-np.co.jp/article/1423874/"
-            }
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261210-GYT1I00186-1.jpg?type=ogp"
-        },
-        {
-          "id": "2026-12-10-1200-04",
-          "category": "tech",
-          "title": "メタ、EUの情報開示要求をめぐる争いで敗訴　司法裁判所が規制当局の権限を確認",
-          "summary": "EUの最高裁判所にあたる欧州司法裁判所は10日、フェイスブックを運営するメタが、欧州委員会の情報開示要求の適法性を争った上訴を退けました。対象は、フェイスブックとオンラインのクラシファイド広告をめぐる2件の独占禁止法調査で、この調査は2024年にメタへの7億9800万ユーロの制裁金につながりました。\n\n裁判所は「欧州委員会は企業の内部文書の開示を求めることができ、その文書の大部分が最終的に調査と無関係だと判明したとしても構わない」と述べ、要求は適法だと判断しました。メタは規制当局による権限の行き過ぎだと主張していましたが、この判決は最終審でこれ以上の上訴はできず、ビッグテックへのEUの規制権限の範囲が改めて確認された形です。",
-          "sources": [
-            {
-              "name": "ロイター（Investing.com）",
-              "url": "https://www.investing.com/news/stock-market-news/meta-loses-court-fight-in-data-spat-with-eu-antitrust-regulators-5078445"
-            },
-            {
-              "name": "CNA（ロイター配信）",
-              "url": "https://www.channelnewsasia.com/business/meta-loses-court-fight-in-data-spat-eu-antitrust-regulators-6686811"
-            }
-          ],
-          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--G3r68QYp--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-10T104343Z_4_LYNXMPEMB90R7_RTROPTP_3_EU-META-PLATFORMS-TECH.JPG?itok=nncaiIPa"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9054,7 +8999,7 @@
       "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、トランプ大統領の署名を経て成立する見通しとなり、政府閉鎖は回避される見込みです。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
       "category": "world",
       "updatedAt": "2026-12-13T05:42:00+09:00",
-      "articleCount": 8,
+      "articleCount": 7,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
     },
     {
@@ -9090,7 +9035,7 @@
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
       "category": "domestic",
       "updatedAt": "2026-12-12T04:39:00+09:00",
-      "articleCount": 8,
+      "articleCount": 7,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
