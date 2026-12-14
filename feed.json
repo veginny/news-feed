@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T04:00:13+09:00",
+  "updatedAt": "2026-12-15T04:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0445",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T04:45:00+09:00",
+      "markets": "",
+      "highlight": "高市首相、G20で中東の早期安定化と海上航行の安全を訴え　重要鉱物の恣意的な輸出規制に懸念",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "高市首相、G20で中東の早期安定化と海上航行の安全を訴え　重要鉱物の恣意的な輸出規制に懸念",
+          "summary": "米マイアミで14日（日本時間15日未明）に始まったG20首脳会議で、高市早苗首相は経済成長などをテーマにした最初の会合で発言し、中東地域全体の早期の安定化が不可欠だと強調しました。アナドル通信などによると、首相はホルムズ海峡とバブ・エル・マンデブ海峡の自由で安全な航行を求め、欧州・大西洋とインド太平洋の安全保障は切り離せなくなっているとして、力や威圧による一方的な現状変更はどの地域でも認められないと述べました。\n\n首相はルールに基づく自由で公正な国際経済秩序の重要性を訴え、不透明で過大な補助金などの非市場的な政策と、重要鉱物の恣意的な輸出規制が供給網を脅かしていると指摘しました。悪意あるサイバー活動への対処を急ぐべき課題に挙げたほか、途上国の債務問題ではG20の「共通枠組み」の着実な実施を求めました。アナドル通信は、中国が軍民両用品やレアアースの輸出管理を強めていると伝えています。サミットは15日まで開かれます。\n\n写真：マイアミのG20会場での首脳の記念撮影（NHK）。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91554"
+            },
+            {
+              "name": "アナドル通信（USMuslims転載）",
+              "url": "https://www.usmuslims.com/japans-premier-urges-middle-east-stabilization-safe-navigation-at-g20-387201h.htm"
+            },
+            {
+              "name": "Report（アゼルバイジャン）",
+              "url": "https://report.az/en/foreign-politics/takaichi-urges-g20-action-on-security-and-economic-imbalances"
+            }
+          ],
+          "publishedAt": "2026-12-15T02:30:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91554/20261215de91554_E0000274920_1_l.jpg",
+          "id": "2026-12-15-0445-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0400",
       "edition": "update",
@@ -9582,56 +9619,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0400",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T04:10:00+09:00",
-      "markets": "",
-      "highlight": "ロシアとウクライナが捕虜1702人ずつの交換へ、トランプ氏が表明",
-      "articles": [
-        {
-          "id": "2026-12-12-0400-01",
-          "category": "world",
-          "title": "ロシアとウクライナ、捕虜1702人ずつを交換へ　トランプ氏が表明",
-          "summary": "トランプ米大統領は11日、ロシアのプーチン大統領と協議し、ロシアとウクライナが捕虜1702人ずつ、計3404人を交換することになったと表明しました。共同通信が伝えました。\n\nウクライナ側の報道（DW）によると、交換は15〜16日に行われる可能性があるとされ、クレムリンはカトリックのクリスマスまでに実施されると述べたと伝えられています。ただし日程や場所について、両政府の正式な発表は今回確認できていません。同じ日、トランプ氏は年末年始の一時停戦にもプーチン氏が合意したと述べており、実際に履行されるか、ロシア・ウクライナ両政府が何を発表するかが今後の注目点です。",
-          "sources": [
-            {
-              "name": "共同通信（沖縄タイムス）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1987033"
-            },
-            {
-              "name": "DW（ウクライナ語）",
-              "url": "https://www.dw.com/uk/obmin-polonenimi-moze-vidbutisa-1516-grudna-u-formati-1702-na-1702/a-80205155"
-            }
-          ],
-          "publishedAt": "2026-12-12T03:04:00+09:00",
-          "topics": [],
-          "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-0400-02",
-          "category": "world",
-          "title": "イラン、12日に公共機関と学校を閉鎖　燃料不足とインフル拡大で",
-          "summary": "イランのモハジェラニ政府報道官は、12日に公共機関や学校を閉鎖すると発表しました。国営メディアの報道としてロイターが伝えています。燃料不足の中で消費を抑えることと、インフルエンザの感染拡大を食い止めることが目的です。首都テヘランを含む多くの地域の学校は今月21日まで閉鎖され、オンライン授業に切り替わります。\n\nイランでは米国・イスラエルとの戦闘による被害や米国の制裁で燃料不足が深刻化しており、9日にも同様の閉鎖を実施したばかりです。北部などでの供給不足を防ぐには、エネルギー消費を2割減らす必要があるとされています。国営ガス会社は、戦闘で処理プラント4カ所が被害を受けたことが原因と主張し、修復中だとしています。イランは過去の寒波の際にも同様の措置を取っており、冬の需要増の中で供給が回復するかが焦点です。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261212012"
-            },
-            {
-              "name": "CNA",
-              "url": "https://www.channelnewsasia.com/world/iran-shutdown-gas-oil-shortage-influenza-flu-schools-6711226"
-            }
-          ],
-          "publishedAt": "2026-12-12T03:29:00+09:00",
-          "topics": [],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212012.jpg",
-          "storyId": "iran-war-hormuz-oil"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9806,7 +9793,7 @@
       "category": "world",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
       "updatedAt": "2026-12-15T03:28:00+09:00",
-      "articleCount": 10
+      "articleCount": 11
     },
     {
       "id": "security-docs-revision",
@@ -9823,7 +9810,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 17,
+      "articleCount": 16,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -9859,7 +9846,7 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
       "category": "world",
       "updatedAt": "2026-12-14T19:53:00+09:00",
-      "articleCount": 11,
+      "articleCount": 10,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
