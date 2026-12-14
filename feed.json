@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T07:01:21+09:00",
+  "updatedAt": "2026-12-15T07:40:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,119 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0740",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T07:40:00+09:00",
+      "markets": "",
+      "highlight": "北朝鮮、核戦力の増強目標を見直しへ　日本の長射程ミサイル配備に反発、日本を「重要な標的」と",
+      "articles": [
+        {
+          "category": "world",
+          "title": "北朝鮮、核戦力の増強目標を見直しへ　日本の長射程ミサイル配備に反発、日本を「重要な標的」と",
+          "summary": "北朝鮮の朝鮮中央通信は15日、ミサイル開発を担う朝鮮労働党の金正植（キム・ジョンシク）第1副部長の談話を伝えました。談話は日本の長射程ミサイル配備などを挙げ、地域の情勢に応じて核戦力の増強目標を見直すとし、今月開かれる党中央委員会総会で「国家核武力の強化」に向けた追加措置を協議すると述べました。日本が北海道に25式高速滑空弾を配備したことで、日本は自らの領土を「重要な標的」にしたとしています。\n\nロイターによると、談話は米韓の核協議が北朝鮮の核開発を加速させたとし、核戦力の拡大は「不可逆的で変わらない」と主張しました。これに先立ち、金正恩（キム・ジョンウン）総書記が核関連の重要基地を訪れたと伝えられています。北朝鮮は12日にも、日本の長射程兵器の配備先を主要な軍事目標に指定する方針を示していました。\n\n写真は朝鮮中央通信が配信した、金正恩総書記の視察の様子（ロイター経由）。",
+          "sources": [
+            {
+              "name": "ロイター（配信記事）",
+              "url": "https://d2233.cms.socastsrm.com/2026/12/14/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target/"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/world/2026/12/15/0021137683.shtml"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667083"
+            }
+          ],
+          "publishedAt": "2026-12-15T07:16:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T221624Z_1_LYNXNPEMBD213_RTROPTP_3_SOUTHKOREA-USA-NUCLEAR.JPG",
+          "id": "2026-12-15-0740-01"
+        },
+        {
+          "category": "business",
+          "title": "日本とEU、「信頼できるパートナーシップ」の協議開始へ共同声明　EUの域内製EV優遇案が念頭、高市首相はメローニ首相にも懸念伝達か",
+          "summary": "高市首相と欧州委員会のフォンデアライエン委員長は14日（日本時間15日）、G20首脳会議が開かれている米マイアミで会談し、共同声明を出しました。声明は、双方の措置が日EU間の貿易や投資を意図せず妨げないようにするとし、互恵と透明性に基づく「信頼できるパートナーシップ」について、次回の首脳会談で正式な協議を始めるとしました。自動車、鉄鋼、クリーン技術やデジタル技術、重要鉱物を戦略分野に挙げ、EUの「産業加速法」と日本のクリーンエネルギー車（CEV）補助金を引き続き協議するとしています。\n\nNHKによると、会談はEUが検討する域内製EVの優遇措置を念頭に置いたものです。高市首相はイタリアのメローニ首相とも会談し、この優遇措置への強い懸念を伝えたとみられます。2027年初めには日EUの高官による経済対話を開く予定です。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91563"
+            },
+            {
+              "name": "Agenzia Nova",
+              "url": "https://www.agenzianova.com/news/g20-von-der-leyen-e-takaichi-puntano-a-un-partenariato-di-fiducia-tra-ue-e-giappone/"
+            },
+            {
+              "name": "NHKニュース（日伊首脳会談）",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91565"
+            }
+          ],
+          "publishedAt": "2026-12-15T05:51:00+09:00",
+          "topics": [
+            "diplomacy",
+            "mobility"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91563/20261215de91563_E0000274939_1_l.jpg",
+          "id": "2026-12-15-0740-02"
+        },
+        {
+          "category": "domestic",
+          "title": "診療報酬「本体」、来年度の臨時改定見送りで最終調整　厚労省、病院経営の改善を踏まえ",
+          "summary": "厚生労働省は、医療従事者の人件費などに充てる診療報酬の「本体」部分について、来年度（2027年度）の臨時改定を見送る方向で最終調整に入りました。NHKが15日報じました。病院の経営が全体として改善していることを理由としています。\n\n厚労省が2日に公表した調査では、今年6〜9月に経常利益が黒字だった病院は56.8％で、前年同期から14.3ポイント上がりました。物価高に対応した2026年度の報酬引き上げが寄与したとされます（共同通信）。一方、日本医師会など3団体は9日、物価高で医療機関や薬局の経営が厳しいとして、上野厚労相に臨時改定を要望していました。診療報酬は通常2年ごとに改定され、次の定期改定は2028年度で、最終的には中央社会保険医療協議会（中医協）の議論を経て決まります。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91550"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/02/0021095168.shtml"
+            },
+            {
+              "name": "NHKニュース（12月9日）",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261209de89244"
+            }
+          ],
+          "publishedAt": "2026-12-15T07:01:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91550/20261215de91550_E0000274916_1_l.jpg",
+          "id": "2026-12-15-0740-03"
+        },
+        {
+          "category": "world",
+          "title": "プレミアリーグ、昇格組ハルがトッテナムに2-0　6位に浮上",
+          "summary": "サッカーのイングランド・プレミアリーグは14日、ハル・シティが本拠地でトッテナム・ホットスパーと対戦し、2-0で勝ちました。前半10分、クロスをトッテナムのGKキンスキーがはじいたボールが自陣ゴールに入って先制し、21分にはクドゥスのハンドで得たPKをマクバーニーが決めました。\n\nOneFootballによると、ハルはこの勝利で6位に上がり、4位のリバプールとの勝ち点差は2になりました。トッテナムは勝ち点20で12位です。",
+          "sources": [
+            {
+              "name": "OneFootball（Yahoo Sports掲載）",
+              "url": "https://sports.yahoo.com/soccer/articles/premier-league-spurs-lose-hull-215600656.html"
+            },
+            {
+              "name": "The Independent（Yahoo Sports掲載）",
+              "url": "https://sports.yahoo.com/soccer/articles/hull-sweep-aside-tottenham-continue-221130713.html"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/live/559589"
+            }
+          ],
+          "publishedAt": "2026-12-15T06:56:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "imageUrl": "https://e0.365dm.com/26/12/768x432/skysports-oli-mcburnie-hull_7433355.jpg?20261214203032",
+          "id": "2026-12-15-0740-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0701",
       "edition": "update",
@@ -9674,169 +9787,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0740",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T07:40:00+09:00",
-      "markets": "米株は反発、S&P500は7066.17（+0.28%）、ナスダック+1.09%、ダウ-0.31%。週間ではいずれも下落",
-      "highlight": "米ロ首脳電話会談、年末年始の一時停戦をめぐりゼレンスキー氏は「支持」、クレムリンは全戦線での停戦を提案と説明",
-      "articles": [
-        {
-          "id": "2026-12-12-0740-01",
-          "category": "world",
-          "title": "年末年始の一時停戦、ゼレンスキー氏は「支持」表明　クレムリン補佐官は「プーチン氏の提案」と説明、捕虜交換は15〜16日の見通し",
-          "summary": "トランプ米大統領は11日、プーチン露大統領およびゼレンスキー・ウクライナ大統領とそれぞれ電話で協議しました。トランプ氏によると、プーチン氏は12月31日〜1月2日と1月6〜8日の一時停戦に合意し、12月24〜26日の停戦も双方で検討中とされています。ロシアのウシャコフ大統領補佐官は、停戦は「全戦線」で各日の午前0時1分から実施する案で、電話会談はモスクワ側からの呼びかけ、停戦はプーチン氏の提案にトランプ氏が即座に賛同したものだと説明しました。\n\nゼレンスキー氏はXで、米大統領の提案する停戦をウクライナは支持するとしつつ、合意の確定とまでは述べず、詳細は両国の実務チームで早急に詰めるとしています。また「停戦後に戦争へ戻らずに済むことを望む」とし、恒久的な和平交渉の機会にすべきだと述べました。双方1702人ずつ計3404人の捕虜交換については、ウシャコフ氏が15〜16日を目安としており、ゼレンスキー氏も準備が進んでいると述べています。過去の一時停戦では双方が違反を主張した経緯があり、実際に守られるかが焦点です。同じ11日にはザポリージャ州でバス攻撃により多数が死亡しています。",
-          "sources": [
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/c6y80m73jd1go"
-            },
-            {
-              "name": "TASS",
-              "url": "https://tass.com/politics/2233929"
-            },
-            {
-              "name": "アナドル通信",
-              "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-ukraine-backs-christmas-new-year-truces-proposed-by-trump/4156347"
-            }
-          ],
-          "publishedAt": "2026-12-12T06:11:00+09:00",
-          "topics": [],
-          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-0740-02",
-          "category": "tech",
-          "title": "アンソロピック、次世代モデルの事前学習を1月まで延期　AI研究の自動化リスクを「低」から「不確実」に引き上げ",
-          "summary": "米アンソロピックは10日、8月公表のリスク報告書の更新を発表し、AI自身がAI研究開発を進めるリスクの評価を「低」から「不確実」に引き上げました。最も高性能な社内モデル（通称Model 7）では、モデルが改善案を最初から最後まで自力で作り、そのまま本番に採用できる水準に達する例が出始めたといいます。同社は完全な自動化には至っていないとしています。壊滅的なミスアラインメント（目的のずれ）のリスクは「低」を維持しつつ、8月より高まったとしました。\n\n対応として、当初11月開始予定だった次期フロンティアモデルの事前学習を1月まで延期し、モデルの重みの保護と整合性の品質向上を図ります。進捗が不十分なら更に遅らせるとしています。小規模な研究や既存モデルの追加学習は継続し、重みの盗難対策として制限の厳しい計算クラスターを最高性能モデルに義務付け、今後の学習・展開にはリスク評価後に責任あるスケーリング責任者の承認が必要になります。ワシントン・ポストは11日夕（米東部時間）にこの動きを報じました。",
-          "sources": [
-            {
-              "name": "Anthropic",
-              "url": "https://www.anthropic.com/news/risk-report-updates"
-            },
-            {
-              "name": "ワシントン・ポスト",
-              "url": "https://www.washingtonpost.com/technology/2026/12/11/anthropic-pauses-training-next-ai-model-by-six-weeks-over-safety-fears/"
-            },
-            {
-              "name": "Quartz",
-              "url": "https://qz.com/anthropic-ai-research-risk-uncertain-delays-training-121126"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:01:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg"
-        },
-        {
-          "id": "2026-12-12-0740-03",
-          "category": "markets",
-          "title": "NY株、ダウは3日続落もナスダック・S&P500は反発　FRB高官は2027年の追加利上げに言及、原油は6%安",
-          "summary": "11日の米株式市場は、ダウ工業株30種平均が154.71ドル安の4万8993.88ドルと3日続落した一方、S&P500は19.60ポイント高の7066.17、ナスダック総合は253.62ポイント高の2万3587.96で終えました。前日にAI関連株中心に約3%下げた反動で半導体株指数は4.2%上昇し、エヌビディアは1.4%高でした。ブレント原油先物は米下院のイラン戦争制限決議やイスラエルのネタニヤフ氏退陣で地政学リスクの上乗せ分が縮小し6%下落、エネルギー株が下げ、航空株は10%超上昇する銘柄もありました。\n\n一方、FRBのウォラー理事は2027年にあと2〜3回の利上げ見通しを「非常にタカ派的なシグナル」とし、クック理事も「2〜3回の追加利上げが妥当」と述べ、シカゴ連銀のグールズビー総裁はサービス価格の上昇次第でより積極的な対応が必要になり得るとしました。ゲームストップは増資計画で17.6%安、ネオクラウド銘柄のコアウィーブは7%安でした。週間ではS&P500が3.2%、ナスダックが2.5%、ダウが3.5%それぞれ下落しました。",
-          "sources": [
-            {
-              "name": "ロイター（Investing.com配信）",
-              "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1"
-            },
-            {
-              "name": "共同通信（南日本新聞）",
-              "url": "https://373news.com/news/national/flash/list"
-            }
-          ],
-          "publishedAt": "2026-12-12T06:48:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-0710",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T07:10:00+09:00",
-      "markets": "",
-      "highlight": "ウクライナ南部ザポリージャ州でバス2台が攻撃され25人死亡",
-      "articles": [
-        {
-          "id": "2026-12-12-0710-01",
-          "category": "world",
-          "title": "ウクライナ南部ザポリージャ州でバス2台が攻撃され25人死亡　ゼレンスキー氏「意図的な攻撃」、救助隊への再攻撃も",
-          "summary": "ウクライナ南部ザポリージャ州で11日、路線バスとミニバスがロシア軍に攻撃され、計25人が死亡、子どもを含む16人が負傷しました。ウクライナのメディアによると、路線バスで20人、ミニバスで5人が亡くなっています。ゼレンスキー大統領はSNSで「常軌を逸した野蛮な攻撃」と非難し、救助に駆け付けた人を狙い時間差で同じ場所を攻撃する「ダブルタップ」もあったとしています。\n\nウクライナでは10月にもミニバス2台が滑空爆弾で攻撃され33人が死亡し、今月2日にはハルキウ中心部のバスターミナルへの攻撃で少なくとも6人が死亡しました。今回の攻撃はトランプ米大統領が、プーチン大統領が年末年始の一時停戦に合意したと表明した同じ日に起きました。ロシア側の説明は今回の取材範囲では確認できていません。",
-          "sources": [
-            {
-              "name": "テレ朝NEWS",
-              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554651.html"
-            },
-            {
-              "name": "Kyiv Independent",
-              "url": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
-            },
-            {
-              "name": "AFP",
-              "url": "https://www.afp.com/en/russia-hits-ukraine-buses-killing-25-putin-agrees-holiday-truce"
-            }
-          ],
-          "publishedAt": "2026-12-12T01:34:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-0710-02",
-          "category": "domestic",
-          "title": "愛媛・佐田岬沖で訓練中の小型機が墜落、3人不明　海保が部品発見海域を中心に捜索",
-          "summary": "国土交通省は11日、大分空港を離陸後に消息を絶った小型機が愛媛県の佐田岬沖の海上に墜落したと断定し、航空事故に認定しました。機体はパイロット訓練のため3人が搭乗しており、3人は行方不明です。NHKによると、海上保安庁は機体の一部とみられる部品が見つかった海域を中心に、12日も捜索を続けています。\n\n運輸安全委員会は事故調査官3人を指名しました。離陸から約10分で消息が分からなくなったとされ、今後は捜索とあわせて、墜落の原因の調査が焦点になります。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90482"
-            },
-            {
-              "name": "共同通信（愛媛新聞）",
-              "url": "https://www.ehime-np.co.jp/article/ky2026121101003091"
-            },
-            {
-              "name": "テレ朝NEWS",
-              "url": "https://news.tv-asahi.co.jp/latest/"
-            }
-          ],
-          "publishedAt": "2026-12-12T05:36:00+09:00",
-          "topics": [],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90482/20261211de90482_E0000268421_1_l.jpg"
-        },
-        {
-          "id": "2026-12-12-0710-03",
-          "category": "tech",
-          "title": "クラウドフレア、自社開発のAI推論エンジン「Infire」をオープンソース化　新モデルへの対応が追いつかず新規利用は停止",
-          "summary": "クラウドフレアは11日、Rustで開発したAI推論エンジン「Infire」をApache 2.0ライセンスで公開しました。同社は「研究用の参照実装」と位置づけ、新規の展開には使わず、今後はオープンソースのSGLangとvLLMを土台にするとしています。Infireは新しいモデルへの対応が「1世代遅れ」になっているといいます。\n\n同社の自社テストでは、Kimi K2.7 CodeでSGLangより入力の処理が最大44%、出力が最大14%速く、プロンプトの処理と回答の生成を別サーバーに分ける構成では、遅い応答の単語あたりの時間が約3分の1になったとしています。ただし、数字は同社の測定です。同社は、新モデルへの追随に時間を取られ新しい試みに回せなかったと説明し、今後はエージェントと周辺ツールに注力する方針です。",
-          "sources": [
-            {
-              "name": "The Next Web",
-              "url": "https://thenextweb.com/news/cloudflare-open-sources-infire-rust-inference-engine"
-            }
-          ],
-          "publishedAt": "2026-12-12T01:43:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://media.thenextweb.com/2026/12/glowing-globe-gpu-chip-server-isometric-illustration.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10008,11 +9958,11 @@
     {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミのG20首脳会議が14日に開幕し、習近平国家主席は貿易制限に反対し、トランプ大統領は関税が米国内の投資を促したと主張しました。会議の合間に米国はベトナムと通商協定に署名し、インドとも協定の第1段階に署名しました。トランプ氏は15日夜（米東部時間）に習主席を夕食会に招く予定で、ホワイトハウスは大きな発表は見込んでいないとしています。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
+      "summary": "米マイアミのG20首脳会議が14日に開幕し、習近平国家主席は貿易制限に反対し、トランプ大統領は関税が米国内の投資を促したと主張しました。会議の合間に米国はベトナムと通商協定に署名し、インドとも協定の第1段階に署名しました。日本とEUは共同声明で「信頼できるパートナーシップ」の協議開始を打ち出しました。トランプ氏は15日夜（米東部時間）に習主席を夕食会に招く予定です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
       "category": "world",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
       "updatedAt": "2026-12-15T06:27:00+09:00",
-      "articleCount": 13
+      "articleCount": 14
     },
     {
       "id": "markets-ai-funding-fed-hikes",
@@ -10020,7 +9970,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株は、AIの先行きへの警戒や銀行株安でダウ平均が4日続落し、S&P500は7000を下回りました。取引終了後に決算を発表したオラクルは時間外取引で上昇しました。",
       "category": "markets",
       "updatedAt": "2026-12-15T06:22:00+09:00",
-      "articleCount": 13,
+      "articleCount": 12,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -10047,7 +9997,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 16,
+      "articleCount": 14,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
