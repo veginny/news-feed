@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:00:21+09:00",
+  "updatedAt": "2026-12-14T22:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,112 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-2245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T22:45:00+09:00",
+      "markets": "米株価指数先物は日本時間19時半時点でダウとS&P500が小幅高、ナスダック100は小幅安（ロイター）。ドル円は161円台後半、ビットコインは4万6000ドル台後半で推移しています。",
+      "highlight": "安保3文書の改定、政府が非核三原則「堅持」を明記する考え　「持ち込ませず」の考え方の明記には触れず",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "安保3文書の改定、政府が非核三原則「堅持」を明記する考え　「持ち込ませず」の考え方の明記には触れず",
+          "summary": "政府は14日夜、安全保障関連3文書の改定に向けた自民党の関係部会の合同会議で、非核三原則を「堅持する」と明記する考えを示しました。NHKによると、政府が検討してきた「持ち込ませず」についての考え方を明記するかどうかには言及しませんでした。\n\n政府はこれまで、緊急時に核兵器を積んだ米艦船の一時寄港などを例外として認める記載を検討していましたが、自民党内からは「政治的なリスクがある」などの異論が相次ぎ、TBSは14日昼、例外の明記は見送られる方向だと報じていました。一方、日本維新の会は「持ち込ませず」の見直しを求めています。政府は3文書を年内に改定することをめざしています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91516"
+            },
+            {
+              "name": "TBS NEWS DIG（Cubeニュース）",
+              "url": "https://news.cube-soft.jp/summary/4123560"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91449"
+            }
+          ],
+          "publishedAt": "2026-12-14T22:18:00+09:00",
+          "topics": [
+            "politics",
+            "security"
+          ],
+          "storyId": "security-docs-revision",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg",
+          "id": "2026-12-14-2245-01"
+        },
+        {
+          "category": "world",
+          "title": "英政府、ロシアFSBのサイバー部隊「第16センター」に制裁　6月の英エネルギー部門へのサイバー攻撃に「ほぼ確実に関与」",
+          "summary": "英国のバーナム首相は14日、6月に英国のエネルギー部門を狙ったサイバー攻撃について、ロシアの連邦保安庁（FSB）が「ほぼ確実に」関与したと発表し、FSBでサイバー作戦を担う「第16センター」に資産凍結などの制裁を科しました。英政府は攻撃の影響は限られ、エネルギー供給への脅威はなかったとしていて、詳しい内容は公表していません。バーナム首相は、同じ部隊が2025年12月のポーランドの電力網への攻撃にも関わった可能性が高いと述べました。ロシア大統領府のペスコフ報道官は「全く根拠がない」と否定しています。\n\n同じ14日、EUもブリュッセルでの外相会合で、10月にフランスのスーパー約700店の冷蔵システムが止まったサイバー攻撃などをめぐり、イラン革命防衛隊の電子戦・サイバー部門と司令官3人に制裁を科しました。G20首脳会議に出席するため訪米したバーナム首相は、ビデオで参加するとされるプーチン大統領に対し、ウクライナでの即時停戦を求める考えを示しています。",
+          "sources": [
+            {
+              "name": "PBS（AP通信）",
+              "url": "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june"
+            },
+            {
+              "name": "KBC九州朝日放送",
+              "url": "https://kbc.co.jp/news/detail.php?id=202612142136_0001&cat=international&date=0"
+            },
+            {
+              "name": "KSAT（AP通信）",
+              "url": "https://www.ksat.com/news/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
+            }
+          ],
+          "publishedAt": "2026-12-14T21:51:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-13T203950Z_1018208246_RC287PACCKJI_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
+          "id": "2026-12-14-2245-02"
+        },
+        {
+          "category": "world",
+          "title": "イスラエル政府、ハマスの奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決定",
+          "summary": "イスラエルのアイゼンコット政権は14日の閣議で、2023年10月7日のイスラム組織ハマスによる奇襲攻撃と、それに至る経緯を調べる国家調査委員会の設置を全会一致で承認しました。タイムズ・オブ・イスラエルによると、調査は2014年以降の失敗を対象とし、個人や機関への勧告もできます。犠牲者の遺族や人質の家族は、長く国家調査委員会の設置を求めてきました。\n\nTBSによると、委員会は証言や資料の提出を求める権限を持ち、ネタニヤフ前首相や当時の軍幹部のほか、元参謀総長のアイゼンコット首相も検証の対象になる可能性があります。アイゼンコット首相は「長い間、疑問符が残されたままだった」と述べました。ネタニヤフ氏が率いるリクードは、委員会は政治的に偏っていると批判しています。調査は数年かかる可能性があります。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG（Cubeニュース）",
+              "url": "https://news.cube-soft.jp/article/4123654"
+            },
+            {
+              "name": "タイムズ・オブ・イスラエル",
+              "url": "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry"
+            }
+          ],
+          "publishedAt": "2026-12-14T21:27:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP23308440636826-e1797240850802.jpg",
+          "id": "2026-12-14-2245-03"
+        },
+        {
+          "category": "markets",
+          "title": "米ストラテジー、ビットコインを500BTC追加購入　保有は85万3500BTC、平均取得価格は1BTC＝7万5392ドル",
+          "summary": "ビットコインを大量に保有する米ストラテジーは14日、12月7〜13日に500BTCを約2380万ドル、1BTCあたり平均4万7590ドルで追加購入したと明らかにしました。保有量は85万3500BTCとなり、累計の取得額は約643億5000万ドル、平均取得価格は1BTC＝7万5392ドルです。\n\n購入資金などは普通株の売り出しで調達した約3億6490万ドルで、うち3億720万ドルは優先株「STRC」の買い戻しに充てました。コインテレグラフによると、優先株の買い戻し枠は10億ドル引き上げて50億ドルにしました。ビットコインは前週、9週ぶりに上昇して4万7500ドル台で週を終えましたが、14日は4万6000ドル台で推移しています。",
+          "sources": [
+            {
+              "name": "The Block",
+              "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
+            },
+            {
+              "name": "コインテレグラフ",
+              "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion"
+            }
+          ],
+          "publishedAt": "2026-12-14T22:07:00+09:00",
+          "topics": [
+            "crypto"
+          ],
+          "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302328486-scaled.jpg",
+          "id": "2026-12-14-2245-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-2200",
       "edition": "update",
@@ -9125,179 +9231,6 @@
       ]
     },
     {
-      "id": "2026-12-11-2240",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T22:40:00+09:00",
-      "markets": "",
-      "highlight": "高市首相、防衛費の追加財源に「将来の法人課税も含め」来年末に向け検討と表明",
-      "articles": [
-        {
-          "id": "2026-12-11-2240-01",
-          "category": "domestic",
-          "title": "高市首相、防衛費の追加財源に「将来の法人課税も含め」来年末に向け検討と表明",
-          "summary": "高市早苗首相は11日夜の記者会見で、2027〜31年度の防衛費をめぐり、31年度に新たに必要となる約0.9兆円の財源について、歳出改革や税収増加分に加え、法人課税を含む税制措置を来年末に向けて検討すると述べました。時事通信などが伝えています。\n\n政府は同日、27年度から5年間の防衛費を総額66.3兆円程度とする方針を示しており、財源のあり方が焦点でした。有識者会議の報告書は国債発行を前提とすべきでないとしており、増税は当面見送る一方で、将来の負担の議論は残す形になります。今後は与野党や経済界の受け止め、来年末の税制改正に向けた議論が注目されます。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=flash&k=2026121101469"
-            },
-            {
-              "name": "下野新聞（共同配信）",
-              "url": "https://www.shimotsuke.co.jp/articles/-/1476395"
-            }
-          ],
-          "publishedAt": "2026-12-11T21:56:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "imageUrl": "https://www.shimotsuke.co.jp/common/soon/images/digital/ogp-image.png",
-          "storyId": "defense-budget-66t"
-        },
-        {
-          "id": "2026-12-11-2240-02",
-          "category": "domestic",
-          "title": "大分発の訓練機、愛媛・佐田岬沖で「墜落」と断定　運輸安全委が調査官3人を指名",
-          "summary": "国土交通省は11日、大分空港を離陸後、愛媛県の佐田岬沖で消息を絶った小型機について、墜落したと断定し航空事故に認定しました。共同通信（47NEWS）が午後10時5分に伝えています。運輸安全委員会は事故調査官3人を指名しました。\n\n読売新聞などによると、機体は本田航空のDA42型訓練機で、教官2人と訓練生1人の計3人が搭乗していました。海上では機体の一部とみられるものが見つかっており、海上保安庁が3人の行方を捜索しています。今後は運輸安全委による原因調査と、海保の捜索結果が焦点です。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15366925.html"
-            },
-            {
-              "name": "読売新聞オンライン",
-              "url": "https://news.yahoo.co.jp/articles/3c776ee849faed9d66c43b77ee56a63891032ff8"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90361"
-            }
-          ],
-          "publishedAt": "2026-12-11T22:05:00+09:00",
-          "topics": [],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90361/20261211de90361_E0000267511_1_l.jpg"
-        },
-        {
-          "id": "2026-12-11-2240-03",
-          "category": "domestic",
-          "title": "北海道・青森で震度4、浦河沖M5.0　津波の心配なし",
-          "summary": "11日午後9時58分ごろ、北海道の浦河沖を震源とする地震があり、北海道函館市と青森県東通村で震度4を観測しました。日本気象協会やウェザーニュースによると、地震の規模はM5.0、震源の深さは約90kmで、この地震による津波の心配はありません。\n\n読売新聞などが伝えています。震度4の揺れを観測した地域では、念のため今後の余震や建物・設備の被害の有無に注意が必要です。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/national/20261211-GYT1T00354/"
-            },
-            {
-              "name": "tenki.jp",
-              "url": "https://earthquake.tenki.jp/bousai/earthquake/detail/2026/12/11/2026-12-11-21-58-37.html"
-            },
-            {
-              "name": "ウェザーニュース",
-              "url": "https://weathernews.jp/news/202612/112158quake/"
-            }
-          ],
-          "publishedAt": "2026-12-11T21:58:00+09:00",
-          "topics": [],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2025/02/thumb_national.jpg"
-        },
-        {
-          "id": "2026-12-11-2240-04",
-          "category": "tech",
-          "title": "6カ国の入管システムに欠陥、旅券・ビザ情報が閲覧可能に　英政府が「緊急調査」",
-          "summary": "英政府は11日、ナイジェリア、エチオピア、フィジー、スリランカ、ザンビア、ガーナの入管・旅券関連システムの欠陥により、英国民のデータが流出した可能性があるとして緊急に調査していると明らかにしました。セキュリティ研究者のイートン・ズベア氏は、数百万人分の旅券・ビザ情報にアクセスできたと主張しています。そこには英王室メンバーや著名な経営者らの情報が含まれるとしています。\n\nガーディアンによると、ナイジェリアでは54の大使館経由の旅券申請が不正に閲覧され得る状態で、一部では申請の承認・却下も可能だったといいます。ズベア氏は当局に報告済みで欠陥は修正されたと述べていますが、ガーディアンは詳細を独自には確認できていません。ナイジェリア入管当局は被害を認め、対策を強化したとしています。一方、個人の旅券画像を証拠として公開したことには、セキュリティ専門家から疑問の声も出ています。",
-          "sources": [
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed"
-            },
-            {
-              "name": "CNN",
-              "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/nigeria-immigration-breach-a82c296bab52506a727f79530b0c07d3"
-            }
-          ],
-          "publishedAt": "2026-12-11T20:11:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://i.guim.co.uk/img/media/ca43e0bbf10503c3c43863f7616e1b6a0b20e018/1138_73_4641_3713/master/4641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0d554918ffe91e6d21cb937c89f37872"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-2210",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T22:10:00+09:00",
-      "markets": "",
-      "highlight": "高市首相、2027〜31年度の防衛費を総額66.3兆円程度と表明　関連経費込みで90兆円程度、2031年度はGDP比約3％",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "高市首相、2027〜31年度の防衛費を総額66.3兆円程度と表明　関連経費込みで90兆円程度、2031年度はGDP比約3％",
-          "summary": "高市早苗首相は11日夜、首相官邸で記者団に、2027年度から5年間の防衛費の総額を66兆3000億円程度とする方針を明らかにしました。安全保障関連3文書の改定に向けた有識者会議の報告書を受け取った後の発言で、現行の防衛力整備計画（5年間で約43兆円）から約23兆円の増額が必要と判断したと説明しています（フジテレビ系FNN、時事通信）。\n\n首相は、防衛費に関連経費を加えた安全保障関連経費が5年間で90兆円程度となり、2031年度には約20兆円、現在のGDP見込み比で約3％に達するとの見通しも示しました。同日昼までの報道では「70兆円弱」で最終調整とされており、具体的な総額が首相自身の口から示された形です。財源については有識者会議の報告書が、国債発行を前提とすべきでないとの考えを示しており、今後は税や歳出の見直しなど、どう賄うかが焦点になります。",
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1170041"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://sp.m.jiji.com/article/show/3930587"
-            }
-          ],
-          "publishedAt": "2026-12-11T21:52:00+09:00",
-          "topics": [],
-          "id": "2026-12-11-2210-01",
-          "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg",
-          "storyId": "defense-budget-66t"
-        },
-        {
-          "category": "world",
-          "title": "インドネシア、新副大統領にアムラン農相が就任　ギブラン氏辞任の空席を埋める、国民協議会が合意で選出",
-          "summary": "インドネシアの国民協議会（MPR）は11日、アムラン・スライマン農相（58）を新副大統領に選出し、同日、プラボウォ大統領の前で宣誓が行われました。11月12日に学歴を巡る問題でギブラン前副大統領が辞任して空席となっていたポストで、任期は2029年までです。大統領が11月23日に指名した2人の候補のうち、もう一人のスギオノ調整相が譲り、投票なしの合意で決まりました（CNA）。\n\nアムラン氏は南スラウェシ州出身の実業家で、ジョコ前政権から農相を務め、食料安全保障政策を主導してきました。時事通信は、2024年大統領選でプラボウォ氏を資金面で支援したとされる新興財閥会長の親族であり、2029年の再選を目指すとみられるプラボウォ氏にとって政治基盤を強める狙いもありそうだと伝えています。副大統領の辞任はインドネシア独立後で2例目で、政権発足から約2年での異例の交代となりました。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121101401"
-            },
-            {
-              "name": "CNA",
-              "url": "https://www.channelnewsasia.com/asia/indonesia-vice-president-andi-amran-sulaiman-6683521"
-            }
-          ],
-          "publishedAt": "2026-12-11T20:19:00+09:00",
-          "topics": [],
-          "id": "2026-12-11-2210-02",
-          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--24L4SVfO--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/11/res_7640.jpg?itok=j7_05Q2w"
-        },
-        {
-          "category": "tech",
-          "title": "Python用JSONライブラリ「orjson」に未修正の重大な脆弱性　Trail of BitsとOpenAIが公表、修正版なしで代替への移行を推奨",
-          "summary": "セキュリティ企業Trail of Bitsは10日、高速なPython用JSONライブラリ「orjson」に、修正版が存在しない重大な脆弱性があると公表しました。OpenAIの研究者も独立に問題を発見し、共同で開示しています。解析時のキー・キャッシュが弱いハッシュに依存しているため、細工したキー名で権限情報（例：adminフラグ）を書き換えられ、リクエストをまたいで影響が残るとされます（CVE-2026-111182、2.0.10〜3.13.0）。直接依存は約3000、間接依存は約1.7万パッケージ、ダウンロードは1日約800万回です。\n\n公表によると、8月から開発者に連絡を試みたものの十分な応答がなく、期限の11月17日を過ぎても修正されませんでした。両者は標準のjsonモジュールかpydantic_coreへの移行を勧めており、すぐに移せない場合の暫定策として、Trail of Bitsが2027年5月31日まで保守する互換フォーク「meteorjson」を用意しています。古い版へのダウングレードは対策にならないとしています。",
-          "sources": [
-            {
-              "name": "Trail of Bits（公表）",
-              "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
-            },
-            {
-              "name": "NVD（CVE-2026-111182）",
-              "url": "https://nvd.nist.gov/vuln/detail/cve-2026-111182"
-            }
-          ],
-          "publishedAt": "2026-12-11T22:10:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "id": "2026-12-11-2210-03",
-          "imageUrl": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/unpatched-critical-vulnerabilities-in-orjson-image-1.png"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9466,6 +9399,24 @@
   ],
   "stories": [
     {
+      "id": "security-docs-revision",
+      "title": "安保3文書の改定と非核三原則をめぐる議論",
+      "summary": "政府は安全保障関連3文書を年内に改定する方針で、自民党と日本維新の会の作業チームが骨子案をもとに協議しています。14日夜には政府が自民党の会合で非核三原則を「堅持する」と明記する考えを示し、検討してきた「持ち込ませず」の例外の明記には触れませんでした。維新は「持ち込ませず」の見直しを求めています。",
+      "category": "domestic",
+      "updatedAt": "2026-12-14T22:18:00+09:00",
+      "articleCount": 1,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
+    },
+    {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決め、ネタニヤフ氏のリクードは政治的に偏っていると批判しています。EUのカラス上級代表は近くイスラエルを訪れる予定です。",
+      "category": "world",
+      "updatedAt": "2026-12-14T21:27:00+09:00",
+      "articleCount": 11,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げ観測と円安",
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は14日夜に一時161円98銭と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
@@ -9502,15 +9453,6 @@
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
-      "category": "world",
-      "updatedAt": "2026-12-14T17:45:00+09:00",
-      "articleCount": 10,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
@@ -9534,7 +9476,7 @@
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
       "category": "domestic",
       "updatedAt": "2026-12-14T10:46:00+09:00",
-      "articleCount": 5,
+      "articleCount": 3,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
