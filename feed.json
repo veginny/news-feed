@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T00:00:00+09:00",
+  "updatedAt": "2026-12-15T00:40:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T00:40:00+09:00",
+      "markets": "米国株は小動きで始まり、寄り付きはダウ平均が0.05％高の4万9018ドル、S&P500が0.22％高の7081（ロイター）。",
+      "highlight": "G20サミット、米マイアミで開幕　貿易不均衡やAI規制が焦点、プーチン氏はビデオで演説へ",
+      "articles": [
+        {
+          "category": "world",
+          "title": "G20サミット、米マイアミで開幕　貿易不均衡やAI規制が焦点、プーチン氏はビデオで演説へ",
+          "summary": "日米欧などの先進国と新興国でつくる20カ国・地域首脳会議（G20サミット）が14日、米南部フロリダ州マイアミ近郊にあるトランプ大統領所有のゴルフリゾートで、2日間の日程で開幕しました。米国でのG20首脳会議は2009年以来です。世界貿易の不均衡や人工知能（AI）の規制で実効性のある首脳宣言をまとめられるかが焦点で、高市首相は過剰生産への対応や供給網の強靱化で協調する必要性を訴える方針です。\n\nロシアのプーチン大統領は対面での出席を見送り、ビデオ中継で演説する予定で、ロシア代表団はラブロフ外相が率いています。英国のバーナム首相や欧州委員会のフォンデアライエン委員長は、演説の間も会場に残ってロシアのウクライナ侵攻を非難する考えを示しています。ウクライナは招かれておらず、会期中にはトランプ氏と中国の習近平国家主席による今年4回目の首脳会談も予定されています。",
+          "sources": [
+            {
+              "name": "OANDA（共同通信）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121401001604/"
+            },
+            {
+              "name": "HNGN",
+              "url": "https://www.hngn.com/articles/274125/20261214/trump-opens-g20-doral-putin-joins-video.htm"
+            },
+            {
+              "name": "アイリッシュ・タイムズ",
+              "url": "https://www.irishtimes.com/world/uk/2026/12/14/european-leaders-will-not-boycott-vladimir-putins-g20-video-call/"
+            }
+          ],
+          "publishedAt": "2026-12-14T23:21:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://d.hngn.com/en/full/308821/g20-leaders-summit-opens-trump-national-doral-miami.jpg",
+          "id": "2026-12-15-0040-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0000",
       "edition": "update",
@@ -9345,86 +9382,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T00:40:00+09:00",
-      "markets": "",
-      "highlight": "シスコ、AIセキュリティ新興のCrimson Rayを買収",
-      "articles": [
-        {
-          "id": "2026-12-12-0040-01",
-          "category": "tech",
-          "title": "シスコ、ステルス状態のAIセキュリティ企業Crimson Rayを買収　Splunkに統合、今年4件目",
-          "summary": "米シスコシステムズは、AIを使ったセキュリティ運用ツールを手がける新興企業Crimson Rayを買収しました。買収額は公表されていません。Splunk担当のカマル・ハティ上級副社長がLinkedInへの投稿で明らかにしたと、SDxCentralが報じています。\n\nCrimson Rayは今年6月に設立された創業約半年の企業で、散在するセキュリティ情報を1つの作業画面に集約し、調査の手順を再利用できる監査向けのAIエージェントに変える仕組みを開発してきました。チームはSplunkに加わり、「人間の管理下にあるエージェント型セキュリティ運用」の開発を進める方針です。シスコの今年の買収は、4月のGalileo、5月のAstrix Security、6月のWideField Securityに続く4件目で、いずれもSplunkへの統合が目的とされています。顧客数など事業の詳細は公開情報が少なく、買収の完了時期も今回の報道では明らかになっていません。",
-          "sources": [
-            {
-              "name": "SDxCentral",
-              "url": "https://www.sdxcentral.com/news/cisco-acquires-mystery-ai-security-startup-crimson-ray/"
-            },
-            {
-              "name": "Unite.AI",
-              "url": "https://www.unite.ai/ja/cisco-acquires-crimson-ray-for-human-governed-ai-security-operations/"
-            }
-          ],
-          "publishedAt": "2026-12-12T00:40:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://media.datacenterdynamics.com/media/images/1774453458542.2e16d0ba.fill-1200x630.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-0010",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T00:10:00+09:00",
-      "markets": "",
-      "highlight": "ロシア軍、ウクライナ南部ザポリージャ市でバスを攻撃　20人死亡",
-      "articles": [
-        {
-          "id": "2026-12-12-0010-01",
-          "category": "world",
-          "title": "ロシア軍、ウクライナ南部ザポリージャ市でバスを攻撃　20人死亡・11人負傷",
-          "summary": "ウクライナ南部ザポリージャ州の当局は11日、ロシア軍が同州の州都ザポリージャ市で市営バスを攻撃し、20人が死亡、11人が負傷したと発表しました。共同通信やインターファクス・ウクライナ、BBCなどが伝えています。負傷者には子どもが含まれるとの報道があります。\n\n州軍行政府のセミキン氏は民間人を狙った「テロ的な攻撃」だと非難し、ゼレンスキー大統領もバスが意図的に狙われたとの見方を示したと報じられています。一方、ロシア側の説明は今回参照した報道では確認できていません。同日はキーウ近郊などへのロシア軍の攻撃でも死者が出ており、民間人被害の拡大が続いています。",
-          "sources": [
-            {
-              "name": "共同通信（沖縄タイムス配信）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1986871"
-            },
-            {
-              "name": "Interfax-Ukraine",
-              "url": "https://en.interfax.com.ua/news/general/1251048.html"
-            },
-            {
-              "name": "Hromadske",
-              "url": "https://hromadske.ua/en/war/275875-russian-strike-on-municipal-bus-kills-20-in-zaporizhzhia"
-            }
-          ],
-          "publishedAt": "2026-12-11T23:24:00+09:00",
-          "topics": [],
-          "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-0010-02",
-          "category": "domestic",
-          "title": "衆院が臨時国会を23日まで延長議決、消費税減税法案は14日午後1時から参院本会議で採決へ　首相は13日から訪米",
-          "summary": "衆院は11日夜の本会議で、臨時国会の会期を23日まで11日間延長することを賛成多数で議決しました。参院は議決しないと決めており、国会法の規定で衆院の議決が優先されて延長が決まりました。\n\n参院議院運営委員会は同日夜の理事会で、参院特別委員会で否決された消費税減税関連法案を採決する本会議を14日午後1時に開くことを決めました。あわせて、高市早苗首相の13〜17日の米国出張日程も了承され、首相は20カ国・地域（G20）首脳会議に出席します。減税法案をめぐっては、与党が本会議での可決を目指す一方、野党側の対応が焦点になります。（共同通信の速報による）",
-          "sources": [
-            {
-              "name": "共同通信（南日本新聞配信の速報）",
-              "url": "https://373news.com/news/national/flash/list"
-            }
-          ],
-          "publishedAt": "2026-12-11T23:14:00+09:00",
-          "topics": [],
-          "storyId": "consumption-tax-cut"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9593,6 +9550,15 @@
   ],
   "stories": [
     {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "主要20カ国・地域（G20）首脳会議が12月14日、米フロリダ州で2日間の日程で開幕し、貿易の不均衡やAIの規制などを議論しています。プーチン大統領はビデオ中継で演説する予定で、欧州の首脳は会場に残って侵攻を非難する構えです。15日には米中首脳会談が予定されています。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
+      "category": "world",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
+      "updatedAt": "2026-12-14T23:21:00+09:00",
+      "articleCount": 8
+    },
+    {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は安全保障関連3文書を年内に改定する方針で、自民党と日本維新の会の作業チームが骨子案をもとに協議しています。14日夜には政府が自民党の会合で非核三原則を「堅持する」と明記する考えを示し、検討してきた「持ち込ませず」の例外の明記には触れませんでした。維新は「持ち込ませず」の見直しを求めています。",
@@ -9607,7 +9573,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 19,
+      "articleCount": 18,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -9652,7 +9618,7 @@
       "summary": "飲食料品の消費税率を8％から1％に下げる法律が14日に成立し、2027年4月から2年間実施されます。片山財務相は同日、補助金や基金などの見直しで1兆円を超える財源を確保できるとの見通しを示しました。\n\nカバー：国会議事堂の資料写真（Daderot、CC0）。",
       "category": "domestic",
       "updatedAt": "2026-12-14T18:06:00+09:00",
-      "articleCount": 4,
+      "articleCount": 3,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
@@ -9672,15 +9638,6 @@
       "updatedAt": "2026-12-14T10:46:00+09:00",
       "articleCount": 3,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
-    },
-    {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "主要20カ国・地域（G20）は現地時間12月14〜15日、米フロリダ州で首脳会議を開き、経済成長、エネルギー、技術革新を議論します。高市首相らが現地入りし、習近平国家主席はEU首脳と会談しました。米中首脳は15日に会談する予定です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
-      "category": "world",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
-      "updatedAt": "2026-12-14T08:52:00+09:00",
-      "articleCount": 7
     },
     {
       "id": "us-stopgap-budget",
