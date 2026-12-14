@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T04:45:00+09:00",
+  "updatedAt": "2026-12-15T05:02:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0502",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T05:02:09+09:00",
+      "markets": "",
+      "highlight": "英当局、WhatsAppで他社AIの利用継続をメタに命令　競争法の調査中",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "英当局、WhatsAppで他社AIの利用継続をメタに命令　競争法の調査中",
+          "summary": "英国の競争・市場庁（CMA）は14日、対話アプリ「WhatsApp」で他社のAIエージェントを引き続き利用できるよう、メタに暫定措置を命じた。メタは競争法に基づく調査が始まる直前と同じ条件で、他社サービスの提供を認める必要がある。\n\nCMAは、メタが自社のAIエージェント「Muse」を目立つ位置に表示する一方、他社のサービスを制限し、英国の利用者の選択肢を狭めていないかを調べている。メタは調査開始時、WhatsAppはこうしたサービスの主要な提供経路ではないと反論していた。暫定措置は調査中に適用され、競争法に違反したかどうかはまだ判断されていない。\n\n資料写真：英CMAが入るロンドンのThe Cabot（2025年12月、Rc1959／CC BY-SA 4.0、加工なし）。",
+          "sources": [
+            {
+              "name": "英国競争・市場庁（暫定措置の発表）",
+              "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
+            },
+            {
+              "name": "写真：Rc1959／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:25_Cabot_Square.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T03:29:07+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/25_Cabot_Square.jpg",
+          "id": "2026-12-15-0502-01"
+        },
+        {
+          "category": "domestic",
+          "title": "身代金要求型のサイバー犯罪を支えた基盤を無害化　日本など12カ国が共同捜査",
+          "summary": "警察庁は14日、日本や米英を含む12カ国の共同捜査で、企業などに身代金を要求するサイバー犯罪に使われた基盤を無害化したと発表した。犯罪グループにサーバーを提供していた事業者の運営者がルーマニアで拘束された。\n\n警察庁によると、この基盤を利用していた犯罪グループ「アキラ」は2023年以降に世界で1万2千社以上を標的とし、被害額は約617億円に上った。日本でも今年11月までに13都道府県で49件の被害が確認されている。日本の警察は被害企業が支払った暗号資産の流れを調べ、運営者の特定に協力した。\n\n資料写真：警察庁などが入る中央合同庁舎第2号館（2007年、BlackRiver／CC BY 3.0、加工なし）。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞掲載）",
+              "url": "https://kumanichi.com/articles/2068639"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3156678?display=1"
+            },
+            {
+              "name": "写真：BlackRiver／CC BY 3.0",
+              "url": "https://commons.wikimedia.org/wiki/File:GovernmentOfficeComplexNo2.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-14T23:43:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/GovernmentOfficeComplexNo2.jpg",
+          "id": "2026-12-15-0502-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0445",
       "edition": "update",
