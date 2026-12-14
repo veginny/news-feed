@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T05:02:09+09:00",
+  "updatedAt": "2026-12-15T06:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,94 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0600",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T06:00:01+09:00",
+      "markets": "",
+      "highlight": "欧州議会の委員会、EV優遇案を可決　日本・韓国の部品も対象に",
+      "articles": [
+        {
+          "category": "business",
+          "title": "欧州議会の委員会、EV優遇案を可決　日本・韓国の部品も対象に",
+          "summary": "欧州議会の産業、域内市場、国際貿易を担当する3委員会は14日、電気自動車（EV）などを公共調達や税優遇の対象にする際の原産地要件を盛り込んだ法案を可決した。委員会案は、英国やノルウェー、スイスなどのEVに加え、日本と韓国の自動車部品も対象に含める。\n\n対象には、EVや風力タービンのほか、鉄鋼、アルミニウムなども含まれる。日本や韓国は、自動車の供給網が国境をまたいでいるとして、自国の生産品も対象にするよう求めてきた。今回の採決は欧州議会側の立場を固める手続きで、最終的な要件はEU加盟国側との協議で決まる。\n\n資料写真：仏ストラスブールの欧州議会（2020年、© European Union 2020 – Source: EP／CC BY 4.0、加工なし）。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/"
+            },
+            {
+              "name": "Agence Europe",
+              "url": "https://agenceurope.eu/en/bulletin/article/14002/12/iaa-on-14-december-meps-will-directly-decide-whether-to-open-negotiations-with-eu-council"
+            },
+            {
+              "name": "写真：欧州議会／CC BY 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Outside_the_building_of_the_European_Parliament_in_Strasbourg_(49524887603).jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T03:38:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Outside_the_building_of_the_European_Parliament_in_Strasbourg_%2849524887603%29.jpg",
+          "id": "2026-12-15-0600-01"
+        },
+        {
+          "category": "domestic",
+          "title": "陸自隊員が死亡した私的訓練、別の参加隊員も負傷　長野県警が捜査",
+          "summary": "陸上自衛隊の3等陸尉が長野県松本市で私的な訓練に参加した後に死亡した事件で、別の参加隊員も負傷していたことが捜査関係者への取材で分かった。共同通信によると、負傷した隊員の命に別条はない。\n\n長野県警は、訓練を主催した陸自OBらが負傷した隊員にも暴行した疑いがあるとみて、事実関係を調べている。小泉防衛相は14日、警察の捜査とは別に、省内での報告や対応に問題がなかったかを調べる特別防衛監察を行うと表明している。\n\n資料写真：東京・市ケ谷の防衛省（2018年、Ominae／CC BY-SA 4.0、加工なし）。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞掲載）",
+              "url": "https://kumanichi.com/articles/2068653"
+            },
+            {
+              "name": "防衛省（防衛大臣臨時記者会見）",
+              "url": "https://www.mod.go.jp/j/press/kisha/2026/1214a_r.html"
+            },
+            {
+              "name": "写真：Ominae／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Ministry_of_Defense_Ichigaya_Building.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T03:16:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "storyId": "gsdf-matsumoto-private-training",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg",
+          "id": "2026-12-15-0600-02"
+        },
+        {
+          "category": "world",
+          "title": "米連邦地裁、防災・治安の補助金に選挙・移民政策の条件を付ける措置を無効に",
+          "summary": "米ロードアイランド州の連邦地裁は14日、トランプ政権が連邦緊急事態管理庁（FEMA）の補助金に付けた選挙・移民政策に関する条件を無効とした。25州と首都ワシントンが起こした訴訟で、対象の補助金はテロ対策や災害への備えなどに使われる。\n\n政権側は、手書きの紙の投票用紙に対応する機器の導入計画を州に求め、移民法の執行に協力することも条件にしていた。司法省は選挙関連の条件について、別の裁判所がすでに執行を止めているため、この訴訟で争う必要はないと主張した。今回の地裁は、政権がその別件判決に上訴していることを指摘し、条件は補助金の目的と合理的な関係がなく、法令や憲法に反すると判断した。\n\n資料写真：米ワシントンのFEMA本部の入り口（2025年、G. Edward Johnson／CC BY 4.0、縮小のみ）。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-administrations-election-immigration-conditions-2026-12-14/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/eb6c244a9947c40b9a34cacda0e185a1"
+            },
+            {
+              "name": "写真：G. Edward Johnson／CC BY 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T03:21:50+09:00",
+          "topics": [
+            "us",
+            "politics",
+            "disaster"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg/960px-2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg",
+          "id": "2026-12-15-0600-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0502",
       "edition": "update",
@@ -1466,7 +1554,8 @@
             "politics"
           ],
           "imageUrl": "https://news.cube-soft.jp/assets/out/images/jnn/3156127.jpg",
-          "id": "2026-12-14-1839-01"
+          "id": "2026-12-14-1839-01",
+          "storyId": "gsdf-matsumoto-private-training"
         },
         {
           "category": "world",
@@ -9647,39 +9736,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0515",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T05:15:00+09:00",
-      "markets": "",
-      "highlight": "アイゼンコット新首相、就任初日に軍の増強を表明　超正統派の徴兵問題が連立の火種に",
-      "articles": [
-        {
-          "id": "2026-12-12-0515-01",
-          "category": "world",
-          "title": "アイゼンコット新首相、就任初日に軍の増強を表明　超正統派の徴兵免除が連立の火種に",
-          "summary": "イスラエルのガディ・アイゼンコット新首相は11日、就任後初の終日を迎え、ガザで戦死した息子ガルさんの追悼式に出席した後、前任のネタニヤフ氏（現野党党首）と引き継ぎのため会談した。ロイターによると、首相は式典で軍の規模と予備役を拡大するために全力を尽くすと述べ、「兵役をめぐる政治的取引で妥協する人間ではない」と語った。\n\n新政権は右派、超正統派、中道、左派が混在する少数連立で、10日夜の信任投票を乗り切った。最大の対立点は超正統派の若者への徴兵で、多くの連立パートナーが義務化を求める一方、信任投票で支えとなった「統一トーラー・ユダヤ連合（UTJ）」は反対している。首相は同党を取り込むため、神学校の常勤学生を兵役から免除する連立合意を今週結んでおり、他の連立内から反発が出ている。イスラエル軍はガザ、ヨルダン川西岸、レバノン、シリアで作戦を続けており、兵力確保と連立の安定をどう両立させるかが、新政権の最初の試金石となる。",
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/5f374b32b07b/world/israels-eisenkot-vows-boost-military-meets-netanyahu-first-day-power-2026-12-11/"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00061/"
-            },
-            {
-              "name": "CNN.co.jp",
-              "url": "https://www.cnn.co.jp/world/35256185.html"
-            }
-          ],
-          "publishedAt": "2026-12-11T23:30:00+09:00",
-          "topics": [],
-          "imageUrl": "https://www.reuters.com/resizer/v2/2S6VGGWX2BK3VK57JUV36SHO34.jpg?auth=2cd9b4d474dd4de5c38e09ef305f035324530de8b3d08ee0de54626adb1f3ab3&height=1005&width=1920&quality=80&smart=true"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9805,7 +9861,8 @@
               "url": "https://www.yomiuri.co.jp/national/incident/20261210-GYT1T00021/"
             }
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/EZOOC5RWXZP7RKVK6IZEPN2NVI.jpg?auth=8176e9102e26c829bc92465c72021bc209dbc9fdd4231c213f86c555aeac0ab3&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/EZOOC5RWXZP7RKVK6IZEPN2NVI.jpg?auth=8176e9102e26c829bc92465c72021bc209dbc9fdd4231c213f86c555aeac0ab3&quality=50&smart=true&width=1200&height=675",
+          "storyId": "gsdf-matsumoto-private-training"
         },
         {
           "id": "2026-12-10-morning-08",
@@ -9855,6 +9912,14 @@
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
       "updatedAt": "2026-12-15T03:28:00+09:00",
       "articleCount": 11
+    },
+    {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸上自衛隊員が死亡し、別の参加隊員も負傷していたことが分かった。長野県警が捜査し、防衛省は報告や対応を検証するために特別防衛監察を行う。",
+      "category": "domestic",
+      "updatedAt": "2026-12-15T03:16:00+09:00",
+      "articleCount": 3
     },
     {
       "id": "security-docs-revision",
