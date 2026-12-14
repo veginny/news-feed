@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T18:02:32+09:00",
+  "updatedAt": "2026-12-14T18:39:22+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,82 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-1839",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T18:39:00+09:00",
+      "markets": "日経平均は1118円高の5万8683円で大引け。ドル円は161円60銭近辺、欧州株は小幅高で始まる。",
+      "highlight": "小泉防衛相、陸自隊員の「私的な訓練」死亡事件で特別防衛監察を表明",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "小泉防衛相、陸自隊員の「私的な訓練」死亡事件で特別防衛監察を表明　全職員・隊員が対象、遺族とは11日に面会",
+          "summary": "陸上自衛隊弘前駐屯地に所属する25歳の隊員が、長野県で行われた「私的な訓練」と称する集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は14日、実態を調べるため特別防衛監察を行うと明らかにしました。TBS NEWS DIGによると、小泉氏は「本日付で防衛省職員と自衛隊員の全員を対象とする特別防衛監察を実施することとしました」と述べ、特別防衛監察は今回で8例目になるということです。\n\n監察では、防衛省・自衛隊が何を把握し、どの段階で何ができたのかを調べ、報告や公表の判断も含めて組織的な課題を洗い出し、再発防止の仕組みを急いで作るとしています。小泉氏は、危険やその兆しが確認された場合は最終報告を待たずに隊員を守る措置をとるとし、今月11日に遺族と面会したことも明らかにしました。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://news.cube-soft.jp/article/4123601"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91212"
+            }
+          ],
+          "publishedAt": "2026-12-14T17:14:00+09:00",
+          "topics": [
+            "security",
+            "politics"
+          ],
+          "imageUrl": "https://news.cube-soft.jp/assets/out/images/jnn/3156127.jpg",
+          "id": "2026-12-14-1839-01"
+        },
+        {
+          "category": "world",
+          "title": "EUのカラス外交安全保障上級代表、イスラエルを「近く」訪問へ　アイゼンコット新政権との対話再開をめざす",
+          "summary": "EUのカラス外交安全保障上級代表は14日、イスラエルを「ごく近いうちに」訪問する考えを示しました。先週アイゼンコット首相の新政権が発足したことを受けたもので、前政権との間で冷え込んだ関係の立て直しをめざします。UAE紙ザ・ナショナルによると、カラス氏は夏以降、前政権とは接触がなく、新政権について「地域に変化をもたらす機会になる」と述べ、ガザの和平計画や入植者による暴力の問題などで前向きな兆しがあるとしました。\n\nDaily Beirutが伝えたイタリアの外交官の話では、まずEU・イスラエル連合協定に基づく分科会の再開を協議し、その後、閣僚級の連合理事会の開催を探るということです。14日にブリュッセルで開かれるEU外相理事会では、対ロシア制裁の第22弾や、仏スーパーの冷蔵設備へのサイバー攻撃をめぐるイラン関連の制裁が議題になる見通しです。",
+          "sources": [
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/europe/2026/12/14/eu-foreign-affairs-chief-to-visit-israel-very-soon-in-attempt-to-mend-damaged-relations/"
+            },
+            {
+              "name": "Daily Beirut",
+              "url": "https://dailybeirut.com/en/world/eu-foreign-policy-chief-kallas-plans-israel-visit-amid-dialogue-push/"
+            }
+          ],
+          "publishedAt": "2026-12-14T17:45:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://www.thenationalnews.com/resizer/v2/VN7WRHUUPC23A2Q3X5MDCHG27A.jpg?auth=1eebd082d412d866f3633afc0d754739fed55809ba1f53ba9fde3fc131ccd195&smart=true&width=1200&height=630",
+          "id": "2026-12-14-1839-02"
+        },
+        {
+          "category": "markets",
+          "title": "欧州株、2週間ぶり安値から小幅反発して始まる　今週はECB・英中銀・日銀の会合が集中",
+          "summary": "14日の欧州株式市場は、2週間ぶりの安値から小幅に反発して始まりました。Investing.comによると、STOXX600は0.1〜0.2%高、独DAXは0.42%高、仏CAC40は0.3%高で、英FTSE100はほぼ横ばいでした。みんかぶによると、取引開始時点では英FT指数が0.05%高、独DAX指数が0.25%高でした。\n\n今週はECB、英中銀、日銀の会合が続き、Investing.comは3行とも0.25%の利上げが見込まれ、ECBと日銀はほぼ確実視される一方、英中銀の判断はきっ抗していると伝えています。ハイテク株は割高感から売りが出やすく、今週のオラクルとマイクロンの決算がAI投資の行方を占う材料として注目されています。",
+          "sources": [
+            {
+              "name": "Investing.com",
+              "url": "https://jp.investing.com/news/stock-market-news/article-1788804"
+            },
+            {
+              "name": "みんかぶ",
+              "url": "https://fx.minkabu.jp/news/387049"
+            }
+          ],
+          "publishedAt": "2026-12-14T17:10:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "id": "2026-12-14-1839-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-1802",
       "edition": "update",
@@ -9413,64 +9489,6 @@
       ]
     },
     {
-      "id": "2026-12-11-1810",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T18:10:00+09:00",
-      "markets": "",
-      "highlight": "サントリーHD、サイバー攻撃で11日の酒類・食品の出荷を停止　代替システムで12日に再開へ、個人情報流出は確認中",
-      "articles": [
-        {
-          "category": "business",
-          "title": "サントリーHD、サイバー攻撃で11日の酒類・食品の出荷を停止　代替システムで12日に再開へ、個人情報流出は確認中",
-          "summary": "サントリーホールディングス（HD）は11日、グループ商品の出荷管理システムで10日から起きている障害の原因が、外部からのサイバー攻撃だったと明らかにしました。この影響で、同日の酒類と清涼飲料などの食品の出荷業務を停止しています。代替システムを構築し、12日から通常どおり出荷を再開する予定です。\n\n時事通信によると、障害が起きた10日の出荷には影響がありませんでした。顧客らの個人情報が流出したかどうかは確認中で、攻撃の原因や経緯については、情報セキュリティー上の観点から回答を控えるとしています。読売新聞は、酒類大手では昨年9月にアサヒグループHDがサイバー攻撃を受け、商品の出荷が一時滞るなど影響が広がったと伝えています。年末商戦を前に、出荷停止の影響が取引先や店頭にどこまで及ぶかが注目されます。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121100577"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00085/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC1117Y0R11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-11T10:14:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "id": "2026-12-11-1810-01",
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at28S_o.jpg"
-        },
-        {
-          "category": "business",
-          "title": "AI人材育成のBeyont、東証グロースに新規上場　初値2057円、終値はストップ高の気配2557円",
-          "summary": "AI導入支援や人材育成を手がける株式会社Beyont（証券コード674A）が11日、東京証券取引所グロース市場に新規上場しました。同社は2018年にAI人材育成事業から出発し、現在はAI、GX（グリーントランスフォーメーション）、量子の3領域で企業の変革を支援しており、累計約1100社を支援してきたとしています。\n\nMINKABU PRESSによると、午前9時に公開価格2050円を7円（0.3％）上回る2057円で初値をつけ、その後も買いが続いてストップ高の2557円まで上昇し、ストップ高の買い気配のまま取引を終えました。全般相場が軟調ななかでも、市場からの資金吸収額が20億円弱と比較的小さいことや、IPO銘柄に個人投資家の資金が流入していることが追い風になったと伝えています。日経平均が2200円超下落するなか、新興市場でも新規上場銘柄の値動きが注目されました。",
-          "sources": [
-            {
-              "name": "MINKABU PRESS（松井証券配信）",
-              "url": "https://finance.matsui.co.jp/news/648676/index"
-            },
-            {
-              "name": "Beyont（プレスリリース）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000228.000035215.html"
-            }
-          ],
-          "publishedAt": "2026-12-11T15:35:00+09:00",
-          "topics": [
-            "startups",
-            "ai",
-            "stocks"
-          ],
-          "id": "2026-12-11-1810-02",
-          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/35215/228/35215-228-a02fa4c4cf25d3aeac9694350f0177e9-2000x1333.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9639,12 +9657,21 @@
   ],
   "stories": [
     {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
+      "category": "world",
+      "updatedAt": "2026-12-14T17:45:00+09:00",
+      "articleCount": 10,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
-      "updatedAt": "2026-12-14T15:38:00+09:00",
-      "articleCount": 15,
+      "updatedAt": "2026-12-14T17:10:00+09:00",
+      "articleCount": 16,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -9691,15 +9718,6 @@
       "updatedAt": "2026-12-14T06:56:00+09:00",
       "articleCount": 19,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
-    },
-    {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
-      "category": "world",
-      "updatedAt": "2026-12-14T06:52:00+09:00",
-      "articleCount": 9,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
       "id": "us-stopgap-budget",
