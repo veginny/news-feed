@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:07:01+09:00",
+  "updatedAt": "2026-12-15T03:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,72 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0345",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T03:45:00+09:00",
+      "markets": "米国株は14日昼（日本時間15日2時ごろ）時点でダウ平均が0.5％安、S&P500が0.3％安、ナスダックが0.1％安。取引終了後に決算発表を控えるオラクルは3.7％高。WTI原油は1バレル78ドル近辺、ビットコインは4万6800ドル台。",
+      "highlight": "トランプ政権の委員会、FRBのクック理事の解任理由を検討する聴聞を非公開で開催",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "トランプ政権の委員会、FRBのクック理事の解任理由を検討する聴聞を開催　理事側は欠席",
+          "summary": "トランプ大統領が設けた3人の委員会は14日午前（米東部時間）、ホワイトハウスでFRB（連邦準備制度理事会）のリサ・クック理事について、住宅ローンの申請で不正があったとされる疑いが解任の理由に当たるかを検討する非公開の聴聞を開きました。委員会は国家経済会議（NEC）のハセット委員長ら政権の当局者3人で構成され、クック氏は手続きが不公正だとして出席しませんでした。クック氏は不正を否定しています。\n\n委員会は11日付の書簡で、司法省による刑事捜査は現在行われていないと伝えられたと理事側に説明しました。クック氏の弁護士は、刑事訴追の根拠さえないなら解任の理由もないと主張し、聴聞を「待ち伏せ」と批判しています。委員会は今後、解任の理由があるかどうかを大統領に報告し、最終判断はトランプ氏が行います。連邦最高裁は6月、訴訟が続く間はクック氏が職にとどまることを認めており、解任されれば理事側はすぐに裁判で争う見通しだとAP通信は伝えています。",
+          "sources": [
+            {
+              "name": "PBS（AP通信）",
+              "url": "https://pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
+            },
+            {
+              "name": "Yahoo News（USA TODAY）",
+              "url": "https://www.yahoo.com/news/politics/articles/white-house-holds-lisa-cook-154830199.html"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4833155/kevin-hassett-no-criminal-investigation-lisa-cook/"
+            }
+          ],
+          "publishedAt": "2026-12-15T00:48:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us",
+            "politics"
+          ],
+          "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348486649278.jpg",
+          "id": "2026-12-15-0345-01"
+        },
+        {
+          "category": "business",
+          "title": "新潟の地域航空会社トキエア、民事再生法の適用申請へ　負債総額は約89億円の見通し",
+          "summary": "新潟空港を拠点とする地域航空会社「トキエア」（新潟市）が、民事再生法の適用を裁判所に申請する方向で最終調整に入ったことが14日、関係者への取材で分かったと共同通信などが報じました。UX新潟テレビ21によると、早ければ15日にも申請する見通しで、負債総額は約89億円とみられ、15日の取締役会で決める見通しです。燃料費の高騰などで赤字経営が続き、資金繰りが悪化していました。\n\nトキエアは2020年に設立され、新潟と神戸、中部、札幌（丘珠）を結ぶ定期路線を運航しています。新規路線の開拓に苦戦し、2026年3月期決算で29億円を超える債務超過に陥っていました。実業家の堀江貴文氏が昨年秋に取締役に就任して注目を集めていました。同社は15日午後にも記者会見を開く予定です。",
+          "sources": [
+            {
+              "name": "UX新潟テレビ21",
+              "url": "https://www.uxtv.co.jp/ux-news/20261214-ux-011/"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2068637"
+            },
+            {
+              "name": "JC-NET",
+              "url": "https://n-seikei.jp/2026/12/tokiair-niigata-airline-minji-saisei-2026.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T23:48:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://www.uxtv.co.jp/wp-content/uploads/2026/11/20261126204157_3300875.jpg",
+          "id": "2026-12-15-0345-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0307",
       "edition": "update",
@@ -9503,53 +9569,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0300",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T03:10:00+09:00",
-      "markets": "",
-      "highlight": "トランプ氏、プーチン氏が年末年始のウクライナ停戦に合意したと表明",
-      "articles": [
-        {
-          "id": "2026-12-12-0300-01",
-          "category": "world",
-          "title": "トランプ氏「プーチン氏が年末年始の停戦に合意」　ロシア側の確認は未報道",
-          "summary": "トランプ米大統領は11日、ロシアのプーチン大統領と「生産的な対話」を行ったと述べ、プーチン氏がウクライナ戦争で12月31日〜1月2日と、1月6日〜8日の祝日期間中の停戦に合意したと明らかにしました。さらに12月24日〜26日の停戦も要請しており、これについては双方が検討していると説明しています。\n\nロイターの報道は、トランプ氏の発言を伝えたもので、ロシア側やウクライナ側の反応は今回の記事の時点では含まれていません。同じ11日には、ウクライナ南部でバスへの攻撃が相次ぎ25人が死亡したとFNNが伝えており、ゼレンスキー大統領は「意図的な攻撃」と述べています。停戦の具体的な範囲や履行の仕組み、ロシア・ウクライナ両政府の正式な発表が今後の焦点です。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261212009"
-            },
-            {
-              "name": "dメニューニュース 新着一覧",
-              "url": "https://topics.smt.docomo.ne.jp/latestnews/all"
-            }
-          ],
-          "publishedAt": "2026-12-12T02:23:00+09:00",
-          "topics": [],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212009.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-0300-02",
-          "category": "markets",
-          "title": "米連銀総裁2人が相次いで発言　シカゴ連銀は利上げ加速の可能性、リッチモンド連銀は企業の値上げ転嫁を指摘",
-          "summary": "シカゴ連銀のグールズビー総裁は11日、同連銀主催のイベントで、インフレ抑制のため「今後、より積極的な対応が必要になる可能性がある」と述べ、FRBが後手に回る恐れがあるとの見方を示しました。利上げの道筋がどの程度急になるかは、インフレの動向が決めると語っています。\n\nリッチモンド連銀のバーキン総裁は同日、企業は広範なコスト上昇に直面し、増えた分を顧客に転嫁しようとする姿勢を強めていると指摘しました。こうした動きは来年第1四半期のインフレ指標に表れる可能性が高いとの見方です。FRBは8〜9日のFOMCで25bpの利上げを全会一致で決めており、ロイターによるとウォーシュ議長はインフレが「高過ぎる」と述べています。市場では来年の追加利上げの回数や、それが株式・為替に与える影響が引き続き注目されています。",
-          "sources": [
-            {
-              "name": "ロイター（外為オンライン）",
-              "url": "https://www.gaitameonline.com/reuters/outdir/newsBUSINESS.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T00:50:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9741,7 +9760,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 18,
+      "articleCount": 17,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -9795,7 +9814,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-14T17:10:00+09:00",
-      "articleCount": 15,
+      "articleCount": 14,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
