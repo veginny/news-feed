@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T06:00:01+09:00",
+  "updatedAt": "2026-12-15T06:15:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0615",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T06:15:00+09:00",
+      "markets": "",
+      "highlight": "米国とベトナムが通商協定に署名　ベトナムは米国の工業製品への関税をゼロに",
+      "articles": [
+        {
+          "category": "world",
+          "title": "米国とベトナムが通商協定に署名　ベトナムは米国の工業製品への関税をゼロに",
+          "summary": "トランプ米大統領は14日（日本時間15日朝）、米マイアミ近郊ドラルで開かれているG20首脳会議の合間に、ベトナムのトー・ラム共産党書記長兼国家主席と通商協定に署名したと述べました。AP通信によると、協定にはベトナムによるボーイング機の購入と、米国製品に対するほぼすべての関税の撤廃が含まれます。グリア米通商代表は、ベトナムが米国の工業製品への関税をゼロにし、農産品の関税もほぼすべてゼロにすると説明していました。\n\nブルームバーグ通信によると、米国は11月にベトナム製品へ最大35％の関税を課す可能性を示し、合意すれば20％になるとしていました。APが伝えた米国勢調査局のデータでは、米国の対ベトナム貿易赤字は今年1〜10月で2250億ドルに広がっています。ベトナム通信によると、13日にはベトナムの航空会社によるボーイング777X最大20機の購入合意や、ハノイの「トランプ・タワー」計画の投資承認なども両国の企業などの間で交わされました。",
+          "sources": [
+            {
+              "name": "AP通信（KSAT）",
+              "url": "https://www.ksat.com/news/politics/2026/12/14/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
+            },
+            {
+              "name": "Taipei Times（ブルームバーグ）",
+              "url": "https://taipeitimes.com/News/world/archives/2026/12/15/2003869508"
+            },
+            {
+              "name": "ベトナム通信（VietnamPlus）",
+              "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chung-kien-le-trao-cac-van-kien-hop-tac-viet-nam-hoa-ky-post1154391.vnp"
+            }
+          ],
+          "publishedAt": "2026-12-15T05:45:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/DKIEOEAZY5A2PNVTQEXR7KEVZM.jpg?api_key=ksat_9a37fc89631abedf",
+          "id": "2026-12-15-0615-01"
+        },
+        {
+          "category": "business",
+          "title": "米オラクルの9〜11月期、売上高38％増の221億ドル　クラウド基盤は146％増",
+          "summary": "米オラクルは14日、2026年9〜11月期（27年5月期の第2四半期）の決算を発表し、売上高は前年同期比38％増の221億ドルでした。ベンジンガがまとめた市場予想の213億ドルを上回りました。クラウド売上高は80％増の143億ドルで、このうちクラウド基盤（IaaS）は146％増の100億ドルでした。受注残高にあたる残存履行義務（RPO）は6380億ドルで、前年同期より1150億ドル増えました。\n\n調整後の1株利益は2.04ドルで、市場予想の1.89ドルを上回りました。一方、AI向けデータセンターへの投資が続き、四半期のフリーキャッシュフローは244億ドルのマイナスでした。会社は27年5月期の設備投資を900億〜950億ドルとする見通しを据え置き、通期の売上高は900億ドルを超えると見込んでいます。",
+          "sources": [
+            {
+              "name": "オラクル（PR Newswire）",
+              "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
+            },
+            {
+              "name": "Benzinga",
+              "url": "https://www.benzinga.com/markets/tech/26/12/64113396/whats-going-on-with-oracle-stock-monday-5"
+            }
+          ],
+          "publishedAt": "2026-12-15T06:05:00+09:00",
+          "topics": [
+            "ai",
+            "software",
+            "stocks"
+          ],
+          "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/14/Oracle--Silver-Lake-Lead.jpg",
+          "id": "2026-12-15-0615-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0600",
       "edition": "update",
@@ -9685,57 +9745,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0610",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T06:10:00+09:00",
-      "markets": "米株は11日、原油安とチップ株の反発で持ち直し（ロイター報道の取引中データ：ダウ+0.5%、S&P500+0.7%、ナスダック+1.1%）。ブレント原油は5%超下落。",
-      "highlight": "OpenAI、自律で1日以上作業できる新モデル「GPT-6.3 Astra」を公開",
-      "articles": [
-        {
-          "id": "2026-12-12-0610-01",
-          "category": "tech",
-          "title": "OpenAI、1日以上自律で作業できる新モデル「GPT-6.3 Astra」を公開　価格は据え置き、利用上限は3倍に",
-          "summary": "OpenAIは11日、主力AIモデルの新版「GPT-6.3 Astra」を公開しました。1つの課題に1日以上取り組み続けられる「持続モード」を備え、音声や動画を文字起こしや静止画を介さず直接処理できるとしています。ウェブサイトやゲームの作成、プログラミング言語間の変換、回路基板の設計もできるといいます。開発者向け価格は100万トークンあたり入力8ドル・出力40ドルで据え置き、ChatGPTのPlus・Pro・Businessの利用上限は前モデルの3倍になります。\n\nロイターによると、前モデルGPT-6.2では「扱いにくい」との声があり、四半期目標に届いていないとの報道もありました。OpenAIの安全性評価では、許可を求めて止まるべき場面でそのまま進めた割合が29.3%と、前モデルの17.4%から上昇しました。アルトマンCEOは安全性を「商業上の差別化要因」と述べています。同社は新たな資金調達も進めており、先月、初回の110億ドルを評価額1.25兆ドルで確保したと報じられています。",
-          "sources": [
-            {
-              "name": "ロイター（Investing.com掲載）",
-              "url": "https://www.investing.com/news/stock-market-news/openai-unveils-gpt63-astra-as-it-seeks-to-keep-pace-with-anthropic-5082524"
-            }
-          ],
-          "publishedAt": "2026-12-12T04:00:00+09:00",
-          "topics": [
-            "software",
-            "ai"
-          ]
-        },
-        {
-          "id": "2026-12-12-0610-02",
-          "category": "markets",
-          "title": "米株、原油急落とチップ株反発で持ち直し　前日の約3%安から、航空株が10%超高・エネルギー株は下落",
-          "summary": "11日の米株式市場は、前日にAIデータセンター投資への懸念で主要3指数が約3%下落した後、持ち直しました。ロイターによると、現地午前11時53分時点でダウは0.48%高の4万9386ドル、S&P500は0.74%高の7098ポイント、ナスダックは1.10%高の2万3591ポイントでした。半導体指数は3.5%上昇し、ブロードコムとマイクロンは6%超高となりました。\n\nブレント原油は米下院のイラン戦争制限決議とイスラエルのネタニヤフ首相退任を受けて5%超下がり、エネルギー株は下落、エクソンとシェブロンは5%超安でした。燃料費の負担が和らぐとの見方からサウスウエスト航空とユナイテッド航空は10%超、デルタは8%上昇しました。ネオクラウド各社は5.9〜9.3%下げ、ゲームストップは株式数を2倍超に増やす計画で11.2%安でした。FRBは10日に0.25ポイントの利上げを決めており、来年の追加利上げへの警戒は続いています。いずれも取引中の数字で、終値ではありません。",
-          "sources": [
-            {
-              "name": "ロイター（Devdiscourse掲載）",
-              "url": "https://www.devdiscourse.com/article/international/4020212-us-stocks-wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T02:28:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors",
-            "energy"
-          ],
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/1f9bb7d19073beca58d7d2935a1d7249ab5b4aa5e4153f6124017ad07316a125/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F74999720-2d99-4799-bb50-790aaeb8c96a",
-          "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9907,11 +9916,11 @@
     {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミのG20首脳会議が開幕し、習近平国家主席は貿易制限に反対し、トランプ大統領は関税が米国内の投資を促したと主張しました。貿易や人工知能（AI）が主要な議題で、15日の米中首脳会談では関税引き上げを一時停止する取り決めの延長が焦点です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
+      "summary": "米マイアミのG20首脳会議が14日に開幕し、習近平国家主席は貿易制限に反対し、トランプ大統領は関税が米国内の投資を促したと主張しました。トランプ氏は会議の合間にベトナムと通商協定に署名し、インドとの協定にも署名する考えを示しています。15日の米中首脳会談では関税引き上げを一時停止する取り決めの延長が焦点です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
       "category": "world",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
-      "updatedAt": "2026-12-15T03:28:00+09:00",
-      "articleCount": 11
+      "updatedAt": "2026-12-15T05:45:00+09:00",
+      "articleCount": 12
     },
     {
       "id": "gsdf-matsumoto-private-training",
@@ -9919,7 +9928,8 @@
       "summary": "長野県松本市で私的な訓練に参加した陸上自衛隊員が死亡し、別の参加隊員も負傷していたことが分かった。長野県警が捜査し、防衛省は報告や対応を検証するために特別防衛監察を行う。",
       "category": "domestic",
       "updatedAt": "2026-12-15T03:16:00+09:00",
-      "articleCount": 3
+      "articleCount": 3,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "security-docs-revision",
@@ -9990,7 +10000,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-14T17:10:00+09:00",
-      "articleCount": 14,
+      "articleCount": 13,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
