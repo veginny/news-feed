@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T08:45:16+09:00",
+  "updatedAt": "2026-12-14T09:19:32+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,88 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-0919",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T09:19:20+09:00",
+      "articles": [
+        {
+          "id": "2026-12-14-0919-01",
+          "category": "markets",
+          "title": "日経平均、554円29銭高の5万8118円90銭で反発スタート　その後上げ幅は1200円超に",
+          "summary": "14日の東京株式市場で、日経平均株価は先週末終値比554円29銭高の5万8118円90銭で始まり、反発しました。東証株価指数（TOPIX）も20.88ポイント高の3800.12で寄り付きました。先週末は日経平均が2249円43銭安の5万7564円61銭と大きく下げており、週末の米国市場で半導体関連株指数（SOX）が4％超上昇したことなどが買いを支えました。寄り付き後も上昇幅を広げ、日本経済新聞は一時900円高になったと伝えました。株探によると、9時10分には上げ幅が1200円を超え、1209円21銭高の5万8773円82銭となりました。8時50分に発表された日銀短観で大企業製造業の業況判断が市場予想を上回って改善したことも、相場の支えになりました。",
+          "sources": [
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOFL132I00T11C26A2000000/"
+            },
+            {
+              "name": "株探",
+              "url": "https://kabutan.jp/news/marketnews/?&b=n202612140194"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://sp.m.jiji.com/article/show/3931743"
+            }
+          ],
+          "publishedAt": "2026-12-14T09:11:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes"
+        },
+        {
+          "id": "2026-12-14-0919-02",
+          "category": "markets",
+          "title": "日銀短観、大企業製造業の業況判断DIはプラス27　7四半期連続で改善、1991年以来の高水準",
+          "summary": "日本銀行は14日午前8時50分、12月の全国企業短期経済観測調査（短観）を公表しました。注目の大企業製造業の業況判断DIはプラス27で、前回9月調査のプラス24から3ポイント改善し、7四半期連続の改善となりました。ロイター通信は、この水準が1991年5月以来の高さだと伝えています。大企業非製造業はプラス36で、前回のプラス35から1ポイント改善し、2四半期ぶりの改善でした。大企業製造業は市場予想のプラス26、大企業非製造業は予想のプラス35をそれぞれ上回りました。2026年度の設備投資計画は全規模・全産業で前年度比8.5％増で、3カ月後の先行きDIは製造業、非製造業とも悪化が見込まれています。",
+          "sources": [
+            {
+              "name": "日本銀行",
+              "url": "https://www.boj.or.jp/statistics/tk/tankan12a.htm"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?k=2026121400284&g=eco"
+            },
+            {
+              "name": "Newsweek日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343106"
+            }
+          ],
+          "publishedAt": "2026-12-14T08:50:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "storyId": "boj-hike-yen-weakness",
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214ds40_o.jpg"
+        },
+        {
+          "id": "2026-12-14-0919-03",
+          "category": "tech",
+          "title": "アオバBBT、不正アクセスで顧客の個人情報漏えいを確認　AirCampusなどサービスは停止続く",
+          "summary": "教育サービスを手掛けるアオバBBT（2464）は14日、不正アクセスに関する第2報を適時開示しました。同社は、オンライン学習サービス「AirCampus」などに関するデータベースから、顧客の個人情報の一部が漏えいしたことを確認したとしています。漏えいしたのはログインID、氏名、メールアドレスで、一部の顧客では会社名や過去に使用していたパスワードも含まれます。影響を受けた顧客の人数は現時点で特定されておらず、同社はクレジットカード情報を保持していないとしています。AirCampusを含む各サービスは停止が続いており、グループ会社のハッチリンクジュニアも同じ接続元からの不正アクセスを受けていたことが分かったとしています。",
+          "sources": [
+            {
+              "name": "アオバBBT適時開示（株探掲載）",
+              "url": "https://kabutan.jp/disclosures/pdf/20261214/140120261212595638/"
+            },
+            {
+              "name": "適時開示PDF",
+              "url": "https://tdnet-pdf.kabutan.jp/20261214/140120261212595638.pdf"
+            }
+          ],
+          "publishedAt": "2026-12-14T09:00:00+09:00",
+          "topics": [
+            "software"
+          ]
+        }
+      ],
+      "markets": "東京株式市場、日経平均は554円29銭高の5万8118円90銭で反発して始まり、9時10分過ぎに上げ幅が1200円を超えた",
+      "highlight": "日経平均、554円29銭高の5万8118円90銭で反発スタート　その後上げ幅は1200円超に"
+    },
     {
       "id": "2026-12-14-0839",
       "edition": "update",
@@ -10212,93 +10294,6 @@
       ]
     },
     {
-      "id": "2026-12-11-0910",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T09:10:00+09:00",
-      "markets": "ドル円161円台（NYで一時161円74銭、約4カ月半ぶり円安）",
-      "highlight": "円相場が一時1ドル＝161円74銭、約4カ月半ぶり円安水準　米CPI後の利上げ観測でドル買い",
-      "articles": [
-        {
-          "id": "2026-12-11-0910-01",
-          "category": "markets",
-          "title": "円相場が一時1ドル＝161円74銭、約4カ月半ぶり円安水準　米CPI後の利上げ観測でドル買い",
-          "summary": "10日のニューヨーク外国為替市場で円相場は下落し、一時1ドル＝161円74銭まで売られて、約4カ月半ぶりの円安・ドル高水準となりました。NHKや日本経済新聞、時事通信などが伝えています。米11月消費者物価指数（CPI）がインフレ圧力の根強さを示し、米連邦準備制度理事会（FRB）の追加利上げ観測が強まったことに加え、米株安を背景にドル買いが加速しました。\n\n産経新聞は、日米の金利差拡大を意識した円売り・ドル買いが優勢だったと報じています。11日朝の東京市場でも161円台後半から前半で推移しています。円安が進むと輸入物価の上昇などを通じて国内経済に影響するため、政府・日銀の対応や今後の米金融政策の見通しが注目されます。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89925"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOFL1108P0R11C26A2000000/"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261211-4GTKPCAJJBMJNFDSABFFJLUNFY/"
-            }
-          ],
-          "publishedAt": "2026-12-11T07:21:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89925/20261211de89925_E0000264416_1_l.jpg",
-          "storyId": "boj-hike-yen-weakness"
-        },
-        {
-          "id": "2026-12-11-0910-02",
-          "category": "tech",
-          "title": "米タイム誌の「今年の人」にアンソロピックのアモデイCEO　AIの可能性とリスクを訴え",
-          "summary": "米タイム誌は10日、2026年の「今年の人」に、AI開発企業アンソロピックの共同創業者でCEOのダリオ・アモデイ氏を選んだと発表しました。読売新聞によると、AI業界からの選出は2年連続です。\n\n時事通信などによると、選定理由として、新たな知能の形を切り開き、AIの可能性とリスクの両方を訴えながら、時代を画する開発競争をけん引したことが挙げられています。タイム誌は同日、選出の背景を説明する記事も公開しました。AIの能力向上と安全性、規制のあり方をめぐる議論が続く中で、業界の主要な経営者が選ばれた形です。",
-          "sources": [
-            {
-              "name": "TIME",
-              "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00057/"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121100227"
-            }
-          ],
-          "publishedAt": "2026-12-11T07:57:00+09:00",
-          "topics": [
-            "ai"
-          ],
-          "imageUrl": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81d7d37670e2a07c/6b1a9b97d0ef4363fe4ed7eb/social-main.jpg?branch=production&width=2133&quality=75&auto=webp&crop=16:9"
-        },
-        {
-          "id": "2026-12-11-0910-03",
-          "category": "business",
-          "title": "AIエージェント管理のRunlayer、9000万ドルのシリーズB　評価額8.5億ドル、ナデラ氏らも出資",
-          "summary": "企業向けAIエージェントのセキュリティ・ガバナンスを手がける米Runlayerが、ICONIQ主導で9000万ドルのシリーズBを調達しました。TechCrunchやThe Next Webによると、評価額は8億5000万ドルで、累計調達額は1億3200万ドルに達します。マイクロソフトのサティア・ナデラ氏、ムスタファ・スレイマン氏、ジェフ・ウェイナー氏のほか、Anthropic、OpenAI、Datadogの関係者らも出資に加わりました。\n\n企業がAIエージェントを業務に導入する動きが広がる中、権限管理や監査といった「制御層」への需要が高まっていることが背景です。同じ10日には、エンタープライズIT刷新を支援する米Conductも1億ドルのシリーズBを評価額13.5億ドルで調達しており、AI周辺インフラへの投資が続いています。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
-            },
-            {
-              "name": "PR Newswire（Runlayer）",
-              "url": "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html"
-            },
-            {
-              "name": "The Next Web",
-              "url": "https://thenextweb.com/news/runlayer-90m-series-b-iconiq-ai-agent-control-nadella"
-            }
-          ],
-          "publishedAt": "2026-12-11T03:00:00+09:00",
-          "topics": [
-            "startups",
-            "ai"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10471,9 +10466,18 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
-      "updatedAt": "2026-12-14T07:30:00+09:00",
-      "articleCount": 16,
+      "updatedAt": "2026-12-14T09:11:00+09:00",
+      "articleCount": 17,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
+      "id": "boj-hike-yen-weakness",
+      "title": "日銀の利上げ観測と円安",
+      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。円相場は11日に一時1ドル＝161円台後半と約4カ月ぶりの円安水準となり、財務相は必要なら措置を取る考えを示しました。会合に向けた市場の見方が注目されます。",
+      "category": "markets",
+      "updatedAt": "2026-12-14T08:50:00+09:00",
+      "articleCount": 8,
+      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
       "id": "iran-war-hormuz-oil",
@@ -10501,15 +10505,6 @@
       "updatedAt": "2026-12-14T06:52:00+09:00",
       "articleCount": 11,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
-      "id": "boj-hike-yen-weakness",
-      "title": "日銀の利上げ観測と円安",
-      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。円相場は11日に一時1ドル＝161円台後半と約4カ月ぶりの円安水準となり、財務相は必要なら措置を取る考えを示しました。会合に向けた市場の見方が注目されます。",
-      "category": "markets",
-      "updatedAt": "2026-12-14T06:05:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
       "id": "consumption-tax-cut",
