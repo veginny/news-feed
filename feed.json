@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T00:40:30+09:00",
+  "updatedAt": "2026-12-15T01:02:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,62 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0102",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T01:02:38+09:00",
+      "markets": "",
+      "highlight": "米セントルイス連銀総裁、インフレ抑制に向け春まで追加利上げが必要との見方",
+      "articles": [
+        {
+          "id": "2026-12-15-0102-01",
+          "category": "markets",
+          "title": "米セントルイス連銀総裁、インフレ抑制に向け春まで追加利上げが必要との見方",
+          "summary": "米セントルイス連銀のアルベルト・ムサレム総裁は14日、CNBCのインタビューで、物価上昇を抑えるには春にかけて数回の追加利上げが必要との見方を示した。同氏は、インフレ率が米連邦準備制度理事会（FRB）の目標の2％を約1.5ポイント上回ると指摘した。足元の米経済は堅調で、企業や家計の資金調達の状況も景気を抑えるほど引き締まっていないと述べた。ムサレム氏は2026年と2027年の金融政策決定会合で投票権を持たず、今回の発言はFRBとしての決定ではない。",
+          "publishedAt": "2026-12-14T23:24:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us"
+          ],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/markets/us/feds-musalem-tells-cnbc-that-interest-rates-need-rise-2026-12-14/"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-0102-02",
+          "category": "world",
+          "title": "ロシア外務省、凍結資産のウクライナ支援転用案に抗議しEU大使を召喚",
+          "summary": "ロシア外務省は14日、欧州連合（EU）の駐ロシア大使を呼び、凍結されたロシアの資産をウクライナ支援に使う案に抗議した。ロシア外務省は、欧州委員会側の発言を受け、資産を支援に使う措置は受け入れられないと伝えた。ロイターによると、EU域内では約2100億ユーロのロシア資産が凍結され、その大半をベルギーの証券決済機関ユーロクリアが保有している。EU内には資産の活用を支持する声がある一方、ベルギーはロシアの対抗措置を懸念し、反対している。\n\n資料写真：モスクワのロシア外務省庁舎（2025年撮影）。Юрий Д.К.／CC BY 4.0（縮小のみ）。",
+          "publishedAt": "2026-12-14T22:57:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/russia-summons-eu-envoy-over-plans-pass-frozen-assets-ukraine-2026-12-14/"
+            },
+            {
+              "name": "SBSニュース",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008892747"
+            },
+            {
+              "name": "写真：Юрий Д.К.（CC BY 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg/960px-Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0040",
       "edition": "update",
