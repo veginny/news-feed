@@ -181,7 +181,8 @@
             "security"
           ],
           "storyId": "ukraine-ceasefire-attacks",
-          "id": "2026-12-14-1945-01"
+          "id": "2026-12-14-1945-01",
+          "imageUrl": "https://www.globalbankingandfinance.com/i/cloud-62d26a8f-2ab9-4182-a427-dbcadff7b502/width=1200,height=630,quality=80,format=auto,fit=cover/"
         },
         {
           "category": "domestic",
@@ -338,7 +339,8 @@
             "rates_fx"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-14-1839-03"
+          "id": "2026-12-14-1839-03",
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEHA40IP_L.jpg"
         }
       ]
     },
@@ -419,7 +421,8 @@
             "security",
             "software"
           ],
-          "id": "2026-12-14-1738-02"
+          "id": "2026-12-14-1738-02",
+          "imageUrl": "https://www.techno-edge.net/imgs/ogp_f/36773.png"
         },
         {
           "category": "business",
@@ -539,7 +542,8 @@
           "topics": [
             "software"
           ],
-          "id": "2026-12-14-1640-03"
+          "id": "2026-12-14-1640-03",
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/a4905a0ba82f86498658f048726e26b0cae4e4ea56e060a22b167994d243f23b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fitv_news_193%2F5788bf5f6b63fa76567c6b51f643d216.jpg"
         }
       ]
     },
@@ -567,6 +571,10 @@
             {
               "name": "メディアIR",
               "url": "https://www.media-ir.com/news/?p=191363"
+            },
+            {
+              "name": "共同通信（デイリースポーツ）",
+              "url": "https://daily.co.jp/society/economics/2026/12/14/0021135456.shtml"
             }
           ],
           "publishedAt": "2026-12-14T15:38:00+09:00",
@@ -574,7 +582,8 @@
             "stocks"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-14-1604-01"
+          "id": "2026-12-14-1604-01",
+          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21135462.jpg"
         },
         {
           "category": "tech",
@@ -613,7 +622,8 @@
             "energy"
           ],
           "storyId": "iran-war-hormuz-oil",
-          "id": "2026-12-14-1604-03"
+          "id": "2026-12-14-1604-03",
+          "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/9fcad562-76f1-4b6e-9af7-679523e3985c.webp"
         },
         {
           "category": "domestic",
@@ -741,7 +751,8 @@
             "politics"
           ],
           "storyId": "consumption-tax-cut",
-          "id": "2026-12-14-1425-01"
+          "id": "2026-12-14-1425-01",
+          "imageUrl": "https://sanin-chuo.ismcdn.jp/mwimgs/c/e/-/img_ce8a5e37206b223454e1667d774ebad11232859.png"
         },
         {
           "category": "world",
@@ -773,6 +784,10 @@
             {
               "name": "財経新聞（フィスコ）",
               "url": "https://www.zaikei.co.jp/article/20261214/882144.html"
+            },
+            {
+              "name": "共同通信（デイリースポーツ）",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/14/0021134869.shtml"
             }
           ],
           "publishedAt": "2026-12-14T13:03:00+09:00",
@@ -781,7 +796,8 @@
             "semiconductors"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-14-1425-03"
+          "id": "2026-12-14-1425-03",
+          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21134872.jpg"
         }
       ]
     },
