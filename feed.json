@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T03:45:00+09:00",
+  "updatedAt": "2026-12-15T04:00:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,69 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0400",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T04:00:13+09:00",
+      "markets": "",
+      "highlight": "G20で習主席が保護主義を批判、トランプ氏は関税を擁護　米中会談控え",
+      "articles": [
+        {
+          "category": "world",
+          "title": "G20で習主席が保護主義を批判、トランプ氏は関税を擁護　米中会談控え",
+          "summary": "米マイアミで14日に開かれたG20首脳会議の初日の討議で、中国の習近平国家主席は、貿易不均衡の解消には取引の制限ではなく協力の拡大が必要だと述べました。先に発言したトランプ米大統領は、関税が企業を米国内での投資に向かわせたと主張しました。両首脳は15日に個別に会談し、米中間の関税引き上げを一時停止する取り決めの延長を協議する見通しです。ロイターによると、現行の取り決めは1月10日に期限を迎えます。\n\n資料写真：2026年5月の北京での米中首脳会談。今回のG20とは別の会談。米ホワイトハウス撮影（米国でパブリックドメイン、縮小のみ）。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
+            },
+            {
+              "name": "写真：米ホワイトハウス（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_visit_to_China,_May_2026_P20260514DT-2432.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T03:28:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "china"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_visit_to_China%2C_May_2026_P20260514DT-2432.jpg/960px-Donald_Trump_visit_to_China%2C_May_2026_P20260514DT-2432.jpg",
+          "id": "2026-12-15-0400-01"
+        },
+        {
+          "category": "domestic",
+          "title": "厚労省、介護報酬に物価高対策の加算を検討　訪問介護やデイケアなど対象に",
+          "summary": "厚生労働省が2027年度の介護報酬改定に向け、物価高に対応する費用を介護事業所への報酬に上乗せする制度を検討していると、共同通信が報じました。訪問介護やデイケアなど、大半のサービスを対象とする方向です。介護報酬は原則3年に一度改定しますが、上乗せ額を毎年増やす案も出ています。光熱費や食費の上昇で事業所の経営が圧迫されるなか、制度の詳細と改定率は年内に結論をまとめる方針だとしています。\n\n資料写真：厚生労働省が入る中央合同庁舎第5号館（2007年撮影）。BlackRiver／CC BY 3.0（縮小のみ）。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2068649"
+            },
+            {
+              "name": "厚生労働省・介護給付費分科会（制度の背景）",
+              "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698.html"
+            },
+            {
+              "name": "写真：BlackRiver（CC BY 3.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:GovernmentOfficeComplexNo5.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T02:01:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GovernmentOfficeComplexNo5.jpg/960px-GovernmentOfficeComplexNo5.jpg",
+          "id": "2026-12-15-0400-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0345",
       "edition": "update",
@@ -9739,11 +9802,11 @@
     {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "主要20カ国・地域（G20）首脳会議が12月14日、米フロリダ州で2日間の日程で開幕しました。初日はプーチン大統領がビデオ演説で欧米の制裁を批判し、和平で米欧と協力する用意があると述べた一方、習近平国家主席は保護主義に反対する考えを示しました。15日の閉幕に合わせてトランプ大統領が習氏を夕食会に招く予定です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
+      "summary": "米マイアミのG20首脳会議が開幕し、習近平国家主席は貿易制限に反対し、トランプ大統領は関税が米国内の投資を促したと主張しました。貿易や人工知能（AI）が主要な議題で、15日の米中首脳会談では関税引き上げを一時停止する取り決めの延長が焦点です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
       "category": "world",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
-      "updatedAt": "2026-12-15T02:15:00+09:00",
-      "articleCount": 9
+      "updatedAt": "2026-12-15T03:28:00+09:00",
+      "articleCount": 10
     },
     {
       "id": "security-docs-revision",
