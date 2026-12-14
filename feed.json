@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:06:18+09:00",
+  "updatedAt": "2026-12-15T08:42:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0842",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T08:42:00+09:00",
+      "markets": "",
+      "highlight": "米NASAやエネルギー省など約80の政府機関に侵入、AIツールを使うハッカー　マイクロソフトのサーバーソフトの欠陥を悪用",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "米NASAやエネルギー省など約80の政府機関に侵入、AIツールを使うハッカー　マイクロソフトのサーバーソフトの欠陥を悪用",
+          "summary": "ロイター通信は14日、AIツールを使うハッカーが、マイクロソフトのウェブサーバーソフト「IIS」で最近明らかになった脆弱性を悪用し、米航空宇宙局（NASA）、エネルギー省、特許商標庁など、連邦・州・地方の約80の政府機関に侵入したと報じました。セキュリティ企業のSOCRadar、Hudson Rock、Infrawatchが、2人のハッカーが誤ってネット上にさらしたデータから被害先の一覧やAIツールの使用記録を見つけ、ロイターがそのデータを確認しました。NASAでは認証情報やメールボックスのファイルが盗まれたとみられ、2社は潜在的な被害先が300を超える可能性があるとしています。\n\n特許商標庁は「意図的な侵入」を検知したものの影響は「ごく限定的」と説明し、エネルギー省はシステムの保護などの措置を講じたとしています。米保険業界誌インシュアランス・ビジネスによると、マイクロソフトは12月8日にこの欠陥を修正し、米サイバーセキュリティ・インフラ安全保障庁（CISA）は9日に「悪用が確認された脆弱性」の一覧に加えましたが、Infrawatchは9〜10日の13時間足らずの間に81台のサーバーに不正なプログラムが仕掛けられたのを確認しました。Infrawatchは攻撃者を中国語を使う人物とみています。",
+          "sources": [
+            {
+              "name": "ロイター（Yahoo News掲載）",
+              "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html"
+            },
+            {
+              "name": "Insurance Business",
+              "url": "https://www.insurancebusinessmag.com/us/news/cyber/chinesespeaking-aiassisted-hackers-breach-nasa-energy-department-and-dozens-of-public-agencies-601047.aspx"
+            },
+            {
+              "name": "Security Affairs",
+              "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T01:07:00+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "us"
+          ],
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/56f594d96fbfd31c5465fbaba8b7159fd13247ec5a9c9d7b9a12822f390878a0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Ffa4c188dd0260d71b9c68d95cf4147d6.jpg_up.jpg",
+          "id": "2026-12-15-0842-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0806",
       "edition": "update",
@@ -9685,195 +9722,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0837",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T08:37:00+09:00",
-      "markets": "",
-      "highlight": "米メリーランド州が非常事態宣言、AIを使ったサイバー攻撃で失業保険システムが停止　少なくとも17州の失業保険システムが標的に",
-      "articles": [
-        {
-          "category": "business",
-          "title": "ネットフリックス、2030・2034年W杯の米国放映権を獲得か　2大会で約38億ドル規模、フォックスは「権利を維持できず」と声明",
-          "summary": "米CNBCとAP通信は11日、動画配信大手ネットフリックスが2030年と2034年のサッカー男子ワールドカップの米国での放映権（英語・スペイン語）を獲得したと、関係者の話として報じました。CNBCによると2大会合計の入札額は約38億ドル（日本円で約6000億円規模）で、フォックスとユニビジョンの共同入札やアマゾンを大きく上回ったとされます。FIFAとネットフリックスは落札額を公式には確認していません。\n\nフォックスは、FIFAから男子W杯の権利を維持しないと伝えられたとして「失望している」と声明を出し、無料の地上波放送の方がアクセスしやすいと主張しました。ネットフリックスは2027年と2031年の女子W杯の米国権利も持っており、全試合を全契約プランで視聴できるようにする見通しです。米国代表戦などを地上波に再許諾するかは未定とされ、今後はNFLの放映権更新を巡る地上波と配信各社の競争にも影響するかが注目されます。",
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/netflix-world-cup-a6b8a97a87f50a16f09a32ae26b90735"
-            },
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/news"
-            }
-          ],
-          "publishedAt": "2026-12-12T02:56:00+09:00",
-          "topics": [
-            "soccer",
-            "startups"
-          ],
-          "id": "2026-12-12-0837-01",
-          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108341178-1785255008935-gettyimages-2286953242-2s2a7638_7liqjs1f.jpeg?v=1785255057&w=1920&h=1080"
-        },
-        {
-          "category": "tech",
-          "title": "米メリーランド州が非常事態宣言、AIを使ったサイバー攻撃で失業保険システムが停止　少なくとも17州の失業保険システムが標的に",
-          "summary": "米メリーランド州のムーア知事は11日、AIを使ったとされるサイバー攻撃が相次いでいることを受け、州の非常事態を宣言しました。失業保険システム「BEACON」は9日（火）から安全確保のため停止されており、新規申請や週ごとの申請認定ができない状態で、復旧の見通しは示されていません。州政府は、州兵のサイバー部隊の派遣や非常事態管理局による調整で対応を強めるとしています。\n\nCBSボルティモアによると、AIを使った攻撃は過去1週間に少なくとも17州の失業保険システムを標的にし、他の州でも一時的にポータルを停止する動きがあります。州当局は、今週は現在の受給者の約90%が期限通りに給付を受けられる見込みで、残る約1600人に遅れが出る可能性があると説明しています。ムーア知事は連邦議会とホワイトハウスにも対応を求めました。州はフィッシングなどの詐欺に注意し、公式サイトだけを利用するよう呼びかけています。",
-          "sources": [
-            {
-              "name": "メリーランド州知事室（公式発表）",
-              "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
-            },
-            {
-              "name": "CBSニュース・ボルティモア",
-              "url": "https://www.cbsnews.com/baltimore/news/governor-wes-moore-marylands-response-unemployment-system-cyberattack/"
-            },
-            {
-              "name": "共同通信（四国新聞）",
-              "url": "https://www.shikoku-np.co.jp/national/list.aspx"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:45:00+09:00",
-          "topics": [
-            "security",
-            "ai",
-            "us"
-          ],
-          "id": "2026-12-12-0837-02",
-          "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/a27e5a56-a02c-4e1b-9b0e-d30c677a18e7/thumbnail/1200x630/135b15fc92ef807f6d321f5c008210e4/wjz-thumbnail-1.png"
-        },
-        {
-          "category": "domestic",
-          "title": "70〜74歳の医療費窓口負担、原則2割から3割へ段階的に引き上げ案　政府・与党内で浮上、年内に一定の結論",
-          "summary": "70〜74歳の医療費の窓口負担を現在の原則2割から3割に引き上げ、対象を段階的に広げる案が政府・与党内で浮上していることが、11日に関係者への取材で分かりました（共同通信）。制度見直し後に新たに70歳になった人から対象とし、見直しまでに70歳になった人は原則74歳まで2割を維持します。低所得者は2割据え置きか2.5割にとどめる案も検討されています。年内に一定の結論を出す方針です。\n\n75歳以上では、3割負担となる所得基準（単身世帯で年収383万円以上）を250万〜350万円程度に引き下げる方向で調整しており、新たに3割となる人には負担増に上限を設ける配慮措置も検討されています。読売新聞は7日、後期高齢者で2割負担の対象者が約410万人いると報じています。日本維新の会は70歳以上の原則3割負担を掲げる一方、自民党は過度な負担増に慎重で、引き下げ幅を巡る調整が続いています。",
-          "sources": [
-            {
-              "name": "共同通信（東京新聞デジタル）",
-              "url": "https://www.tokyo-np.co.jp/article/534425"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261207-GYT1T00180/"
-            }
-          ],
-          "publishedAt": "2026-12-12T02:00:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "id": "2026-12-12-0837-03",
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261207-GYT1I00181-1.jpg?type=ogp"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-0810",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T08:10:00+09:00",
-      "markets": "",
-      "highlight": "米ウィスコンシン州のイスラム教施設で銃撃、1人死亡　警察は「イスラム教徒を狙った攻撃」、容疑者の19歳男は死亡",
-      "articles": [
-        {
-          "id": "2026-12-12-0810-01",
-          "category": "world",
-          "title": "米ウィスコンシン州のイスラム教施設で銃撃、1人死亡　警察は「イスラム教徒を狙った攻撃」、容疑者の19歳男は死亡",
-          "summary": "米ウィスコンシン州ミルウォーキーのイスラム教施設「イスラミック・ダワ・センター」で11日午後1時15分ごろ（現地時間）、男が車を降りて発砲し、1人が死亡、1人がけがをしました。ミルウォーキー警察のノーマン本部長は、イスラム教徒コミュニティーを狙った攻撃だったとみていると述べました。\n\n現場で目撃して発砲した武装した人物が容疑者を撃ち、容疑者は搬送先の病院で死亡しました。警察によると、容疑者は19歳の男で、複数の銃器と、ナチスの鉤十字が付いた防弾装具を所持していました。事件の様子がネット上で配信された可能性があり、当局が確認を進めています。NBCは捜査関係者の話として、容疑者の名前を報じていますが、当局は正式には公表していません。FBIなども捜査に加わり、動機や過激思想との関連が調べられています。",
-          "sources": [
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/news/us-news/live-blog/mass-shooting-milwaukee-islamic-dawah-center-rcna614132"
-            }
-          ],
-          "publishedAt": "2026-12-12T06:16:00+09:00",
-          "topics": [],
-          "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/e3cdb22c-2fcf-4f96-a270-4e399f02bee9/thumbnail/1200x630/7be87bd99f419508001998b32f171d08/ap26345777674491.jpg"
-        },
-        {
-          "id": "2026-12-12-0810-02",
-          "category": "world",
-          "title": "キーウの爆弾テロ、ゼレンスキー氏「容疑者を特定」　ロシアと関係、ポーランド経由で国外へ",
-          "summary": "ウクライナのゼレンスキー大統領は11日、首都キーウ中心部で起きた車爆発テロについて、組織したとみられる容疑者を特定したと発表しました。容疑者は軍の退役者で、ロシアと多くのつながりがあり、占領地に資産も持つといいます。爆発の時点ですでにポーランドへ出国しており、その後ベラルーシ経由で国外に移されたと、作戦情報に基づいて説明しました。\n\n同氏は英スカイニュースの取材に、爆弾はTNTを使ったもので、将軍1人、現役将校2人、元将校1人の計4人が死亡したと明らかにしました。実行犯らはロシアのために動いていたとの見方を示し、保安庁（SBU）には対応する権利があると述べました。一方、ロシア側の反応は今回の報道では確認できていません。12月末の一時停戦の調整が進むなかでの発表で、今後の展開が注目されます。",
-          "sources": [
-            {
-              "name": "共同通信（ドコモ配信）",
-              "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/world/kyodo_nor-2026121201001146?fm=latestnews"
-            },
-            {
-              "name": "The New Voice of Ukraine",
-              "url": "https://english.nv.ua/nation/zelenskyy-kyiv-terror-suspect-fled-via-poland-belarus-50667424.html"
-            },
-            {
-              "name": "Devdiscourse（ロイター配信）",
-              "url": "https://www.devdiscourse.com/article/international/4020285-ukraines-zelenskiy-says-main-suspect-in-kyiv-car-bombing-has-already-left-the-country"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:45:00+09:00",
-          "topics": [],
-          "imageUrl": "https://static.nv.ua/shared/system/Article/posters/003/419/738/original/ba05ddc2e609556834288abea6be5194.png?q=85&stamp=20261212002927&f=webp",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-0810-03",
-          "category": "domestic",
-          "title": "千葉・香取おみがわ医療センターで関節注射の患者4人がMRSA感染、1人死亡　病院が事故調査委を設置",
-          "summary": "千葉県香取市の香取おみがわ医療センターは11日、整形外科外来で関節腔内注射を受けた患者4人がMRSA（メチシリン耐性黄色ブドウ球菌）に感染し、うち1人が敗血症性ショックで死亡したと公表しました。千葉日報によると死亡したのは60代男性です。病院は複数の患者の感染を11月12日に把握したとしています。\n\n死亡した人は搬送先の病院の血液培養でMRSAが検出され、残る3人は同院の関節液の培養でMRSAが確認されて化膿性関節炎と診断され、他院で入院治療を続けています。感染経路は特定されておらず、病院は外部の専門委員を含む事故調査委員会を設置して原因究明と再発防止策をまとめ、遺族や患者に説明したうえで改めて公表するとしています。",
-          "sources": [
-            {
-              "name": "香取おみがわ医療センター（公式発表）",
-              "url": "https://www.hospital.omigawa.chiba.jp/news/20261211_Report.html"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90333"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUD117WB0R11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-12T05:47:00+09:00",
-          "topics": [],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90333/20261211de90333_E0000266332_1_l.jpg"
-        },
-        {
-          "id": "2026-12-12-0810-04",
-          "category": "markets",
-          "title": "NY円相場、4日ぶりに反発し161円35銭　週末前の持ち高調整と原油安で円買い、前日は約4カ月ぶり円安水準",
-          "summary": "11日のニューヨーク外国為替市場で円相場は4日ぶりに反発し、前日比25銭円高・ドル安の1ドル＝161円35〜45銭で取引を終えました（NQN）。共同通信は午後5時時点で161円33〜43銭と伝えています。\n\n前日の10日は米株式市場でAIを巡る懸念が再燃して大幅安となり、円は約4カ月ぶりの安値を付けていました。11日は週末を控えた持ち高調整の円買い・ドル売りが優勢となったほか、原油価格の下落も円の追い風になったといいます。12日朝の東京では161円36〜41銭前後で推移しています。日経平均先物は820円高の5万8580円で、東京市場がどう反応するかが注目されます。",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/markets/currencies/"
-            },
-            {
-              "name": "共同通信（南日本新聞）",
-              "url": "https://373news.com/news/national/flash/list"
-            },
-            {
-              "name": "中日新聞",
-              "url": "https://www.chunichi.co.jp/article/1352399"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:24:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "storyId": "boj-hike-yen-weakness"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10093,7 +9941,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 14,
+      "articleCount": 13,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -10120,7 +9968,7 @@
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は14日夜に一時161円98銭と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-14T21:21:00+09:00",
-      "articleCount": 7,
+      "articleCount": 6,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
