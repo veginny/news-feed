@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:12:30+09:00",
+  "updatedAt": "2026-12-14T12:07:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,149 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-1207",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T12:07:00+09:00",
+      "markets": "日経平均は前引け1207円高の5万8771円、ドル円は161円台前半、ブレント原油は85ドル台に反発",
+      "highlight": "中国甘粛省でM5.8の地震、死者39人に　家屋倒壊で閉じ込めも、国家地震災害三級応急対応を発動",
+      "articles": [
+        {
+          "id": "2026-12-14-1207-01",
+          "category": "world",
+          "title": "中国甘粛省でM5.8の地震、死者39人に　家屋倒壊で閉じ込めも、国家地震災害三級応急対応を発動",
+          "summary": "中国甘粛省白銀市会寧県で14日午前5時13分（日本時間同6時13分）、マグニチュード5.8の地震が発生しました。国営新華社通信によると、現地時間14日午前10時時点で甘粛省で37人、隣接する寧夏回族自治区で2人の計39人が死亡しました。香港の公共放送RTHKは、88人が負傷し、41人ががれきなどに閉じ込められたと伝えています。\n\n震源の深さは約10キロの浅い地震で、国務院の抗震救災指揮部と応急管理部は国家地震災害三級応急対応を発動しました。甘粛省の消防当局は900人を動員して救助にあたり、G20出席のため米マイアミに滞在中の習近平国家主席も、捜索と負傷者の救護に全力を挙げるよう指示したと報じられています。被害の全容はまだ調査中で、冬季の厳しい寒さの中での救助と被災者支援が焦点になります。",
+          "sources": [
+            {
+              "name": "新華社",
+              "url": "https://www.xinhuanet.com/20261214/b7bed2e4e5b645b08e44b106f40dc4a7/c.html"
+            },
+            {
+              "name": "産経ニュース（共同）",
+              "url": "https://www.sankei.com/article/20261214-FSEBVPWJQBITBM27AJFIYYMTV4/"
+            },
+            {
+              "name": "RTHK",
+              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881426-20261214.htm"
+            }
+          ],
+          "publishedAt": "2026-12-14T11:32:00+09:00",
+          "topics": [
+            "china",
+            "disaster"
+          ],
+          "imageUrl": "https://www.sankei.com/resizer/v2/CKBDP6DDYVOURJILP6JZZJ3NCU.jpg?auth=94bdfcccc7543bef8963948f38895d5607c8c24ea4ad067ac7c6d067fed31980&quality=50&smart=true&width=1200&height=675"
+        },
+        {
+          "id": "2026-12-14-1207-02",
+          "category": "domestic",
+          "title": "安保3文書の原案が判明　VLS搭載潜水艦の動力は「原子力について検討の上、速やかに結論」、対中は「最大の戦略的な挑戦」を維持",
+          "summary": "政府が月内に改定する安全保障関連3文書の原案が14日判明しました。共同通信と産経新聞によると、反撃能力強化のための垂直ミサイル発射装置（VLS）搭載潜水艦の次世代動力について「原子力について検討の上、速やかに結論を得る」と明記しました。産経新聞によれば、政府素案の段階では「原子力動力の検討に着手し、早期に結論を得る」としており、表現が修正された形です。VLS搭載潜水艦自体は「導入する」と記載し、次期防衛力整備計画で1隻の建造を含む1兆円超の経費を計上する方針とされます。\n\n対中国では、日中共同声明など「四つの基本文書の諸原則と共通認識を堅持する」と記す一方、中国の対外姿勢や軍事動向を「最大の戦略的な挑戦」とする現行表現は維持しました。中国・ロシア・北朝鮮の「関係深化」に関する項目も新たに設けたとされます。今週は自民・維新の与党内協議が本格化する見通しで、原子力潜水艦や非核三原則の扱いをめぐる調整が注目されます。",
+          "sources": [
+            {
+              "name": "47NEWS（共同通信）",
+              "url": "https://www.47news.jp/15375456.html"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261214-2BCKRU4VGBLTDMP454JN6PQBKM/"
+            },
+            {
+              "name": "中日新聞",
+              "url": "https://www.chunichi.co.jp/article/1353087"
+            }
+          ],
+          "publishedAt": "2026-12-14T10:46:00+09:00",
+          "topics": [
+            "security",
+            "politics",
+            "china"
+          ],
+          "storyId": "defense-budget-66t",
+          "imageUrl": "https://www.sankei.com/resizer/v2/MLTM2VF4EZPTFM7QHAPFPAQRTA.jpg?auth=81fabd7cbab8108fd56e203be08142472b08cc2e9eea43359bf2f066a757e39c&quality=50&smart=true&width=1200&height=675"
+        },
+        {
+          "id": "2026-12-14-1207-03",
+          "category": "markets",
+          "title": "日経平均、前引けは1207円高の5万8771円　米ハイテク株高と原油安で買い戻し、一時5万9000円台回復",
+          "summary": "14日午前の東京株式市場で、日経平均株価は前週末比1207円04銭高の5万8771円65銭で前場を終え、大幅に反発しました。先物主導で一時1500円近く上昇し5万9000円台を回復する場面もありましたが、その後は戻り売りに押されました。みんかぶによると、プライム市場の値上がり銘柄数は1304と全体の8割以上を占め、売買代金は概算3兆4709億円でした。\n\n前週末は大幅に下落していたことに加え、米国市場で原油価格の大幅下落や金利低下を背景にハイテク株が買い戻された流れを引き継ぎました。アドバンテストやレーザーテック、ソフトバンクグループが買われた一方、キオクシアホールディングスやフジクラは伸び悩みました。外国為替市場ではドル円が1ドル＝161円台前半で推移しており、18日の日銀金融政策決定会合を控えて相場の方向感が注目されます。",
+          "sources": [
+            {
+              "name": "みんかぶ",
+              "url": "https://minkabu.jp/news/4683967"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121400498"
+            },
+            {
+              "name": "財経新聞（フィスコ）",
+              "url": "https://www.zaikei.co.jp/article/20261214/882104.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T11:47:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://assets.minkabu.jp/images/ogp/og_news_market.webp"
+        },
+        {
+          "id": "2026-12-14-1207-04",
+          "category": "markets",
+          "title": "原油先物が反発、4カ月ぶり安値から　フーシ派によるサウジへの追加攻撃を警戒、ブレントは85ドル台",
+          "summary": "14日のアジア時間の原油先物は、11日に付けた約4カ月ぶりの安値から反発しています。ロイター通信によると、日本時間午前10時10分時点で北海ブレント先物は0.65ドル高の1バレル＝85.42ドル、米WTI先物は0.51ドル高の77.71ドルでした。両先物は先週、7%超下落していました。\n\n先週は、米下院が議会承認なしの対イラン戦争の停止を求める決議案を可決し、イスラエルで新首相が就任したことなどから、イラン情勢がこれ以上激化しないとの見方が広がり、原油は大きく売られました。一方、イエメンのフーシ派は12日、サウジアラビアのジッダ港や東西石油パイプラインのポンプ施設などへの作戦を実施したと発表しており、投資家は追加攻撃を警戒しています。国際エネルギー機関（IEA）は11日、2027年の世界の石油供給過剰幅の予測を3分の1超引き下げました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261214044"
+            }
+          ],
+          "publishedAt": "2026-12-14T11:04:00+09:00",
+          "topics": [
+            "energy"
+          ],
+          "storyId": "iran-war-hormuz-oil",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261214044.jpg"
+        },
+        {
+          "id": "2026-12-14-1207-05",
+          "category": "business",
+          "title": "ヒューマノイド開発のアトムと大日本印刷が基本合意　フィジカルAI・部材・セキュリティで共同開発、国産機の実用化めざす",
+          "summary": "双腕二足型のヒューマノイドロボットを開発するスタートアップのアトム（東京・江東区）と大日本印刷（DNP）は14日、国産ヒューマノイドロボットの開発・製造・社会実装に向けたパートナーシップの基本合意書を締結したと発表しました。両社はフィジカルAI、ロボット向け部材、セキュリティの3テーマで共同開発を進め、DNPの事業拠点や顧客ネットワークを使った実証と事業化を検討します。\n\n発表によると、製造や物流、小売、商業施設などでは人手不足への対応が課題となっており、人と同じ空間や設備で危険・高負荷な作業を担えるヒューマノイドへの期待が高まっています。一方で、実用化にはAIの高度化に加え、機体の耐久性や保守性、安全性、経済性の確立が必要とされています。アトムは自律的な認識・判断・行動を担うフィジカルAI基盤モデルも自社開発しており、国内企業の連携による国産ヒューマノイドの事業化の進み具合が注目されます。",
+          "sources": [
+            {
+              "name": "PR TIMES（アトム発表）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000010.000172692.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T10:30:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/172692/10/172692-10-00b15d7454d705b90916fbe7cd7ccf8a-2554x1438.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+        },
+        {
+          "id": "2026-12-14-1207-06",
+          "category": "business",
+          "title": "SBIホールディングス、韓国Kbankとステーブルコインによる日韓送金で基本合意　SBI新生銀行と共同で概念実証へ",
+          "summary": "SBIホールディングスは14日、韓国初のインターネット専業銀行であるKbankと、ステーブルコインを活用したクロスボーダー送金・決済分野での協業に向けた基本合意書を締結したと発表しました。日本円建てと韓国ウォン建てのステーブルコインの活用も含め、ブロックチェーン技術を使った日韓間の新たな送金の仕組みを共同で検討します。\n\nその一環として、SBI新生銀行とKbankがテストネットを使った概念実証（PoC）を実施する予定です。日本円建てステーブルコイン「JPYSC」などを用い、金融機関同士のシステム連携、ステーブルコインの流動性管理、マネーロンダリング対策（AML/CFT）や本人確認（KYC）など、実際の金融サービスに必要な要件を検証するとしています。具体的な手順は今後協議するとしており、ステーブルコインが既存の国際送金を補完する手段として実用化に向かうかが焦点です。",
+          "sources": [
+            {
+              "name": "SBIホールディングス（発表）",
+              "url": "https://www.sbigroup.co.jp/news/2026/1214_16791.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T12:07:00+09:00",
+          "topics": [
+            "crypto"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-1008",
       "edition": "update",
@@ -9985,490 +10128,6 @@
       ]
     },
     {
-      "id": "2026-12-11-1204",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T12:04:00+09:00",
-      "markets": "日経平均は前引け5万7888円（1925円安、3.22%安）。ドル円は161円台半ば。",
-      "highlight": "日経平均、前引けは1925円安の5万7888円　米AI投資懸念で半導体株中心に売り、値下がり銘柄は8割超",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "日経平均、前引けは1925円安の5万7888円　米AI投資懸念で半導体株中心に売り、値下がり銘柄は8割超",
-          "summary": "11日午前の東京株式市場で日経平均株価は大幅に反落し、前引けは前日比1925円92銭（3.22%）安の5万7888円12銭でした。一時は2000円を超えて下げる場面がありました。東証プライムでは値下がり銘柄が1240、値上がりが270と、値下がり銘柄が8割を超えています。\n\n日本経済新聞によると、前日の米市場でAI投資を巡る不透明感から主要指数が大きく下がったことを受け、アドバンテストやソフトバンクグループなどAI・半導体関連を中心に売りが広がりました。株探によると、日経平均を最も押し下げたのはアドバンテストで約264円分でした。TOPIXも2.50%安、ドル円は161円台半ばで推移しています。上期決算が好感されたタイミーはストップ高となった一方、月次が失望を誘ったトライアルHDは急落しました。後場に下げ幅を戻せるかが注目されます。",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOFL111OT0R11C26A2000000/"
-            },
-            {
-              "name": "株探（みんかぶ）",
-              "url": "https://minkabu.jp/news/4682832"
-            },
-            {
-              "name": "トレーダーズ・ウェブ",
-              "url": "https://www.traders.co.jp/market_jp/wadai"
-            }
-          ],
-          "publishedAt": "2026-12-11T11:38:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "id": "2026-12-11-1204-01",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4015863011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=9e61330848256115a41b8d4f3e6b5838"
-        },
-        {
-          "category": "tech",
-          "title": "Chrome上のGemini、保存した「スキル」を自動適用　チャットで作成、参照ファイルの追加も可能に",
-          "summary": "Googleは10日（米国時間）、ChromeのGeminiで、再利用できる指示の集まりである「スキル」の機能を拡充したと発表しました。ページやタスクに関連するスキルをGeminiが判断して自動適用するほか、Geminiとの対話でスキルを作成でき、指示に加えて参照ファイルも追加できます。\n\nTechCrunchによると、たとえば文章サンプルに基づくスキルを作っておけば、メールの下書き時に自動で使われるといいます。自動適用はスキルごとにオン・オフでき、手動で実行することも可能です。更新はGemini in Chromeが使える地域・言語のデスクトップ版ユーザー向けに順次提供されます。Geminiを単なるチャットボットから、利用者の作業の流れを理解して支援するアシスタントに近づける動きで、ブラウザーAI競争の一環です。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-            }
-          ],
-          "publishedAt": "2026-12-11T03:49:00+09:00",
-          "topics": [
-            "software",
-            "ai"
-          ],
-          "id": "2026-12-11-1204-02",
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800"
-        },
-        {
-          "category": "world",
-          "title": "米空軍、基盤ソフト配信基盤「Platform One」へのアクセスを制限　中国製コード発見の報告後、国防総省は「計画的な更新」",
-          "summary": "ロイターは10日、米空軍が主力のソフトウェア配信基盤「Platform One」へのアクセスを制限したと、関係者2人の話として報じました。国家安全保障分野のAI企業アメリカン・インテリジェンスが11月ごろ、一部のプログラムに中国製コードが含まれていると軍に伝えていたといいます。ただしロイターは、制限が同発見によるものかは確認できていません。\n\n国防総省は「非機密ネットワークの計画的で高度に調整された更新」であり、重要任務や機密網への影響はないと説明しています。同社が11月27日に公表した文章によると、アリババ、テンセント、ファーウェイ、百度のモジュールに依存するコンテナイメージが22件あり、中国クラウド向け機能に由来するコードとされています。これは依存関係の問題で、悪意あるバックドアや侵害の証拠ではないとの見方も報じられています。空軍が2カ月で重要IT基盤を制限するのは2度目で、ソフトウェア供給網の管理が焦点です。",
-          "sources": [
-            {
-              "name": "Air Force Times（ロイター配信）",
-              "url": "https://www.airforcetimes.com/news/your-air-force/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/"
-            },
-            {
-              "name": "American Intelligence",
-              "url": "https://www.americanintelligence.com/news/iron-bank-supply-chain-findings"
-            }
-          ],
-          "publishedAt": "2026-12-11T04:35:00+09:00",
-          "topics": [
-            "software",
-            "us",
-            "security",
-            "china"
-          ],
-          "id": "2026-12-11-1204-03",
-          "imageUrl": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-12-10T175116Z_2_LYNXMPEMB923I_RTROPTP_4_CHINA-CYBERSECURITY.jpg"
-        },
-        {
-          "category": "world",
-          "title": "コンゴ民主共和国のエボラ確定患者が1万3000人超に　武装勢力の攻撃で対応難航、WHOは人道休戦を要請",
-          "summary": "コンゴ民主共和国政府のデータによると、エボラ出血熱の確定患者は13,037人、死者は6,495人に達しました（ロイター報道）。記録上2番目に大きい流行とされ、保健施設への攻撃や戦闘が対応を妨げています。\n\nWHOは9日の国連安全保障理事会への報告で、戦闘で保健区域との接触が絶たれ、監視・検査・安全な埋葬が滞っていると説明しました。保健施設への攻撃は119件確認されたとしており、対応要員が安全に現地入りできるよう6カ月間の人道休戦を求めています。感染拡大の抑制には治安の確保が前提となっており、安保理がどう対応するかが今後の焦点です。",
-          "sources": [
-            {
-              "name": "Arab News（ロイター）",
-              "url": "https://www.arabnews.com/world/congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response"
-            },
-            {
-              "name": "国連ニュース",
-              "url": "https://news.un.org/en/story/2026/12/1168970"
-            },
-            {
-              "name": "WHO",
-              "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
-            }
-          ],
-          "publishedAt": "2026-12-11T05:24:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "id": "2026-12-11-1204-04",
-          "imageUrl": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/08/17-08-2026-UNOCHA-DR-Congo-01.jpg/image770x420cropped.jpg"
-        },
-        {
-          "category": "domestic",
-          "title": "宮城の山中で見つかった女性2人の遺体、1人は静岡県掛川市の女子大学生（19）と判明　神奈川県警",
-          "summary": "宮城県七ヶ宿町の山中で見つかった女性2人の遺体のうち、身元が分かっていなかった1人が、静岡県掛川市の女子大学生（19）と判明しました。NHKやTBSなどによると、歯型などから特定され、9月13日から家族と連絡が取れなくなっていたということです。\n\n事件は神奈川県警が捜査しています。もう1人は女子高校生と報じられています。2人がどのような経緯で山中に至ったのか、死因などの詳細は報道時点で明らかになっておらず、今後の捜査の進展が注目されます。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/pl/news-nwa-main-nationwide"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/list/latest"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/new/society"
-            }
-          ],
-          "publishedAt": "2026-12-11T11:00:00+09:00",
-          "topics": [],
-          "id": "2026-12-11-1204-05"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-1138",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T11:38:00+09:00",
-      "markets": "日経平均は前場、前日比約1900〜2000円安の5万7800円台（午前11時台）。ドル円は161円台半ば。",
-      "highlight": "政府・与党、国会会期を23日まで延長へ最終調整　消費減税法案は11日に参院委質疑、野党は採決に応じず",
-      "articles": [
-        {
-          "id": "2026-12-11-1138-01",
-          "category": "business",
-          "title": "サントリー、サイバー攻撃で11日の出荷を停止　酒類・清涼飲料、代替システムで12日再開へ",
-          "summary": "サントリーホールディングスは11日、グループ商品の出荷管理システムで10日から起きている障害の原因がサイバー攻撃だったと明らかにしました。この影響で11日は酒類・清涼飲料などの出荷業務を終日停止しています。10日の出荷には影響がなかったとしています。\n\n同社は代替システムを構築し、12日から出荷を再開する方針です。顧客らの個人情報が漏えいしたかどうかは確認中で、攻撃の経緯や原因は情報セキュリティー上の理由から回答を控えるとしています。年末の繁忙期に大手飲料・酒類メーカーの物流が止まった形で、取引先や小売店への影響の広がりと、情報漏えいの有無が今後の注目点です。",
-          "sources": [
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121100577"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC1117Y0R11C26A2000000/"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00085/"
-            }
-          ],
-          "publishedAt": "2026-12-11T10:14:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at28S_o.jpg"
-        },
-        {
-          "id": "2026-12-11-1138-02",
-          "category": "tech",
-          "title": "エヌビディアのフアンCEO、AI半導体の供給方法を見直しへ　出荷後も所有権を維持し所在を把握",
-          "summary": "米エヌビディアのジェンスン・フアンCEOは10日、下院情報特別委員会の非公開聴取に応じました。スパイ疑惑をめぐる議会での証言は3度目で、時事通信によると、フアン氏は事前に証言をまとめ、クラウド企業向けAI半導体の供給方法を見直す考えを示しました。\n\n中国への流出を防ぐため、エヌビディアは半導体を顧客に提供した後も所有権を維持して所在地と利用者を把握し、顧客には最終利用者の開示と米商務省の許可取得を求めるとしています。最先端半導体「ルービン」は、この枠組みの下での提供に限る方針です。フアン氏は「国家安全保障を確実に守るため、事業の進め方を大きく変える」と述べました。これまでの聴取では中国への不正流通や社内管理をめぐり議員から厳しい質問が出ており、今回の見直しが議会や取引先にどう受け止められるかが焦点です。",
-          "sources": [
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121100433"
-            },
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3666858"
-            },
-            {
-              "name": "Forbes JAPAN",
-              "url": "https://forbesjapan.com/articles/detail/109636/page2"
-            }
-          ],
-          "publishedAt": "2026-12-11T08:29:00+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "us"
-          ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at18S_o.jpg"
-        },
-        {
-          "id": "2026-12-11-1138-03",
-          "category": "domestic",
-          "title": "政府・与党、国会会期を23日まで延長へ最終調整　消費減税法案は11日に参院委質疑、野党は採決に応じず",
-          "summary": "政府・与党は11日、12日に会期末を迎える臨時国会を延長する方向で最終調整に入りました。延長幅は1週間〜10日程度で、テレビ朝日や読売新聞は23日までが有力と伝えています。食料品の消費税減税関連法案の成立のめどが立たないことや、衆院比例代表の定数31削減法案の成立を図ることが理由です。\n\n参院特別委員会は11日午後、高市首相が出席して消費減税法案を質疑します。与党は同日中の採決と参院本会議への緊急上程を目指していますが、野党は応じない構えを崩していません。日本維新の会が強く求める定数削減法案は、参院でまだ審議入りしていません。延長後の日程のなかで採決がいつ行われるかが今後の焦点です。",
-          "sources": [
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121100174"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554316.html"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261211-GYT1T00025/"
-            }
-          ],
-          "publishedAt": "2026-12-11T11:13:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at88S_o.jpg",
-          "storyId": "consumption-tax-cut"
-        },
-        {
-          "id": "2026-12-11-1138-04",
-          "category": "world",
-          "title": "中国、来年の経済運営方針を決定　内需拡大と雇用優先を重視、AIの雇用への影響も点検へ",
-          "summary": "中国の最高指導部は10日、北京で開いた中央経済工作会議を閉幕し、2027年の経済運営方針を示しました。NHKによると内需拡大が柱で、AIが雇用に与える影響を注視する方針も盛り込まれました。聯合ニュース系の朝鮮日報日本語版によると、発表文は「内需拡大戦略と雇用優先戦略を際立った位置に置く」とし、産業政策では「AIプラス」を踏み込んで推進する一方、雇用政策ではAI導入の影響を点検・評価するよう求めています。\n\n背景には、輸出が好調でも雇用不安が家計消費の重しになっている事情があります。同記事は、10月の小売売上高が前年同月比0.4%増にとどまり、16〜24歳の都市部失業率が17.2%だったと伝えています。財政は「より積極的かつ効果的」とし、地方への移転支出を増やす方針です。シンガポールのOCBC銀行のエコノミストは、大規模な追加景気刺激策の兆しは見えないと述べています。",
-          "sources": [
-            {
-              "name": "朝鮮日報（日本語版）",
-              "url": "https://www.chosun.com/jp/international-jp/2026/12/10/YPGHM43RRFHH7EQNG3ZOS4IEFA/"
-            },
-            {
-              "name": "中国政府網",
-              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/pl/news-nwa-main-nationwide"
-            }
-          ],
-          "publishedAt": "2026-12-10T21:08:00+09:00",
-          "topics": [
-            "china"
-          ],
-          "imageUrl": "https://www.chosun.com/resizer/v2/P2WRRDJPXJPNVGIMBQKTO266CY.jpg?auth=0e77f01edce299405024fd52840ae66553ae6559e6a3d2e15f0c3c70dd1b8f93&width=1200&height=630&smart=true"
-        },
-        {
-          "id": "2026-12-11-1138-05",
-          "category": "tech",
-          "title": "スペースX、フロリダ初のスターシップ打ち上げへ前進　スーパーヘビー・ブースターが輸送船でケネディ宇宙センターへ",
-          "summary": "米スペースXのスターシップの第1段「スーパーヘビー」ブースターが、テキサス州のブラウンズビル港から8日に出発し、13日ごろにフロリダ州のケネディ宇宙センターへ到着する見通しです。全長約72メートル（236フィート）の機体はエンジンを外した状態で専用の曳航船で運ばれ、到着後は発射台39Aでの打ち上げ前試験に進みます。上段の宇宙船は別便で後日運ばれます。\n\nフロリダ・トゥデイ紙によると、スペースXは同社初のフロリダからの打ち上げを2027年初め、早ければ1月下旬と見込んでいます。同機はNASAのアルテミス計画で月着陸船としても使われる予定で、2027年にはアルテミスIIIで改良型が地球周回軌道上のドッキング試験に用いられる計画です。一方、NASAはアルテミスIIIの「ショートスタック」を早ければ12月28日以降に39B発射台へ移し、試験を行う準備を進めています。",
-          "sources": [
-            {
-              "name": "Florida Today（TCPalm）",
-              "url": "https://www.tcpalm.com/story/tech/science/space/spacex/2026/12/10/spacex-starship-booster-to-arrive-at-kennedy-space-center-this-weekend/93168576007/"
-            },
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/"
-            }
-          ],
-          "publishedAt": "2026-12-11T07:10:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-1108",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T11:08:00+09:00",
-      "markets": "日経平均は10時半ごろ前日比約1800円安の5万8000円前後（一時2000円超安）、ドル円は161円台半ば。",
-      "highlight": "イスラエル国会、アイゼンコット新政権を信任　ネタニヤフ首相が退任、少数与党で船出",
-      "articles": [
-        {
-          "id": "2026-12-11-1108-01",
-          "category": "world",
-          "title": "イスラエル国会、アイゼンコット新政権を信任　ネタニヤフ首相が退任、少数与党で船出",
-          "summary": "イスラエル国会（定数120）は10日、中道政党ヤシャルのアイゼンコット党首（元軍参謀総長）が率いる新連立政権の信任投票を行い、賛成58、反対50で承認しました。これにより4年ぶりに政権が交代し、ネタニヤフ氏は首相を退任しました。ロイターによると、新政権は右派、中道、左派、宗教政党にまたがる連立で、過半数の61議席には届かない少数与党です。アラブ系政党の協力に頼る面があり、国内の対立が政権の不安定要因になり得ると伝えられています。\n\nテレビ朝日によると、ハマスは「本質は変わらない」とする声明を出し、欧州各国の首脳はガザの人道危機の終結への期待や関係の見直しを呼びかけるコメントを出しました。今後は、ガザ情勢をめぐる新政権の方針と、少数与党が議会運営を維持できるかが焦点です。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de89921"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261211-GYT1T00061/"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/international/84d13641f73b48f9a67b567e0b02d99a"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:09:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg",
-          "storyId": "israel-new-government"
-        },
-        {
-          "id": "2026-12-11-1108-02",
-          "category": "tech",
-          "title": "エヌビディア出資の英エヌスケール、米データセンター建設を一時停止　資金確保できず、AI投資の減速懸念に",
-          "summary": "エヌビディアが出資する英クラウド新興のエヌスケールは、必要な資金を確保できていないとして、米国でのデータセンター建設を一時停止すると発表しました。報道によると、対象にはアンソロピック向けの米ウェストバージニア州の大型拠点が含まれ、資金調達は2027年1〜3月期に完了する見通しで、完了後に工事を再開する計画です。フィナンシャル・タイムズは、用地売却も選択肢だと報じたとされています。\n\nこの動きは、AI向けインフラへの巨額投資が資金面で続くのかという不安を改めて意識させ、10日の米国株の急落や11日の東京市場でのAI・半導体関連株の売りの背景の一つとして、時事通信などが挙げています。AI投資をめぐる資金調達の動向が、関連企業の株価に影響する局面が続いています。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121100446"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOGN102QT0Q6A211C2000000/"
-            },
-            {
-              "name": "Business Insider Japan",
-              "url": "https://www.businessinsider.jp/article/2612-news-nscale-hits-the-pause-button-on-anthropics-data-center/"
-            }
-          ],
-          "publishedAt": "2026-12-11T08:51:00+09:00",
-          "topics": [
-            "ai",
-            "stocks",
-            "semiconductors"
-          ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds47_o.jpg"
-        },
-        {
-          "id": "2026-12-11-1108-03",
-          "category": "business",
-          "title": "楽天証券、外部委託先「KARTE」経由で顧客情報が最大156万8000件漏えい　不正取引は確認されず",
-          "summary": "楽天証券は、顧客向けサービスに使う外部委託先プレイドの「KARTE」が不正アクセスを受け、口座保有顧客の年代・年齢、性別、生年月、住所・メール・電話の最終変更日などの情報が最大約156万8000件漏えいした可能性があると発表しました。同社の発表では、氏名や連絡先そのもの、ログインID・パスワード、取引情報は含まれておらず、現時点で不正取引は確認されていないとしています。\n\nITmediaなどによると、「KARTE」経由の漏えいは他社でも相次いでおり、楽天証券もその一つです。外部サービスを経由した情報流出は、委託先管理のあり方が問われる課題で、顧客は不審な連絡への注意が必要とされています。",
-          "sources": [
-            {
-              "name": "楽天証券（お知らせ）",
-              "url": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261211-2N4NNQZQOFINDG3N3Q3CBVR7R4/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003941/"
-            }
-          ],
-          "publishedAt": "2026-12-11T09:54:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/7VEKG5PG4NKFLEXQ2TNF6A2SH4.jpg?auth=98b009f8795160503a297e4555aae465f716ad12bbc6a1606e2f71076c22b5b1&quality=50&smart=true&width=1200&height=675"
-        },
-        {
-          "id": "2026-12-11-1108-04",
-          "category": "domestic",
-          "title": "特殊詐欺の認知件数、2025年は2万7832件で過去最多　犯罪白書、被害額は約1423億円",
-          "summary": "法務省が11日に公表した2026年版犯罪白書によると、2025年の特殊詐欺の認知件数は2万7832件で、統計を取り始めた2004年以降で最多となりました。前年から約32％増え、警察官や親族を装う「オレオレ詐欺」が1万4489件と全体の約半数を占めました。警察庁の資料では、被害総額は約1423億円で、前年の約2倍に上ります。\n\nニセ警官を名乗る手口が件数を押し上げたと各紙は伝えており、日本経済新聞は匿名・流動型犯罪グループ（トクリュウ）の摘発が6000人超だったとも報じています。電話での金銭や個人情報の要求は、警察や公的機関の対応を装うものも多く、不審な場合は一度切って家族や警察に相談することが呼びかけられています。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=soc&k=2026121100471"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUD110JP0R11C26A2000000/"
-            },
-            {
-              "name": "警察庁（資料）",
-              "url": "https://www.npa.go.jp/bureau/safetylife/sos47/assets/img/new-topics/detail/260605/01/01.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-11T09:13:00+09:00",
-          "topics": [],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211ds49_o.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-1042",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T10:42:00+09:00",
-      "markets": "日経平均は寄り付き後に一時2000円超下落、ドル円は161円台後半（11日午前）。",
-      "highlight": "片山財務相「必要なら躊躇なく果断な措置」　円は161円台後半、財務官も「行き過ぎた動きは是正」",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "片山財務相「必要なら躊躇なく果断な措置」　円は161円台後半、財務官も「行き過ぎた動きは是正」",
-          "summary": "片山さつき財務相は11日の閣議後会見で、円安について問われ、「必要があればいつでも、躊躇なく、果断な措置をとる」と述べました。足元の為替相場の見方を聞かれて答えたものです。共同通信によると、東京外国為替市場の円相場は11日朝の時点で1ドル＝161円台後半で推移しています。\n\n同じ日にロイターは、三村財務官が為替について「予想通りのニュースに過剰反応」しているとの見方を示し、行き過ぎた動きは是正されるだろうと述べたと伝えています。前日の米CPI（11月）が市場予想と一致した後、米国の追加利上げ観測からドル買いが進み、円は一時161円74銭と約4カ月半ぶりの円安水準をつけていました。政府が口先の牽制にとどまるのか、実際の為替介入に動くのかが今後の焦点です。日銀は17〜18日の決定会合で利上げを議論する見通しと報じられています。",
-          "sources": [
-            {
-              "name": "ロイター（片山財務相）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261211036"
-            },
-            {
-              "name": "ロイター（三村財務官）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261211032"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター配信）",
-              "url": "https://www.newsweekjapan.jp/articles/-/342945"
-            }
-          ],
-          "publishedAt": "2026-12-11T09:54:00+09:00",
-          "topics": [
-            "rates_fx",
-            "stocks",
-            "politics"
-          ],
-          "id": "2026-12-11-1042-01",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211036.jpg"
-        },
-        {
-          "category": "world",
-          "title": "米下院、イラン戦争の停止を求める決議案を213対208で可決　共和党から4人が賛成",
-          "summary": "米下院は10日、議会が承認しない限りイランとの戦争を停止するよう求める決議案を、賛成213、反対208の僅差で可決しました。共和党議員4人が民主党とともに賛成に回りました。決議案は共和党のトーマス・マッシー議員（ケンタッキー州選出）が提出したものです。\n\n対イラン戦争は今年2月末に始まり、上下両院は開戦以降、戦争権限に関する決議案の採決を20回余り行ってきましたが、可決や手続き通過に至ったのはごく少数です。11月の中間選挙では、戦争への有権者の不満を背景に共和党が大敗したとロイターは伝えています。来年1月3日に発足する新議会では民主党が上下両院で多数派となり、戦争を終わらせる方針を示しています。トランプ政権は採決前の声明で、決議案には法的拘束力がないとしつつ、実施されれば米軍を危険にさらし、最高司令官としての大統領の権限を損なうとして反対を表明しました。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261211031"
-            }
-          ],
-          "publishedAt": "2026-12-11T09:20:00+09:00",
-          "topics": [
-            "us",
-            "politics",
-            "security"
-          ],
-          "id": "2026-12-11-1042-02",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211031.jpg",
-          "storyId": "iran-war-hormuz-oil"
-        },
-        {
-          "category": "world",
-          "title": "国連安保理、11日の次期事務総長の非公式投票を延期へ　65年超ぶりにトップ不在の恐れ",
-          "summary": "国連安全保障理事会が11日に予定していた次期事務総長選出の非公式投票が延期される見通しになったと、ロイターが5人の外交筋の話として伝えました。グテレス事務総長の任期は12月31日までで、このままでは国連は65年超ぶりにトップが不在になる可能性が高まっています。\n\n事務総長は安保理（15カ国）が総会に推薦し、193カ国が加盟する総会が任命します。候補は安保理で少なくとも9票の支持を得て、常任理事国5カ国の拒否権も避ける必要がありますが、常任理事国がそろって支持する候補はいないといいます。有力視されていたUAEのラナ・ヌセイベ氏には、スーダン内戦へのUAEの関与が指摘されていることを理由に英国が反対を続けています。コスタリカのレベッカ・グリンスパン氏についても、米当局者が10日に「解決困難な反対」に直面していると示唆しました。2人の情報筋によると、延期には14日に米フロリダ州マイアミで始まるG20首脳会議での協議の余地を残す狙いもあります。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261211024"
-            }
-          ],
-          "publishedAt": "2026-12-11T08:03:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "id": "2026-12-11-1042-03",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261211024.jpg"
-        },
-        {
-          "category": "tech",
-          "title": "水星探査機「みお」、欧州のMPOから分離に成功　科学観測は2027年4月6日開始予定",
-          "summary": "JAXAは、日欧共同の水星探査ミッション「ベピ・コロンボ」で、水星磁気圏探査機「みお（MMO）」が水星周回軌道上で欧州宇宙機関（ESA）の表面探査機「MPO」から分離されたと発表しました。分離は日本時間10日7時47分で、その後「みお」からの電波も受信されています。2018年10月の打ち上げ以来、約8年間MPOと結合したまま飛行してきました。\n\n「みお」は機体を回転させて姿勢を保つスピン安定方式のため、分離直後は回転が速く、高利得アンテナは使えません。そのため中利得アンテナで、電波の出し入れによる「セマフォ通信」で状態を確認しています。長さ15mのワイヤーアンテナ4本の伸展は12月13日から、5mのマスト2本の伸展は2027年1月7〜8日に行う予定です。MPOは2027年3月までに観測用の低い軌道へ移り、約1年間の2機同時観測は2027年4月6日から始まります。水星がなぜ今も磁場を持つのかという謎の解明が狙いです。",
-          "sources": [
-            {
-              "name": "sorae（JAXA発表の解説）",
-              "url": "https://sorae.info/space/20261211-bepicolombo-mmo.html"
-            },
-            {
-              "name": "日本経済新聞（宇宙開発）",
-              "url": "https://www.nikkei.com/topics/23042100"
-            }
-          ],
-          "publishedAt": "2026-12-10T09:15:00+09:00",
-          "topics": [
-            "space",
-            "science"
-          ],
-          "id": "2026-12-11-1042-04",
-          "imageUrl": "https://sorae.info/wp-content/uploads/2026/12/mpo-mmo-separation-esa-2026-12-11-1.jpg"
-        },
-        {
-          "category": "tech",
-          "title": "NASAとイタリア宇宙機関、最長30日滞在できる月面居住施設の開発協定　打ち上げは早くても2033年",
-          "summary": "NASAは現地時間8日、宇宙飛行士が月面で最長30日間滞在できる居住施設「Multi-Purpose Habitation（MPH）」の開発に向け、イタリア宇宙機関（ASI）と協定を結んだと発表しました。ASIが設計・開発を担い、NASAが打ち上げに向けたシステム統合から月面への輸送までを担当します。\n\n施設は内部の気圧を保ち、睡眠や食事、科学実験ができ、月の南極周辺での長期滞在やより広い範囲の探査を可能にする構想です。激しい温度変化や宇宙放射線、微小隕石に耐え、月面で少なくとも10年間運用でき、宇宙飛行士が不在の間も遠隔操作で稼働できる設計とされています。打ち上げは早くても2033年の見通しです。CNET Japanによると、NASAが2026年に月面基地計画を発表して以来、初の大規模な国際協力協定で、NASAは今後の月面探査ミッションでASIの宇宙飛行士に搭乗機会を2回提供する意向も示しています。",
-          "sources": [
-            {
-              "name": "CNET Japan",
-              "url": "https://japan.cnet.com/article/35256184/"
-            }
-          ],
-          "publishedAt": "2026-12-11T09:30:00+09:00",
-          "topics": [
-            "space",
-            "science"
-          ],
-          "id": "2026-12-11-1042-05",
-          "imageUrl": "https://japan.cnet.com/storage/2026/12/11/776b1786a383346859dbf2edfb06afcc/large.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10641,9 +10300,27 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
-      "updatedAt": "2026-12-14T09:11:00+09:00",
-      "articleCount": 17,
+      "updatedAt": "2026-12-14T11:47:00+09:00",
+      "articleCount": 18,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
+      "category": "world",
+      "updatedAt": "2026-12-14T11:04:00+09:00",
+      "articleCount": 13,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
+      "id": "defense-budget-66t",
+      "title": "防衛費66.3兆円と財源議論",
+      "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
+      "category": "domestic",
+      "updatedAt": "2026-12-14T10:46:00+09:00",
+      "articleCount": 8,
+      "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
       "id": "boj-hike-yen-weakness",
@@ -10653,15 +10330,6 @@
       "updatedAt": "2026-12-14T08:50:00+09:00",
       "articleCount": 8,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
-      "category": "world",
-      "updatedAt": "2026-12-14T06:57:00+09:00",
-      "articleCount": 13,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "ukraine-ceasefire-attacks",
@@ -10678,7 +10346,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は少数与党での船出で、軍の増員を表明した一方、超正統派の徴兵免除をめぐって連立内に意見の違いがあります。リーベルマン国防相は、ヨルダン川西岸での入植者の暴力に対する行政拘禁の復活を打ち出しています。",
       "category": "world",
       "updatedAt": "2026-12-14T06:52:00+09:00",
-      "articleCount": 11,
+      "articleCount": 10,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
@@ -10687,17 +10355,8 @@
       "summary": "飲食料品の消費税率を引き下げる法案は、11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しています。臨時国会は会期を23日まで延長し、本会議の採決は14日に行われる予定です。法案の扱いをめぐる与野党の対応が焦点です。",
       "category": "domestic",
       "updatedAt": "2026-12-13T17:42:00+09:00",
-      "articleCount": 6,
+      "articleCount": 5,
       "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01269629-fnn-000-2-thumb.jpg?exp=10800"
-    },
-    {
-      "id": "defense-budget-66t",
-      "title": "防衛費66.3兆円と財源議論",
-      "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
-      "category": "domestic",
-      "updatedAt": "2026-12-13T12:07:00+09:00",
-      "articleCount": 7,
-      "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
       "id": "us-stopgap-budget",
