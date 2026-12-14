@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T23:06:12+09:00",
+  "updatedAt": "2026-12-14T23:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,115 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-2345",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T23:45:00+09:00",
+      "markets": "米国株は14日、ダウ平均・S&P500・ナスダック総合がそろって小幅高で取引を始めました。",
+      "highlight": "ロシア国防省、西方教会のクリスマスに合わせ12月24〜26日もウクライナで停戦へ",
+      "articles": [
+        {
+          "category": "world",
+          "title": "ロシア国防省、西方教会のクリスマスに合わせ12月24〜26日もウクライナで停戦へ　年末年始・正教会のクリスマスに続き",
+          "summary": "ロシア国防省は14日、西方教会のクリスマスに合わせて、モスクワ時間の12月24日午前0時1分から26日午前0時1分までウクライナとの停戦を守ると発表しました。ロイター通信が伝えました。年末年始（12月31日〜1月2日）とロシア正教会のクリスマス（1月6日〜8日）の停戦に加わる形で、米国はこうした祝日の停戦を支持しています。\n\nただ、トランプ大統領が主導する和平の取り組みは行き詰まっており、ウクライナはロシアの製油所を、ロシアはウクライナ各地の都市を攻撃するなど、双方が攻撃を強めています。これまでの一時停戦は、双方が相手の違反を非難し合うなど成果はまちまちでした。ロシア外務省は同じ14日、凍結されたロシア資産をウクライナ支援に使うとする欧州委員会の発言をめぐってモスクワ駐在のEU大使を呼び、「容認できない」と伝えました。",
+          "sources": [
+            {
+              "name": "ロイター（MIX-FM掲載）",
+              "url": "https://mymixfm.com/2026/12/14/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25/"
+            },
+            {
+              "name": "The Jerusalem Post",
+              "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918155"
+            },
+            {
+              "name": "ロイター（MIX-FM掲載）",
+              "url": "https://mymixfm.com/2026/12/14/russia-summons-eu-envoy-over-plans-to-pass-frozen-assets-to-ukraine/"
+            }
+          ],
+          "publishedAt": "2026-12-14T22:16:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "ukraine-ceasefire-attacks",
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T131638Z_1_LYNXNPEMBD17A_RTROPTP_3_CHRISTMAS-SEASON-UKRAINE.JPG",
+          "id": "2026-12-14-2345-01"
+        },
+        {
+          "category": "domestic",
+          "title": "政府、核融合発電の実用化へ来年度から5年間で最大1兆円を投資へ　技術開発と実証炉の建設に",
+          "summary": "政府は、核融合発電の実用化に向けて、来年度から5年間で最大1兆円を投資する方針です。NHKが14日夜に報じました。資金は技術開発や、発電を実証する施設の建設に充てるとしています。\n\n政府が7月に決めた核融合エネルギーの官民投資ロードマップは、2030年代に「世界に先駆けて発電実証を達成する」ことを目標に掲げています。ロードマップでは、2040年度までの研究開発と実証にかかる費用を、発電実証プラント1基を前提に3.1兆円と見積もっています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91509"
+            },
+            {
+              "name": "内閣府（核融合エネルギー官民投資ロードマップ）",
+              "url": "https://www8.cao.go.jp/cstp/fusion/260721_roadmap.pdf"
+            }
+          ],
+          "publishedAt": "2026-12-14T22:26:00+09:00",
+          "topics": [
+            "energy",
+            "science",
+            "politics"
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91509/20261214de91509_E0000274863_1_l.jpg",
+          "id": "2026-12-14-2345-02"
+        },
+        {
+          "category": "tech",
+          "title": "ひとまいる、「カクヤスネットショッピング」で129万アカウントの個人情報が漏えい　ECサイトに不正アクセス",
+          "summary": "酒類販売のひとまいるは14日、運営する通販サイト「カクヤスネットショッピング by ひとまいる」が不正アクセスを受け、129万1116アカウント分の氏名、生年月日、性別、住所、電話番号、メールアドレスが漏えいしたと発表しました。不正アクセスは11日午後8時40分から10時47分にかけてあり、顧客情報を管理するシステムのプログラムの不具合を第三者に突かれたとしています。\n\nパスワードやクレジットカード、銀行口座の情報は漏えいしていないということです。同社は攻撃元を遮断し、個人情報保護委員会への報告と警察への相談・届け出を進めるとしています。16日までに対象の顧客へメールで個別に知らせ、18日午前9時に専用の問い合わせ窓口を開く予定で、偽のメールやSMSなどへの注意も呼びかけています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91511"
+            },
+            {
+              "name": "ひとまいる（開示資料）",
+              "url": "https://japanir.jp/wp-content/uploads/2026/12/7686-20261214-01.pdf"
+            },
+            {
+              "name": "SmartScope",
+              "url": "https://smartscope.blog/blog/kakuyasu-net-shopping-hitomile-1-291-116-accounts-2026"
+            }
+          ],
+          "publishedAt": "2026-12-14T21:33:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "id": "2026-12-14-2345-03"
+        },
+        {
+          "category": "business",
+          "title": "米ブリストル・マイヤーズ、J&Jと開発の抗血栓薬ミルベキシアンが脳卒中の再発予防で治験失敗　株価は9％超下落",
+          "summary": "米製薬大手ブリストル・マイヤーズ スクイブ（BMS）は14日、米ジョンソン・エンド・ジョンソン（J&J）と共同開発する抗血栓薬候補「ミルベキシアン」が、脳卒中や一過性脳虚血発作を最近起こした患者を対象とする後期臨床試験で、再発予防の効果がプラセボを上回らなかったと発表しました。BMS株は取引開始前に7％超下がり、14日の取引では9％を超える下落となっています。\n\nBMSは、2028年に特許が切れる抗血栓薬「エリキュース」（2025年の売上高は144億4000万ドルで全体の約3割）の後継として期待していました。ミルベキシアンは2025年11月にも急性冠症候群の治験が打ち切られており、STATは今回を2度目の大きなつまずきとしています。心房細動を対象とする別の治験は続いており、結果は2027年1〜3月期に出る見通しです。",
+          "sources": [
+            {
+              "name": "ロイター（KELO掲載）",
+              "url": "https://kelo.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/"
+            },
+            {
+              "name": "STAT",
+              "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/"
+            },
+            {
+              "name": "24/7 Wall St.",
+              "url": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/"
+            }
+          ],
+          "publishedAt": "2026-12-14T21:06:00+09:00",
+          "topics": [
+            "stocks",
+            "us"
+          ],
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T120641Z_1_LYNXNPEMBD12X_RTROPTP_3_HALIA-M-A-BRISTOL-MYERS.JPG",
+          "id": "2026-12-14-2345-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-2306",
       "edition": "update",
@@ -9193,120 +9302,6 @@
       ]
     },
     {
-      "id": "2026-12-11-2340",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T23:40:00+09:00",
-      "markets": "",
-      "highlight": "スペースX、米国家偵察局の機密衛星「NROL-53」をファルコン9で打ち上げ",
-      "articles": [
-        {
-          "id": "2026-12-11-2340-01",
-          "category": "world",
-          "title": "スペースX、米国家偵察局の機密衛星「NROL-53」をファルコン9で打ち上げ　第1段は15回目の飛行",
-          "summary": "スペースXは日本時間11日午後11時（米西部時間午前6時）ごろ、米カリフォルニア州のヴァンデンバーグ宇宙軍基地からファルコン9ロケットで、米国家偵察局（NRO）の「NROL-53」ミッションを打ち上げました。打ち上げは当初10日の予定でしたが、24時間延期されていました。\n\nスペースXの公式ページによると、第1段ブースターは今回が15回目の飛行で、以前にSentinel-6BやNROL-136などを打ち上げており、打ち上げ後は基地内の着陸地点LZ-4への帰還が予定されています。搭載物は機密扱いで詳細は公表されていませんが、宇宙専門メディアは打ち上げの軌道傾斜角から、逆行軌道に向かうレーダー画像衛星の可能性を指摘しています（推測の域を出ません）。民間の再使用ロケットが政府の偵察衛星を継続的に運ぶ体制が定着しつつあることを示す打ち上げです。",
-          "sources": [
-            {
-              "name": "SpaceX（公式ミッションページ）",
-              "url": "https://www.spacex.com/launches/nrol53"
-            },
-            {
-              "name": "Space Rocket Now",
-              "url": "https://spacerightnow.com/launches/falcon-9-block-5-nrol-53"
-            },
-            {
-              "name": "UchUchU（打ち上げ一覧）",
-              "url": "https://uchuchu.tech/launches/2026-12/"
-            }
-          ],
-          "publishedAt": "2026-12-11T23:00:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "imageUrl": "https://www.spacex.com/assets/images/share.jpg"
-        },
-        {
-          "id": "2026-12-11-2340-02",
-          "category": "business",
-          "title": "AI金融ツールのRogo、シリーズEで4億ドルを調達　評価額37.5億ドル、年間経常収益は1億ドル超",
-          "summary": "投資銀行などに向けたAI金融分析ツールを手がける米スタートアップのRogoは、ベッセマー・ベンチャー・パートナーズとゼネラル・カタリストが主導するシリーズEで4億ドルを調達し、評価額が37.5億ドルになったと発表しました。4月に発表した1.6億ドルのシリーズC（評価額は約20億ドルと報じられていました）から8カ月での調達です。\n\n同社によると、年間経常収益（ARR）は1億ドルを超え、1月からほぼ6倍に伸びました。顧客は500社超で、ロスチャイルドやジェフリーズ、ラザード、野村などが含まれます。既存投資家のセコイアやスライブ・キャピタルのほか、パーシング・スクエアなども参加しました。生成AIの企業向け市場で、実際の契約収益に裏づけられた成長が投資家の判断材料になっていることを示す事例です。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
-            },
-            {
-              "name": "PR Newswire（Rogo発表）",
-              "url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html"
-            },
-            {
-              "name": "Axios Pro",
-              "url": "https://www.axios.com/pro/fintech-deals/2026/12/10/rogo-400-million-series-e"
-            }
-          ],
-          "publishedAt": "2026-12-11T06:09:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/Raising-money.jpg?resize=1200,829"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-2310",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T23:10:00+09:00",
-      "markets": "日経平均（11日大引け）5万7564円（−3.76%）、ドル円161円18銭前後（22時50分）、米10年債利回り4.89〜4.90%台、NY原油は77ドル台。",
-      "highlight": "JTと米アルトリア、英インペリアル・ブランズへの共同買収提案へ　5兆円超",
-      "articles": [
-        {
-          "id": "2026-12-11-2310-01",
-          "category": "business",
-          "title": "JTと米アルトリア、英インペリアル・ブランズに共同で買収提案へ　地域で事業を分け合う案、時価総額5兆円超",
-          "summary": "日本たばこ産業（JT）が、米国で「マルボロ」を扱うアルトリア・グループと共同で、英たばこ大手インペリアル・ブランズに年内にも買収提案をする方針を固めたと、日本経済新聞が11日に報じました。ロイターによると、日経アジアは関係者の話として、提案は早ければ今月中に出る可能性があり、事業を地域ごとに分ける案が検討されていると伝えています。\n\n報道では、JTが米州やアフリカ、アジアなど、アルトリアが欧州や流通事業を取得する案が軸とされています。2社は財務負担を抑え、各国・地域の競争法に抵触しないようにする狙いだとされています。インペリアルの時価総額は10日のロンドン市場終値で約265億ポンド（約5兆円超）です。ロイターによると、同社株は11日に約3%上昇しました。\n\nアルトリアは先月、インペリアルへの買収提案を検討していると公表しており、英国の買収ルールでは12月24日までに正式提案をするか断念するかを決める必要があります。JT、インペリアルはコメントを控えており、現時点では報道段階で、条件や価格は確定していません。",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC27AUO0X21C26A1000000/"
-            },
-            {
-              "name": "Reuters（investing.com転載）",
-              "url": "https://www.investing.com/news/stock-market-news/altria-japan-tobacco-plan-joint-takeover-bid-for-uks-imperial-brands-nikkei-asia-reports-5081998"
-            },
-            {
-              "name": "Nikkei Asia",
-              "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner"
-            }
-          ],
-          "publishedAt": "2026-12-11T19:00:00+09:00",
-          "topics": [],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4018399011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=dc963c0868ccd68c0a35d6fad81ba178"
-        },
-        {
-          "id": "2026-12-11-2310-02",
-          "category": "markets",
-          "title": "米株先物は小動き、AI関連の急落後にチップ株が反発　利上げ警戒は残る",
-          "summary": "ロイターによると、11日の米国市場は寄り付き前、株価指数先物が小動きでした。10日はAI向けインフラの資金調達への懸念から主要3指数がそろって約3%下落し、この日はマイクロン（+2.9%）やブロードコム（+1.4%）など半導体株が寄り前に一部値を戻しました。午前8時14分（米東部時間）時点で、ダウ先物は45ドル安（−0.09%）、S&P500先物はほぼ横ばい、ナスダック100先物は0.24%高でした。\n\n市場では、AIの建設・データセンター投資を支える債務への不安が続いています。エヌビディア出資の英エヌスケールが米国のデータセンター建設を一時停止したことなども材料視されています。また、FRBのウォーシュ議長が前日の0.25ポイント利上げ後にインフレは「高すぎる」と述べ、2027年も利上げが続くとの観測が根強い状況です。11月の米CPIは前年比3.7%上昇でした。\n\n個別では、ゲームストップが株式数を2倍超に増やす計画で13.8%下落、RHは決算が予想を下回り6.9%下げました。一方、JPモルガンが投資判断を上げたエアビーアンドビーとロブロックスは上昇しました。原油は米下院のイラン戦争制限決議を受けて5%超下げています。主要指数は週間で大幅安となる見通しです。",
-          "sources": [
-            {
-              "name": "Reuters（investing.com転載）",
-              "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
-            },
-            {
-              "name": "日本経済新聞 外為17時",
-              "url": "https://www.nikkei.com/article/DGXZQOFL115W00R11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-11T22:14:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9484,6 +9479,15 @@
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
+      "id": "ukraine-ceasefire-attacks",
+      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
+      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
+      "category": "world",
+      "updatedAt": "2026-12-14T22:16:00+09:00",
+      "articleCount": 19,
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
       "id": "israel-new-government",
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決め、ネタニヤフ氏のリクードは政治的に偏っていると批判しています。EUのカラス上級代表は近くイスラエルを訪れる予定です。",
@@ -9520,21 +9524,12 @@
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
-      "category": "world",
-      "updatedAt": "2026-12-14T17:50:00+09:00",
-      "articleCount": 18,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
-    },
-    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。12日の米国株では半導体株などが買い戻され、ナスダックとS&P500は反発しました。FRB高官からは2027年の追加利上げに言及する発言も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-14T17:10:00+09:00",
-      "articleCount": 16,
+      "articleCount": 15,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
