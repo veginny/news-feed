@@ -259,7 +259,7 @@
           ],
           "storyId": "ukraine-ceasefire-attacks",
           "id": "2026-12-14-1945-01",
-          "imageUrl": "https://www.globalbankingandfinance.com/i/cloud-62d26a8f-2ab9-4182-a427-dbcadff7b502/width=1200,height=630,quality=80,format=auto,fit=cover/"
+          "imageUrl": "https://en.apa.az/storage/news/2026/december/14/big/6b1fab23910cc6b1fab23910cd17972375396b1fab23910ca6b1fab23910cb.jpg"
         },
         {
           "category": "domestic",
@@ -279,7 +279,7 @@
           "topics": [
             "politics"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91071/20261214de91071_E0000004054_1_l.jpg",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91077/20261214de91077_E0000272931_1_l.jpg",
           "id": "2026-12-14-1945-02"
         },
         {
@@ -300,7 +300,7 @@
           "topics": [
             "security"
           ],
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000004001/10014627/2048",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91356/20261214de91356_E0000273627_1_l.jpg",
           "id": "2026-12-14-1945-03"
         }
       ]
@@ -670,13 +670,17 @@
             {
               "name": "ITmedia NEWS",
               "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/"
+            },
+            {
+              "name": "ITPro",
+              "url": "https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption"
             }
           ],
           "publishedAt": "2026-12-14T15:16:00+09:00",
           "topics": [
             "software"
           ],
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000004007/10014668/2048",
+          "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZumXBeY7CSrC287cDeWJWN-1200-80.jpg",
           "id": "2026-12-14-1604-02"
         },
         {
@@ -691,6 +695,10 @@
             {
               "name": "24 News HD（AFP）",
               "url": "https://www.24newshd.tv/14-Dec-2026/tanker-struck-strait-hormuz"
+            },
+            {
+              "name": "Arab Times",
+              "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-off-oman-coast/"
             }
           ],
           "publishedAt": "2026-12-14T12:05:00+09:00",
@@ -700,7 +708,7 @@
           ],
           "storyId": "iran-war-hormuz-oil",
           "id": "2026-12-14-1604-03",
-          "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/9fcad562-76f1-4b6e-9af7-679523e3985c.webp"
+          "imageUrl": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/14/thumbs/400x400/153874.jpg"
         },
         {
           "category": "domestic",
@@ -821,6 +829,10 @@
             {
               "name": "山陰中央新報（Beloud）",
               "url": "https://www.beloud.com/news/152277135"
+            },
+            {
+              "name": "nippon.com（時事通信）",
+              "url": "https://www.nippon.com/ja/articles/-/58876"
             }
           ],
           "publishedAt": "2026-12-14T14:08:00+09:00",
@@ -829,7 +841,7 @@
           ],
           "storyId": "consumption-tax-cut",
           "id": "2026-12-14-1425-01",
-          "imageUrl": "https://sanin-chuo.ismcdn.jp/mwimgs/c/e/-/img_ce8a5e37206b223454e1667d774ebad11232859.png"
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/0/d/1200wm/img_0d684386b580c76e59e47cd4577f9f2777542.jpg"
         },
         {
           "category": "world",
@@ -843,6 +855,10 @@
             {
               "name": "民視新聞",
               "url": "https://www.ftvnews.com.tw/news/detail/2026C14W0337"
+            },
+            {
+              "name": "Fox News",
+              "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
             }
           ],
           "publishedAt": "2026-12-14T14:11:00+09:00",
@@ -850,7 +866,7 @@
             "china",
             "disaster"
           ],
-          "imageUrl": "https://cdn.ftvnews.com.tw/manasystem/FileData/News/916e2bb7-6a20-4594-985c-deeb7e8a8ed0.jpg",
+          "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg",
           "id": "2026-12-14-1425-02"
         },
         {
