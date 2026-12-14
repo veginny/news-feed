@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:25:00+09:00",
+  "updatedAt": "2026-12-14T15:28:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,56 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-1528",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T15:28:42+09:00",
+      "articles": [
+        {
+          "id": "2026-12-14-1528-01",
+          "category": "world",
+          "title": "中国で服役のアステラス製薬社員が帰国、刑期満了で出所",
+          "summary": "中国で拘束されていたアステラス製薬の日本人社員が14日、刑期を終えて出所し、日本に帰国した。在中国日本大使館が帰国を明らかにした。男性は2023年3月に北京で拘束され、中国の裁判所でスパイ罪により実刑判決を受けていた。",
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://smart.asahi.com/v/article/ASVDG151WVDGUHBI01MM.php"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3155187"
+            },
+            {
+              "name": "広島ホームテレビ",
+              "url": "https://www.home-tv.co.jp/news/content/?news_id=000555024"
+            }
+          ],
+          "publishedAt": "2026-12-14T12:57:00+09:00",
+          "topics": [
+            "china",
+            "diplomacy"
+          ]
+        },
+        {
+          "id": "2026-12-14-1528-02",
+          "category": "business",
+          "title": "JCRファーマの希少疾患薬、日本創薬支援が国内事業化に最大15億円",
+          "summary": "JCRファーマは14日、デュシェンヌ型筋ジストロフィー治療薬givinostatの国内事業化に向け、日本創薬支援と資金面での協力を始めたと発表した。日本政策投資銀行が設立した日本創薬支援は、承認取得や販売開始に向けた費用の一部として最大15億円を拠出する予定。JCRファーマは2026年内の国内承認申請を目指す。",
+          "sources": [
+            {
+              "name": "JCRファーマ",
+              "url": "https://www.jcrpharm.co.jp/news/002571.html"
+            },
+            {
+              "name": "適時開示情報（MONEY BOX）",
+              "url": "https://moneybox.jp/disclosure/article.php?id=1300751&src=tdnet"
+            }
+          ],
+          "publishedAt": "2026-12-14T13:00:00+09:00"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-1425",
       "edition": "update",
