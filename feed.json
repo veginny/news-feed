@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:50:00+09:00",
+  "updatedAt": "2026-12-15T03:07:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,46 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0307",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T03:07:01+09:00",
+      "markets": "",
+      "highlight": "佐藤琢磨、2027年のインディ500参戦決定　新チームで3勝目に挑む",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "佐藤琢磨、2027年のインディ500参戦決定　新チームで3勝目に挑む",
+          "summary": "米ドレイヤー＆レインボールド・レーシングは14日、2027年のインディアナポリス500マイル（インディ500）に佐藤琢磨が参戦すると発表しました。佐藤はホンダエンジンを搭載する23号車に乗り、同チームからコナー・デイリーとともに出場します。佐藤は2017年に日本人で初めてこのレースを制し、2020年にも優勝しました。2027年の決勝は現地時間5月30日で、佐藤は自身3度目の優勝を目指します。\n\n資料写真：2017年のインディ500で優勝した佐藤琢磨。Taka anzai／CC BY-SA 4.0（縮小のみ）。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2068646"
+            },
+            {
+              "name": "Motorsport.com",
+              "url": "https://au.motorsport.com/indycar/news/takuma-sato-chases-third-indy-500-title-with-dreyer-reinbold-racing-in-2027/10882776/"
+            },
+            {
+              "name": "インディアナポリス・モーター・スピードウェイ",
+              "url": "https://www.indianapolismotorspeedway.com/news-multimedia/news/2026/12/14/12-14-sato-500-news"
+            },
+            {
+              "name": "写真：Taka anzai（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Takuma_Sato_at_Indy500_2017.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-14T23:15:00+09:00",
+          "topics": [
+            "mobility",
+            "us"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Takuma_Sato_at_Indy500_2017.jpg/960px-Takuma_Sato_at_Indy500_2017.jpg",
+          "id": "2026-12-15-0307-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0250",
       "edition": "update",
