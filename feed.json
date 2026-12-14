@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T22:45:00+09:00",
+  "updatedAt": "2026-12-14T23:06:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,82 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-2306",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T23:06:12+09:00",
+      "markets": "",
+      "highlight": "カナダの11月消費者物価、2.4％上昇に鈍化　ガソリン値下がりが寄与",
+      "articles": [
+        {
+          "id": "2026-12-14-2306-01",
+          "title": "カナダの11月消費者物価、2.4％上昇に鈍化　ガソリン値下がりが寄与",
+          "category": "markets",
+          "publishedAt": "2026-12-14T22:30:00+09:00",
+          "topics": [
+            "rates_fx",
+            "energy"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Petro-Canada_Gas_Station_at_Queen_and_Walnut_in_Toronto%2C_August_26_2026.jpg/960px-Petro-Canada_Gas_Station_at_Queen_and_Walnut_in_Toronto%2C_August_26_2026.jpg",
+          "summary": "カナダ統計局が14日に発表した11月の消費者物価指数は、前年同月比で2.4％上昇した。10月の3.1％より伸びが鈍り、市場予想の2.6％も下回った。前月比では0.6％低下し、ロイターによると4年近くで最大の低下幅だった。\n\nガソリン価格の下落が、物価全体の伸びを抑えた。ウォール・ストリート・ジャーナルによると、ガソリン価格は前月比13.6％下がった一方、前年同月比では11.1％高かった。\n\n写真：トロントの給油所（2026年8月の資料写真）。Dillan Payne／CC BY-SA 4.0／縮小のみ。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://new.streetinsider.com/Reuters/Canada%27s%2Bannual%2Binflation%2Brate%2Bfalls%2Bsharply%2Bto%2B2.4%25%2Bin%2BNovember/27469848.html"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/economy/central-banking/canada-inflation-cools-to-2-4-in-november-6a99997c"
+            },
+            {
+              "name": "写真：Dillan Payne（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Petro-Canada_Gas_Station_at_Queen_and_Walnut_in_Toronto,_August_26_2026.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-2306-02",
+          "title": "英投資サービスAJ Bell、一部顧客の情報に第三者がアクセス",
+          "category": "tech",
+          "publishedAt": "2026-12-14T21:07:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "summary": "英国のオンライン投資サービスAJ Bellは14日、一部の顧客情報に権限のない第三者がアクセスできる状態になっていたと明らかにした。同社は影響を受けた顧客への連絡を進めており、対象人数は明らかにしていない。顧客の資金や投資資産は保全されていると説明した。\n\nITVによると、同社は対応のため週末に一部のオンラインサービスを止めたが、現在は再開している。同社は英国の情報保護当局や金融行為監督機構などと連携し、詳しい状況を調べている。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/uk/uks-aj-bell-hit-by-customer-data-breach-2026-12-14/"
+            },
+            {
+              "name": "ITV News",
+              "url": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-2306-03",
+          "title": "英デジタル銀行モンゾが5億ドル調達、評価額94億ドルに",
+          "category": "business",
+          "publishedAt": "2026-12-14T20:02:00+09:00",
+          "topics": [
+            "startups"
+          ],
+          "summary": "英国のデジタル銀行モンゾは14日、新たに5億ドルを調達したと発表した。今回の資金調達で評価額は94億ドルとなり、2024年10月の約59億ドルを上回った。ロイターによると、同行の顧客数は約1700万で、このうち約100万が事業者向け口座の顧客だ。\n\n調達資金は欧州での事業拡大などに充てる。アイリッシュ・タイムズによると、同行はアイルランドの銀行免許を取得しており、ダブリンの子会社を足がかりに欧州への展開を進めている。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/"
+            },
+            {
+              "name": "アイリッシュ・タイムズ",
+              "url": "https://www.irishtimes.com/business/financial-services/2026/12/14/monzos-value-hits-94bn-in-funding-raised-partly-to-expand-in-eu-through-dublin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-2245",
       "edition": "update",
