@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:00:00+09:00",
+  "updatedAt": "2026-12-14T20:03:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -121,7 +121,7 @@
           "id": "2026-12-14-2000-01",
           "category": "domestic",
           "title": "織田作之助賞に西川美和さんの小説「わたしの知らない子どもたち」",
-          "summary": "第43回織田作之助賞の受賞作が14日に決まり、映画監督の西川美和さんが書いた「わたしの知らない子どもたち」が選ばれた。戦争が終わった直後の日本を舞台に、戦災で親を失った子どもたちの生き方を描く。西川さん自身が監督し、今年公開した同名映画の原案となった小説だ。\n\n同賞は新鋭の作家が刊行した小説を対象とし、今回は5作品が最終候補に残った。賞金は100万円で、贈呈式は2027年3月3日に大阪市で行われる。",
+          "summary": "第43回織田作之助賞の受賞作が14日に決まり、映画監督の西川美和さんが書いた「わたしの知らない子どもたち」が選ばれた。戦争が終わった直後の日本を舞台に、戦災で親を失った子どもたちの生き方を描く。西川さん自身が監督し、今年公開した同名映画の原案となった小説だ。\n\n同賞は新鋭の作家が刊行した小説を対象とし、今回は5作品が最終候補に残った。賞金は100万円で、贈呈式は2027年3月3日に大阪市で行われる。\n\n写真：西川美和さん（2026年9月、トロント国際映画祭）。撮影：Kacy Bao／CC BY-SA 4.0／縮小のみ。",
           "publishedAt": "2026-12-14T18:40:00+09:00",
           "sources": [
             {
@@ -135,8 +135,17 @@
             {
               "name": "埼玉新聞",
               "url": "https://www.saitama-np.co.jp/articles/227730"
+            },
+            {
+              "name": "写真の出典（Wikimedia Commons）",
+              "url": "https://commons.wikimedia.org/wiki/File:Miwa_Nishikawa_at_2026_Toronto_International_Film_Festival_3.jpg"
+            },
+            {
+              "name": "写真のライセンス",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/"
             }
-          ]
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Miwa_Nishikawa_at_2026_Toronto_International_Film_Festival_3.jpg/960px-Miwa_Nishikawa_at_2026_Toronto_International_Film_Festival_3.jpg"
         }
       ]
     },
@@ -230,7 +239,7 @@
           "id": "2026-12-14-1904-01",
           "category": "domestic",
           "title": "日本プロサッカー選手会が30周年、都内で記念式典",
-          "summary": "日本プロサッカー選手会は14日、設立30周年の記念式典を東京都内で開いた。共同通信によると、吉田麻也会長や歴代会長、現役選手ら約200人が出席した。\n\n選手会は1996年に設立された。選手に関わるルールづくりや社会貢献活動に取り組んでいる。",
+          "summary": "日本プロサッカー選手会は14日、設立30周年の記念式典を東京都内で開いた。共同通信によると、吉田麻也会長や歴代会長、現役選手ら約200人が出席した。\n\n選手会は1996年に設立された。選手に関わるルールづくりや社会貢献活動に取り組んでいる。\n\n写真：吉田麻也会長（2018年撮影、式典当日ではありません）。撮影：Светлана Бекетова／CC BY-SA 3.0／加工なし。",
           "publishedAt": "2026-12-14T17:55:00+09:00",
           "topics": [
             "soccer"
@@ -243,8 +252,17 @@
             {
               "name": "日本プロサッカー選手会",
               "url": "https://www.j-pfa.or.jp/about/"
+            },
+            {
+              "name": "写真の出典（Wikimedia Commons）",
+              "url": "https://commons.wikimedia.org/wiki/File:Maya_Yoshida_2018.jpg"
+            },
+            {
+              "name": "写真のライセンス",
+              "url": "https://creativecommons.org/licenses/by-sa/3.0/"
             }
-          ]
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maya_Yoshida_2018.jpg"
         }
       ]
     },
