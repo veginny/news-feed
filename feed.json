@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T20:45:00+09:00",
+  "updatedAt": "2026-12-14T21:05:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,88 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-2105",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T21:05:06+09:00",
+      "markets": "",
+      "highlight": "インドの11月消費者物価、6.17％上昇　中銀の許容上限を2カ月連続で超過",
+      "articles": [
+        {
+          "id": "2026-12-14-2105-01",
+          "category": "markets",
+          "title": "インドの11月消費者物価、6.17％上昇　中銀の許容上限を2カ月連続で超過",
+          "summary": "インド統計・計画実施省が14日に発表した11月の消費者物価指数は、前年同月比6.17％上昇した。伸び率は10月の6.09％から上がったが、ロイターがまとめた市場予想の6.30％は下回った。食品の物価上昇率は10月の8.94％から11月は9.04％に上がった。\n\nインド準備銀行が許容する上限の6％を超えるのは、新しい指数で2カ月連続。同行は今月すでに政策金利を0.5ポイント引き上げており、物価の伸びが鈍るかが今後の焦点になる。\n\n写真：インド・デリーの青果市場（2020年の資料写真）。Fowler&fowler／CC BY-SA 4.0／加工なし。",
+          "publishedAt": "2026-12-14T19:30:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Produce_Market_in_Delhi.jpg",
+          "sources": [
+            {
+              "name": "インド政府報道局",
+              "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&lang=2&reg=48"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/india/indias-november-retail-inflation-617-on-year-2026-12-14/"
+            },
+            {
+              "name": "写真：Fowler&fowler（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Produce_Market_in_Delhi.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-2105-02",
+          "category": "domestic",
+          "title": "甲府の豚熱、県が約1600頭すべてを処分へ　対象を一部から拡大",
+          "summary": "山梨県は、豚熱が確認された甲府市の養豚場で飼育されている約1600頭すべてを殺処分する方針に切り替えた。当初は子豚約650頭と症状のある豚に対象を絞る予定だったが、国との協議を経て全頭に拡大した。福島放送が配信した報道によると、14日午後2時までに802頭の処分が済んだ。\n\n県内の養豚場で豚熱が確認されたのは2021年以来。今回の全頭処分は、13日の発生確認後に取られた追加措置となる。",
+          "publishedAt": "2026-12-14T19:25:00+09:00",
+          "sources": [
+            {
+              "name": "テレビ山梨",
+              "url": "https://newsdig.tbs.co.jp/articles/uty/3156135?display=1"
+            },
+            {
+              "name": "福島放送",
+              "url": "https://www.kfb.co.jp/news/article/17132032"
+            },
+            {
+              "name": "農林水産省（発生発表）",
+              "url": "https://www.maff.go.jp/j/press/syouan/douei/261213.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-2105-03",
+          "category": "domestic",
+          "title": "食料品の消費減税、片山財務相「見直しで1兆円超の財源」",
+          "summary": "片山さつき財務相は14日、補助金や基金、税の優遇措置などの見直しで、1兆円を超える財源を確保できるとの見通しを示した。同日成立した食料品の消費税減税の財源に充てる考えだ。減税は2027年4月から2年間、対象の税率を8％から1％に引き下げる。\n\n日テレの報道によれば、政府は年間約5兆円の税収減を見込み、税収の上振れや税外収入なども組み合わせる方針を示してきた。見直しで得られる金額は財務相が示した見通しで、実績ではない。\n\n写真：片山財務相（2025年10月22日の会見）。財務省／CC BY 4.0／加工なし。",
+          "publishedAt": "2026-12-14T18:06:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "storyId": "consumption-tax-cut",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Satsuki_Katayama_20251022_kaiken.jpg",
+          "sources": [
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.livedoor.com/article/detail/33057679/"
+            },
+            {
+              "name": "熊本朝日放送",
+              "url": "https://www.kab.co.jp/news/article/17131991"
+            },
+            {
+              "name": "写真：財務省（CC BY 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Satsuki_Katayama_20251022_kaiken.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-2045",
       "edition": "update",
@@ -9151,230 +9233,6 @@
       ]
     },
     {
-      "id": "2026-12-11-2105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T21:05:00+09:00",
-      "markets": "",
-      "highlight": "防衛費、2027〜31年度は「70兆円弱」で最終調整　高市首相が財源検討を指示、増税は当面見送り",
-      "articles": [
-        {
-          "id": "2026-12-11-2105-01",
-          "category": "domestic",
-          "title": "防衛費、2027〜31年度は「70兆円弱」で最終調整　高市首相が財源検討を指示、増税は当面見送り",
-          "summary": "政府は、月内に改定する安全保障関連3文書で最大の焦点となる2027〜31年度の防衛費総額を、70兆円弱とする方向で最終調整に入りました。現行計画は43兆円です。時事通信によると、高市首相は11日、片山財務相や小泉防衛相らを官邸に呼び、財源などの検討を指示しました。NHKによると、会談は午後8時すぎから約20分間でした。\n\n財源には歳出改革、税外収入、財政投融資の活用、建設国債の発行などが想定され、首相は消費税減税との整合性から増税を当面見送る考えとされています。防衛費に関連経費を加えた安保関連費は、2031年度にGDP比3％へ引き上げる方針です。一方、読売新聞は同日朝刊で「60兆円台半ば」、テレビ朝日は「60兆円台後半」と伝えており、報道で金額に幅があります。維新は70兆円以上を要望し、財務省は財源面から慎重だったと報じられています。政府は18日の閣議決定を目指しており、最終的な総額と財源の説明が注目されます。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121101145"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90193"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261211-GYT1T00017/"
-            }
-          ],
-          "publishedAt": "2026-12-11T19:35:00+09:00",
-          "topics": [
-            "politics",
-            "security"
-          ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261211at64S_o.jpg",
-          "storyId": "defense-budget-66t"
-        },
-        {
-          "id": "2026-12-11-2105-02",
-          "category": "business",
-          "title": "日産、米国3工場に約14億ドル（約2250億円）を投資　ハイブリッド車やSUV、ピックアップの現地生産を拡大",
-          "summary": "日産自動車は11日、米テネシー州のスマーナ工場とデカード工場に計約7億ドル、ミシシッピ州のキャントン工場に約7億ドルの計約14億ドルを投資すると発表しました。2030年までに両州で約1500人の新規雇用を見込みます。\n\nスマーナ工場では2027年夏に新型「ローグ」のガソリン車、2028年夏にe-POWER搭載のハイブリッド（HV）版の生産を始める予定です。デカード工場ではe-POWERとV6のHV用パワートレインを手がけ、キャントン工場は2029年夏発売予定の「エクステラ」や次世代「フロンティア」など日産・インフィニティのフレーム車5車種の拠点になります。CNBCによると、エクステラの生産開始は当初の2028年後半から2029年夏へ遅らせます。\n\n時事通信は、トランプ米政権の高関税政策で米国向け輸出の採算が悪化するなか、現地生産を増やし収益基盤を強化する狙いと伝えています。日経新聞によると、日産は米国でHVの投入が競合に遅れており、新型ローグでの巻き返しを図ります。",
-          "sources": [
-            {
-              "name": "日産自動車（発表）",
-              "url": "https://global.nissannews.com/ja-JP/releases/261211-02-j"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121101414"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC119TH0R11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-11T20:33:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://wieck-nissanao-production.s3.amazonaws.com/photos/e66bb773beb9d148a5e38d6b39973ba49b5c5754/thumbnail-720x404.jpg"
-        },
-        {
-          "id": "2026-12-11-2105-03",
-          "category": "business",
-          "title": "SOMPOホールディングス、田尻克至副社長が社長に昇格へ　来年4月1日付、奥村社長は会長",
-          "summary": "SOMPOホールディングスは11日、田尻克至副社長（59）が2027年4月1日付で社長兼グループCEOに昇格する人事を発表しました。奥村幹夫社長は代表権のない会長に就きます。NHKや時事通信、産経新聞などが伝えました。\n\n時事通信は、社内改革にめどがついたことを背景の一つとして報じています。日経新聞によると、田尻氏は海外M&Aについて、事業の多角化を狙った案件を発掘していく考えを示しました。損保大手では不正や業務運営の見直しが相次いだ経緯があり、新体制がグループの収益拡大と企業統治をどう進めるかが今後の注目点です。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261211de90429"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121100739"
-            },
-            {
-              "name": "産経新聞",
-              "url": "https://www.sankei.com/article/20261211-IMH2RCZAB5ODBJWDIEDNV2DJIY/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUB111TG0R11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-11T20:22:00+09:00",
-          "topics": [],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de90429/20261211de90429_E0000267713_1_l.jpg"
-        },
-        {
-          "id": "2026-12-11-2105-04",
-          "category": "world",
-          "title": "仏ルコルニュ首相、不信任案2件を否決で乗り切る　賛成125票と172票、可決に必要な288票に届かず",
-          "summary": "フランスのルコルニュ首相は11日、国民議会で社会保障予算を採決なしで通す憲法49条3項の発動を受けた2件の内閣不信任案の採決に臨み、いずれも否決されました。フランス24によると、極左「不服従のフランス」などの案は賛成125票、社会党の案は172票で、可決に必要な288票に届きませんでした。\n\n議会最大会派の国民連合（RN）は両案を支持しませんでした。同党は年金を物価に連動させる要求が通ったことを評価しましたが、その譲歩で40億ユーロ超の歳出削減が消えています。RNは年金受給者への税控除の維持などさらに求めており、今後の予算採決での不信任を排除していません。首相は国家予算でも再び49.3を使う見通しで、追加の不信任案が出る可能性があります。財務相は成長率見通しを2026年0.2％、2027年0.5％に下方修正し、赤字目標の達成にはさらに30億〜40億ユーロが必要としています。",
-          "sources": [
-            {
-              "name": "FRANCE 24",
-              "url": "https://www.france24.com/en/france/20261211-french-pm-faces-confidence-vote-amid-a-bid-to-ram-through-2027-budget"
-            },
-            {
-              "name": "RTL",
-              "url": "https://www.rtl.fr/actu/politique/sebastien-lecornu-sauve-les-deux-motions-de-censure-de-la-gauche-rejetees-par-l-assemblee-nationale-7900706247"
-            },
-            {
-              "name": "The Local France",
-              "url": "https://www.thelocal.fr/20261211/french-pm-survives-no-confidence-votes-but-more-to-come"
-            }
-          ],
-          "publishedAt": "2026-12-11T20:24:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://images.rtl.fr/~c/2000v2000/rtl/www/1871459-l-assemblee-nationale-lors-du-vote-du-budget-de-la-secu-le-9-decembre-2025.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-11-2045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-11T20:45:00+09:00",
-      "markets": "",
-      "highlight": "キーウ中心部で車が爆発、4人死亡　当局は「テロ行為」として捜査、同日の露軍ミサイル攻撃とは別と市長",
-      "articles": [
-        {
-          "id": "2026-12-11-2045-01",
-          "category": "world",
-          "title": "キーウ中心部で車が爆発、4人死亡　当局は「テロ行為」として捜査、同日の露軍ミサイル攻撃とは別と市長",
-          "summary": "11日、ウクライナの首都キーウ中心部のヴェリカ・ジトミルスカ通りで車が爆発し、キーウ市警によると4人が死亡しました。ウクライナ当局者の話として、ほかに女性1人が負傷し、外来で治療を受けたとクリチコ市長がテレグラムで明らかにしました。車2台が燃え、周辺の建物も被害を受けています。\n\nキーウ市長は、この爆発に空襲警報は出ておらず、同日にあったロシア軍の攻撃とは関係がないと説明しました。検察は「死者を出したテロ行為」として捜査を開始し、保安庁（SBU）が担当しています。BBCは標的を狙った攻撃とみられると伝えていますが、当局は死亡した人の身元を公表しておらず、狙われた人物や実行者は確認されていません。ウクライナ情報機関は、第56旅団の司令官が死亡したとの報道を否定したと同局は報じています。\n\nキーウでは同じ日の未明にも弾道ミサイル攻撃があり、市内で2人が死亡、南橋が被害を受けたと当局が発表しています。今後は爆発の原因と標的、身元の特定が焦点です。",
-          "sources": [
-            {
-              "name": "Interfax-Ukraine",
-              "url": "https://en.interfax.com.ua/news/general/1250839.html"
-            },
-            {
-              "name": "ウクライナ検察総局",
-              "url": "https://gp.gov.ua/en/posts/vibux-u-centri-kijeva-kvalifikovano-yak-terakt-rozpocato-rozsliduvannya"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cm782y0v445do"
-            }
-          ],
-          "publishedAt": "2026-12-11T18:46:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "imageUrl": "https://media.interfax.com.ua/media/thumbs/images/2026/12/dqshp/V_JswlwyLMgR.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-11-2045-02",
-          "category": "business",
-          "title": "赤沢経産相、米SMR事業で「日本は事故の責任を負わない認識」　5500億ドル対米投資枠の最大400億ドル案件、責任の書面化が争点",
-          "summary": "赤沢亮正経済産業相は11日の記者会見で、対米投資枠5500億ドルの下で日本が資金を出す小型モジュール炉（SMR）事業について、「建設後に原発事故が起きた場合、日本側が責任を負うことはないと理解している」と述べました。ロイターが伝えています。\n\nこの事業は3月に発表され、米テネシー州とアラバマ州でGEベルノバ・日立のSMRを最大3ギガワット分建設する構想で、投資額は最大400億ドルです。ロイターによると、事故時の賠償責任は日米協議の争点になっています。英フィナンシャル・タイムズは、日本がSMRや重要鉱物案件への資金拠出要請に正式に抗議し、責任や事業の採算性で合意できていないと報じました。7月の同紙報道では、米商務省は口頭で国際協力銀行（JBIC）などに責任はないと説明した一方、日本側は法的拘束力のある書面での保証を求めていると伝えられていました。\n\nこの投資枠は、米国の対日関税を15%に下げた昨年の通商合意の一環です。今後は、責任の免除が文書で確認されるかが資金拠出の前提となる見通しです。",
-          "sources": [
-            {
-              "name": "ロイター（Yahoo!ファイナンス配信）",
-              "url": "https://finance.yahoo.com/energy/articles/japan-not-liable-accidents-us-093742210.html"
-            },
-            {
-              "name": "NEI Magazine（FT報道の紹介）",
-              "url": "https://www.neimagazine.com/news/japan-us-smr-deal-stalls/"
-            }
-          ],
-          "publishedAt": "2026-12-11T18:37:00+09:00",
-          "topics": [
-            "energy",
-            "us",
-            "politics"
-          ],
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/5d65bd9f8754dc7641d82251c4c475c68c5131c524fb6f3daf512dedcd677237/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F1e62d818b56839806bc94949c07977c1.jpg_up.jpg"
-        },
-        {
-          "id": "2026-12-11-2045-03",
-          "category": "world",
-          "title": "インドのモディ首相がカナダ訪問、10年ぶりの公式訪問で貿易協定の妥結を目指す　カーニー首相は集会を欠席、シク教徒団体は抗議",
-          "summary": "インドのモディ首相は11日、カナダ・トロントに到着しました。2015年以来となる公式訪問で、ロイターによると、両国は包括的経済連携協定（CEPA）の交渉妥結を目指しています。2国間の貿易を2030年までに700億カナダドルに引き上げる目標が示されています。\n\n両国関係は、2023年にシク教徒の活動家ニジャール氏が殺害された事件をめぐり悪化し、2年前に外交官の相互追放に至った経緯があります。カナダのカーニー首相は、トロントの屋内競技場で開かれるモディ氏の集会には出席しない一方、12日にオタワでモディ氏と会談する予定と伝えられています。\n\nカナダ国内のシク教徒団体は、インド政府に関連するとされる脅迫や暴力を理由に、貿易協定そのものに反対する抗議を計画しています。一方、集会には3万人超の参加が見込まれ、現地では歓迎と抗議の両方の反応が出ています。",
-          "sources": [
-            {
-              "name": "ロイター（StreetInsider配信）",
-              "url": "https://www.streetinsider.com/Reuters/Modi+to+seek+trade+deal+in+Canada+as+Carney+skips+rally+and+Sikhs+plan+protests/27464642.html"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/canada-india-modi-visit-carney-04764c626bb9d83a1aa1f2711492f429"
-            },
-            {
-              "name": "CBC",
-              "url": "https://www.cbc.ca/news/canada/toronto/modi-visit-peel-mixed-response-9.7456422"
-            }
-          ],
-          "publishedAt": "2026-12-11T20:04:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "imageUrl": "https://i.cbc.ca/ais/621fd6e7-bef5-4bc7-bffd-6c484e0f092c,1796952065230/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3BResize%3D620"
-        },
-        {
-          "id": "2026-12-11-2045-04",
-          "category": "tech",
-          "title": "ニュージーランド準備銀行、サイバー攻撃の恐れでウェブサイトを停止　決済システムへの影響はなし、豪州ではウールワースも被害",
-          "summary": "ニュージーランド準備銀行（中央銀行）は11日、「潜在的なサイバーセキュリティ上の脆弱性の悪用」から守るためとして、公式サイトを停止し、緊急情報の掲載用に臨時サイトを開設したと発表しました。サイトは作業が終わるまで停止が続く見通しです。\n\n同行は、影響はウェブサイトに限られ、決済・清算システムなど他のシステムには及んでいないと説明しています。RNZによると、豪州では小売大手ウールワースがサイバー攻撃でオンライン販売を停止するなど、企業や金融機関への攻撃が相次いでいます。ニュージーランド国家サイバーセキュリティセンターのロビンソン所長は、11月以降、攻撃の規模と巧妙さが増し、AIを使った攻撃を1日1件のペースで対応していると述べました。\n\n今回の原因や攻撃の有無は同行から詳しく示されておらず、復旧時期も未定です。",
-          "sources": [
-            {
-              "name": "RNZ",
-              "url": "https://www.rnz.co.nz/news/business/3167311/reserve-bank-sets-up-second-website-after-cyber-threat"
-            },
-            {
-              "name": "アナドル通信",
-              "url": "https://www.aa.com.tr/en/asia-pacific/new-zealand-central-bank-takes-website-offline-over-cyber-threat/4155272"
-            }
-          ],
-          "publishedAt": "2026-12-11T15:16:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://media.rnztools.nz/rnz/image/upload/s--_00ApCAd--/t_tohu-badge-facebook/f_auto/q_auto/4JZK4GJ_nsq_episode_image_reserve_bamk_png"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9552,12 +9410,21 @@
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
+      "id": "consumption-tax-cut",
+      "title": "消費税減税法と国会会期延長",
+      "summary": "飲食料品の消費税率を8%から1%に引き下げる法律が14日、参院本会議で可決・成立しました。法案は11日の参院特別委員会で否決されていましたが、本会議でわずかな差で可決されました。2027年4月から2年間実施され、所得に応じた現金給付「就業者負担軽減支援金」も創設されます。臨時国会の会期は23日までです。",
+      "category": "domestic",
+      "updatedAt": "2026-12-14T18:06:00+09:00",
+      "articleCount": 4,
+      "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01269629-fnn-000-2-thumb.jpg?exp=10800"
+    },
+    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。来週にはロシアとウクライナが捕虜を交換する予定です。一方で、ザポリージャ市のバス攻撃やキーウ中心部の爆発など、各地で死傷者の出る攻撃が続いています。",
       "category": "world",
       "updatedAt": "2026-12-14T17:50:00+09:00",
-      "articleCount": 19,
+      "articleCount": 18,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -9579,21 +9446,12 @@
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
-      "id": "consumption-tax-cut",
-      "title": "消費税減税法と国会会期延長",
-      "summary": "飲食料品の消費税率を8%から1%に引き下げる法律が14日、参院本会議で可決・成立しました。法案は11日の参院特別委員会で否決されていましたが、本会議でわずかな差で可決されました。2027年4月から2年間実施され、所得に応じた現金給付「就業者負担軽減支援金」も創設されます。臨時国会の会期は23日までです。",
-      "category": "domestic",
-      "updatedAt": "2026-12-14T14:08:00+09:00",
-      "articleCount": 3,
-      "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261211-01269629-fnn-000-2-thumb.jpg?exp=10800"
-    },
-    {
       "id": "defense-budget-66t",
       "title": "防衛費66.3兆円と財源議論",
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
       "category": "domestic",
       "updatedAt": "2026-12-14T10:46:00+09:00",
-      "articleCount": 6,
+      "articleCount": 5,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
