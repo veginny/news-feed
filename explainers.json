@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15T01:34:43+09:00",
+  "explainers": [
+    {
+      "id": "2026-12-14-ukraine-ceasefire",
+      "title": "解説：ウクライナ 年末年始の一時停戦 合意の中身と焦点",
+      "lead": "トランプ米大統領は12月11日、プーチン露大統領が年末年始（12月31日〜1月2日）とロシア正教会のクリスマス（1月6〜8日）の一時停戦に合意したと発表し、ロシア側も確認しました。ウクライナのゼレンスキー大統領も支持を表明し、双方1702人ずつの捕虜交換も予定されています。一方で、停戦の監視の仕組みは示されておらず、攻撃は続いています。",
+      "category": "world",
+      "topics": [
+        "diplomacy",
+        "security"
+      ],
+      "storyId": "ukraine-ceasefire-attacks",
+      "publishedAt": "2026-12-14T17:06:00+09:00",
+      "readingMinutes": 9,
+      "coverImage": {
+        "url": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2308443580_20261211-183613.jpg",
+        "credit": "Vladimir Gerdo（POOL／AFP via Getty Images）。掲載：キーウ・インディペンデント",
+        "sourceUrl": "https://kyivindependent.com/trump-to-release-russian-state-tv-reporter-detained-in-us-putin-says/"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "何が起きたか"
+        },
+        {
+          "type": "paragraph",
+          "text": "12月11日、トランプ氏はプーチン氏との電話協議の後、自身のSNSに、プーチン氏が「12月31日から1月2日まで、さらに1月6日から1月8日まで」の停戦に合意したと投稿しました（Euronews）。各停戦は午前0時1分に始まるとしましたが、どの時間帯かは示していません（KATV）。米国は12月24〜26日の停戦も求めており、双方が検討中だとしています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ロシアのウシャコフ大統領補佐官は、電話はロシア側の呼びかけで45分間行われ、停戦は「全戦線」で実施するプーチン氏の提案で、トランプ氏が「即座に支持した」と説明しました（タス通信、アナドル通信）。"
+        },
+        {
+          "type": "image",
+          "url": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2308443580_20261211-183613.jpg",
+          "caption": "クレムリンで「祖国英雄の日」の式典に出席するプーチン大統領（2026年12月9日）",
+          "credit": "Vladimir Gerdo（POOL／AFP via Getty Images）。掲載：キーウ・インディペンデント",
+          "sourceUrl": "https://kyivindependent.com/trump-to-release-russian-state-tv-reporter-detained-in-us-putin-says/"
+        },
+        {
+          "type": "paragraph",
+          "text": "ゼレンスキー氏はトランプ氏と約50分協議し、停戦を支持すると表明しました。「停戦の後に戦争に戻ることは避けたい」と述べ、詳細は実務チームで早急に詰めるとしています。協議にはウィトコフ、クシュナー両特使とルビオ国務長官、ウクライナ側のウメロフ氏も加わりました（キーウ・インディペンデント）。"
+        },
+        {
+          "type": "image",
+          "url": "https://i.abcnewsfe.com/a/efa629c1-6256-42e0-bda5-066b3c9655c5/wirestory_545cf38e4968ca9689ce69ba973835df_16x9.jpg?w=992",
+          "caption": "フィンランドのバンターで開かれた、ウクライナの市民保護と避難施設に関する首脳会合で発言するゼレンスキー大統領（2026年12月8日）",
+          "credit": "Roni Rekomaa（Lehtikuva via AP）。掲載：ABCニュース（AP配信）",
+          "sourceUrl": "https://abcnews.com/International/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138883749"
+        },
+        {
+          "type": "paragraph",
+          "text": "捕虜交換は双方1702人ずつ、計3404人です。トランプ氏は先月のアブダビでの協議で合意していたと説明し、ウシャコフ氏は12月15〜16日を目安に挙げました。ゼレンスキー氏は開戦以来最大の交換だとしています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "同じ11日、南部ザポリージャ市で市営バスが攻撃され、州知事によると20人が死亡、11人が負傷しました。同日にはミニバスも攻撃されています。ロシア側の説明は報じられていません（フロマドスケ）。"
+        },
+        {
+          "type": "image",
+          "url": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg",
+          "caption": "ロシア軍の攻撃で壊れたザポリージャの市営バス（2026年12月11日）",
+          "credit": "ウクライナ国家非常事態庁（Telegram）。掲載：キーウ・インディペンデント",
+          "sourceUrl": "https://kyivindependent.com/russian-attack-on-public-minibus-in-zaporizhzhia-kills-5-injures-7/"
+        },
+        {
+          "type": "paragraph",
+          "text": "首都キーウでも同じ11日、中心部のヴェリカ・ジトミルスカ通りで車が爆発し、警察によると4人が死亡しました。クリチコ市長は、空襲警報は出ておらず空からの攻撃とは関係がないと説明しています（インターファクス・ウクライナ）。13日には、ロシア国防省が南部オデーサの港と黒海上で、武器を積んだ貨物船3隻を夜間に攻撃したと発表しました（タス通信）。ウクライナ側がこの発表を認めたとの報道は、確認した範囲ではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "停戦の合意は、こうした攻撃が続く中で発表されました。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-14-ukraine-ceasefire-places.png",
+          "caption": "図3　事件や攻撃があった場所（編集部作成の概略図）"
+        },
+        {
+          "type": "heading",
+          "text": "背景・経緯"
+        },
+        {
+          "type": "paragraph",
+          "text": "今回の停戦は、米国の仲介による和平交渉の延長線上にあります。主な流れは次の図のとおりです。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-14-ukraine-ceasefire-timeline.png",
+          "caption": "図1　停戦までの主な動き（本記事の出典をもとに編集部作成）"
+        },
+        {
+          "type": "heading",
+          "text": "和平交渉：アブダビで捕虜交換に合意、領土は平行線"
+        },
+        {
+          "type": "paragraph",
+          "text": "ロシアとウクライナの直接交渉は、2月のジュネーブでの協議以来途絶えていました。11月10〜11日にアラブ首長国連邦（UAE）のアブダビで9カ月ぶりに開かれた3者協議では、米国からクシュナー、ウィトコフ両特使、ウクライナからウメロフ氏、ロシアからメジンスキー首席交渉官が出席しました（Euronews）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "この協議で合意したのは、大規模な捕虜交換の原則だけでした。クシュナー氏は「戦争で最大の人道的な捕虜の解放」と述べる一方、「双方の間にいまは信頼がない」とも語りました（アル・モニター）。今回発表された1702人ずつの交換は、このとき原則で合意した交換の規模を確定させたものだと、トランプ氏は説明しています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ロシアの交渉団は即時停戦を拒み、先に広い安全保障の取り決めを求めました。領土では、ウクライナがまだ支配するドンバス地方からの撤退を求めています。ゼレンスキー氏は、領土の判断は首脳レベルで行うべきだとしています（Euronews）。その後、トランプ氏とプーチン氏は11月に中国の深圳で会談しました（Euronews）。ロイターは、ウィトコフ特使が約2年にわたり交渉を試みてきたものの進展は小さく、プーチン氏が今週、戦闘を続けて支配地域を広げると表明したと伝えています（ロイター（The Star配信））。"
+        },
+        {
+          "type": "heading",
+          "text": "過去の短期停戦：10月の「エネルギー停戦」"
+        },
+        {
+          "type": "paragraph",
+          "text": "短期の停戦は今回が初めてではありません。キーウ・インディペンデントは、ウクライナが現在の前線での無条件の全面停戦を求めてきたのに対し、ロシアは祝日の短い停戦にだけ応じてきたと伝え、4月の復活祭停戦や10月のエネルギー停戦で違反があったとしています（キーウ・インディペンデント）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "10月11日、トランプ氏は双方がエネルギー施設への攻撃を止める部分的な停戦に合意したとSNSに投稿し、「破るな」と書きました。期間や細部は示されませんでした（NPR（KUOW配信））。翌12日、ゼレンスキー氏はロシアがハルキウの発電所やガス生産施設を攻撃したと非難しました。ロシアのペスコフ大統領報道官は、停戦に応じたかどうかには答えず「接触は続いている」と述べています（AP通信（アンカレッジ・デイリー・ニュース配信））。ラブロフ外相は、停戦はウクライナが態勢を立て直すための時間稼ぎだとして「休息に値しない」と語りました（NPR）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "トルコのデイリー・サバハによると、13日にはロシア国防省の発表からウクライナのエネルギー施設への言及が消え、ウクライナ側も2日間ロシアの製油所を攻撃していないと述べました。ただし、ロシアはこの停戦に応じたとは認めていません（デイリー・サバハ）。今回の年末年始の停戦では、ロシアのウシャコフ補佐官が日程と開始時刻を自ら説明しています。"
+        },
+        {
+          "type": "heading",
+          "text": "冬のエネルギー攻撃と民間人の被害"
+        },
+        {
+          "type": "paragraph",
+          "text": "停戦が議論される背景には、冬の電力不足があります。国連人権高等弁務官事務所（OHCHR）は6月の報告で、2025年10月〜26年3月に発電・送配電施設への攻撃が少なくとも423件、熱供給施設への攻撃が少なくとも74件あったとしました。2025年12月〜26年5月の民間人の死者は1272人、負傷者は6871人で、前年同期より40%多いとしています（国連ウクライナ）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "同じ報告は、ウクライナ側がロシア・ベルゴロド州の発電所を攻撃し、ロシア当局が一時的な停電が起きたと説明したことにも触れています。報告は、壊れた発電能力は次の冬までに元に戻せないとしており、国連の担当者は「攻撃が再開すれば、次の冬も同じか、それ以上の困難に直面する」と述べていました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ゼレンスキー氏は12月13日、ロシアが過去1週間にドローン約1740機、誘導爆弾約1500発、ミサイル80発超を使ったと述べています（キーウ・インディペンデント）。"
+        },
+        {
+          "type": "heading",
+          "text": "主な論点と各国の立場"
+        },
+        {
+          "type": "paragraph",
+          "text": "焦点は、短期の停戦が恒久的な和平交渉につながるかどうかです。そこには、停戦の順番、領土、安全の保証という三つの対立があります。各当事者の主張を整理すると次のようになります。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-14-ukraine-ceasefire-positions.png",
+          "caption": "図2　各当事者の主な主張（本記事の出典をもとに編集部作成）"
+        },
+        {
+          "type": "heading",
+          "text": "停戦が先か、取り決めが先か"
+        },
+        {
+          "type": "paragraph",
+          "text": "ウクライナは、現在の前線で無条件の全面停戦を受け入れる用意があるとしています（キーウ・インディペンデント）。ロシアは即時停戦を拒み、先に広い安全保障の取り決めを求めています。欧州の当局者は、広い安全保障の協議の前に停戦が必要だとしています（アル・モニター）。年末年始の停戦は、合わせて最大9日間の一時的な措置で、この対立を解くものではありません。"
+        },
+        {
+          "type": "heading",
+          "text": "領土"
+        },
+        {
+          "type": "paragraph",
+          "text": "ロシアはドンバス地方全域からのウクライナ軍の撤退を求め、ウクライナはこれを強く拒んでいます。メジンスキー氏は「ロシアの土地は1インチ残らず」ロシアに戻ると述べ、クシュナー氏は領土が最も難しい問題になるとしています（アル・モニター）。ロシア上院のジャバロフ氏は、ゼレンスキー氏が領土の議論はしないと前もって言っていると批判しました（レンタ・ルー）。"
+        },
+        {
+          "type": "heading",
+          "text": "安全の保証"
+        },
+        {
+          "type": "paragraph",
+          "text": "ゼレンスキー氏は「最初の一歩は戦争を終わらせ、ウクライナに安全の保証を与えることだ」と述べています（Euronews）。ロシアは欧州全体の安全保障の合意を先に求めています。米国の仲介役は、戦後の安全の保証と復興に話を進めようとしてきました（アル・モニター）。"
+        },
+        {
+          "type": "heading",
+          "text": "各当事者の発言"
+        },
+        {
+          "type": "paragraph",
+          "text": "米国: トランプ氏は「合意をまとめ、署名し、終わらせなければならない」と述べ、戦争で「毎月2万5000人が死亡している」としました（ロイター（The Star配信））。ゼレンスキー氏には「ロシアは大きな国で、ウクライナはそうではない。取引をしなければならない」と伝えたと語っています（AP通信）。英紙FTは、電話が緊迫したもので、トランプ氏がモスクワ訪問を促したと報じましたが、ロイターはこの内容を独自に確認していません。G20については「ロシアはG20のメンバーで、ゼレンスキー氏は違う」と説明しています（キーウ・インディペンデント）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ロシア: 停戦はプーチン氏の提案だとしています。ラブロフ外相は、ゼレンスキー氏がプーチン氏との会談を望むならモスクワに来る必要があり、安全は保証すると述べました。ウシャコフ補佐官も、モスクワでは安全を含むすべての条件が整えられるとしています（レンタ・ルー）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ウクライナ: ゼレンスキー氏は、ロシアが「常に決定を遅らせ、和平の過程を妨げてきた」と主張し、ロシアがウクライナを停電に追い込もうとしている間に国際舞台へ迎え入れるべきではないと各国に訴えました。弾道ミサイルの迎撃弾の供与も求めています（キーウ・インディペンデント）。米政権は、迎撃弾パトリオットが不足していると説明しています（AP通信）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "EU: 加盟国の大使は12月11日、対ロシア第22弾の制裁で合意し、既存の経済制裁を36カ月延長することも決めました。フォンデアライエン欧州委員長は「経済制裁をすべて36カ月延長する」と述べています。正式な採択には閣僚の承認が必要です（EUニュース）。アブダビの協議では、欧州は3者協議に加わらず、米国とウクライナと別に協議しました。メジンスキー氏は欧州について「どんな立場でここにいるのかよく分からない」と述べています（Euronews）。"
+        },
+        {
+          "type": "heading",
+          "text": "今後の注目点"
+        },
+        {
+          "type": "paragraph",
+          "text": "停戦の始まる12月31日までに、次の動きがあります。"
+        },
+        {
+          "type": "keyPoints",
+          "items": [
+            "捕虜交換: ロシア側が目安とする12月15〜16日に、計3404人の交換が実際に行われるか。",
+            "G20首脳会議: 12月14〜15日に米フロリダ州マイアミで開かれ、プーチン氏はオンラインで参加し、ラブロフ外相とドミトリエフ特使が現地に入ります。ウクライナは招かれていません（キーウ・インディペンデント）。会議の場で米露がどんな協議をするか。",
+            "12月24〜26日の停戦: 米国が求めている3つ目の停戦が決まるか。",
+            "停戦の守られ方: 監視の仕組みや開始時刻の時間帯は発表されていません（KATV）。過去の停戦のように、双方が違反を主張する事態になるか。",
+            "その先の交渉: 停戦明けに戦闘が再開するのか、領土を含む本格的な交渉に移るのか。"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "図1〜3は、上記の出典にある事実をもとに編集部が作成したものです。報道写真は配信元サイトにある画像へのリンクとして載せ、撮影者と配信元を併記しています。外部の地図は使っていません。図3の都市の位置は緯度・経度にもとづく概略です。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Euronews：トランプ氏、プーチン氏が祝日の停戦と捕虜交換に合意と発表（12月11日）",
+          "url": "https://euronews.com/2026/12/11/trump-says-putin-has-agreed-to-festive-truces-in-ukraine-and-a-prisoner-swap"
+        },
+        {
+          "name": "KATV（米ローカル局、TNND配信）：停戦と捕虜交換の発表",
+          "url": "https://katv.com/news/nation-world/trump-vladimir-putin-ukraine-russia-holiday-ceasefire-prisoner-exchange-abu-dhabi-orthodox-christmas-new-years-ceasefire-russia-ukraine-war"
+        },
+        {
+          "name": "タス通信（ロシア国営）：ウシャコフ補佐官の説明",
+          "url": "https://tass.com/politics/2233929"
+        },
+        {
+          "name": "アナドル通信（トルコ国営）：ゼレンスキー氏の停戦支持表明とウシャコフ氏の説明",
+          "url": "https://www.aa.com.tr/en/russia-ukraine-war/zelenskyy-says-ukraine-backs-christmas-new-year-truces-proposed-by-trump/4156347"
+        },
+        {
+          "name": "キーウ・インディペンデント（ウクライナ）：ゼレンスキー氏とトランプ氏の電話協議",
+          "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
+        },
+        {
+          "name": "キーウ・インディペンデント（ウクライナ）：G20とゼレンスキー氏の発言",
+          "url": "https://kyivindependent.com/zelensky-takes-aim-at-trump-for-welcoming-russia-to-g20-while-it-attacks-ukraine/"
+        },
+        {
+          "name": "AP通信（ABC News配信）：ゼレンスキー氏の警告とトランプ氏の発言",
+          "url": "https://abcnews.com/International/wireStory/zelenskyy-warns-partners-welcoming-russia-back-trump-presses-138883749"
+        },
+        {
+          "name": "ロイター（The Star配信）：トランプ氏の発言とFT報道",
+          "url": "https://www.thestar.com.my/news/world/2026/12/13/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports"
+        },
+        {
+          "name": "レンタ・ルー（ロシア）：ラブロフ外相らの発言",
+          "url": "https://lenta.ru/news/2026/12/12/long-mnogo-raz-nastaival-chto-on-ne-verit-tramp-raskritikoval-pozitsiyu-kieva-i-prizval-zelenskogo-poehat-v-moskvu/"
+        },
+        {
+          "name": "フロマドスケ（ウクライナ）：ザポリージャのバス攻撃",
+          "url": "https://hromadske.ua/en/war/275875-russian-strike-on-municipal-bus-kills-20-in-zaporizhzhia"
+        },
+        {
+          "name": "国連ウクライナ（OHCHR報告、6月29日）：エネルギー施設への攻撃と民間人被害",
+          "url": "https://ukraine.un.org/en/node/318395"
+        },
+        {
+          "name": "EUニュース：EU大使級が第22弾制裁で合意",
+          "url": "https://www.eunews.it/en/2026/12/11/eu-ambassadors-give-the-go-ahead-to-the-22nd-package-of-sanctions-against-moscow/"
+        },
+        {
+          "name": "Euronews：アブダビの和平協議が捕虜交換で合意して終了（11月11日）",
+          "url": "https://euronews.com/2026/11/11/abu-dhabi-peace-talks-end-with-prisoner-exchange-agreement-as-us-envoys-prepare-to-meet-pu"
+        },
+        {
+          "name": "アル・モニター：捕虜交換で合意、米国は信頼の欠如を指摘",
+          "url": "https://www.al-monitor.com/originals/2026/11/russia-ukraine-reach-deal-prisoner-swap-us-says-lack-trust-holds-back-talks"
+        },
+        {
+          "name": "NPR（KUOW配信）：トランプ氏がエネルギー停戦を発表（10月11日）",
+          "url": "https://www.kuow.org/npr-news/2026-10-11/trump-says-russia-and-ukraine-agree-to-an-energy-ceasefire"
+        },
+        {
+          "name": "AP通信（アンカレッジ・デイリー・ニュース配信）：エネルギー停戦後の攻撃（10月12日）",
+          "url": "https://www.adn.com/nation-world/2026/10/12/zelenskyy-says-russia-strikes-energy-facilities-despite-trump-claim-of-an-energy-ceasefire/"
+        },
+        {
+          "name": "デイリー・サバハ（トルコ）：エネルギー停戦の運用",
+          "url": "https://www.dailysabah.com/world/europe/moscow-kyiv-hold-fire-as-trumps-energy-cease-fire-finally-unfolds/amp"
+        },
+        {
+          "name": "インターファクス・ウクライナ：キーウ中心部の車の爆発（12月11日）",
+          "url": "https://en.interfax.com.ua/news/general/1250839.html"
+        },
+        {
+          "name": "タス通信（ロシア国営）：ロシア国防省のオデーサ攻撃に関する発表（12月13日）",
+          "url": "https://tass.com/defense/2234197"
+        }
+      ]
+    }
+  ]
+}
