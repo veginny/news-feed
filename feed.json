@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T01:02:38+09:00",
+  "updatedAt": "2026-12-15T02:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T02:00:00+09:00",
+      "markets": "",
+      "highlight": "スペースX株、米国の子ども約200万人の投資口座に初回分を配布",
+      "articles": [
+        {
+          "id": "2026-12-15-0200-01",
+          "category": "world",
+          "title": "スペースX株、米国の子ども約200万人の投資口座に初回分を配布",
+          "summary": "米財務省は14日、スペースXのグウィン・ショットウェル社長兼最高執行責任者と夫のロバート氏が寄付した同社株の初回分を、子ども約200万人の投資口座に入れたと発表しました。対象は、世帯所得の水準が比較的低い地域に暮らす11〜17歳の子どもです。口座は「トランプ・アカウント」と呼ばれ、米国の子ども向けに設けられた税制優遇付きの投資口座です。今回配られたのは夫妻が個人で寄付した株で、スペースX自身が拠出を表明した分や、対象年齢の異なる連邦政府の1000ドルの拠出とは別です。\n\n資料写真：2013年の記者会見でのグウィン・ショットウェル氏。NASA／Kim Shiflett（米国でパブリックドメイン、縮小のみ）。",
+          "sources": [
+            {
+              "name": "米財務省・トランプ・アカウント",
+              "url": "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/economy-news/spacex-shares-donated-to-2-million-trump-accounts-5085468"
+            },
+            {
+              "name": "写真：NASA／Kim Shiflett（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_(KSC-2013-1704).jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T00:15:00+09:00",
+          "topics": [
+            "us",
+            "space"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg/960px-Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0102",
       "edition": "update",
@@ -9405,35 +9441,6 @@
             "stocks"
           ],
           "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-0100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T01:10:00+09:00",
-      "markets": "",
-      "highlight": "フーシ派がサウジのジッダ港とリヤドの金融街に退避警告、皇太子はG20出席を取りやめ",
-      "articles": [
-        {
-          "id": "2026-12-12-0100-01",
-          "category": "world",
-          "title": "フーシ派がサウジのジッダ港・リヤド金融街に退避警告　サウジ皇太子はG20首脳会議の出席取りやめ",
-          "summary": "イエメンの親イラン武装組織フーシ派は11日、サウジアラビア紅海沿岸のジッダ港と、首都リヤドの金融街の高層ビルに対して軍事作戦を予定しているとして、周辺の人々に直ちに退避するよう呼びかけました。軍事報道官のヤヒヤ・サリー氏は、サウジによるイエメンのホデイダ港への攻撃を受け、ジッダ港が「正当な標的」になったと述べています。警告の直後、サウジ主導の連合軍は、西部のジッダ方面へ向けて発射されたフーシ派の無人機を迎撃・破壊したと発表しましたが、無人機の狙いが市内か港かは不明です。\n\nまた、サウジのテレビ局アルアラビーヤは政府高官の話として、ムハンマド皇太子が国内の安全対策を指揮するため、来週のG20首脳会議への出席を取りやめたと報じました。フーシ派はサウジの都市や空港、エネルギーインフラへの攻撃を強めており、サウジはイエメンへの空爆で応じています。ジッダ・イスラム港は貨物・コンテナ輸送の要衝で、リヤドの金融地区には政府系ファンドや主要金融機関が拠点を置くため、攻撃の拡大は物流やエネルギー市場への影響も注視されます。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261212003"
-            },
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261212004"
-            }
-          ],
-          "publishedAt": "2026-12-12T00:47:00+09:00",
-          "topics": [],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212003.jpg"
         }
       ]
     },
