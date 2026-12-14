@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:00:00+09:00",
+  "updatedAt": "2026-12-15T02:50:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,71 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0250",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T02:50:00+09:00",
+      "markets": "米国株は方向感に乏しく、日本時間1時34分時点でダウ平均が0.15％安、S&P500が0.09％高、ナスダック総合指数が0.34％高（モトリーフール）。",
+      "highlight": "プーチン氏、G20でビデオ演説　欧米の制裁を批判、ウクライナ和平で米欧と協力する用意と表明",
+      "articles": [
+        {
+          "category": "world",
+          "title": "プーチン氏、G20でビデオ演説　欧米の制裁を批判、ウクライナ和平で米欧と協力する用意と表明",
+          "summary": "ロシアのプーチン大統領は14日、米フロリダ州マイアミ近郊で開かれている20カ国・地域首脳会議（G20サミット）の第1会合に、ロシア国内の公邸からビデオ中継で参加して演説しました。AFP通信によると、プーチン氏はロシアとの関係断絶や「終わりのない制裁」、特にエネルギー分野の制裁が欧州の産業空洞化を招いたと主張しました。AP通信によると、ウクライナでの戦争の解決に向けて米国や欧州と協力する用意があると述べる一方、侵攻であることは否定しました。モスクワ・タイムズによると、プーチン氏は和平にはウクライナの現指導部が正統性を確認する必要があるとも述べました。\n\nこれに先立ち、英国のバーナム首相は会合で、停戦を実現できるのはプーチン氏だとして戦争の終結を求めました。中国の習近平国家主席は同じ日の演説で、貿易の不均衡は貿易を制限するのではなく協力を広げて解決すべきだと述べ、保護主義に反対する考えを示しました。サミットは15日まで続き、トランプ大統領は閉幕に合わせて習氏を夕食会に招く予定です。",
+          "sources": [
+            {
+              "name": "コリア・タイムズ（AFP）",
+              "url": "https://www.koreatimes.co.kr/world/20261215/putin-blasts-western-sanctions-against-russia-in-g20-video-speech"
+            },
+            {
+              "name": "モスクワ・タイムズ",
+              "url": "https://www.themoscowtimes.com/2026/12/14/putin-defends-ukraine-invasion-as-self-determination-in-g20-speech-a812516"
+            },
+            {
+              "name": "トリビューン（ANI）",
+              "url": "https://tribuneindia.com/news/usa-news/xi-jinping-warns-g20-against-trade-restrictions-says-cooperation-key-to-addressing-global-trade-imbalances"
+            }
+          ],
+          "publishedAt": "2026-12-15T02:15:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "china"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/15/4fa87ee1-fe1c-4423-a1af-d9099c2d1d30.jpg",
+          "id": "2026-12-15-0250-01"
+        },
+        {
+          "category": "business",
+          "title": "ボーイング777X、GE製エンジンの改修案が検証試験で不合格　2027年の初納入への影響懸念で株価下落",
+          "summary": "米ボーイングの大型旅客機777Xに載せるGEエアロスペース製エンジン「GE9X」で、耐久性の問題を解消するための改修案が検証試験に合格しなかったことが分かりました。問題はエンジンの前部と後部をつなぐ部分のシールで、GEは先週、ボーイングと米連邦航空局（FAA）に試験結果を伝え、別の設計の改修を進めているとしています。ボーイングは結果の影響を調べているとし、認証飛行はエンジンの定期点検をしながら続けていると説明しました。\n\n777Xは当初2020年に就航する予定でしたが、ボーイングは2025年10月に初納入を2027年に延期し、49億ドルの損失を計上していました。今回の結果で納入がさらに遅れるかどうか、両社は明らかにしていません。14日の米株式市場ではボーイング株が一時5％近く下落し、GEエアロスペース株も値下がりしました。",
+          "sources": [
+            {
+              "name": "エアロスペース・グローバル・ニュース",
+              "url": "https://aerospaceglobalnews.com/news/boeing-777x-fresh-setback-engine-fix-fails-testing/"
+            },
+            {
+              "name": "シーキング・アルファ",
+              "url": "https://seekingalpha.com/news/4682109-boeing-ge-aerospace-shares-fall-after-777x-engine-fix-fails-testing"
+            },
+            {
+              "name": "ヤフー・ファイナンス",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/why-boeing-stock-sliding-today-145405674.html"
+            }
+          ],
+          "publishedAt": "2026-12-14T22:30:00+09:00",
+          "topics": [
+            "mobility",
+            "us",
+            "stocks"
+          ],
+          "imageUrl": "https://aerospaceglobalnews.com/wp-content/uploads/2026/05/K66778-08.jpg",
+          "id": "2026-12-15-0250-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0200",
       "edition": "update",
@@ -9615,11 +9680,11 @@
     {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "主要20カ国・地域（G20）首脳会議が12月14日、米フロリダ州で2日間の日程で開幕し、貿易の不均衡やAIの規制などを議論しています。プーチン大統領はビデオ中継で演説する予定で、欧州の首脳は会場に残って侵攻を非難する構えです。15日には米中首脳会談が予定されています。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
+      "summary": "主要20カ国・地域（G20）首脳会議が12月14日、米フロリダ州で2日間の日程で開幕しました。初日はプーチン大統領がビデオ演説で欧米の制裁を批判し、和平で米欧と協力する用意があると述べた一方、習近平国家主席は保護主義に反対する考えを示しました。15日の閉幕に合わせてトランプ大統領が習氏を夕食会に招く予定です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
       "category": "world",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
-      "updatedAt": "2026-12-14T23:21:00+09:00",
-      "articleCount": 8
+      "updatedAt": "2026-12-15T02:15:00+09:00",
+      "articleCount": 9
     },
     {
       "id": "security-docs-revision",
