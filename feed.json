@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T21:45:10+09:00",
+  "updatedAt": "2026-12-14T22:00:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,79 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-14-2200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-14T22:00:21+09:00",
+      "markets": "",
+      "highlight": "インド東部の炭鉱事故、3つの救助隊が坑内に　50人超が取り残された可能性",
+      "articles": [
+        {
+          "id": "2026-12-14-2200-01",
+          "title": "インド東部の炭鉱事故、3つの救助隊が坑内に　50人超が取り残された可能性",
+          "category": "world",
+          "publishedAt": "2026-12-14T21:45:28+09:00",
+          "topics": [
+            "disaster",
+            "energy"
+          ],
+          "summary": "インド東部の西ベンガル州で起きた炭鉱爆発を受け、インド石炭省は14日、3つの救助隊が坑内で作業していると明らかにした。救助隊は作業員がいるとみられる場所にたどり着くため、換気の復旧を進めている。地上でも追加の救助隊が待機している。\n\nAP通信は、事故で少なくとも50人を超える作業員が取り残されたと報じた。正確な人数は報道や当局の発表で異なり、救助活動が続いている。",
+          "sources": [
+            {
+              "name": "ヒンドゥスタン・タイムズ",
+              "url": "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-west-bengal-workers-trapped-toll-rescue-efforts-protests-police-bjp-tmc-suvendu-101797248385267.html"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-2200-02",
+          "title": "「真白先生は甘くない」連載終了、作者が経緯を説明",
+          "category": "domestic",
+          "publishedAt": "2026-12-14T20:02:00+09:00",
+          "summary": "少女漫画誌「なかよし」で連載していた「真白先生は甘くない」の作者、夏園豪華さんが14日、連載を終える判断に至った経緯を説明した。夏園さんは、編集部との信頼関係を保ちながら制作を続けることは難しいと判断したと述べた。他誌への移籍も検討したが、連載を再開する予定はないという。\n\n講談社の「なかよし」編集部は同日、作者と協議した結果として連載中止を発表し、編集部の対応で信頼を損ねたとして読者に謝罪した。作品は2026年12月号で始まり、翌年1月号に第2話が掲載されていた。",
+          "sources": [
+            {
+              "name": "スポニチアネックス",
+              "url": "https://news.livedoor.com/article/detail/33058699/"
+            },
+            {
+              "name": "講談社・なかよし編集部",
+              "url": "https://nakayosi.kodansha.co.jp/news/261214.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-14-2200-03",
+          "title": "ノルウェーの航空大手、北欧旅行会社の買収を欧州委に届け出",
+          "category": "business",
+          "publishedAt": "2026-12-14T19:00:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Norwegian_Air_Shuttle_Boeing_737_LN-NGK_Oslo_Gardermoen_2024_%2801%29.jpg/960px-Norwegian_Air_Shuttle_Boeing_737_LN-NGK_Oslo_Gardermoen_2024_%2801%29.jpg",
+          "summary": "ノルウェーの航空会社ノルウェー・エアシャトルは14日、旅行会社ノルディック・レジャー・トラベル・グループの買収計画を欧州委員会に届け出た。6月に合意した取引で、同社によると株主の承認など、欧州委員会の競争審査以外に必要な承認は得ている。\n\n買収が完了すれば、現金35億スウェーデン・クローナと自社株3億株を支払う。条件付きだった最大3000万株の追加発行は、株価条件を満たさなかったため行わない。完了は2027年1〜3月を見込む。\n\n写真：ノルウェー・エアシャトル機（2024年、オスロ空港）。Bahnfrend／CC BY-SA 4.0／縮小のみ。",
+          "sources": [
+            {
+              "name": "ノルウェー・エアシャトル（オスロ取引所）",
+              "url": "https://newsweb.oslobors.no/message/688856"
+            },
+            {
+              "name": "同社の開示全文（MFN）",
+              "url": "https://www.mfn.se/ob/a/norwegian-air-shuttle/proposed-acquisition-of-nordic-leisure-travel-group-nltg-european-commission-filing-and-consideration-shares-fc61ee16"
+            },
+            {
+              "name": "写真：Bahnfrend（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-NGK_Oslo_Gardermoen_2024_%2801%29.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-2145",
       "edition": "update",
