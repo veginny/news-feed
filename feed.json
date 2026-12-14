@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T23:45:00+09:00",
+  "updatedAt": "2026-12-15T00:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,129 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "markets": "",
+      "highlight": "ふるさと納税の仲介手数料、政府・与党が2029年度までに上限3％案",
+      "articles": [
+        {
+          "id": "2026-12-15-0000-01",
+          "category": "domestic",
+          "title": "ふるさと納税の仲介手数料、政府・与党が2029年度までに上限3％案",
+          "summary": "政府・与党は、ふるさと納税の仲介サイトに自治体が支払う手数料について、上限を設ける方向で最終調整に入った。共同通信によると、上限を9％、6％、3％と段階的に下げ、2029年度までに3％とする案だ。仲介サイト経由の2025年度の寄付総額に対し、自治体が支払った手数料は11.5％だった。\n\n上限を超える分を寄付者が負担することを認める案もある。与党は2027年度税制改正大綱への反映を目指しており、制度改正はまだ決まっていない。\n\n資料写真：東京・永田町の自民党本部（2024年撮影）。Lombroso／CC BY-SA 4.0（縮小のみ）。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2068615"
+            },
+            {
+              "name": "財務省・財政制度等審議会（制度見直しの背景）",
+              "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/05.pdf#page=21"
+            },
+            {
+              "name": "写真：Lombroso（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Liberal_Democratic_Party_(Japan),_2024-09-15_(1).jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg/960px-Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg",
+          "publishedAt": "2026-12-14T21:17:00+09:00",
+          "topics": [
+            "politics"
+          ]
+        },
+        {
+          "id": "2026-12-15-0000-02",
+          "category": "world",
+          "title": "中国・甘粛地震、被災地の道路が復旧　省内の負傷者142人に",
+          "summary": "中国甘粛省会寧県で起きたマグニチュード5.8の地震で、地元当局は14日、被災地域の道路がすべて通行できるようになったと発表した。新華社によると、電力と通信もおおむね復旧した。甘粛省内の負傷者は142人に増え、死者は同省の60人と隣接する寧夏回族自治区の2人を合わせて62人となった。現地では被災住民の避難先の確保や、冬を越すための物資の手配が進められている。",
+          "sources": [
+            {
+              "name": "新華社（道路・電力の復旧）",
+              "url": "https://www.xinhuanet.com/politics/20261214/3c77f5d826c04b49b05578f5f4efc18e/c.html"
+            },
+            {
+              "name": "新華社（両地域の死者数）",
+              "url": "https://www1.xinhuanet.com/politics/20261214/778003158ad444fc992cd0c4a71494fa/c.html"
+            },
+            {
+              "name": "聯合早報",
+              "url": "https://www.zaobao.com.sg/news/china/story20261214-10153802"
+            }
+          ],
+          "publishedAt": "2026-12-14T22:01:01+09:00",
+          "topics": [
+            "china",
+            "disaster"
+          ],
+          "storyId": "gansu-earthquake-dec-2026"
+        },
+        {
+          "id": "2026-12-15-0000-03",
+          "category": "business",
+          "title": "米USAレアアース、3億ドルの新株発行で機関投資家と合意",
+          "summary": "米USAレアアースは14日、機関投資家に普通株約5540万株を販売する契約を結んだと発表した。発行価格は1株5.42ドルで、費用を差し引く前の調達額は約3億ドルとなる。発行手続きは通常の条件を満たせば15日前後に完了する見込みで、14日の時点では資金調達は完了していない。会社は事業拡大や成長投資、一般事業資金に充てるとしている。",
+          "sources": [
+            {
+              "name": "USA Rare Earth",
+              "url": "https://www.globenewswire.com/news-release/2026/12/14/3420750/0/en/usa-rare-earth-announces-equity-offering-of-300-0-million.html"
+            },
+            {
+              "name": "米証券取引委員会への提出書類",
+              "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm"
+            }
+          ],
+          "publishedAt": "2026-12-14T23:00:00+09:00",
+          "topics": [
+            "stocks",
+            "us"
+          ]
+        },
+        {
+          "id": "2026-12-15-0000-04",
+          "category": "tech",
+          "title": "イスラエルのQTREX、極低温向け量子機器の製造基盤を商用化",
+          "summary": "イスラエルのQTREX Quantumは14日、量子機器向け部品の製造基盤「Quantum Monolith Platform」の商用提供を始めたと発表した。同社によると、導体、遮蔽層、絶縁材料を一体で作るため、複数の基板を貼り合わせる工程が不要になる。量子コンピューターの接続部品に加え、量子センサーや量子状態を制御・読み出すモジュールを用途に挙げている。今回の発表は製造基盤の商用化で、量子コンピューター本体の発売ではない。",
+          "sources": [
+            {
+              "name": "QTREX Quantum",
+              "url": "https://www.globenewswire.com/news-release/2026/12/14/3420751/0/en/qtrex-launches-the-quantum-monolith-platform-qmp-for-active-quantum-devices-and-integrated-cryogenic-modules.html"
+            },
+            {
+              "name": "米SEC・製造技術の既報資料",
+              "url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526002558/qtrexex99-1.htm"
+            }
+          ],
+          "publishedAt": "2026-12-14T23:00:00+09:00",
+          "topics": [
+            "science"
+          ]
+        },
+        {
+          "id": "2026-12-15-0000-05",
+          "category": "world",
+          "title": "米カリフォルニア州、幹細胞・遺伝子治療の初期開発に研究助成を新設",
+          "summary": "米カリフォルニア州の再生医療研究機関CIRMは14日、幹細胞治療や遺伝子治療の初期開発に向けた新たな助成計画を承認したと発表した。研究で見つかった候補を、ヒトでの試験に入る前の開発段階へ進める取り組みを支援する。治療標的などを探す基礎研究と、既存の非臨床開発支援との間を埋める制度だ。初回の申請受け付けは2027年春に始める予定で、採択はまだ行われていない。",
+          "sources": [
+            {
+              "name": "カリフォルニア再生医療研究機関（発表）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/14/3420731/0/en/cirm-approves-plans-for-early-development-research-awards.html"
+            },
+            {
+              "name": "CIRM理事会・会議資料",
+              "url": "https://www.cirm.ca.gov/agendas/december-10-icoc-ars-meeting/"
+            }
+          ],
+          "publishedAt": "2026-12-14T23:00:00+09:00",
+          "topics": [
+            "science",
+            "us"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-14-2345",
       "edition": "update",
@@ -9488,6 +9611,15 @@
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
+      "id": "gansu-earthquake-dec-2026",
+      "title": "中国・甘粛省の地震と捜索・被災者支援",
+      "summary": "中国甘粛省会寧県で発生したマグニチュード5.8の地震で、甘粛省と寧夏回族自治区で合わせて62人が死亡した。甘粛省の被災地域では道路が通行可能となり、電力・通信もおおむね復旧した。被災者の生活支援が続いている。",
+      "category": "world",
+      "updatedAt": "2026-12-14T22:01:01+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
+    },
+    {
       "id": "israel-new-government",
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決め、ネタニヤフ氏のリクードは政治的に偏っていると批判しています。EUのカラス上級代表は近くイスラエルを訪れる予定です。",
@@ -9531,15 +9663,6 @@
       "updatedAt": "2026-12-14T17:10:00+09:00",
       "articleCount": 15,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "gansu-earthquake-dec-2026",
-      "title": "中国・甘粛省の地震と捜索・被災者支援",
-      "summary": "中国甘粛省会寧県で14日早朝にマグニチュード5.8の地震が発生し、新華社によると同日夕方までに甘粛省と寧夏回族自治区で62人が死亡、124人が負傷しました。中国当局は国家地震災害の応急対応を二級に引き上げ、1000人以上の救助隊を動員して、雪と寒さの中で被災者の生活支援を進めています。",
-      "category": "world",
-      "updatedAt": "2026-12-14T14:11:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
     },
     {
       "id": "defense-budget-66t",
