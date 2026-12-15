@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T18:43:11+09:00",
+  "updatedAt": "2026-12-15T19:06:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,86 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1906",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T19:06:06+09:00",
+      "markets": "",
+      "highlight": "名鉄観光の顧客情報、最大約400万件が漏えいの可能性　予約再開は未定",
+      "articles": [
+        {
+          "title": "名鉄観光の顧客情報、最大約400万件が漏えいの可能性　予約再開は未定",
+          "category": "business",
+          "topics": [
+            "security"
+          ],
+          "publishedAt": "2026-12-15T17:44:00+09:00",
+          "summary": "名鉄観光サービスは15日、旅行予約システムへの不正アクセスで顧客情報が外部に流出した可能性があると発表した。調査対象は最大約400万件で、漏えいが確定した件数ではない。対象には予約時に登録した氏名、連絡先、パスポート番号などが含まれる可能性がある。\n\n同社は10日からウェブでの予約や変更を停止しており、再開時期は未定。現時点で二次被害は確認されておらず、同社は身に覚えのない連絡に記載されたURLを開かないよう呼びかけている。",
+          "sources": [
+            {
+              "name": "名鉄観光サービス（発表）",
+              "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+            },
+            {
+              "name": "メ～テレ",
+              "url": "https://www.nagoyatv.com/news/?id=038454"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2068978"
+            }
+          ],
+          "id": "2026-12-15-1906-01"
+        },
+        {
+          "title": "卵10個の平均価格、12月は314円で調査開始以来の最高値",
+          "category": "domestic",
+          "topics": [],
+          "publishedAt": "2026-12-15T16:22:00+09:00",
+          "summary": "農林水産省が15日に公表した12月の食品価格動向調査で、サイズ混合の鶏卵10個入りパックの平均小売価格は314円だった。前月より3円高く、2003年の調査開始以来の最高値を更新した。昨季の鳥インフルエンザで落ち込んだ供給が回復途上にある中、年末年始に向けて需要が増えた。\n\n農水省は、今季の鳥インフルエンザによる採卵鶏の殺処分は限定的で、今回の値上がりの要因ではないとみている。鶏もも肉も100グラム156円と、3カ月連続で過去最高水準だった。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2068961"
+            },
+            {
+              "name": "農林水産省（大臣会見）",
+              "url": "https://www.maff.go.jp/j/press-conf/261215.html"
+            },
+            {
+              "name": "参考写真：Krzysztof Golik（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Egg_cartons_with_chicken_eggs_01.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Egg_cartons_with_chicken_eggs_01.jpg",
+          "id": "2026-12-15-1906-02"
+        },
+        {
+          "title": "森永製菓、チョコモナカジャンボなど75品を2月出荷分から値上げ",
+          "category": "business",
+          "topics": [],
+          "publishedAt": "2026-12-15T16:33:00+09:00",
+          "summary": "森永製菓は15日、2027年2月1日の出荷分から菓子やアイスなど75品を約3〜16％値上げすると発表した。対象にはチョコモナカジャンボ、おっとっと、ハイチュウの一部などが含まれる。チョコモナカジャンボを含む冷菓8品の改定幅は約6〜11％。\n\n同社は原材料や包装資材、物流にかかる費用の上昇が続き、コスト削減だけでは吸収しきれないと説明した。4月からはベイクやパックンチョなど3品について、価格を据え置いたまま内容量を約5〜16％減らす。",
+          "sources": [
+            {
+              "name": "森永製菓（発表）",
+              "url": "https://www.morinaga.co.jp/public/newsrelease/web/fix/file6b20a1041d2ff.pdf"
+            },
+            {
+              "name": "テレビ朝日（瀬戸内海放送）",
+              "url": "https://news.ksb.co.jp/ann/article/17134547"
+            },
+            {
+              "name": "商品写真：毒島みるく（CC0、資料）",
+              "url": "https://commons.wikimedia.org/wiki/File:Morinaba_Choco-monaka-jumbo.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Morinaba_Choco-monaka-jumbo.jpg",
+          "id": "2026-12-15-1906-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1842",
       "edition": "update",
