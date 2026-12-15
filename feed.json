@@ -63,6 +63,11 @@
       "icon": "atom"
     },
     {
+      "id": "health",
+      "label": "医療・健康",
+      "icon": "cross.case"
+    },
+    {
       "id": "politics",
       "label": "政治",
       "icon": "building.columns"
@@ -116,6 +121,11 @@
       "id": "games",
       "label": "ゲーム",
       "icon": "gamecontroller"
+    },
+    {
+      "id": "culture",
+      "label": "文化・エンタメ",
+      "icon": "theatermasks"
     }
   ],
   "editions": [
@@ -437,7 +447,8 @@
           "publishedAt": "2026-12-15T22:41:00+09:00",
           "topics": [
             "us",
-            "stocks"
+            "stocks",
+            "health"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/6/1200x/img_76383f3ab944a4e862ab6d6d5bafb9bc53438.jpg",
           "id": "2026-12-16-0038-01"
@@ -1858,9 +1869,7 @@
         {
           "title": "卵10個の平均価格、12月は314円で調査開始以来の最高値",
           "category": "domestic",
-          "topics": [
-            "society"
-          ],
+          "topics": [],
           "publishedAt": "2026-12-15T16:22:00+09:00",
           "summary": "農林水産省が15日に公表した12月の食品価格動向調査で、サイズ混合の鶏卵10個入りパックの平均小売価格は314円だった。前月より3円高く、2003年の調査開始以来の最高値を更新した。昨季の鳥インフルエンザで落ち込んだ供給が回復途上にある中、年末年始に向けて需要が増えた。\n\n農水省は、今季の鳥インフルエンザによる採卵鶏の殺処分は限定的で、今回の値上がりの要因ではないとみている。鶏もも肉も100グラム156円と、3カ月連続で過去最高水準だった。",
           "sources": [
@@ -1883,9 +1892,7 @@
         {
           "title": "森永製菓、チョコモナカジャンボなど75品を2月出荷分から値上げ",
           "category": "business",
-          "topics": [
-            "society"
-          ],
+          "topics": [],
           "publishedAt": "2026-12-15T16:33:00+09:00",
           "summary": "森永製菓は15日、2027年2月1日の出荷分から菓子やアイスなど75品を約3〜16％値上げすると発表した。対象にはチョコモナカジャンボ、おっとっと、ハイチュウの一部などが含まれる。チョコモナカジャンボを含む冷菓8品の改定幅は約6〜11％。\n\n同社は原材料や包装資材、物流にかかる費用の上昇が続き、コスト削減だけでは吸収しきれないと説明した。4月からはベイクやパックンチョなど3品について、価格を据え置いたまま内容量を約5〜16％減らす。",
           "sources": [
@@ -1930,7 +1937,9 @@
             }
           ],
           "publishedAt": "2026-12-15T17:47:00+09:00",
-          "topics": [],
+          "topics": [
+            "health"
+          ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/c/1200x/img_ac0107c16783ae1c35c569694daec5fb58454.jpg",
           "id": "2026-12-15-1842-01"
         },
@@ -1976,7 +1985,7 @@
           ],
           "publishedAt": "2026-12-15T18:34:00+09:00",
           "topics": [
-            "society"
+            "culture"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91959/20261215de91959_E0000276595_1_l.jpg",
           "id": "2026-12-15-1842-04"
@@ -3353,7 +3362,8 @@
           ],
           "publishedAt": "2026-12-15T10:33:00+09:00",
           "topics": [
-            "society"
+            "society",
+            "health"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91699/20261215de91699_E0000275474_1_l.jpg",
           "id": "2026-12-15-1240-02"
@@ -3467,7 +3477,7 @@
           "title": "糖尿病薬「マンジャロ」の処方実態、厚労省が5医療機関に初の聞き取りへ",
           "summary": "厚生労働省は15日、糖尿病治療薬「マンジャロ」の処方を巡り、東京都内の4カ所と大阪府内の1カ所の医療機関に、月内にも聞き取りを行う方針を明らかにした。長崎県対馬市への配送が多かった医療機関が対象となる。\n\n対馬では、海外からの旅行者が国内の医療機関で処方された薬を受け取る事例が相次ぎ、厚労省はこれまで県や流通事業者から実態を聞いてきた。この問題で医療機関に直接聞き取りを行うのは初めてで、診察や処方が適切に行われていたかを確認する。",
           "topics": [
-            "society"
+            "health"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Koseirodosho1.jpg",
           "id": "2026-12-15-1201-02",
@@ -4234,7 +4244,8 @@
           ],
           "publishedAt": "2026-12-15T07:01:00+09:00",
           "topics": [
-            "politics"
+            "politics",
+            "health"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91550/20261215de91550_E0000274916_1_l.jpg",
           "id": "2026-12-15-0740-03"
@@ -4745,7 +4756,8 @@
           ],
           "publishedAt": "2026-12-15T02:01:00+09:00",
           "topics": [
-            "politics"
+            "politics",
+            "health"
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GovernmentOfficeComplexNo5.jpg/960px-GovernmentOfficeComplexNo5.jpg",
           "id": "2026-12-15-0400-02"
@@ -5170,7 +5182,8 @@
           "publishedAt": "2026-12-14T23:00:00+09:00",
           "topics": [
             "science",
-            "us"
+            "us",
+            "health"
           ]
         }
       ]
@@ -5277,7 +5290,8 @@
           "publishedAt": "2026-12-14T21:06:00+09:00",
           "topics": [
             "stocks",
-            "us"
+            "us",
+            "health"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T120641Z_1_LYNXNPEMBD12X_RTROPTP_3_HALIA-M-A-BRISTOL-MYERS.JPG",
           "id": "2026-12-14-2345-04"
@@ -5501,7 +5515,7 @@
           "category": "domestic",
           "publishedAt": "2026-12-14T20:02:00+09:00",
           "topics": [
-            "society"
+            "culture"
           ],
           "summary": "少女漫画誌「なかよし」で連載していた「真白先生は甘くない」の作者、夏園豪華さんが14日、連載を終える判断に至った経緯を説明した。夏園さんは、編集部との信頼関係を保ちながら制作を続けることは難しいと判断したと述べた。他誌への移籍も検討したが、連載を再開する予定はないという。\n\n講談社の「なかよし」編集部は同日、作者と協議した結果として連載中止を発表し、編集部の対応で信頼を損ねたとして読者に謝罪した。作品は2026年12月号で始まり、翌年1月号に第2話が掲載されていた。",
           "sources": [
@@ -5781,7 +5795,7 @@
           "summary": "第43回織田作之助賞の受賞作が14日に決まり、映画監督の西川美和さんが書いた「わたしの知らない子どもたち」が選ばれた。戦争が終わった直後の日本を舞台に、戦災で親を失った子どもたちの生き方を描く。西川さん自身が監督し、今年公開した同名映画の原案となった小説だ。\n\n同賞は新鋭の作家が刊行した小説を対象とし、今回は5作品が最終候補に残った。賞金は100万円で、贈呈式は2027年3月3日に大阪市で行われる。\n\n写真：西川美和さん（2026年9月、トロント国際映画祭）。撮影：Kacy Bao／CC BY-SA 4.0／縮小のみ。",
           "publishedAt": "2026-12-14T18:40:00+09:00",
           "topics": [
-            "society"
+            "culture"
           ],
           "sources": [
             {
@@ -6319,7 +6333,7 @@
           ],
           "publishedAt": "2026-12-14T13:36:00+09:00",
           "topics": [
-            "society"
+            "culture"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91083/20261214de91083_E0000272180_1_l.jpg",
           "id": "2026-12-14-1604-04"
@@ -6400,7 +6414,10 @@
               "url": "https://moneybox.jp/disclosure/article.php?id=1300751&src=tdnet"
             }
           ],
-          "publishedAt": "2026-12-14T13:00:00+09:00"
+          "publishedAt": "2026-12-14T13:00:00+09:00",
+          "topics": [
+            "health"
+          ]
         }
       ]
     },
@@ -10520,7 +10537,7 @@
           "publishedAt": "2026-12-12T02:00:00+09:00",
           "topics": [
             "politics",
-            "society"
+            "health"
           ],
           "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261207-GYT1I00181-1.jpg?type=ogp"
         },
@@ -10838,7 +10855,8 @@
           ],
           "publishedAt": "2026-12-13T07:01:00+09:00",
           "topics": [
-            "science"
+            "science",
+            "health"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86503/20261204de86503_E0000242385_1_l.jpg"
         }
