@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:00:00+09:00",
+  "updatedAt": "2026-12-15T15:24:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1524",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T15:24:00+09:00",
+      "markets": "",
+      "highlight": "エヌビディア、米規制に適合した中国向けAI半導体の出荷を停止　L20など4製品、ロイター報道",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "エヌビディア、米規制に適合した中国向けAI半導体の出荷を停止　L20など4製品、ロイター報道",
+          "summary": "米エヌビディアが、米国の輸出規制に適合するよう設計した中国向けAI半導体の一部について、中国の顧客に出荷の停止を伝えたと、ロイターが15日、関係者2人の話として報じた。対象は「L20」「RTX Pro 5000」「RTX Pro 6000D」を含む4製品で、12月に予定していた新製品「RTX Pro 5500」の小規模な出荷も取りやめたという。\n\n関係者は停止の理由や期間を明らかにしておらず、エヌビディアはロイターのコメント要請にすぐには応じなかった。ロイターは10月、バイトダンス、アリババ、テンセントの3社がRTX Pro 5500を計300万枚超、定価で350億ドル超を発注したと報じていた。同社の中国・香港の顧客向け売上高は10月25日までの四半期で110億5000万ドルと前年同期の29億7000万ドルから増えており、ロイターは中国向けの販売を最大化してきた戦略の大きな転換だと伝えている。",
+          "sources": [
+            {
+              "name": "ロイター（Yahoo Finance）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+            },
+            {
+              "name": "StratNews Global",
+              "url": "https://stratnewsglobal.com/technology/nvidia-suspends-china-ai-chip-shipments/"
+            }
+          ],
+          "publishedAt": "2026-12-15T14:09:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai",
+            "china"
+          ],
+          "imageUrl": "https://media.zenfs.com/en/reuters.com/e01617857cf366f7ccc9eaba34589855.jpg_up.jpg",
+          "id": "2026-12-15-1524-01"
+        },
+        {
+          "category": "tech",
+          "title": "SKハイニックス、宮城県で日本初の後工程工場を検討　数千億円規模、2027年の計画発表めざすと日経報道",
+          "summary": "韓国の半導体大手SKハイニックスが、宮城県に半導体の後工程（組み立て・検査）を担う工場の建設を検討していると、日本経済新聞が15日に報じた。投資額は数千億円規模の見通しで、韓国と日本の両政府と調整しながら2027年中の計画発表をめざすという。実現すれば、韓国の半導体企業が日本に設ける初の生産拠点になる。\n\n報道によると、同社は前工程の工場も検討したが、韓国政府が懸念する技術流出の問題や投資負担の大きさから、後工程を先行させる方向だという。東京近郊での研究開発拠点の設置や、東京大学などとの連携も計画している。SKハイニックスは「メモリー事業の競争力を高めるため様々な選択肢を検討しているが、決まったことはない」としている。",
+          "sources": [
+            {
+              "name": "亜洲経済",
+              "url": "https://japan.ajunews.com/view/20261215081670745"
+            },
+            {
+              "name": "コリア・ヘラルド",
+              "url": "https://www.koreaherald.com/article/10970081"
+            },
+            {
+              "name": "ソウル経済",
+              "url": "https://en.sedaily.com/world/2026/12/15/nikkei-sk-hynix-to-build-chip-packaging-plant-in-japans"
+            }
+          ],
+          "publishedAt": "2026-12-15T08:16:00+09:00",
+          "topics": [
+            "semiconductors"
+          ],
+          "imageUrl": "https://image.ajunews.com/content/image/2026/12/15/20261215081124825193.jpg",
+          "id": "2026-12-15-1524-02"
+        },
+        {
+          "category": "tech",
+          "title": "OpenAI、声でMacを操作する「Skydive」を公開　従来のPC操作機能より最大26倍速く、Pro利用者などに提供",
+          "summary": "米OpenAIは14日（米国時間）、ChatGPTのmacOS版アプリに、音声や文字の指示でパソコンを操作できる新機能「Skydive」を追加したと発表した。画面のライブ映像と音声をAIモデルに直接入力し、複数のアプリにまたがる作業をこなす。モデルは「GPT-6.1 Terra」で、画面の認識からクリックまでの応答は、同じモデルを使う従来のPC操作機能に比べて標準モードで17倍、最速モードで26倍速いという。\n\n対象は日本を含む地域のChatGPT Pro利用者と、ChatGPT BusinessのPremiumシート利用者で、Windows版も近く提供する予定。テッククランチによると、利用時間は月額100ドルのプランで週5時間、500ドルのプランで週25時間が上限となる。リアルタイムで動くため、モデル内部の状態から問題のある動きを検知する2段階の安全確認の仕組みを設けたとしている。",
+          "sources": [
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            }
+          ],
+          "publishedAt": "2026-12-15T04:38:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+          "id": "2026-12-15-1524-03"
+        },
+        {
+          "category": "tech",
+          "title": "マイクロソフト、独DEUTZの診断ソフトの更新機能を悪用した攻撃を報告　数百社の1000台超に感染、AIエージェント型の攻撃基盤を使った可能性",
+          "summary": "米マイクロソフトは14日（米国時間）、独エンジン大手DEUTZのエンジン診断ソフト「SerDia」の更新機能が悪用され、数百の企業の1000台を超える端末に情報を盗むマルウェアが配布されたと発表した。攻撃者は更新の配信を担うホスティングサービスに侵入しており、DEUTZの公式サイトが侵害された形跡はないという。最初の不正ファイルは12月2日に配られ、ブラウザーに保存されたパスワードやクラウド・開発用の認証情報、VPNの設定などが収集の対象になっていた。\n\nマイクロソフトは、攻撃の全部または一部が「エージェント型の攻撃フレームワーク」で自動化されたと評価する一方、特定のフレームワークだと断定する確度は低く、スクリプトの書き換えの速さや命名の特徴だけでは証明にならないとも説明している。同社は、影響を受けた更新ツールの停止や端末の隔離、パスワードや鍵などの認証情報の変更を呼びかけている。",
+          "sources": [
+            {
+              "name": "Microsoft Security Blog",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+            },
+            {
+              "name": "Cyber Press",
+              "url": "https://cyberpress.org/ai-assisted-hackers-compromise-updates/"
+            }
+          ],
+          "publishedAt": "2026-12-15T03:45:00+09:00",
+          "topics": [
+            "security",
+            "ai",
+            "software"
+          ],
+          "id": "2026-12-15-1524-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1500",
       "edition": "update",
