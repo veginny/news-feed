@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T10:09:43+09:00",
+  "updatedAt": "2026-12-15T10:42:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,76 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T10:40:00+09:00",
+      "markets": "",
+      "highlight": "韓国、国産AIを全国民に無料で提供する「AI for All」開始　電話やカカオトークで利用",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "韓国、国産AIを全国民に無料で提供する「AI for All」開始　電話やカカオトークで利用",
+          "summary": "韓国で15日午前10時、政府が支援するAIサービス「AI for All（モドゥのAI）」が始まりました。科学技術情報通信省の事業で、SKテレコム、KT、カカオがそれぞれ率いる企業連合が「A.ll」「Eeumcube」「Dr.TalkTalk」の3つのAIエージェントを提供し、専用アプリを入れなくても電話やショートメッセージ、カカオトーク、テレビなどから使えます。韓国製のAIモデルを使い、質問に答えるだけでなく、公共サービスの手続きなどを利用者に代わってこなすのが特徴で、高速鉄道KTXの予約や証明書の発行もできるとしています。\n\n聯合ニュースによると、各社は社内の評価で、海外の無料AIサービスのおよそ9割の性能があるとしています。政府は来年2500億ウォンを投じ、少なくとも2030年まで、汎用のチャットや行政と連携したサービスを無料で無制限に提供する方針で、健康相談や教育支援など一部の専門サービスは有料になる可能性があります。サービスは李在明大統領の選挙公約で、利用者からの意見は30日まで受け付けます。",
+          "sources": [
+            {
+              "name": "Korea Herald（聯合ニュース）",
+              "url": "https://www.koreaherald.com/article/10969618"
+            },
+            {
+              "name": "京郷新聞",
+              "url": "https://www.khan.co.kr/en/article/202612150717137/"
+            },
+            {
+              "name": "Korea Herald",
+              "url": "https://www.koreaherald.com/article/10968849"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:06:22+09:00",
+          "topics": [
+            "ai"
+          ],
+          "imageUrl": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.f114253a308e4cbe93dde61c99000e63_P1.jpg",
+          "id": "2026-12-15-1040-01"
+        },
+        {
+          "category": "domestic",
+          "title": "就活の採用選考、大学3年の3月から　政府が新指針、内定は卒業年の7月に",
+          "summary": "政府は15日、大学生の就職活動に関する新しい指針を公表しました。採用選考は卒業前年の3月1日（大学3年の3月）から、正式な内定は卒業年の7月1日からとし、いずれも3カ月前倒しします。対象は現在大学2年生の2029年3月卒業予定者で、会社説明会などの広報活動の開始時期は定めません。\n\n共同通信によると、政府はこれまで毎年ルールを決めて経済団体に守るよう求めてきましたが、学生を早く囲い込む「青田買い」が続き、ルールは形骸化していました。新しい指針は採用の実態に合わせたうえで、大学や学生に直接知らせて早期化を抑える狙いです。インターンシップなどを装った非公開の選考は認めず、企業に採用日程の公表を求めています。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2068757"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:02:00+09:00",
+          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026121501000551.-.-.CI0003.jpg?itok=56nfgeNF",
+          "id": "2026-12-15-1040-02"
+        },
+        {
+          "category": "domestic",
+          "title": "特定技能、病院・介護施設の給食は「飲食料品製造業」で受け入れ　外食業の上限5万人は据え置き",
+          "summary": "政府は15日、即戦力の外国人を受け入れる在留資格「特定技能」などの運用方針の改正を閣議決定しました。外食業分野で受け入れが止まっている医療・福祉施設の給食事業は、病院や介護施設の利用者の食事に支障が出ないよう、緊急措置として飲食料品製造業分野に移し、2027年4月から受け入れます。\n\n外食業分野は上限を超える見込みとなったため2026年4月に受け入れを止めており、業界団体は上限の引き上げを求めていましたが、政府は経済情勢に大きな変化がないとして5万人の上限を据え置き、再開時期も示しませんでした。介護分野では、特定技能1号の枠を2万人増やし、2027年4月に始まる「育成就労」の枠を2万人減らします。共同通信によると、特定技能1号の19分野のうち7分野で見直しました。\n\n資料写真：東京・霞が関の法務省旧本館（2018年11月）。Kakidai／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、トリミングあり）。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2068740"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Ministry_of_Justice_Building_03_(cropped).jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T08:59:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ministry_of_Justice_Building_03_%28cropped%29.jpg",
+          "id": "2026-12-15-1040-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1009",
       "edition": "update",
@@ -9665,108 +9735,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1010",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T10:10:00+09:00",
-      "markets": "米国株は反発、SOXは4.2％高。ダウは3日続落の4万8993.88ドル、円相場は161円33〜43銭（NY、11日）。",
-      "highlight": "OpenAI、「GPT-6.3 Astra」を発表　動画・音声を直接理解、6.2の約3倍の利用枠",
-      "articles": [
-        {
-          "id": "2026-12-12-1010-01",
-          "category": "tech",
-          "title": "OpenAI、「GPT-6.3 Astra」を発表　動画・音声を直接理解、6.2の約3倍の利用枠",
-          "summary": "米OpenAIは11日（現地時間）、フラッグシップAIモデル「GPT-6.3 Astra」を発表しました。11月17日公開の「GPT-6.2 Astra」の後継で、動画と音声をトークンとして直接処理でき、声のトーンや背景音、細かな動きも把握できるとしています。ChatGPTのPlus、Pro、Business、Enterprise、Eduで段階的に提供され、Plus、Pro、Businessでは同じ利用枠でGPT-6.2 Astraの約3倍使えます。\n\nOpenAIの公表では、自律的なコーディングを測る「Terminal-Bench 4.1」で67.3％と、AnthropicのClaude Fable 5.2（65.8％）やGoogleのGemini 4 Neon（61.2％）を上回りました。一方、総合指標の「AA Intelligence Index v5.0.2」ではFable 5.2（64.8）が6.3 Astra（64.0）を上回っています。CodexとResponses APIには数時間から1日以上自律的に作業を続ける「Persistent mode」も加わり、AI各社の開発競争と利用コストの動向が注目されます。",
-          "sources": [
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
-            }
-          ],
-          "publishedAt": "2026-12-12T09:26:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048"
-        },
-        {
-          "id": "2026-12-12-1010-02",
-          "category": "markets",
-          "title": "米国株、ナスダックとS&P500が反発　半導体株が4.2％高、FRB高官は2027年の追加利上げに言及",
-          "summary": "11日の米国株式市場は、ナスダック総合とS&P総合500種が反発して取引を終えました。前日のハイテク株の売りが行き過ぎだったとの見方や原油安が支えとなり、フィラデルフィア半導体株指数（SOX）は前日の4.7％安から4.2％高に戻しました。エヌビディアも1.4％上昇しましたが、週間では下落分を取り戻せていません。\n\n一方、ダウ工業株30種平均は共同通信によると154.71ドル安の4万8993.88ドルと3日続落でした。FRBのクック理事は、インフレ率の高止まりが今週のFOMCでの0.25ポイント利上げを支持した理由だと説明し、さらなる利上げが必要になるとの考えを示し、終盤にかけて上げ幅が縮みました。10日のAI関連株の急落は、エヌビディアが出資する英エヌスケールが米データセンターの建設を一時停止したことが材料でした。ニューヨーク外国為替市場の円相場は1ドル＝161円33〜43銭でした。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261212020"
-            },
-            {
-              "name": "共同通信（四国新聞）",
-              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
-            }
-          ],
-          "publishedAt": "2026-12-12T06:25:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors",
-            "rates_fx"
-          ],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212020.jpg",
-          "storyId": "markets-ai-funding-fed-hikes"
-        },
-        {
-          "id": "2026-12-12-1010-03",
-          "category": "world",
-          "title": "ロシアとウクライナ、年末年始とロシア正教会のクリスマスに一時停戦で合意　トランプ氏が両首脳と相次ぎ協議",
-          "summary": "トランプ米大統領は11日、ロシアのプーチン大統領と電話協議し、ウクライナ侵攻について12月31日〜1月2日と1月6〜8日に一時停戦することで合意したとSNSに投稿しました。12月24〜26日の停戦も要請し、検討が進められているとしています。ウクライナのゼレンスキー大統領も約50分間トランプ氏と協議し、停戦を支持すると表明しました。通話にはウィトコフ、クシュナー両特使とルビオ国務長官も加わったとキーウ・インディペンデントが報じています。\n\nゼレンスキー氏は「停戦後に再び戦争に戻る事態は避けたい」とし、恒久的な和平交渉につなげたい考えを示しました。朝日新聞は、これまでの停戦合意でも双方が違反を主張することが多く、実効性は不透明だと伝えています。プーチン氏は協議でロシア側の呼びかけで45分間行われ、米国で逮捕されたロシア国営テレビの記者が解放されると説明しました。",
-          "sources": [
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDC74CSVDCUHBI03ZM.html"
-            },
-            {
-              "name": "Kyiv Independent",
-              "url": "https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/"
-            },
-            {
-              "name": "共同通信（四国新聞）",
-              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:21:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "imageUrl": "https://imgopt.asahi.com/ogp/AS20261212000802_comm.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-1010-04",
-          "category": "world",
-          "title": "キーウの爆弾テロ、ゼレンスキー氏が容疑者を特定と発表　ロシアと関係する退役軍人、ポーランド経由で出国と説明",
-          "summary": "ウクライナのゼレンスキー大統領は11日、首都キーウ中心部で軍幹部ら4人が死亡した爆弾テロの組織者とみられる容疑者を特定したと発表しました。容疑者はロシアと多数の関係を持ち、占領地に資産もある軍の退役者で、爆発の際にはポーランドへ出国し、その後ポーランドからベラルーシ経由で国外へ移送されたとされています。保安局（SBU）のポクラド長官が捜査の初期結果を報告したといいます。\n\nゼレンスキー氏は英スカイニュースの取材で、爆弾はTNTを使ったもので、犠牲者は将官1人、現役将校2人、元将校1人だったと述べ、実行犯はロシアのために動いていたとしています。これらはウクライナ側の説明で、ロシア側の反応はここで取り上げた報道では確認できていません。「SBUにはこの攻撃に対応する権利がある」とも語っており、停戦を巡る動きの中で捜査と対応が注目されます。",
-          "sources": [
-            {
-              "name": "New Voice of Ukraine",
-              "url": "https://english.nv.ua/nation/zelenskyy-kyiv-terror-suspect-fled-via-poland-belarus-50667424.html"
-            },
-            {
-              "name": "共同通信（四国新聞）",
-              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:45:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "imageUrl": "https://static.nv.ua/shared/system/Article/posters/003/419/738/original/ba05ddc2e609556834288abea6be5194.png?q=85&stamp=20261212002927&f=webp",
-          "storyId": "ukraine-ceasefire-attacks"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9959,7 +9927,7 @@
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株は、AIの先行きへの警戒や銀行株安でダウ平均が4日続落し、S&P500は7000を下回りました。取引終了後に決算を発表したオラクルは時間外取引で上昇しました。",
       "category": "markets",
       "updatedAt": "2026-12-15T06:22:00+09:00",
-      "articleCount": 12,
+      "articleCount": 11,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -9995,7 +9963,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 13,
+      "articleCount": 11,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
