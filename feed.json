@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:24:05+09:00",
+  "updatedAt": "2026-12-15T19:42:48+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,104 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1942",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T19:42:48+09:00",
+      "markets": "欧州株は小幅安で始まり、STOXX600は0.3%安、独DAXは0.4%安、仏CAC40は0.3%安となりました（日本時間17時43分時点）。東京市場で日経平均は485円安の5万8198円で取引を終えています。",
+      "highlight": "ロシアとウクライナが侵攻後で最大規模となる捕虜交換を15日から始める予定です。イスラエルを訪れたEUのカラス上級代表は新政権の方針転換を歓迎しました。",
+      "articles": [
+        {
+          "category": "world",
+          "title": "ロシアとウクライナ、侵攻後最大の捕虜交換へ　ベラルーシで15・16日",
+          "summary": "ベラルーシ国営ベルタ通信は、ロシアとウクライナが15日と16日にベラルーシ国内で捕虜交換を行うと報じました。11月の直接協議での合意に基づくもので、ロシアの人権担当者を乗せた機体がベラルーシ南東部ゴメリの空港に着いたと伝えています。ロシア大統領府は、プーチン大統領がトランプ米大統領との電話協議でクリスマス前の交換を提案したとしています。\n\nトランプ氏は11日、双方1702人ずつ計3404人が交換されると述べており、2022年2月の侵攻開始以降で最大規模になる見通しです。ロシアのRTは15日に双方501人ずつが解放されると伝え、ゼレンスキー大統領は双方が複数段階の交換を準備していると述べました。侵攻以降これまでに1万8000人以上が解放・帰還していますが、現在も拘束されている人数は公表されていません。",
+          "sources": [
+            {
+              "name": "AFPBB News（AFP）",
+              "url": "https://www.afpbb.com/articles/-/3667500"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343353"
+            }
+          ],
+          "publishedAt": "2026-12-15T18:54:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "ukraine-ceasefire-attacks",
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/8/5/1620wm/img_8585244bee731c2ee94c91918c63f7fe178664.jpg",
+          "id": "2026-12-15-1942-01"
+        },
+        {
+          "category": "world",
+          "title": "EUのカラス上級代表がイスラエル訪問　ラピド新外相「入植者の暴力への批判は正しい」",
+          "summary": "EUのカラス外交安全保障上級代表は15日、イスラエルを訪れ、新政権が前政権の「過激な政策」から転換したことを歓迎しました。そのうえで、ヨルダン川西岸やガザ地区を巡る懸念に対応するよう求めました。カラス氏は、ラピド外相が就任後に迎えた最初の外国要人です。\n\nラピド氏はEUを基本的な価値観を共有するパートナーだと述べ、入植者による暴力を批判してきた人たちに「あなた方の言う通りだ」と語り、前政権の対応は十分ではなかったと認めました。ガザについてはハマスに責任があるとしつつ、イスラエルも住民の生活状況に取り組む必要があるとして「子どもたちが大人の戦争で死ぬべきではない」と述べました。",
+          "sources": [
+            {
+              "name": "AFPBB News（AFP）",
+              "url": "https://www.afpbb.com/articles/-/3667504"
+            },
+            {
+              "name": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/liveblog_entry/lapid-touts-shared-values-with-visiting-eu-foreign-chief-says-israel-must-help-gaza-recover/"
+            }
+          ],
+          "publishedAt": "2026-12-15T19:25:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "israel-new-government",
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/9/e/1620wm/img_9e3c23f995250280096bac6e77b0b0ca93570.jpg",
+          "id": "2026-12-15-1942-02"
+        },
+        {
+          "category": "business",
+          "title": "ライアンエアー、欧州航空業界団体A4Eを脱退　ルフトハンザなどと対立",
+          "summary": "欧州格安航空大手のライアンエアーは15日、2015年に創設メンバーとして加わった業界団体「欧州航空会社協会（A4E）」を脱退したと発表しました。EUの所有・支配規則を巡り、エールフランスKLMとルフトハンザが別の団体ENAAを通じて、業界で合意した立場を損なっていると批判しています。\n\nENAAはアイルランドの航空当局を相手取って手続きを起こしており、審理を進められるかを判断するダブリン高等法院の審問が16日に予定されています。ENAAは10月、ライアンエアーの株式のうちEU域内の保有は3月末時点で30%にとどまると主張しましたが、ライアンエアーは規則を完全に守っているとしています。オリアリーCEOは「戻ることはない」と述べ、A4Eは決定を尊重するとしています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343350"
+            },
+            {
+              "name": "Ryanair",
+              "url": "https://corporate.ryanair.com/news/ryanair-leaves-a4e-today-as-lufthansa-air-france-klm-lobby-against-agreed-industry-reforms/"
+            }
+          ],
+          "publishedAt": "2026-12-15T17:40:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/5/1200x/img_85b9b61f90216d0f05b2b32d8f3cbe7340101.jpg",
+          "id": "2026-12-15-1942-03"
+        },
+        {
+          "category": "domestic",
+          "title": "陸幕長、報道まで防衛相に直接報告せず「私の判断」　隊員死亡の私的訓練",
+          "summary": "長野県松本市の山中で行われた私的な訓練に参加した陸上自衛隊の20代の3等陸尉が死亡した問題で、荒井正芳陸上幕僚長は15日の記者会見で、今月報道が出るまで小泉防衛大臣に直接報告していなかったと明らかにしました。隊員は陸自OBが企画した9月19日から22日の訓練に参加し、24日に亡くなりました。防衛省は9月27日に死因を把握し、荒井氏は28日に警察の捜査に協力するよう部隊に指示していました。\n\n荒井氏は、報道前に大臣へ詳細を報告しなかったのは捜査への協力を考えた「私の判断」だったと説明しました。大臣への最初の報告は「格闘技イベントに参加し死亡」という内容で、荒井氏自身も当初はそう聞いていたとしています。小泉大臣は15日、文民統制の観点から問題があった可能性があると述べており、荒井氏はこうした批判を重く受け止めるとしています。",
+          "sources": [
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/58963"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91678"
+            }
+          ],
+          "publishedAt": "2026-12-15T19:39:00+09:00",
+          "topics": [
+            "security",
+            "politics"
+          ],
+          "storyId": "gsdf-matsumoto-private-training",
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/8/f/1200wm/img_8febda5582edda4178d8128a7ed6377243529.jpg",
+          "id": "2026-12-15-1942-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1924",
       "edition": "update",
@@ -10169,60 +10267,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1915",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T19:15:00+09:00",
-      "markets": "",
-      "highlight": "日立とSakana AI、フィジカルAIの安全な導入へ戦略提携　AIによるサイバー防御とソブリンAIを共同開発",
-      "articles": [
-        {
-          "category": "tech",
-          "title": "日立とSakana AI、フィジカルAIの安全な導入へ戦略提携　AIによるサイバー防御とソブリンAIを共同開発",
-          "summary": "日立製作所とSakana AIは11日、鉄道や電力、製造などの社会インフラ・産業設備にフィジカルAIを安全に導入するため、戦略提携を結んだと発表しました。サイバー防御では、Sakana AIのセキュリティ特化型LLM基盤「Sakana Fugu Cyber」と日立の設備制御・運用技術（OT）の知見を組み合わせ、AIで脆弱性の発見や影響分析、修復支援を行います。修復策を実際に適用するかは、専門家が最終判断するとしています。\n\nもう一つの柱はソブリンAIで、Sakana AIが事前学習から自社で手がける国産モデル「Sakana Sawara」などを使い、産業ごとの業務に合ったモデルを検討します。利用企業がデータの管理権を保てるよう、自社設備内でのモデル提供やソブリンクラウド基盤を目指し、Sawaraの小規模モデルは2027年春に公開予定です。成果は日立の「HMAX Cyber」に順次取り入れ、耐量子セキュリティ技術の共同評価も行います。",
-          "sources": [
-            {
-              "name": "財経新聞",
-              "url": "https://www.zaikei.co.jp/article/20261212/882001.html"
-            },
-            {
-              "name": "日立製作所（プレスリリース）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000665.000067590.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T18:44:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "software"
-          ],
-          "id": "2026-12-12-1915-01",
-          "imageUrl": "https://prtimes.jp/common/pc_v4/og.png"
-        },
-        {
-          "category": "domestic",
-          "title": "熊本地震で校庭に断層が現れた八代市の龍峯小、熊本大の専門家が「活断層の可能性が高い」と発表",
-          "summary": "熊本大の地質学の専門家は12日、7月の熊本地震でグラウンドに断層が現れた熊本県八代市の龍峯小学校について調査状況を発表し、断層は「活断層の可能性が高い」と明らかにしました。共同通信が伝えています。\n\n産業技術総合研究所（産総研）の緊急現地調査報告によると、同校の校庭では白線を基準に約94cmの右横ずれ変位が確認されており、地震は7月28日に発生しました。校舎や校庭の被害が断層の真上で起きたことから、学校施設の立地と活断層の関係が、今後の復旧や再建の検討でも論点になりそうです。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2068086"
-            },
-            {
-              "name": "産総研 地質調査総合センター",
-              "url": "https://www.gsj.jp/hazards/earthquake/kumamoto2026/kumamoto2026-02.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T18:02:00+09:00",
-          "topics": [
-            "disaster",
-            "science"
-          ],
-          "id": "2026-12-12-1915-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10392,6 +10436,33 @@
   ],
   "stories": [
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸自隊員が死亡し、長野県警が経緯を捜査している。防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。荒井陸上幕僚長は15日、報道が出るまで防衛大臣に直接報告していなかったと明らかにし、「私の判断」だったと説明した。",
+      "category": "domestic",
+      "updatedAt": "2026-12-15T19:39:00+09:00",
+      "articleCount": 7,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決めました。15日にはEUのカラス上級代表がイスラエルを訪れ、前政権からの方針転換を歓迎し、ラピド外相は入植者の暴力への批判は正しいと認めました。",
+      "category": "world",
+      "updatedAt": "2026-12-15T19:25:00+09:00",
+      "articleCount": 10,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
+      "id": "ukraine-ceasefire-attacks",
+      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
+      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。双方は15日と16日にベラルーシで侵攻後最大規模となる捕虜交換を行う予定です。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
+      "category": "world",
+      "updatedAt": "2026-12-15T18:54:00+09:00",
+      "articleCount": 10,
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げ観測と円安",
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
@@ -10408,15 +10479,6 @@
       "updatedAt": "2026-12-15T15:31:00+09:00",
       "articleCount": 12,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自隊員が死亡し、長野県警が経緯を捜査している。防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。",
-      "category": "domestic",
-      "updatedAt": "2026-12-15T14:36:00+09:00",
-      "articleCount": 6,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "defense-budget-66t",
@@ -10473,15 +10535,6 @@
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
-      "category": "world",
-      "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 9,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
-    },
-    {
       "id": "gansu-earthquake-dec-2026",
       "title": "中国・甘粛省の地震と捜索・被災者支援",
       "summary": "中国甘粛省会寧県で発生したマグニチュード5.8の地震で、甘粛省と寧夏回族自治区で合わせて62人が死亡した。甘粛省の被災地域では道路が通行可能となり、電力・通信もおおむね復旧した。被災者の生活支援が続いている。",
@@ -10489,15 +10542,6 @@
       "updatedAt": "2026-12-14T22:01:01+09:00",
       "articleCount": 3,
       "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
-    },
-    {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決め、ネタニヤフ氏のリクードは政治的に偏っていると批判しています。EUのカラス上級代表は近くイスラエルを訪れる予定です。",
-      "category": "world",
-      "updatedAt": "2026-12-14T21:27:00+09:00",
-      "articleCount": 9,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
       "id": "iran-war-hormuz-oil",
