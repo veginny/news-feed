@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T17:26:29+09:00",
+  "updatedAt": "2026-12-15T17:27:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -187,7 +187,8 @@
             "software",
             "mobility"
           ],
-          "id": "2026-12-15-1726-03"
+          "id": "2026-12-15-1726-03",
+          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/docs/2164/934/suipas1_o.jpg"
         }
       ],
       "publishedAt": "2026-12-15T17:26:00+09:00"
