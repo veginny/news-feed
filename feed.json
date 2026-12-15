@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T22:41:52+09:00",
+  "updatedAt": "2026-12-15T23:06:23+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,69 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2306",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T23:06:23+09:00",
+      "markets": "",
+      "highlight": "米11月の生産者物価、前月比0.1％下落　エネルギー安もサービスは上昇",
+      "articles": [
+        {
+          "id": "2026-12-15-2306-01",
+          "category": "markets",
+          "title": "米11月の生産者物価、前月比0.1％下落　エネルギー安もサービスは上昇",
+          "summary": "米労働統計局が15日に発表した11月の生産者物価指数は、季節調整済みで前月比0.1％下落した。10月の伸びは速報の0.3％から0.1％に下方修正され、11月の前年同月比は5.7％上昇だった。\n\nエネルギー価格が6.8％下がって財全体を押し下げた一方、サービス価格は0.5％上昇した。食品・エネルギー・商業サービスを除いた指数は前月比0.4％上昇し、10月と同じ伸びだった。",
+          "publishedAt": "2026-12-15T22:30:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us",
+            "energy"
+          ],
+          "sources": [
+            {
+              "name": "米労働統計局",
+              "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/"
+            },
+            {
+              "name": "写真：米労働省本部（資料写真／パブリックドメイン）",
+              "url": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/US_Dept_of_Labor.jpg"
+        },
+        {
+          "id": "2026-12-15-2306-02",
+          "category": "business",
+          "title": "BYD、英高等法院に提訴　ランドローバー「ディフェンダー」の意匠権無効を求める",
+          "summary": "中国自動車大手BYDが、ジャガー・ランドローバー（JLR）のSUV「ディフェンダー」を保護する意匠権の無効を求め、英高等法院の特許裁判所に提訴したとロイターが15日報じた。JLRはBYDのSUV「Ti7」の英国販売計画を巡り、同社に中止を求める書簡を送っていたという。BYDは「Ti7」がJLRの知的財産権を侵害しているとの主張を否定している。\n\n11月にはオランダの裁判所が意匠権侵害を暫定的に認め、EU域内で「Ti7」の販売などを差し止めた。同決定は英国には及ばず、英国での争いは別に進む。",
+          "publishedAt": "2026-12-15T19:59:00+09:00",
+          "topics": [
+            "mobility",
+            "china"
+          ],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/byd-challenges-design-rights-jlrs-defender-uk-court-2026-12-15/"
+            },
+            {
+              "name": "欧州委員会・知的財産ヘルプデスク",
+              "url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/dutch-court-grants-preliminary-eu-wide-injunction-against-byd-over-land-rover-defender-design-rights-2026-11-27_en"
+            },
+            {
+              "name": "写真：ディフェンダーの資料写真／Tokumeigakarinoaoshima（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Land_Rover_DEFENDER_110_SE_EXPLORER_PACK_(L663)_front.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Land_Rover_DEFENDER_110_SE_EXPLORER_PACK_%28L663%29_front.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-2241",
       "edition": "update",
