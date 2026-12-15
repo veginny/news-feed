@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T02:45:00+09:00",
+  "updatedAt": "2026-12-16T03:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,69 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T03:00:00+09:00",
+      "markets": "",
+      "highlight": "高市首相、G20会場で習主席と立ち話　会話の内容は明らかにされず",
+      "articles": [
+        {
+          "id": "2026-12-16-0300-01",
+          "category": "domestic",
+          "title": "高市首相、G20会場で習主席と立ち話　会話の内容は明らかにされず",
+          "summary": "高市早苗首相は15日（日本時間16日未明）、米フロリダ州のG20首脳会議の会場で、中国の習近平国家主席と短時間、立ち話をした。FNNの映像では、両首脳がドイツや英国の首相らを交えて話した後、通訳を介して2人で言葉を交わした。会話の内容は明らかになっていない。\n\n両首脳は現地時間14日にも会場で握手していた。今回は正式な首脳会談ではなく、会議前の短い接触だった。",
+          "publishedAt": "2026-12-16T01:18:00+09:00",
+          "topics": [
+            "diplomacy",
+            "china",
+            "politics"
+          ],
+          "storyId": "g20-miami-2026",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2069061"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1172260"
+            },
+            {
+              "name": "写真：2025年の日中首脳会談（資料写真／内閣官房内閣広報室、CC BY 4.0、切り抜き）",
+              "url": "https://commons.wikimedia.org/wiki/File:Japan-China_Summit_Meeting_at_the_APEC_South_Korea_2025_(cropped).jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Japan-China_Summit_Meeting_at_the_APEC_South_Korea_2025_%28cropped%29.jpg"
+        },
+        {
+          "id": "2026-12-16-0300-02",
+          "category": "domestic",
+          "title": "福岡市、JIS不適合の疑いがある生コンを再開発ビル4棟で確認",
+          "summary": "福岡市は15日、麻生コンクリート工業が出荷したJIS規格に適合しない疑いのある生コンクリートについて、再開発事業の認定を受けた14棟の調査状況を公表した。14日時点で使用が確認されたのは天神ブリッククロス、天神大樹、天神ビジネスセンターⅡ、西日本シティビルの4棟だった。\n\n市の資料では、このうち3棟で施工時の強度試験による確認が記録されている。ワン・フクオカ・ビルディングなどでは使用の有無を調べており、市は状況を把握した建物について安全性や建築基準法への適合を確認する。",
+          "publishedAt": "2026-12-16T00:21:00+09:00",
+          "topics": [
+            "real_estate"
+          ],
+          "sources": [
+            {
+              "name": "福岡市・調査結果",
+              "url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/kaihatsu/shisei/documents/261215_aso.pdf"
+            },
+            {
+              "name": "RKB毎日放送",
+              "url": "https://newsdig.tbs.co.jp/articles/rkb/3159666?display=1"
+            },
+            {
+              "name": "写真：調査対象のワン・フクオカ・ビルディング（資料写真／Ave reijin、CC0）",
+              "url": "https://commons.wikimedia.org/wiki/File:ONE_FUKUOKA_BLDG_(2).jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/ONE_FUKUOKA_BLDG_%282%29.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0245",
       "edition": "update",
@@ -11940,8 +12003,8 @@
       "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。14日夜（米東部時間）にはトランプ氏の私邸で夕食会が開かれ、習近平国家主席やロシアのラブロフ外相らが出席しました。日本とイタリアの首脳会談では、イタリア産生ハムの輸入再開に向けた条件で一致しました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T00:29:00+09:00",
-      "articleCount": 22
+      "updatedAt": "2026-12-16T01:18:00+09:00",
+      "articleCount": 23
     },
     {
       "id": "ukraine-ceasefire-attacks",
