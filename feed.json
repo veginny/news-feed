@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:00:00+09:00",
+  "updatedAt": "2026-12-16T05:24:48+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0524",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T05:24:00+09:00",
+      "markets": "",
+      "highlight": "エヌビディア株、15日も下げて年初来安値を更新　フアンCEO復帰後の上昇分を失い、10月下旬から最大5割安",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "エヌビディア株、15日も下げて年初来安値を更新　フアンCEO復帰後の上昇分を失い、10月下旬から最大5割安",
+          "summary": "米半導体大手エヌビディアの株価は15日の米国市場で一時約2％下落し、120ドル台前半と2026年の安値を更新した。前日14日の終値は123.62ドル（3.1％安）で、2025年5月以来の安値だった。11月にジェンスン・フアン氏のCEO復帰が決まる直前の終値125.53ドルを下回り、復帰発表で31.5％急騰した分を失った。米ヤフー・ファイナンスによると、10月下旬からの下落率は最大で約49％、失った時価総額は約2.8兆ドルにのぼる。\n\n売りの背景として、フアン氏の復帰をめぐる混乱や、同社の半導体が中国に流れた問題への米議会の追及が挙げられている。米下院の中国特別委員会のムーレナー委員長（共和党）は13日付で商務省に書簡を送り、中国のAI半導体へのアクセスをさらに制限するよう求めた。米証券会社ベアードのストラテジストは、取締役会への訴訟の可能性やフアン氏がCEOにとどまるかが不透明だとして、投資家が距離を置いていると指摘した。市場は17日に予定されるラトニック商務長官の上院での証言に注目している。",
+          "publishedAt": "2026-12-16T01:20:00+09:00",
+          "topics": [
+            "semiconductors",
+            "stocks",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"
+            },
+            {
+              "name": "Stock Analysis",
+              "url": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/"
+            },
+            {
+              "name": "ロイター（WDEZ）",
+              "url": "https://wdez.com/2026/12/15/republican-lawmaker-urges-trump-administration-to-extend-crackdown-on-chinese-access-to-us-chips/"
+            }
+          ],
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T110607Z_2_LYNXNPEMBE119_RTROPTP_3_NVIDIA-CEO.JPG",
+          "id": "2026-12-16-0524-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0500",
       "edition": "update",
