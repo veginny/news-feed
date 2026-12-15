@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:42:18+09:00",
+  "updatedAt": "2026-12-15T09:05:32+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,94 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0905",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T09:05:32+09:00",
+      "markets": "",
+      "highlight": "ANA、会員向け予約やオンラインチェックインを再開　アプリは再ログインを案内",
+      "articles": [
+        {
+          "category": "business",
+          "title": "ANA、会員向け予約やオンラインチェックインを再開　アプリは再ログインを案内",
+          "summary": "全日本空輸（ANA）は、不正アクセスの試みを受けて停止していたマイレージクラブ会員向けサービスを、14日午後9時ごろに再開した。会員としてログインした状態での航空券の予約やオンラインチェックイン、特典航空券の予約・変更が再びできる。ANAは監視体制を強化して再開し、個人情報の漏えいはないとしている。\n\n復旧後にWebで初めて航空券の手続きをする際はブラウザのキャッシュを消し、ANAアプリでは一度ログアウトしてから再度ログインするよう呼びかけている。12〜14日に搭乗してマイルが自動で付かなかった場合は、事後登録が必要になる。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2068716"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004028/"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Boeing_787-9_(JA888A)_at_Tokyo_Haneda_Airport.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T07:22:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
+          "storyId": "ana-mileage-outage-dec-2026",
+          "id": "2026-12-15-0905-01"
+        },
+        {
+          "category": "domestic",
+          "title": "九州道の下り、横川ICから溝辺鹿児島空港ICの通行止め解除",
+          "summary": "鹿児島県内の九州自動車道で、トラックの横転事故に伴う通行止めが解除されたと、南日本放送が15日午前7時50分に報じた。解除されたのは下り線の横川インターチェンジ（IC）から溝辺鹿児島空港ICまでの区間。事故車両の撤去などのため、午前5時35分ごろから通行止めとなっていた。午前7時の時点では規制が続いていたが、鹿児島空港方面へ向かう車が再びこの区間を通行できるようになった。\n\n資料写真：溝辺鹿児島空港IC（2025年5月）。Sanjo／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、加工なし）。",
+          "sources": [
+            {
+              "name": "南日本放送（解除）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3156737?display=1"
+            },
+            {
+              "name": "南日本放送（規制中）",
+              "url": "https://newsdig.tbs.co.jp/articles/mbc/3156727?display=1"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Muzobe-Kagoshima_Airport_IC_2025.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T07:50:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Muzobe-Kagoshima_Airport_IC_2025.jpg",
+          "id": "2026-12-15-0905-02"
+        },
+        {
+          "category": "world",
+          "title": "ウクライナ終戦、トランプ氏は双方の関与が必要と発言　英仏はロシアに迫る",
+          "summary": "米マイアミで開かれたG20首脳会議の会場で、トランプ米大統領は14日、ロシアとウクライナの戦争を終わらせるには、両国の大統領が関与する必要があるとの考えを記者団に示した。ロシアのプーチン大統領に終戦を求めた英国のバーナム首相の発言について問われ、ウクライナのゼレンスキー大統領にも働きかける必要があると答えた。\n\nフランスのマクロン大統領は会議で、ロシアに戦争を終わらせるよう求め、年末年始の一時停戦を、より広い合意の交渉につなげるべきだと述べた。会議に招かれなかったゼレンスキー氏は、会議でウクライナを支持した各国の首脳に謝意を示し、ロシアに圧力をかけるよう求めた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
+            },
+            {
+              "name": "米国務省（写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Attends_the_G20_Plenary_Session_-_55708623951.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T05:57:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+          "storyId": "g20-miami-2026",
+          "id": "2026-12-15-0905-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0842",
       "edition": "update",
@@ -5980,7 +6068,8 @@
             "security",
             "software"
           ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022024013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=deab9a53d0ab56e982fef3569746e114"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022024013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=deab9a53d0ab56e982fef3569746e114",
+          "storyId": "ana-mileage-outage-dec-2026"
         },
         {
           "id": "2026-12-13-1440-02",
@@ -7899,7 +7988,8 @@
             "mobility"
           ],
           "id": "2026-12-12-1945-02",
-          "imageUrl": "https://www.aviationwire.jp/wp-content/uploads/2021/05/210331_0080_ana_logo-720.jpg"
+          "imageUrl": "https://www.aviationwire.jp/wp-content/uploads/2021/05/210331_0080_ana_logo-720.jpg",
+          "storyId": "ana-mileage-outage-dec-2026"
         }
       ]
     },
@@ -9891,13 +9981,22 @@
   ],
   "stories": [
     {
+      "id": "ana-mileage-outage-dec-2026",
+      "title": "ANA会員サービスの一時停止と予約機能の再開",
+      "summary": "ANAは一部システムで不正アクセスの試みを確認し、12日からマイレージクラブの会員向け機能を止めていました。14日夜に予約やオンラインチェックインなどを再開し、初回の利用時にブラウザのキャッシュ削除やアプリの再ログインを案内しています。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
+      "category": "business",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
+      "articleCount": 3,
+      "updatedAt": "2026-12-15T07:22:00+09:00"
+    },
+    {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミのG20首脳会議が14日に開幕し、習近平国家主席は貿易制限に反対し、トランプ大統領は関税が米国内の投資を促したと主張しました。会議の合間に米国はベトナムと通商協定に署名し、インドとも協定の第1段階に署名しました。日本とEUは共同声明で「信頼できるパートナーシップ」の協議開始を打ち出しました。トランプ氏は15日夜（米東部時間）に習主席を夕食会に招く予定です。\n\n写真：同じ会場での別の会議（2026年3月）。米ホワイトハウス／Daniel Torok。",
+      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。トランプ氏は15日夜（米東部時間）に習近平国家主席を夕食会に招く予定です。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "category": "world",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg/960px-P20260307DT-0837_President_Donald_J._Trump_delivers_remarks_during_the_Shield_of_the_Americas_summit.jpg",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-15T06:27:00+09:00",
-      "articleCount": 14
+      "articleCount": 15
     },
     {
       "id": "markets-ai-funding-fed-hikes",
