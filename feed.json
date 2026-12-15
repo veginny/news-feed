@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:06:06+09:00",
+  "updatedAt": "2026-12-15T19:24:05+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1924",
+      "edition": "update",
+      "title": "ニュース更新",
+      "markets": "",
+      "highlight": "政府、米OpenAIとサイバー対策で覚書　AI悪用の情報や企業システムの未公開の脆弱性を共有",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "政府、米OpenAIとサイバー対策で覚書　AI悪用の情報や企業システムの未公開の脆弱性を共有",
+          "summary": "政府の国家サイバー統括室は15日、米OpenAIとサイバーセキュリティー分野で協力する覚書を結んだ。テレビ朝日によると、OpenAIは自社が検知したAIの悪用に関する情報や、企業のシステムで見つかった公表前の脆弱性を政府と共有する。サイバー対策にAIを使う政府職員の研修や、AIの新しい活用方法の検証にも協力する。\n\n共同通信によると、OpenAIのジェイソン・クォン最高戦略責任者が同日、東京都内で古川俊治サイバー安全保障担当相と会談した。AIを悪用した攻撃の増加が課題になっている。政府は先月まとめたサイバー対策の緊急パッケージにAI企業との連携を盛り込んでいた。OpenAIは今年5月、金融分野から始める「日本サイバー・アクションプラン」を発表している。",
+          "publishedAt": "2026-12-15T18:43:00+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "テレビ朝日（ANN、KSB瀬戸内海放送掲載）",
+              "url": "https://news.ksb.co.jp/ann/article/17135130"
+            },
+            {
+              "name": "共同通信（OANDA掲載）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121501001771/"
+            },
+            {
+              "name": "INTERNET Watch（5月の日本サイバー・アクションプラン）",
+              "url": "https://internet.watch.impress.co.jp/docs/news/2113409.html"
+            }
+          ],
+          "id": "2026-12-15-1924-01"
+        },
+        {
+          "category": "tech",
+          "title": "「AIエージェント博」が東京・新宿で開幕　自律的に仕事を進めるAIのサービスを実演",
+          "summary": "自律的に仕事を進める「AIエージェント」を使ったサービスを集めた展示会「AIエージェント博 2026」が15日、東京・新宿の新宿住友ビルで始まった。AI専門メディアを運営するアイスマイリーが主催し、16日まで開かれる。NHKによると、AIエージェントを使ったサービスが来場者の注目を集めている。\n\n主催者によると、講演は55本。今回は出展企業のAIの動きを大画面で見せる「AIライブデモステージ」を新設し、社外秘の文書を専用端末の中だけで扱うAIエージェントや、発注書を読み取って受注処理をするAIエージェントを実演する。初日は日本マイクロソフトの担当者が基調講演し、AIエージェントを会社のデータや業務の流れとつなぐことの重要性を話した。",
+          "publishedAt": "2026-12-15T15:16:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91833"
+            },
+            {
+              "name": "AIsmiley（主催者の開催報告）",
+              "url": "https://aismiley.co.jp/ai_news/aiagant-haku2026-01/"
+            },
+            {
+              "name": "アイスマイリーの発表（ドリームニュース）",
+              "url": "https://www.dreamnews.jp/press/0000371415"
+            }
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91833/20261215de91833_E0000276454_1_l.jpg",
+          "id": "2026-12-15-1924-02"
+        },
+        {
+          "category": "tech",
+          "title": "米ナビタス、X-FABの米テキサス工場に最大1億ドルを共同投資へ　AIデータセンター向けSiC半導体を増産",
+          "summary": "米半導体メーカーのナビタス・セミコンダクターと、欧州の半導体受託製造会社X-FABは、炭化ケイ素（SiC）半導体の生産での長期提携を拡大すると発表した。ナビタスは、X-FABの米テキサス州ラボックの工場に最大1億ドルを共同で投資する計画。X-FAB自身の投資と合わせて設備を増やし、拡張が終わる2030年までにX-FABのSiCの生産能力を月1万4000枚（ウエハー投入ベース）にする。\n\nSiCは電力を効率よく変換するパワー半導体の材料で、両社は次世代のAIデータセンター向けの需要を見込む。今回の発表は提携の大枠で、最終的な契約はまだ結ばれていない。",
+          "publishedAt": "2026-12-15T13:30:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us"
+          ],
+          "sources": [
+            {
+              "name": "ナビタスとX-FABの発表（GlobeNewswire、StockTitan掲載）",
+              "url": "https://www.stocktitan.net/news/NVTS/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-17hve5dijhcy.html"
+            },
+            {
+              "name": "Option Finance（AOF）",
+              "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-x-fab-silicon-renforce-son-partenariat-avec-navitas-semiconductor.html"
+            }
+          ],
+          "id": "2026-12-15-1924-03"
+        }
+      ],
+      "publishedAt": "2026-12-15T19:24:00+09:00"
+    },
     {
       "id": "2026-12-15-1906",
       "edition": "update",
