@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T09:05:32+09:00",
+  "updatedAt": "2026-12-15T09:50:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,92 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-0950",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T09:50:00+09:00",
+      "markets": "日経平均は前日比320円安の5万8363円で取引を始め、9時5分時点で454円安。ドル円は1ドル＝161円台後半。",
+      "highlight": "スマートニュースが東証グロースに上場、初値は公開価格を7.5％下回る1295円",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "スマートニュースが東証グロースに上場　初値は公開価格を7.5％下回る1295円",
+          "summary": "ニュースアプリ「SmartNews」を運営するスマートニュース（証券コード676A）が15日、東京証券取引所グロース市場に上場しました。財経新聞が伝えたフィスコの配信によると、初値は公開価格の1400円を7.5％下回る1295円で、初値がつくまでの出来高は137万8500株でした。\n\n同社は2012年創業で、今回の上場は新株を発行しない既存株主の売り出しのみのため、会社に手取金は入りません。国内の月間利用者は2026年9月末時点で2340万人、米国は310万人で、2026年12月期は売上収益約377億円、営業利益約44億円を見込んでいます。広告事業の強化やAIを使った機能の拡充、地図アプリなど新アプリの展開を成長戦略に掲げています。",
+          "sources": [
+            {
+              "name": "財経新聞（フィスコ）",
+              "url": "https://www.zaikei.co.jp/article/20261215/882305.html"
+            },
+            {
+              "name": "BRIDGE",
+              "url": "https://thebridge.jp/2026/11/smartnews-tse-growth-ipo-approved"
+            },
+            {
+              "name": "スマートニュース（PR TIMES）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000770.000007945.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T09:14:00+09:00",
+          "topics": [
+            "stocks",
+            "startups"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_Bell_of_Tokyo_Stock_Exchange.jpg",
+          "id": "2026-12-15-0950-01"
+        },
+        {
+          "category": "tech",
+          "title": "米クラウドフレア、米AI企業と86億ドル超の7年契約　CPU計算基盤を専用で提供",
+          "summary": "米ネットサービス大手クラウドフレアは14日、名前を明らかにしていない米国のAI企業と、総額86億ドル超の7年契約を結んだと発表しました。ロイターなどによると、内訳はCPUの計算基盤が79億ドル、クラウドサービスが7億5000万ドル超で、同社が1社の顧客に設備を専用で割り当てるのは初めてです。2027年6月末までに容量の約45％、2027年末までに全量を提供する計画です。\n\n同社は新たな設備に約23億ドルを投じる見込みで、手元資金でまかなうとしています。ロイターによると、2026年通期の売上高見通しは29億9300万〜29億9400万ドルに引き上げられ、株価は時間外取引で約4％上昇しました。同社は、AIエージェントはこうした汎用のCPUで動くと説明しています。",
+          "sources": [
+            {
+              "name": "Investing.com（ロイター）",
+              "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-stock-rises-4-8-220135890.html"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
+            }
+          ],
+          "publishedAt": "2026-12-15T07:01:00+09:00",
+          "topics": [
+            "ai",
+            "software",
+            "us"
+          ],
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBD24F_L.jpg",
+          "id": "2026-12-15-0950-02"
+        },
+        {
+          "category": "tech",
+          "title": "米フロリダ州司法長官、メタのAIエージェント「Muse」を調査　私的なメッセージ閲覧の疑い",
+          "summary": "米フロリダ州のウスマイヤー司法長官は14日、メタのAIエージェント「Muse」について、州の消費者保護法やプライバシー法に違反していないか調査を始め、メタに召喚状を出したと発表しました。司法長官は、Museが利用者の明確な許可なく私的なメッセージを読んだり、利用者やその連絡先の詳しい情報を集めたりしているとの報告があると指摘しています。\n\nモンタナ州の司法長官も先月、複数の州による調査を始めています。メタの広報担当者は、Museは安全でプライバシーに配慮して設計されており、利用者がアクセスの範囲を管理できると説明し、司法長官に詳しく説明したいとしています。Museは買い物やメッセージなどの作業を代行するAIエージェントです。",
+          "sources": [
+            {
+              "name": "MediaPost",
+              "url": "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html"
+            },
+            {
+              "name": "The News International",
+              "url": "https://www.thenews.com.pk/latest/1427722-florida-joins-us-states-investigating-metas-muse-ai-agent-over-privacy"
+            }
+          ],
+          "publishedAt": "2026-12-15T08:39:00+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "us"
+          ],
+          "imageUrl": "https://www.thenews.com.pk/assets/uploads/2026-12-15/1427722_043941_updates.jpg",
+          "id": "2026-12-15-0950-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0905",
       "edition": "update",
@@ -9595,223 +9681,6 @@
       ]
     },
     {
-      "id": "2026-12-12-0935",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T09:35:00+09:00",
-      "markets": "",
-      "highlight": "漫才コンビ「宮川大助・花子」の宮川花子さんが死去、72歳　多発性骨髄腫で闘病、通夜は13日・葬儀は14日",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "漫才コンビ「宮川大助・花子」の宮川花子さんが死去、72歳　多発性骨髄腫で闘病、通夜は13日・葬儀は14日",
-          "summary": "夫婦漫才「宮川大助・花子」の宮川花子さん（本名・松下美智代さん）が11日、多発性骨髄腫のため亡くなりました。72歳でした。大阪市出身で、大阪府警を退職後の昭和49年に「チャンバラトリオ」に入門し、54年に夫の大助さんと現在のコンビを結成。早口で夫を圧倒する「かかあ天下」の漫才で人気を集めました。産経新聞によると、通夜は13日午後7時、葬儀・告別式は14日正午に大阪府寝屋川市の京阪典礼会館で行われ、喪主は大助さんが務めます。\n\n花子さんは令和元年に多発性骨髄腫と診断されて活動を休止し、5年5月に車いすで漫才の舞台に復帰しました。今年6月に大阪府八尾市の寄席小屋「喜楽亭」に出たのが夫婦最後の漫才の舞台になりました。上方漫才大賞を2度受賞し、平成29年には夫婦で紫綬褒章を受章しています。吉本興業も訃報を発表しています。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261212-ACJOYAX2BFMRNAH64Y6AYBMV6A/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb"
-            },
-            {
-              "name": "毎日新聞（吉本興業発表文）",
-              "url": "https://mainichi.jp/articles/20261212/spp/sp0/006/117000c"
-            }
-          ],
-          "publishedAt": "2026-12-12T09:04:00+09:00",
-          "topics": [],
-          "id": "2026-12-12-0935-01",
-          "imageUrl": "https://www.sankei.com/resizer/v2/DK3FPUO22ZOU5OTHHHZS3QE2WI.jpg?auth=bf32f2bf33d651adfb04b61223ac351d366055fd1136340766f4a5c436f489af&quality=50&focal=345%2C293&width=1200&height=675"
-        },
-        {
-          "category": "world",
-          "title": "ルビオ米国務長官、2027年初めに退任して大統領選へ動く可能性か　ABC報道、国務省は「根拠のない憶測」と否定",
-          "summary": "米ABCニュースは10日、複数の関係者の話として、ルビオ国務長官の2027年の日程が、年明け数カ月以内に政権を離れて大統領選に向けた活動を始める可能性を想定して組まれていると報じました。一部の外国訪問の日程が前倒しされ、退任前に外交日程を終えられるようにしているほか、スタッフは実績を訴えるメッセージの調整や、10月にギリシャで行った「西洋文明の擁護」演説に続く演説の準備も進めているといいます。\n\nルビオ氏は国務長官と大統領補佐官（国家安全保障担当）を兼ねており、9日には「両方の仕事を大変気に入っている。それ以外をする計画はない」と述べています。国務省のジョンソン次官補は報道を「匿名の情報源による根拠のない憶測」と否定しました。ABCによれば、仮に出馬するとしても、2027年の最初の数週間は現職にとどまる見通しです。側近のホラー国務省顧問が近く退任することも、こうした見方の背景にあります。",
-          "sources": [
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/Politics/rubios-plans-early-2027-leave-door-open-presidential/story?id=138831341"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/flash/"
-            },
-            {
-              "name": "Al Arabiya English",
-              "url": "https://english.alarabiya.net/News/united-states/2026/12/11/rubio-could-leave-trump-admin-in-early-2027-to-launch-presidential-bid-report"
-            }
-          ],
-          "publishedAt": "2026-12-12T08:26:00+09:00",
-          "topics": [
-            "us",
-            "politics",
-            "diplomacy"
-          ],
-          "id": "2026-12-12-0935-02",
-          "imageUrl": "https://i.abcnewsfe.com/a/f06cba03-e6aa-4cea-be04-92146402fa03/rubio-1-gty-er-261210_1796943612355_hpMain_16x9.jpg?w=1600"
-        },
-        {
-          "category": "world",
-          "title": "イスラエル新政権のリーベルマン国防相、入植者の「行政拘禁」を復活へ　ヨルダン川西岸での暴力に対策、裁判なしの拘束を再開",
-          "summary": "イスラエルのリーベルマン新国防相は11日、軍幹部との会合で、ヨルダン川西岸でパレスチナ人を襲撃した疑いのあるユダヤ人過激派に対し、起訴や裁判なしで拘束できる「行政拘禁」を再び使うと表明しました。この措置はカッツ前国防相が約2年前にユダヤ人への適用をやめていました。タイムズ・オブ・イスラエルによると、リーベルマン氏は「ごく一部の無法者がイスラエル支持の拠点である入植地を傷つけている」と述べ、入植地の指導者とも会って協力を求める考えです。\n\n西岸では入植者による襲撃が増え、最近はキリスト教の礼拝所への攻撃もあって国内外の批判が強まっていました。一方、行政拘禁は裁判なしの拘束という点で、パレスチナ人への適用を含め人権面の議論があります。リーベルマン氏はこのほか、超正統派を含む連立与党の意向と高等裁判所の判断の双方に沿う新たな徴兵法を進める意向や、空軍から独立したミサイル部隊の創設構想も示しました。",
-          "sources": [
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/liberman-renews-administrative-detention-for-extremist-jews-to-tackle-settler-violence/"
-            },
-            {
-              "name": "Arab News",
-              "url": "https://www.arabnews.com/middle-east/incoming-israeli-defense-chief-reinstates-administrative-detention-for-violent-settlers-3016112"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/flash/"
-            }
-          ],
-          "publishedAt": "2026-12-12T08:54:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "id": "2026-12-12-0935-03",
-          "storyId": "israel-new-government"
-        },
-        {
-          "category": "domestic",
-          "title": "北斎「神奈川沖浪裏」の版画が4.7億円で落札　パリの競売、日本の版画として世界最高額",
-          "summary": "パリのオークションハウス「オテル・ドゥルオー」は11日、葛飾北斎の「富嶽三十六景 神奈川沖浪裏」の版画が競売にかけられ、274万3280ユーロ（約4億7740万円）で落札されたと発表しました。日本の版画として競売での世界最高額で、予想価格は50万〜60万ユーロでした。落札者は明らかになっていません。\n\n「大波」の名で世界的に知られるこの作品は1830年代初頭の制作で、大きさは縦26.1センチ、横38.6センチ。フランスの個人コレクションに数十年間収蔵されていました。ル・モンドなど仏メディアも落札を伝えており、浮世絵への国際的な評価の高さを示す結果となりました。",
-          "sources": [
-            {
-              "name": "東京新聞（共同通信）",
-              "url": "https://www.tokyo-np.co.jp/article/534492"
-            },
-            {
-              "name": "ル・モンド",
-              "url": "https://www.lemonde.fr/culture/article/2026/12/11/la-celebre-estampe-la-grande-vague-de-hokusai-vendue-2-7-millions-d-euros-aux-encheres-a-paris_6820772_3246.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T08:48:00+09:00",
-          "topics": [],
-          "id": "2026-12-12-0935-04",
-          "imageUrl": "https://img.lemde.fr/2026/12/11/0/0/7981/5320/1440/960/60/0/7924b0f_upload-1-8rkdgnqg3qyo-afp-20250618-62uc9gb-v2-highres-francejapanartmuseumhokusai.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-0910",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T09:10:00+09:00",
-      "markets": "",
-      "highlight": "米上院、つなぎ予算案の審議入りを85対14で可決　3月19日まで政府資金を確保、最終採決は夏時間要求などで時期未定",
-      "articles": [
-        {
-          "id": "2026-12-12-0910-01",
-          "category": "world",
-          "title": "米上院、つなぎ予算案の審議入りを85対14で可決　3月19日まで政府資金を確保、最終採決は夏時間要求などで時期未定",
-          "summary": "米上院は11日、下院が9日に可決した2027年3月19日までのつなぎ予算案について、審議を進める手続き採決を賛成85、反対14で可決しました。可決に必要な60票を超え、民主党の多くの議員も賛成しました。現行の資金手当ては12日午前0時1分に期限を迎えます。\n\nただ最終採決の時期は決まっていません。WSJによると、リック・スコット議員（共和党）が夏時間恒久化の採決の確約を求め、調整が停滞しました。全議員の同意がなければ最終採決は12日夕方にずれ込み、ごく短時間の閉鎖が生じる可能性があるとABCは伝えています。共和党のスーン院内総務は、他の法案をまとめた大型法案を断念しました。民主党が求めた対イラン軍事作戦を制限する文言は盛り込まれていません。法案が上院を通ればトランプ大統領に送られ、署名の見通しです。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121200304"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-            }
-          ],
-          "publishedAt": "2026-12-12T08:28:00+09:00",
-          "topics": [
-            "politics",
-            "us"
-          ],
-          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg",
-          "storyId": "us-stopgap-budget"
-        },
-        {
-          "id": "2026-12-12-0910-02",
-          "category": "world",
-          "title": "ナイジェリアなど6カ国の出入国システムに欠陥、英王子夫妻らの旅券画像が閲覧可能に　米研究者が公表、既に修正済みと説明",
-          "summary": "米国のセキュリティ研究者イートン・ズベア氏は、ナイジェリア、エチオピア、ガーナ、ザンビア、フィジー、スリランカの出入国・ビザ管理システムの欠陥を悪用し、数百万人分の情報にアクセスできたと公表しました。BBCによると、ヘンリー王子夫妻や元英首相のブレア氏、ジョンソン氏らのものとみられる、黒塗り処理した旅券画像も公開されました。BBCは文書を独自には確認できていないとしています。\n\nズベア氏のブログによると、ナイジェリアでは国際旅券申請約83万件、ビザ申請約40万件に閲覧可能な状態でした。場合によってはビザの承認・却下もできたとしています。ナイジェリアの入国管理当局は2025年の侵害を認め、対策を強化したと説明しました。ガーナは旧システムを置き換え中だったとし、スリランカは調査中です。ズベア氏は欠陥はすべて修正されたと述べています。英国のバーナム首相は「英国の安全保障に影響がある」とし、内務省が検証しています。米国務省は自国の旅券・ビザ制度は侵害されていないとしています。",
-          "sources": [
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/c3n0lvylpgevo"
-            },
-            {
-              "name": "CNN",
-              "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk"
-            },
-            {
-              "name": "Eaton Zveare（研究者ブログ）",
-              "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:58:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
-        },
-        {
-          "id": "2026-12-12-0910-03",
-          "category": "domestic",
-          "title": "防衛費の財源、玉木氏が法人税増税に「ちぐはぐ」と批判　公明の岡本代表も「不安大きい」",
-          "summary": "国民民主党の玉木雄一郎代表は11日、高市早苗首相が防衛費増額の財源として将来の法人課税を含む税制措置の検討に言及したことについて、「何のための消費税減税か分からない。ちぐはぐな印象だ」と国会内で記者団に述べました。「場合によっては所得税やたばこ税の増税もあるかもしれない」との見方も示しました。公明党の岡本三成代表も「財源が明確でないことの不安が大きい。生活者にインパクトのある増税の心配もある」と指摘しました。\n\n首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とする意向を表明し、追加財源は歳出改革や税収増に加え、法人課税を含む税制措置を来年末に向けて検討するとしています。時事通信は、年末の予算編成で国債の大幅増発を避け市場の信認を維持できるかは見通せないと報じています。消費税減税法案をめぐる参院の採決が14日に控える中、財源論が与野党の論点になりつつあります。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121200165"
-            },
-            {
-              "name": "時事通信（防衛増税 関連ニュース）",
-              "url": "https://www.jiji.com/jc/v7?id=202212defenseexpenses"
-            }
-          ],
-          "publishedAt": "2026-12-12T04:39:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261212at11S_o.jpg",
-          "storyId": "defense-budget-66t"
-        },
-        {
-          "id": "2026-12-12-0910-04",
-          "category": "tech",
-          "title": "エヌビディア製半導体の対中流出問題、ラトニック商務長官がベッセント財務長官に責任転嫁か　商務省は否定、来週に上院銀行委の公聴会",
-          "summary": "米CNNやニューヨーク・ポストなどによると、ラトニック商務長官は、先進AI半導体が中国に渡った問題について、上院共和党議員に電話し、責任はベッセント財務長官にあると伝えたとされます。米中経済関係の戦略はベッセント氏が主導し、商務省はそれに沿って動いただけだ、という主張です。商務省の報道官は「完全なうそ」と否定し、財務省の報道官は責任を問うのは「不可能」としています。\n\n問題の背景には、シンガポール拠点のメガスピードによるエヌビディア製半導体の対中密輸疑惑があります。ベッセント氏は11月13日、複数の省庁が数カ月にわたり同社の制限対象リスト入りに賛成していたが「ペンを持つのは商務省だ」と述べていました。同社は11月23日にリストに追加されました。ラトニック氏は上院銀行委員会の公聴会に出席する予定で、与党・共和党からも説明を求める声が出ています。CNNによると、一部には更迭を求める声もあります。",
-          "sources": [
-            {
-              "name": "CNN（KTEN転載）",
-              "url": "https://www.kten.com/news/politics/lutnick-tries-to-deflect-blame-for-chips-going-to-china-pointing-finger-at-bessent/article_94b669e0-3fb8-5d26-b568-fbf13cadf78c.html"
-            },
-            {
-              "name": "Punchbowl News",
-              "url": "https://punchbowl.news/article/washington/lutnick-bessent-chips-spotlight/"
-            },
-            {
-              "name": "BBC（11月13日）",
-              "url": "https://www.bbc.com/news/articles/cqvg2d1eg7zro"
-            }
-          ],
-          "publishedAt": "2026-12-12T06:22:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "china",
-            "politics"
-          ],
-          "imageUrl": "https://punchbowl.news/wp-content/uploads/lutnick-bessent_1.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10058,7 +9927,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決め、ネタニヤフ氏のリクードは政治的に偏っていると批判しています。EUのカラス上級代表は近くイスラエルを訪れる予定です。",
       "category": "world",
       "updatedAt": "2026-12-14T21:27:00+09:00",
-      "articleCount": 11,
+      "articleCount": 10,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
@@ -10094,7 +9963,7 @@
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
       "category": "domestic",
       "updatedAt": "2026-12-14T10:46:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
@@ -10103,7 +9972,7 @@
       "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、13日にはトランプ大統領が署名し、成立して政府閉鎖は回避されました。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
       "category": "world",
       "updatedAt": "2026-12-13T05:42:00+09:00",
-      "articleCount": 4,
+      "articleCount": 3,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
     }
   ]
