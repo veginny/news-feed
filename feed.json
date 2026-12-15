@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T12:01:37+09:00",
+  "updatedAt": "2026-12-15T12:42:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,135 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1240",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T12:40:00+09:00",
+      "markets": "日経平均は前引け382円安の5万8300円、円相場は一時1ドル＝162円に迫る",
+      "highlight": "日経平均、前引けは382円安の5万8300円　円は一時162円に迫る",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "日経平均、前引けは382円安の5万8300円　円は一時1ドル＝162円に迫る",
+          "summary": "15日の東京株式市場で日経平均株価は反落し、午前の取引を前日比382円88銭安の5万8300円68銭で終えました。前日の米ハイテク株安を受けてAI・半導体関連株が売られ、午前10時38分には5万8048円台まで下げましたが、5万8000円近くでは買いが入り下げ渋りました。TOPIXは23.71ポイント安の3791.65でした。\n\n業種別では銀行や保険が下げ、電気・ガスが上昇しました。外国為替市場では、アメリカの追加利上げ観測からドルを買って円を売る動きが出て、円相場は一時1ドル＝162円に迫る水準まで円安が進みました。",
+          "sources": [
+            {
+              "name": "メディアIR",
+              "url": "https://www.media-ir.com/news/?p=191462"
+            },
+            {
+              "name": "OANDA証券",
+              "url": "https://www.oanda.jp/lab-education/market_news/mn_1048923_202612151157/"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91727"
+            }
+          ],
+          "publishedAt": "2026-12-15T11:58:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91727/20261215de91727_E0000275535_1_l.jpg",
+          "id": "2026-12-15-1240-01"
+        },
+        {
+          "category": "domestic",
+          "title": "カンボジアでの臓器移植あっせん、法人の実質運営者が初公判で無罪主張",
+          "summary": "カンボジアでの腎臓移植を患者に有償であっせんしたとして臓器移植法違反の罪に問われた、東京・港区の一般社団法人「国際医療相談室」を実質的に運営する男性被告（66）の初公判が15日、東京地裁で開かれ、被告は起訴内容を否認しました。NHKによると、被告は東京と千葉の男性2人にカンボジアでの移植手術をあっせんし、対価として合わせて約1500万円を受け取った罪に問われています。\n\nデイリースポーツ（共同）によると、被告は「一度も財産上の利益を受けたことがない」と述べました。被告は国の許可を得ずにベラルーシでの移植をあっせんした事件で2023年に懲役8カ月の判決を受け、今年1月から服役しています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91699"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/national/2026/12/15/0021137971.shtml"
+            },
+            {
+              "name": "琉球新報（共同）",
+              "url": "https://ryukyushimpo.jp/kyodo/entry-5638976.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:33:00+09:00",
+          "topics": [],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91699/20261215de91699_E0000275474_1_l.jpg",
+          "id": "2026-12-15-1240-02"
+        },
+        {
+          "category": "world",
+          "title": "国連総会、退任するグテーレス事務総長の貢献をたたえる決議　米国は「危機で無力だった」と批判",
+          "summary": "国連総会で14日（日本時間15日）、年内で任期を終えるグテーレス事務総長の貢献をたたえる決議が採択されました。NHKによると、米国は紛争などへの対応をめぐって批判を展開し、次の事務総長との間で関係修復をはかる考えを示しました。\n\nロイターによると、米国のネグレア国連次席大使は、国連はこの10年、大きな危機への対応で無力だったうえ組織が肥大化したと述べ、次の事務総長は米国の指導部と建設的に関わることが重要だとしました。アジア太平洋や中南米のグループは、グテーレス氏の指導力や人道への取り組みを評価しました。グテーレス氏は声明で、世界の状況について「幻想を抱かずに」職を去ると述べています。後任は安全保障理事会でまだ合意に至っていません。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91664"
+            },
+            {
+              "name": "フリー・マレーシア・トゥデイ（ロイター）",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/us-delivers-parting-shot-to-un-chief-guterres"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:14:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91664/20261215de91664_E0000275441_1_l.jpg",
+          "id": "2026-12-15-1240-03"
+        },
+        {
+          "category": "business",
+          "title": "韓国サムスン重工業、米海軍と艦艇整備協定　戦闘艦の修理事業に入札可能に",
+          "summary": "韓国の造船大手サムスン重工業は15日、米海軍補給システム司令部と「艦艇整備協定（MSRA）」を結んだと発表しました。これにより、米海軍の戦闘艦や支援艦の整備・修理・オーバーホール（MRO）事業の入札に参加できるようになります。\n\nMSRAは、米海軍が造船所の設備や財務の健全性、品質管理、安全・保安体制を審査したうえで認めるものです。同社は1月に申請し、4月に港湾保安の評価、10月に現地審査を受けていました。同社は米国の企業と造船人材の訓練施設について協議しているほか、米国の造船所と液化天然ガス（LNG）燃料の補給船を共同開発しています。",
+          "sources": [
+            {
+              "name": "コリア・ヘラルド",
+              "url": "https://www.koreaherald.com/article/10969598"
+            },
+            {
+              "name": "中央日報（聯合）",
+              "url": "https://www.koreajoongangdaily.com/business/samsung-heavy-signs-us-navy-ship-repair-agreement/13023260"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:02:00+09:00",
+          "topics": [
+            "security",
+            "us"
+          ],
+          "imageUrl": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.2ee71a789d57498a9860a23e6f9bc394_P1.png",
+          "id": "2026-12-15-1240-04"
+        },
+        {
+          "category": "tech",
+          "title": "アンソロピック、Claudeの販売代理制度を日韓で開始　NECや野村総研など日本5社",
+          "summary": "米AI企業アンソロピックは、AI「Claude」を企業向けに再販するパートナー制度を日本と韓国で始めたと発表しました。日本はクラスメソッド、KDDIアイレット、NEC、野村総合研究所、サーバーワークスの5社、韓国はサムスンSDS、LG CNS、SK AX、メガゾーンクラウドの4社が最初の再販パートナーです。\n\n再販企業は顧客との契約を担い、現地通貨で一つの契約・請求書にまとめて販売できるほか、アマゾンの「Amazon Bedrock」を通じた再販もできます。同社によると、日本でClaudeを使う企業は2025年10月から10倍に増えました。今後数カ月でパートナーと対象国を広げる計画です。",
+          "sources": [
+            {
+              "name": "ストリートインサイダー",
+              "url": "https://www.streetinsider.com/Corporate+News/Anthropic+launches+Claude+reseller+program+in+Japan+and+Korea/27470355.html"
+            },
+            {
+              "name": "コリア・ヘラルド",
+              "url": "https://www.koreaherald.com/article/10969846"
+            },
+            {
+              "name": "ソウル経済新聞",
+              "url": "https://en.sedaily.com/business/2026/12/15/anthropic-picks-four-claude-resellers-in-south-korea"
+            }
+          ],
+          "publishedAt": "2026-12-15T06:04:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "id": "2026-12-15-1240-05"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1201",
       "edition": "update",
@@ -9675,79 +9804,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1215",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T12:15:00+09:00",
-      "markets": "",
-      "highlight": "韓国KOSPIが5.36％安、台湾も週間で10％超下落　11日のアジア株、外国人投資家が売り越し",
-      "articles": [
-        {
-          "id": "2026-12-12-1215-01",
-          "category": "markets",
-          "title": "韓国KOSPIが5.36％安、台湾も週間で10％超下落　11日のアジア株、外国人投資家が売り越し",
-          "summary": "The Edgeのまとめによると、11日のアジア株は幅広く下落し、韓国のKOSPIは5.36％安で取引を終え、週間では3.38％の下落となりました。月曜から木曜までの上昇分をすべて失った形で、寄り付きは前日終値を3.95％下回り、日中安値のほぼ近くで引けました。大型株で構成するKOSPI200は5.79％安でした。取引所のデータでは、外国人投資家が大幅に売り越し、個人投資家は買い越しでした。\n\n台湾のTAIEXは一度も寄り付き水準を上回れず、週間で10.13％下落しました。調査対象の10のアジア指数の中で最大の週間下落率で、同報道では台湾証券取引所の全業種指数が下落したとされています。インドのNifty 50のみ上昇しました。この日は日経平均も2249円安と大きく下げており、AI・半導体関連株への売りがアジア全体に広がった状況です。",
-          "sources": [
-            {
-              "name": "The Edge",
-              "url": "https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/"
-            },
-            {
-              "name": "ガイタメ.com（日経平均の動き）",
-              "url": "https://www.gaitame.com/media/entry/2026/12/11/185040"
-            }
-          ],
-          "publishedAt": "2026-12-11T22:20:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "imageUrl": "https://edgeconsultancykw.com/wp-content/uploads/edge-og/og-19215.png?v=1796995221",
-          "storyId": "markets-ai-funding-fed-hikes"
-        },
-        {
-          "id": "2026-12-12-1215-02",
-          "category": "world",
-          "title": "イスラエルのアイゼンコット新首相、軍の増員を表明　超正統派の徴兵免除をめぐり連立内に溝",
-          "summary": "イスラエルのアイゼンコット新首相は11日、軍の増員に取り組むと表明しました。ロイターによると、同日はガザで戦死した息子の追悼式に出席し、野党指導者となったネタニヤフ前首相とも会談しました。首相は10日夜、議会で少数派連立政権の承認を得て就任しました。連立は右派、超正統派、中道、左派で構成され、思想的な隔たりが大きいとされます。\n\n最大の対立点は超正統派の若い男性の徴兵で、連立の多くの勢力が対象にするよう求める一方、主要な連立相手のトーラー連合は反対しています。首相は信任を得るため、宗教学校の全日制課程の学生を兵役から免除する連立合意を同党と結び、他の連立勢力が反発しました。首相は「政治的な利益と引き換えに、意義ある兵役について妥協することなど決してない」と述べており、政権運営の安定性が焦点です。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261212008"
-            }
-          ],
-          "publishedAt": "2026-12-12T02:09:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212008.jpg",
-          "storyId": "israel-new-government"
-        },
-        {
-          "id": "2026-12-12-1215-03",
-          "category": "domestic",
-          "title": "小池都知事、「抗日映画」発言への中国の反発に「ファクトをお伝えした通り」　中国外務省は「反日教育は存在しない」と反論",
-          "summary": "小池百合子都知事は先週、JR馬喰町駅で女子大学生が線路に突き落とされ死亡した事件に関連し、「かの国では朝から晩まで抗日の映画をやっている」と発言しました。これに対し中国外務省の報道官は7日、「中国には、いわゆる『反日教育』は存在しない」と反論しています。\n\n小池知事は11日、記者団に「報道官もご苦労があるんだろうと思いますけど、私はファクトをお伝えした通りです」と述べました。発言が中国人全体に結びつけて差別をあおるものではないかとの質問には、「多分よって立つところが違うんだと思います」と答えました。発言の評価は立場によって分かれており、日中間の外交問題に発展するかが今後の注目点です。",
-          "sources": [
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_society/articles/000554701.html"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3140557"
-            }
-          ],
-          "publishedAt": "2026-12-12T10:39:00+09:00",
-          "topics": [
-            "politics",
-            "china"
-          ],
-          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554701_1200.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9917,6 +9973,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株は、AIの先行きへの警戒や銀行株安でダウ平均が4日続落し、S&P500は7000を下回りました。取引終了後に決算を発表したオラクルは時間外取引で上昇しました。",
+      "category": "markets",
+      "updatedAt": "2026-12-15T11:58:00+09:00",
+      "articleCount": 11,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自隊員が死亡し、長野県警が経緯を捜査している。信越放送は企画側に数万円の受講料が支払われていた可能性を報じた。防衛省は隊員の私的活動を巡る特別防衛監察を指示した。",
@@ -9942,15 +10007,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
       "articleCount": 3,
       "updatedAt": "2026-12-15T07:22:00+09:00"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株は、AIの先行きへの警戒や銀行株安でダウ平均が4日続落し、S&P500は7000を下回りました。取引終了後に決算を発表したオラクルは時間外取引で上昇しました。",
-      "category": "markets",
-      "updatedAt": "2026-12-15T06:22:00+09:00",
-      "articleCount": 11,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "gmo-hosting-outage-dec-2026",
@@ -9994,7 +10050,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決め、ネタニヤフ氏のリクードは政治的に偏っていると批判しています。EUのカラス上級代表は近くイスラエルを訪れる予定です。",
       "category": "world",
       "updatedAt": "2026-12-14T21:27:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
