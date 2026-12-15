@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T02:25:25+09:00",
+  "updatedAt": "2026-12-16T02:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,72 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T02:45:00+09:00",
+      "markets": "米国株は15日の取引序盤、ダウが0.2％安、ナスダックが1.0％高、S&P500が0.4％高。好調な見通しを示したオラクルが一時8.8％上昇（ロイター、日本時間16日0時台）。",
+      "highlight": "米FDA、血液1回で複数のがんを調べる検査「Galleri」を初承認",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "米FDA、血液1回で複数のがんを調べる検査「Galleri」を初承認　50歳以上が対象、自費価格は799ドルに",
+          "summary": "米食品医薬品局（FDA）は15日、米GRAIL（グレイル）の血液検査「Galleri（ガレリ）」を承認しました。がんが疑われていない50歳以上の成人を対象に、1回の採血で複数の種類のがんの兆候を調べる検査で、GRAILは「複数のがんを調べる検査として初めて、唯一FDAに承認された」としています。血液中に流れ出たがん由来のDNAの特徴を分析し、兆候が見つかった場合はがんの発生部位も推定します。ロイター通信によると、約50種類のがんに関連する信号を検出でき、FDAの外部専門家委員会がおおむね前向きな評価をしていました。\n\nGRAILによると、米国の臨床試験では偽陽性の割合が0.15％、陽性と判定された人のうち実際にがんと確認された割合が77％でした。一方、添付文書には、がんの3つに2つでは信号を検出しなかったと記されており、既存のがん検診の代わりにはならないとしています。FDAの医療機器部門のターバー所長は「がん検診にとって画期的な瞬間だ」と述べました。検査には医師の処方が必要で、GRAILは自費での価格を949ドルから799ドルに引き下げました。",
+          "sources": [
+            {
+              "name": "GRAIL",
+              "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/"
+            },
+            {
+              "name": "WHBL（ロイター）",
+              "url": "https://whbl.com/2026/12/15/grails-cancer-blood-test-gets-us-approval/"
+            },
+            {
+              "name": "CURE",
+              "url": "https://www.curetoday.com/view/fda-approves-galleri-first-blood-test-to-screen-for-multiple-cancers"
+            }
+          ],
+          "publishedAt": "2026-12-16T01:25:00+09:00",
+          "topics": [
+            "health",
+            "us"
+          ],
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T162959Z_1_LYNXNPEMBE1Q5_RTROPTP_3_USA-HEALTH-FDA.JPG",
+          "id": "2026-12-16-0245-01"
+        },
+        {
+          "category": "business",
+          "title": "ノバルティスのシェーグレン病治療薬、米FDAが承認　重症患者向けで初の標的治療薬",
+          "summary": "スイスの製薬大手ノバルティスは15日、自己免疫疾患のシェーグレン病の治療薬「Khondaya（コンダヤ、一般名イアナルマブ）」について、米食品医薬品局（FDA）から重症の成人患者向けに承認を得たと発表しました。米国でシェーグレン病を対象にした初めての標的治療薬で、免疫細胞のB細胞を減らす抗体医薬です。4週間に1回、皮下に注射します。\n\n2つの臨床試験（計781人）では、病気の活動性が高い患者で、48週後の指標の改善がプラセボ（偽薬）を2.8ポイント上回りました。主な副作用は注射部位の反応や白血球の減少です。ノバルティスは、米国で50万人超がこの病気と診断され、最大25％が重症と推計しています。米医療専門メディアのBioSpaceによると、米証券ジェフリーズは承認対象が臨床試験の対象より狭く、効果も小さいとして、販売の見通しを慎重にみています。同社は欧州、中国、日本でも承認を申請しています。",
+          "sources": [
+            {
+              "name": "米食品医薬品局（FDA）",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition"
+            },
+            {
+              "name": "ノバルティス（BioSpace掲載）",
+              "url": "https://www.biospace.com/press-releases/novartis-receives-fda-approval-for-khondaya-ianalumab-first-targeted-treatment-for-sjogrens-disease"
+            },
+            {
+              "name": "BioSpace",
+              "url": "https://www.biospace.com/fda/novartis-wins-fda-nod-for-1st-targeted-sjogrens-drug-but-narrow-label-could-limit-uptake"
+            },
+            {
+              "name": "BioPharm International",
+              "url": "https://www.biopharminternational.com/view/fda-approves-novartis-khondaya-as-first-targeted-therapy-for-severe-sj-gren-s-disease"
+            }
+          ],
+          "publishedAt": "2026-12-15T20:48:00+09:00",
+          "topics": [
+            "health",
+            "us"
+          ],
+          "imageUrl": "https://cdn.sanity.io/images/0vv8moc6/biopharn/d8164a0bc4e06b9cd76eadc50e91cfbe4ea3d1cb-1280x720.jpg?w=1200&fit=max&q=75&fm=jpg",
+          "id": "2026-12-16-0245-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0225",
       "edition": "update",
@@ -11246,69 +11312,6 @@
             "politics"
           ],
           "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/05/a367ad7d-italian-prime-minister-giorgia-meloni-22052025.webp"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-0215",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T02:15:00+09:00",
-      "markets": "",
-      "highlight": "ベルギーのデ・ウェーフェル首相が辞任、国王が受理",
-      "articles": [
-        {
-          "id": "2026-12-13-0215-01",
-          "category": "world",
-          "title": "ベルギーのデ・ウェーフェル首相が辞任、国王が受理　2027年度予算で連立が合意できず",
-          "summary": "ベルギーのバルト・デ・ウェーフェル首相（N-VA）が12日、2027年度予算の枠組みで5党連立が合意に至らなかったとして辞任し、フィリップ国王がこれを受理しました。政権は暫定の職務執行内閣となり、新政権が発足するまで暫定予算で運営されます。報道によると、2029年までに財政赤字を約100億ユーロ削減する案をめぐり調整がつかず、ブリュッセル・タイムズ紙は社会党系のヴォーリットと改革運動（MR）が交渉の停滞要因として名指しされたと伝えています。\n\n連立の組み替えも理論上は可能ですが、公式発表では検討が示されておらず、2027年前半の早期総選挙が有力との見方が出ています。同紙が引く世論調査では、総選挙になればMRとN-VAが議席を減らす可能性があるとされます。ベルギーは新政権の発足に長い時間がかかってきた歴史があり、財政再建の遅れが続くことが懸念されます。",
-          "sources": [
-            {
-              "name": "Brussels Times",
-              "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/belgium-prime-minister-resigns-budget-economy-7387c2c0395712eb8b83150719cc2684"
-            },
-            {
-              "name": "POLITICO Europe",
-              "url": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/"
-            }
-          ],
-          "publishedAt": "2026-12-13T02:15:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "imageUrl": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/12/GettyImages-2308299313-scaled.jpg"
-        },
-        {
-          "id": "2026-12-13-0215-02",
-          "category": "world",
-          "title": "トランプ氏、G20に合わせ習主席と少人数の夕食会　米高官「発表は見込まず」、貿易休戦の延長が焦点",
-          "summary": "米ホワイトハウスは12日、トランプ大統領が米フロリダ州マイアミで開かれるG20首脳会議に合わせ、習近平国家主席を少人数の二国間夕食会に招くと発表しました。アナトリア通信によると、夕食会は火曜日夜にトランプ氏のドラル・マイアミ・リゾートで開かれ、先月の深圳での昼食会への返礼と位置づけられています。ホワイトハウス報道官代理は、深圳の時と同様に「発表は見込んでいない」と述べました。\n\n米政府高官は記者団に、来年1月10日に期限を迎える米中の貿易休戦について、中国による米農産物の購入増加や重要鉱物の供給維持の取り組みを踏まえ、「延長しない理由はない」との期待を示しました。夕食会は現行の通商合意の「現状確認」になる見通しで、AIも一般的な形で話題になりうるとされます。輸出規制は交渉対象ではなく国内問題だとも述べ、中国で拘束された米国人の解放を引き続き重視する考えも示しました。",
-          "sources": [
-            {
-              "name": "アナトリア通信",
-              "url": "https://aa.com.tr/en/americas/trump-to-host-xi-for-dinner-at-g20-summit-us-hopes-to-extend-trade-truce-with-china/4156960"
-            },
-            {
-              "name": "Reuters（Investing.com配信）",
-              "url": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"
-            }
-          ],
-          "publishedAt": "2026-12-13T02:15:00+09:00",
-          "topics": [
-            "us",
-            "china",
-            "diplomacy"
-          ],
-          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/12/thumbs_b_c_cb666c9a439e3a9d6dd358571f46a0ba.jpg"
         }
       ]
     },
