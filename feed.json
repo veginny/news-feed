@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T20:05:05+09:00",
+  "updatedAt": "2026-12-15T20:24:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,124 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2024",
+      "edition": "update",
+      "title": "ニュース更新",
+      "markets": "",
+      "highlight": "テスラの運転支援システム、EU加盟国が全域での承認を支持　欧州委員会の公表後に配信へ",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "テスラの運転支援システム、EU加盟国が全域での承認を支持　欧州委員会の公表後に配信へ",
+          "summary": "ロイターによると、EU加盟国は15日、米テスラの運転支援システムをEU全域で使えるようにすることを支持した。旧「FSD（Supervised）」で、欧州では「Tesla Assisted Driving」の名前で売られている。車がハンドル操作や加速・減速をするが、運転者は常に注意を払う必要がある。この決定で、審査を主導したオランダの当局がEU全域の承認を出せるようになる。テスラは「欧州委員会が承認を公表したら配信を始める。ソフトは準備ができている」とXに投稿した。\n\nEUの承認には、加盟27カ国のうち15カ国以上、人口の65％以上の賛成が必要だった。これまではオランダが4月に暫定承認し、ベルギーやイタリアなど12カ国が国ごとに利用を認めていた。ドイツやフランスは使えなかった。テスラは各国の求めに応じ、制限速度を超えられる幅を10％までに抑え、名前も変えていた。欧州では月99ユーロの定額制でも提供している。テスラの株価は15日の米国の取引開始前に2.4％上がった。",
+          "publishedAt": "2026-12-15T19:40:00+09:00",
+          "topics": [
+            "mobility",
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "ロイター（Yahoo Finance掲載）",
+              "url": "https://finance.yahoo.com/technology/articles/eu-countries-approve-tesla-assisted-104022482.html"
+            },
+            {
+              "name": "Electric Vehicles",
+              "url": "https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/"
+            }
+          ],
+          "imageUrl": "https://eletric-vehicles.com/wp-content/uploads/2026/09/Tesla_FSD_Croatia-1600x900.jpg",
+          "id": "2026-12-15-2024-01"
+        },
+        {
+          "category": "tech",
+          "title": "韓国ネイバー、AIエージェント「Bird」を16日に公開　検索・地図・決済をつなぎ予約や買い物を代行",
+          "summary": "韓国のネット大手ネイバーは、利用者の代わりに作業をするAIエージェントのアプリ「Bird（バード）」を16日朝に公開する。電子新聞などによると、AppleとGoogleのアプリストアの審査を終えた。対象は本人確認を済ませた19歳以上のネイバー会員。\n\nBirdはネイバーの検索、ショッピング、地図、予約、決済の「ネイバーペイ」とつながり、商品の比較や店探しから予約、支払いまでを進める。別のブラウザー環境を使い、外部のサービスでも作業できる。まずスマートフォンのアプリで提供し、パソコンやウェブへの拡大は利用状況を見て決める。韓国では米メタが10日にAIエージェント「Muse」を始めたほか、米OpenAIのサービスも国内のアプリと連携しており、AIエージェントの競争が激しくなっている。",
+          "publishedAt": "2026-12-15T19:26:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "電子新聞（etnews）",
+              "url": "https://www.etnews.com/20261215000447"
+            },
+            {
+              "name": "イーデイリー（英語版）",
+              "url": "https://en.edaily.co.kr/news/eda202612155670"
+            }
+          ],
+          "id": "2026-12-15-2024-02"
+        },
+        {
+          "category": "tech",
+          "title": "米核融合スタートアップのSHINE、3億ドル超を調達　医療用の放射性同位体を量産、核燃料の再利用にも",
+          "summary": "核融合の技術を使う米スタートアップのSHINEテクノロジーズは15日、3億ドル超の資金を調達したと発表した。米フィデリティの運用会社、ディアフィールド、ベイリー・ギフォード、オークツリーなどが出資した。TechCrunchによると、内訳は株式による1億8700万ドルと借り入れの1億3000万ドルで、累計の調達額は13億ドルを超えた。\n\nSHINEは核融合反応で出る中性子を使い、画像診断に使う放射性同位体「モリブデン99」などを作る。米ウィスコンシン州で製造施設「Chrysalis（クリサリス）」を建設中で、米エネルギー省から最大2億6300万ドルの融資の条件付き約束を受けている。今回の資金は施設の完成のほか、使用済み核燃料の再利用技術の開発にも充てる。核融合発電所は2030年代に建てる構想だが、具体的な計画はまだない。",
+          "publishedAt": "2026-12-15T20:00:00+09:00",
+          "topics": [
+            "startups",
+            "energy",
+            "science"
+          ],
+          "sources": [
+            {
+              "name": "SHINEの発表（PR Newswire）",
+              "url": "https://www.prnewswire.com/news-releases/shine-raises-more-than-300-million-from-leading-institutional-investors-to-accelerate-commercial-fusion-technology-302967332.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"
+            }
+          ],
+          "imageUrl": "https://mmx.prnewswire.com/media/MS2053703/shine_photo_facility_chrysalis_exterior-02.jpg?id=OA3130648&p=medium",
+          "id": "2026-12-15-2024-03"
+        },
+        {
+          "category": "tech",
+          "title": "都民のAI利用経験は64％、前年度から10ポイント上昇　ニューヨークなど海外5都市は8割超、東京都調査",
+          "summary": "東京都は15日、「都民のAIに関する意識調査」の結果を公表した。AIを知っている人のうち、使ったことがある人は64.0％で、前年度より10.5ポイント増えた。毎日使う人は15.4％だった。年代別では20歳未満が94.6％、70歳以上は48.1％。使ったことがない50代以上の約半数は、今後使ってみたいと答えた。\n\n今回はニューヨーク、ロンドン、パリ、ソウル、シンガポールの5都市とも比べた。海外の利用経験は82.3〜90.3％、毎日使う人は29.0〜36.6％で、東京を上回った。ただ調査の方法が違うため、東京の数字は参考値としている。影響が大きいと思うリスクは、偽の画像や動画による社会の混乱が60.1％で最も多かった。調査は8月に15歳以上の都民1万128人などに行った。都は結果を今後の施策に生かす。",
+          "publishedAt": "2026-12-15T15:01:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "東京都の発表（PR TIMES）",
+              "url": "https://prtimes.jp/main/html/rd/p/000007164.000052467.html"
+            },
+            {
+              "name": "マイナビニュース TECH+",
+              "url": "https://news.mynavi.jp/techplus/article/20261215-5550406/"
+            }
+          ],
+          "id": "2026-12-15-2024-04"
+        },
+        {
+          "category": "tech",
+          "title": "仏スタートアップのCalcore、3100万ユーロを調達　発電所の近くにAIデータセンターを建設",
+          "summary": "フランス・パリのスタートアップCalcore（カルコア）は15日、シード段階で3100万ユーロを調達したと発表した。欧州のベンチャーキャピタルSerenaと、実業家ジャック・ヴェラ氏の持ち株会社Impalaが主導した。2025年設立で、欧州でAI向けのデータセンターを建てて運営する。\n\n発電所の近くにある工場跡地などを使い、既存の送電網への接続や変電所をそのまま生かす。発電事業者と組んで、発電と蓄電と計算設備を1カ所にまとめる。パリなどでは送電網への接続に7〜10年待つこともあるといい、同社は用地選びから稼働まで約2年をめざす。最初の拠点は仏ノルマンディー地方で、第1期は22メガワット、2027年12月の稼働予定。仏ジロンド県とフィンランドでも計画を進めている。",
+          "publishedAt": "2026-12-15T16:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups",
+            "energy"
+          ],
+          "sources": [
+            {
+              "name": "Tech.eu",
+              "url": "https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute/"
+            },
+            {
+              "name": "EU-Startups",
+              "url": "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
+            }
+          ],
+          "id": "2026-12-15-2024-05"
+        }
+      ],
+      "publishedAt": "2026-12-15T20:24:00+09:00"
+    },
     {
       "id": "2026-12-15-2005",
       "edition": "update",
