@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T04:26:18+09:00",
+  "updatedAt": "2026-12-16T04:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,63 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-0445",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T04:45:00+09:00",
+      "markets": "",
+      "highlight": "NY連銀のウィリアムズ総裁、来年も追加利上げが必要になる公算と講演",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "NY連銀のウィリアムズ総裁、来年も追加利上げが必要になる公算　インフレは2029年に2％目標へ",
+          "summary": "米ニューヨーク連銀のウィリアムズ総裁は15日、ニューヨークで開かれた中央銀行関係者の会合で講演し、インフレ率を望ましい水準に戻すため、来年も「ある程度の追加引き締めが適切になる可能性が高い」と述べました。利上げの時期や幅は示しませんでした。インフレは「なお高すぎ、リスクは上振れ方向に傾いている」としています。\n\nFRBは前週、政策金利を0.25%引き上げて4.00〜4.25%とし、来年も少なくとも0.5%の追加利上げを見込んでいます。ウィリアムズ氏は、物価上昇率が来年は約2.5%に和らぎ、2029年に2%の目標に戻るとの見通しを示しました。成長率は今年2.75〜3.00%、2027年は2.5%、失業率は今後2年ほどで現在の4%から3.75%に下がると見込んでいます。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343380"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://ca.investing.com/news/economy-news/feds-williams-calls-for-more-rate-hikes-to-tame-inflation-5014828"
+            }
+          ],
+          "publishedAt": "2026-12-16T03:18:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/9/1200x/img_79355c8ba8514baa89dae05a5b1dd03449948.jpg",
+          "id": "2026-12-16-0445-01"
+        },
+        {
+          "category": "business",
+          "title": "英BP、2027年末にも自社株買いを再開へ　年20億ドル以上、原油高なら最大40億ドル",
+          "summary": "英石油大手BPは15日、ニューヨークで投資家向けの戦略説明会を開き、自社株買いを再開する方針を示しました。負債の比率（調整後ギアリング）が目標の15〜25%に収まれば、年20億ドル以上の自社株買いを再開し、同社の価格前提ではさらに年20億ドル分の余力があるとしています。BPは財務改善のため2026年2月に自社株買いを停止しており、2025年末に約50%だった比率は2027年末までに目標内に収まる見通しです。\n\n営業費用は2030年までに約160億ドルと、2025年より約30%減らします。原油・天然ガスの生産量は2025〜27年に年約1%減ったあと、2027〜30年は年2%増やす計画で、1株あたり配当は毎年4%以上増やすとしています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343379"
+            },
+            {
+              "name": "BP",
+              "url": "https://www.bp.com/press-and-publications/press-releases/bp-strategy-and-outlook-update-december-2026"
+            }
+          ],
+          "publishedAt": "2026-12-15T22:45:00+09:00",
+          "topics": [
+            "energy",
+            "stocks"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/8/1200x/img_c8cf6ecb9c422d3a574f070872f4121984672.jpg",
+          "id": "2026-12-16-0445-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-0426",
       "edition": "update",
       "title": "ニュース更新",
@@ -157,7 +214,8 @@
               "url": "https://www.androidheadlines.com/2026/12/google-lyria-4-ai-music-model-flow-music.html"
             }
           ],
-          "id": "2026-12-16-0426-01"
+          "id": "2026-12-16-0426-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -180,7 +238,8 @@
             }
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T173724Z_1_LYNXNPEMBE1V9_RTROPTP_3_USA-CYBER-RUSSIA-AI-RECRUITING.JPG",
-          "id": "2026-12-16-0426-02"
+          "id": "2026-12-16-0426-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -202,7 +261,8 @@
               "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
             }
           ],
-          "id": "2026-12-16-0426-03"
+          "id": "2026-12-16-0426-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -224,7 +284,8 @@
             }
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/spotify-audiobooks-dec-2026.png",
-          "id": "2026-12-16-0426-04"
+          "id": "2026-12-16-0426-04",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -246,7 +307,8 @@
               "url": "https://explainx.ai/blog/joe-belfiore-galileo-ai-chat-app-beta-import-chatgpt-claude-gemini-knowledge-pages-december-2026"
             }
           ],
-          "id": "2026-12-16-0426-05"
+          "id": "2026-12-16-0426-05",
+          "importance": 1
         }
       ]
     },
@@ -281,7 +343,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Japan_Patent_Office_and_Headquarters_of_Japan_Tobacco.JPG"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Japan_Patent_Office_and_Headquarters_of_Japan_Tobacco.JPG"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Japan_Patent_Office_and_Headquarters_of_Japan_Tobacco.JPG",
+          "importance": 2
         },
         {
           "id": "2026-12-16-0400-02",
@@ -306,7 +369,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Aer_Lingus.A320.Dublin.JPG"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Aer_Lingus.A320.Dublin.JPG"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Aer_Lingus.A320.Dublin.JPG",
+          "importance": 1
         }
       ]
     },
@@ -12029,42 +12093,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0410",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T04:10:00+09:00",
-      "markets": "",
-      "highlight": "ジャンプ女子W杯、伊藤有希が今季初の表彰台となる3位",
-      "articles": [
-        {
-          "id": "2026-12-13-0410-01",
-          "category": "domestic",
-          "title": "ジャンプ女子W杯第7戦、伊藤有希が3位　今季の女子日本勢で初の表彰台",
-          "summary": "ノルディックスキーのワールドカップ（W杯）ジャンプは12日、ドイツのティティゼーノイシュタットで女子個人第7戦（HS142メートル）が行われ、伊藤有希（土屋ホーム）が137メートル、136メートルの合計275.6点で3位に入りました。今季の女子の日本勢として初めての表彰台です。共同通信によると、優勝はW杯個人総合3連覇中のニカ・プレブツ（スロベニア）で、279.5点で今季2勝目、通算42勝目でした。\n\nスポーツ報知は、伊藤選手が今季限りでの引退を表明していると伝えています。1回目は4位で、2回目に順位を一つ上げ、2026年3月15日のオスロ大会で優勝して以来の表彰台となりました。ほかの日本勢は丸山希（北野建設）が5位、勢藤優花（オカモトグループ）が16位、高梨沙羅（クラレ）が23位、宮嶋林湖（あいおいニッセイ同和損保）が25位でした。",
-          "sources": [
-            {
-              "name": "産経ニュース（共同）",
-              "url": "https://www.sankei.com/article/20261212-3FJ2TTZHLJNPNGI5GQXFU5FU7A/"
-            },
-            {
-              "name": "スポーツ報知",
-              "url": "https://hochi.news/articles/20261212-OHT1T51381.html"
-            },
-            {
-              "name": "47NEWS",
-              "url": "https://www.47news.jp/15370912.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T22:48:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/PBEHFNUAZVISBCXENTJB344ICE.jpg?auth=1b5517be66a033dc2df69497bdd6cbff14a733d22062a19a00207e2a455ca867&quality=50&focal=1945%2C1351&width=1200&height=675",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12274,6 +12302,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株はダウ平均が4日続落し、S&P500は7000を下回りました。15日の東京市場では半導体株を中心に売られ、日経平均は485円安の5万8198円で取引を終えました。",
+      "category": "markets",
+      "updatedAt": "2026-12-16T03:18:00+09:00",
+      "articleCount": 13,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
       "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。14日夜（米東部時間）にはトランプ氏の私邸で夕食会が開かれ、習近平国家主席やロシアのラブロフ外相らが出席しました。日本とイタリアの首脳会談では、イタリア産生ハムの輸入再開に向けた条件で一致しました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
@@ -12344,15 +12381,6 @@
       "updatedAt": "2026-12-15T16:14:00+09:00",
       "articleCount": 5,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株はダウ平均が4日続落し、S&P500は7000を下回りました。15日の東京市場では半導体株を中心に売られ、日経平均は485円安の5万8198円で取引を終えました。",
-      "category": "markets",
-      "updatedAt": "2026-12-15T15:31:00+09:00",
-      "articleCount": 12,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "defense-budget-66t",
