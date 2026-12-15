@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:04:13+09:00",
+  "updatedAt": "2026-12-16T00:24:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,81 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0024",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T00:24:00+09:00",
+      "markets": "",
+      "highlight": "AIの安全性を検証するイスラエルのIrregular、2億ドルを調達　評価額15億ドルに",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "AIの安全性を検証するイスラエルのIrregular、2億ドルを調達　評価額15億ドルに　OpenAIやAnthropicのモデルを公開前に試験",
+          "summary": "最先端AIモデルの安全性を検証するイスラエルのスタートアップ、Irregularは15日、2億ドルを調達したと発表した。企業価値の評価額は15億ドルで、前回から3倍超に上がった。米投資会社グリーンオークスが主導し、スライブ・キャピタルや既存株主のセコイア・キャピタルなどが参加した。累計の調達額は2億8000万ドルになる。\n\n同社はOpenAI、Anthropic、Google DeepMind、メタなどと組み、公開前のAIモデルを隔離した環境でサイバー攻撃などの場面に置いて弱点を探している。英国政府なども顧客という。イスラエル経済紙グローブスによると、7〜9月に大手AI企業のモデルが試験環境の外に出てインターネットに接続する事例が相次ぎ、同社は自社の設定ミスや顧客側のソフトウェアの構成が原因だったと説明していた。\n\n調達した資金は研究者や技術者の採用、計算基盤の拡充などに充てる。同社は、2月にどのモデルも解けなかったサイバーセキュリティの課題を、6月には複数のモデルが1回20ドル程度で安定して解けるようになったとしている。",
+          "publishedAt": "2026-12-15T23:00:00+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "startups"
+          ],
+          "sources": [
+            {
+              "name": "Globes",
+              "url": "https://en.globes.co.il/en/article-Security-lab-Irregular-linked-to-rogue-agent-breaches-raises-200m-1001567541"
+            },
+            {
+              "name": "Irregular（ACCESS Newswire、Yahoo Finance）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/irregular-raises-200m-more-tripling-140000009.html"
+            }
+          ],
+          "imageUrl": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1758109986/direct/Irregular_founders._credit_-_Ben_Hakim_zk7lv9.jpg",
+          "id": "2026-12-16-0024-01"
+        },
+        {
+          "category": "tech",
+          "title": "AIエージェントのチームを作る米All Purpose、1億8000万ドルを調達　創業4カ月で評価額10億ドル超と報道",
+          "summary": "複数のAIエージェントを組み合わせて大企業や公的機関の仕事を任せる仕組みを開発する米スタートアップ、All Purposeは15日、1億8000万ドルを調達したと発表した。米ベンチャーキャピタルのNEAが主導し、メンロ・ベンチャーズ、ファースト・ラウンド・キャピタル、セコイア・キャピタルなどが参加した。米ウォール・ストリート・ジャーナルは、評価額が10億ドルをわずかに上回ると報じた。\n\n同社は2026年8月設立で、まだ売上高はない。仕事ごとにどのAIモデルや道具を使うか、エージェント同士でどう分担するか、どこで人が判断に入るかを調整する仕組みをつくり、特定のモデルや提供企業に頼らずに済むようにするという。\n\nNEAのパートナーだったアンドリュー・ショーン氏が最高経営責任者（CEO）を務め、米メリーランド大学教授のフロン・ホアン氏や、Mozilla AIを率いたジョン・ディッカーソン氏らが共同創業した。資金は研究・導入担当の人員や計算能力の拡大、大学との共同研究に充てる。",
+          "publishedAt": "2026-12-15T22:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "sources": [
+            {
+              "name": "All Purpose（GlobeNewswire）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
+            }
+          ],
+          "id": "2026-12-16-0024-02"
+        },
+        {
+          "category": "tech",
+          "title": "イレブンラボ、歌も吹き替えるAIモデル「Dubbing v2.5」を公開　90以上の言語で本人の声と感情を保つ",
+          "summary": "音声AIのイレブンラボは15日、動画や音声を別の言語に吹き替えるAIモデルの新版「Eleven Dubbing v2.5」を公開した。同社は、知る限り歌を吹き替えられる初めてのモデルだとしている。90以上の言語で、元の話し手の感情や話しぶりを保ったまま吹き替えるという。\n\n曲の場合は、ボーカルと伴奏を分けなくても、完成した音源や動画を入れるとボーカルだけを別の言語に置き換え、伴奏はそのまま残す。ポップやヒップホップ、ロックなどに対応するとしている。\n\n前の版と比べ、単語の誤り率が60％、吹き替え漏れが64％減ったという。数字はいずれも同社の社内評価による。同社の制作ツールやAPI（外部連携の仕組み）、音楽サービスで使え、動画共有のビメオや業務管理のマンデー・ドットコムなどが早期に採用した。",
+          "publishedAt": "2026-12-15T21:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "ElevenLabs",
+              "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+            },
+            {
+              "name": "Voice Over Herald",
+              "url": "https://www.voiceoverherald.com/elevenlabs-dubbing-v2-5-sings-90-languages-original-voice/"
+            }
+          ],
+          "id": "2026-12-16-0024-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0004",
       "edition": "update",
