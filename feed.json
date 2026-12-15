@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T18:42:30+09:00",
+  "updatedAt": "2026-12-15T18:43:11+09:00",
   "topics": [
     {
       "id": "ai",
@@ -135,28 +135,6 @@
           "topics": [],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/c/1200x/img_ac0107c16783ae1c35c569694daec5fb58454.jpg",
           "id": "2026-12-15-1842-01"
-        },
-        {
-          "category": "tech",
-          "title": "英競争当局、メタに暫定措置　WhatsAppで他社のAIエージェントを締め出さないよう命令",
-          "summary": "英国の競争・市場庁（CMA）は14日、米メタに対し、対話アプリ「WhatsApp」で他社のAIアシスタントやAIエージェントが英国の利用者にメッセージを送り続けられるようにすることを求める暫定措置を出しました。料金や条件も、12月8日時点でWhatsAppのビジネス向け基盤を使うほかの企業と比べて不利にしてはならないとしています。CMAは9日、メタが支配的な地位を乱用している疑いで競争法に基づく調査を始めており、措置は調査が終わるまで続きます。\n\nCMAは、メタが自社のAIエージェント「Muse」をWhatsAppで提供していく間に、競合するサービスが締め出されるのを防ぐためだと説明しています。暫定措置は調査の結論を先取りするものではなく、変更や撤回もありうるとしています。ロイターによると、メタはWhatsAppのビジネス向けAPIにCMAが介入する理由はないとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343340"
-            },
-            {
-              "name": "英競争・市場庁（CMA）",
-              "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
-            }
-          ],
-          "publishedAt": "2026-12-15T17:21:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/c/1200x/img_ac2f2cd913d2a35c6fc5d79fcb4ba28c35330.jpg",
-          "id": "2026-12-15-1842-02"
         },
         {
           "category": "business",
