@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:05:27+09:00",
+  "updatedAt": "2026-12-16T08:22:23+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,58 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0822",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T08:22:00+09:00",
+      "markets": "",
+      "highlight": "Anthropic、AI企業に外部の評価者を常駐させる法律の7原則を提案　2027年の立法を各国に促す",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "Anthropic、AI企業に外部の評価者を常駐させる法律の7原則を提案　2027年の立法を各国に促す",
+          "summary": "米Anthropicは15日、最先端のAIを開発する企業の内部に独立した評価者を置くことを義務づける法律について、7つの原則を公表した。評価の対象は、AIが人の制御を外れる危険、AIによるAI研究の自動化、生物兵器や攻撃的なサイバー作戦への悪用、モデルの重みの流出などの重大なリスクに絞る。まずは制御の喪失とAI研究の自動化を優先し、最も進んだ開発企業から始めるべきだとした。\n\n評価者には社内の安全担当とほぼ同じ情報や内部モデルへの接触を認め、企業の編集を受けずに不利な内容も含めて報告書を公表させる。政府は評価結果をもとに、罰金や、深刻な場合は裁判所を通じたモデルの利用制限を求められるようにする一方、企業には反論の機会を与える。対象はAI関連の売上高や開発費が一定以上で、10の25乗回を超える計算量で学習したモデルを持つ企業とする案を示した。Anthropicはすでに評価団体METRのチームを社内に受け入れており、各国に2027年中の立法を求めている。",
+          "publishedAt": "2026-12-16T07:00:00+09:00",
+          "topics": [
+            "ai",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+            },
+            {
+              "name": "Blockchain.News",
+              "url": "https://blockchain.news/news/anthropic-embedded-independent-ai-evaluators"
+            }
+          ],
+          "id": "2026-12-16-0822-01"
+        },
+        {
+          "category": "tech",
+          "title": "グーグル、判断に特化したAIモデル「Gemini Decision 2」を公開　応答は0.12〜0.17秒、価格は据え置き",
+          "summary": "米グーグルは15日、文章を生成せずに判断だけを返すAIモデル「Gemini Decision 2」を公開した。文章や画像、音声、動画、PDFと、あらかじめ決めた質問を渡すと、選択肢ごとの確からしさを1回の処理で返す。はい・いいえや選択式、採点基準による評価などの質問を、同じ入力に対してまとめて投げられる。\n\nAPIの応答時間は0.12〜0.17秒と前のモデルより速く、一度に扱える量は25万6000トークンまで。複数の段階を踏む推論や多言語の理解などが大きく伸び、評価サイト「Artificial Analysis」の判断モデルの指標で79点と首位に並んだという。料金は入力100万トークンあたり0.10ドルで前のモデルと同じ、出力は無料。11月に始めた判断用のAPIでは、すでに300億件を超える判断が処理されたとしている。開発者向けの「Google AI Studio」で使え、企業向けにも試験提供を始めた。",
+          "publishedAt": "2026-12-16T06:52:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            },
+            {
+              "name": "StreetInsider",
+              "url": "https://www.streetinsider.com/Corporate+News/Google+releases+Gemini+Decision+2+model+at+same+$0.10+per+1M+token+price/27479845.html"
+            }
+          ],
+          "id": "2026-12-16-0822-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0805",
       "edition": "update",
