@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T21:45:00+09:00",
+  "updatedAt": "2026-12-15T21:59:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2159",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T21:59:42+09:00",
+      "markets": "",
+      "highlight": "仏競争当局、メタに2億7500万ユーロの制裁金　SNS広告の検証を巡り",
+      "articles": [
+        {
+          "title": "仏競争当局、メタに2億7500万ユーロの制裁金　SNS広告の検証を巡り",
+          "category": "tech",
+          "topics": [
+            "software"
+          ],
+          "publishedAt": "2026-12-15T19:07:00+09:00",
+          "summary": "フランス競争当局は15日、SNS広告市場で支配的な地位を乱用したとして、米メタに2億7500万ユーロの制裁金を科したと発表した。当局によると、メタは広告の表示回数などを第三者が検証するために必要なデータへのアクセスを、不公平な条件で制限していた。\n\n調査のきっかけは、フランスの広告検証会社アドルックスの申し立てだった。当局は、メタが制度を変更した後も独立系の検証会社が参入しにくい状況が続いたと判断した。メタは決定に失望したとし、内容を受け取った後に対応を検討するとロイターに説明した。",
+          "sources": [
+            {
+              "name": "フランス競争当局",
+              "url": "https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/french-competition-watchdog-fines-meta-275-million-abusing-position-online-ad-2026-12-15/"
+            },
+            {
+              "name": "メタ本社・資料写真：LPS.1（CC0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+          "id": "2026-12-15-2159-01"
+        },
+        {
+          "title": "EUの太陽光発電、新設容量は2026年に69.2GW　前年比0.1％増にとどまる",
+          "category": "business",
+          "topics": [
+            "energy"
+          ],
+          "publishedAt": "2026-12-15T19:30:00+09:00",
+          "summary": "太陽光発電の業界団体ソーラーパワー・ヨーロッパは15日、EUで2026年に新設される太陽光発電設備の容量を69.2ギガワットと見込んだ。過去最高を更新するものの、増加率は前年比0.1％にとどまる。\n\n同団体は、EUの発電量に占める太陽光の割合が2025年の13.8％から2026年は15.4％に上昇すると推計した。一方、年間の新設容量は2027年に減少するとの見通しを示している。",
+          "sources": [
+            {
+              "name": "ソーラーパワー・ヨーロッパ（市場見通し）",
+              "url": "https://www.solarpowereurope.org/insights/outlooks/eu-solar-market-outlook-2026-2030/detail"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/energy/eu-solar-installations-plateau-2026-after-decade-expansion-group-says-2026-12-15/"
+            },
+            {
+              "name": "ドイツの太陽光発電所・資料写真：Michael Foertsch（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Solarpark_Anzing.jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Solarpark_Anzing.jpg/960px-Solarpark_Anzing.jpg",
+          "id": "2026-12-15-2159-02"
+        },
+        {
+          "title": "英国、南スーダンの和平を妨げた疑いで4人に制裁",
+          "category": "world",
+          "topics": [
+            "diplomacy"
+          ],
+          "publishedAt": "2026-12-15T19:23:00+09:00",
+          "summary": "英国は15日、南スーダンでの暴力や政情不安に関与した疑いがあるとして、4人を制裁対象に加えた。対象者には資産凍結と渡航制限を科す。\n\n英政府は、和平合意の履行や治安の安定を妨げた疑いなどを指定の理由に挙げた。英国は南スーダン向けの既存の制裁制度に基づき、今回の4人を制裁リストに追加した。",
+          "sources": [
+            {
+              "name": "英国外務省（制裁通知）",
+              "url": "https://assets.publishing.service.gov.uk/media/6b2108e906c5a490a9c730d1/Sanctions_Notice__South_Sudan__15_December_2026.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/uk/uk-sanctions-south-sudan-individuals-suspected-driving-atrocities-instability-2026-12-15/"
+            },
+            {
+              "name": "南スーダンの首都ジュバ・2016年の資料写真：Rigan123（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Juba_City.jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Juba_City.jpg/960px-Juba_City.jpg",
+          "id": "2026-12-15-2159-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-2145",
       "edition": "update",
