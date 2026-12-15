@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T09:50:00+09:00",
+  "updatedAt": "2026-12-15T10:09:43+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,92 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1009",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T10:09:43+09:00",
+      "markets": "",
+      "highlight": "豪中銀、金準備の半分弱にあたる36トンを売却　外貨に振り替え",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "豪中銀、金準備の半分弱にあたる36トンを売却　外貨に振り替え",
+          "summary": "オーストラリア準備銀行（中央銀行）のケント総裁補佐は15日、保有する金の半分弱にあたる約36トンを売却したと明らかにした。売却で得た約72億豪ドルは外貨で保有する。ロイターによると、同行が金準備を売却するのは約30年ぶりで、保有量は1997年以降、80トンで推移していた。\n\n同行は、金の価格が主要通貨に比べて変動しやすく、市場の混乱時などに必要な資金をすぐに動かしにくくなることを理由に挙げた。為替ヘッジをしていない外貨準備の運用枠では、金の目標比率を10％に設定した。\n\n資料写真：シドニーの豪準備銀行庁舎（2008年）。Danausi／パブリックドメイン。",
+          "sources": [
+            {
+              "name": "豪準備銀行",
+              "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:RBA_Building.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T08:27:08+09:00",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/RBA_Building.jpg",
+          "id": "2026-12-15-1009-01"
+        },
+        {
+          "category": "markets",
+          "title": "日経平均は320円安で取引開始、前日の大幅高から反落",
+          "summary": "15日の東京株式市場で、日経平均株価は前日の終値を320円56銭下回る5万8363円ちょうどで取引を始めた。下落率は約0.55％だった。前日は5万8683円56銭で引け、週末の終値から1100円あまり上昇していた。フィスコによると、東京外国為替市場では午前9時1分時点で1ドル＝161円76銭付近で取引された。\n\n資料写真：東京証券取引所本館の入口（2024年3月）。Suicasmo／CC0 1.0。",
+          "sources": [
+            {
+              "name": "株探",
+              "url": "https://s.kabutan.jp/news/n202612150258/"
+            },
+            {
+              "name": "フィスコ（Yahoo!ファイナンス）",
+              "url": "https://finance.yahoo.co.jp/news/detail/5fc059853bc18ed48ff7a2dc0a38cd5515385c0a"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T09:02:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg/960px-The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg",
+          "id": "2026-12-15-1009-02"
+        },
+        {
+          "category": "world",
+          "title": "英首相、中国の李強首相が1月に訪英へ　国王がバルモラル城に招待する意向",
+          "summary": "英国のバーナム首相は14日、米マイアミで開かれたG20首脳会議に合わせ、中国の習近平国家主席と初めて会談した。バーナム氏は、中国の李強首相が2027年1月に英国を訪れると述べ、チャールズ国王がスコットランドのバルモラル城に招く意向を習氏に伝えた。\n\n英首相官邸の説明を報じたロイターによると、両首脳は協力できる分野で取り組みを進め、意見の違う分野でも対話を続けることで一致した。バーナム氏は会談で、英国が2027年のG20議長国として重視するAIについても取り上げた。\n\n資料写真：バルモラル城（2004年7月）。Stuart Yeates／CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/、加工なし）。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/uks-burnham-tell-chinas-xi-its-time-act-cyberattacks-ai-2026-12-14/"
+            },
+            {
+              "name": "The Independent",
+              "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Balmoral_Castle.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T08:50:00+09:00",
+          "topics": [
+            "china",
+            "diplomacy",
+            "ai"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Balmoral_Castle.jpg",
+          "id": "2026-12-15-1009-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-0950",
       "edition": "update",
@@ -9850,6 +9936,15 @@
   ],
   "stories": [
     {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。トランプ氏は15日夜（米東部時間）に習近平国家主席を夕食会に招く予定です。 英国と中国の首脳も会談し、バーナム英首相は李強首相が1月に訪英する予定を明らかにしました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "category": "world",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+      "updatedAt": "2026-12-15T08:50:00+09:00",
+      "articleCount": 16
+    },
+    {
       "id": "ana-mileage-outage-dec-2026",
       "title": "ANA会員サービスの一時停止と予約機能の再開",
       "summary": "ANAは一部システムで不正アクセスの試みを確認し、12日からマイレージクラブの会員向け機能を止めていました。14日夜に予約やオンラインチェックインなどを再開し、初回の利用時にブラウザのキャッシュ削除やアプリの再ログインを案内しています。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
@@ -9857,15 +9952,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
       "articleCount": 3,
       "updatedAt": "2026-12-15T07:22:00+09:00"
-    },
-    {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。トランプ氏は15日夜（米東部時間）に習近平国家主席を夕食会に招く予定です。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "category": "world",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-15T06:27:00+09:00",
-      "articleCount": 15
     },
     {
       "id": "markets-ai-funding-fed-hikes",
