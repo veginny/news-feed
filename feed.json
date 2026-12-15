@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T06:00:41+09:00",
+  "updatedAt": "2026-12-16T06:26:04+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,126 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0626",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T06:26:00+09:00",
+      "markets": "",
+      "highlight": "マイクロソフトの「Copilot」、法人の週間利用者が8000万人超に　1年で2倍以上、ブルームバーグ報道",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "マイクロソフトの「Copilot」、法人の週間利用者が8000万人超に　1年で2倍以上、ブルームバーグ報道",
+          "summary": "米マイクロソフトのAIアシスタント「Copilot」の法人向けの週間利用者が8000万人を超え、1年前の2倍以上になったと、米ブルームバーグが15日に報じた。同日の社内会議で、Copilotを統括するジェイコブ・アンドリュー上級副社長が社員に説明したという。この数字には有料と無料の利用者がともに含まれ、有料の利用者数とは別に数えている。同社は6月時点で、有料の利用者が3000万人を超えたとしていた。\n\nアンドリュー氏は、利用の継続率や回答の質が改善したと説明した。会議ではサティア・ナデラCEOも、ここ数カ月でCopilotへの見方が「大きく変わった」と述べたという。マイクロソフトはこれまでに、消費者向けのCopilotの利用者1億7000万人を、消費者向けと法人向けを統合した新しい仕組みに移している。",
+          "publishedAt": "2026-12-16T05:43:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "Investing.com（ブルームバーグ報道）",
+              "url": "https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187"
+            },
+            {
+              "name": "Yahoo Finance（Investing.com）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-hits-80m-weekly-211322614.html"
+            }
+          ],
+          "id": "2026-12-16-0626-01"
+        },
+        {
+          "category": "tech",
+          "title": "アップル、iOS 27.4のベータ版でSafariに画像検索　「Apple Music」と「App Store」に対話型のAI検索も準備",
+          "summary": "米アップルは15日、開発者向けに「iOS 27.4」と「iPadOS 27.4」の最初のベータ版を配布した。ブラウザー「Safari」に画像検索の機能が加わり、アドレスバーのカメラのアイコンから撮影した写真や、手持ちの写真・ファイルを添えて、グーグルなど設定した検索エンジンで調べられる。初めて起動したときに使うかどうかを選べ、添付した画像をすぐに送るかは設定で切り替えられる。\n\n米アップル情報サイトのマックルーマーズは、同じベータ版のプログラムの中に、音楽配信「Apple Music」とアプリストア「App Store」向けの対話型のAI検索「Ask Music」「Ask the App Store」の記述を見つけたと伝えた。聴いた曲の履歴などをもとに曲探しやプレイリスト作り、アプリの比較などを手伝う機能とみられ、通常の検索も残る。設定でオフにでき、会話の記録は一定期間後に消すと説明されている。まだ使える状態にはなっていない。",
+          "publishedAt": "2026-12-16T04:13:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/"
+            },
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/"
+            }
+          ],
+          "imageUrl": "https://images.macrumors.com/t/XkN66qDJJhEUuqSNZ_sI8CTg_IY=/2000x/article-new/2026/12/safari-image-search.jpg",
+          "id": "2026-12-16-0626-02"
+        },
+        {
+          "category": "tech",
+          "title": "マイクロソフトのWebサーバーの欠陥を自動で突くワーム「NemesIIS Autohunt」が出現　ESETが確認、暗号資産の採掘ソフトも",
+          "summary": "スロバキアのセキュリティー会社ESETは、マイクロソフトのWebサーバーソフト「IIS」とASP.NETを使うサーバーを自動で探して侵入する、自己増殖型のマルウエア「NemesIIS Autohunt」を確認したと明らかにした。英IT専門メディアのレジスターが15日に報じた。12月の定例更新で修正された.NET Frameworkの重大な欠陥（通称NemesIIS）を突くもので、更新していないサーバーが狙われている。\n\nワームは国をランダムに選んでネット上のサーバーを調べ、欠陥のあるサーバーに別のマルウエアを取り込む仕組みを入れる。暗号資産モネロの採掘ソフトが入れられた例もあった。ESETが確認したワームは数十件だが、自社製品から見える範囲に限られるため、実際の被害はさらに広いとみている。表示される文言は簡体字中国語だった。ESETは管理者向けに感染を調べるための情報を公開した。",
+          "publishedAt": "2026-12-16T04:44:00+09:00",
+          "topics": [
+            "security",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "The Register",
+              "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807"
+            },
+            {
+              "name": "ESET（欠陥の解説）",
+              "url": "https://eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/"
+            }
+          ],
+          "id": "2026-12-16-0626-03"
+        },
+        {
+          "category": "tech",
+          "title": "SNSのBluesky、投稿の編集機能を試験導入　公開から5分以内、編集履歴は誰でも見られる",
+          "summary": "米SNS「Bluesky（ブルースカイ）」は15日、投稿を後から直せる編集機能をベータ版として公開した。投稿してから5分以内なら本文と画像の代替テキストを書き換えられ、画面に残り時間が表示される。画像や動画は差し替えられない。\n\n編集した投稿には「編集済み」の表示が付き、タップすると編集の履歴を誰でも確認できる。編集前に投稿を引用していた人には、引用後に内容が変わったことが知らされる。使うには設定の「ベータ機能」でオンにする。",
+          "publishedAt": "2026-12-16T02:01:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "Bluesky公式",
+              "url": "https://bsky.app/profile/bsky.app/post/3n4pwhcnzok2b"
+            },
+            {
+              "name": "NewsBytes",
+              "url": "https://www.newsbytesapp.com/news/science/bluesky-rolls-out-5-minute-post-editing-feature-in-beta/tldr"
+            }
+          ],
+          "id": "2026-12-16-0626-04"
+        },
+        {
+          "category": "tech",
+          "title": "マイクロソフトの新組織「Xbox Labs」、作り直したPC向けXboxアプリを試験公開　起動が最大6割速く、メモリーは7割減",
+          "summary": "米マイクロソフトのゲーム事業Xboxで新しい技術を試す組織「Xbox Labs」は、初めての取り組みとして、PC向けの「Xbox」アプリを作り直した試験版を公開した。米ゲーム誌PCゲーマーが15日に報じた。プログラミング言語Rustで書き直し、11月に刷新したアプリと比べて最初の読み込みが最大60％速く、最短1.7秒で起動するという。使うメモリーも約70％減ったとしている。\n\n試験版はXboxの先行テストプログラム「Xbox Insiders」の参加者向けで、同社はまだテスト中だとしている。Xbox Labsは10月にXboxのアシャ・シャルマCEOが新設を発表した組織で、新しいアイデアをプレーヤーや開発者が試せる形にすることを目的にしている。",
+          "publishedAt": "2026-12-16T02:38:00+09:00",
+          "topics": [
+            "games",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
+            },
+            {
+              "name": "Xbox Wire（Xbox Labsの発表）",
+              "url": "https://news.xbox.com/en-us/2026/10/13/introducing-xbox-labs/"
+            }
+          ],
+          "imageUrl": "https://cdn.mos.cms.futurecdn.net/WC6bGUCypPXHqMYFTQMMSk.jpg",
+          "id": "2026-12-16-0626-05"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0600",
       "edition": "update",
