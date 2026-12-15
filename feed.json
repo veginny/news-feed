@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:22:23+09:00",
+  "updatedAt": "2026-12-16T08:50:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,109 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-0850",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T08:50:00+09:00",
+      "markets": "15日のNYダウは786ドル安の5日続落で取引を終えました。東京市場はこのあと9時に取引が始まります。",
+      "highlight": "高市首相、トランプ大統領と35分間会談　米中首脳会談を前に",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "高市首相、トランプ大統領と35分間会談　米中首脳会談を前に",
+          "summary": "日本政府によると、G20首脳会議に出席した高市首相は日本時間16日、アメリカのトランプ大統領とおよそ35分間会談しました。テレビ朝日系（ANN）によると、会談は現地時間15日午後3時半ごろから行われ、両首脳は日米同盟の揺るぎなさを確認しました。\n\n同じくANNによると、高市首相は国家安全保障戦略を近く発表すると説明し、10月にロシアで拘束された北海道新聞の記者の件にも触れて、自国民の保護での協力を求めました。会談は、このあと予定されている米中首脳会談を前に行われました。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92201"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17136055"
+            }
+          ],
+          "publishedAt": "2026-12-16T07:34:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "politics"
+          ],
+          "importance": 2,
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92201/20261216de92201_E0000279432_1_l.jpg",
+          "id": "2026-12-16-0850-01"
+        },
+        {
+          "category": "world",
+          "title": "キーウにロシア軍のミサイル攻撃、7人死亡　捕虜交換のさなか",
+          "summary": "ウクライナの首都キーウのクリチコ市長によると、ロシア軍は15日夜（日本時間16日未明）、キーウをミサイルで攻撃し、少なくとも7人が死亡、10人以上がけがをしました。ロイター通信によると、けが人には子ども4人が含まれ、インフラへの攻撃で市内の暖房網の一部も損傷しました。南東部ドニプロでも1人が死亡しました。\n\n攻撃は、ロシアとウクライナが進めている侵攻後最大の捕虜交換のさなかに起きました。ゼレンスキー大統領は「和平実現に近づかないようロシアがあらゆる手を尽くしていることは明白だ」と非難しました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343396"
+            },
+            {
+              "name": "Free Malaysia Today（AFP）",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/russian-missile-attack-on-kyiv-kills-7-says-mayor"
+            }
+          ],
+          "publishedAt": "2026-12-16T07:59:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "ukraine-ceasefire-attacks",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/c/1200x/img_7c754e4c2f057a3686f04f49aa16234e76509.jpg",
+          "id": "2026-12-16-0850-02"
+        },
+        {
+          "category": "world",
+          "title": "ブラジル、G20の「ドラル宣言」を承認せず　気候変動などの欠落を批判",
+          "summary": "ブラジル外務省は15日、G20議長国の米国が公表した文書を首脳宣言として承認しないと表明しました。ロイター通信などによると、ブラジルは気候変動やエネルギー転換など同国が重視する課題が文書に含まれていないと批判しました。\n\nブラジルの地元メディアによると、外務省は強制労働を一方的な貿易措置の理由にすることや、南アフリカが会議に招かれなかったことにも異を唱えました。参加した加盟国で宣言を承認しなかったのはブラジルだけだと伝えています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343394"
+            },
+            {
+              "name": "Mais Região",
+              "url": "https://www.maisregiao.com.br/noticia/96972/brasil-nao-assina-declaracao-do-g20-e-contesta-texto-divulgado-pelos-eua"
+            }
+          ],
+          "publishedAt": "2026-12-16T07:46:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 1,
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/1/1200x/img_e10209c7bc52e374b33d6aaa33b99ac349350.jpg",
+          "id": "2026-12-16-0850-03"
+        },
+        {
+          "category": "domestic",
+          "title": "“りくりゅう”の三浦璃来さんと木原龍一さんが結婚を発表",
+          "summary": "ミラノ・コルティナオリンピックのフィギュアスケート・ペアで日本勢として初めて金メダルを獲得した“りくりゅう”ペアの三浦璃来さんと木原龍一さんが16日、それぞれのSNSで結婚したことを発表しました。\n\n三浦さんのインスタグラムには、指輪をはめた2人の手の写真などが投稿され、「お互いを支え合いながら、一歩ずつ歩んでいきたいと思います」とつづりました。2人は8月に婚約を発表していました。三浦さんはプロスケーターとしてペア競技の魅力を広めていく考えも示しています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92200"
+            },
+            {
+              "name": "All About ニュース",
+              "url": "https://news.allabout.co.jp/articles/o/135879/"
+            }
+          ],
+          "publishedAt": "2026-12-16T07:29:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92200/20261216de92200_E0000279431_1_l.jpg",
+          "id": "2026-12-16-0850-04"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-0822",
       "edition": "update",
       "title": "ニュース更新",
@@ -156,7 +259,8 @@
               "url": "https://blockchain.news/news/anthropic-embedded-independent-ai-evaluators"
             }
           ],
-          "id": "2026-12-16-0822-01"
+          "id": "2026-12-16-0822-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -177,7 +281,8 @@
               "url": "https://www.streetinsider.com/Corporate+News/Google+releases+Gemini+Decision+2+model+at+same+$0.10+per+1M+token+price/27479845.html"
             }
           ],
-          "id": "2026-12-16-0822-02"
+          "id": "2026-12-16-0822-02",
+          "importance": 1
         }
       ]
     },
@@ -213,7 +318,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:James_Comey_US_Attorney.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/James_Comey_US_Attorney.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/James_Comey_US_Attorney.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-16-0805-02",
@@ -239,7 +345,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon_Assembl%C3%A9e_nationale.JPG"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Palais_Bourbon_Assembl%C3%A9e_nationale.JPG"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Palais_Bourbon_Assembl%C3%A9e_nationale.JPG",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0805-03",
@@ -262,7 +369,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ry%C5%ABsuke_Hamaguchi,_Shinsuke_Suematsu,_Hidetoshi_Nishijima,_Teruhisa_Yamamoto.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ry%C5%ABsuke_Hamaguchi%2C_Shinsuke_Suematsu%2C_Hidetoshi_Nishijima%2C_Teruhisa_Yamamoto.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ry%C5%ABsuke_Hamaguchi%2C_Shinsuke_Suematsu%2C_Hidetoshi_Nishijima%2C_Teruhisa_Yamamoto.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12307,165 +12415,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0840",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T08:40:00+09:00",
-      "markets": "",
-      "highlight": "フーシ派、サウジのジッダ港やパイプラインなどへの攻撃を主張　サウジは公式コメントせず",
-      "articles": [
-        {
-          "id": "2026-12-13-0840-01",
-          "category": "world",
-          "title": "フーシ派、サウジのジッダ港・東西パイプライン・リヤドの施設への攻撃を主張　サウジ側は公式に確認せず、イエメンのアデンでは沿岸警備隊が攻撃され4人死亡",
-          "summary": "イエメンの親イラン武装組織フーシ派は13日未明、サウジアラビアの東西石油パイプラインのポンプ場、リヤドのガス供給施設と金融地区、ジッダ港などを攻撃したと発表しました。アナドル通信によると、軍事報道官は火災や物的被害が出たと主張し、今後もサウジ領内への攻撃を続けると警告しました。サウジ政府は公式な声明を出しておらず、被害の有無は独立には確認されていません。\n\nフランス24によると、イエメン南部アデンでは12日、フーシ派とされる無人機攻撃で沿岸警備隊の本部が攻撃され、地元当局は4人が死亡、3人が負傷、2人が行方不明になったと発表しました。イランの武器を運ぶ疑いのある船を沿岸警備隊が止めた2日後だったということです。フーシ派側は、過去24時間にサーダ、サヌアなどでサウジ主導の連合軍の空爆により子ども5人を含む72人が死亡したと主張しています。イエメンでは今年7月から戦闘が再燃しており、フーシ派はサウジ領へのミサイルや無人機攻撃を強めています。",
-          "sources": [
-            {
-              "name": "アナドル通信",
-              "url": "https://aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143"
-            },
-            {
-              "name": "フランス24",
-              "url": "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:00:00+09:00",
-          "topics": [
-            "energy",
-            "security"
-          ],
-          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/13/thumbs_b_c_792423ebca10a29d591681d5d0dea4a0.jpg",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-0840-02",
-          "category": "tech",
-          "title": "コーエーテクモ、歴史シミュレーション『三國志15』を発表　シリーズ6年ぶりの完全新作、内容は未公開",
-          "summary": "コーエーテクモゲームスは12日、歴史シミュレーションゲーム『三國志15』の開発を発表しました。AUTOMATONによると、シリーズ本編のナンバリング作品としては、2020年発売の『三國志14』以来、約6年ぶりの完全新作です。\n\n『三國志』シリーズは1985年に当時の光栄から第1作が発売され、今年で40周年を迎えています。『三國志14』は今年9月に『パワーアップキット Complete Edition』も発売されました。今回の発表時点で公開されたのは「変化を制し、乱世を制す──」というキャッチフレーズのみで、ゲーム内容、対応機種、発売時期などは明らかになっていません。シリーズは作品ごとにシステムを大きく刷新してきたことで知られ、今後の情報公開が注目されます。",
-          "sources": [
-            {
-              "name": "AUTOMATON",
-              "url": "https://automaton-media.com/articles/newsjp/20261213-484705/"
-            }
-          ],
-          "publishedAt": "2026-12-13T00:57:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484705-header.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-0815",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T08:15:00+09:00",
-      "markets": "",
-      "highlight": "カナダとインドが自由貿易協定の交渉妥結を発表",
-      "articles": [
-        {
-          "id": "2026-12-13-0815-01",
-          "category": "world",
-          "title": "カナダとインド、自由貿易協定の交渉妥結を発表　関税を貿易の95%超で削減・撤廃、モディ首相のカナダ訪問中",
-          "summary": "カナダのカーニー首相は12日、訪問中のインドのモディ首相との会談にあわせ、インドとの自由貿易協定（包括的経済連携協定、CEPA）の交渉が妥結したと発表しました。AP通信によると、貿易額の95%超を対象に関税を引き下げるか撤廃する内容です。\n\nインドの経済紙ミントなどによると、カナダ側は関税品目の97.77%（貿易額の99.64%）で関税を撤廃し、インド側は品目の約84%で関税を引き下げ、うち約77%を最長10年かけて無税にします。正式な署名は2027年になる見込みです。両国は近年、外交関係が冷え込んでいましたが、今回の妥結は関係改善と貿易の多角化を進める動きとして注目されています。米国の関税政策が各国の通商戦略に影響を与えるなか、他国との協定を急ぐ流れの一つとも言えます。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
-            },
-            {
-              "name": "Mint",
-              "url": "https://www.livemint.com/economy/india-canada-free-trade-agreement-bilateral-trade-india-exports-11797003524330.html"
-            },
-            {
-              "name": "CBC",
-              "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282"
-            }
-          ],
-          "publishedAt": "2026-12-13T07:00:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/600x338/PTI06-18-2025-000030B-0_1750220653430_1797040468023_CUYL_d78b32f9-5f43-4579-97f1-6b22450531a3_m2Hi.jpg",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-0815-02",
-          "category": "world",
-          "title": "テルアビブで新政権への抗議デモと支持集会が同時開催　ネタニヤフ氏が参加呼びかけ、警察は16人を逮捕",
-          "summary": "イスラエルの商都テルアビブで12日夜、10日に発足したアイゼンコット新政権への抗議デモと支持集会が同時に開かれました。共同通信とAFP通信によると、アラブ系政党の協力を得て発足した新政権を批判するネタニヤフ前首相が動画で参加を呼びかけ、数千人が集まりました。\n\nAFPによると、デモ参加者の一部は高速道路を封鎖し、警察は放水で解散させました。警察は「暴力的な騒乱や投石、警察官への暴行」を理由に16人を逮捕したと発表しています。デモでは「アラブ人に死を」という声が上がったとAFPやハーレツが伝えました。数百メートル先の「人質広場」では、支持者が「変革に賛成、憎しみには反対」と書かれた横断幕を掲げて政権発足を祝いました。政権交代後のイスラエル社会の分断が表れた形で、新政権は連立の運営という課題を抱えています。",
-          "sources": [
-            {
-              "name": "産経ニュース（共同通信）",
-              "url": "https://www.sankei.com/article/20261213-R24PTMWAMFLKLA5Y4MXJJTY45I/"
-            },
-            {
-              "name": "Al-Monitor（AFP）",
-              "url": "https://www.al-monitor.com/originals/2026/12/thousands-join-tel-aviv-rallies-and-against-new-israeli-government"
-            }
-          ],
-          "publishedAt": "2026-12-13T07:10:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "storyId": "israel-new-government",
-          "imageUrl": "https://www.sankei.com/resizer/v2/VNY2VJSAL5IJVN7A7WZCLES6GM.jpg?auth=7c1a54a83ff2183e53e2d655dbd76f8adab6025c566bb0b5dd4e590888689319&quality=50&focal=3131%2C1329&width=1200&height=675",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0815-03",
-          "category": "domestic",
-          "title": "東京・足立区の環七交差点でトラックと乗用車が衝突、6人けが　乗用車の複数人が逃走後に警察署へ出頭、ひき逃げ事件として捜査",
-          "summary": "13日午前1時前、東京都足立区大谷田の環状7号線の交差点で、対向してきた乗用車が右折しようとしたトラックに衝突する事故がありました。警視庁によると、トラックを運転していた30代の男性と、乗用車に乗っていた10代を含む5人の計6人がけがをして病院に搬送されました。\n\n乗用車には定員を超える6人以上が乗っていたとみられ、複数人が現場から逃走しましたが、その後、警察署に出頭してきたということです（フジテレビ、日本テレビ）。警視庁は、ひき逃げ事件として出頭した人物から詳しく事情を聴き、事故の詳しい原因を調べています。けがの程度は報道の時点では明らかになっていません。",
-          "sources": [
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/society/dcaddf85cfc9496b85f8551108ae49b3"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1170487"
-            }
-          ],
-          "publishedAt": "2026-12-13T06:40:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://news.ntv.co.jp/images/society-thumbnail.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0815-04",
-          "category": "domestic",
-          "title": "プレミアリーグ、リバプール対リーズは0-0　田中碧が先発し80分間プレー、守備と左サイドからのクロスで存在感",
-          "summary": "イングランド・プレミアリーグ第15節が12日（現地時間）に行われ、リバプールとリーズが0-0で引き分けました。FOOTBALL ZONEによると、国際日程の過密なリバプールは序盤から動きが重く、リーズが試合を優位に進めましたが、ガクポやイサクらの決定機を含め、双方とも得点に至りませんでした。\n\n日本代表の田中碧はボランチで先発し、後半35分に交代するまで80分間プレーしました。中盤の守備に加え、後半には左サイドから決定的なクロスを送ったと伝えられています。この結果、両チームは勝ち点1を分け合いました。同じ週末、ドイツ1部ではボルシアMG対フランクフルトが2-2で引き分け、堂安律は後半29分から途中出場しましたが得点やアシストはありませんでした。",
-          "sources": [
-            {
-              "name": "FOOTBALL ZONE（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/bc8153c8c5d9afc58f42e3b3aa2a6161041de24c"
-            },
-            {
-              "name": "共同通信（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/sports/kyodo_nor-2026121301000118?fm=latestnews"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/GCO2026121301000134.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T07:04:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00690321-soccermzw-000-4-view.jpg?exp=10800",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12675,6 +12624,24 @@
   ],
   "stories": [
     {
+      "id": "ukraine-ceasefire-attacks",
+      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
+      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介でベラルーシを経由する侵攻後最大の捕虜交換を始めましたが、同じ日の夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を続けています。",
+      "category": "world",
+      "updatedAt": "2026-12-16T07:59:00+09:00",
+      "articleCount": 10,
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、重要鉱物の輸出制限回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。ブラジルは気候変動などが抜け落ちているとして宣言を承認しないと表明しました。会期後には高市首相とトランプ大統領の会談が行われ、米中首脳の会談も予定されています。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "category": "world",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+      "updatedAt": "2026-12-16T07:46:00+09:00",
+      "articleCount": 27
+    },
+    {
       "id": "iran-war-hormuz-oil",
       "title": "イラン情勢とホルムズ海峡・原油価格",
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イランのレザイ最高安全保障委員会事務局長は15日、封鎖を破る作戦を始めたと表明し、米艦船や米・イスラエル機の発進拠点への攻撃も警告しました。原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
@@ -12691,24 +12658,6 @@
       "updatedAt": "2026-12-16T06:16:00+09:00",
       "articleCount": 14,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、重要鉱物の輸出制限回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。トランプ大統領は国際的なAI規制の枠組みを拒否し、宣言は技術政策を各国に委ねる形になりました。議長国は英国に引き継がれ、会期後には米中首脳の夕食会が予定されています。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "category": "world",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T04:34:00+09:00",
-      "articleCount": 25
-    },
-    {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介でベラルーシを経由する侵攻後最大の捕虜交換を始め、双方が1702人ずつを解放する計画です。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
-      "category": "world",
-      "updatedAt": "2026-12-15T22:18:00+09:00",
-      "articleCount": 9,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
       "id": "security-docs-revision",
@@ -12734,7 +12683,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決めました。15日にはEUのカラス上級代表がイスラエルを訪れ、前政権からの方針転換を歓迎し、ラピド外相は入植者の暴力への批判は正しいと認めました。",
       "category": "world",
       "updatedAt": "2026-12-15T19:25:00+09:00",
-      "articleCount": 9,
+      "articleCount": 8,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
