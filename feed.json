@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T20:42:47+09:00",
+  "updatedAt": "2026-12-15T21:02:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2102",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T21:02:38+09:00",
+      "markets": "",
+      "highlight": "福岡県の海外出張費問題、担当局長が「7月時点で不正は把握せず」と説明",
+      "articles": [
+        {
+          "title": "福岡県の海外出張費問題、担当局長が「7月時点で不正は把握せず」と説明",
+          "category": "domestic",
+          "topics": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-15T18:49:00+09:00",
+          "summary": "福岡県のカタール訪問を巡る公費の不適切な支出について、担当のスポーツ局長は15日午後、不正があったことは7月の時点で認識していなかったと説明した。県の担当者は同日午前、局長が当時から把握していたとの見方を示しており、説明が変わった。\n\n一部の職員が不適切な処理を把握していたものの、第三者委員会に申告していなかったという。県は、関係者が何を把握し、なぜ報告しなかったのかを調べる方針だ。",
+          "sources": [
+            {
+              "name": "FBS福岡放送（ライブドアニュース）",
+              "url": "https://news.livedoor.com/article/detail/33066091/"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2068883"
+            },
+            {
+              "name": "福岡県庁・資料写真：Nkmr844（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_Prefectural_Government_Building_2018.jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
+          "storyId": "fukuoka-overseas-spending",
+          "id": "2026-12-15-2102-01"
+        },
+        {
+          "title": "菊池事件の再審請求、検察の取り調べで当初から否認した記録が開示",
+          "category": "domestic",
+          "topics": [],
+          "publishedAt": "2026-12-15T19:10:00+09:00",
+          "summary": "ハンセン病患者とされた男性が死刑判決を受けた菊池事件を巡り、検察の取り調べに当初から容疑を否認していたとする記録が弁護団に開示された。第4次再審請求の審理で開示された資料で、15日に共同通信などが弁護団への取材で報じた。\n\n男性は隔離施設に設けられた特別法廷で裁かれ、1962年に死刑が執行された。今回は証拠の開示であり、再審を始めるかどうかについては福岡高裁で審理が続いている。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2068999"
+            },
+            {
+              "name": "産経新聞（dメニュー）",
+              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fsmp.sankei.co.jp%2Fdsc%2Fsnews%3Ftp%3Dhttps%3A%2F%2Fsmp.sankei.co.jp%2Fdsc%2Fsnews%2Fweb%2Fwest%2F261215%2Fxx-20261215-3GWW36Y22ZNK7J3F6GLRVLA2HY_1.html"
+            },
+            {
+              "name": "福岡高裁・資料写真：Hirho（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg/960px-Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg",
+          "id": "2026-12-15-2102-02"
+        },
+        {
+          "title": "ユーロ圏の10月鉱工業生産、前月比0.2％増　ドイツは3.2％減",
+          "category": "markets",
+          "topics": [
+            "rates_fx"
+          ],
+          "publishedAt": "2026-12-15T19:00:00+09:00",
+          "summary": "EU統計局が15日に公表した速報値によると、ユーロ圏の10月の鉱工業生産は前月比0.2％増えた。9月の0.3％増に続くプラスだったが、前年同月比では0.2％減だった。\n\n国別ではアイルランドが前月比11.5％増、フランスが1.7％増だった一方、ドイツは3.2％減少した。業種別では資本財が1.4％増え、耐久消費財は3.0％減った。EU全体の生産は前月比で横ばいだった。",
+          "sources": [
+            {
+              "name": "EU統計局（Eurostat）",
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-15122026-ap"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/economy/eurozone-industrial-production-rises-on-jump-in-irish-output-fdb5b9ac"
+            },
+            {
+              "name": "フランスの自動車工場・資料写真：Ottaviani Serge（CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg/960px-Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg",
+          "id": "2026-12-15-2102-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-2042",
       "edition": "update",
@@ -1746,7 +1830,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_Prefectural_Government_Building_2018.jpg"
             }
           ],
-          "id": "2026-12-15-1500-02"
+          "id": "2026-12-15-1500-02",
+          "storyId": "fukuoka-overseas-spending"
         }
       ]
     },
@@ -10445,70 +10530,6 @@
       ]
     },
     {
-      "id": "2026-12-12-2045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T20:45:00+09:00",
-      "markets": "",
-      "highlight": "カタルーニャ独立派指導者のプチデモン元州首相、恩赦を受け約9年ぶりに帰国　「戦いは続く」、17日に新戦略を発表へ",
-      "articles": [
-        {
-          "id": "2026-12-12-2045-01",
-          "category": "world",
-          "title": "カタルーニャ独立派指導者のプチデモン元州首相、恩赦を受け約9年ぶりに帰国　「戦いは続く」、17日に新戦略を発表へ",
-          "summary": "スペイン北東部カタルーニャ自治州の元州首相プチデモン氏（63）が12日、逃亡先のベルギーから帰国しました。2017年10月の独立を問う住民投票を強行した後に国外へ出て、反逆罪や公金不正使用の罪で訴追されましたが、2024年に恩赦法が成立し、今年11月に最高裁が恩赦の適用を決定しました。時事通信によると、帰国直前には地元メディアに「戦いは続いている。カタルーニャが独立国家として国際的に承認されるまで終わらない」と語りました。州議会での歓迎式典に出席し、17日に新たな戦略を明らかにする予定です（共同通信）。\n\n一方で独立運動は退潮傾向にあります。時事通信によると、9〜10月の州内世論調査で独立賛成は43%、反対は50%でした。11月下旬のスペイン総選挙では、恩赦に反対してきた国民党とボックスが下院で過半数を得て、新政権の樹立に向けた協議を進めています。プチデモン氏が率いるJXCは7議席から5議席に減りました。恩赦をめぐっては支持と反対の双方に強い意見があり、帰国後の動きがスペイン政局に与える影響が注目されます。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121200467"
-            },
-            {
-              "name": "日本経済新聞（共同）",
-              "url": "https://www.nikkei.com/article/DGXZQOCB122BJ0S6A211C2000000/"
-            },
-            {
-              "name": "EL PAÍS",
-              "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T18:54:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261212at33S_o.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-2010",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T20:10:00+09:00",
-      "markets": "",
-      "highlight": "トランプ氏「米中の関税休戦を延長」と発言　中国外務省は確認避け、習主席は13〜16日にG20で訪米へ",
-      "articles": [
-        {
-          "id": "2026-12-12-2010-01",
-          "category": "world",
-          "title": "トランプ氏「米中の関税休戦を延長」と発言　中国外務省は確認避け、習主席は13〜16日にG20で訪米へ",
-          "summary": "トランプ米大統領は10日、米中の関税休戦について記者団に問われ、「延長する。もっとうまくやる」と述べたと、サウスチャイナ・モーニング・ポストを引用して財経新聞が伝えています。中国が米国産大豆などの購入を増やすとの見通しも示しました。これに対し中国外務省の毛寧報道官は11日、延長を確認せず、両国は首脳間の重要な共通認識をともに履行すべきだと述べるにとどめました。\n\n現行の貿易合意は2027年1月10日に期限を迎えます。中国外務省は11日、習近平国家主席がトランプ氏の招待で13〜16日に米フロリダ州マイアミを訪れ、G20サミットに出席すると発表しました。サミットに合わせた会談が実現すれば、両首脳の対面会談は今年4回目で、期限前に再延長を協議する最後の機会になる可能性があるとICISは指摘しています。一方、ロイターは10日、米政権が中国製品への新たな関税率を、休戦合意で上限とされた20%まで引き上げる計画だと報じており、半導体の輸出規制やAIをめぐる隔たりも残っています。",
-          "sources": [
-            {
-              "name": "財経新聞（IBT配信）",
-              "url": "https://www.zaikei.co.jp/article/20261212/881966.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T16:39:00+09:00",
-          "topics": [
-            "us",
-            "china",
-            "diplomacy"
-          ],
-          "imageUrl": "https://www.zaikei.co.jp/files/general/20261212163941kb90big.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10703,6 +10724,15 @@
       "updatedAt": "2026-12-15T18:54:00+09:00",
       "articleCount": 10,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
+      "id": "fukuoka-overseas-spending",
+      "title": "福岡県の海外出張を巡る公費支出と第三者調査",
+      "summary": "福岡県のカタール訪問などを巡り、公費の不適切な処理が明らかになった。県は担当部局が把握していた範囲や第三者委員会に報告しなかった経緯を調べ、知事は刑事告発や返還請求の検討を表明した。",
+      "category": "domestic",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
+      "updatedAt": "2026-12-15T18:49:00+09:00",
+      "articleCount": 2
     },
     {
       "id": "boj-hike-yen-weakness",
