@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T03:45:00+09:00",
+  "updatedAt": "2026-12-16T04:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0400",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T04:00:00+09:00",
+      "markets": "",
+      "highlight": "英インペリアル・ブランズ、JTと米アルトリアの初回買収提案を拒否と報道",
+      "articles": [
+        {
+          "id": "2026-12-16-0400-01",
+          "category": "business",
+          "title": "英インペリアル・ブランズ、JTと米アルトリアの初回買収提案を拒否と報道",
+          "summary": "英たばこ大手インペリアル・ブランズが、日本たばこ産業（JT）と米アルトリアによる最初の共同買収提案を拒んだと、英フィナンシャル・タイムズが15日に報じた。ロイターも関係者の話として拒否を報じた。\n\n英紙によると、取締役会は提示額が会社の価値を過小評価していると判断し、買い手側は条件の引き上げを検討している。英買収ルール上、両社は24日までに正式提案を行うか、見送るかを明らかにする必要がある。インペリアルとJTはロイターへのコメントを控えた。",
+          "publishedAt": "2026-12-16T02:11:47+09:00",
+          "topics": [
+            "us"
+          ],
+          "sources": [
+            {
+              "name": "フィナンシャル・タイムズ",
+              "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/europe/imperial-brands-rejects-takeover-bid-altria-japan-tobacco-ft-reports-2026-12-15/"
+            },
+            {
+              "name": "写真：東京・虎ノ門の旧JT本社ビル（資料写真／そらみみ、CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Japan_Patent_Office_and_Headquarters_of_Japan_Tobacco.JPG"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Japan_Patent_Office_and_Headquarters_of_Japan_Tobacco.JPG"
+        },
+        {
+          "id": "2026-12-16-0400-02",
+          "category": "business",
+          "title": "アイルランドのエア・リンガス、23日に12時間のストへ　年末の運航に影響のおそれ",
+          "summary": "アイルランドの航空会社エア・リンガスの客室乗務員と本社職員が、12月23日に12時間のストライキを行う。労組フォルサが15日に会社に通知したと、アイリッシュ・タイムズが報じた。\n\n会社が最大500人の人員削減を計画し、希望退職だけでなく非自発的な人員整理も想定していることに労組は反発している。ストが実施されれば、クリスマス休暇前の運航に影響が出るおそれがある。",
+          "publishedAt": "2026-12-16T02:07:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "sources": [
+            {
+              "name": "アイリッシュ・タイムズ",
+              "url": "https://www.irishtimes.com/business/2026/12/15/aer-lingus-strike-to-hit-20000-christmas-travellers/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/world-at-work/aer-lingus-cabin-crew-head-office-staff-strike-december-23-2026-12-15/"
+            },
+            {
+              "name": "写真：ダブリン空港のエア・リンガス機（資料写真／Ryan kirk、CC BY-SA 3.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Aer_Lingus.A320.Dublin.JPG"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Aer_Lingus.A320.Dublin.JPG"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0345",
       "edition": "update",
