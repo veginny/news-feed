@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T04:45:00+09:00",
+  "updatedAt": "2026-12-16T05:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0500",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T05:00:00+09:00",
+      "markets": "",
+      "highlight": "石川祐希が12得点、ジラートが男子バレーのクラブ世界選手権で白星発進",
+      "articles": [
+        {
+          "id": "2026-12-16-0500-01",
+          "category": "world",
+          "title": "石川祐希が12得点、ジラートが男子バレーのクラブ世界選手権で白星発進",
+          "summary": "バレーボールの男子クラブ世界選手権が15日、ポーランドで開幕し、石川祐希が所属するトルコのジラート・バンク・アンカラは初戦でブラジルのヴォレイ・レナタを3対1で破った。石川はアタックで10点、ブロックで2点を挙げた。\n\nジラートは第2セットを落としたが、第3セットを27対25で取り返し、第4セットを25対21で締めくくった。次戦はポーランドのザビエルチェと対戦する。",
+          "publishedAt": "2026-12-16T02:25:00+09:00",
+          "topics": [],
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3159608"
+            },
+            {
+              "name": "Voleybol Aktüel（トルコのバレー専門メディア）",
+              "url": "https://www.voleybolaktuel.com/ziraat-bankkart-volei-renatayi-3-1-yenerek-dunya-sampiyonasina-3-puanla-basladi"
+            },
+            {
+              "name": "写真：石川祐希（2022年の資料写真／Lega Pallavolo Serie A、CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Y%C5%ABki_Ishikawa_(Legavolley_2022).jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Y%C5%ABki_Ishikawa_%28Legavolley_2022%29.jpg"
+        },
+        {
+          "id": "2026-12-16-0500-02",
+          "category": "markets",
+          "title": "欧州株、4営業日続落　STOXX600は1.2％安、銀行株が下げ主導",
+          "summary": "15日の欧州株式市場では、主要600銘柄で構成するSTOXX欧州600指数が前日比1.2％安の634.71で取引を終えた。4営業日連続で下落し、終値は約3週間ぶりの低水準だった。\n\n銀行株の指数は2.6％下がり、約半年ぶりの安値を付けた。原油価格の下落を受け、エネルギー株の指数も2％下がった。今週は欧州中央銀行の政策金利発表が控えている。",
+          "publishedAt": "2026-12-16T02:39:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/markets/europe/european-shares-open-lower-tech-banks-weigh-2026-12-15/"
+            },
+            {
+              "name": "The Irish Times",
+              "url": "https://www.irishtimes.com/business/2026/12/15/european-shares-drop-more-than-1-on-bank-sector-losses/"
+            },
+            {
+              "name": "写真：フランクフルト証券取引所（資料写真／Vivimeri、CC BY-SA 3.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Frankfurter_B%C3%B6rse.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Frankfurter_B%C3%B6rse.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0445",
       "edition": "update",
