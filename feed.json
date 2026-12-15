@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T17:03:55+09:00",
+  "updatedAt": "2026-12-15T17:26:29+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1726",
+      "edition": "update",
+      "title": "ニュース更新",
+      "markets": "",
+      "highlight": "OpenAI、中国の広告代理店3社と提携しChatGPT広告を販売　上場前に収入拡大、ブルームバーグ報道",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "OpenAI、中国の広告代理店3社と提携しChatGPT広告を販売　上場前に収入拡大、ブルームバーグ報道",
+          "summary": "米ブルームバーグ通信は15日、米OpenAIが中国の広告代理店と組み、対話AI「ChatGPT」に表示する広告の販売を始めたと報じた。提携先は北京の藍色光標（ブルーフォーカス）傘下のBlueMedia、上海のMeetsocial、広州のTec-Doの3社で、いずれも中国企業の海外向け広告を扱っている。OpenAIの広報担当者は提携を認めた。ChatGPTでは旅行大手のトリップ・ドットコムや家電大手TCLの広告が確認されたという。\n\nOpenAIは8月、ChatGPTの広告事業が200日足らずで年換算10億ドル（約1600億円）の売上規模に達したと明らかにしていた。一方、米ウォール・ストリート・ジャーナルは、11月時点で10〜12月期の広告目標を2割近く下回っていたと報じている。OpenAIは2027年前半の株式上場をめざしており、海外の広告主を増やして収入を伸ばす狙いとみられる。",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo"
+            },
+            {
+              "name": "Stock Analysis",
+              "url": "https://stockanalysis.com/news/openai-chinese-ad-agencies-chatgpt/"
+            },
+            {
+              "name": "MarketScreener",
+              "url": "https://www.marketscreener.com/news/openai-taps-chinese-ad-firms-to-expand-revenue-ahead-of-ipo-ce7850dedf8ef120"
+            }
+          ],
+          "publishedAt": "2026-12-15T13:00:00+09:00",
+          "topics": [
+            "ai",
+            "china",
+            "startups"
+          ],
+          "id": "2026-12-15-1726-01"
+        },
+        {
+          "category": "tech",
+          "title": "国民・玉木代表、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
+          "summary": "国民民主党の玉木雄一郎代表は15日の記者会見で、最先端の高性能AI（フロンティアAI）について「開発自体のペースをコントロールしないと、もう人間の手に負えなくなっている」と述べた。プルトニウムなどの核物質を国家や国際的な枠組みで管理しているのと同様に、AIの能力そのものも国際的に管理する必要があると訴え、米国や中国、ロシアにも同じ制御が必要だとした。\n\n玉木氏は、党が近くまとめる安全保障政策の柱として、攻撃用ドローンへの迎撃体制の強化と、フロンティアAIを使ったサイバー攻撃への防御体制の早急な整備を挙げた。防衛装備品の納入には6〜8年かかる場合があるとして、AIによる社会インフラへの攻撃への備えに集中すべきだとの考えを示した。",
+          "sources": [
+            {
+              "name": "ITmedia NEWS（産経新聞）",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/"
+            },
+            {
+              "name": "Yahoo!ニュース（産経新聞）",
+              "url": "https://news.yahoo.co.jp/articles/200b95208dd9a1cc4e91b57bc227ff2bdc7715ae"
+            }
+          ],
+          "publishedAt": "2026-12-15T16:14:00+09:00",
+          "topics": [
+            "ai",
+            "politics",
+            "security"
+          ],
+          "id": "2026-12-15-1726-02"
+        },
+        {
+          "category": "tech",
+          "title": "SuicaとPASMO、2027年3月13日に「サーバー型」の新改札システムへ移行　運賃計算を改札機からサーバーに",
+          "summary": "JR東日本とPASMO協議会は15日、SuicaとPASMOのエリア全域で、2027年3月13日から新たな共通基盤「新しい改札システム」に移行すると発表した。これまで改札機や精算機で行っていた運賃計算などの処理をサーバーで行う方式に切り替え、新しいサービスの追加や制度変更に柔軟に対応できるようにする。参加するのはSuicaの鉄道事業者9社と、PASMO協議会の鉄道事業者27社。\n\n乗客の使い方は変わらず、通信が一時的にできない場合も通常どおりタッチして改札を通れる。その場合は原則として翌日以降の入場時に自動で精算する「後日精算」を行う。SuicaとPASMOの相互利用は27年3月で20周年を迎える。JR東日本は同日のダイヤ改正に合わせ、Suicaのエリア統合も行う。",
+          "sources": [
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2164934.html"
+            },
+            {
+              "name": "JR東日本 ニュースリリース",
+              "url": "https://www.jreast.co.jp/press/2026/20261215_ho03.pdf"
+            },
+            {
+              "name": "PASMO協議会 ニュースリリース",
+              "url": "https://www.pasmo.co.jp/src/info/files/20261215_press_release_new_ticket_%20gate_system.pdf"
+            }
+          ],
+          "publishedAt": "2026-12-15T14:50:00+09:00",
+          "topics": [
+            "software",
+            "mobility"
+          ],
+          "id": "2026-12-15-1726-03"
+        }
+      ],
+      "publishedAt": "2026-12-15T17:26:00+09:00"
+    },
     {
       "id": "2026-12-15-1703",
       "edition": "update",
