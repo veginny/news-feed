@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T06:26:04+09:00",
+  "updatedAt": "2026-12-16T06:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,41 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-0640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T06:40:00+09:00",
+      "markets": "15日のNYダウは786ドル安の4万7713ドルと5日続落し、S&P500は1.30％安の6893、ナスダックは0.87％安の2万3106で取引を終えました。",
+      "highlight": "NY株、ダウ786ドル安で5日続落　年初来でマイナスに",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "NY株、ダウ786ドル安で5日続落　年初来でマイナスに転落、オラクルは急伸",
+          "summary": "15日の米国株式市場で、ダウ工業株30種平均は前日比786.04ドル（1.62％）安の4万7713.51ドルと5営業日続落しました。S&P総合500種指数は1.30％安の6893.46、ナスダック総合指数は0.87％安の2万3106.43で取引を終えました。ロイターによると、ダウの年初来の騰落率は11月20日以来初めてマイナスに転じ、AP通信の集計では年初来0.7％安です。\n\nオラクルは第3四半期の売上高見通しが市場予想を上回ったことや、グーグル、メタとの総額420億ドルの新規契約の発表を受けて急伸しましたが、ハイテク株全般には買いが広がりませんでした。ロイターは、AI投資の収益性や資金調達への懸念から関連銘柄の買いが限られ、エヌビディアは10月上旬の終値ベースの最高値から約50％下がったと伝えています。原油安を受けてS&Pエネルギー株指数は2.41％下落し、VIX指数は25.40に上がりました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343383"
+            },
+            {
+              "name": "Yahoo Finance（AP）",
+              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T06:16:00+09:00",
+          "topics": [
+            "stocks",
+            "us",
+            "ai"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/3/1200x/img_43969f13b6d62cec4a2ba960771046fc67020.jpg",
+          "id": "2026-12-16-0640-01"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-0626",
       "edition": "update",
       "title": "ニュース更新",
@@ -156,7 +191,8 @@
               "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-hits-80m-weekly-211322614.html"
             }
           ],
-          "id": "2026-12-16-0626-01"
+          "id": "2026-12-16-0626-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -182,7 +218,8 @@
             }
           ],
           "imageUrl": "https://images.macrumors.com/t/XkN66qDJJhEUuqSNZ_sI8CTg_IY=/2000x/article-new/2026/12/safari-image-search.jpg",
-          "id": "2026-12-16-0626-02"
+          "id": "2026-12-16-0626-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -203,7 +240,8 @@
               "url": "https://eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/"
             }
           ],
-          "id": "2026-12-16-0626-03"
+          "id": "2026-12-16-0626-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -223,7 +261,8 @@
               "url": "https://www.newsbytesapp.com/news/science/bluesky-rolls-out-5-minute-post-editing-feature-in-beta/tldr"
             }
           ],
-          "id": "2026-12-16-0626-04"
+          "id": "2026-12-16-0626-04",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -245,7 +284,8 @@
             }
           ],
           "imageUrl": "https://cdn.mos.cms.futurecdn.net/WC6bGUCypPXHqMYFTQMMSk.jpg",
-          "id": "2026-12-16-0626-05"
+          "id": "2026-12-16-0626-05",
+          "importance": 1
         }
       ]
     },
@@ -280,7 +320,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:London_Underground_in_motion.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/London_Underground_in_motion.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/London_Underground_in_motion.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0600-02",
@@ -303,7 +344,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Disco-Supermarket-Inside.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Disco-Supermarket-Inside.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Disco-Supermarket-Inside.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12263,137 +12305,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0605",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T06:05:00+09:00",
-      "markets": "",
-      "highlight": "高市首相、G20に合わせEU委員長と会談へ　欧州製EV優遇の日本への影響で協議開始を調整",
-      "articles": [
-        {
-          "id": "2026-12-13-0605-01",
-          "category": "world",
-          "title": "高市首相、G20に合わせEUのフォンデアライエン委員長と会談へ　欧州製EV優遇を念頭に協議開始で調整",
-          "summary": "NHKと読売新聞によると、高市首相は米フロリダ州で14〜15日に開かれるG20サミットにあわせ、EUの欧州委員会のフォンデアライエン委員長、イタリアのメローニ首相とそれぞれ会談する見通しです。EUが検討している域内で生産した電気自動車（EV）への優遇措置を念頭に、日本の市場アクセスを維持するための協議を始めることで合意する方向だと伝えられています。\n\n読売によると、欧州委員会は今年3月に産業加速法（IAA）案を提出しました。域内で組み立てられ、部品の大半も域内製のEVに補助金などの公的支援を行う内容で、来年の成立を目指しています。日系メーカーは域外の工場で生産しているため対象外となり、日本政府関係者の試算では2030年時点の日系自動車の販売減は計3.1兆円に上るとされます。共同文書案では、貿易・投資関係に「意図せざる混乱」が生じるのを避けることの重要性を確認し、次回の首脳会談までに議論を始める内容だということです。日本を対象外とすることに反対する加盟国はオランダなど一部にとどまっており、政府は法案修正への理解を広げたい考えです。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261212de90688"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261212-GYT1T00316/"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:02:00+09:00",
-          "topics": [
-            "diplomacy",
-            "mobility"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90688/20261212de90688_E0000269770_1_l.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0605-02",
-          "category": "business",
-          "title": "EV購入補助、来年1月登録の新車から再び対象に　政府が最大78万円を軸に最終調整と報道",
-          "summary": "NHKは13日、先月に受け付けが終わったEV購入補助金について、政府が来年1月に新車登録される車から再び対象にする方向で最終調整に入ったと伝えました。補助額は最大78万円を軸とするとされ、従来の上限130万円から引き下げられる見通しです。\n\n経済産業省のクリーンエネルギー自動車導入促進補助金は、販売の拡大で予算が上限に達し、11月に受け付けを終えていました。TBSは今月4日、来年度予算の確保を前提に、1月以降に登録された車の申請を4月から受け付ける方向で検討していると報じています。日本経済新聞や朝日新聞も、27年1月以降の補助額が引き下げられると伝えています。予算の確保が条件で、額や時期は予算次第で変わる可能性があります。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3134151?display=1"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUA21ASL0R21C26A0000000/"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:23:00+09:00",
-          "topics": [
-            "mobility",
-            "energy"
-          ],
-          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/6/b/1200w/img_6b2d2e0755157144260078ebf0604801382888.jpg",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-0605-03",
-          "category": "domestic",
-          "title": "硫黄島で噴火続く、溶岩流を確認　気象庁が付近の船舶に警戒呼びかけ",
-          "summary": "気象庁は13日、小笠原諸島の硫黄島で「溶岩流」が確認されるなど活発な噴火活動が続いているとして、付近を航行する船舶に警戒を呼びかけました（NHK）。\n\n島の南岸沖、翁浜の約700m沖では10月下旬から噴火が確認されています。海上保安庁は11月13日の観測で、噴出物でできた陸地が北東端で硫黄島本島とつながったことを確認し、航行警報を出しました。テレビ朝日によると、11月21日には噴煙が高さ500mまで上がり、夜には溶岩流が確認され、25日以降は断続的に噴火を繰り返しています。同じ海域では2023年10月からの噴火でも新島ができましたが、その後消滅しました。気象庁は引き続き噴火の推移を監視し、船舶に注意を求めています。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261212de90689"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_society/articles/000554285.html"
-            },
-            {
-              "name": "電波タイムズ（海上保安庁発表）",
-              "url": "https://www.dempa-times.co.jp/administration/62790/"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:35:00+09:00",
-          "topics": [
-            "disaster",
-            "science"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90689/20261212de90689_E0000269707_1_l.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0605-04",
-          "category": "domestic",
-          "title": "小林陵侑、W杯ジャンプ男子第7戦で2位　今季初の個人表彰台、日本勢は中村直幹が4位",
-          "summary": "ノルディックスキーのW杯ジャンプは12日、ドイツのティティゼーノイシュタットで男子個人第7戦（HS142m）が行われ、小林陵侑（チームROY）が137.5m、145mの合計303.4点で2位に入りました。5位で迎えた2回目で順位を上げ、個人では今季初の表彰台です。\n\n優勝はマリウス・リンビク（ノルウェー）で307.9点、今季初勝利となる通算10勝目でした。日本勢では中村直幹が4位、二階堂蓮が6位に入り、佐藤幸椰は46位、中村優斗は48位でした（共同通信）。",
-          "sources": [
-            {
-              "name": "共同通信（東京新聞配信）",
-              "url": "https://www.tokyo-np.co.jp/article/534597"
-            },
-            {
-              "name": "共同通信（沖縄タイムス配信）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1987507"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:28:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "imageUrl": "https://static.tokyo-np.co.jp/image/article/size1/8/3/4/b/834be18ac65e0cebed9ef67ba810d54b_1.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0605-05",
-          "category": "domestic",
-          "title": "阪神に佐藤輝明の譲渡金が初回入金　カブスから約31.6億円、年俸への還元や新外国人獲得資金に",
-          "summary": "ポスティングシステムで米大リーグ・カブスへ移籍した佐藤輝明外野手（27）の譲渡金の初回分が阪神に入金されたことが12日に分かりました。デイリースポーツによると、球団関係者は「ルールにのっとって動いている」と話しています。\n\n佐藤は6年総額1億2000万ドル（約191億6000万円）で契約し、カブスは1987万5000ドル（約31.6億円）の譲渡金を阪神に支払います。NPBは10日に佐藤を自由契約選手（契約保留権放棄）として公示しました。協定では契約照合日から14日以内に50％（約15億円）を支払う必要があり、残りは複数回に分けて入金されます。球団側は、来季の選手年俸の上昇への対応や、ドル建てで支払われることを生かした新外国人の獲得資金に充てられるとの見方を示しています。",
-          "sources": [
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/tigers/2026/12/13/0021131270.shtml"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://topics.smt.docomo.ne.jp/article/ntv_news24/sports/ntv_news24-2026121003948582"
-            }
-          ],
-          "publishedAt": "2026-12-13T06:05:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "imageUrl": "https://i.daily.jp/tigers/2026/12/13/Images/f_21131271.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12603,6 +12514,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連の資金調達への懸念やFRBの追加利上げ観測から、米国や日本などで株安が続いています。15日の東京市場では日経平均が485円安の5万8198円で取引を終えました。同日の米国株はダウ平均が786ドル安と5日続落して年初来でマイナスに転じ、オラクルが急伸した一方、エヌビディアは10月上旬の高値から約5割下がっています。",
+      "category": "markets",
+      "updatedAt": "2026-12-16T06:16:00+09:00",
+      "articleCount": 14,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
       "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、重要鉱物の輸出制限回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。トランプ大統領は国際的なAI規制の枠組みを拒否し、宣言は技術政策を各国に委ねる形になりました。議長国は英国に引き継がれ、会期後には米中首脳の夕食会が予定されています。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
@@ -12610,15 +12530,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T04:34:00+09:00",
       "articleCount": 24
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株はダウ平均が4日続落し、S&P500は7000を下回りました。15日の東京市場では半導体株を中心に売られ、日経平均は485円安の5万8198円で取引を終えました。",
-      "category": "markets",
-      "updatedAt": "2026-12-16T03:18:00+09:00",
-      "articleCount": 13,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "ukraine-ceasefire-attacks",
