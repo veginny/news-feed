@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T00:38:30+09:00",
+  "updatedAt": "2026-12-16T01:02:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0102",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T01:02:27+09:00",
+      "markets": "",
+      "highlight": "欧州委、資源循環の法案を公表　電子廃棄物の回収を進め、重要鉱物を再利用へ",
+      "articles": [
+        {
+          "id": "2026-12-16-0102-01",
+          "category": "world",
+          "title": "欧州委、資源循環の法案を公表　電子廃棄物の回収を進め、重要鉱物を再利用へ",
+          "summary": "欧州委員会は15日、EUの廃棄物・リサイクル規則を見直す法案を公表した。廃棄物や副産物、使用済み製品を再利用する際の基準をEU内でそろえ、重要鉱物を域内で回収・再利用しやすくする狙いがある。\n\nロイターによると、EUの電子廃棄物は6割超が回収されていない。法案には、自治体が分別回収した生ごみなどのうち、2035年までに少なくとも40％をバイオガスなどの製造に利用する案も盛り込まれた。",
+          "publishedAt": "2026-12-15T23:26:52+09:00",
+          "topics": [
+            "energy",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "欧州委員会・循環経済法案",
+              "url": "https://environment.ec.europa.eu/publications/circular-economy-act_en"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/european-commission-proposes-new-recycling-rules-boost-industry-security-2026-12-15/"
+            },
+            {
+              "name": "写真：欧州委員会本部（資料写真／acediscovery、CC BY 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Berlaymont_EU_Building-Brussels.jpg"
+        },
+        {
+          "id": "2026-12-16-0102-02",
+          "category": "business",
+          "title": "ステランティス、イタリア・メルフィ工場の生産を2月10日まで停止へ　労組発表",
+          "summary": "欧米自動車大手ステランティスが、イタリア南部メルフィの工場で12月21日から2027年2月10日まで生産を停止する。イタリアの金属労組が15日、会社から説明を受けた内容を共同で発表した。\n\n労組によると、停止期間中に部品供給上の問題への対応や工場内の作業を進める。工場では「ジープ・コンパス」や発売を進めている「ランチア・ガンマ」など4車種を生産している。",
+          "publishedAt": "2026-12-15T22:04:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "sources": [
+            {
+              "name": "ANSA通信",
+              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/alla-stellantis-di-melfi-fermo-produttivo-dal-21-dicembre-al-10-febbraio_921c8f0d-cc88-4e9f-a060-1850b4abae90.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/autos-transportation/stellantis-halt-jeep-factory-italy-almost-two-months-unions-say-2026-12-15/"
+            },
+            {
+              "name": "写真：メルフィ工場（資料写真／Generale Lee、CC BY-SA 3.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Sata_Melfi.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sata_Melfi.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0038",
       "edition": "update",
@@ -227,8 +288,8 @@
         {
           "id": "2026-12-16-0004-01",
           "category": "world",
-          "title": "米主導の輸送回廊構想、G20の場で署名式　南コーカサスと中央アジアを結ぶ",
-          "summary": "米フロリダ州ドーラルで15日、G20首脳会議に合わせ、米国が支援する輸送回廊構想を巡る多国間の署名式が開かれた。英ガーディアンによると、トランプ米大統領は式典で演説した。\n\n米側はアルメニア、アゼルバイジャン、カザフスタン、ウズベキスタンの首脳を招いた。構想は2025年に米国が仲介したアルメニアとアゼルバイジャンの和解協議を土台にしており、南コーカサスを経由して中央アジアと欧州を結ぶ物流ルートの整備を目指す。",
+          "title": "G20で南コーカサス輸送回廊の宣言に署名　トルコなど3カ国が参加",
+          "summary": "米フロリダ州ドーラルで15日、G20首脳会議に合わせ、米国が支援する輸送回廊構想を進める宣言に関係国が署名した。AP通信によると、トランプ米大統領は米国、アルメニア、アゼルバイジャンが進めてきた構想に、トルコ、カザフスタン、ウズベキスタンが正式に加わると発表した。\n\n構想は2025年に米国が仲介したアルメニアとアゼルバイジャンの和解協議を土台にしている。南コーカサスを経由して中央アジアと欧州を結ぶ物流ルートの整備を目指す。",
           "publishedAt": "2026-12-15T23:57:51+09:00",
           "topics": [
             "diplomacy",
@@ -10949,64 +11010,6 @@
             "security"
           ],
           "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-0040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T00:40:00+09:00",
-      "markets": "",
-      "highlight": "米、拘束していたロシア国営テレビ特派員を解放へ　米露首脳電話会談を経て、国外退去の見通し",
-      "articles": [
-        {
-          "id": "2026-12-13-0040-01",
-          "category": "world",
-          "title": "米、拘束していたロシア国営第1チャンネルの特派員を解放　国外退去の見通し、11日の米露首脳電話会談で伝達",
-          "summary": "米国土安全保障省（DHS）は12日、ロシア国営第1チャンネルのミハイル・アキンチェンコ特派員を、国外退去を待つ状態で身柄の拘束から解放したと明らかにしました。同氏は2日にワシントン近郊で拘束されており、DHSは「2022年に合法的に入国したが入国条件に違反した」と説明しています。\n\nプーチン大統領は11日、トランプ大統領から電話協議で解放の判断を伝えられたと述べ、謝意を示しました。一方、DHSは、同チャンネルが米財務省の制裁対象で、同局からの資金受領が制裁法令違反にあたると指摘し、2024年に家庭内暴力の容疑で警察に拘束された経緯にも言及しました。同チャンネル側は、必要な滞在書類と記者認定を持っていたと主張しています。米露首脳が一時停戦などで接触を重ねる中、双方の対応が注目されます。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/news/"
-            },
-            {
-              "name": "TASS",
-              "url": "https://tass.com/politics/2234033"
-            },
-            {
-              "name": "Meduza",
-              "url": "https://meduza.io/news/2026/12/12/korrespondenta-pervogo-kanala-mihaila-akinchenko-zaderzhannogo-v-vashingtone-osvobodili-ego-deportiruyut-iz-ssha"
-            }
-          ],
-          "publishedAt": "2026-12-12T23:55:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/ogp.jpg?type=ogp"
-        },
-        {
-          "id": "2026-12-13-0040-02",
-          "category": "business",
-          "title": "AIオンデマンド交通、全国の約2割・318自治体が導入　共同通信集計、採算性や運転手確保が課題",
-          "summary": "人工知能（AI）が利用者の予約に応じて最適なルートを決め、乗り合い車両を走らせる「AIオンデマンド交通」を導入した自治体が、少なくとも全国の約2割にあたる318に上ることが、共同通信の集計で12日分かりました。トヨタ自動車グループのアイシンや、西日本鉄道などが出資するネクスト・モビリティなど大手4社の、10月末までの導入実績をまとめたものです。\n\nスマートフォンのアプリや電話で予約し、停留所は数百メートル間隔と路線バスより細かく、料金は1回数百円のケースが多いといいます。鉄道や路線バスが縮小する地方で移動を支える手段となりつつある一方、採算性や運転手の確保が課題とされています。他の事業者もサービスを展開しており、実際の導入数はさらに多いとみられます。",
-          "sources": [
-            {
-              "name": "共同通信（沖縄タイムス配信）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1987299"
-            },
-            {
-              "name": "四国新聞社（共同通信配信）",
-              "url": "https://www.shikoku-np.co.jp/national/economy/20261212000578"
-            }
-          ],
-          "publishedAt": "2026-12-12T21:00:00+09:00",
-          "topics": [
-            "mobility",
-            "ai"
-          ],
-          "imageUrl": "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg"
         }
       ]
     },
