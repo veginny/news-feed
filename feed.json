@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T07:45:00+09:00",
+  "updatedAt": "2026-12-16T08:05:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0805",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T08:05:27+09:00",
+      "markets": "",
+      "highlight": "コミー元FBI長官の機密漏えい疑惑、大陪審が起訴を認めず",
+      "articles": [
+        {
+          "id": "2026-12-16-0805-01",
+          "category": "world",
+          "title": "コミー元FBI長官の機密漏えい疑惑、大陪審が起訴を認めず",
+          "summary": "米連邦検察は15日、コミー元連邦捜査局（FBI）長官の機密漏えい疑惑について、連邦大陪審が先週、起訴を認めなかったことを裁判所で明らかにした。司法省は、コミー氏が2016年に報道機関への機密情報の提供に関与したと主張している。\n\nワシントンの連邦地裁は14日、司法省が提出した別の訴追書面を、10年の時効を過ぎていたとして退けた。大陪審の判断はその地裁の判断とは別で、今回、検察側の説明によって明らかになった。",
+          "publishedAt": "2026-12-16T07:00:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/comey-classified-leak-grand-jury-4d77f2752e6671d060b981d46d3df118"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/grand-jury-rejected-trump-doj-bid-charge-comey-over-2016-leak-source-says-2026-12-15/"
+            },
+            {
+              "name": "写真：ジェームズ・コミー氏（資料写真／米司法省）",
+              "url": "https://commons.wikimedia.org/wiki/File:James_Comey_US_Attorney.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/James_Comey_US_Attorney.jpg"
+        },
+        {
+          "id": "2026-12-16-0805-02",
+          "category": "world",
+          "title": "フランス議会、サイバー対策強化法案を可決　エネルギーや医療などに報告義務",
+          "summary": "フランス議会は15日、重要インフラや企業のサイバー対策を強化する法案を可決した。上下両院の協議でまとめた法案を14日に国民議会（下院）、15日に上院が承認した。\n\nエネルギー、医療、交通などを担う官民の組織に、サイバーリスクの管理や重大な事案を当局に報告する義務を課す。欧州連合（EU）が加盟国に求めるサイバー安全指令「NIS2」などを国内法に反映するもので、規制の対象が大幅に広がる。",
+          "publishedAt": "2026-12-16T07:18:00+09:00",
+          "topics": [
+            "security",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "フランス上院",
+              "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite.html"
+            },
+            {
+              "name": "Banque des Territoires",
+              "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
+            },
+            {
+              "name": "写真：フランス国民議会（資料写真／Ex13、CC BY-SA 3.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon_Assembl%C3%A9e_nationale.JPG"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Palais_Bourbon_Assembl%C3%A9e_nationale.JPG"
+        },
+        {
+          "id": "2026-12-16-0805-03",
+          "category": "domestic",
+          "title": "米アカデミー賞の候補絞り込み、濱口監督作と「ゴジラ-0.0」が残る",
+          "summary": "米映画芸術科学アカデミーは15日、第99回アカデミー賞の12部門で、正式ノミネート前の候補リストを公表した。濱口竜介監督の「急に具合が悪くなる」は国際長編映画賞と撮影賞のリストに入った。\n\n「ゴジラ-0.0」は視覚効果賞の10作品に残った。正式な候補は2027年1月21日に発表され、授賞式は3月14日に行われる。",
+          "publishedAt": "2026-12-16T06:01:00+09:00",
+          "topics": [],
+          "sources": [
+            {
+              "name": "米映画芸術科学アカデミー",
+              "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/oscar-shortlists-digger-dune-odyssey-42928bbb5d453887b76b9a4d6d578645"
+            },
+            {
+              "name": "写真：濱口竜介監督（左から2人目、2022年の資料写真／文部科学省、CC BY 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Ry%C5%ABsuke_Hamaguchi,_Shinsuke_Suematsu,_Hidetoshi_Nishijima,_Teruhisa_Yamamoto.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ry%C5%ABsuke_Hamaguchi%2C_Shinsuke_Suematsu%2C_Hidetoshi_Nishijima%2C_Teruhisa_Yamamoto.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0745",
       "edition": "update",
@@ -12324,56 +12409,6 @@
             "soccer"
           ],
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00690321-soccermzw-000-4-view.jpg?exp=10800",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-0745",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T07:45:00+09:00",
-      "markets": "",
-      "highlight": "プチデモン氏、帰国後初の演説で独立派に結束を呼びかけ",
-      "articles": [
-        {
-          "id": "2026-12-13-0745-01",
-          "category": "world",
-          "title": "プチデモン氏、帰国後初の公開演説　バルセロナで約8000人を前に独立派に「失った多数派の再構築」を呼びかけ",
-          "summary": "カタルーニャ独立派政党ジュンツのプチデモン氏は12日、9年ぶりに帰国したあと初めて公の場で演説しました。カタルーニャ・ニュースによると、バルセロナのシウタデリャ公園に、地元警察（モッソス・デスクアドラ）の発表で約8000人の支持者が集まり、同氏は約10分間話しました。\n\n同氏は、独立運動は不満や非難の応酬を超えるべきだとして、「失った多数派を再構築」し、できるだけ多くの人を巻き込むよう求めました。「分かれていては家から出ることさえできない」と述べ、運動内の結束も訴えました。また、11月の総選挙で保守の国民党と右派政党ボックスが議会の過半数を得たことに触れ、「フランコ主義の継承者」が政権に就く可能性に言及しつつ、亡命の終わりは新たな希望になると語りました。このうえで同氏は17日に新たな戦略を発表するとされています。",
-          "sources": [
-            {
-              "name": "Catalan News",
-              "url": "https://www.catalannews.com/politics/item/puigdemont-urges-independence-movement-to-regroup-and-rebuild-lost-majorities"
-            }
-          ],
-          "publishedAt": "2026-12-13T06:32:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0745-02",
-          "category": "domestic",
-          "title": "山形大、悪性脳腫瘍「がん幹細胞」の弱点を特定　抗がん剤候補FL118でマウスの生存延長、医学部生が研究の端緒",
-          "summary": "山形大学は、悪性脳腫瘍の膠芽腫（こうがしゅ）で再発の原因とされる「がん幹細胞」の生存を支える仕組みを突き止め、開発中の薬の候補が効く可能性をマウスの実験で確認したと発表しました。研究は同大医学部の課外研究室研修制度を使った医学科の学生が端緒をつかんだもので、論文は「Nature」系列のがん研究専門誌「Nature Progress Oncology」の創刊号に掲載され、同時掲載の論説でも紹介されたと大学は説明しています。\n\n報道では、がん幹細胞がDDX5からGPX4を通じて自らを守る仕組みを持つことが分かり、薬剤候補FL118がこれを妨げるとされています。がん幹細胞をマウスの脳に移植した実験では、対照群の全個体が70日以内に死亡した一方、投与群には長期に生き延びた個体もいました。研究はマウスでの段階で、人での有効性や安全性は今後の検証が必要です。NHKは4日に最初に報じ、13日朝にも再び取り上げました。",
-          "sources": [
-            {
-              "name": "山形大学（プレスリリース）",
-              "url": "https://www.yamagata-u.ac.jp/jp/information/press/20261207_02/"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261204de86503"
-            }
-          ],
-          "publishedAt": "2026-12-13T07:01:00+09:00",
-          "topics": [
-            "science",
-            "health"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86503/20261204de86503_E0000242385_1_l.jpg",
           "importance": 1
         }
       ]
