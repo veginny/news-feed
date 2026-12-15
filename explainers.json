@@ -361,7 +361,13 @@
           "height": 2114,
           "alt": "出典。オールアバウト：三菱UFJ銀行の住宅ローン金利が12月1日に上昇、みずほ銀行：住宅ローンの変動金利の見直し、住宅金融支援機構：フラット35の借入金利（2026年12月）、NHK：フラット35の12月の金利、Impress Watch：大手銀行などの普通預金金利の引き上げ、総務省統計局：消費者物価指数（全国、2026年10月分）、共同通信（神奈川新聞）：10月の全国物価、2.2%上昇、ロイター（ニューズウィーク日本版）：ドル円、一時162.02円、OANDA証券：ドル円の週間見通し（12月13日）、フィスコ（Investing.com）：来週の相場の焦点、財経新聞（フィスコ）：ドル円、7月末以来の円安水準"
         }
-      ]
+      ],
+      "cardImage": {
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2026-12-15-boj-hike-household.jpg",
+        "width": 1080,
+        "height": 1440,
+        "alt": "データで見る。日銀の利上げで暮らしはどう変わる？政策金利は1.25%から1.5%へ？"
+      }
     },
     {
       "id": "2026-12-15-miami-g20",
@@ -803,7 +809,13 @@
           "height": 1400,
           "alt": "出典。NHK：高市首相、G20で中東の安定化を訴え、アジェンツィア・ノーヴァ：日EUの「信頼できるパートナーシップ」、読売新聞：米中のAI対話、G20に合わせた協議が頓挫（FT報道）、ロイター：英中首脳会談、トロント大学G20情報センター：2026年マイアミ会議の文書"
         }
-      ]
+      ],
+      "cardImage": {
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2026-12-15-miami-g20.jpg",
+        "width": 1080,
+        "height": 1440,
+        "alt": "マイアミG20首脳会議。分断の中の「米国流」サミット。米国で17年ぶりの開催"
+      }
     },
     {
       "id": "2026-12-14-ukraine-ceasefire",
@@ -1099,7 +1111,13 @@
           "name": "タス通信（ロシア国営）：ロシア国防省のオデーサ攻撃に関する発表（12月13日）",
           "url": "https://tass.com/defense/2234197"
         }
-      ]
+      ],
+      "cardImage": {
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2026-12-14-ukraine-ceasefire.jpg",
+        "width": 1080,
+        "height": 1440,
+        "alt": "ウクライナ。年末年始の停戦。合意の中身と焦点。途切れた線は停戦の期間（イメージ）"
+      }
     }
   ]
 }
