@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T10:42:00+09:00",
+  "updatedAt": "2026-12-15T11:01:23+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,97 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1101",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T11:01:23+09:00",
+      "markets": "",
+      "highlight": "中国の新築住宅価格、11月は前月比0.1％下落　前年比の下げ幅は縮小",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "中国の新築住宅価格、11月は前月比0.1％下落　前年比の下げ幅は縮小",
+          "summary": "中国の11月の新築住宅価格は、国家統計局のデータを基にしたロイターの集計で、前月から0.1％下がった。下落率は10月と同じだった。\n\n前年同月比では2.2％下がり、10月の2.4％から下げ幅が縮まった。ロイターによると、一部の大都市には改善の兆しがあるものの、消費者の先行きへの不安が住宅需要の重荷になっている。\n\n資料写真：上海の住宅群（2020年1月）、kallerna／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、加工なし）。",
+          "sources": [
+            {
+              "name": "ロイター（11月集計）",
+              "url": "https://www.reuters.com/world/china/chinas-new-home-prices-fall-again-november-2026-12-15/"
+            },
+            {
+              "name": "ロイター（10月集計）",
+              "url": "https://www.reuters.com/markets/asia/drop-chinas-new-home-prices-narrows-11-month-low-2026-11-16/"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Residential_buildings_Shanghai.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:47:42+09:00",
+          "topics": [
+            "china",
+            "real_estate"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Residential_buildings_Shanghai.jpg",
+          "id": "2026-12-15-1101-01"
+        },
+        {
+          "category": "domestic",
+          "title": "東京・赤坂の内閣府公用車事故、警視庁が運転手を書類送検",
+          "summary": "東京・赤坂で今年1月に起きた内閣府の公用車の事故をめぐり、警視庁は15日、公用車を運転していた70歳の男性を過失運転致死傷の疑いで書類送検した。公用車は特許庁前の赤信号の交差点に進入し、タクシーなどを巻き込んだ。事故で1人が死亡し、複数の人が負傷した。\n\nテレビ朝日系の報道によると、警視庁はアクセルとブレーキを踏み間違えたとみている。男性は任意の事情聴取に対し、車が加速を続け、パニック状態だったと話したという。\n\n資料写真：現場近くの特許庁庁舎（2015年9月）、そらみみ／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、加工なし）。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3156808?display=1"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1163383"
+            },
+            {
+              "name": "福島放送（テレビ朝日系）",
+              "url": "https://www.kfb.co.jp/news/article/17132775"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Japan_Patent_Office_Building_20150915.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:00:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Japan_Patent_Office_Building_20150915.jpg",
+          "id": "2026-12-15-1101-02"
+        },
+        {
+          "category": "domestic",
+          "title": "陸自隊員死亡、官房長官が再発防止を表明　防衛相「初報に規模や内容なし」",
+          "summary": "長野県で行われた陸上自衛隊員らの私的な訓練に参加した隊員が死亡した問題を受け、木原稔官房長官は15日、事実関係を早急に解明し、再発防止を徹底する考えを示した。小泉進次郎防衛相は同日の記者会見で、最初の報告では行事の規模や内容を推察できる説明はなかったと述べた。\n\n防衛相は、最初に部外者主催の格闘技イベントに参加した後の死亡だと報告を受けたと説明している。防衛省は特別防衛監察を進め、警察の捜査にも協力する方針だ。\n\n資料写真：木原稔官房長官（2026年9月）、首相官邸／CC BY 4.0（https://creativecommons.org/licenses/by/4.0/、配信時の追加加工なし）。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3156900?display=1"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1171543"
+            },
+            {
+              "name": "首相官邸（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Minoru_Kihara2026.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:32:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "storyId": "gsdf-matsumoto-private-training",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Minoru_Kihara2026.jpg",
+          "id": "2026-12-15-1101-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1040",
       "edition": "update",
@@ -9647,94 +9738,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T10:42:00+09:00",
-      "markets": "",
-      "highlight": "ウクライナ南部ザポリージャで路線バス2台が攻撃、25人死亡　ゼレンスキー氏は「残虐かつ常軌を逸した攻撃」と非難",
-      "articles": [
-        {
-          "id": "2026-12-12-1040-01",
-          "category": "world",
-          "title": "ウクライナ南部ザポリージャで路線バス2台が攻撃、25人死亡　ゼレンスキー氏は「残虐かつ常軌を逸した攻撃」と非難",
-          "summary": "ウクライナ南部ザポリージャで11日、路線バスなどがロシア軍に相次いで攻撃されました。読売新聞はキーウ・インディペンデントの報道として、少なくとも25人が死亡し16人が負傷したと伝えています。TBSによると、ウクライナ非常事態庁がバス2台への攻撃による被害を発表しました。ゼレンスキー大統領はSNSで「まったくもって無分別で野蛮な攻撃だ」とロシアを非難しています。\n\nロシア側の説明は、ここで確認した報道には見当たりません。トランプ米大統領が両首脳と協議して年末年始などの一時停戦で合意した（ウクライナ側は支持を表明）のと同じ日に起きた攻撃で、停戦の実効性や、今後の和平協議への影響が注目されます。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261212-GYT1T00082/"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3152787"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1170095"
-            }
-          ],
-          "publishedAt": "2026-12-12T08:16:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261212-GYT1I00084-1.jpg?type=ogp",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-1040-02",
-          "category": "world",
-          "title": "米中央軍、対イラン海上封鎖で商船170隻を迂回　ホルムズ海峡の通航は開戦前より約8割少ない状態",
-          "summary": "米中央軍（CENTCOM）は11日、イランに対する海上封鎖を「厳格に執行している」とXに投稿し、これまでに商船170隻を迂回させたと明らかにしました。英海事貿易機関（UKMTO）が11日に公表した週次の概況では、ホルムズ海峡の船舶通航は紛争前の水準より約80％少ない状態が続いています。中央軍はUSS デケーターの艦上から飛び立つ哨戒ヘリの映像も公開しました。\n\n米国は海運業界との会合でも海峡の通航増加を促しており、ジェトロは業界が慎重な姿勢だと伝えています。米エネルギー省のライト長官は、機雷の問題は「ゼロリスクではない」と述べたと中国メディアが報じました。原油の主要な輸送路の混乱が続くため、エネルギー価格や海運コストへの影響が引き続き焦点です。",
-          "sources": [
-            {
-              "name": "Gulf News",
-              "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
-            },
-            {
-              "name": "Iran International",
-              "url": "https://www.iranintl.com/en/202612115232"
-            },
-            {
-              "name": "ジェトロ",
-              "url": "https://www.jetro.go.jp/biznews/2026/12/40b48cc67a0c1e61.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:13:00+09:00",
-          "topics": [
-            "energy",
-            "us",
-            "security"
-          ],
-          "imageUrl": "https://www.iranintl.com/images/ii/og-fallback.jpg",
-          "storyId": "iran-war-hormuz-oil"
-        },
-        {
-          "id": "2026-12-12-1040-03",
-          "category": "markets",
-          "title": "来週は日銀会合で0.25％利上げが焦点　ドル円は161円台、円安けん制発言も相次ぐ",
-          "summary": "外為どっとコム総合研究所の見通しによると、来週の日銀金融政策決定会合では0.25％の利上げ（政策金利1.50％へ）がほぼ確実視されています。11日の東京市場でドル円は161.35円前後〜161.71円前後の狭い範囲で推移し、日経平均は2249円43銭安の5万7564円61銭で終えました。エヌスケールのデータセンター建設一時停止を受け、AI・半導体関連株が売られたためです。\n\n11日午前には三村財務官が「行き過ぎた動きは当然是正される」と述べ、片山財務相も「必要があればいつでも躊躇なく果断な措置を取る」と強調しました。米11月CPIでインフレの高止まりが意識され、来年1月会合での米利上げ確率は8割弱まで高まっているとされます。会合後に円売りが強まれば162円台で介入警戒が高まる、というのが同研究所の見方ですが、予測であり結果は確定していません。",
-          "sources": [
-            {
-              "name": "外為どっとコム マネ育チャンネル",
-              "url": "https://www.gaitame.com/media/entry/2026/12/11/185040"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOFL1109GTR11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-11T18:50:00+09:00",
-          "topics": [
-            "rates_fx",
-            "stocks"
-          ],
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/a78eb9db3fff9c2d3433c818d79cb918dc7181f9/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgaitamesk%2F20250206%2F20250206181331.jpg",
-          "storyId": "boj-hike-yen-weakness"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9904,6 +9907,15 @@
   ],
   "stories": [
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県で私的な訓練に参加した陸自隊員が亡くなった問題で、警察が捜査し、防衛省は特別防衛監察を進めています。小泉防衛相は15日、最初の報告では行事の規模や内容が分からなかったと説明し、木原官房長官は事実解明と再発防止を徹底する考えを示しました。",
+      "category": "domestic",
+      "updatedAt": "2026-12-15T10:32:00+09:00",
+      "articleCount": 4,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
       "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。トランプ氏は15日夜（米東部時間）に習近平国家主席を夕食会に招く予定です。 英国と中国の首脳も会談し、バーナム英首相は李強首相が1月に訪英する予定を明らかにしました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
@@ -9940,15 +9952,6 @@
       "articleCount": 2
     },
     {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸上自衛隊員が死亡し、別の参加隊員も負傷していたことが分かった。長野県警が捜査し、防衛省は報告や対応を検証するために特別防衛監察を行う。",
-      "category": "domestic",
-      "updatedAt": "2026-12-15T03:16:00+09:00",
-      "articleCount": 3,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は安全保障関連3文書を年内に改定する方針で、自民党と日本維新の会の作業チームが骨子案をもとに協議しています。14日夜には政府が自民党の会合で非核三原則を「堅持する」と明記する考えを示し、検討してきた「持ち込ませず」の例外の明記には触れませんでした。維新は「持ち込ませず」の見直しを求めています。",
@@ -9963,7 +9966,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 11,
+      "articleCount": 10,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -9990,7 +9993,7 @@
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は14日夜に一時161円98銭と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-14T21:21:00+09:00",
-      "articleCount": 6,
+      "articleCount": 5,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
@@ -9999,7 +10002,7 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
       "category": "world",
       "updatedAt": "2026-12-14T19:53:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
