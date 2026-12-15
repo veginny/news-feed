@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T11:43:06+09:00",
+  "updatedAt": "2026-12-15T12:01:37+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1201",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T12:01:37+09:00",
+      "markets": "",
+      "highlight": "陸自隊員が死亡した私的訓練、企画側に数万円の受講料か",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "陸自隊員が死亡した私的訓練、企画側に数万円の受講料か",
+          "summary": "長野県松本市で私的な訓練に参加した陸上自衛隊員が死亡した問題で、信越放送は15日、企画者側に数万円の受講料が支払われていたとみられると報じた。捜査関係者などによると、訓練には亡くなった隊員を含む2人が受講者として参加し、現場には企画した陸自のOBや指導役もいたという。\n\n長野県警は当時の経緯を捜査している。防衛省はこの問題を受け、隊員の私的活動を巡る特別防衛監察を指示している。",
+          "topics": [
+            "security"
+          ],
+          "storyId": "gsdf-matsumoto-private-training",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/JGSDF_Camp_Matsumoto_main_gate.jpg",
+          "id": "2026-12-15-1201-01",
+          "publishedAt": "2026-12-15T11:30:00+09:00",
+          "sources": [
+            {
+              "name": "信越放送（TBS NEWS DIG）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3157103?display=1"
+            },
+            {
+              "name": "防衛省（特別防衛監察の説明）",
+              "url": "https://www.mod.go.jp/j/press/kisha/2026/1214a_r.html"
+            },
+            {
+              "name": "資料写真：陸上自衛隊松本駐屯地正門（2018年、陸上自衛隊、CC BY 4.0、改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:JGSDF_Camp_Matsumoto_main_gate.jpg"
+            }
+          ]
+        },
+        {
+          "category": "domestic",
+          "title": "糖尿病薬「マンジャロ」の処方実態、厚労省が5医療機関に初の聞き取りへ",
+          "summary": "厚生労働省は15日、糖尿病治療薬「マンジャロ」の処方を巡り、東京都内の4カ所と大阪府内の1カ所の医療機関に、月内にも聞き取りを行う方針を明らかにした。長崎県対馬市への配送が多かった医療機関が対象となる。\n\n対馬では、海外からの旅行者が国内の医療機関で処方された薬を受け取る事例が相次ぎ、厚労省はこれまで県や流通事業者から実態を聞いてきた。この問題で医療機関に直接聞き取りを行うのは初めてで、診察や処方が適切に行われていたかを確認する。",
+          "topics": [],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Koseirodosho1.jpg",
+          "id": "2026-12-15-1201-02",
+          "publishedAt": "2026-12-15T10:36:00+09:00",
+          "sources": [
+            {
+              "name": "テレビ朝日（広島ホームテレビ掲載）",
+              "url": "https://www.home-tv.co.jp/news/content/?news_id=000555303"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3157026?display=1"
+            },
+            {
+              "name": "資料写真：厚生労働省の庁舎（2005年、っ、CC BY-SA 3.0、改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:Koseirodosho1.jpg"
+            }
+          ]
+        },
+        {
+          "category": "domestic",
+          "title": "JR釜石線の一部運休で無料の通学バス、遠野市と花巻市が運行開始",
+          "summary": "岩手県の遠野市と花巻市は15日、JR釜石線の一部運休で通学に影響が出ている生徒らを対象に、無料の代替バスの運行を始めた。釜石線は7日に並行する国道283号ののり面が崩落した影響で、花巻駅と遠野駅の間で運転を見合わせている。\n\n遠野市のバスは高校生や大学・専門学校などに通う学生が対象で、花巻市のバスは晴山駅付近から花巻駅までを結ぶ。花巻市では高校生を優先し、空席があれば一般の利用者も乗車できる。",
+          "topics": [
+            "disaster",
+            "mobility"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/JR_Kamaishi_line_Miyamori_river_bridge.jpg/960px-JR_Kamaishi_line_Miyamori_river_bridge.jpg",
+          "id": "2026-12-15-1201-03",
+          "publishedAt": "2026-12-15T10:51:00+09:00",
+          "sources": [
+            {
+              "name": "IBC岩手放送（TBS NEWS DIG）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3156879?display=1"
+            },
+            {
+              "name": "花巻市",
+              "url": "https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/1026379.html"
+            },
+            {
+              "name": "資料写真：JR釜石線・宮守川橋梁（2024年、Niiryoku2910、CC BY 4.0、改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:JR_Kamaishi_line_Miyamori_river_bridge.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1143",
       "edition": "update",
@@ -9663,82 +9748,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1145",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T11:45:00+09:00",
-      "markets": "",
-      "highlight": "東京大学、「国際卓越研究大学」に不採択　年約500億円の助成見込みは受け取れず、文科省有識者会議は資金配分の基準を問題視",
-      "articles": [
-        {
-          "id": "2026-12-12-1145-01",
-          "category": "domestic",
-          "title": "東京大学、「国際卓越研究大学」に不採択　年約500億円の助成見込みは受け取れず、文科省有識者会議は資金配分の基準を問題視",
-          "summary": "文部科学省は11日、世界トップレベルの研究力を目指す「国際卓越研究大学」に応募していた東京大学を認定しないと発表しました。読売新聞によると、有識者会議は研究力強化と組織改革の計画について「精査や具体化が不十分」と判断し、資金配分については「全学的戦略の策定は途上で、実効的な基準が整備されたと判断できない」「改革のスピード感に欠ける」といった意見が相次ぎました。認定されれば年約500億円規模の助成金が見込まれ、これは2026年度に東大に交付された運営費交付金の約7割に当たります。\n\n東大は1回目の公募で不採択となり、2回目では医学部付属病院の汚職事件などの不祥事を受けて、昨年12月に最長1年の継続審査となっていました。藤井輝夫学長が11月に改革状況を説明し、不祥事対策は「取り組みの進展を確認した」と評価された一方、資金配分の仕組みが認められませんでした。これまでに東北大、東京科学大、京都大が認定されています。文科省は3回目の公募について「可否を含め今後検討する」としています。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/kyoiku/kyoiku/news/20261211-GYT1T00205/"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_society/articles/000554700.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUD104YB0Q6A211C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-12T10:41:00+09:00",
-          "topics": [
-            "science"
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261211-GYT1I00206-1.jpg?type=ogp"
-        },
-        {
-          "id": "2026-12-12-1145-02",
-          "category": "world",
-          "title": "EU加盟国、対ロシア第22弾制裁で合意　代表選手の域内大会参加禁止、ロシア銀行約60社との取引禁止など",
-          "summary": "EU加盟国は11日、ウクライナに侵攻するロシアへの第22弾の制裁措置で合意しました。ロイターによると、ロシアの戦闘員へのビザ発給禁止の実施、ロシアを代表するプロ選手や文化分野の公式代表のEU域内行事への参加禁止が柱です。EUの措置を「著しく妨げている」として、ロシアの銀行・金融機関約60社や暗号資産プラットフォーム、決済会社などとの取引も禁じます。\n\n制裁回避に使われる「影の船団」の船舶も追加でリスト化し、第三国経由で入るロシア産の重油や減圧軽油（VGO）の輸入も禁止します。既存の制裁を36カ月延長することでも合意しましたが、12カ月ごとの見直し条項が付くと外交筋は述べています。制裁が法的に発効するには、14日のEU外相理事会の承認が必要です。フォンデアライエン欧州委員長は「制裁逃れの道をさらに封じる」と述べました。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261212021"
-            }
-          ],
-          "publishedAt": "2026-12-12T06:36:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212021.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
-        },
-        {
-          "id": "2026-12-12-1145-03",
-          "category": "world",
-          "title": "イラン、12日に公共機関と学校を閉鎖　燃料不足とインフルエンザ拡大で、テヘランなどの学校は21日までオンライン授業",
-          "summary": "イランのモハジェラニ政府報道官は11日、12日に公共機関や学校を閉鎖すると発表しました。イラン国営メディアが伝えたとロイターが報じています。燃料不足の中で消費を抑えることと、インフルエンザの感染拡大を防ぐことが目的で、首都テヘランを含む多くの地域の学校は今月21日まで閉鎖し、オンライン授業に切り替えます。\n\n報道によると、イランは米国・イスラエルとの戦闘による被害や米制裁で燃料不足が深刻化しており、9日にも閉鎖したばかりです。北部などでの供給不足を防ぐにはエネルギー消費を2割減らす必要があるとされ、国営ガス会社は戦闘で処理プラント4カ所が被害を受けたことが原因だと主張し、修復中だとしています。米国による海上封鎖が続くなか、国内のエネルギー事情が市民生活に及ぼす影響が焦点です。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261212012"
-            },
-            {
-              "name": "Gulf News",
-              "url": "https://gulfnews.com/world/mena/strait-of-hormuz-crisis-us-redirects-170-ships-as-blockade-of-iran-continues-1.500780736"
-            }
-          ],
-          "publishedAt": "2026-12-12T03:29:00+09:00",
-          "topics": [
-            "energy",
-            "security"
-          ],
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212012.jpg",
-          "storyId": "iran-war-hormuz-oil"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9910,10 +9919,10 @@
     {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県で私的な訓練に参加した陸自隊員が亡くなった問題で、警察が捜査し、防衛省は特別防衛監察を進めています。小泉防衛相は15日、最初の報告では行事の規模や内容が分からなかったと説明し、木原官房長官は事実解明と再発防止を徹底する考えを示しました。",
+      "summary": "長野県松本市で私的な訓練に参加した陸自隊員が死亡し、長野県警が経緯を捜査している。信越放送は企画側に数万円の受講料が支払われていた可能性を報じた。防衛省は隊員の私的活動を巡る特別防衛監察を指示した。",
       "category": "domestic",
-      "updatedAt": "2026-12-15T10:32:00+09:00",
-      "articleCount": 4,
+      "updatedAt": "2026-12-15T11:30:00+09:00",
+      "articleCount": 5,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
@@ -9967,7 +9976,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-14T22:16:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -10003,7 +10012,7 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
       "category": "world",
       "updatedAt": "2026-12-14T19:53:00+09:00",
-      "articleCount": 9,
+      "articleCount": 8,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
