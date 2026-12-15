@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T07:00:49+09:00",
+  "updatedAt": "2026-12-16T07:24:22+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,87 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0724",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T07:24:00+09:00",
+      "markets": "",
+      "highlight": "グーグル、Mac版「Gemini」のPC操作機能を無料に　日本も対象、「メール」「メモ」などアップル純正アプリとも連携",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "グーグル、Mac版「Gemini」のPC操作機能を無料に　日本も対象、「メール」「メモ」などアップル純正アプリとも連携",
+          "summary": "米グーグルは15日、Mac向けのAIアプリ「Gemini」で、AIがパソコンを代わりに操作する「Computer Use」を無料で使えるようにした。これまでは11月に米国で始めた有料プランの利用者に限っていた。対象は米国、インド、日本、韓国の18歳以上の個人アカウントで、英語での利用に限られる。作業は専用の画面の裏側で進むため、利用者はその間もパソコンを使える。\n\nあわせて、アップルの「メール」「メモ」「リマインダー」「カレンダー」「メッセージ」の5つのアプリとつなげるようにした。メッセージやメモを読んで予定や下書きを作れるが、送信や保存の前には必ず利用者の確認を求める。こちらはまず米国で英語向けに始め、ほかの国にも広げる。フォルダーやPDF、表計算のデータから文書や表、Webアプリを作り、チャットの横にタブで並べて編集できる機能も加えた。",
+          "publishedAt": "2026-12-16T03:33:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "AppleInsider",
+              "url": "https://appleinsider.com/articles/26/12/15/google-gemini-for-mac-makes-computer-use-features-free-for-all"
+            },
+            {
+              "name": "Unite.AI",
+              "url": "https://www.unite.ai/google-rolls-out-free-gemini-computer-use-on-mac-in-four-countries/"
+            }
+          ],
+          "imageUrl": "https://media.appleinsider.com/gallery/70274-148123-67088-141003-IMG_4159-xl-xl.jpg",
+          "id": "2026-12-16-0724-01"
+        },
+        {
+          "category": "tech",
+          "title": "エヌビディア、オラクルの157億ドルの設備購入資金を融資と米セマフォー報道　アマゾンには支払い猶予ほぼ1年",
+          "summary": "米オラクルが14日の決算説明会で明らかにした157億ドルの設備購入向けの融資枠について、資金の出し手は米エヌビディアだと、米ニュースサイトのセマフォーが15日に報じた。オラクルの財務責任者によると、金利は5.5％の固定で5年かけて返し、買った機器を担保にする。オラクルは融資枠を必ず使う必要はないという。ロイターは独自に確認できていないとしている。\n\nセマフォーによると、エヌビディアは米国の大口顧客向けに支払い条件や納入の条件を緩めており、米アマゾンには半導体代金の支払いにほぼ1年の猶予を与えた。米国の輸出規制の強化で海外向けの販売が減る恐れがあるなか、米国内の受注を固める狙いとみられる。エヌビディアはこれまでもOpenAIへの出資などで顧客を資金面で支えており、自社製品の購入資金を自ら出す「循環的な資金の流れ」への懸念が出ている。エヌビディアとオラクルはコメントしていない。",
+          "publishedAt": "2026-12-16T05:50:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai",
+            "stocks"
+          ],
+          "sources": [
+            {
+              "name": "Semafor",
+              "url": "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow"
+            },
+            {
+              "name": "ロイター（KWSN）",
+              "url": "https://kwsn.com/2026/12/15/nvidia-provided-oracles-15-7-billion-equipment-financing-semafor-reports/"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-5088386"
+            }
+          ],
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T213604Z_1_LYNXNPEMBE27O_RTROPTP_3_ORACLE-RESULTS.JPG",
+          "id": "2026-12-16-0724-02"
+        },
+        {
+          "category": "tech",
+          "title": "カナダ銀行のマックレム総裁、AIは金融安定にとって「点滅する黄信号」　循環的な資金の流れやサイバー攻撃に警戒",
+          "summary": "カナダ銀行（中央銀行）のティフ・マックレム総裁は15日、西部バンクーバーで講演し、AIは金融の安定にとって「青信号でも赤信号でもなく、点滅する黄信号だ」と述べた。慎重に進むべきだという意味で、企業には危険を意識しながらAIの導入を進めるよう求めた。導入が遅れれば生産性を高める機会を失うとも指摘した。\n\nマックレム氏は、AIへの投資がデータセンターなどの大規模な建設を生み、金融システムとの結びつきを強めていると説明した。大手AI企業がほかの企業のAI投資に資金を出す「循環的な資金の流れ」や「借金の上に重ねた借金」への懸念を示し、カナダの大手銀行もこうした融資で役割を広げているため、大きな調整が起きれば影響はハイテク株にとどまらないと述べた。AIの危険の中で最も重く見るのはサイバー攻撃で、AIが攻撃を速く安く高度にし、日々の決済を止める恐れがあるとして、銀行や金融当局と対策を進めているという。",
+          "publishedAt": "2026-12-16T04:20:00+09:00",
+          "topics": [
+            "ai",
+            "rates_fx"
+          ],
+          "sources": [
+            {
+              "name": "Global News（カナディアン・プレス）",
+              "url": "https://globalnews.ca/news/12193919/tiff-macklem-ai-financial-stability-bank-of-canada/"
+            },
+            {
+              "name": "カナダ銀行",
+              "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/"
+            }
+          ],
+          "imageUrl": "https://globalnews.ca/wp-content/uploads/2026/12/a704971541fda7d68ce3826b81ad6cc986fa9255c191286dca35cebceb833ecd.jpg",
+          "id": "2026-12-16-0724-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0700",
       "edition": "update",
