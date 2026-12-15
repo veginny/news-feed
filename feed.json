@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T07:24:22+09:00",
+  "updatedAt": "2026-12-16T07:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,63 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-0745",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T07:45:00+09:00",
+      "markets": "",
+      "highlight": "イラン安保高官「米の海上封鎖を破る作戦を始めた」　段階的に進めると表明",
+      "articles": [
+        {
+          "category": "world",
+          "title": "イラン安保高官「米の海上封鎖を破る作戦を始めた」　段階的に進めると表明",
+          "summary": "イランの最高安全保障委員会のモフセン・レザイ事務局長は15日、米国による海上封鎖を破るための具体的な措置を取っているとXに投稿した。軍にはすでに必要な命令が出ており、作戦は予定どおり始まって段階的に進むとしている。\n\nレザイ氏は同じ日、タスニム通信のテレビのインタビューでも、封鎖を破る作戦が始まり部隊が最初の命令を受けたと述べた。米国やイスラエルの航空機が飛び立つ場所はどこでも攻撃すると警告し、米国がイスラマバードでの合意を守っていないとして、交渉への楽観は捨てるとも語った。14日には、一定の距離まで近づいた米艦船への攻撃を命じたと話していた。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343390"
+            },
+            {
+              "name": "Il Sole 24 Ore",
+              "url": "https://en.ilsole24ore.com/art/middle-east-latest-news-irans-rezaei-has-launched-the-operation-to-break-the-us-blockade-AJmJWjmC"
+            }
+          ],
+          "publishedAt": "2026-12-16T07:29:00+09:00",
+          "topics": [
+            "security",
+            "energy",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-war-hormuz-oil",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/d/1200x/img_7d07f762c1ece1514743267c077de65940146.jpg",
+          "id": "2026-12-16-0745-01"
+        },
+        {
+          "category": "world",
+          "title": "2038年冬季五輪、スイスが優先候補に　IOCが集中協議へ、来年4月に決定の可能性",
+          "summary": "国際オリンピック委員会（IOC）の理事会は15日、2038年冬季五輪・パラリンピックの開催地として、スイスを「集中対話」の段階に進めると決めた。スイスとは2023年11月から優先的な協議を続けてきた。\n\nスイスは今後、IOCの質問票に答え、運営体制と資金の保証を示す必要がある。条件を満たせば、来年4月にドミニカ共和国で開くIOC総会で正式に決まる可能性がある。計画では既存か仮設の会場だけを使い、開会式はローザンヌ、閉会式はベルンを想定している。スイスでの冬季五輪は1948年のサンモリッツ大会以来となる。",
+          "sources": [
+            {
+              "name": "NBC Sports",
+              "url": "https://www.nbcsports.com/olympics/news/switzerland-2038-winter-olympics"
+            },
+            {
+              "name": "IANS",
+              "url": "https://ianslive.in/ioc-invites-switzerland-for-targeted-dialogue-to-host-2038-olympic-and-paralympic-winter-games--20261215235332"
+            }
+          ],
+          "publishedAt": "2026-12-16T01:38:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "imageUrl": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/202612154048873.jpg",
+          "id": "2026-12-16-0745-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-0724",
       "edition": "update",
       "title": "ニュース更新",
@@ -157,7 +214,8 @@
             }
           ],
           "imageUrl": "https://media.appleinsider.com/gallery/70274-148123-67088-141003-IMG_4159-xl-xl.jpg",
-          "id": "2026-12-16-0724-01"
+          "id": "2026-12-16-0724-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -184,7 +242,8 @@
             }
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T213604Z_1_LYNXNPEMBE27O_RTROPTP_3_ORACLE-RESULTS.JPG",
-          "id": "2026-12-16-0724-02"
+          "id": "2026-12-16-0724-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -206,7 +265,8 @@
             }
           ],
           "imageUrl": "https://globalnews.ca/wp-content/uploads/2026/12/a704971541fda7d68ce3826b81ad6cc986fa9255c191286dca35cebceb833ecd.jpg",
-          "id": "2026-12-16-0724-03"
+          "id": "2026-12-16-0724-03",
+          "importance": 1
         }
       ]
     },
@@ -242,7 +302,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Candles_at_Alex_Pretti_Memorial,_Minneapolis.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Candles_at_Alex_Pretti_Memorial%2C_Minneapolis.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Candles_at_Alex_Pretti_Memorial%2C_Minneapolis.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-16-0700-02",
@@ -270,7 +331,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_in_2025.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Xi_Jinping_in_2025.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Xi_Jinping_in_2025.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0700-03",
@@ -296,7 +358,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:ESA_Headquarters_in_Paris.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/ESA_Headquarters_in_Paris.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/ESA_Headquarters_in_Paris.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12316,80 +12379,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0715",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T07:15:00+09:00",
-      "markets": "",
-      "highlight": "G20でトランプ氏、ベトナムと通商合意に署名へ　米中は少人数の夕食会、貿易休戦は来年1月10日期限",
-      "articles": [
-        {
-          "id": "2026-12-13-0715-01",
-          "category": "world",
-          "title": "G20でトランプ氏、ベトナムと貿易協定に署名の見通し　習主席との夕食会に発表は見込まず、米中休戦は1月10日期限",
-          "summary": "CNBCによると、トランプ米大統領は米フロリダ州ドラルで開かれるG20首脳会議で、ベトナムとの貿易協定に署名する見通しです。ホワイトハウスは12日、各国首脳を迎えて成長と規制緩和をめぐる討議を主導したあと、現地時間の月曜（14日）に署名する予定だと説明しました。協定の詳しい内容は明らかにされていません。\n\n習近平国家主席とは、現地時間の火曜（15日）夜にマイアミ近郊の自身のゴルフ場で夕食を共にする予定で、今年4回目の対面です。米高官は匿名を条件に、発表は見込まず、大きな交渉も想定していないと述べました。米中の貿易休戦は来年1月10日に期限を迎えます。トランプ氏は延長すると述べていますが、中国側は確認していません。米議会ではエヌビディアのAI半導体が中国に渡っていた問題の調査が進んでいますが、米高官はこれを「国内問題」で議題にはならないとの見方を示しました。",
-          "sources": [
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/g20-summit-trump-xi-trade-erdogan-vietnam-c69daa5a7724b84904df5d577ee09a58"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:28:00+09:00",
-          "topics": [
-            "us",
-            "china",
-            "diplomacy"
-          ],
-          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0715-02",
-          "category": "markets",
-          "title": "米ビットコイン現物ETF、6週連続の資金流出が止まる　先週は5.71億ドルの純流入、イーサ ETFは11週連続流出",
-          "summary": "暗号資産メディアのThe Blockによると、米国のビットコイン現物ETFは先週、SoSoValueのデータで合計5億7090万ドルの純流入となり、6週続いた純流出に歯止めがかかりました。流入超は10月23日の週以来で、週間の流入額としては9月25日の週以来の大きさです。\n\n流入は月曜から水曜に集中し、木曜は4110万ドル、金曜は1億9720万ドルの流出でした。フィデリティのFBTCが週間で約6億610万ドルを集め、全体の流入額を上回った一方、ブラックロックのIBITは約4220万ドルの流入にとどまりました。直前の6週間の流出額は合計約77.8億ドルでした。イーサ現物ETFは約2180万ドルの流出で、11週連続のマイナスとなり、同カテゴリーで最長の記録を更新しています。",
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
-            }
-          ],
-          "publishedAt": "2026-12-13T04:01:00+09:00",
-          "topics": [
-            "crypto",
-            "stocks"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0715-03",
-          "category": "domestic",
-          "title": "クルーズ客船「飛鳥II」が相模湾で船内停電　海保巡視船が現場へ、13日朝のNHKは「一時航行できず」と報道",
-          "summary": "12日夜、相模湾を航行していた大型クルーズ客船「飛鳥II」で船内が停電したとの情報が相次ぎました。横須賀海上保安部によると、22時前に一報を受け、23時10分の時点では「詳細確認中」でした。23時すぎには海上保安庁の巡視船「いず」が現場周辺に到着したとJX通信社が伝えています。\n\n飛鳥IIは11日に横浜港を出港し、13日に横浜港へ戻る3日間のクリスマスウィークエンドクルーズで運航していました。NHKは13日午前6時51分に、電気系統の不具合の可能性があり一時航行できなくなったと報じています。原因や乗客・乗員への影響、その後の運航の詳細は、報道の時点では確認できていません。",
-          "sources": [
-            {
-              "name": "NewsDigest（JX通信社）",
-              "url": "https://newsdigest.jp/news/b040eaba-7462-4923-879b-87bca1bfc082"
-            },
-            {
-              "name": "NHK 新着ニュース一覧",
-              "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide"
-            }
-          ],
-          "publishedAt": "2026-12-13T06:51:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://newsdigest.jp/media/articles/0116_mthb7NX._%E6%B3%A8%E6%84%8F%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3%E6%B1%8E%E7%94%A8.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12599,6 +12588,15 @@
   ],
   "stories": [
     {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イランのレザイ最高安全保障委員会事務局長は15日、封鎖を破る作戦を始めたと表明し、米艦船や米・イスラエル機の発進拠点への攻撃も警告しました。原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
+      "category": "world",
+      "updatedAt": "2026-12-16T07:29:00+09:00",
+      "articleCount": 9,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連の資金調達への懸念やFRBの追加利上げ観測から、米国や日本などで株安が続いています。15日の東京市場では日経平均が485円安の5万8198円で取引を終えました。同日の米国株はダウ平均が786ドル安と5日続落して年初来でマイナスに転じ、オラクルが急伸した一方、エヌビディアは10月上旬の高値から約5割下がっています。",
@@ -12633,15 +12631,6 @@
       "updatedAt": "2026-12-15T20:55:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。14日にはオマーン沖でLNG船が飛翔体を受けて火災が起きるなど、タンカーへの被害が相次いでいます。それでも原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
-      "category": "world",
-      "updatedAt": "2026-12-15T20:29:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "gsdf-matsumoto-private-training",
