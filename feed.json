@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T21:02:38+09:00",
+  "updatedAt": "2026-12-15T21:24:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,127 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2124",
+      "edition": "update",
+      "title": "ニュース更新",
+      "markets": "",
+      "highlight": "仏ミストラルAI、仏政府保証付きで2億2900万ユーロを借り入れ　パリ近郊の計算基盤を増強",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "仏ミストラルAI、仏政府保証付きで2億2900万ユーロを借り入れ　パリ近郊の計算基盤を増強",
+          "summary": "フランスのAI企業ミストラルAIは15日、パリ南郊のレズリスでAIの計算能力を増やすため、銀行団から2億2900万ユーロの融資を受けると発表した。貸し手はBNPパリバ、クレディ・アグリコルCIB、ナティクシスCIB、ラ・バンク・ポスタル、仏公的投資銀行Bpifrance、HSBCの6行。仏政府がBpifranceアシュアランス・エクスポートを通じて一部を保証する。\n\nこの保証制度「戦略的プロジェクト保証」がAI専用の計算基盤に使われるのは初めてだという。融資の期間や保証の割合は公表していない。ミストラルは3月にも、三菱UFJ銀行を含む銀行団から8億3000万ドルを借りてパリ近郊のデータセンター向けGPUを調達した。2027年末までに欧州で200メガワットの計算能力を持つ計画で、9月には韓国サムスン電子が主導した30億ユーロの増資で、企業価値が210億ユーロを超えた。",
+          "publishedAt": "2026-12-15T18:47:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "sources": [
+            {
+              "name": "Le Monde Informatique",
+              "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing"
+            }
+          ],
+          "id": "2026-12-15-2124-01"
+        },
+        {
+          "category": "tech",
+          "title": "米Neuralwatt、700万ドルを調達　GPUの電力を細かく制御し、既存のデータセンターでAIの処理能力を倍増へ",
+          "summary": "米シアトルのスタートアップNeuralwattは15日、シードラウンドで700万ドルを調達したと発表した。米ブルー・ベア・キャピタルが主導し、累計の調達額は925万ドルになった。米マイクロソフト出身の2人が創業した。\n\n同社のソフトはGPUの電力を0.1秒ごとに調整し、応答の速さを約束の範囲に保ちながら消費電力を減らす。米国の大手電力会社などとの試験では、サーバー群全体の電力を23.3％減らしたという。TechCrunchによると、同社はAIの推論を動かすすべてのデータセンターに入れれば、電力を増やさずに計算能力を2倍にできると見積もる。AI向けの電力不足でデータセンターの建設が遅れる中、発電所を増やさずに今ある設備を使い切る手法として売り込む。",
+          "publishedAt": "2026-12-15T21:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups",
+            "energy"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
+            },
+            {
+              "name": "Neuralwatt発表（PR Newswire、Yahoo Finance掲載）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/neuralwatt-secures-7m-seed-round-120000996.html"
+            }
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg",
+          "id": "2026-12-15-2124-02"
+        },
+        {
+          "category": "tech",
+          "title": "総務省検討会、SNSで中傷の投稿前に警告表示を求める報告書案　生成AIで作った投稿の表示も",
+          "summary": "総務省の有識者検討会は15日、SNSなどでの誹謗中傷や偽情報への追加の対策をまとめた報告書案を示した。共同通信とNHKによると、不適切な投稿をする前に画面に警告を出すよう、SNSの事業者に求める。\n\n報告書案は、投稿の削除のような事後の対応だけでは被害者を救うのに限界があるとした。投稿や共有の前に警告を出して、安易な「炎上」への参加を思いとどまらせる。悪質な投稿では収益の分配を受けられないと利用者に伝えることや、生成AIで作ったコンテンツにその旨を示して混乱を防ぐことも挙げた。情報の広がり方を研究者が分析できるよう、事業者にデータの提供を求める。災害時は国や自治体の投稿を優先して表示するなど、信頼できる情報に触れやすくすることを目標にした。",
+          "publishedAt": "2026-12-15T15:29:00+09:00",
+          "topics": [
+            "software",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "共同通信（OANDA掲載）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121501001169/"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de92105"
+            }
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de92105/20261215de92105_E0000003813_1_l.jpg",
+          "id": "2026-12-15-2124-03"
+        },
+        {
+          "category": "tech",
+          "title": "トレンドマイクロ、中小企業向けセキュリティ製品を発売　社員が使うAIエージェントの危険な操作を実行前に止める",
+          "summary": "トレンドマイクロは15日、中小企業向けのセキュリティ製品「TrendLife Business」の提供を始めた。ウイルス対策に加え、社員が使うAIツールやAIエージェントを見張り、危険な操作を実行前に止める「AIガードレール」を全プランに入れた。この機能は当初、WindowsのAI PC向けに提供する。AIに入力する文章から個人情報を除く機能も追加する予定。\n\nプランは3種類。上位のプランでは、メールやSMS、電話による詐欺の対策、ダークウェブでの情報漏えいの監視、Microsoft 365とGoogle Workspaceの保護が加わる。IT担当者がいない会社でも、スマートフォンのアプリで端末の保護状態を確認できる。Windows、macOS、Android、iOSに対応し、同社の認定パートナーを通じて販売する。価格は記事で明らかにされていない。",
+          "publishedAt": "2026-12-15T17:10:00+09:00",
+          "topics": [
+            "security",
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "マイナビニュース",
+              "url": "https://news.mynavi.jp/article/20261215-5550283/"
+            },
+            {
+              "name": "Impress AI Watch",
+              "url": "https://ai.watch.impress.co.jp/docs/news/2165054.html"
+            }
+          ],
+          "id": "2026-12-15-2124-04"
+        },
+        {
+          "category": "tech",
+          "title": "AIエージェント向けの顧客データ基盤を手がけるMentiora、1200万ユーロを調達　元Google DeepMindの技術者が創業",
+          "summary": "企業のAIエージェントが顧客の情報を安全に使えるようにするスタートアップのMentioraは15日、シードラウンドで1200万ユーロを調達したと発表した。tech.euによると、創業時から出資するOneTargetが主導した。創業者のアレクサンダー・タボリスキー氏は米グーグル・ディープマインドでGeminiアプリの品質を担当していた。\n\n同社は、企業の既存のシステムに散らばる顧客情報を一つにまとめ、やり取りのたびに更新する。その上で動くAIエージェントが、音声やチャット、メールで返金や配送の変更などの問い合わせに対応する。同社は、応答時間が約3分から10秒に縮み、最大9割の問い合わせを自動で解決できるとしている。英健康食品チェーンのホランド・アンド・バレットが初期の顧客。資金は製品の拡大と世界での顧客開拓に使う。",
+          "publishedAt": "2026-12-15T18:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "Tech.eu",
+              "url": "https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai"
+            },
+            {
+              "name": "AI Brief",
+              "url": "https://dailyaibrief.com/news/mentiora-raises-12-million-seed-customer-data-ai-agents-xh6PRFdT"
+            }
+          ],
+          "imageUrl": "https://cdn.tech.eu/uploads/2026/12/mentiora-featured-311.png",
+          "id": "2026-12-15-2124-05"
+        }
+      ],
+      "publishedAt": "2026-12-15T21:24:00+09:00"
+    },
     {
       "id": "2026-12-15-2102",
       "edition": "update",
