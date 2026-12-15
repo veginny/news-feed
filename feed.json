@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:24:48+09:00",
+  "updatedAt": "2026-12-16T05:40:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,68 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-0540",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T05:40:00+09:00",
+      "markets": "",
+      "highlight": "G20首脳会議が閉幕、「ドラル宣言」を採択　議長国は英国へ",
+      "articles": [
+        {
+          "category": "world",
+          "title": "G20首脳会議が閉幕、「ドラル宣言」を採択　エネルギー輸送の安全や規制緩和、議長国は英国へ",
+          "summary": "米マイアミ近郊ドラルで開かれた20カ国・地域（G20）首脳会議は15日（日本時間16日未明）閉幕し、首脳宣言「ドラル宣言」が発表されました。ホワイトハウスが公表した本文によると、宣言は規制の簡素化など成長を重視する政策をうたい、ホルムズ海峡、バブ・エル・マンデブ海峡、黒海の安全な航行が不可欠だとしたうえで、重要鉱物などの不必要な輸出制限を避けるよう求めています。エネルギーについては各国が自国に合った構成を選ぶ「主権的な権利」を明記し、食料を武器にする行為や強制労働も非難しました。\n\n新しい技術については「超知能（SI）」という言葉を使い、安全で信頼できる活用を進めるとしつつ、政策は各国が定めるとしました。注記では、一部の国はこれを「人工知能（AI）」と呼ぶとしています。コンゴ民主共和国のエボラ出血熱には25億ドルを超える支援の表明を歓迎しました。トランプ大統領は閉幕の会合で「素晴らしい声明をまとめた」と述べ、来年の議長国である英国のバーナム首相に議長職を引き継ぎました。2028年以降は韓国、メキシコ、サウジアラビアが議長国を務めます。",
+          "sources": [
+            {
+              "name": "ホワイトハウス",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+            },
+            {
+              "name": "Trend News Agency",
+              "url": "https://www.trend.az/world/4258275.html"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/trump-g20-press-conference-miami/"
+            }
+          ],
+          "publishedAt": "2026-12-16T04:34:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "ai"
+          ],
+          "importance": 3,
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/15/6ba926b0-83d8-4e0c-96e4-175487e68c01/thumbnail/1200x630g2/e939e7d6e82ed0b68113f208aa43d62b/gettyimages-2310033665.jpg",
+          "id": "2026-12-16-0540-01"
+        },
+        {
+          "category": "world",
+          "title": "イエメンのフーシ派、サウジのリヤドの製油所やジッダ港を攻撃したと主張　サウジ側は確認せず",
+          "summary": "イエメンの親イラン武装組織フーシ派は15日、サウジアラビアの首都リヤドの製油所と発電所、紅海沿岸のジッダ港などを攻撃したと発表しました。ロイターと新華社によると、フーシ派の軍報道官は、リヤドの超高層ビル「ファイサリア・タワー」や東部ジュベイルの石油化学施設、南部ジャザン地方の軍事拠点も含め、6つの作戦を行ったと主張しています。\n\nフーシ派は、サウジによるイエメンへの軍事作戦と封鎖への対抗だとし、「わが国の港が閉ざされている限り、サウジの港も開いたままにはならない」と述べて攻撃を続ける考えを示しました。サウジ側からはこの主張についての確認は出ておらず、被害の程度は分かっていません。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343381"
+            },
+            {
+              "name": "新華社（英語版）",
+              "url": "https://english.news.cn/20261216/31de5ef536f2425b9e8025ba02941ac0/c.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T04:31:00+09:00",
+          "topics": [
+            "energy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/1/1200x/img_614a84ee784d47fda1a194ffb0d6958c80482.jpg",
+          "id": "2026-12-16-0540-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-0524",
       "edition": "update",
       "title": "ニュース更新",
@@ -162,7 +224,8 @@
             }
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T110607Z_2_LYNXNPEMBE119_RTROPTP_3_NVIDIA-CEO.JPG",
-          "id": "2026-12-16-0524-01"
+          "id": "2026-12-16-0524-01",
+          "importance": 2
         }
       ]
     },
@@ -195,7 +258,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Y%C5%ABki_Ishikawa_(Legavolley_2022).jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Y%C5%ABki_Ishikawa_%28Legavolley_2022%29.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Y%C5%ABki_Ishikawa_%28Legavolley_2022%29.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0500-02",
@@ -221,7 +285,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Frankfurter_B%C3%B6rse.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Frankfurter_B%C3%B6rse.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Frankfurter_B%C3%B6rse.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12151,44 +12216,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0510",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T05:10:00+09:00",
-      "markets": "",
-      "highlight": "トランプ氏、ゼレンスキー氏との電話協議を「良い雰囲気」と説明　FTは緊迫したやり取りと報道",
-      "articles": [
-        {
-          "id": "2026-12-13-0510-01",
-          "category": "world",
-          "title": "トランプ氏、ゼレンスキー氏との電話は「良い雰囲気」と説明　FTは「モスクワ訪問を促した」と報道",
-          "summary": "トランプ米大統領は12日、前日にウクライナのゼレンスキー大統領と電話で協議したことを認め、雰囲気は「とても良かった」と記者団に語りました。一方で、ロシアとウクライナが和平で合意に至っていないことへのいら立ちも示し、「合意をまとめ、署名し、終わらせなければならない。毎月2万5000人が死亡している戦争だ」と述べたと、ロイター通信が伝えています。\n\n英紙フィナンシャル・タイムズ（FT）は、約50分間の電話が緊迫したものだったと報じました。同紙によると、トランプ氏はゼレンスキー氏が和平努力を妨げていると非難し、プーチン大統領と直接交渉するためモスクワを訪れるよう促したとされます。ロイターはFTの報道として伝えており、詳細は独自には確認されていません。ロシア紙レンタ・ルーは、ラブロフ外相が「プーチン氏と会談したいならモスクワに来る必要がある」と述べ、安全は保証すると語ったと伝えています。ウィットコフ特使は約2年にわたり終戦交渉を試みてきましたが、大きな進展はなく、プーチン氏は今週、戦闘の継続と支配地域の拡大を表明しています。年末年始の一時停戦で合意した直後の動きとして、和平の行方が注目されます。",
-          "sources": [
-            {
-              "name": "Reuters（The Star配信）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/13/trump-urges-zelenskiy-to-go-to-moscow-for-peace-negotiations-ft-reports"
-            },
-            {
-              "name": "Lenta.ru",
-              "url": "https://lenta.ru/news/2026/12/12/long-mnogo-raz-nastaival-chto-on-ne-verit-tramp-raskritikoval-pozitsiyu-kieva-i-prizval-zelenskogo-poehat-v-moskvu/"
-            },
-            {
-              "name": "Kommersant",
-              "url": "https://www.kommersant.ru/doc/9183555"
-            }
-          ],
-          "publishedAt": "2026-12-13T03:15:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/13/4259973.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12398,6 +12425,15 @@
   ],
   "stories": [
     {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、重要鉱物の輸出制限回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。トランプ大統領は国際的なAI規制の枠組みを拒否し、宣言は技術政策を各国に委ねる形になりました。議長国は英国に引き継がれ、会期後には米中首脳の夕食会が予定されています。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "category": "world",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+      "updatedAt": "2026-12-16T04:34:00+09:00",
+      "articleCount": 24
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "米CPI後にFRBの追加利上げ観測が強まったことや、AI関連の資金調達への懸念から、11日は米国、日本、台湾、韓国などで株価が大きく下がりました。14日の米国株はダウ平均が4日続落し、S&P500は7000を下回りました。15日の東京市場では半導体株を中心に売られ、日経平均は485円安の5万8198円で取引を終えました。",
@@ -12407,21 +12443,12 @@
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。14日夜（米東部時間）にはトランプ氏の私邸で夕食会が開かれ、習近平国家主席やロシアのラブロフ外相らが出席しました。日本とイタリアの首脳会談では、イタリア産生ハムの輸入再開に向けた条件で一致しました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "category": "world",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T01:18:00+09:00",
-      "articleCount": 23
-    },
-    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介でベラルーシを経由する侵攻後最大の捕虜交換を始め、双方が1702人ずつを解放する計画です。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-15T22:18:00+09:00",
-      "articleCount": 11,
+      "articleCount": 10,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
