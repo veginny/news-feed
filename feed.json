@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T12:42:54+09:00",
+  "updatedAt": "2026-12-15T13:00:15+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T13:00:15+09:00",
+      "markets": "",
+      "highlight": "海外での同性婚を有効とした家裁審判、尼崎市が即時抗告",
+      "articles": [
+        {
+          "id": "2026-12-15-1300-01",
+          "category": "domestic",
+          "title": "海外での同性婚を有効とした家裁審判、尼崎市が即時抗告",
+          "summary": "兵庫県尼崎市は15日、フランスで結婚した日本人とフランス人の女性2人の婚姻を日本国内でも有効と認めた家事審判に対し、大阪高裁に即時抗告したと明らかにした。神戸家裁尼崎支部は1日、市にフランスで発行された婚姻証書の謄本を受理するよう命じていた。\n\n市はこの判断を受け、不服を申し立てるかどうかを検討していた。今後、大阪高裁がこの2人の婚姻を巡る家裁の判断を審理する。",
+          "publishedAt": "2026-12-15T11:46:00+09:00",
+          "topics": [],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Amagasaki_City_Hall.JPG/960px-Amagasaki_City_Hall.JPG",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞掲載）",
+              "url": "https://www.kumanichi.com/articles/2068796"
+            },
+            {
+              "name": "Marriage For All Japan（家裁審判の経緯）",
+              "url": "https://www.marriageforall.jp/topics/16296/"
+            },
+            {
+              "name": "資料写真：尼崎市役所（2012年、KishujiRapid、CC0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Amagasaki_City_Hall.JPG"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-1300-02",
+          "category": "world",
+          "title": "トランプ氏が高市首相をG20会場の執務室に案内、個別に接触",
+          "summary": "米マイアミで開かれているG20首脳会議で、トランプ米大統領が14日、高市早苗首相を会場内の執務室に案内した。尾崎官房副長官によると、首脳の集合写真の撮影に先立ち、トランプ氏が高市氏を米側関係者に紹介した後、その場で誘ったという。\n\n日本側によると、案内は事前に調整されたものではなかった。尾崎氏は、別途懇談する機会があるかについては、その時点では決まっていないと説明した。",
+          "publishedAt": "2026-12-15T10:06:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+          "storyId": "g20-miami-2026",
+          "sources": [
+            {
+              "name": "テレビ朝日（熊本朝日放送掲載）",
+              "url": "https://www.kab.co.jp/news/article/17132784"
+            },
+            {
+              "name": "TBS CROSS DIG with Bloomberg",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3157322?display=1"
+            },
+            {
+              "name": "写真：G20全体会合（12月14日、米国務省／Freddie Everett）",
+              "url": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Attends_the_G20_Plenary_Session_(55708623951).jpg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-15-1300-03",
+          "category": "domestic",
+          "title": "広島カープの新人9選手が入団会見、ドラフト1位の山里宝は背番号6",
+          "summary": "広島東洋カープは15日、広島市内で2027年度の新入団選手を発表した。育成選手3人を含む9人が出席し、亜細亜大からドラフト1位で指名された山里宝内野手の背番号は6に決まった。\n\n山里は1年目からチームの戦力となることを目標に挙げた。新井貴浩監督は、入団後は指名順位に関係なく同じスタートラインに立つと新人たちに語りかけた。",
+          "publishedAt": "2026-12-15T10:24:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Hiroshima_Municipal_Stadium_02.jpg",
+          "sources": [
+            {
+              "name": "スポーツ報知（ライブドアニュース掲載）",
+              "url": "https://news.livedoor.com/article/detail/33061841/"
+            },
+            {
+              "name": "テレビ新広島（FNNプライムオンライン）",
+              "url": "https://www.fnn.jp/articles/-/1171636"
+            },
+            {
+              "name": "資料写真：マツダスタジアム（2026年、ノボホショコロトソ、CC BY 4.0、改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Municipal_Stadium_02.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1240",
       "edition": "update",
@@ -9753,56 +9838,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1245",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T12:45:00+09:00",
-      "markets": "",
-      "highlight": "日立、Sakana AIとサイバー防御で提携　重要インフラの脆弱性対策にAIを活用、セキュリティー売上高を30年代前半に5000億円へ",
-      "articles": [
-        {
-          "id": "2026-12-12-1245-01",
-          "category": "business",
-          "title": "日立、Sakana AIとサイバー防御で提携　重要インフラの脆弱性対策にAIを活用、セキュリティー売上高を30年代前半に5000億円へ",
-          "summary": "日立製作所は11日、AI開発のSakana AI（東京・港）とサイバー防御分野で提携すると発表しました。日経新聞によると、Sakana AIの専門モデル「Sakana Fugu Cyber」と日立の制御システムの知見を組み合わせ、金融システムや送配電設備などの重要インフラで、脆弱性の発見から影響分析、修復までを支援します。2027年春公開予定の新モデル「Sakana Sawara」でも協業し、国内で安全に運用できる「ソブリン（主権）AI」の基盤としての活用を検討します。\n\n日立はサイバーセキュリティー事業の売上高を30年代前半にも現在の約2倍の5000億円へ引き上げる目標を示し、専門人材も150人から500人に増やす計画です。同社は米アンソロピックや米オープンAIとも連携しており、用途に応じて各社のAIを使い分けて顧客に提供する構えです。重要インフラへのAI活用が、防御と国産AI基盤の両面で進む動きとして注目されます。",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC113CP0R11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-11T16:10:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "software"
-          ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4017724011122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.52&fp-y=0.3&h=630&w=1200&s=ed77e4c150379027fd995faa6622fa84"
-        },
-        {
-          "id": "2026-12-12-1245-02",
-          "category": "business",
-          "title": "スマホ端末の値引き「4万4000円上限」見直しへ　ドコモ・KDDI・ソフトバンクは緩和を要望、楽天モバイルは反対",
-          "summary": "総務省の専門委員会は12月1日、電気通信事業法第27条の3に基づく端末割引規制を議論し、現在は原則4万4000円までとされる上限の見直しが焦点になりました。ITmediaによると、ドコモは割引を12カ月に分割する案や、ARPU×営業利益率を毎月割り引く案を提示しました。KDDIは料金プランと連動した割引で、最大48カ月の割引期間に合理性があるとしています。\n\nソフトバンクは端末価格の上昇で現行上限では販売数量が下がると懸念し、海外では規制が少ないとして「原則規制なし」を提案しました。一方、楽天モバイルは通信と端末の一体提供に反対し、料金プランに連動させると不適切な勧誘や料金水準の上昇につながると主張しています。SIMのみ契約では、最大2万2000円の利益を最長1年で分割提供する見直しが2027年2月の施行を目指して準備されています。",
-          "sources": [
-            {
-              "name": "ITmedia Mobile",
-              "url": "https://www.itmedia.co.jp/mobile/articles/2612/10/news093.html"
-            },
-            {
-              "name": "ケータイ Watch",
-              "url": "https://k-tai.watch.impress.co.jp/docs/column/ishikawa/2161743.html"
-            }
-          ],
-          "publishedAt": "2026-12-10T19:26:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "imageUrl": "https://image.itmedia.co.jp/mobile/articles/2612/10/cover_news093.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9992,11 +10027,11 @@
     {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。トランプ氏は15日夜（米東部時間）に習近平国家主席を夕食会に招く予定です。 英国と中国の首脳も会談し、バーナム英首相は李強首相が1月に訪英する予定を明らかにしました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。トランプ氏は15日夜（米東部時間）に習近平国家主席を夕食会に招く予定です。 英国と中国の首脳も会談し、バーナム英首相は李強首相が1月に訪英する予定を明らかにしました。 トランプ氏は会場で高市首相と個別に接触しました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-15T08:50:00+09:00",
-      "articleCount": 16
+      "updatedAt": "2026-12-15T10:06:00+09:00",
+      "articleCount": 17
     },
     {
       "id": "ana-mileage-outage-dec-2026",
