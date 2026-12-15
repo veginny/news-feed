@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T01:38:50+09:00",
+  "updatedAt": "2026-12-16T02:04:24+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0204",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T02:04:24+09:00",
+      "markets": "",
+      "highlight": "ブラジル・カナダ・メキシコ、G20で貿易協力を強化　メキシコと米国の合意は見送り",
+      "articles": [
+        {
+          "id": "2026-12-16-0204-01",
+          "category": "world",
+          "title": "ブラジル・カナダ・メキシコ、G20で貿易協力を強化　メキシコと米国の合意は見送り",
+          "summary": "ブラジル、カナダ、メキシコの首脳は15日、米フロリダ州で開かれたG20首脳会議に合わせて会談し、貿易・投資の拡大に向けた協力枠組みを設けた。共同声明には重要鉱物や食料安全保障、気候変動などで連携する方針を盛り込んだ。ブラジルのルラ大統領は2027年に再び会談するとしている。\n\n一方、メキシコと米国はG20での暫定的な貿易合意を見送った。ロイターによると、メキシコのシェインバウム大統領は交渉を翌週に再開すると述べており、自動車や鉄鋼、アルミニウムへの米関税の引き下げが焦点だ。",
+          "publishedAt": "2026-12-16T00:15:12+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "mobility"
+          ],
+          "storyId": "g20-miami-2026",
+          "sources": [
+            {
+              "name": "ロイター：3カ国の協力枠組み",
+              "url": "https://www.reuters.com/world/americas/brazil-canada-mexico-agree-deepen-cooperation-after-g20-talks-2026-12-15/"
+            },
+            {
+              "name": "ロイター：米メキシコ貿易協議",
+              "url": "https://www.reuters.com/business/autos-transportation/mexico-leaves-g20-without-us-trade-deal-tariffs-weigh-manufacturers-2026-12-15/"
+            },
+            {
+              "name": "写真：シェインバウム氏とルラ氏（2025年G7／Ricardo Stuckert・ブラジル大統領府、CC BY-SA 2.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:17.06.2025_-_Encontro_com_Chefes_de_Estado_Durante_C%C3%BApula_do_G7_(54596592718).jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/17.06.2025_-_Encontro_com_Chefes_de_Estado_Durante_C%C3%BApula_do_G7_%2854596592718%29.jpg"
+        },
+        {
+          "id": "2026-12-16-0204-02",
+          "category": "business",
+          "title": "スペインのサンタンデール、IT部門の人員削減案を1952人に縮小　労組発表",
+          "summary": "スペインの銀行大手サンタンデールが、国内のIT部門で人員削減の対象を従来案の2308人から1952人に減らす修正案を示した。労組UGTが15日に明らかにした。\n\n修正後も対象は国内の関連部門の従業員約6600人の3割に当たる。労組は交渉でさらに対象者を減らすよう求める方針で、サンタンデールはロイターの取材にコメントを控えた。",
+          "publishedAt": "2026-12-15T23:42:00+09:00",
+          "topics": [],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/world-at-work/santander-reduces-proposed-job-cuts-tech-unit-below-2000-union-says-2026-12-15/"
+            },
+            {
+              "name": "Economía Digital",
+              "url": "https://www.economiadigital.es/empresas/santander-reduce-1-952-afectados-ere-filial-tecnologica.html"
+            },
+            {
+              "name": "写真：サンタンデールの本部地区（資料写真／Claudio Lobos、CC BY 2.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Ciudad_financiera_del_Santander_(8624411285).jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ciudad_financiera_del_Santander_%288624411285%29.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0138",
       "edition": "update",
@@ -11218,7 +11279,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T00:29:00+09:00",
-      "articleCount": 21
+      "articleCount": 22
     },
     {
       "id": "ukraine-ceasefire-attacks",
