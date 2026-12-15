@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:41:00+09:00",
+  "updatedAt": "2026-12-15T15:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1500",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T15:00:00+09:00",
+      "markets": "",
+      "highlight": "長崎・大村の女性殺害事件、二審も無罪　遺族は検察に上告求める",
+      "articles": [
+        {
+          "title": "長崎・大村の女性殺害事件、二審も無罪　遺族は検察に上告求める",
+          "category": "domestic",
+          "publishedAt": "2026-12-15T14:13:00+09:00",
+          "topics": [],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg/960px-Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg",
+          "summary": "福岡高裁が15日、長崎県大村市で2009年に同居女性を殺害した罪に問われた男性に二審でも無罪の判断を示したことを受け、遺族は検察に上告を求めました。長崎放送が15日午後、遺族のコメントを報じました。\n\n高裁は知人の証言の信用性などを踏まえ、男性を実行犯と認定するには合理的な疑いが残ると判断しました。検察側の控訴を棄却し、昨年9月の長崎地裁の無罪判決を支持しました。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2068782"
+            },
+            {
+              "name": "長崎放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3158118"
+            },
+            {
+              "name": "資料写真：福岡高裁、そらみみ／CC BY-SA 4.0（改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg"
+            }
+          ],
+          "id": "2026-12-15-1500-01"
+        },
+        {
+          "title": "福岡県の海外活動費問題、服部知事が刑事告発や返還請求の検討を表明",
+          "category": "domestic",
+          "publishedAt": "2026-12-15T12:20:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
+          "summary": "福岡県の服部誠太郎知事は15日の県議会で、海外活動を巡る公費の不適切な支出について、調査結果を踏まえ刑事告発や返還請求を検討する考えを示しました。県は、記録の残る過去5年分の海外活動について監査を求めています。\n\n読売新聞によると、県スポーツ局は2025年5月のカタールでの世界卓球選手権誘致を巡る不適切な支出を同年7月に把握していましたが、公表せず、第三者委員会にも報告していませんでした。この誘致活動では、約235万円が旅行会社への委託費に上乗せされるなどしていました。",
+          "sources": [
+            {
+              "name": "読売新聞（ライブドアニュース）",
+              "url": "https://news.livedoor.com/article/detail/33060853/"
+            },
+            {
+              "name": "RKB毎日放送",
+              "url": "https://newsdig.tbs.co.jp/articles/rkb/3156397"
+            },
+            {
+              "name": "資料写真：福岡県庁、Nkmr844／CC BY-SA 4.0（改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_Prefectural_Government_Building_2018.jpg"
+            }
+          ],
+          "id": "2026-12-15-1500-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1441",
       "edition": "update",
