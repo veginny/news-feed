@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T14:00:00+09:00",
+  "updatedAt": "2026-12-15T14:41:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -110,6 +110,81 @@
   ],
   "editions": [
     {
+      "id": "2026-12-15-1441",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T14:41:00+09:00",
+      "markets": "",
+      "highlight": "新潟のトキエア、民事再生法の適用を申請　運航は継続",
+      "articles": [
+        {
+          "category": "business",
+          "title": "新潟のトキエア、民事再生法の適用を東京地裁に申請　運航は継続、負債は約93億円",
+          "summary": "新潟空港を拠点とする地域航空会社トキエアは15日午前、臨時の取締役会を開き、民事再生法の適用を申請することを決めました。UX新潟テレビ21によりますと、同日中に東京地方裁判所へ申請する方針で、関係者によりますと負債総額は約93億円にのぼります。会社は来年3月末までの資金を確保しているとしており、運航は続けます。\n\n航空ニュースサイトのTRAICYによりますと、トキエアは15日に東京地裁へ申請し、受理されました。2026年3月期は24億2290万円の純損失を計上し、約29億円の債務超過となっていました。今後は新たなスポンサーの選定を進め、地元企業などにも支援を求めるということです。",
+          "sources": [
+            {
+              "name": "UX新潟テレビ21（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/94e11f2da10109a7e3f46e46be0a1bbb59cedb23"
+            },
+            {
+              "name": "TRAICY",
+              "url": "https://www.traicy.com/posts/20261215396475/"
+            }
+          ],
+          "publishedAt": "2026-12-15T14:32:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://www.traicy.com/wp-content/uploads/2024/01/BV_ATR72-600-1.jpg",
+          "id": "2026-12-15-1441-01"
+        },
+        {
+          "category": "domestic",
+          "title": "防衛費増額の財源内訳案、予算編成改革で7.5兆円　政府が自民党税調に提示",
+          "summary": "政府は15日、2027年度から31年度までの5年間の防衛費約66兆3千億円に向けた財源の内訳案を、自民党の税制調査会に示しました。共同通信によりますと、新たに必要となる16兆円程度の追加財源のうち、歳出や歳入を見直す予算編成改革で7兆5千億円程度を確保します。その内訳は、過去の防衛費の積み増しで実施した法人税増税などによる想定以上の税収増で4兆円弱、無駄な歳出の削減継続で4兆円弱、使われていない基金の国庫への返納などの一時的な税外収入で1兆円程度です。\n\nさらに、特別会計の剰余金などを集めた「防衛力強化資金」の残高からも3兆〜4兆円程度を活用します。産経新聞によりますと、税外収入の1兆円程度は、租税特別措置や基金を見直す「日本版DOGE」などの取り組みで賄う考えです。これらで賄いきれない分について、高市首相は法人税増税を含む新たな税制措置で対応する考えを示しています。",
+          "sources": [
+            {
+              "name": "共同通信（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/2190c183161bcfe8e2df4287c51600ef5470a14f"
+            },
+            {
+              "name": "産経新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/4616f8d814dc95317380e4127b3869d820e96d41"
+            }
+          ],
+          "publishedAt": "2026-12-15T14:34:00+09:00",
+          "topics": [
+            "politics",
+            "security"
+          ],
+          "storyId": "defense-budget-66t",
+          "id": "2026-12-15-1441-02"
+        },
+        {
+          "category": "domestic",
+          "title": "陸自隊員死亡、国民・玉木氏「文民統制に直結する深刻な問題」　公明・岡本氏も全容解明を要求",
+          "summary": "陸上自衛隊の3等陸尉が「私的な訓練」に参加して死亡した事件をめぐり、15日、野党の党首から防衛省や政府の情報伝達を問題視する声が相次ぎました。国民民主党の玉木代表は記者会見で、正しい情報が大臣に上がっていないのは極めて深刻な問題で、シビリアンコントロール（文民統制）に直結すると指摘しました。そのうえで、警察の捜査を待たずに高市首相や小泉防衛相が全容解明と再発防止策を進めるよう求め、事実関係を速やかに明らかにしなければ防衛費を増やすのは難しいとも述べました。\n\n公明党の岡本代表は、隊員が死亡した翌日に小泉防衛相が受けた最初の報告が「格闘技イベントに参加した後に死亡」という内容だったことについて、「全く嘘の理由で報告をされていた」と疑問を示しました。また、高市首相に約2か月半報告が上がっていなかった点を「大問題だ」と指摘し、事実関係をすべて明らかにするよう求めました。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/55aaf9cea85e1e49207aabb13baac0d571807bbd"
+            },
+            {
+              "name": "FNNプライムオンライン（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/8904712d4ac8a6fc713a6f61d021c807f9773356"
+            }
+          ],
+          "publishedAt": "2026-12-15T14:36:00+09:00",
+          "topics": [
+            "politics",
+            "security"
+          ],
+          "storyId": "gsdf-matsumoto-private-training",
+          "id": "2026-12-15-1441-03"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-1400",
       "edition": "update",
       "title": "ニュース更新",
@@ -183,20 +258,20 @@
       "articles": [
         {
           "category": "domestic",
-          "title": "多摩動物公園でオオカミ1頭が逃走　園内にとどまり職員が捕獲作業、けが人なし",
-          "summary": "東京・日野市の多摩動物公園で15日午前、タイリクオオカミ1頭が展示場所から逃げ出しました。警視庁によりますと、午前11時55分ごろ、園の職員から「オオカミが逃げた」と110番通報がありました。園によりますと、オオカミは園の外には出ておらず、園内にとどまっているということです。\n\n園は安全確保のため来園者全員を退避させ、職員が捕獲作業を進めています。15日午後1時すぎの時点で、けが人は確認されていません。",
+          "title": "多摩動物公園でオオカミ1頭が一時逃走　約1時間後に園内で捕獲、けが人なし",
+          "summary": "東京・日野市の多摩動物公園で15日、タイリクオオカミ1頭が展示場所から逃げ出し、約1時間後に園内で捕獲されました。テレビ朝日によりますと、午前11時半ごろ飼育員がオオカミの逃走を確認し、警視庁によりますと午前11時55分ごろ、園の職員から「オオカミが逃げた」と110番通報がありました。オオカミは園の外には出ておらず、園が管理するエリアに一時とどまっていたということです。\n\n産経新聞によりますと、オオカミは午後0時55分ごろに捕獲されました。園は来園者を退避させて閉園し、けが人は確認されていません。この動物園では去年12月にもオオカミ1頭が一時逃げ出し、園内で捕獲されています。",
           "sources": [
             {
               "name": "NHKニュース",
               "url": "https://news.web.nhk/newsweb/na/nd-20261215de91758"
             },
             {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2068816"
+              "name": "産経新聞（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/3c339067b761eb50390919a6011f685e9dc32351"
             },
             {
-              "name": "テレビ朝日（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17133716"
+              "name": "テレビ朝日（Yahoo!ニュース）",
+              "url": "https://news.yahoo.co.jp/articles/636923b2c2fc32f8aa5d08e65a5cf2d1608d2037"
             }
           ],
           "publishedAt": "2026-12-15T12:44:00+09:00",
@@ -9522,339 +9597,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1440",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T14:40:00+09:00",
-      "markets": "",
-      "highlight": "エヌビディア、地域クラウド向けAIシステムの所有権を保持へ　対中流出対策で実質リース型に、最新「ベラ・ルービン」から適用",
-      "articles": [
-        {
-          "category": "tech",
-          "title": "エヌビディア、地域クラウド向けAIシステムの所有権を保持へ　対中流出対策で実質リース型に、最新「ベラ・ルービン」から適用",
-          "summary": "米エヌビディアのジェンスン・ファンCEOは10日（米国時間）、米下院情報委員会の非公開公聴会向けに用意した声明で、地域クラウド事業者に提供するAIシステムについて、同社が耐用期間を通じて所有権を保持する新たな枠組みを採ると明らかにしました。同社は定期的な現地検査と、GPUの識別・所在を確認する「Fleet Intelligence」の導入、利用者（エンドユーザー）の開示、必要な米商務省の許可取得をクラウド事業者に求めます。最新世代の「ベラ・ルービン」から、直ちにこの枠組みでのみ提供するとしています。\n\nファン氏は声明で、同社製チップが中国に流出した事案を認めたうえで、「所有していないシステムはクラウド事業者が転売できない」と述べ、司法省が摘発した「メガスピード」をめぐる問題への対応になると説明しました。米司法省は今週、同社のサーバーを中国向けに転用する共謀の罪で3人を起訴したと報じられています。韓国メディアは、小規模クラウド事業者の初期投資負担が減る一方、サムスン電子やSKハイニックスのメモリー需要の見通しには不確実性もあると伝えており、今後は米議会や商務省との調整が注目されます。",
-          "sources": [
-            {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-            },
-            {
-              "name": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin"
-            },
-            {
-              "name": "朝鮮日報（英語版）",
-              "url": "https://www.chosun.com/english/industry-en/2026/12/12/Q7ULHBKRJVF47NOAAEE3IN6AWU/"
-            },
-            {
-              "name": "Semiconductor Engineering",
-              "url": "https://semiengineering.com/chip-industry-week-in-review-167/"
-            }
-          ],
-          "publishedAt": "2026-12-12T00:45:00+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "security"
-          ],
-          "id": "2026-12-12-1440-01",
-          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200"
-        },
-        {
-          "category": "world",
-          "title": "中国の探査機「天問2号」、小惑星カモオアレワで試料採取　日米に続き3カ国目、帰還カプセルは2027年11月に地球へ",
-          "summary": "中国国家航天局（CNSA）は、探査機「天問2号」が5日に地球近傍の小惑星「カモオアレワ（2016 HO3）」の表面から試料を採取したと発表しました。直径約20メートルのこの天体は地球の準衛星として知られ、探査機は自転に合わせて降下し、ブラシと高速ガス噴射で物質を集めて再上昇したと伝えられています。小惑星の試料回収は、日本の「はやぶさ」「はやぶさ2」、米国の「オシリス・レックス」に続く3カ国目です。\n\n米メディアのユニバース・トゥデイによると、探査機は今後数カ月観測を続け、来年4月に帰路につき、2027年11月の地球近傍通過時に試料カプセルを分離する予定です。その後は主小惑星帯の活動小惑星311P/パンスターズへ向かい、2035年の到着を目指します。カモオアレワは月から飛び出した破片との説があり、試料の分析でその起源が明らかになるか注目されます。",
-          "sources": [
-            {
-              "name": "Universe Today",
-              "url": "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next"
-            },
-            {
-              "name": "新華社（日本語）",
-              "url": "https://jp.news.cn/20261205/56442b4a2561478f989ad310defd7f96/c.html"
-            },
-            {
-              "name": "sorae",
-              "url": "https://sorae.info/space/20261207-tianwen-2.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T11:05:00+09:00",
-          "topics": [
-            "space",
-            "science",
-            "china"
-          ],
-          "id": "2026-12-12-1440-02",
-          "imageUrl": "https://www.universetoday.com/article_images/tianwen2_20261211_234918.jpg"
-        },
-        {
-          "category": "domestic",
-          "title": "なでしこジャパン、女子W杯2027はG組でオランダ・メキシコ・アルジェリアと同組　初戦は6月28日のメキシコ戦",
-          "summary": "2027年サッカー女子ワールドカップ（ブラジル、6月24日開幕）の1次リーグ組み合わせ抽選会が11日（日本時間12日）、リオデジャネイロで行われ、FIFAランク5位のなでしこジャパンはG組に入り、オランダ（同9位）、メキシコ（同28位）、アルジェリア（同73位）と同組になりました。日本はポット1に入っていました。\n\n日本サッカー協会（JFA）などによると、日程は6月28日にメキシコ、7月3日にオランダ、7月8日にアルジェリアとの対戦です。スポーツ報知によると、過去の対戦成績はオランダに4勝1分け4敗、メキシコに8勝1分け1敗で、アルジェリアとは初対戦になります。日本は2011年ドイツ大会以来の優勝を目指しており、前回2023年大会は8強でした。",
-          "sources": [
-            {
-              "name": "スポーツ報知",
-              "url": "https://hochi.news/articles/20261212-OHT1T51004.html"
-            },
-            {
-              "name": "日本サッカー協会（JFA）",
-              "url": "https://jfa.jp/nadeshikojapan/womensworldcup2027/news/00037154/"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3151110"
-            }
-          ],
-          "publishedAt": "2026-12-12T02:40:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "id": "2026-12-12-1440-03",
-          "imageUrl": "https://hochi.news/images/2026/12/12/20261212-OHT1I51013-C.jpg"
-        },
-        {
-          "category": "domestic",
-          "title": "プロ野球、オフの戦力外・移籍が相次ぐ　オリックスが楽天戦力外の入江大樹を育成獲得、日本ハムは清宮虎多朗と育成再契約",
-          "summary": "オリックスは12日、楽天を戦力外となった入江大樹内野手（24）を育成選手として獲得したと発表しました。背番号は133で、一塁から三塁まで守れるユーティリティー選手です。2020年ドラフト5位で楽天に入団し、今季は自己最多の17試合に出場して打率2割8厘でした。球団本部長は「内野を全部守れる貴重な選手」と評価しています。\n\n日本ハムも同日、今オフに戦力外となっていた最速161キロ右腕の清宮虎多朗投手（26）と育成選手契約を結んだと発表し、背番号は115です。同投手は今年7月に支配下登録され、8月に2年ぶりの1軍登板を果たしていました。このほか、現役ドラフトで中日から移籍したオリックスの仲地礼亜投手は背番号67で入団会見を行い、広島からFAで加入したソフトバンクの森下暢仁投手も12日に入団会見に臨むなど、各球団の来季に向けた陣容づくりが進んでいます。",
-          "sources": [
-            {
-              "name": "日刊スポーツ（入江）",
-              "url": "https://www.nikkansports.com/baseball/news/202612120000488.html"
-            },
-            {
-              "name": "日刊スポーツ（清宮）",
-              "url": "https://www.nikkansports.com/baseball/news/202612120000645.html"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261212-4XO57GZF2VJF3AMGLNPMTKA4FE/"
-            },
-            {
-              "name": "サンスポ",
-              "url": "https://www.sanspo.com/sports/baseball/npb/"
-            }
-          ],
-          "publishedAt": "2026-12-12T13:48:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "id": "2026-12-12-1440-04",
-          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612120000488-w500_0.jpg"
-        },
-        {
-          "category": "business",
-          "title": "首都圏の中古マンション、成約件数は8カ月連続減・価格は7カ月連続下落　東京23区では値下げしても売れにくい状況",
-          "summary": "東日本不動産流通機構（レインズ）が10日に発表した2026年11月の首都圏中古マンション市場動向によると、成約件数は3,386件で前年同月比23.7％減と8カ月連続で前年を下回りました。1戸あたり平均成約価格は4,752万円（同8.7％下落）、1平方メートルあたり単価は75万800円（同8.7％下落）で、いずれも7カ月連続の下落です。一方、新規登録は1万9,276件（同31.4％増）、在庫は5万6,074件（同29.9％増）と積み上がっています。\n\n12日にはマイナビニュースが、マンションリサーチの調査として、東京23区で売出価格の値下げ率が都心5区だけでなく周辺18区でも上昇し、販売日数も長期化していると報じました。足立区や江戸川区でも在庫が増加に転じており、同調査は住宅ローン金利の上昇や購入者の借入可能額との乖離、価格下落への警戒感が取引を抑えている可能性を指摘しています。今後の市況の行方が注目されます。",
-          "sources": [
-            {
-              "name": "東京都宅建協会（レインズ発表の紹介）",
-              "url": "https://www.tokyo-takken.or.jp/re-port/83600"
-            },
-            {
-              "name": "マイナビニュース",
-              "url": "https://news.mynavi.jp/premium/article/20261212-5471939/"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:00:00+09:00",
-          "topics": [
-            "real_estate"
-          ],
-          "id": "2026-12-12-1440-05",
-          "imageUrl": "https://news.mynavi.jp/premium/article/20261212-5471939/ogp_images/ogp.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-1425",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T14:25:00+09:00",
-      "markets": "",
-      "highlight": "FRBのウォラー理事、トランプ氏の利下げ要請メールを「読んで削除した」　FOMCの判断に影響なしと説明",
-      "articles": [
-        {
-          "id": "2026-12-12-1425-01",
-          "category": "markets",
-          "title": "FRBのウォラー理事、トランプ氏の利下げ要請メールを「読んで削除した」　FOMCの判断に影響なしと説明",
-          "summary": "米連邦準備制度理事会（FRB）のウォラー理事は11日、トランプ大統領が連邦公開市場委員会（FOMC）の前に利下げを求めて理事らへ送ったメールを受け取ったと認め、「読んで削除した」と述べました。American Bankerによると、ウォラー氏はメールの内容は大統領のこれまでの主張を繰り返したもので、委員会の決定に影響はなかったと説明しています。共同通信も同日、金利見通しへの影響はないとの見方を伝えています。\n\n背景には、FRBが今月のFOMCで来年も利上げ姿勢を示した一方、大統領は一貫して利下げを求めてきたという構図があります。中央銀行の独立性と政権の働きかけをめぐる議論は市場でも注目されており、今後のFRB高官の発言や、来週以降の金融政策をめぐる報道が焦点になります。",
-          "sources": [
-            {
-              "name": "American Banker",
-              "url": "https://www.americanbanker.com/news/fed-s-waller-says-trump-email-didn-t-change-rate-outlook"
-            },
-            {
-              "name": "Bloomberg Law",
-              "url": "https://news.bloomberglaw.com/international-trade/feds-waller-says-he-read-trumps-email-and-then-deleted-it-1"
-            },
-            {
-              "name": "西日本新聞（共同通信配信）",
-              "url": "https://www.nishinippon.co.jp/today/"
-            }
-          ],
-          "publishedAt": "2026-12-12T11:41:00+09:00",
-          "topics": [
-            "rates_fx",
-            "us",
-            "politics"
-          ],
-          "imageUrl": "https://www.americanbanker.com/wp-content/uploads/sites/4/2025/08/391603461.jpg?resize=1200,630"
-        },
-        {
-          "id": "2026-12-12-1425-02",
-          "category": "world",
-          "title": "トランプ氏、米で拘束のロシア国営テレビ記者の釈放を決定　プーチン氏が明らかに、ICEの収容者データベースから名前が消える",
-          "summary": "ロシアのプーチン大統領は10日、トランプ米大統領から、今月2日に米国土安全保障省に拘束されたロシア第1チャンネルのミハイル・アキンチェンコ記者を釈放する決定をしたと伝えられたと語りました。キーウ・インディペンデントによると、ロシア外務省は拘束を「挑発」「違法」と非難し、報復措置を警告していました。その後、ロシアの報道機関は、記者の名前が米移民税関執行局（ICE）の収容者データベースから消えたと伝えています。\n\n米当局は拘束の理由を公表しておらず、ICEが関与していることから入管法違反の可能性が指摘されています。プーチン氏は、ロシアが米国民を条件なしで釈放した対応への「相互的な措置」だと説明しました。トランプ氏は11日、プーチン氏との電話協議で年末年始の一時停戦と捕虜交換でも合意したと発表しており、米ロ間の対話が続く中での動きとして注目されます。",
-          "sources": [
-            {
-              "name": "Kyiv Independent",
-              "url": "https://kyivindependent.com/trump-to-release-russian-state-tv-reporter-detained-in-us-putin-says/"
-            },
-            {
-              "name": "Anadolu Agency",
-              "url": "https://aa.com.tr/en/eurasia/putin-says-trump-has-agreed-to-release-detained-russian-journalist-in-us/4156424"
-            },
-            {
-              "name": "PBS NewsHour",
-              "url": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month"
-            }
-          ],
-          "publishedAt": "2026-12-12T10:51:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2308443580_20261211-183613.jpg"
-        },
-        {
-          "id": "2026-12-12-1425-03",
-          "category": "business",
-          "title": "EU環境相理事会、排出量取引制度（ETS）改革で合意できず　イタリアやポーランドなどが議長国案に反対",
-          "summary": "EUの環境相理事会は11日、域内の排出量取引制度（ETS）の見直しをめぐり、アイルランド議長国の妥協案での合意に至りませんでした。Euronewsによると、議長国は4回にわたり調整を試みましたが、イタリアが反対し、ヴィシェグラード・グループ（ポーランドなど）、ギリシャ、ルーマニアも同調しました。主な争点は、エネルギー多消費産業への無償排出枠をどの速さで減らすか、枠を維持するための条件、炭素収入の使途の管理です。\n\nイタリアのピケット・フラティン環境・エネルギー相は、制度が「脱工業化」につながってはならないと主張しました。同国では電気料金の高騰で重工業の生産が来年1月15日まで止まっています。一方、フランスとオランダは無償枠の拡大が制度や産業転換の財源を弱めると警告しました。交渉は来年から議長国を務めるリトアニアに引き継がれ、欧州議会が16日に予定していた本会議採決も、中道右派の欧州人民党（EPP）内の反発で延期されています。",
-          "sources": [
-            {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
-            },
-            {
-              "name": "EU理事会",
-              "url": "https://www.consilium.europa.eu/en/meetings/env/2026/12/11/"
-            },
-            {
-              "name": "ロイター（Devdiscourse配信）",
-              "url": "https://www.devdiscourse.com/article/international/4020312-eu-ministers-fail-to-reach-deal-on-revision-of-carbon-market"
-            }
-          ],
-          "publishedAt": "2026-12-12T08:51:00+09:00",
-          "topics": [
-            "energy",
-            "politics"
-          ],
-          "imageUrl": "https://images.euronews.com/articles/stories/10/03/07/84/1200x675_cmsv2_32ae59e5-e002-5af9-9232-f89dd0dd6171-10030784.jpg"
-        },
-        {
-          "id": "2026-12-12-1425-04",
-          "category": "domestic",
-          "title": "日中韓文化相会合、2024年を最後に途絶える　高市首相の台湾有事発言をきっかけとした日中関係の悪化が背景",
-          "summary": "日本、中国、韓国の文化担当閣僚が文化交流の拡大を話し合う「日中韓文化相会合」が、2024年を最後に開かれていません。西日本新聞（共同通信配信）は12日、高市早苗首相の台湾有事をめぐる発言をきっかけとした日中関係の悪化が背景にあるとして、再開が長引くとの懸念を伝えました。\n\n日本経済新聞などの報道によると、2025年11月にマカオで予定されていた会合について、中国側は首相の発言が「3国協力の基盤と雰囲気を壊した」として日本に延期を通知し、「当面開催しない」としていました。日中韓の枠組みは首脳級や閣僚級の会合が相次いで滞っており、再開の時期は示されていません。日本政府は対話の窓口は開いているとの立場ですが、双方の主張には隔たりがあります。",
-          "sources": [
-            {
-              "name": "西日本新聞（共同通信配信）",
-              "url": "https://www.nishinippon.co.jp/item/1571077/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUD207P70Q5A121C2000000/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOGM208D00Q5A121C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-12T13:16:00+09:00",
-          "topics": [
-            "diplomacy",
-            "china",
-            "politics"
-          ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO2248242020112025000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=4d748f6fcc5f1494059dd0c8aa9c8559"
-        },
-        {
-          "id": "2026-12-12-1425-05",
-          "category": "domestic",
-          "title": "武豊騎手がJRA通算4700勝　史上初、57歳で達成　阪神2Rのスマートソラーレで",
-          "summary": "日本中央競馬会（JRA）の武豊騎手（57）が12日、阪神競馬場の第2レース（2歳未勝利・芝1400m）でスマートソラーレに騎乗して勝ち、JRA史上初となる通算4700勝を達成しました。産経新聞によると、通算2万6012戦目での到達です。\n\n武騎手は1987年3月1日に初騎乗し、同月7日に初勝利を挙げました。来年3月で58歳になります。「40年かけて一つ一つ積み重ねてきた数字なので非常にうれしい。多くの馬と人に恵まれ、周りに助けられてここまで来た。もっともっと伸ばしていきたい」と話しました。日刊スポーツによると、勝利後には「これも通過点」との趣旨のコメントも出ています。",
-          "sources": [
-            {
-              "name": "産経新聞",
-              "url": "https://www.sankei.com/article/20261212-L5W7NUYKD5JJJCTNYHBFQAHLMI/"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/keiba/news/202612120000453.html"
-            },
-            {
-              "name": "netkeiba",
-              "url": "https://news.netkeiba.com/?no=351791&pid=news_view"
-            }
-          ],
-          "publishedAt": "2026-12-12T12:06:00+09:00",
-          "topics": [],
-          "imageUrl": "https://www.sankei.com/resizer/v2/I6FTEJ4UBRMCPBWMESFY7YWHNA.jpg?auth=f6a61a78897e3bfc980a5847538ca3b850191e4c4a668a5e1930bbea2ba1d0f6&quality=50&focal=2483%2C925&width=1200&height=675"
-        },
-        {
-          "id": "2026-12-12-1425-06",
-          "category": "tech",
-          "title": "「The Game Awards 2026」で新作発表が相次ぐ　『The Duskbloods』は2027年3月18日発売、『アーマード・コア』新作も2027年に",
-          "summary": "米ロサンゼルスで開かれたゲームの祭典「The Game Awards 2026」では、多数の新作が発表されました。ゲームニュースのまとめサイト「カンソクジョ」によると、フロム・ソフトウェアの新作『The Duskbloods』は2027年3月18日発売で、『Injustice 3』は同年4月27日、『ロード オブ ザ フォールン II』は4月30日の発売です。『バイオハザード RE:ベロニカ』は2027年秋発売と伝えられています。\n\nPlayStation.Blogは、バンダイナムコの『ARMORED CORE PRISONER'S VIGIL』が2027年にPS5で発売されると紹介し、『Back 4 Blood 2』は2027年5月27日発売予定としています。スクウェア・エニックスは『キングダム ハーツIV』の最新トレーラーを公開し、2027年後期の発売予定を示しました。2027年に向けて大型タイトルが集中する構図で、年明け以降の発売スケジュールに注目が集まります。",
-          "sources": [
-            {
-              "name": "PlayStation.Blog",
-              "url": "https://blog.ja.playstation.com/2026/12/11/20261211-tga-2026-recap-o/"
-            },
-            {
-              "name": "カンソクジョ",
-              "url": "https://kansokujo.pompopo.com/2026/12/12/am"
-            },
-            {
-              "name": "スクウェア・エニックス",
-              "url": "https://www.jp.square-enix.com/kingdom/information/game/18489.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T07:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "imageUrl": "https://blog.ja.playstation.com/tachyon/sites/7/2026/12/002e2adb256c97d015220ba1a4451de736c0c739.jpg"
-        },
-        {
-          "id": "2026-12-12-1425-07",
-          "category": "markets",
-          "title": "ビットコイン、12日は4万7000ドル台で反発　前日比1〜2％高、国内では770万円前後",
-          "summary": "暗号資産ビットコインは12日、米ドル建てで4万7400〜4万7600ドル前後で推移し、24時間で1〜2％上昇しました。CoinMarketCapによると日本円では1BTCあたり約765万円で、MONEY BOXは午後1時50分時点で国内取引所の価格を768万円前後（前日終値は753万円台）としています。\n\n価格サイトKinzanのデータでは、9日の終値は5万ドル超でしたが、10日には4万6900ドル台まで下げ、その後は4万7000ドル前後で推移しています。11日には米CPI後のFRB追加利上げ観測やドル高・金利上昇を受けて4万8000ドルを割り込んでいました。足元は小幅な戻りにとどまっており、来週の日銀会合や米金利の動向が引き続き材料となります。",
-          "sources": [
-            {
-              "name": "CoinMarketCap",
-              "url": "https://coinmarketcap.com/ja/converter/bitcoin/jpy/"
-            },
-            {
-              "name": "MONEY BOX",
-              "url": "https://moneybox.jp/virtualmoney/detail.php?u=bitcoin"
-            },
-            {
-              "name": "Kinzan",
-              "url": "https://kinzan.io/markets/crypto/btc-usd/"
-            }
-          ],
-          "publishedAt": "2026-12-12T13:50:00+09:00",
-          "topics": [
-            "crypto",
-            "rates_fx"
-          ],
-          "imageUrl": "https://s2.coinmarketcap.com/static/cloud/img/splash_600x315_1.png?_=a8f187a"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10024,6 +9766,24 @@
   ],
   "stories": [
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸自隊員が死亡し、長野県警が経緯を捜査している。防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。",
+      "category": "domestic",
+      "updatedAt": "2026-12-15T14:36:00+09:00",
+      "articleCount": 6,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
+      "id": "defense-budget-66t",
+      "title": "防衛費66.3兆円と財源議論",
+      "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。政府は15日、追加で必要な16兆円程度の財源のうち、予算編成改革で7.5兆円程度を確保し、防衛力強化資金の残高からも3兆〜4兆円程度を充てる内訳案を自民党税調に示しました。賄いきれない分は法人税増税を含む税制措置で対応する考えです。",
+      "category": "domestic",
+      "updatedAt": "2026-12-15T14:34:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
+    },
+    {
       "id": "sadamisaki-training-plane-crash",
       "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落し、海底の機内で乗員3人が確認された。安否は分かっておらず、17日から機体の引き揚げ作業が行われる予定だ。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
@@ -10040,15 +9800,6 @@
       "updatedAt": "2026-12-15T11:58:00+09:00",
       "articleCount": 11,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自隊員が死亡し、長野県警が経緯を捜査している。信越放送は企画側に数万円の受講料が支払われていた可能性を報じた。防衛省は隊員の私的活動を巡る特別防衛監察を指示した。",
-      "category": "domestic",
-      "updatedAt": "2026-12-15T11:30:00+09:00",
-      "articleCount": 5,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "ana-mileage-outage-dec-2026",
@@ -10139,15 +9890,6 @@
       "updatedAt": "2026-12-14T18:06:00+09:00",
       "articleCount": 3,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
-    },
-    {
-      "id": "defense-budget-66t",
-      "title": "防衛費66.3兆円と財源議論",
-      "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。追加で必要な財源の一部は歳出改革などでまかない、残りは法人課税を含む税制措置を来年末に向けて検討するとしています。与野党からは財源や規模をめぐり、評価や懸念の声が出ています。",
-      "category": "domestic",
-      "updatedAt": "2026-12-14T10:46:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
       "id": "us-stopgap-budget",
