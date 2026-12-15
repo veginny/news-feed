@@ -161,7 +161,8 @@
             "us"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T162959Z_1_LYNXNPEMBE1Q5_RTROPTP_3_USA-HEALTH-FDA.JPG",
-          "id": "2026-12-16-0245-01"
+          "id": "2026-12-16-0245-01",
+          "importance": 2
         },
         {
           "category": "business",
@@ -191,7 +192,8 @@
             "us"
           ],
           "imageUrl": "https://cdn.sanity.io/images/0vv8moc6/biopharn/d8164a0bc4e06b9cd76eadc50e91cfbe4ea3d1cb-1280x720.jpg?w=1200&fit=max&q=75&fm=jpg",
-          "id": "2026-12-16-0245-02"
+          "id": "2026-12-16-0245-02",
+          "importance": 1
         }
       ]
     },
@@ -228,7 +230,8 @@
             "us"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T163520Z_1_LYNXNPEMBE1QM_RTROPTP_3_G20-SUMMIT.JPG",
-          "id": "2026-12-16-0225-01"
+          "id": "2026-12-16-0225-01",
+          "importance": 3
         },
         {
           "category": "tech",
@@ -249,7 +252,8 @@
             "ai",
             "startups"
           ],
-          "id": "2026-12-16-0225-02"
+          "id": "2026-12-16-0225-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -271,7 +275,8 @@
             "startups"
           ],
           "imageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8_WJsEVGn84/v1/1200x857.jpg",
-          "id": "2026-12-16-0225-03"
+          "id": "2026-12-16-0225-03",
+          "importance": 1
         }
       ]
     },
@@ -309,7 +314,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:17.06.2025_-_Encontro_com_Chefes_de_Estado_Durante_C%C3%BApula_do_G7_(54596592718).jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/17.06.2025_-_Encontro_com_Chefes_de_Estado_Durante_C%C3%BApula_do_G7_%2854596592718%29.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/17.06.2025_-_Encontro_com_Chefes_de_Estado_Durante_C%C3%BApula_do_G7_%2854596592718%29.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0204-02",
@@ -332,7 +338,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ciudad_financiera_del_Santander_(8624411285).jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ciudad_financiera_del_Santander_%288624411285%29.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ciudad_financiera_del_Santander_%288624411285%29.jpg",
+          "importance": 1
         }
       ]
     },
@@ -370,7 +377,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/6/1200x/img_f6a6d14bfa82a9c1826913b526ee477f43603.jpg",
-          "id": "2026-12-16-0138-01"
+          "id": "2026-12-16-0138-01",
+          "importance": 2
         }
       ]
     },
@@ -402,7 +410,8 @@
             }
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?w=1024",
-          "id": "2026-12-16-0124-01"
+          "id": "2026-12-16-0124-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -422,7 +431,8 @@
               "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/"
             }
           ],
-          "id": "2026-12-16-0124-02"
+          "id": "2026-12-16-0124-02",
+          "importance": 1
         }
       ],
       "publishedAt": "2026-12-16T01:24:00+09:00"
@@ -459,7 +469,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Berlaymont_EU_Building-Brussels.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Berlaymont_EU_Building-Brussels.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0102-02",
@@ -484,7 +495,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Sata_Melfi.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sata_Melfi.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sata_Melfi.jpg",
+          "importance": 1
         }
       ]
     },
@@ -517,7 +529,8 @@
             "health"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/6/1200x/img_76383f3ab944a4e862ab6d6d5bafb9bc53438.jpg",
-          "id": "2026-12-16-0038-01"
+          "id": "2026-12-16-0038-01",
+          "importance": 2
         }
       ]
     },
@@ -550,7 +563,8 @@
             }
           ],
           "imageUrl": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1758109986/direct/Irregular_founders._credit_-_Ben_Hakim_zk7lv9.jpg",
-          "id": "2026-12-16-0024-01"
+          "id": "2026-12-16-0024-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -571,7 +585,8 @@
               "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
             }
           ],
-          "id": "2026-12-16-0024-02"
+          "id": "2026-12-16-0024-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -592,7 +607,8 @@
               "url": "https://www.voiceoverherald.com/elevenlabs-dubbing-v2-5-sings-90-languages-original-voice/"
             }
           ],
-          "id": "2026-12-16-0024-03"
+          "id": "2026-12-16-0024-03",
+          "importance": 1
         }
       ]
     },
@@ -630,7 +646,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:P20250808DT-1341_President_Donald_Trump_signs_a_trilateral_joint_declaration_with_President_Ilham_Aliyev_of_Azerbaijan_and_Prime_Minister_Nikol_Pashinyan_of_Armenia.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/P20250808DT-1341_President_Donald_Trump_signs_a_trilateral_joint_declaration_with_President_Ilham_Aliyev_of_Azerbaijan_and_Prime_Minister_Nikol_Pashinyan_of_Armenia.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/P20250808DT-1341_President_Donald_Trump_signs_a_trilateral_joint_declaration_with_President_Ilham_Aliyev_of_Azerbaijan_and_Prime_Minister_Nikol_Pashinyan_of_Armenia.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0004-02",
@@ -655,7 +672,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Seiji_Kihara_20230127am.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Seiji_Kihara_20230127am.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Seiji_Kihara_20230127am.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0004-03",
@@ -680,7 +698,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_Building.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Federal_Reserve_Bank_of_New_York_Building.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Federal_Reserve_Bank_of_New_York_Building.jpg",
+          "importance": 1
         }
       ]
     },
@@ -712,7 +731,8 @@
             "politics"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/a/1200x/img_ba09e54c1654087df208a745404b942756699.jpg",
-          "id": "2026-12-15-2344-01"
+          "id": "2026-12-15-2344-01",
+          "importance": 1
         },
         {
           "category": "business",
@@ -734,7 +754,8 @@
             "stocks"
           ],
           "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-truth-social-phone.jpg?ve=1&tl=1",
-          "id": "2026-12-15-2344-02"
+          "id": "2026-12-15-2344-02",
+          "importance": 1
         }
       ]
     },
@@ -766,7 +787,8 @@
             }
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE1FR_L.jpg",
-          "id": "2026-12-15-2327-01"
+          "id": "2026-12-15-2327-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -788,7 +810,8 @@
             }
           ],
           "imageUrl": "https://content-media.investing.com/news/Kyndryl_800x533_L_1797342737.jpg",
-          "id": "2026-12-15-2327-02"
+          "id": "2026-12-15-2327-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -809,7 +832,8 @@
             }
           ],
           "imageUrl": "https://www.businessinsurance.com/wp-content/uploads/2026/12/MetLife-building.jpeg",
-          "id": "2026-12-15-2327-03"
+          "id": "2026-12-15-2327-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -830,7 +854,8 @@
               "url": "https://www.investing.com/news/company-news/arrow-electronics-partners-with-google-cloud-to-expand-ai-for-smbs-93CH-5087634"
             }
           ],
-          "id": "2026-12-15-2327-04"
+          "id": "2026-12-15-2327-04",
+          "importance": 1
         }
       ]
     },
@@ -867,7 +892,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/US_Dept_of_Labor.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/US_Dept_of_Labor.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-15-2306-02",
@@ -893,7 +919,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Land_Rover_DEFENDER_110_SE_EXPLORER_PACK_(L663)_front.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Land_Rover_DEFENDER_110_SE_EXPLORER_PACK_%28L663%29_front.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Land_Rover_DEFENDER_110_SE_EXPLORER_PACK_%28L663%29_front.jpg",
+          "importance": 1
         }
       ]
     },
@@ -924,7 +951,8 @@
             "diplomacy"
           ],
           "storyId": "ukraine-ceasefire-attacks",
-          "id": "2026-12-15-2241-01"
+          "id": "2026-12-15-2241-01",
+          "importance": 3
         },
         {
           "category": "markets",
@@ -950,7 +978,8 @@
           ],
           "storyId": "iran-war-hormuz-oil",
           "imageUrl": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/2026-12-15-oil-price-today-crude-oil-tanker-port-arthur-texas-featured.jpg",
-          "id": "2026-12-15-2241-02"
+          "id": "2026-12-15-2241-02",
+          "importance": 2
         }
       ]
     },
@@ -981,7 +1010,8 @@
             }
           ],
           "imageUrl": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
-          "id": "2026-12-15-2225-01"
+          "id": "2026-12-15-2225-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -1001,7 +1031,8 @@
               "url": "https://www.anthropic.com/research/employment-at-anthropic"
             }
           ],
-          "id": "2026-12-15-2225-02"
+          "id": "2026-12-15-2225-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1022,7 +1053,8 @@
             }
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0YB_L.jpg",
-          "id": "2026-12-15-2225-03"
+          "id": "2026-12-15-2225-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1043,7 +1075,8 @@
             }
           ],
           "imageUrl": "https://www.apple.com/newsroom/images/2026/12/apple-begins-mac-mini-final-assembly-in-houston/article/Apple-Mac-mini-Houston-Advanced-Manufacturing-Center_big.jpg.large.jpg",
-          "id": "2026-12-15-2225-04"
+          "id": "2026-12-15-2225-04",
+          "importance": 1
         }
       ]
     },
@@ -1078,7 +1111,8 @@
             }
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
-          "id": "2026-12-15-2159-01"
+          "id": "2026-12-15-2159-01",
+          "importance": 2
         },
         {
           "title": "EUの太陽光発電、新設容量は2026年に69.2GW　前年比0.1％増にとどまる",
@@ -1103,7 +1137,8 @@
             }
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Solarpark_Anzing.jpg/960px-Solarpark_Anzing.jpg",
-          "id": "2026-12-15-2159-02"
+          "id": "2026-12-15-2159-02",
+          "importance": 1
         },
         {
           "title": "英国、南スーダンの和平を妨げた疑いで4人に制裁",
@@ -1128,7 +1163,8 @@
             }
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Juba_City.jpg/960px-Juba_City.jpg",
-          "id": "2026-12-15-2159-03"
+          "id": "2026-12-15-2159-03",
+          "importance": 1
         }
       ]
     },
@@ -1160,7 +1196,8 @@
             "diplomacy"
           ],
           "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026121501001932.-.-.CI0003.jpg?itok=Rv9ZdERE",
-          "id": "2026-12-15-2145-01"
+          "id": "2026-12-15-2145-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -1185,7 +1222,8 @@
             "security",
             "software"
           ],
-          "id": "2026-12-15-2145-02"
+          "id": "2026-12-15-2145-02",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -1208,7 +1246,8 @@
           ],
           "storyId": "security-docs-revision",
           "imageUrl": "https://nippon.ismcdn.jp/mwimgs/7/f/1200wm/img_7f786cc69308f6acf10a5dbc1e4df09028584.jpg",
-          "id": "2026-12-15-2145-03"
+          "id": "2026-12-15-2145-03",
+          "importance": 2
         }
       ]
     },
@@ -1238,7 +1277,8 @@
               "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing"
             }
           ],
-          "id": "2026-12-15-2124-01"
+          "id": "2026-12-15-2124-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1261,7 +1301,8 @@
             }
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg",
-          "id": "2026-12-15-2124-02"
+          "id": "2026-12-15-2124-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1283,7 +1324,8 @@
             }
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de92105/20261215de92105_E0000003813_1_l.jpg",
-          "id": "2026-12-15-2124-03"
+          "id": "2026-12-15-2124-03",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -1305,7 +1347,8 @@
               "url": "https://ai.watch.impress.co.jp/docs/news/2165054.html"
             }
           ],
-          "id": "2026-12-15-2124-04"
+          "id": "2026-12-15-2124-04",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1328,7 +1371,8 @@
             }
           ],
           "imageUrl": "https://cdn.tech.eu/uploads/2026/12/mentiora-featured-311.png",
-          "id": "2026-12-15-2124-05"
+          "id": "2026-12-15-2124-05",
+          "importance": 1
         }
       ],
       "publishedAt": "2026-12-15T21:24:00+09:00"
@@ -1365,7 +1409,8 @@
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
           "storyId": "fukuoka-overseas-spending",
-          "id": "2026-12-15-2102-01"
+          "id": "2026-12-15-2102-01",
+          "importance": 1
         },
         {
           "title": "菊池事件の再審請求、検察の取り調べで当初から否認した記録が開示",
@@ -1390,7 +1435,8 @@
             }
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg/960px-Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg",
-          "id": "2026-12-15-2102-02"
+          "id": "2026-12-15-2102-02",
+          "importance": 1
         },
         {
           "title": "ユーロ圏の10月鉱工業生産、前月比0.2％増　ドイツは3.2％減",
@@ -1415,7 +1461,8 @@
             }
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg/960px-Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg",
-          "id": "2026-12-15-2102-03"
+          "id": "2026-12-15-2102-03",
+          "importance": 1
         }
       ]
     },
@@ -1446,7 +1493,8 @@
             "mobility"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/8/1200x/img_3883c08b72a401bd0221d065cd06a64061038.jpg",
-          "id": "2026-12-15-2042-01"
+          "id": "2026-12-15-2042-01",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -1467,7 +1515,8 @@
             "security",
             "ai"
           ],
-          "id": "2026-12-15-2042-02"
+          "id": "2026-12-15-2042-02",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -1489,7 +1538,8 @@
             "rates_fx"
           ],
           "imageUrl": "https://content-media.investing.com/news/LYNXMPEE6N0TG_L.jpg",
-          "id": "2026-12-15-2042-03"
+          "id": "2026-12-15-2042-03",
+          "importance": 2
         },
         {
           "category": "world",
@@ -1511,7 +1561,8 @@
             "diplomacy",
             "us"
           ],
-          "id": "2026-12-15-2042-04"
+          "id": "2026-12-15-2042-04",
+          "importance": 2
         }
       ]
     },
@@ -1542,7 +1593,8 @@
             }
           ],
           "imageUrl": "https://eletric-vehicles.com/wp-content/uploads/2026/09/Tesla_FSD_Croatia-1600x900.jpg",
-          "id": "2026-12-15-2024-01"
+          "id": "2026-12-15-2024-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -1563,7 +1615,8 @@
               "url": "https://en.edaily.co.kr/news/eda202612155670"
             }
           ],
-          "id": "2026-12-15-2024-02"
+          "id": "2026-12-15-2024-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1586,7 +1639,8 @@
             }
           ],
           "imageUrl": "https://mmx.prnewswire.com/media/MS2053703/shine_photo_facility_chrysalis_exterior-02.jpg?id=OA3130648&p=medium",
-          "id": "2026-12-15-2024-03"
+          "id": "2026-12-15-2024-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1606,7 +1660,8 @@
               "url": "https://news.mynavi.jp/techplus/article/20261215-5550406/"
             }
           ],
-          "id": "2026-12-15-2024-04"
+          "id": "2026-12-15-2024-04",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1628,7 +1683,8 @@
               "url": "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
             }
           ],
-          "id": "2026-12-15-2024-05"
+          "id": "2026-12-15-2024-05",
+          "importance": 1
         }
       ],
       "publishedAt": "2026-12-15T20:24:00+09:00"
@@ -1664,7 +1720,8 @@
             }
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%E5%8C%97%E6%B5%B7%E9%81%93%E6%96%B0%E8%81%9E%E7%A4%BE_%E6%96%B0%E7%A4%BE%E5%B1%8B_02.jpg/960px-%E5%8C%97%E6%B5%B7%E9%81%93%E6%96%B0%E8%81%9E%E7%A4%BE_%E6%96%B0%E7%A4%BE%E5%B1%8B_02.jpg",
-          "id": "2026-12-15-2005-01"
+          "id": "2026-12-15-2005-01",
+          "importance": 2
         },
         {
           "title": "ドイツのZEW景況感、12月は24.0に低下　市場予想下回る",
@@ -1690,7 +1747,8 @@
             }
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Frankfurt_Bankenviertel.20130616.jpg/960px-Frankfurt_Bankenviertel.20130616.jpg",
-          "id": "2026-12-15-2005-02"
+          "id": "2026-12-15-2005-02",
+          "importance": 1
         },
         {
           "title": "鹿児島市、平川動物公園の観覧車を撤去する案　1月29日まで意見募集",
@@ -1715,7 +1773,8 @@
             }
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kagoshima_City_Hirakawa_Zoological_Park.JPG",
-          "id": "2026-12-15-2005-03"
+          "id": "2026-12-15-2005-03",
+          "importance": 1
         }
       ]
     },
@@ -1747,7 +1806,8 @@
           ],
           "storyId": "ukraine-ceasefire-attacks",
           "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/8/5/1620wm/img_8585244bee731c2ee94c91918c63f7fe178664.jpg",
-          "id": "2026-12-15-1942-01"
+          "id": "2026-12-15-1942-01",
+          "importance": 1
         },
         {
           "category": "world",
@@ -1769,7 +1829,8 @@
           ],
           "storyId": "israel-new-government",
           "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/9/e/1620wm/img_9e3c23f995250280096bac6e77b0b0ca93570.jpg",
-          "id": "2026-12-15-1942-02"
+          "id": "2026-12-15-1942-02",
+          "importance": 1
         },
         {
           "category": "business",
@@ -1790,7 +1851,8 @@
             "mobility"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/5/1200x/img_85b9b61f90216d0f05b2b32d8f3cbe7340101.jpg",
-          "id": "2026-12-15-1942-03"
+          "id": "2026-12-15-1942-03",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -1813,7 +1875,8 @@
           ],
           "storyId": "gsdf-matsumoto-private-training",
           "imageUrl": "https://nippon.ismcdn.jp/mwimgs/8/f/1200wm/img_8febda5582edda4178d8128a7ed6377243529.jpg",
-          "id": "2026-12-15-1942-04"
+          "id": "2026-12-15-1942-04",
+          "importance": 2
         }
       ]
     },
@@ -1848,7 +1911,8 @@
               "url": "https://internet.watch.impress.co.jp/docs/news/2113409.html"
             }
           ],
-          "id": "2026-12-15-1924-01"
+          "id": "2026-12-15-1924-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -1874,7 +1938,8 @@
             }
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91833/20261215de91833_E0000276454_1_l.jpg",
-          "id": "2026-12-15-1924-02"
+          "id": "2026-12-15-1924-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -1895,7 +1960,8 @@
               "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-x-fab-silicon-renforce-son-partenariat-avec-navitas-semiconductor.html"
             }
           ],
-          "id": "2026-12-15-1924-03"
+          "id": "2026-12-15-1924-03",
+          "importance": 1
         }
       ],
       "publishedAt": "2026-12-15T19:24:00+09:00"
@@ -1930,7 +1996,8 @@
               "url": "https://www.kumanichi.com/articles/2068978"
             }
           ],
-          "id": "2026-12-15-1906-01"
+          "id": "2026-12-15-1906-01",
+          "importance": 2
         },
         {
           "title": "卵10個の平均価格、12月は314円で調査開始以来の最高値",
@@ -1953,7 +2020,8 @@
             }
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Egg_cartons_with_chicken_eggs_01.jpg",
-          "id": "2026-12-15-1906-02"
+          "id": "2026-12-15-1906-02",
+          "importance": 2
         },
         {
           "title": "森永製菓、チョコモナカジャンボなど75品を2月出荷分から値上げ",
@@ -1976,7 +2044,8 @@
             }
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Morinaba_Choco-monaka-jumbo.jpg",
-          "id": "2026-12-15-1906-03"
+          "id": "2026-12-15-1906-03",
+          "importance": 1
         }
       ]
     },
@@ -2007,7 +2076,8 @@
             "health"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/c/1200x/img_ac0107c16783ae1c35c569694daec5fb58454.jpg",
-          "id": "2026-12-15-1842-01"
+          "id": "2026-12-15-1842-01",
+          "importance": 2
         },
         {
           "category": "business",
@@ -2033,7 +2103,8 @@
             "stocks"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91907/20261215de91907_E0000276560_1_l.jpg",
-          "id": "2026-12-15-1842-03"
+          "id": "2026-12-15-1842-03",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -2054,7 +2125,8 @@
             "culture"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91959/20261215de91959_E0000276595_1_l.jpg",
-          "id": "2026-12-15-1842-04"
+          "id": "2026-12-15-1842-04",
+          "importance": 1
         }
       ]
     },
@@ -2085,7 +2157,8 @@
             "china",
             "stocks"
           ],
-          "id": "2026-12-15-1824-01"
+          "id": "2026-12-15-1824-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2105,7 +2178,8 @@
           "topics": [
             "ai"
           ],
-          "id": "2026-12-15-1824-02"
+          "id": "2026-12-15-1824-02",
+          "importance": 1
         }
       ],
       "publishedAt": "2026-12-15T18:24:00+09:00"
@@ -2141,7 +2215,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Ishikawa_Prefectural_Government_Building.jpg"
             }
           ],
-          "id": "2026-12-15-1804-01"
+          "id": "2026-12-15-1804-01",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -2166,7 +2241,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Sapporo-High-District-Court-01.jpg"
             }
           ],
-          "id": "2026-12-15-1804-02"
+          "id": "2026-12-15-1804-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -2192,7 +2268,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Obock_ferry.jpg"
             }
           ],
-          "id": "2026-12-15-1804-03"
+          "id": "2026-12-15-1804-03",
+          "importance": 1
         }
       ]
     },
@@ -2224,7 +2301,8 @@
             "diplomacy"
           ],
           "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/b/b/1620wm/img_bbf37280f376fe53dad29e156e7f678f84982.jpg",
-          "id": "2026-12-15-1739-01"
+          "id": "2026-12-15-1739-01",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -2250,7 +2328,8 @@
           ],
           "storyId": "boj-hike-yen-weakness",
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/2/1200x/img_82827537f607c89462f0a9bd7ce6980951210.jpg",
-          "id": "2026-12-15-1739-02"
+          "id": "2026-12-15-1739-02",
+          "importance": 3
         },
         {
           "category": "markets",
@@ -2271,7 +2350,8 @@
             "rates_fx"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/6/1200x/img_568308839b5609335e0793583978bd9744102.jpg",
-          "id": "2026-12-15-1739-03"
+          "id": "2026-12-15-1739-03",
+          "importance": 1
         }
       ]
     },
@@ -2306,7 +2386,8 @@
             "china",
             "startups"
           ],
-          "id": "2026-12-15-1726-01"
+          "id": "2026-12-15-1726-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -2328,7 +2409,8 @@
             "politics",
             "security"
           ],
-          "id": "2026-12-15-1726-02"
+          "id": "2026-12-15-1726-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2354,7 +2436,8 @@
             "mobility"
           ],
           "id": "2026-12-15-1726-03",
-          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/docs/2164/934/suipas1_o.jpg"
+          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/docs/2164/934/suipas1_o.jpg",
+          "importance": 2
         }
       ],
       "publishedAt": "2026-12-15T17:26:00+09:00"
@@ -2391,7 +2474,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C_2025.jpg"
             }
           ],
-          "id": "2026-12-15-1703-01"
+          "id": "2026-12-15-1703-01",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -2416,7 +2500,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%83%E6%9B%B2%E3%82%8A_-_panoramio_-_Yobito_KAYANUMA.jpg"
             }
           ],
-          "id": "2026-12-15-1703-02"
+          "id": "2026-12-15-1703-02",
+          "importance": 1
         }
       ]
     },
@@ -2451,7 +2536,8 @@
             "semiconductors"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/1/1200x/img_41d9060b984b5172f0bcdfbb928dbfc831746.jpg",
-          "id": "2026-12-15-1640-01"
+          "id": "2026-12-15-1640-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -2476,7 +2562,8 @@
             "ai"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/4/1200x/img_a4bcc23390a64c51a56ee5d29559519858089.jpg",
-          "id": "2026-12-15-1640-02"
+          "id": "2026-12-15-1640-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2497,7 +2584,8 @@
             "mobility"
           ],
           "imageUrl": "https://img.khan.co.kr/news/2026/12/13/news-p.v1.20261213.9afe11c7eb3b4682bc37a64758ad147b_P1.jpg",
-          "id": "2026-12-15-1640-03"
+          "id": "2026-12-15-1640-03",
+          "importance": 1
         },
         {
           "category": "world",
@@ -2520,7 +2608,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://www.cnn.co.jp/storage/2026/12/15/6188ff2af51b592ea788816e91983421/gettyimages-2309928529__1200_.jpeg",
-          "id": "2026-12-15-1640-04"
+          "id": "2026-12-15-1640-04",
+          "importance": 1
         },
         {
           "category": "world",
@@ -2542,7 +2631,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://nippon.ismcdn.jp/mwimgs/e/2/1200wm/img_e24c32eb29c88393c8fce674b34ebea349484.jpg",
-          "id": "2026-12-15-1640-05"
+          "id": "2026-12-15-1640-05",
+          "importance": 1
         }
       ]
     },
@@ -2573,7 +2663,8 @@
             "ai",
             "software"
           ],
-          "id": "2026-12-15-1624-01"
+          "id": "2026-12-15-1624-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2594,7 +2685,8 @@
             "ai",
             "semiconductors"
           ],
-          "id": "2026-12-15-1624-02"
+          "id": "2026-12-15-1624-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2616,7 +2708,8 @@
             "mobility"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg",
-          "id": "2026-12-15-1624-03"
+          "id": "2026-12-15-1624-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2636,7 +2729,8 @@
           "topics": [
             "security"
           ],
-          "id": "2026-12-15-1624-04"
+          "id": "2026-12-15-1624-04",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2658,7 +2752,8 @@
             "startups"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg",
-          "id": "2026-12-15-1624-05"
+          "id": "2026-12-15-1624-05",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2680,7 +2775,8 @@
             "software"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg",
-          "id": "2026-12-15-1624-06"
+          "id": "2026-12-15-1624-06",
+          "importance": 1
         }
       ]
     },
@@ -2715,7 +2811,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_JA14XJ_A350-941_HND_17-09-2024_(1).jpg"
             }
           ],
-          "id": "2026-12-15-1600-01"
+          "id": "2026-12-15-1600-01",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -2740,7 +2837,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:YokohamaStadium_view.jpg"
             }
           ],
-          "id": "2026-12-15-1600-02"
+          "id": "2026-12-15-1600-02",
+          "importance": 1
         }
       ]
     },
@@ -2776,7 +2874,8 @@
             "rates_fx"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-15-1540-01"
+          "id": "2026-12-15-1540-01",
+          "importance": 2
         },
         {
           "category": "business",
@@ -2798,7 +2897,8 @@
             "diplomacy"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91829/20261215de91829_E0000276440_1_l.jpg",
-          "id": "2026-12-15-1540-02"
+          "id": "2026-12-15-1540-02",
+          "importance": 1
         }
       ]
     },
@@ -2830,7 +2930,8 @@
             "ai",
             "us"
           ],
-          "id": "2026-12-15-1539-01"
+          "id": "2026-12-15-1539-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2856,7 +2957,8 @@
             "ai",
             "china"
           ],
-          "id": "2026-12-15-1539-02"
+          "id": "2026-12-15-1539-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2878,7 +2980,8 @@
             "software",
             "startups"
           ],
-          "id": "2026-12-15-1539-03"
+          "id": "2026-12-15-1539-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -2904,7 +3007,8 @@
             "semiconductors"
           ],
           "imageUrl": "https://asset.watch.impress.co.jp/img/car/docs/2164/817/010_l.jpg",
-          "id": "2026-12-15-1539-04"
+          "id": "2026-12-15-1539-04",
+          "importance": 1
         }
       ]
     },
@@ -2937,7 +3041,8 @@
             "china"
           ],
           "imageUrl": "https://media.zenfs.com/en/reuters.com/e01617857cf366f7ccc9eaba34589855.jpg_up.jpg",
-          "id": "2026-12-15-1524-01"
+          "id": "2026-12-15-1524-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -2962,7 +3067,8 @@
             "semiconductors"
           ],
           "imageUrl": "https://image.ajunews.com/content/image/2026/12/15/20261215081124825193.jpg",
-          "id": "2026-12-15-1524-02"
+          "id": "2026-12-15-1524-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -2984,7 +3090,8 @@
             "software"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
-          "id": "2026-12-15-1524-03"
+          "id": "2026-12-15-1524-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -3006,7 +3113,8 @@
             "ai",
             "software"
           ],
-          "id": "2026-12-15-1524-04"
+          "id": "2026-12-15-1524-04",
+          "importance": 1
         }
       ]
     },
@@ -3041,7 +3149,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg"
             }
           ],
-          "id": "2026-12-15-1500-01"
+          "id": "2026-12-15-1500-01",
+          "importance": 2
         },
         {
           "title": "福岡県の海外活動費問題、服部知事が刑事告発や返還請求の検討を表明",
@@ -3067,7 +3176,8 @@
             }
           ],
           "id": "2026-12-15-1500-02",
-          "storyId": "fukuoka-overseas-spending"
+          "storyId": "fukuoka-overseas-spending",
+          "importance": 1
         }
       ]
     },
@@ -3098,7 +3208,8 @@
             "mobility"
           ],
           "imageUrl": "https://www.traicy.com/wp-content/uploads/2024/01/BV_ATR72-600-1.jpg",
-          "id": "2026-12-15-1441-01"
+          "id": "2026-12-15-1441-01",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -3120,7 +3231,8 @@
             "security"
           ],
           "storyId": "defense-budget-66t",
-          "id": "2026-12-15-1441-02"
+          "id": "2026-12-15-1441-02",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -3142,7 +3254,8 @@
             "security"
           ],
           "storyId": "gsdf-matsumoto-private-training",
-          "id": "2026-12-15-1441-03"
+          "id": "2026-12-15-1441-03",
+          "importance": 1
         }
       ]
     },
@@ -3179,7 +3292,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Sadamisaki_peninsula.JPG"
             }
           ],
-          "id": "2026-12-15-1400-01"
+          "id": "2026-12-15-1400-01",
+          "importance": 1
         },
         {
           "title": "ANA、会員サービス再開後も国内貨物の受付停止続く　宅配に遅れ",
@@ -3206,7 +3320,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_ANA_Cargo_Boeing_767-381ERBCF_JA8970_@_RJAA_2026-06-13.jpg"
             }
           ],
-          "id": "2026-12-15-1400-02"
+          "id": "2026-12-15-1400-02",
+          "importance": 1
         }
       ]
     },
@@ -3241,7 +3356,8 @@
             "society"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91758/20261215de91758_E0000276109_1_l.jpg",
-          "id": "2026-12-15-1340-01"
+          "id": "2026-12-15-1340-01",
+          "importance": 1
         },
         {
           "category": "business",
@@ -3262,7 +3378,8 @@
             "politics"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91750/20261215de91750_E0000276073_1_l.jpg",
-          "id": "2026-12-15-1340-02"
+          "id": "2026-12-15-1340-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -3282,7 +3399,8 @@
           "topics": [
             "ai"
           ],
-          "id": "2026-12-15-1340-03"
+          "id": "2026-12-15-1340-03",
+          "importance": 1
         }
       ]
     },
@@ -3317,7 +3435,8 @@
               "name": "資料写真：尼崎市役所（2012年、KishujiRapid、CC0）",
               "url": "https://commons.wikimedia.org/wiki/File:Amagasaki_City_Hall.JPG"
             }
-          ]
+          ],
+          "importance": 2
         },
         {
           "id": "2026-12-15-1300-02",
@@ -3344,7 +3463,8 @@
               "name": "写真：G20全体会合（12月14日、米国務省／Freddie Everett）",
               "url": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Attends_the_G20_Plenary_Session_(55708623951).jpg"
             }
-          ]
+          ],
+          "importance": 2
         },
         {
           "id": "2026-12-15-1300-03",
@@ -3369,7 +3489,8 @@
               "name": "資料写真：マツダスタジアム（2026年、ノボホショコロトソ、CC BY 4.0、改変なし）",
               "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Municipal_Stadium_02.jpg"
             }
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -3406,7 +3527,8 @@
           ],
           "storyId": "markets-ai-funding-fed-hikes",
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91727/20261215de91727_E0000275535_1_l.jpg",
-          "id": "2026-12-15-1240-01"
+          "id": "2026-12-15-1240-01",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -3432,7 +3554,8 @@
             "health"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91699/20261215de91699_E0000275474_1_l.jpg",
-          "id": "2026-12-15-1240-02"
+          "id": "2026-12-15-1240-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -3454,7 +3577,8 @@
             "us"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91664/20261215de91664_E0000275441_1_l.jpg",
-          "id": "2026-12-15-1240-03"
+          "id": "2026-12-15-1240-03",
+          "importance": 1
         },
         {
           "category": "business",
@@ -3475,7 +3599,8 @@
             "security",
             "us"
           ],
-          "id": "2026-12-15-1240-04"
+          "id": "2026-12-15-1240-04",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -3500,7 +3625,8 @@
             "ai",
             "software"
           ],
-          "id": "2026-12-15-1240-05"
+          "id": "2026-12-15-1240-05",
+          "importance": 1
         }
       ]
     },
@@ -3536,7 +3662,8 @@
               "name": "資料写真：陸上自衛隊松本駐屯地正門（2018年、陸上自衛隊、CC BY 4.0、改変なし）",
               "url": "https://commons.wikimedia.org/wiki/File:JGSDF_Camp_Matsumoto_main_gate.jpg"
             }
-          ]
+          ],
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -3561,7 +3688,8 @@
               "name": "資料写真：厚生労働省の庁舎（2005年、っ、CC BY-SA 3.0、改変なし）",
               "url": "https://commons.wikimedia.org/wiki/File:Koseirodosho1.jpg"
             }
-          ]
+          ],
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -3587,7 +3715,8 @@
               "name": "資料写真：JR釜石線・宮守川橋梁（2024年、Niiryoku2910、CC BY 4.0、改変なし）",
               "url": "https://commons.wikimedia.org/wiki/File:JR_Kamaishi_line_Miyamori_river_bridge.jpg"
             }
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -3623,7 +3752,8 @@
             "real_estate"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T020859Z_2_LYNXNPEMBE04Y_RTROPTP_3_CHINA-ECONOMY-ACTIVITY.JPG",
-          "id": "2026-12-15-1143-01"
+          "id": "2026-12-15-1143-01",
+          "importance": 2
         },
         {
           "category": "business",
@@ -3648,7 +3778,8 @@
             "rates_fx"
           ],
           "imageUrl": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-50-front.jpg",
-          "id": "2026-12-15-1143-02"
+          "id": "2026-12-15-1143-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -3673,7 +3804,8 @@
             "society"
           ],
           "imageUrl": "https://s.yimg.com/lo/mysterio/api/5ed48eb6b452e36194b294f5ea9693fe31e55b62f1c21b93f7f524a164991165/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F73c9c00875029ea90f040aaf850a1742.jpg",
-          "id": "2026-12-15-1143-03"
+          "id": "2026-12-15-1143-03",
+          "importance": 1
         }
       ]
     },
@@ -3709,7 +3841,8 @@
             "real_estate"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Residential_buildings_Shanghai.jpg",
-          "id": "2026-12-15-1101-01"
+          "id": "2026-12-15-1101-01",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -3738,7 +3871,8 @@
             "mobility"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Japan_Patent_Office_Building_20150915.jpg",
-          "id": "2026-12-15-1101-02"
+          "id": "2026-12-15-1101-02",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -3764,7 +3898,8 @@
           ],
           "storyId": "gsdf-matsumoto-private-training",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Minoru_Kihara2026.jpg",
-          "id": "2026-12-15-1101-03"
+          "id": "2026-12-15-1101-03",
+          "importance": 2
         }
       ]
     },
@@ -3799,7 +3934,8 @@
             "ai"
           ],
           "imageUrl": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.f114253a308e4cbe93dde61c99000e63_P1.jpg",
-          "id": "2026-12-15-1040-01"
+          "id": "2026-12-15-1040-01",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -3816,7 +3952,8 @@
             "society"
           ],
           "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026121501000551.-.-.CI0003.jpg?itok=56nfgeNF",
-          "id": "2026-12-15-1040-02"
+          "id": "2026-12-15-1040-02",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -3837,7 +3974,8 @@
             "politics"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ministry_of_Justice_Building_03_%28cropped%29.jpg",
-          "id": "2026-12-15-1040-03"
+          "id": "2026-12-15-1040-03",
+          "importance": 1
         }
       ]
     },
@@ -3872,7 +4010,8 @@
             "rates_fx"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/RBA_Building.jpg",
-          "id": "2026-12-15-1009-01"
+          "id": "2026-12-15-1009-01",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -3898,7 +4037,8 @@
             "rates_fx"
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg/960px-The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg",
-          "id": "2026-12-15-1009-02"
+          "id": "2026-12-15-1009-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -3926,7 +4066,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Balmoral_Castle.jpg",
-          "id": "2026-12-15-1009-03"
+          "id": "2026-12-15-1009-03",
+          "importance": 1
         }
       ]
     },
@@ -3962,7 +4103,8 @@
             "startups"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_Bell_of_Tokyo_Stock_Exchange.jpg",
-          "id": "2026-12-15-0950-01"
+          "id": "2026-12-15-0950-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -3989,7 +4131,8 @@
             "us"
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBD24F_L.jpg",
-          "id": "2026-12-15-0950-02"
+          "id": "2026-12-15-0950-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -4012,7 +4155,8 @@
             "us"
           ],
           "imageUrl": "https://www.thenews.com.pk/assets/uploads/2026-12-15/1427722_043941_updates.jpg",
-          "id": "2026-12-15-0950-03"
+          "id": "2026-12-15-0950-03",
+          "importance": 1
         }
       ]
     },
@@ -4048,7 +4192,8 @@
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
           "storyId": "ana-mileage-outage-dec-2026",
-          "id": "2026-12-15-0905-01"
+          "id": "2026-12-15-0905-01",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -4073,7 +4218,8 @@
             "mobility"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Muzobe-Kagoshima_Airport_IC_2025.jpg",
-          "id": "2026-12-15-0905-02"
+          "id": "2026-12-15-0905-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -4100,7 +4246,8 @@
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
           "storyId": "g20-miami-2026",
-          "id": "2026-12-15-0905-03"
+          "id": "2026-12-15-0905-03",
+          "importance": 1
         }
       ]
     },
@@ -4137,7 +4284,8 @@
             "us"
           ],
           "imageUrl": "https://s.yimg.com/lo/mysterio/api/56f594d96fbfd31c5465fbaba8b7159fd13247ec5a9c9d7b9a12822f390878a0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Ffa4c188dd0260d71b9c68d95cf4147d6.jpg_up.jpg",
-          "id": "2026-12-15-0842-01"
+          "id": "2026-12-15-0842-01",
+          "importance": 2
         }
       ]
     },
@@ -4174,7 +4322,8 @@
           ],
           "storyId": "gmo-hosting-outage-dec-2026",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "id": "2026-12-15-0806-01"
+          "id": "2026-12-15-0806-01",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -4199,7 +4348,8 @@
             "society"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Japanese_Black_Bear_-_01.jpg",
-          "id": "2026-12-15-0806-02"
+          "id": "2026-12-15-0806-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -4225,7 +4375,8 @@
             "software"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
-          "id": "2026-12-15-0806-03"
+          "id": "2026-12-15-0806-03",
+          "importance": 1
         }
       ]
     },
@@ -4261,7 +4412,8 @@
             "diplomacy"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T221624Z_1_LYNXNPEMBD213_RTROPTP_3_SOUTHKOREA-USA-NUCLEAR.JPG",
-          "id": "2026-12-15-0740-01"
+          "id": "2026-12-15-0740-01",
+          "importance": 3
         },
         {
           "category": "business",
@@ -4288,7 +4440,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91563/20261215de91563_E0000274939_1_l.jpg",
-          "id": "2026-12-15-0740-02"
+          "id": "2026-12-15-0740-02",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -4314,7 +4467,8 @@
             "health"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91550/20261215de91550_E0000274916_1_l.jpg",
-          "id": "2026-12-15-0740-03"
+          "id": "2026-12-15-0740-03",
+          "importance": 2
         },
         {
           "category": "world",
@@ -4339,7 +4493,8 @@
             "soccer"
           ],
           "imageUrl": "https://e0.365dm.com/26/12/768x432/skysports-oli-mcburnie-hull_7433355.jpg?20261214203032",
-          "id": "2026-12-15-0740-04"
+          "id": "2026-12-15-0740-04",
+          "importance": 1
         }
       ]
     },
@@ -4375,7 +4530,8 @@
             "politics"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/International_Criminal_Court_Headquarters%2C_Netherlands.jpg",
-          "id": "2026-12-15-0701-01"
+          "id": "2026-12-15-0701-01",
+          "importance": 1
         },
         {
           "category": "world",
@@ -4401,7 +4557,8 @@
             "politics"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Phillip_Burton_Federal_Building_%26_United_States_Courthouse.jpg",
-          "id": "2026-12-15-0701-02"
+          "id": "2026-12-15-0701-02",
+          "importance": 1
         }
       ]
     },
@@ -4438,7 +4595,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://www.deccanchronicle.com/h-upload/2026/12/14/2126600-aa-8806328xxxxx.jpg",
-          "id": "2026-12-15-0640-01"
+          "id": "2026-12-15-0640-01",
+          "importance": 2
         },
         {
           "category": "markets",
@@ -4469,7 +4627,8 @@
           ],
           "storyId": "markets-ai-funding-fed-hikes",
           "imageUrl": "https://content-media.investing.com/news/LYNXMPEB2H0Q1_L.jpg",
-          "id": "2026-12-15-0640-02"
+          "id": "2026-12-15-0640-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -4491,7 +4650,8 @@
             "software"
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1RL_L.jpg",
-          "id": "2026-12-15-0640-03"
+          "id": "2026-12-15-0640-03",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -4516,7 +4676,8 @@
             "politics"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85365/20261203de85365_E0000003451_1_l.jpg",
-          "id": "2026-12-15-0640-04"
+          "id": "2026-12-15-0640-04",
+          "importance": 1
         }
       ]
     },
@@ -4553,7 +4714,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/DKIEOEAZY5A2PNVTQEXR7KEVZM.jpg?api_key=ksat_9a37fc89631abedf",
-          "id": "2026-12-15-0615-01"
+          "id": "2026-12-15-0615-01",
+          "importance": 2
         },
         {
           "category": "business",
@@ -4576,7 +4738,8 @@
             "stocks"
           ],
           "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/14/Oracle--Silver-Lake-Lead.jpg",
-          "id": "2026-12-15-0615-02"
+          "id": "2026-12-15-0615-02",
+          "importance": 2
         }
       ]
     },
@@ -4611,7 +4774,8 @@
             "mobility"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Outside_the_building_of_the_European_Parliament_in_Strasbourg_%2849524887603%29.jpg",
-          "id": "2026-12-15-0600-01"
+          "id": "2026-12-15-0600-01",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -4637,7 +4801,8 @@
           ],
           "storyId": "gsdf-matsumoto-private-training",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg",
-          "id": "2026-12-15-0600-02"
+          "id": "2026-12-15-0600-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -4664,7 +4829,8 @@
             "disaster"
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg/960px-2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg",
-          "id": "2026-12-15-0600-03"
+          "id": "2026-12-15-0600-03",
+          "importance": 1
         }
       ]
     },
@@ -4700,7 +4866,8 @@
             "software"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/25_Cabot_Square.jpg",
-          "id": "2026-12-15-0502-01"
+          "id": "2026-12-15-0502-01",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -4725,7 +4892,8 @@
             "security"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/GovernmentOfficeComplexNo2.jpg",
-          "id": "2026-12-15-0502-02"
+          "id": "2026-12-15-0502-02",
+          "importance": 1
         }
       ]
     },
@@ -4762,7 +4930,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91554/20261215de91554_E0000274920_1_l.jpg",
-          "id": "2026-12-15-0445-01"
+          "id": "2026-12-15-0445-01",
+          "importance": 2
         }
       ]
     },
@@ -4800,7 +4969,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_visit_to_China%2C_May_2026_P20260514DT-2432.jpg/960px-Donald_Trump_visit_to_China%2C_May_2026_P20260514DT-2432.jpg",
-          "id": "2026-12-15-0400-01"
+          "id": "2026-12-15-0400-01",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -4826,7 +4996,8 @@
             "health"
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GovernmentOfficeComplexNo5.jpg/960px-GovernmentOfficeComplexNo5.jpg",
-          "id": "2026-12-15-0400-02"
+          "id": "2026-12-15-0400-02",
+          "importance": 1
         }
       ]
     },
@@ -4867,7 +5038,8 @@
             "politics"
           ],
           "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348486649278.jpg",
-          "id": "2026-12-15-0345-01"
+          "id": "2026-12-15-0345-01",
+          "importance": 2
         },
         {
           "category": "business",
@@ -4892,7 +5064,8 @@
             "mobility"
           ],
           "imageUrl": "https://www.uxtv.co.jp/wp-content/uploads/2026/11/20261126204157_3300875.jpg",
-          "id": "2026-12-15-0345-02"
+          "id": "2026-12-15-0345-02",
+          "importance": 1
         }
       ]
     },
@@ -4932,7 +5105,8 @@
             "us"
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Takuma_Sato_at_Indy500_2017.jpg/960px-Takuma_Sato_at_Indy500_2017.jpg",
-          "id": "2026-12-15-0307-01"
+          "id": "2026-12-15-0307-01",
+          "importance": 1
         }
       ]
     },
@@ -4970,7 +5144,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://newsimg.koreatimes.co.kr/2026/12/15/4fa87ee1-fe1c-4423-a1af-d9099c2d1d30.jpg",
-          "id": "2026-12-15-0250-01"
+          "id": "2026-12-15-0250-01",
+          "importance": 2
         },
         {
           "category": "business",
@@ -4997,7 +5172,8 @@
             "stocks"
           ],
           "imageUrl": "https://aerospaceglobalnews.com/wp-content/uploads/2026/05/K66778-08.jpg",
-          "id": "2026-12-15-0250-02"
+          "id": "2026-12-15-0250-02",
+          "importance": 1
         }
       ]
     },
@@ -5033,7 +5209,8 @@
             "us",
             "space"
           ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg/960px-Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg"
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg/960px-Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg",
+          "importance": 1
         }
       ]
     },
@@ -5064,7 +5241,8 @@
               "name": "ウォール・ストリート・ジャーナル",
               "url": "https://www.wsj.com/finance/jgbs-fall-as-risk-on-sentiment-weighs-fe273555"
             }
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-15-0102-02",
@@ -5089,7 +5267,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg"
             }
           ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg/960px-Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg"
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg/960px-Moscow_-_2025-9_-_Ministry_of_Foreign_Affairs_building.jpg",
+          "importance": 1
         }
       ]
     },
@@ -5126,7 +5305,8 @@
           ],
           "storyId": "g20-miami-2026",
           "imageUrl": "https://d.hngn.com/en/full/308821/g20-leaders-summit-opens-trump-national-doral-miami.jpg",
-          "id": "2026-12-15-0040-01"
+          "id": "2026-12-15-0040-01",
+          "importance": 3
         }
       ]
     },
@@ -5161,7 +5341,8 @@
           "publishedAt": "2026-12-14T21:17:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "importance": 2
         },
         {
           "id": "2026-12-15-0000-02",
@@ -5187,7 +5368,8 @@
             "china",
             "disaster"
           ],
-          "storyId": "gansu-earthquake-dec-2026"
+          "storyId": "gansu-earthquake-dec-2026",
+          "importance": 1
         },
         {
           "id": "2026-12-15-0000-03",
@@ -5208,7 +5390,8 @@
           "topics": [
             "stocks",
             "us"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-15-0000-04",
@@ -5228,7 +5411,8 @@
           "publishedAt": "2026-12-14T23:00:00+09:00",
           "topics": [
             "science"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-15-0000-05",
@@ -5250,7 +5434,8 @@
             "science",
             "us",
             "health"
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -5286,7 +5471,8 @@
           ],
           "storyId": "ukraine-ceasefire-attacks",
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T131638Z_1_LYNXNPEMBD17A_RTROPTP_3_CHRISTMAS-SEASON-UKRAINE.JPG",
-          "id": "2026-12-14-2345-01"
+          "id": "2026-12-14-2345-01",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -5309,7 +5495,8 @@
             "politics"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91509/20261214de91509_E0000274863_1_l.jpg",
-          "id": "2026-12-14-2345-02"
+          "id": "2026-12-14-2345-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -5333,7 +5520,8 @@
           "topics": [
             "security"
           ],
-          "id": "2026-12-14-2345-03"
+          "id": "2026-12-14-2345-03",
+          "importance": 1
         },
         {
           "category": "business",
@@ -5360,7 +5548,8 @@
             "health"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T120641Z_1_LYNXNPEMBD12X_RTROPTP_3_HALIA-M-A-BRISTOL-MYERS.JPG",
-          "id": "2026-12-14-2345-04"
+          "id": "2026-12-14-2345-04",
+          "importance": 1
         }
       ]
     },
@@ -5396,7 +5585,8 @@
               "name": "写真：Dillan Payne（CC BY-SA 4.0）",
               "url": "https://commons.wikimedia.org/wiki/File:Petro-Canada_Gas_Station_at_Queen_and_Walnut_in_Toronto,_August_26_2026.jpg"
             }
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-14-2306-02",
@@ -5416,7 +5606,8 @@
               "name": "ITV News",
               "url": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"
             }
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-14-2306-03",
@@ -5436,7 +5627,8 @@
               "name": "アイリッシュ・タイムズ",
               "url": "https://www.irishtimes.com/business/financial-services/2026/12/14/monzos-value-hits-94bn-in-funding-raised-partly-to-expand-in-eu-through-dublin/"
             }
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -5473,7 +5665,8 @@
           ],
           "storyId": "security-docs-revision",
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg",
-          "id": "2026-12-14-2245-01"
+          "id": "2026-12-14-2245-01",
+          "importance": 2
         },
         {
           "category": "world",
@@ -5499,7 +5692,8 @@
             "diplomacy"
           ],
           "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-13T203950Z_1018208246_RC287PACCKJI_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-          "id": "2026-12-14-2245-02"
+          "id": "2026-12-14-2245-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -5521,7 +5715,8 @@
           ],
           "storyId": "israel-new-government",
           "imageUrl": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP23308440636826-e1797240850802.jpg",
-          "id": "2026-12-14-2245-03"
+          "id": "2026-12-14-2245-03",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -5542,7 +5737,8 @@
             "crypto"
           ],
           "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302328486-scaled.jpg",
-          "id": "2026-12-14-2245-04"
+          "id": "2026-12-14-2245-04",
+          "importance": 1
         }
       ]
     },
@@ -5573,7 +5769,8 @@
               "name": "AP通信",
               "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69"
             }
-          ]
+          ],
+          "importance": 2
         },
         {
           "id": "2026-12-14-2200-02",
@@ -5593,7 +5790,8 @@
               "name": "講談社・なかよし編集部",
               "url": "https://nakayosi.kodansha.co.jp/news/261214.html"
             }
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-14-2200-03",
@@ -5618,7 +5816,8 @@
               "name": "写真：Bahnfrend（CC BY-SA 4.0）",
               "url": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-NGK_Oslo_Gardermoen_2024_%2801%29.jpg"
             }
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -5653,7 +5852,8 @@
             "rates_fx"
           ],
           "storyId": "boj-hike-yen-weakness",
-          "id": "2026-12-14-2145-01"
+          "id": "2026-12-14-2145-01",
+          "importance": 2
         },
         {
           "category": "world",
@@ -5678,7 +5878,8 @@
             "politics"
           ],
           "imageUrl": "https://static1.ara.cat/clip/b119f439-1a8c-4e8c-9a36-98f767c004ca_facebook-aspect-ratio_default_0.jpg",
-          "id": "2026-12-14-2145-02"
+          "id": "2026-12-14-2145-02",
+          "importance": 1
         }
       ]
     },
@@ -5713,7 +5914,8 @@
               "name": "写真：Fowler&fowler（CC BY-SA 4.0）",
               "url": "https://commons.wikimedia.org/wiki/File:Produce_Market_in_Delhi.jpg"
             }
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-14-2105-02",
@@ -5737,7 +5939,8 @@
               "name": "農林水産省（発生発表）",
               "url": "https://www.maff.go.jp/j/press/syouan/douei/261213.html"
             }
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-14-2105-03",
@@ -5763,7 +5966,8 @@
               "name": "写真：財務省（CC BY 4.0）",
               "url": "https://commons.wikimedia.org/wiki/File:Satsuki_Katayama_20251022_kaiken.jpg"
             }
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -5796,7 +6000,8 @@
           ],
           "storyId": "iran-war-hormuz-oil",
           "imageUrl": "https://s.yimg.com/lo/mysterio/api/d8d58aa03247569c488cbc38e6a5ff33527bf96c9eee38fac5f85cd8a1f43fe7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F8ebf184f84c80cea1d8ada8ca91a714a.jpg_up.jpg",
-          "id": "2026-12-14-2045-01"
+          "id": "2026-12-14-2045-01",
+          "importance": 3
         },
         {
           "category": "domestic",
@@ -5821,7 +6026,8 @@
             "society"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91394/20261214de91394_E0000272464_1_l.jpg",
-          "id": "2026-12-14-2045-02"
+          "id": "2026-12-14-2045-02",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -5842,7 +6048,8 @@
             "baseball"
           ],
           "imageUrl": "https://i.daily.jp/baseball/carp/2026/12/14/Images/f_21135724.jpg",
-          "id": "2026-12-14-2045-03"
+          "id": "2026-12-14-2045-03",
+          "importance": 1
         }
       ]
     },
@@ -5885,7 +6092,8 @@
               "url": "https://creativecommons.org/licenses/by-sa/4.0/"
             }
           ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Miwa_Nishikawa_at_2026_Toronto_International_Film_Festival_3.jpg/960px-Miwa_Nishikawa_at_2026_Toronto_International_Film_Festival_3.jpg"
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Miwa_Nishikawa_at_2026_Toronto_International_Film_Festival_3.jpg/960px-Miwa_Nishikawa_at_2026_Toronto_International_Film_Festival_3.jpg",
+          "importance": 1
         }
       ]
     },
@@ -5922,7 +6130,8 @@
           ],
           "storyId": "ukraine-ceasefire-attacks",
           "id": "2026-12-14-1945-01",
-          "imageUrl": "https://en.apa.az/storage/news/2026/december/14/big/6b1fab23910cc6b1fab23910cd17972375396b1fab23910ca6b1fab23910cb.jpg"
+          "imageUrl": "https://en.apa.az/storage/news/2026/december/14/big/6b1fab23910cc6b1fab23910cd17972375396b1fab23910ca6b1fab23910cb.jpg",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -5943,7 +6152,8 @@
             "politics"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91077/20261214de91077_E0000272931_1_l.jpg",
-          "id": "2026-12-14-1945-02"
+          "id": "2026-12-14-1945-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -5968,7 +6178,8 @@
             "security"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91356/20261214de91356_E0000273627_1_l.jpg",
-          "id": "2026-12-14-1945-03"
+          "id": "2026-12-14-1945-03",
+          "importance": 1
         }
       ]
     },
@@ -6007,7 +6218,8 @@
               "url": "https://creativecommons.org/licenses/by-sa/3.0/"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maya_Yoshida_2018.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maya_Yoshida_2018.jpg",
+          "importance": 1
         }
       ]
     },
@@ -6040,7 +6252,8 @@
           ],
           "imageUrl": "https://news.cube-soft.jp/assets/out/images/jnn/3156127.jpg",
           "id": "2026-12-14-1839-01",
-          "storyId": "gsdf-matsumoto-private-training"
+          "storyId": "gsdf-matsumoto-private-training",
+          "importance": 1
         },
         {
           "category": "world",
@@ -6062,7 +6275,8 @@
           ],
           "storyId": "israel-new-government",
           "imageUrl": "https://www.thenationalnews.com/resizer/v2/VN7WRHUUPC23A2Q3X5MDCHG27A.jpg?auth=1eebd082d412d866f3633afc0d754739fed55809ba1f53ba9fde3fc131ccd195&smart=true&width=1200&height=630",
-          "id": "2026-12-14-1839-02"
+          "id": "2026-12-14-1839-02",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -6085,7 +6299,8 @@
           ],
           "storyId": "markets-ai-funding-fed-hikes",
           "id": "2026-12-14-1839-03",
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEHA40IP_L.jpg"
+          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEHA40IP_L.jpg",
+          "importance": 1
         }
       ]
     },
@@ -6116,7 +6331,8 @@
               "name": "FNNプライムオンライン",
               "url": "https://www.fnn.jp/articles/-/1171030"
             }
-          ]
+          ],
+          "importance": 2
         }
       ]
     },
@@ -6147,7 +6363,8 @@
             "society"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91263/20261214de91263_E0000272243_1_l.jpg",
-          "id": "2026-12-14-1738-01"
+          "id": "2026-12-14-1738-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -6170,7 +6387,8 @@
           ],
           "id": "2026-12-14-1738-02",
           "imageUrl": "https://www.techno-edge.net/imgs/ogp_f/36773.png",
-          "storyId": "gmo-hosting-outage-dec-2026"
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "importance": 2
         },
         {
           "category": "business",
@@ -6191,7 +6409,8 @@
             "software"
           ],
           "imageUrl": "https://news.mynavi.jp/techplus/article/20261214-5544738/ogp_images/ogp.jpg",
-          "id": "2026-12-14-1738-03"
+          "id": "2026-12-14-1738-03",
+          "importance": 1
         },
         {
           "category": "business",
@@ -6212,7 +6431,8 @@
             "mobility"
           ],
           "imageUrl": "https://www.nissan.co.jp/SP/SKYLINE/ASSETS/IMAGES/gallery_01.jpg",
-          "id": "2026-12-14-1738-04"
+          "id": "2026-12-14-1738-04",
+          "importance": 1
         }
       ]
     },
@@ -6247,7 +6467,8 @@
             "society"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91080/20261214de91080_E0000272110_1_l.jpg",
-          "id": "2026-12-14-1640-01"
+          "id": "2026-12-14-1640-01",
+          "importance": 3
         },
         {
           "category": "tech",
@@ -6268,7 +6489,8 @@
             "security"
           ],
           "imageUrl": "https://www.watch.impress.co.jp/img/ipw/list/2164/608/yodo1.jpg",
-          "id": "2026-12-14-1640-02"
+          "id": "2026-12-14-1640-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -6293,7 +6515,8 @@
             "software"
           ],
           "id": "2026-12-14-1640-03",
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/a4905a0ba82f86498658f048726e26b0cae4e4ea56e060a22b167994d243f23b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fitv_news_193%2F5788bf5f6b63fa76567c6b51f643d216.jpg"
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/a4905a0ba82f86498658f048726e26b0cae4e4ea56e060a22b167994d243f23b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fitv_news_193%2F5788bf5f6b63fa76567c6b51f643d216.jpg",
+          "importance": 2
         }
       ]
     },
@@ -6333,7 +6556,8 @@
           ],
           "storyId": "markets-ai-funding-fed-hikes",
           "id": "2026-12-14-1604-01",
-          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21135462.jpg"
+          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21135462.jpg",
+          "importance": 3
         },
         {
           "category": "tech",
@@ -6354,7 +6578,8 @@
             "software"
           ],
           "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZumXBeY7CSrC287cDeWJWN-1200-80.jpg",
-          "id": "2026-12-14-1604-02"
+          "id": "2026-12-14-1604-02",
+          "importance": 1
         },
         {
           "category": "world",
@@ -6381,7 +6606,8 @@
           ],
           "storyId": "iran-war-hormuz-oil",
           "id": "2026-12-14-1604-03",
-          "imageUrl": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/14/thumbs/400x400/153874.jpg"
+          "imageUrl": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/14/thumbs/400x400/153874.jpg",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -6402,7 +6628,8 @@
             "culture"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91083/20261214de91083_E0000272180_1_l.jpg",
-          "id": "2026-12-14-1604-04"
+          "id": "2026-12-14-1604-04",
+          "importance": 2
         }
       ]
     },
@@ -6430,7 +6657,8 @@
               "name": "日揮ホールディングス",
               "url": "https://prtimes.jp/main/html/rd/p/000000358.000065135.html"
             }
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -6463,7 +6691,8 @@
           "topics": [
             "china",
             "diplomacy"
-          ]
+          ],
+          "importance": 2
         },
         {
           "id": "2026-12-14-1528-02",
@@ -6483,7 +6712,8 @@
           "publishedAt": "2026-12-14T13:00:00+09:00",
           "topics": [
             "health"
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -6519,7 +6749,8 @@
           ],
           "storyId": "consumption-tax-cut",
           "id": "2026-12-14-1425-01",
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/0/d/1200wm/img_0d684386b580c76e59e47cd4577f9f2777542.jpg"
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/0/d/1200wm/img_0d684386b580c76e59e47cd4577f9f2777542.jpg",
+          "importance": 3
         },
         {
           "category": "world",
@@ -6546,7 +6777,8 @@
           ],
           "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg",
           "id": "2026-12-14-1425-02",
-          "storyId": "gansu-earthquake-dec-2026"
+          "storyId": "gansu-earthquake-dec-2026",
+          "importance": 2
         },
         {
           "category": "markets",
@@ -6569,7 +6801,8 @@
           ],
           "storyId": "markets-ai-funding-fed-hikes",
           "id": "2026-12-14-1425-03",
-          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21134872.jpg"
+          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21134872.jpg",
+          "importance": 1
         }
       ]
     },
@@ -6606,7 +6839,8 @@
             "disaster"
           ],
           "imageUrl": "https://www.sankei.com/resizer/v2/CKBDP6DDYVOURJILP6JZZJ3NCU.jpg?auth=94bdfcccc7543bef8963948f38895d5607c8c24ea4ad067ac7c6d067fed31980&quality=50&smart=true&width=1200&height=675",
-          "storyId": "gansu-earthquake-dec-2026"
+          "storyId": "gansu-earthquake-dec-2026",
+          "importance": 3
         },
         {
           "id": "2026-12-14-1207-02",
@@ -6634,7 +6868,8 @@
             "china"
           ],
           "storyId": "defense-budget-66t",
-          "imageUrl": "https://www.sankei.com/resizer/v2/MLTM2VF4EZPTFM7QHAPFPAQRTA.jpg?auth=81fabd7cbab8108fd56e203be08142472b08cc2e9eea43359bf2f066a757e39c&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/MLTM2VF4EZPTFM7QHAPFPAQRTA.jpg?auth=81fabd7cbab8108fd56e203be08142472b08cc2e9eea43359bf2f066a757e39c&quality=50&smart=true&width=1200&height=675",
+          "importance": 2
         },
         {
           "id": "2026-12-14-1207-03",
@@ -6661,7 +6896,8 @@
             "rates_fx"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://assets.minkabu.jp/images/ogp/og_news_market.webp"
+          "imageUrl": "https://assets.minkabu.jp/images/ogp/og_news_market.webp",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1207-04",
@@ -6679,7 +6915,8 @@
             "energy"
           ],
           "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261214044.jpg"
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261214044.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1207-05",
@@ -6697,7 +6934,8 @@
             "ai",
             "startups"
           ],
-          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/172692/10/172692-10-00b15d7454d705b90916fbe7cd7ccf8a-2554x1438.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/172692/10/172692-10-00b15d7454d705b90916fbe7cd7ccf8a-2554x1438.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1207-06",
@@ -6713,7 +6951,8 @@
           "publishedAt": "2026-12-14T12:07:00+09:00",
           "topics": [
             "crypto"
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -6748,7 +6987,8 @@
           "topics": [
             "diplomacy"
           ],
-          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1008-02",
@@ -6765,7 +7005,8 @@
           "topics": [
             "politics"
           ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/5/1200x/img_f5cd2c89344553606b8335e595eb29a043730.jpg"
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/5/1200x/img_f5cd2c89344553606b8335e595eb29a043730.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1008-03",
@@ -6786,7 +7027,8 @@
           "topics": [
             "science"
           ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000044-kyodonews-000-1-view.jpg?exp=10800"
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000044-kyodonews-000-1-view.jpg?exp=10800",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1008-04",
@@ -6807,7 +7049,8 @@
           "topics": [
             "stocks"
           ],
-          "imageUrl": "https://assets.minkabu.jp/images/ogp/og_news_stock.webp"
+          "imageUrl": "https://assets.minkabu.jp/images/ogp/og_news_stock.webp",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1008-05",
@@ -6828,7 +7071,8 @@
           "topics": [
             "ai"
           ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000038-kyodonews-000-1-view.jpg?exp=10800"
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000038-kyodonews-000-1-view.jpg?exp=10800",
+          "importance": 1
         },
         {
           "id": "2026-12-14-1008-06",
@@ -6849,7 +7093,8 @@
           "topics": [
             "software"
           ],
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003987/10014578/2048"
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003987/10014578/2048",
+          "importance": 1
         }
       ]
     },
@@ -6882,7 +7127,8 @@
           "topics": [
             "energy"
           ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4023495014122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=af54aca08fc68c4f0bcf000733bafbe6"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4023495014122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=af54aca08fc68c4f0bcf000733bafbe6",
+          "importance": 2
         },
         {
           "id": "2026-12-14-0942-02",
@@ -6907,7 +7153,8 @@
           "topics": [
             "software"
           ],
-          "imageUrl": "https://ame-kaze-taiyo.jp/wp-content/uploads/2022/04/newsogp.jpg"
+          "imageUrl": "https://ame-kaze-taiyo.jp/wp-content/uploads/2022/04/newsogp.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0942-03",
@@ -6928,7 +7175,8 @@
           "topics": [
             "diplomacy"
           ],
-          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/10/23/PYH2026102305520001300_P4.jpg"
+          "imageUrl": "https://img9.yna.co.kr/photo/yna/YH/2026/10/23/PYH2026102305520001300_P4.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0942-04",
@@ -6955,7 +7203,8 @@
             "diplomacy"
           ],
           "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png",
-          "storyId": "g20-miami-2026"
+          "storyId": "g20-miami-2026",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0942-05",
@@ -6976,7 +7225,8 @@
           "topics": [
             "us",
             "politics"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-14-0942-06",
@@ -6997,7 +7247,8 @@
           "topics": [
             "software"
           ],
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003989/10014586/2048"
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003989/10014586/2048",
+          "importance": 2
         },
         {
           "id": "2026-12-14-0942-07",
@@ -7018,7 +7269,8 @@
           "topics": [
             "society"
           ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-23154099-nbcv-000-1-view.jpg?exp=10800"
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-23154099-nbcv-000-1-view.jpg?exp=10800",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0942-08",
@@ -7039,7 +7291,8 @@
           "topics": [
             "crypto"
           ],
-          "imageUrl": "https://www.chosun.com/resizer/v2/GQ4TIYZYGRQTAY3DGY3TEZRVMQ.jpg?auth=6fb3a798c88c690208c9ea157c32b965550a1eebfaa9c2541cd37ff66649df37&width=1200&height=630&smart=true"
+          "imageUrl": "https://www.chosun.com/resizer/v2/GQ4TIYZYGRQTAY3DGY3TEZRVMQ.jpg?auth=6fb3a798c88c690208c9ea157c32b965550a1eebfaa9c2541cd37ff66649df37&width=1200&height=630&smart=true",
+          "importance": 1
         }
       ],
       "markets": "東京株式市場は日経平均が反発して始まり、午前9時15分時点で1203円77銭高の5万8768円38銭",
@@ -7075,7 +7328,8 @@
             "stocks",
             "semiconductors"
           ],
-          "storyId": "markets-ai-funding-fed-hikes"
+          "storyId": "markets-ai-funding-fed-hikes",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0919-02",
@@ -7101,7 +7355,8 @@
             "stocks"
           ],
           "storyId": "boj-hike-yen-weakness",
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214ds40_o.jpg"
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214ds40_o.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-14-0919-03",
@@ -7121,7 +7376,8 @@
           "publishedAt": "2026-12-14T09:00:00+09:00",
           "topics": [
             "software"
-          ]
+          ],
+          "importance": 1
         }
       ],
       "markets": "東京株式市場、日経平均は554円29銭高の5万8118円90銭で反発して始まり、9時10分過ぎに上げ幅が1200円を超えた",
@@ -7154,7 +7410,8 @@
           "topics": [
             "soccer"
           ],
-          "imageUrl": "https://www.soccerdigestweb.com/files/topics/200817_ext_04_0_L.jpg"
+          "imageUrl": "https://www.soccerdigestweb.com/files/topics/200817_ext_04_0_L.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0839-02",
@@ -7177,7 +7434,8 @@
             "security"
           ],
           "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/9/1200x/img_091fe8430d06c4053dcad4099f3708e236277.jpg"
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/9/1200x/img_091fe8430d06c4053dcad4099f3708e236277.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0839-03",
@@ -7198,7 +7456,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214at07S_o.jpg"
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214at07S_o.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0839-04",
@@ -7221,7 +7480,8 @@
             "us"
           ],
           "imageUrl": "https://img4.yna.co.kr/photo/yna/YH/2026/12/14/PYH2026121400760001300_P4.jpg",
-          "storyId": "g20-miami-2026"
+          "storyId": "g20-miami-2026",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0839-05",
@@ -7246,7 +7506,8 @@
           "topics": [
             "politics"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91034/20261214de91034_E0000271227_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91034/20261214de91034_E0000271227_1_l.jpg",
+          "importance": 1
         }
       ]
     },
@@ -7284,7 +7545,8 @@
             "us"
           ],
           "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png",
-          "storyId": "g20-miami-2026"
+          "storyId": "g20-miami-2026",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0806-02",
@@ -7310,7 +7572,8 @@
             "software",
             "startups"
           ],
-          "imageUrl": "https://help.wantedly.com/hc/theming_assets/01J16TG3V0SKNV9M0Q16H2VKXQ"
+          "imageUrl": "https://help.wantedly.com/hc/theming_assets/01J16TG3V0SKNV9M0Q16H2VKXQ",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0806-03",
@@ -7337,7 +7600,8 @@
             "us",
             "china"
           ],
-          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/6/e/1200w/img_6e10c94552891b5c45b3b5ad300782bb499763.jpg"
+          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/6/e/1200w/img_6e10c94552891b5c45b3b5ad300782bb499763.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0806-04",
@@ -7357,7 +7621,8 @@
           "publishedAt": "2026-12-14T04:46:00+09:00",
           "topics": [
             "sports"
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -7393,7 +7658,8 @@
             "stocks"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022786013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=c217e3230ee543e8496f4fa9f5909719"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022786013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=c217e3230ee543e8496f4fa9f5909719",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0739-02",
@@ -7420,7 +7686,8 @@
             "stocks"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/d/1200x/img_cda967d36f49a2c5f587af9a6be1261c35696.jpg"
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/d/1200x/img_cda967d36f49a2c5f587af9a6be1261c35696.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0739-03",
@@ -7446,7 +7713,8 @@
             "diplomacy"
           ],
           "storyId": "israel-new-government",
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214at04S_o.jpg"
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214at04S_o.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0739-04",
@@ -7467,7 +7735,8 @@
           "topics": [
             "security"
           ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/b/1200x/img_abb14cfd195b6307552aa12ffd6cbcf3129800.jpg"
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/b/1200x/img_abb14cfd195b6307552aa12ffd6cbcf3129800.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0739-05",
@@ -7492,7 +7761,8 @@
           "topics": [
             "science"
           ],
-          "imageUrl": "https://www.nao.ac.jp/contents/astro/sky/2026/12/topics02-m.jpg"
+          "imageUrl": "https://www.nao.ac.jp/contents/astro/sky/2026/12/topics02-m.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0739-06",
@@ -7517,7 +7787,8 @@
           "topics": [
             "society"
           ],
-          "imageUrl": "https://fnn.ismcdn.jp/mwimgs/9/5/1200/img_95789adcc00232d89657187d9d967c1e259165.jpg"
+          "imageUrl": "https://fnn.ismcdn.jp/mwimgs/9/5/1200/img_95789adcc00232d89657187d9d967c1e259165.jpg",
+          "importance": 1
         }
       ]
     },
@@ -7554,7 +7825,8 @@
             "diplomacy"
           ],
           "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/c/1200x/img_3c7ce57af97a55d1a93d727710472cb339616.jpg"
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/c/1200x/img_3c7ce57af97a55d1a93d727710472cb339616.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-14-0707-02",
@@ -7580,7 +7852,8 @@
             "diplomacy"
           ],
           "storyId": "israel-new-government",
-          "imageUrl": "https://www.ynet.co.il/images/big_defual_image_1024_new.png"
+          "imageUrl": "https://www.ynet.co.il/images/big_defual_image_1024_new.png",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0707-03",
@@ -7605,7 +7878,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0707-04",
@@ -7630,7 +7904,8 @@
           "topics": [
             "us"
           ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000012-kyodonews-000-4-view.jpg?exp=10800"
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000012-kyodonews-000-4-view.jpg?exp=10800",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0707-05",
@@ -7656,7 +7931,8 @@
             "politics",
             "security"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90970/20261213de90970_E0000270947_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90970/20261213de90970_E0000270947_1_l.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0707-06",
@@ -7678,7 +7954,8 @@
             "security",
             "software"
           ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3929332025112026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=e32fd83cdb7f4b34ea58a7c09c154a57"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3929332025112026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=e32fd83cdb7f4b34ea58a7c09c154a57",
+          "importance": 1
         }
       ]
     },
@@ -7716,7 +7993,8 @@
             "politics"
           ],
           "storyId": "israel-new-government",
-          "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png"
+          "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0641-02",
@@ -7737,7 +8015,8 @@
           "topics": [
             "security"
           ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4001773009122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.15&fp-y=0.45&h=630&w=1200&s=0c7a832e96e8c98d26cdd27918590bca"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4001773009122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.15&fp-y=0.45&h=630&w=1200&s=0c7a832e96e8c98d26cdd27918590bca",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0641-03",
@@ -7759,7 +8038,8 @@
             "rates_fx"
           ],
           "storyId": "boj-hike-yen-weakness",
-          "imageUrl": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png"
+          "imageUrl": "https://zai.diamond.jp/mwimgs/d/e/-/img_de5845d33aad6b8661ac5aaa2d18e5ff58015.png",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0641-04",
@@ -7780,7 +8060,8 @@
           "topics": [
             "disaster"
           ],
-          "imageUrl": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/416/41630/main/20261214052022/large.jpg"
+          "imageUrl": "https://storage.tenki.jp/storage/static-images/forecaster_diary/image/4/41/416/41630/main/20261214052022/large.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0641-05",
@@ -7801,7 +8082,8 @@
           "topics": [
             "soccer"
           ],
-          "imageUrl": "https://www.soccer-king.jp/wp-content/uploads/2026/12/GettyImages-2309718426.jpg"
+          "imageUrl": "https://www.soccer-king.jp/wp-content/uploads/2026/12/GettyImages-2309718426.jpg",
+          "importance": 1
         }
       ]
     },
@@ -7838,7 +8120,8 @@
             "politics"
           ],
           "storyId": "israel-new-government",
-          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/c/d/1200w/img_cdf5f7e86653f2eb271568f6a309c196145827.jpg"
+          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/c/d/1200w/img_cdf5f7e86653f2eb271568f6a309c196145827.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0610-02",
@@ -7862,7 +8145,8 @@
             "china"
           ],
           "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261214-GYT1I00010-1.jpg?type=ogp",
-          "storyId": "g20-miami-2026"
+          "storyId": "g20-miami-2026",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0610-03",
@@ -7884,7 +8168,8 @@
             "ai",
             "software"
           ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3958523030112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=acf5f2d3c2fba4073e66ddf89b608710"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3958523030112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=acf5f2d3c2fba4073e66ddf89b608710",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0610-04",
@@ -7909,7 +8194,8 @@
           "topics": [
             "disaster"
           ],
-          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/5/3/1200w/img_5351315cdfa0137a37cb48c0afb7112d161685.jpg"
+          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/5/3/1200w/img_5351315cdfa0137a37cb48c0afb7112d161685.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0610-05",
@@ -7930,7 +8216,8 @@
           "topics": [
             "soccer"
           ],
-          "imageUrl": "https://www.footballchannel.jp/wordpress/assets/2026/12/GettyImages-2306692933-1.jpg"
+          "imageUrl": "https://www.footballchannel.jp/wordpress/assets/2026/12/GettyImages-2306692933-1.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0610-06",
@@ -7951,7 +8238,8 @@
           "topics": [
             "baseball"
           ],
-          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130001066-w500_0.jpg"
+          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130001066-w500_0.jpg",
+          "importance": 1
         }
       ]
     },
@@ -7989,7 +8277,8 @@
             "diplomacy"
           ],
           "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261214-GYT1I00005-1.jpg?type=ogp",
-          "storyId": "g20-miami-2026"
+          "storyId": "g20-miami-2026",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0510-02",
@@ -8010,7 +8299,8 @@
           "topics": [
             "soccer"
           ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00010005-dazn-000-1-view.jpg?exp=10800"
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00010005-dazn-000-1-view.jpg?exp=10800",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0510-03",
@@ -8035,7 +8325,8 @@
           "topics": [
             "politics"
           ],
-          "imageUrl": "https://look.satv.co.jp/wp/wp-content/uploads/2026/12/e1e860335fee34bfc7a867058be804d7.jpg"
+          "imageUrl": "https://look.satv.co.jp/wp/wp-content/uploads/2026/12/e1e860335fee34bfc7a867058be804d7.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8072,7 +8363,8 @@
             "diplomacy"
           ],
           "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--JDu7eM1g--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Strait_of_Hormuz_5197_.jpg?itok=EJpeq-dt"
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--JDu7eM1g--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Strait_of_Hormuz_5197_.jpg?itok=EJpeq-dt",
+          "importance": 2
         }
       ]
     },
@@ -8100,7 +8392,8 @@
             "science",
             "space"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/OB4L4SZA6BOGNHEXDR66AFGFNE.jpg?auth=2c7306f49b45e2dd77c18b23320f59c9ea06de36456f4c02a6c33f1f2cc5065d&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/OB4L4SZA6BOGNHEXDR66AFGFNE.jpg?auth=2c7306f49b45e2dd77c18b23320f59c9ea06de36456f4c02a6c33f1f2cc5065d&quality=50&smart=true&width=1200&height=675",
+          "importance": 1
         }
       ]
     },
@@ -8135,7 +8428,8 @@
           "topics": [
             "diplomacy"
           ],
-          "imageUrl": "https://i.cbc.ca/ais/d626245f-c0b1-4c62-9ebf-937d9cfb86e0,1797116119463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C719%2C8390%2C4719%29%3BResize%3D620"
+          "imageUrl": "https://i.cbc.ca/ais/d626245f-c0b1-4c62-9ebf-937d9cfb86e0,1797116119463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C719%2C8390%2C4719%29%3BResize%3D620",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0120-02",
@@ -8160,7 +8454,8 @@
           "topics": [
             "baseball"
           ],
-          "imageUrl": "https://tokyo-sports.ismcdn.jp/mwimgs/f/2/1200w/img_f24fa10d7e087529ce56fc5db3db648e88277.jpg"
+          "imageUrl": "https://tokyo-sports.ismcdn.jp/mwimgs/f/2/1200w/img_f24fa10d7e087529ce56fc5db3db648e88277.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8195,7 +8490,8 @@
           "topics": [
             "software"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-14-0045-02",
@@ -8220,7 +8516,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://hochi.news/images/2026/12/13/20261213-OHT1I51251-C.jpg"
+          "imageUrl": "https://hochi.news/images/2026/12/13/20261213-OHT1I51251-C.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8255,7 +8552,8 @@
           "topics": [
             "politics"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/DYHDT7ULD5C2PFPQNR7WFVZVRI.jpg?auth=77a86cbd9d23cce45b5a8f1581028e46099c9327647d6c5c16947c6eeeedb68a&quality=50&focal=639%2C318&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/DYHDT7ULD5C2PFPQNR7WFVZVRI.jpg?auth=77a86cbd9d23cce45b5a8f1581028e46099c9327647d6c5c16947c6eeeedb68a&quality=50&focal=639%2C318&width=1200&height=675",
+          "importance": 1
         }
       ]
     },
@@ -8290,7 +8588,8 @@
           "topics": [
             "politics"
           ],
-          "imageUrl": "https://www.shimotsuke.co.jp/common/soon/images/digital/ogp-image.png"
+          "imageUrl": "https://www.shimotsuke.co.jp/common/soon/images/digital/ogp-image.png",
+          "importance": 1
         }
       ]
     },
@@ -8325,7 +8624,8 @@
           "topics": [
             "disaster"
           ],
-          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554898_1200.jpg"
+          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554898_1200.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8360,7 +8660,8 @@
             "politics"
           ],
           "id": "2026-12-13-2215-01",
-          "imageUrl": "https://www.sankei.com/resizer/v2/DEWT6HE4DVITRL7VNZR7XOJWII.jpg?auth=250f52c68838c56389afb16a272f225293a4ffe6e88395e338ed1468470e9ab5&quality=50&focal=720%2C629&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/DEWT6HE4DVITRL7VNZR7XOJWII.jpg?auth=250f52c68838c56389afb16a272f225293a4ffe6e88395e338ed1468470e9ab5&quality=50&focal=720%2C629&width=1200&height=675",
+          "importance": 1
         },
         {
           "category": "world",
@@ -8385,7 +8686,8 @@
             "politics"
           ],
           "id": "2026-12-13-2215-02",
-          "imageUrl": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160313435.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg"
+          "imageUrl": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160313435.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.1500.844.jpeg",
+          "importance": 1
         },
         {
           "category": "world",
@@ -8408,7 +8710,8 @@
           ],
           "storyId": "ukraine-ceasefire-attacks",
           "id": "2026-12-13-2215-03",
-          "imageUrl": "https://i.abcnewsfe.com/a/efa629c1-6256-42e0-bda5-066b3c9655c5/wirestory_545cf38e4968ca9689ce69ba973835df_16x9.jpg?w=1600"
+          "imageUrl": "https://i.abcnewsfe.com/a/efa629c1-6256-42e0-bda5-066b3c9655c5/wirestory_545cf38e4968ca9689ce69ba973835df_16x9.jpg?w=1600",
+          "importance": 1
         }
       ]
     },
@@ -8443,7 +8746,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90911/20261213de90911_E0000270536_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90911/20261213de90911_E0000270536_1_l.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-2135-02",
@@ -8460,7 +8764,8 @@
           "topics": [
             "soccer"
           ],
-          "imageUrl": "https://www.jleague.jp/images/media/j1news-11.webp"
+          "imageUrl": "https://www.jleague.jp/images/media/j1news-11.webp",
+          "importance": 1
         },
         {
           "id": "2026-12-13-2135-03",
@@ -8481,7 +8786,8 @@
           "topics": [
             "mobility"
           ],
-          "imageUrl": "https://touchlab.jp/wp-content/uploads/2026/12/fsd_supervised_south_america_0.jpg"
+          "imageUrl": "https://touchlab.jp/wp-content/uploads/2026/12/fsd_supervised_south_america_0.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8516,7 +8822,8 @@
             "diplomacy"
           ],
           "id": "2026-12-13-2115-01",
-          "imageUrl": "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg"
+          "imageUrl": "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -8542,7 +8849,8 @@
           ],
           "id": "2026-12-13-2115-02",
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90783/20261213de90783_E0000269986_1_l.jpg",
-          "storyId": "sadamisaki-training-plane-crash"
+          "storyId": "sadamisaki-training-plane-crash",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -8567,7 +8875,8 @@
             "baseball"
           ],
           "id": "2026-12-13-2115-03",
-          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130000358-w500_0.jpg"
+          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130000358-w500_0.jpg",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -8593,7 +8902,8 @@
             "rates_fx"
           ],
           "id": "2026-12-13-2115-04",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022222013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=467b886672f95c5bf99d91c4185937ee"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022222013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=467b886672f95c5bf99d91c4185937ee",
+          "importance": 1
         }
       ]
     },
@@ -8630,7 +8940,8 @@
             "startups",
             "china"
           ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800"
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+          "importance": 1
         },
         {
           "id": "2026-12-13-2105-02",
@@ -8657,7 +8968,8 @@
             "security",
             "politics"
           ],
-          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--pOCes6NM--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T143247Z_1_LYNXMPEMBB0BA_RTROPTP_3_INDIA-BUSINESS.JPG?itok=r92o4YV7"
+          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--pOCes6NM--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T143247Z_1_LYNXMPEMBB0BA_RTROPTP_3_INDIA-BUSINESS.JPG?itok=r92o4YV7",
+          "importance": 1
         },
         {
           "id": "2026-12-13-2105-03",
@@ -8684,7 +8996,8 @@
             "ai",
             "stocks"
           ],
-          "imageUrl": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg"
+          "imageUrl": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-2105-04",
@@ -8711,7 +9024,8 @@
             "ai",
             "real_estate"
           ],
-          "imageUrl": "https://i.insider.com/6b1c1c24efeedefff8b7bae8?width=1200&format=jpeg"
+          "imageUrl": "https://i.insider.com/6b1c1c24efeedefff8b7bae8?width=1200&format=jpeg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-2105-05",
@@ -8732,7 +9046,8 @@
           "topics": [
             "games"
           ],
-          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484766-header.jpg"
+          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484766-header.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8770,7 +9085,8 @@
           ],
           "storyId": "iran-war-hormuz-oil",
           "id": "2026-12-13-2015-01",
-          "imageUrl": "https://www.iranintl.com/images/ii/og-fallback.jpg"
+          "imageUrl": "https://www.iranintl.com/images/ii/og-fallback.jpg",
+          "importance": 3
         },
         {
           "category": "world",
@@ -8796,7 +9112,8 @@
           ],
           "storyId": "ukraine-ceasefire-attacks",
           "id": "2026-12-13-2015-02",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/4e77bf2f50f582021268b732c0c75bc468d09bd4549f5672fd2ca6140ad0dada?t=og"
+          "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/4e77bf2f50f582021268b732c0c75bc468d09bd4549f5672fd2ca6140ad0dada?t=og",
+          "importance": 1
         },
         {
           "category": "world",
@@ -8822,7 +9139,8 @@
             "disaster"
           ],
           "id": "2026-12-13-2015-03",
-          "imageUrl": "https://www.shikoku-np.co.jp/img/home.png"
+          "imageUrl": "https://www.shikoku-np.co.jp/img/home.png",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -8847,7 +9165,8 @@
             "disaster"
           ],
           "id": "2026-12-13-2015-04",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90928/20261213de90928_E0000270644_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90928/20261213de90928_E0000270644_1_l.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8884,7 +9203,8 @@
             "startups",
             "ai"
           ],
-          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg"
+          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1950-02",
@@ -8909,7 +9229,8 @@
           "topics": [
             "diplomacy"
           ],
-          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261213-canada-nd-01f682.jpg"
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261213-canada-nd-01f682.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1950-03",
@@ -8930,7 +9251,8 @@
           "topics": [
             "society"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90787/20261213de90787_E0000270147_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90787/20261213de90787_E0000270147_1_l.jpg",
+          "importance": 1
         }
       ]
     },
@@ -8967,7 +9289,8 @@
           ],
           "storyId": "israel-new-government",
           "id": "2026-12-13-1920-01",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022585013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.59&fp-y=0.71&h=630&w=1200&s=352df94949c806555e22cc6370c9dc82"
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022585013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.59&fp-y=0.71&h=630&w=1200&s=352df94949c806555e22cc6370c9dc82",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -8991,7 +9314,8 @@
           ],
           "storyId": "markets-ai-funding-fed-hikes",
           "id": "2026-12-13-1920-02",
-          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/09/thumb/fitandfill/1200X628/1736440628-4272.jpg"
+          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/09/thumb/fitandfill/1200X628/1736440628-4272.jpg",
+          "importance": 2
         },
         {
           "category": "markets",
@@ -9010,7 +9334,8 @@
           ],
           "storyId": "iran-war-hormuz-oil",
           "id": "2026-12-13-1920-03",
-          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/12/thumb/fitandfill/1200X628/1791827567-0417.jpg"
+          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/12/thumb/fitandfill/1200X628/1791827567-0417.jpg",
+          "importance": 2
         },
         {
           "category": "world",
@@ -9031,7 +9356,8 @@
             "soccer"
           ],
           "id": "2026-12-13-1920-04",
-          "imageUrl": "https://www.footballchannel.jp/wordpress/assets/2026/11/7966bae78213db11914ad7af893f8431-1.jpg"
+          "imageUrl": "https://www.footballchannel.jp/wordpress/assets/2026/11/7966bae78213db11914ad7af893f8431-1.jpg",
+          "importance": 1
         }
       ]
     },
@@ -9068,7 +9394,8 @@
             "politics",
             "mobility"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/L56YSIDPWBJZZP6LEFDNWS4SQ4.jpg?auth=3c020e4ce1b6340738df6ef0c6d3eec02393b06b6d372182c77fa4749315b745&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/L56YSIDPWBJZZP6LEFDNWS4SQ4.jpg?auth=3c020e4ce1b6340738df6ef0c6d3eec02393b06b6d372182c77fa4749315b745&quality=50&smart=true&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1845-02",
@@ -9090,7 +9417,8 @@
             "disaster"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90901/20261213de90901_E0000270195_1_l.jpg",
-          "storyId": "sadamisaki-training-plane-crash"
+          "storyId": "sadamisaki-training-plane-crash",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1845-03",
@@ -9112,7 +9440,8 @@
             "security",
             "diplomacy"
           ],
-          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg"
+          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-13-1845-04",
@@ -9137,7 +9466,8 @@
           "topics": [
             "stocks"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/IOYDYQKPORMTHDZNTGRKGUIPGM.jpg?auth=6086239c302efeb05465a113bb3d24468e00c15e556f04529013d89b5ac8eb5b&quality=50&focal=794%2C698&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/IOYDYQKPORMTHDZNTGRKGUIPGM.jpg?auth=6086239c302efeb05465a113bb3d24468e00c15e556f04529013d89b5ac8eb5b&quality=50&focal=794%2C698&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1845-05",
@@ -9156,7 +9486,8 @@
           ],
           "publishedAt": "2026-12-13T17:46:00+09:00",
           "topics": [],
-          "imageUrl": "https://www.mediaoffice.ae/-/media/official-photos/mohammed-bin-rashid-official.jpg"
+          "imageUrl": "https://www.mediaoffice.ae/-/media/official-photos/mohammed-bin-rashid-official.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1845-06",
@@ -9181,7 +9512,8 @@
           "topics": [
             "baseball"
           ],
-          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_baseball_og.jpg?auth=0288f662eba14c97060866ece3b5bc23e0b234157d665e23a29791297133c0d2&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_baseball_og.jpg?auth=0288f662eba14c97060866ece3b5bc23e0b234157d665e23a29791297133c0d2&quality=50&smart=true&width=1200&height=675",
+          "importance": 1
         }
       ]
     },
@@ -9217,7 +9549,8 @@
             "politics"
           ],
           "id": "2026-12-13-1810-01",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90845/20261213de90845_E0000270166_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90845/20261213de90845_E0000270166_1_l.jpg",
+          "importance": 2
         },
         {
           "category": "world",
@@ -9243,7 +9576,8 @@
             "politics"
           ],
           "id": "2026-12-13-1810-02",
-          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg"
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -9268,7 +9602,8 @@
             "energy"
           ],
           "id": "2026-12-13-1810-03",
-          "imageUrl": "https://img.cf.47news.jp/public/photo/36d9c9427e1d8ab7e228336f7645a66d/photo.jpg"
+          "imageUrl": "https://img.cf.47news.jp/public/photo/36d9c9427e1d8ab7e228336f7645a66d/photo.jpg",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -9294,7 +9629,8 @@
           ],
           "storyId": "consumption-tax-cut",
           "id": "2026-12-13-1810-04",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/tbs/m_tbs-3153916.jpg"
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/tbs/m_tbs-3153916.jpg",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -9317,7 +9653,8 @@
             "mobility"
           ],
           "id": "2026-12-13-1810-05",
-          "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90801_E0000270163_L.jpg"
+          "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90801_E0000270163_L.jpg",
+          "importance": 1
         }
       ]
     },
@@ -9358,7 +9695,8 @@
           ],
           "storyId": "ukraine-ceasefire-attacks",
           "id": "2026-12-13-1740-01",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440"
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440",
+          "importance": 1
         },
         {
           "category": "world",
@@ -9385,7 +9723,8 @@
             "diplomacy"
           ],
           "id": "2026-12-13-1740-02",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440"
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -9411,7 +9750,8 @@
             "security"
           ],
           "id": "2026-12-13-1740-03",
-          "imageUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png"
+          "imageUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png",
+          "importance": 1
         }
       ]
     },
@@ -9442,7 +9782,8 @@
           "topics": [
             "startups"
           ],
-          "imageUrl": "https://bl-i.thgim.com/public/incoming/jfo0xz/article71810149.ece/alternates/LANDSCAPE_1200/2026-12-13T060507Z_914543902_RC2U6PAH3GLU_RTRMADP_3_RHYTHM-PHARMS-M-A-ASTRAZENECA.JPG"
+          "imageUrl": "https://bl-i.thgim.com/public/incoming/jfo0xz/article71810149.ece/alternates/LANDSCAPE_1200/2026-12-13T060507Z_914543902_RC2U6PAH3GLU_RTRMADP_3_RHYTHM-PHARMS-M-A-ASTRAZENECA.JPG",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1710-02",
@@ -9467,7 +9808,8 @@
           "topics": [
             "politics"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/RX2OMEVMMRLJNMTG5E22JVKFOU.jpg?auth=16a689c004f414a75d274c415398d09679012716b695351f98fc6003cc9ff3f4&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/RX2OMEVMMRLJNMTG5E22JVKFOU.jpg?auth=16a689c004f414a75d274c415398d09679012716b695351f98fc6003cc9ff3f4&quality=50&smart=true&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1710-03",
@@ -9488,7 +9830,8 @@
           "topics": [
             "stocks"
           ],
-          "imageUrl": "https://argaamplus.s3.amazonaws.com/3865a042-7c4d-4975-bcdd-573e05d5fbc2.png"
+          "imageUrl": "https://argaamplus.s3.amazonaws.com/3865a042-7c4d-4975-bcdd-573e05d5fbc2.png",
+          "importance": 1
         }
       ]
     },
@@ -9523,7 +9866,8 @@
             "society"
           ],
           "id": "2026-12-13-1640-01",
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261213-GYT1I00104-1.jpg?type=ogp"
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261213-GYT1I00104-1.jpg?type=ogp",
+          "importance": 2
         },
         {
           "category": "domestic",
@@ -9548,7 +9892,8 @@
             "society"
           ],
           "id": "2026-12-13-1640-02",
-          "imageUrl": "https://kyoto-np.ismcdn.jp/mwimgs/0/2/1200wm/img_023dad32f976bb9e7f299f0e034960e21635289.jpg"
+          "imageUrl": "https://kyoto-np.ismcdn.jp/mwimgs/0/2/1200wm/img_023dad32f976bb9e7f299f0e034960e21635289.jpg",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -9574,7 +9919,8 @@
             "software"
           ],
           "id": "2026-12-13-1640-03",
-          "imageUrl": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg"
+          "imageUrl": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -9595,7 +9941,8 @@
             "games"
           ],
           "id": "2026-12-13-1640-04",
-          "imageUrl": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21936/original/path-of-exile-2-full-release-free-download.png"
+          "imageUrl": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21936/original/path-of-exile-2-full-release-free-download.png",
+          "importance": 1
         }
       ]
     },
@@ -9631,7 +9978,8 @@
           ],
           "id": "2026-12-13-1610-01",
           "imageUrl": "https://www.post.japanpost.jp/assets/images/ogp.jpg",
-          "storyId": "ana-mileage-outage-dec-2026"
+          "storyId": "ana-mileage-outage-dec-2026",
+          "importance": 2
         },
         {
           "category": "world",
@@ -9659,7 +10007,8 @@
           ],
           "id": "2026-12-13-1610-02",
           "imageUrl": "https://www.sankei.com/resizer/v2/PMG37G4O7ZNCHLC5SMMZDZUI74.jpg?auth=05fe5a86b8a183556631782702671383c42bc4ff2f8ac664c3a112843881fb4e&quality=50&focal=1275%2C962&width=1200&height=675",
-          "storyId": "g20-miami-2026"
+          "storyId": "g20-miami-2026",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -9686,7 +10035,8 @@
           ],
           "storyId": "boj-hike-yen-weakness",
           "id": "2026-12-13-1610-03",
-          "imageUrl": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/weekly-usdjpy-20261213-20261213083215.png"
+          "imageUrl": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/weekly-usdjpy-20261213-20261213083215.png",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -9704,7 +10054,8 @@
             "ai"
           ],
           "id": "2026-12-13-1610-04",
-          "imageUrl": "https://biz.chosun.com/resizer/v2/QBJFK77SL5FP3NLEMC4I5CIQO4.jpg?auth=ffa9766629b561b980357e2510c71f42c3e6b6dc61237c596fa651cc5bd2442a&width=1200&height=630&smart=true"
+          "imageUrl": "https://biz.chosun.com/resizer/v2/QBJFK77SL5FP3NLEMC4I5CIQO4.jpg?auth=ffa9766629b561b980357e2510c71f42c3e6b6dc61237c596fa651cc5bd2442a&width=1200&height=630&smart=true",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -9729,7 +10080,8 @@
             "sports"
           ],
           "id": "2026-12-13-1610-05",
-          "imageUrl": "https://www.nikkansports.com/keiba/news/img/202612130000680-w500_0.jpg"
+          "imageUrl": "https://www.nikkansports.com/keiba/news/img/202612130000680-w500_0.jpg",
+          "importance": 1
         },
         {
           "category": "domestic",
@@ -9750,7 +10102,8 @@
             "soccer"
           ],
           "id": "2026-12-13-1610-06",
-          "imageUrl": "https://www.nikkansports.com/soccer/news/img/202607280001127-w500_0.jpg"
+          "imageUrl": "https://www.nikkansports.com/soccer/news/img/202607280001127-w500_0.jpg",
+          "importance": 1
         }
       ]
     },
@@ -9783,7 +10136,8 @@
             "ai"
           ],
           "id": "2026-12-13-1540-01",
-          "imageUrl": "https://wimg.sedaily.com/news/cms/2026/12/13/news-p.v1.20261213.7cbab93ef5ee42a6b0db5b99c361c288_P2.png"
+          "imageUrl": "https://wimg.sedaily.com/news/cms/2026/12/13/news-p.v1.20261213.7cbab93ef5ee42a6b0db5b99c361c288_P2.png",
+          "importance": 1
         },
         {
           "category": "business",
@@ -9808,7 +10162,8 @@
             "energy"
           ],
           "id": "2026-12-13-1540-02",
-          "imageUrl": "https://www.sankei.com/resizer/v2/IPU4QIK6S5P77FL5YH6THNEKSQ.jpg?auth=f782ef9045800b1711275c85bdbd8e99b55a43331845abd8a3df3143aa9de841&quality=50&focal=1797%2C1760&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/IPU4QIK6S5P77FL5YH6THNEKSQ.jpg?auth=f782ef9045800b1711275c85bdbd8e99b55a43331845abd8a3df3143aa9de841&quality=50&focal=1797%2C1760&width=1200&height=675",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -9830,7 +10185,8 @@
             "science"
           ],
           "id": "2026-12-13-1540-03",
-          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/12/95e5787638b7e7b043ffb985d2938b83/1-pia26353-1-voyager-spacecraft-speeding-through-space-illustration.jpg"
+          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/12/95e5787638b7e7b043ffb985d2938b83/1-pia26353-1-voyager-spacecraft-speeding-through-space-illustration.jpg",
+          "importance": 1
         },
         {
           "category": "markets",
@@ -9855,7 +10211,8 @@
             "crypto"
           ],
           "id": "2026-12-13-1540-04",
-          "imageUrl": "https://sxyetqdanjvztgchgfsv.supabase.co/storage/v1/object/public/media/2026/11/ba61b9ba-e6e8-4eaa-90b1-b4b76afbd99f.jpg"
+          "imageUrl": "https://sxyetqdanjvztgchgfsv.supabase.co/storage/v1/object/public/media/2026/11/ba61b9ba-e6e8-4eaa-90b1-b4b76afbd99f.jpg",
+          "importance": 1
         }
       ]
     },
@@ -9891,7 +10248,8 @@
             "stocks",
             "ai"
           ],
-          "imageUrl": "https://www.nasdaq.com/sites/acquia.prod/files/2024/04/05/Nasdaq%20default%20share%20image.jpg?417055276"
+          "imageUrl": "https://www.nasdaq.com/sites/acquia.prod/files/2024/04/05/Nasdaq%20default%20share%20image.jpg?417055276",
+          "importance": 2
         },
         {
           "id": "2026-12-13-1510-02",
@@ -9913,7 +10271,8 @@
             "ai",
             "software"
           ],
-          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/16/thumb/fitandfill/1200X628/1789540675-4079.JPG"
+          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/16/thumb/fitandfill/1200X628/1789540675-4079.JPG",
+          "importance": 2
         },
         {
           "id": "2026-12-13-1510-03",
@@ -9939,7 +10298,8 @@
             "security",
             "diplomacy"
           ],
-          "imageUrl": "https://img3.yna.co.kr/etc/inner/JP/2026/12/13/AJP20261213000100882_01_i_P4.jpg"
+          "imageUrl": "https://img3.yna.co.kr/etc/inner/JP/2026/12/13/AJP20261213000100882_01_i_P4.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1510-04",
@@ -9969,7 +10329,8 @@
             "china",
             "diplomacy"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1510-05",
@@ -9995,7 +10356,8 @@
             "society"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90783/20261213de90783_E0000269986_1_l.jpg",
-          "storyId": "sadamisaki-training-plane-crash"
+          "storyId": "sadamisaki-training-plane-crash",
+          "importance": 1
         }
       ]
     },
@@ -10032,7 +10394,8 @@
             "software"
           ],
           "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022024013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=deab9a53d0ab56e982fef3569746e114",
-          "storyId": "ana-mileage-outage-dec-2026"
+          "storyId": "ana-mileage-outage-dec-2026",
+          "importance": 3
         },
         {
           "id": "2026-12-13-1440-02",
@@ -10057,7 +10420,8 @@
           "topics": [
             "stocks"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/IOYDYQKPORMTHDZNTGRKGUIPGM.jpg?auth=6086239c302efeb05465a113bb3d24468e00c15e556f04529013d89b5ac8eb5b&quality=50&focal=794%2C698&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/IOYDYQKPORMTHDZNTGRKGUIPGM.jpg?auth=6086239c302efeb05465a113bb3d24468e00c15e556f04529013d89b5ac8eb5b&quality=50&focal=794%2C698&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1440-03",
@@ -10085,7 +10449,8 @@
             "security"
           ],
           "storyId": "defense-budget-66t",
-          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554866_1200.jpg"
+          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554866_1200.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1440-04",
@@ -10110,7 +10475,8 @@
           "topics": [
             "baseball"
           ],
-          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130000358-w500_0.jpg"
+          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130000358-w500_0.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10145,7 +10511,8 @@
           "topics": [
             "society"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/LLKYJUXVMVHLHHFGQQYMG24EJI.jpg?auth=7517093f4219cd6cbc603c3e087c88df78ca4915d100968582f0691a2adc3cd1&quality=50&focal=635%2C307&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/LLKYJUXVMVHLHHFGQQYMG24EJI.jpg?auth=7517093f4219cd6cbc603c3e087c88df78ca4915d100968582f0691a2adc3cd1&quality=50&focal=635%2C307&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1345-02",
@@ -10166,7 +10533,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg"
+          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10202,7 +10570,8 @@
             "diplomacy",
             "politics"
           ],
-          "imageUrl": "https://i.guim.co.uk/img/media/706d805311663dfb755bfd16227f8dd0b81407e9/239_0_4592_3675/master/4592.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5cf541e44a935611ee2a34299baac083"
+          "imageUrl": "https://i.guim.co.uk/img/media/706d805311663dfb755bfd16227f8dd0b81407e9/239_0_4592_3675/master/4592.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5cf541e44a935611ee2a34299baac083",
+          "importance": 1
         }
       ]
     },
@@ -10237,7 +10606,8 @@
           "topics": [
             "stocks"
           ],
-          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108090665-1737564272272-8qanlU20.jpg?v=1737564393&w=1920&h=1080"
+          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108090665-1737564272272-8qanlU20.jpg?v=1737564393&w=1920&h=1080",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1245-02",
@@ -10262,7 +10632,8 @@
           "topics": [
             "diplomacy"
           ],
-          "imageUrl": "https://static.dw.com/image/80210970_6.jpg"
+          "imageUrl": "https://static.dw.com/image/80210970_6.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10297,7 +10668,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg"
+          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10333,7 +10705,8 @@
             "politics",
             "china"
           ],
-          "imageUrl": "https://news-data.pts.org.tw/media/304725/conversions/4s8W9OeKxZFCbRW4ljlTG6geVt79E9F7A9fj7vhI-og_jpg.jpg"
+          "imageUrl": "https://news-data.pts.org.tw/media/304725/conversions/4s8W9OeKxZFCbRW4ljlTG6geVt79E9F7A9fj7vhI-og_jpg.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1145-02",
@@ -10358,7 +10731,8 @@
           "topics": [
             "science"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90532/20261212de90532_E0000268671_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90532/20261212de90532_E0000268671_1_l.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1145-03",
@@ -10384,7 +10758,8 @@
             "sports",
             "society"
           ],
-          "imageUrl": "https://hochi.news/images/2026/12/12/20261212-OHT1I51446-L.jpg"
+          "imageUrl": "https://hochi.news/images/2026/12/12/20261212-OHT1I51446-L.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10422,7 +10797,8 @@
             "politics"
           ],
           "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-          "storyId": "g20-miami-2026"
+          "storyId": "g20-miami-2026",
+          "importance": 1
         }
       ]
     },
@@ -10458,7 +10834,8 @@
             "us",
             "politics"
           ],
-          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261212-vance-g20-florida-ww-1457-978043.jpg"
+          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261212-vance-g20-florida-ww-1457-978043.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1050-02",
@@ -10483,7 +10860,8 @@
           "topics": [
             "disaster"
           ],
-          "imageUrl": "https://i.kobe-np.co.jp/news/jiken/202612/img/a_21132110.jpg"
+          "imageUrl": "https://i.kobe-np.co.jp/news/jiken/202612/img/a_21132110.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10519,7 +10897,8 @@
             "ai",
             "startups"
           ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024"
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+          "importance": 2
         },
         {
           "id": "2026-12-13-1020-02",
@@ -10540,7 +10919,8 @@
           "topics": [
             "soccer"
           ],
-          "imageUrl": "https://news.tv-asahi.co.jp/img/default_1920.jpg"
+          "imageUrl": "https://news.tv-asahi.co.jp/img/default_1920.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-1020-03",
@@ -10565,7 +10945,8 @@
           "topics": [
             "science"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90751/20261213de90751_E0000269943_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90751/20261213de90751_E0000269943_1_l.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10605,7 +10986,8 @@
             "politics",
             "health"
           ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261207-GYT1I00181-1.jpg?type=ogp"
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261207-GYT1I00181-1.jpg?type=ogp",
+          "importance": 2
         },
         {
           "id": "2026-12-13-0945-02",
@@ -10625,7 +11007,8 @@
           "publishedAt": "2026-12-13T08:00:00+09:00",
           "topics": [
             "rates_fx"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-13-0945-03",
@@ -10650,7 +11033,8 @@
           "topics": [
             "china"
           ],
-          "imageUrl": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/5CDD7A610AE5D2F12F031CFE3211EED9_data.jpg"
+          "imageUrl": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/5CDD7A610AE5D2F12F031CFE3211EED9_data.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0945-04",
@@ -10671,7 +11055,8 @@
           "topics": [
             "society"
           ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-23153465-tuliptv-000-3-view.jpg?exp=10800"
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-23153465-tuliptv-000-3-view.jpg?exp=10800",
+          "importance": 1
         }
       ]
     },
@@ -10706,7 +11091,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675"
+          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0915-02",
@@ -10723,7 +11109,8 @@
           "topics": [
             "startups"
           ],
-          "imageUrl": "https://images.microcms-assets.io/assets/b8cbe598b6664aa3859963266bc3f3ba/840ea3d0491a4b099bccea9184e8eee2/20261211_seriesD.jpg"
+          "imageUrl": "https://images.microcms-assets.io/assets/b8cbe598b6664aa3859963266bc3f3ba/840ea3d0491a4b099bccea9184e8eee2/20261211_seriesD.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10755,7 +11142,8 @@
             "energy",
             "security"
           ],
-          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/13/thumbs_b_c_792423ebca10a29d591681d5d0dea4a0.jpg"
+          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/13/thumbs_b_c_792423ebca10a29d591681d5d0dea4a0.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-13-0840-02",
@@ -10772,7 +11160,8 @@
           "topics": [
             "games"
           ],
-          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484705-header.jpg"
+          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484705-header.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10807,7 +11196,8 @@
           "topics": [
             "diplomacy"
           ],
-          "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/600x338/PTI06-18-2025-000030B-0_1750220653430_1797040468023_CUYL_d78b32f9-5f43-4579-97f1-6b22450531a3_m2Hi.jpg"
+          "imageUrl": "https://www.livemint.com/lm-img/img/2026/12/12/600x338/PTI06-18-2025-000030B-0_1750220653430_1797040468023_CUYL_d78b32f9-5f43-4579-97f1-6b22450531a3_m2Hi.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-13-0815-02",
@@ -10830,7 +11220,8 @@
             "diplomacy"
           ],
           "storyId": "israel-new-government",
-          "imageUrl": "https://www.sankei.com/resizer/v2/VNY2VJSAL5IJVN7A7WZCLES6GM.jpg?auth=7c1a54a83ff2183e53e2d655dbd76f8adab6025c566bb0b5dd4e590888689319&quality=50&focal=3131%2C1329&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/VNY2VJSAL5IJVN7A7WZCLES6GM.jpg?auth=7c1a54a83ff2183e53e2d655dbd76f8adab6025c566bb0b5dd4e590888689319&quality=50&focal=3131%2C1329&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0815-03",
@@ -10851,7 +11242,8 @@
           "topics": [
             "society"
           ],
-          "imageUrl": "https://news.ntv.co.jp/images/society-thumbnail.jpg"
+          "imageUrl": "https://news.ntv.co.jp/images/society-thumbnail.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0815-04",
@@ -10876,7 +11268,8 @@
           "topics": [
             "soccer"
           ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00690321-soccermzw-000-4-view.jpg?exp=10800"
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00690321-soccermzw-000-4-view.jpg?exp=10800",
+          "importance": 1
         }
       ]
     },
@@ -10902,7 +11295,8 @@
           "publishedAt": "2026-12-13T06:32:00+09:00",
           "topics": [
             "politics"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-13-0745-02",
@@ -10924,7 +11318,8 @@
             "science",
             "health"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86503/20261204de86503_E0000242385_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261204de86503/20261204de86503_E0000242385_1_l.jpg",
+          "importance": 1
         }
       ]
     },
@@ -10957,7 +11352,8 @@
             "china",
             "diplomacy"
           ],
-          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080"
+          "imageUrl": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0715-02",
@@ -10974,7 +11370,8 @@
           "topics": [
             "crypto",
             "stocks"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-13-0715-03",
@@ -10995,7 +11392,8 @@
           "topics": [
             "mobility"
           ],
-          "imageUrl": "https://newsdigest.jp/media/articles/0116_mthb7NX._%E6%B3%A8%E6%84%8F%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3%E6%B1%8E%E7%94%A8.jpg"
+          "imageUrl": "https://newsdigest.jp/media/articles/0116_mthb7NX._%E6%B3%A8%E6%84%8F%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%B3%E6%B1%8E%E7%94%A8.jpg",
+          "importance": 1
         }
       ]
     },
@@ -11024,7 +11422,8 @@
             "us"
           ],
           "storyId": "us-stopgap-budget",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261213000.jpg"
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261213000.jpg",
+          "importance": 3
         },
         {
           "id": "2026-12-13-0645-02",
@@ -11041,7 +11440,8 @@
           "topics": [
             "stocks",
             "rates_fx"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-13-0645-03",
@@ -11059,7 +11459,8 @@
             "semiconductors",
             "ai",
             "china"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-13-0645-04",
@@ -11077,7 +11478,8 @@
             "energy"
           ],
           "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90732_E0000025748_L.jpg"
+          "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90732_E0000025748_L.jpg",
+          "importance": 1
         }
       ]
     },
@@ -11109,7 +11511,8 @@
             "diplomacy",
             "mobility"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90688/20261212de90688_E0000269770_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90688/20261212de90688_E0000269770_1_l.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0605-02",
@@ -11135,7 +11538,8 @@
             "mobility",
             "energy"
           ],
-          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/6/b/1200w/img_6b2d2e0755157144260078ebf0604801382888.jpg"
+          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/6/b/1200w/img_6b2d2e0755157144260078ebf0604801382888.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-13-0605-03",
@@ -11161,7 +11565,8 @@
             "disaster",
             "science"
           ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90689/20261212de90689_E0000269707_1_l.jpg"
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90689/20261212de90689_E0000269707_1_l.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0605-04",
@@ -11182,7 +11587,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://static.tokyo-np.co.jp/image/article/size1/8/3/4/b/834be18ac65e0cebed9ef67ba810d54b_1.jpg"
+          "imageUrl": "https://static.tokyo-np.co.jp/image/article/size1/8/3/4/b/834be18ac65e0cebed9ef67ba810d54b_1.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-13-0605-05",
@@ -11203,7 +11609,8 @@
           "topics": [
             "baseball"
           ],
-          "imageUrl": "https://i.daily.jp/tigers/2026/12/13/Images/f_21131271.jpg"
+          "imageUrl": "https://i.daily.jp/tigers/2026/12/13/Images/f_21131271.jpg",
+          "importance": 1
         }
       ]
     },
@@ -11240,7 +11647,8 @@
             "us"
           ],
           "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/13/4259973.jpg"
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/13/4259973.jpg",
+          "importance": 1
         }
       ]
     },
@@ -11275,7 +11683,8 @@
           "topics": [
             "sports"
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/PBEHFNUAZVISBCXENTJB344ICE.jpg?auth=1b5517be66a033dc2df69497bdd6cbff14a733d22062a19a00207e2a455ca867&quality=50&focal=1945%2C1351&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/PBEHFNUAZVISBCXENTJB344ICE.jpg?auth=1b5517be66a033dc2df69497bdd6cbff14a733d22062a19a00207e2a455ca867&quality=50&focal=1945%2C1351&width=1200&height=675",
+          "importance": 1
         }
       ]
     },
@@ -11311,7 +11720,8 @@
             "energy",
             "politics"
           ],
-          "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/05/a367ad7d-italian-prime-minister-giorgia-meloni-22052025.webp"
+          "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/05/a367ad7d-italian-prime-minister-giorgia-meloni-22052025.webp",
+          "importance": 1
         }
       ]
     },
@@ -11342,7 +11752,8 @@
           "topics": [
             "ai",
             "software"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-10-morning-02",
@@ -11362,7 +11773,8 @@
           "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
           "topics": [
             "ai"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-10-morning-03",
@@ -11379,7 +11791,8 @@
               "url": "https://www.sankei.com/article/20261209-GLK5LSUWSVKVFJKYROU2CT5WMI/"
             }
           ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/O2ZN4YYPMJHALIW3KA6NWG6EFE.jpg?auth=c10442758186a7ee9eceac8a083479b70c4bbdfa371508ab23f6d3c62afa3470&quality=50&focal=653%2C657&width=1200&height=675"
+          "imageUrl": "https://www.sankei.com/resizer/v2/O2ZN4YYPMJHALIW3KA6NWG6EFE.jpg?auth=c10442758186a7ee9eceac8a083479b70c4bbdfa371508ab23f6d3c62afa3470&quality=50&focal=653%2C657&width=1200&height=675",
+          "importance": 1
         },
         {
           "id": "2026-12-10-morning-04",
@@ -11401,7 +11814,8 @@
             "startups",
             "security",
             "ai"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-10-morning-05",
@@ -11423,7 +11837,8 @@
           "topics": [
             "rates_fx",
             "us"
-          ]
+          ],
+          "importance": 3
         },
         {
           "id": "2026-12-10-morning-06",
@@ -11443,7 +11858,8 @@
           "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261209at22S_o.jpg",
           "topics": [
             "society"
-          ]
+          ],
+          "importance": 2
         },
         {
           "id": "2026-12-10-morning-07",
@@ -11465,7 +11881,8 @@
           "topics": [
             "security",
             "society"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-10-morning-08",
@@ -11487,7 +11904,8 @@
           "topics": [
             "us",
             "politics"
-          ]
+          ],
+          "importance": 1
         },
         {
           "id": "2026-12-10-morning-09",
@@ -11509,7 +11927,8 @@
           "topics": [
             "diplomacy",
             "security"
-          ]
+          ],
+          "importance": 2
         }
       ]
     }
