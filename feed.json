@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T16:00:00+09:00",
+  "updatedAt": "2026-12-15T16:24:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,144 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1624",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T16:24:00+09:00",
+      "markets": "",
+      "highlight": "エヌビディア、インドL&TのAIインフラ子会社に14％出資　チェンナイのAI拠点を強化",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "ソフトバンク、AI技術を海外の通信会社に提供する新ブランド「AI INNOVENDOR」　来年3月のMWCで宮川社長が基調講演",
+          "summary": "ソフトバンクは15日、自社で培ったAIの技術やサービスを世界の通信会社に提供していく新たなブランドコンセプト「AI INNOVENDOR（エーアイ・イノベンダー）」を発表した。「イノベーター」と「ベンダー」を組み合わせた造語で、AIインフラを自ら構築・検証・運用する役割と、そこで開発した技術や製品を海外の通信会社に提供する役割を表すとしている。通信会社の課題への理解と、AIインフラから大規模言語モデル、AIサービスまでをそろえる点を強みに挙げた。\n\n同社は2027年3月1〜4日にスペイン・バルセロナで開かれるモバイル関連の展示会「MWC27 Barcelona」に出展し、AIと通信を組み合わせる「AI-RAN」製品「AITRAS」、AIデータセンター向けソフト「Infrinia AI Cloud OS」、成層圏から通信を届けるHAPSなどを紹介する。初日には宮川潤一社長が基調講演し、通信会社が「AIプラットフォーマー」へ転換するためのAIインフラ戦略を示す予定。",
+          "sources": [
+            {
+              "name": "AI Watch",
+              "url": "https://ai.watch.impress.co.jp/docs/news/2164944.html"
+            },
+            {
+              "name": "ケータイ Watch",
+              "url": "https://k-tai.watch.impress.co.jp/docs/news/2164949.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T15:16:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "id": "2026-12-15-1624-01"
+        },
+        {
+          "category": "tech",
+          "title": "エヌビディア、インドL&TのAIインフラ子会社に14％出資　チェンナイのAI拠点を強化",
+          "summary": "インドの複合企業ラーセン・アンド・トゥブロ（L&T）は14日、AI向けの計算基盤を手がける子会社LTNコンピュートに米エヌビディアが出資すると開示した。エヌビディアは新株2186株を1株100万ルピーで引き受け、出資額は21億8600万ルピー、出資比率は14.04％になる。L&Tの完全子会社Vyoma.AIも123億8500万ルピーを追加で出資し、出資後の比率は85.96％。取締役の過半数を指名する権利はVyoma.AI側が持つ。\n\nL&Tは、今回の提携でギガワット規模に対応できる「AIファクトリー」の整備を進め、データセンター事業を強化するとしている。インドのIT専門メディアによると、出資はチェンナイのAI拠点に関連し、同拠点では米Together AI向けにエヌビディアの最新GPU「B300」を1万基規模で使うクラスターを運用する計画という。L&Tとエヌビディアは2026年2月、インドで大規模なAIファクトリーを共同で整備すると発表していた。",
+          "sources": [
+            {
+              "name": "Analytics India Magazine",
+              "url": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india"
+            },
+            {
+              "name": "Elets CIO",
+              "url": "https://cio.eletsonline.com/artificial-intelligence/nvidia-lt-ltn-compute-stake/77274/"
+            }
+          ],
+          "publishedAt": "2026-12-15T11:55:00+09:00",
+          "topics": [
+            "ai",
+            "semiconductors"
+          ],
+          "id": "2026-12-15-1624-02"
+        },
+        {
+          "category": "tech",
+          "title": "米コディアックAI、イケアの荷物で運転席無人の長距離トラック輸送を開始　テキサス州の高速道路で",
+          "summary": "自動運転トラックを開発する米コディアックAI（Kodiak AI）が、米テキサス州のダラスとヒューストンを結ぶ州間高速道路45号線で、運転席に人が乗らない状態での商用の貨物輸送を始めた。米テッククランチが14日に報じた。顧客は家具大手のイケアで、同社向けの車両には12月5日まで常に安全監視員が乗っていたという。現在、無人で走っているトラックは1台で、年末までに高速道路を走る無人トラックを5台に増やす計画としている。\n\n無人で走る区間は、イケアの物流拠点（ベイタウン）と店舗（フリスコ）を結ぶ約292マイルの路線のうち、約219マイル（約350キロ）にあたる。コディアックはこの路線で4年間、安全監視員を乗せて1300回以上の配送を行い、75万マイル以上を走ってきた。創業者のドン・バーネット氏は「業界として、安全性を証明することがどれほど複雑かを過小評価していた」と述べた。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+            },
+            {
+              "name": "FreightWaves",
+              "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-freight-i-45"
+            }
+          ],
+          "publishedAt": "2026-12-15T08:13:00+09:00",
+          "topics": [
+            "ai",
+            "mobility"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg",
+          "id": "2026-12-15-1624-03"
+        },
+        {
+          "category": "tech",
+          "title": "ジャストシステムの直販サイト「Just MyShop」に不正アクセス　最大148万件の会員情報が閲覧可能な状態に",
+          "summary": "ジャストシステムは14日、直販サイト「Just MyShop」が不正アクセスを受け、最大148万5216件の会員情報が閲覧可能な状態にあったと発表した。対象は氏名、生年月日、住所、電話番号、メールアドレス、会員種別、法人名で、パスワードとクレジットカード情報は含まれないとしている。同社は12月8日に事態を把握した。\n\n同社は、実際に情報が閲覧されたことは確認していないと説明している。攻撃の手口や原因、閲覧可能だった期間は明らかにしていない。調査は完了し、原因の究明や再発防止などの対応を進めているとしており、対象の会員には個別に連絡する。不審なメールや電話への注意も呼びかけている。",
+          "sources": [
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004024/"
+            },
+            {
+              "name": "テクノエッジ",
+              "url": "https://www.techno-edge.net/article/2026/12/15/6018.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T06:37:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "id": "2026-12-15-1624-04"
+        },
+        {
+          "category": "tech",
+          "title": "米パープレキシティ、エヌビディアの出資を受け評価額350億ドルに　企業向けが売上の48％",
+          "summary": "AI検索サービスの米パープレキシティは14日、米エヌビディアなどから新たに資金を調達し、企業評価額が350億ドルになったと明らかにした。アラビンド・スリニバスCEOがビジネスSNSのLinkedInへの投稿で、「エヌビディアから大きな支援を受けた」と説明した。調達額は公表していない。前回の調達は2025年9月で、評価額は200億ドルだった。\n\nスリニバス氏によると、売上高は前年の4.5倍に増え、企業向けが売上の48％を占める。顧客には米フォーチュン100社のうち52社が含まれるという。今年処理したトークン（AIが扱うデータの単位）は1000兆を超え、その74％はAIが作業を代行する「Computer」や「Teammates」で使われたとしている。数字はいずれも同社側の説明による。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+            },
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+            }
+          ],
+          "publishedAt": "2026-12-15T05:41:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg",
+          "id": "2026-12-15-1624-05"
+        },
+        {
+          "category": "tech",
+          "title": "アップル、Apple Watchで会話を要約するAI機能の一般公開を無期限延期　14日配信の「27.3」更新から外す",
+          "summary": "米アップルは14日、Apple Watchで周囲の音声を文字に起こして使うAI機能「Siri Recap」と「Live Rewind」の一般公開を延期すると明らかにした。同日配信を始めた「27.3」のソフトウェア更新に含まれる予定だったが、公開時期は示していない。同社は「改良を続ける間、一般公開を延期する」との声明を出した。米ブルームバーグが最初に報じた。\n\nSiri Recapは会話の要点や取るべき行動を箇条書きにまとめ、Live Rewindは直前約15秒の発言を文字で見返せる機能。録音そのものは保存しない仕組みだが、周囲の会話を記録・分析することにプライバシー面の懸念が出ていた。2つの機能は開発者向けと一般向けのベータ版では引き続き使える。27.3の更新では、Siriの対応言語の追加やヘルスケアアプリの刷新などが行われた。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+            },
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai"
+            }
+          ],
+          "publishedAt": "2026-12-15T03:56:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg",
+          "id": "2026-12-15-1624-06"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1600",
       "edition": "update",
