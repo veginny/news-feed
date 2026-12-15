@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T16:24:54+09:00",
+  "updatedAt": "2026-12-15T16:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,132 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T16:40:00+09:00",
+      "markets": "ドル円は一時1ドル＝162円02銭と7月30日以来の円安・ドル高水準（ロイター）。日経平均は485円安の5万8198円で大引け。",
+      "highlight": "シャープ、亀山第2工場をルネサスに850億円で売却　AIデータセンター向けパワー半導体の拠点に",
+      "articles": [
+        {
+          "category": "business",
+          "title": "シャープ、亀山第2工場をルネサスに850億円で売却　AIデータセンター向けパワー半導体の拠点に",
+          "summary": "シャープは15日、三重県亀山市の亀山第2工場の土地、建物、付帯設備をルネサス エレクトロニクスに850億円で売却する契約を結んだと発表しました。譲渡は2027年4月9日の予定で、シャープは2028年3月期の第1四半期に固定資産売却益として約824億円の特別利益を計上する見込みです。\n\nルネサスは工場に300mmウエハーに対応した前工程から後工程までの一貫生産ラインを設け、AIデータセンター向けの需要が見込まれるパワー半導体を中心に生産する計画です。量産開始の時期や生産能力は明らかにしていません。亀山第2工場は2006年に液晶パネルの生産拠点として完成した工場で、シャープは2025年5月に鴻海精密工業への譲渡を発表しましたが、今年2月に不成立となっていました。両社は次世代技術の開発での協業についても検討を始めます。",
+          "sources": [
+            {
+              "name": "PR TIMES（シャープ・ルネサス発表）",
+              "url": "https://prtimes.jp/main/html/rd/p/000001643.000012900.html"
+            },
+            {
+              "name": "EE Times Japan",
+              "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news077.html"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343327"
+            }
+          ],
+          "publishedAt": "2026-12-15T15:36:00+09:00",
+          "topics": [
+            "semiconductors"
+          ],
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/1/1200x/img_41d9060b984b5172f0bcdfbb928dbfc831746.jpg",
+          "id": "2026-12-15-1640-01"
+        },
+        {
+          "category": "tech",
+          "title": "アンソロピック、シドニーのデータセンターを15年間賃借　契約総額30億豪ドル超",
+          "summary": "米AI企業アンソロピックが、オーストラリア・シドニー北部のデータセンター「IC3スーパーウエスト」（55メガワット）を15年間賃借する契約を結びました。豪データセンター開発のマッコーリー・テクノロジー・グループが15日に発表したもので、ロイターによると契約総額は30億豪ドル（19億米ドル）を超え、アンソロピックが唯一のテナントになります。マッコーリーの株価は発表を受けて約40％上昇しました。\n\nマッコーリーによると、施設の建設・内装費は約11億豪ドルで、最初の区画は2027年6月、次の区画は9月から賃料が発生し、全面稼働後は年間のEBITDA（利払い・税・償却前利益）が約2億3000万豪ドル増える見込みです。アンソロピックは9月にクイーンズランド州で計画中の1.44ギガワット規模の施設でも賃借契約を結んでいますが、こちらは地元自治体の承認がまだ得られておらず、住民の反対も出ています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343326"
+            },
+            {
+              "name": "The Standard（ロイター）",
+              "url": "https://www.thestandard.com.hk/innovation/article/351411/Anthropic-signs-15-year-lease-for-another-Australian-data-center-in-A3-billion-deal"
+            },
+            {
+              "name": "Small Caps",
+              "url": "https://smallcaps.com.au/article/macquarie-technology-group-signs-15-year-data-centre-lease-with-anthropic"
+            }
+          ],
+          "publishedAt": "2026-12-15T10:51:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/4/1200x/img_a4bcc23390a64c51a56ee5d29559519858089.jpg",
+          "id": "2026-12-15-1640-02"
+        },
+        {
+          "category": "tech",
+          "title": "韓国初の無人運転タクシー、ソウルで運行開始　当面は無料、助手席に安全担当者",
+          "summary": "韓国で初めての無人運転タクシーが15日、首都ソウルで運行を始めました。ロイターによると、車両は現代自動車のジェネシスGV80で、国内スタートアップのライドフラックスが開発した自動運転ソフトを搭載しています。運転席は無人ですが、当初は緊急時に対応できる担当者が助手席に同乗します。\n\n運行はソウル北西部のデジタルメディアシティ（上岩洞）周辺で、平日の午前10時から午後5時まで。現代自動車の配車アプリで呼ぶことができ、当面は無料です。京郷新聞によると開始時は1台で、12月中に2台目を加え、2027年1〜3月期までに3台に増やす予定です。ソウル市は2028年までに江南など主要地域へ広げる計画です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343312"
+            },
+            {
+              "name": "京郷新聞",
+              "url": "https://www.khan.co.kr/en/article/202612131156037"
+            }
+          ],
+          "publishedAt": "2026-12-15T14:58:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://img.khan.co.kr/news/2026/12/13/news-p.v1.20261213.9afe11c7eb3b4682bc37a64758ad147b_P1.jpg",
+          "id": "2026-12-15-1640-03"
+        },
+        {
+          "category": "world",
+          "title": "トランプ氏、私邸でG20の夕食会　習主席やラブロフ外相、米IT大手トップも出席",
+          "summary": "トランプ米大統領は14日夜（日本時間15日朝）、G20首脳会議に合わせて、フロリダ州パームビーチの私邸「マールアラーゴ」で夕食会を開きました。CNNによると、トランプ氏がカメラの前で出迎えたのは、アフリカ連合（AU）委員会の代表、ロシアのラブロフ外相、スペインのクエルポ第1副首相、中国の習近平国家主席の4人で、最後に到着した習氏とは並んで宴会場に入りました。\n\nAFP通信によると、夕食会にはスペースXのイーロン・マスク氏、オープンAIのサム・アルトマン氏、アンソロピックのダリオ・アモデイ氏、アップルのティム・クック氏ら米IT大手のトップも出席し、トランプ氏は出席者に「皆さんは世界で最も影響力のある人々だ」と述べました。夕食会の前の首脳会議では、ドイツのメルツ首相がラブロフ外相に「この戦争のために、あと何人のロシア兵を犠牲にするつもりなのか」と問いかけていました。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667426"
+            },
+            {
+              "name": "CNN.co.jp",
+              "url": "https://www.cnn.co.jp/usa/35256372.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T13:20:00+09:00",
+          "topics": [
+            "us",
+            "diplomacy"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/15/6188ff2af51b592ea788816e91983421/gettyimages-2309928529__1200_.jpeg",
+          "id": "2026-12-15-1640-04"
+        },
+        {
+          "category": "world",
+          "title": "日伊首脳、イタリア産生ハムの輸入再開で一致　2027年の早い時期めざす",
+          "summary": "高市早苗首相は米国でのG20首脳会議に合わせてイタリアのメローニ首相と会談し、アフリカ豚熱の発生で2022年1月から止まっているイタリア産生ハムの輸入について、再開に向けた輸入条件で一致したことを歓迎しました。時事通信によると、両首脳は2027年の早い時期の再開をめざします。生ハム以外の豚肉や豚肉製品の輸入停止は続きます。\n\n外務省によると、会談は日本時間15日午前5時45分から約15分間行われ、両首脳は共同声明を出しました。高市首相はEUの産業加速化法案について日本の産業界に大きな懸念があると伝え、日本から輸出されるEVがEU域内で同等に扱われるよう求め、メローニ首相は懸念への対処に努める考えを示しました。輸入停止前の2021年には、輸入生ハムの約7割をイタリア産が占めていました。",
+          "sources": [
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/58939"
+            },
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/erp/erp_1/it/pageit_000001_00009.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T12:05:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/e/2/1200wm/img_e24c32eb29c88393c8fce674b34ebea349484.jpg",
+          "id": "2026-12-15-1640-05"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1624",
       "edition": "update",
@@ -9911,121 +10037,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1610",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T16:10:00+09:00",
-      "markets": "",
-      "highlight": "津田塾大の萱野稔人教授、愛知県知事選に立候補表明　現職の大村知事は5選を目指す",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "津田塾大の萱野稔人教授、愛知県知事選に立候補表明　現職の大村知事は5選を目指す",
-          "summary": "津田塾大の萱野稔人教授（56）は12日、名古屋市内で記者会見を開き、任期満了に伴う来年の愛知県知事選に立候補すると表明しました。共同通信が伝えました。萱野氏は岡崎市出身で、公共哲学が専門です。名古屋の民放番組などにコメンテーターとして出演しています。\n\n知事選は2027年1月21日告示、2月7日投開票の予定で、日本経済新聞が伝えています。中日新聞によると、現職の大村秀章知事（66）は5選を目指しており、自民、国民民主、立憲民主、公明の各党に推薦を求めています。自民党の県議団は大村氏を支持する方針でまとまっていますが、萱野氏は自民党や国民民主党にも支援を求めていたとされます。党本部の対応が与野党の相乗り構図にどう影響するかが、今後の焦点です。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15369476.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOFD105H40Q6A211C2000000/"
-            },
-            {
-              "name": "中日新聞",
-              "url": "https://www.chunichi.co.jp/article/1351859"
-            }
-          ],
-          "publishedAt": "2026-12-12T15:14:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "id": "2026-12-12-1610-01",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4010529010122026000000-2.jpg?auto=compress&bg=FFFF&fill=blur&fit=fill&fm=jpg&h=630&w=1200&s=27a7262c42a7e271d9c7675a8877a635"
-        },
-        {
-          "category": "world",
-          "title": "米原子力空母ジョージ・ワシントン、横須賀に帰港　5月出港、対イラン作戦で海上封鎖の任務",
-          "summary": "米海軍の原子力空母ジョージ・ワシントンが12日午前、拠点とする神奈川県の横須賀基地に帰港しました。5月下旬の出港から約7カ月ぶりです。産経新聞（共同配信）によると、太平洋や南シナ海での活動を経て8月に中東へ移り、11月まで対イランの海上封鎖などの任務にあたりました。艦長のニコラス・デリオ大佐は乗組員の献身に誇りを示したと伝えられています。\n\n米海軍の説明では、同艦は来春ごろまで停泊してメンテナンスに入り、艦載機は岩国基地と厚木基地に戻りました。前方展開の空母が中東に派遣されたため、西太平洋の海軍戦力が手薄になっているとの指摘が出ていました。USNIニュースは、通常の約90日間の哨戒を年2回行う運用に比べて前例のない長さだったと伝えています。",
-          "sources": [
-            {
-              "name": "産経ニュース（共同）",
-              "url": "https://www.sankei.com/article/20261212-QSWUTIPGLBIGJFRQKVZI4OOQRU/"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554733.html"
-            },
-            {
-              "name": "USNI News",
-              "url": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol"
-            }
-          ],
-          "publishedAt": "2026-12-12T13:39:00+09:00",
-          "topics": [
-            "security",
-            "us",
-            "diplomacy"
-          ],
-          "storyId": "iran-war-hormuz-oil",
-          "id": "2026-12-12-1610-02",
-          "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-        },
-        {
-          "category": "world",
-          "title": "米ウィスコンシン州ミルウォーキーのイスラム教施設で銃撃、1人死亡　警察は「イスラム教徒社会への標的型攻撃」",
-          "summary": "米ウィスコンシン州ミルウォーキーのイスラム教施設「イスラミック・ダワ・センター」で11日午後1時15分ごろ（現地時間）、銃撃があり、1人が死亡、1人が負傷しました。警察のジェフリー・ノーマン本部長は、イスラム教徒社会を狙った標的型の攻撃だとの見方を示しました。礼拝が行われていた時間帯で、容疑者は車から降りるとすぐに発砲したといいます。\n\nCBSニュースなどによると、容疑者は19歳の男で、鉤十字（スワスチカ）のついた防弾装備を身に着け、複数の銃を所持していました。現場にいた別の武装した人物が発砲して容疑者を制止し、容疑者は病院で死亡しました。警察はこの人物の行動で被害の拡大が防がれたと述べ、ABCニュースは施設の関係者だと伝えています。亡くなったのは21歳のデビッド・オルストンさんと家族が説明しています。当局関係者は、容疑者がネオナチ思想に言及する文章を投稿し、銃撃をライブ配信しようとしたと説明しており、捜査が続いています。",
-          "sources": [
-            {
-              "name": "CBSニュース",
-              "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cq4gnd3v81dro"
-            }
-          ],
-          "publishedAt": "2026-12-12T10:42:00+09:00",
-          "topics": [
-            "us",
-            "security"
-          ],
-          "id": "2026-12-12-1610-03",
-          "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/11/e3cdb22c-2fcf-4f96-a270-4e399f02bee9/thumbnail/1200x630/7be87bd99f419508001998b32f171d08/ap26345777674491.jpg"
-        },
-        {
-          "category": "world",
-          "title": "FIFA、米政権の意向でW杯前に警備責任者を解任と英紙報道　インファンティノ会長も承認、和解金は約6700万円",
-          "summary": "国際サッカー連盟（FIFA）が米トランプ政権の意向を受け、今夏のワールドカップ北中米3カ国大会の前に警備責任者を解任していたと、11日に英紙テレグラフとタイムズが報じました。産経新聞（共同配信）によると、警備責任者のデービッド・シーザー氏はバイデン前政権時代に国土安全保障省で働いていました。両者の関係を懸念したトランプ政権高官が解任を指示し、インファンティノ会長も承認したと、内部告発者のメールに記されていたということです。\n\n2025年に解任されたシーザー氏は「政治的な信条に基づく差別」を理由にFIFAを提訴し、計約41万5000ドル（約6700万円）の和解金を受け取ったと報じられています。W杯では、米国選手が受けた出場停止処分をめぐり、トランプ氏がインファンティノ会長に電話で見直しを求めたことを明らかにしており、FIFAの政治的中立性を疑問視する批判が出ていました。FIFAや米政権の反応は、報道の時点では確認できていません。",
-          "sources": [
-            {
-              "name": "産経ニュース（共同）",
-              "url": "https://www.sankei.com/article/20261212-JRFYZWUL3FKJTDAFREUJHG274M/"
-            },
-            {
-              "name": "テレグラフ",
-              "url": "https://www.telegraph.co.uk/football/2026/12/11/infantino-sacked-world-cup-security-official-orders-trump/"
-            },
-            {
-              "name": "タイムズ",
-              "url": "https://www.thetimes.com/sport/football/article/fifa-sacked-world-cup-official-under-orders-from-trump-adminstration-86p9j5m3s"
-            }
-          ],
-          "publishedAt": "2026-12-12T15:30:00+09:00",
-          "topics": [
-            "soccer",
-            "us"
-          ],
-          "id": "2026-12-12-1610-04",
-          "imageUrl": "https://www.sankei.com/resizer/v2/NO5OFY5DBVMLDAZU7EEZBIU4AQ.jpg?auth=c4107280891af2bdc8bdff9771d11df83621a1df9b056ee7cdeb106c4b53958b&quality=50&focal=1466%2C601&width=1200&height=675"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10222,6 +10233,15 @@
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。14日夜（米東部時間）にはトランプ氏の私邸で夕食会が開かれ、習近平国家主席やロシアのラブロフ外相らが出席しました。日本とイタリアの首脳会談では、イタリア産生ハムの輸入再開に向けた条件で一致しました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "category": "world",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+      "updatedAt": "2026-12-15T13:20:00+09:00",
+      "articleCount": 19
+    },
+    {
       "id": "sadamisaki-training-plane-crash",
       "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落し、海底の機内で乗員3人が確認された。安否は分かっておらず、17日から機体の引き揚げ作業が行われる予定だ。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
@@ -10238,15 +10258,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
       "articleCount": 5,
       "updatedAt": "2026-12-15T11:22:00+09:00"
-    },
-    {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。トランプ氏は15日夜（米東部時間）に習近平国家主席を夕食会に招く予定です。 英国と中国の首脳も会談し、バーナム英首相は李強首相が1月に訪英する予定を明らかにしました。 トランプ氏は会場で高市首相と個別に接触しました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "category": "world",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-15T10:06:00+09:00",
-      "articleCount": 17
     },
     {
       "id": "gmo-hosting-outage-dec-2026",
@@ -10308,7 +10319,7 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
       "category": "world",
       "updatedAt": "2026-12-14T19:53:00+09:00",
-      "articleCount": 8,
+      "articleCount": 7,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
