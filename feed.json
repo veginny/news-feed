@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T03:00:00+09:00",
+  "updatedAt": "2026-12-16T03:24:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,81 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0324",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T03:24:00+09:00",
+      "markets": "",
+      "highlight": "アンソロピック株、上場後初のロックアップ明けに一時7％高　売りは広がらず上場来高値",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "アンソロピック株、上場後初のロックアップ明けに一時7％高　売りは広がらず上場来高値",
+          "summary": "米ナスダックに上場するAI開発の米アンソロピックの株価が15日、新規株式公開（IPO）後の売却制限（ロックアップ）が初めて切れた日に上昇し、一時約7％高と上場来高値をつけた。米東部時間午前11時すぎには上げ幅を3.8％に縮めている。この日売却が可能になったのは最大約3億300万株。同社は11月19日に1株83ドルで上場していた。\n\n大株主はアマゾンが約19億4000万株、アルファベット（グーグル）が約17億7000万株を持つ。JPモルガンのアナリストは「両社がすぐに大量に売るとは見ていない」とし、ロックアップ明けは「目立つが一時的な重荷」と評価した。同社の試算では、2027年5月までにさらに最大71億株が売却可能になる。",
+          "sources": [
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-soars-7-lockup-day-152559793.html"
+            },
+            {
+              "name": "BigGo Finance",
+              "url": "https://finance.biggo.com/news/5f7b89dd-9f78-48bb-bfbb-4216daa7e9ca"
+            }
+          ],
+          "publishedAt": "2026-12-16T02:05:00+09:00",
+          "topics": [
+            "ai",
+            "stocks"
+          ],
+          "id": "2026-12-16-0324-01"
+        },
+        {
+          "category": "tech",
+          "title": "米GM、自動運転出身のスターリング・アンダーソン氏を社長に　バーラCEOの後継候補との見方",
+          "summary": "米ゼネラル・モーターズ（GM）は15日、最高製品責任者のスターリング・アンダーソン氏を社長に、現社長のマーク・ロイス氏を副会長に充てる人事を発表した。2027年1月11日付で、2人ともメアリー・バーラ会長兼CEOの直属となる。アンダーソン氏はテスラの運転支援「オートパイロット」の責任者を務め、自動運転トラックの米オーロラを共同創業した人物で、2025年5月にGM初の最高製品責任者に就いていた。\n\n新たに車両とソフトウエアの開発に加え、企画、デザイン、品質、調達も担う。バーラ氏は、ソフトウエアや自動運転、AI、電池の技術が業界を作り変えているとして、経営陣を進化させると説明した。ロイターによると、JPモルガンのアナリストは今回の人事で、アンダーソン氏がいずれバーラ氏の後を継ぐ可能性が高まったとみている。",
+          "sources": [
+            {
+              "name": "ロイター（WHTC）",
+              "url": "https://whtc.com/2026/12/15/gm-names-mark-reuss-vice-chair-sterling-anderson-president/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
+            }
+          ],
+          "publishedAt": "2026-12-15T23:14:00+09:00",
+          "topics": [
+            "mobility",
+            "ai"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
+          "id": "2026-12-16-0324-02"
+        },
+        {
+          "category": "tech",
+          "title": "社員やAIエージェントのAI利用を管理する米Aurascape、5500万ドルを調達　「シャドーAI」も監視",
+          "summary": "企業のAI利用を守るセキュリティの米Aurascape（カリフォルニア州サンタクララ）は15日、5500万ドル（約89億円）を調達したと発表した。シリーズBと呼ばれる段階の資金調達で、セリグマン・ベンチャーズとメイフィールドが主導し、メンロ・ベンチャーズなども参加した。2024年創業の同社の累計調達額は1億ドルを超えた。\n\n同時に新製品「Zero Bypass AI Security Platform」を公開した。会社が認めていない「シャドーAI」を含め、社員やAIエージェントが使うAIアプリに、ひとつのセキュリティ方針を当てはめる。ネットワークを通る通信の検査と、クラウド上のエージェントとのAPI連携を組み合わせる。調達資金は営業体制の強化や海外展開に使う。",
+          "sources": [
+            {
+              "name": "SecurityWeek",
+              "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
+            },
+            {
+              "name": "Let's Data Science",
+              "url": "https://letsdatascience.com/news/aurascape-raises-55-million-series-b-launches-zero-bypass-ai-663d87bb"
+            }
+          ],
+          "publishedAt": "2026-12-16T01:32:00+09:00",
+          "topics": [
+            "security",
+            "ai",
+            "startups"
+          ],
+          "id": "2026-12-16-0324-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0300",
       "edition": "update",
