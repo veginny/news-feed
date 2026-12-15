@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T16:40:00+09:00",
+  "updatedAt": "2026-12-15T17:03:55+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1703",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T17:03:55+09:00",
+      "markets": "",
+      "highlight": "韓国KOSPI、2.36％安の5010　半導体株が下落、一時5000割れ",
+      "articles": [
+        {
+          "category": "markets",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "title": "韓国KOSPI、2.36％安の5010　半導体株が下落、一時5000割れ",
+          "publishedAt": "2026-12-15T15:30:00+09:00",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C_2025.jpg/500px-%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C_2025.jpg",
+          "summary": "15日の韓国株式市場で、総合株価指数（KOSPI）は前日比121.20ポイント（2.36％）安の5010.04で取引を終えました。取引時間中に5000を割り込む場面もありましたが、引けにかけて下げ幅を縮めました。\n\nサムスン電子は2.39％、SKハイニックスは3.44％下落しました。韓国の毎日経済は、AI投資を巡る不透明感や外国人投資家の売りが相場の重しになったと伝えています。",
+          "sources": [
+            {
+              "name": "毎日経済",
+              "url": "https://stock12.mk.co.kr/news/view/1217647"
+            },
+            {
+              "name": "ニュースピム",
+              "url": "https://search.newspim.com/news/view/20261215001017"
+            },
+            {
+              "name": "資料写真：韓国取引所ソウル事務所、Narubaru7／CC BY 4.0（改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C_2025.jpg"
+            }
+          ],
+          "id": "2026-12-15-1703-01"
+        },
+        {
+          "category": "domestic",
+          "topics": [
+            "mobility"
+          ],
+          "title": "長野市街地と戸隠を結ぶ「七曲り」、18日から通行止めを一時解除へ",
+          "publishedAt": "2026-12-15T16:33:00+09:00",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E4%B8%83%E6%9B%B2%E3%82%8A_-_panoramio_-_Yobito_KAYANUMA.jpg",
+          "summary": "長野市街地と戸隠方面を結ぶ市道「七曲り」は、18日から通行止めが一時解除される見通しです。信越放送が15日、長野市の対応を報じました。\n\nこの道路は11月のトラック事故で、雪から道路を守るスノーシェッドの一部が損傷し、通行止めになっていました。市によると、シェッドの一部がない状態での開放となるため、積雪や路面の凍結に注意が必要です。",
+          "sources": [
+            {
+              "name": "信越放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3158257"
+            },
+            {
+              "name": "長野市（通行止めと復旧方針）",
+              "url": "https://www.city.nagano.nagano.jp/n182000/news/p000001.html"
+            },
+            {
+              "name": "資料写真：七曲り、Yobito KAYANUMA／CC BY-SA 3.0（改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%83%E6%9B%B2%E3%82%8A_-_panoramio_-_Yobito_KAYANUMA.jpg"
+            }
+          ],
+          "id": "2026-12-15-1703-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1640",
       "edition": "update",
@@ -9907,136 +9968,6 @@
       ]
     },
     {
-      "id": "2026-12-12-1640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T16:40:00+09:00",
-      "markets": "",
-      "highlight": "ソフトバンクG、買収したばかりのAIデータセンター新興企業を即売却　メガスピード元幹部との関係を懸念とWSJ",
-      "articles": [
-        {
-          "id": "2026-12-12-1640-01",
-          "category": "business",
-          "title": "ソフトバンクG、買収したばかりのAIデータセンター新興企業スカイボルトを売却　メガスピード元幹部との関係を懸念とWSJ報道",
-          "summary": "米紙ウォールストリート・ジャーナル（WSJ）は11日、ソフトバンクグループ（SBG）が9月に買収したAI向けデータセンター新興企業スカイボルトを、すでに売却していたと報じました。共同通信によると、スカイボルトの共同創業者兼最高技術責任者（CTO）が、エヌビディア製AI半導体の対中密輸疑惑で捜査を受けるシンガポール企業メガスピードと緊密に連携していたことが理由で、SBG幹部は同社の元幹部アリス・フアン氏との関係を懸念したとされます。SBGの孫正義会長兼社長は、エヌビディアのジェンスン・フアンCEOがスカイボルトを高く評価したことをきっかけに買収に踏み切ったと伝えられています。\n\nこの件は5日に米メディアのジ・インフォメーションが先に報じており、日本経済新聞によると、SBGは「数カ月間投資したあと保有株式をすべて売却し、現在はスカイボルトとのデータセンタープロジェクトに関与していない」とコメントしています。売却先や金額、正確な時期は明らかになっていません。アリス・フアン氏はジェンスン・フアンCEOとの不倫関係が明らかになっており、メガスピードは米商務省の輸出管理リスト（エンティティリスト）に追加されています。SBGが進める米国のAIインフラ計画で、取引先の経歴や中国との関係がどこまで精査されるのかが注目されます。",
-          "sources": [
-            {
-              "name": "産経ニュース（共同）",
-              "url": "https://www.sankei.com/article/20261212-6THXEOJETJN75I6NW5NM3EUTB4/"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=ws&k=WP-WSJ-0004136776"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC060QA0W6A201C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-12T15:33:00+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "startups"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/2ND3ZHTKDJIHDEXZZLSWYJZG4Q.jpg?auth=d50b070ae0f0f59e4b27bcb8b2be816733a5ce6182d6b1e5828e9f4f0b687958&quality=50&focal=2098%2C738&width=1200&height=675"
-        },
-        {
-          "id": "2026-12-12-1640-02",
-          "category": "domestic",
-          "title": "愛媛沖の小型機墜落、海保が潜水捜索を開始　事故調査官「双発機で、通常なら事故に至る状況ではない」",
-          "summary": "愛媛・佐田岬北東の海上で11日に本田航空（埼玉県）の小型機が墜落し、搭乗の3人が行方不明になった事故で、海上保安庁は12日、海上や空からの捜索に加え、測量船による海底調査と特殊救難隊の潜水捜索を始めました。運輸安全委員会の航空事故調査官は同日、大分空港に隣接する同社の事業所に入り、主管調査官は事故機にエンジンが二つあったことなどから「通常であれば事故に至る状況ではないと思われる」と述べ、整備や訓練記録、天候などを調べるとしています。\n\n日刊スポーツ（共同）によると、不明なのは同社の教官2人と社外から受け入れた訓練生で、20〜60代。機体はオーストリア・ダイヤモンド・エアクラフト社製の双発ディーゼル・プロペラ機「DA42NG」で、11日午前8時10分ごろ大分空港を出発し、離陸から約10分後に訓練空域に入ると報告した後、連絡が途絶えました。海保ヘリが11日に伊方町沖で浮いている部品を発見して巡視船が回収し、国土交通省は航空事故と認定しています。",
-          "sources": [
-            {
-              "name": "日刊スポーツ（共同）",
-              "url": "https://www.nikkansports.com/general/news/202612120000978.html"
-            },
-            {
-              "name": "新潟日報（共同）",
-              "url": "https://www.niigata-nippo.co.jp/articles/-/960279"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/national/incident/20261212-GYT1T00138/"
-            }
-          ],
-          "publishedAt": "2026-12-12T15:08:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "imageUrl": "https://niigata-nippo.ismcdn.jp/common/images/site/ogp_v2.jpg",
-          "storyId": "sadamisaki-training-plane-crash"
-        },
-        {
-          "id": "2026-12-12-1640-03",
-          "category": "domestic",
-          "title": "ミャクミャク自動運転バスの出発式、大阪・太子町　14日から南河内で予約制の実証運行",
-          "summary": "大阪府と大阪メトロは12日、同府太子町役場で、南河内地域で14日から実証運行する自動運転バスの出発式を開きました。大阪・関西万博の公式キャラクター「ミャクミャク」をあしらった特別バスがお披露目され、吉村洋文知事は「万博の技術を体験してもらい、社会課題を解決する第一歩にしたい」とあいさつしました。\n\nバスは予約制で無料。来年2月まで1日6便、近鉄上ノ太子駅（羽曳野市）から太子町役場を経由し、府立近つ飛鳥博物館（河南町）まで結びます。自動運転は、ハンドル操作や加減速をシステムが支援する「レベル2」で、運転手も同乗します。大阪府は、万博で培った自動運転技術と運行ノウハウを「万博レガシー」として承継し、持続可能な地域公共交通の確保につなげる狙いを示しています。",
-          "sources": [
-            {
-              "name": "中日新聞（共同）",
-              "url": "https://www.chunichi.co.jp/article/1352594"
-            },
-            {
-              "name": "大阪府",
-              "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o130050/prs_50673.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T16:20:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://static.chunichi.co.jp/image/article/size1/8/f/f/b/8ffbe594feddf02a92bde4e9b41c7078_1.jpg"
-        },
-        {
-          "id": "2026-12-12-1640-04",
-          "category": "domestic",
-          "title": "福岡県議会の金銭授受疑惑、蔵内勇夫前議長が21日の証人尋問に出頭の意向　百条委にアンケート回答も",
-          "summary": "福岡県議会での金銭授受疑惑などを調べる調査特別委員会（百条委員会）は12日、蔵内勇夫前議長（議員辞職）が21日に行われる証人尋問に出頭する意向を示したと明らかにしました。百条委事務局長の大田京子議員によると、10日に蔵内氏から応じるとの連絡があり、当初は受け取りを拒否していた正副議長経験者向けのアンケートも同日に回答が届いたということです。\n\n読売新聞によると、蔵内氏は金銭授受への関与を一貫して否定しています。百条委は、公費の不正支出が明らかになった海外視察についても聴取する方針です。尋問では、疑惑への関与の有無や海外視察での公費支出の経緯がどう説明されるかが焦点になります。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/national/20261212-GYT1T00243/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOJC047UK0U6A201C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-12T16:20:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261212-GYT1I00244-1.jpg?type=ogp"
-        },
-        {
-          "id": "2026-12-12-1640-05",
-          "category": "domestic",
-          "title": "森下暢仁投手がソフトバンク入団会見　4年20億円プラス出来高、背番号18「いち早くチームのピースに」",
-          "summary": "広島から国内FA権を行使してソフトバンクに移籍した森下暢仁投手（29）が12日、福岡市内で入団会見を開きました。背番号は広島時代と同じ18で、契約は4年20億円プラス出来高と報じられています（日刊スポーツ）。森下投手は「日本一になっているチームの一員になれて本当にうれしい。いち早くチームのピースになれるように頑張りたい」と述べ、移籍の決め手として「福岡には自分がこれからも成長できる環境がある」ことや、高校時代の同級生・川瀬晃内野手の存在を挙げました。\n\n森下投手は大分県出身で、プロ7年で通算157試合、60勝59敗、防御率2.84。今季は23試合で7勝11敗、防御率3.60でした。城島健司CBOは「まだ29歳と若く、今がピークだとは思っていない」と期待を示しています。球団は先発陣に右肘の手術を受けた投手がいるため、先発強化の補強と位置づけています。",
-          "sources": [
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/baseball/news/202612120000824.html"
-            },
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/baseball/2026/12/12/0021129609.shtml"
-            },
-            {
-              "name": "福岡ソフトバンクホークス",
-              "url": "https://www.softbankhawks.co.jp/news/detail/20261208_001.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T14:48:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612120000824-w500_0.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10247,7 +10178,7 @@
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落し、海底の機内で乗員3人が確認された。安否は分かっておらず、17日から機体の引き揚げ作業が行われる予定だ。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
       "category": "domestic",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 5,
+      "articleCount": 4,
       "updatedAt": "2026-12-15T12:00:00+09:00"
     },
     {
