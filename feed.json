@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T01:24:21+09:00",
+  "updatedAt": "2026-12-16T01:38:50+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0138",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T01:38:00+09:00",
+      "markets": "NY株は序盤、ナスダック総合が0.97％高、S&P500が0.41％高、ダウは0.22％安（日本時間23時45分ごろ、ロイター）。オラクルが一時8％超上昇。",
+      "highlight": "トランプ氏、トルコへのF35売却「準備は整った」　エルドアン氏に伝達",
+      "articles": [
+        {
+          "category": "world",
+          "title": "トランプ氏、トルコへのF35売却「準備は整った」　エルドアン氏に伝達",
+          "summary": "トランプ米大統領は15日（日本時間16日未明）、米フロリダ州で開かれているG20首脳会議に合わせた署名式で、トルコのエルドアン大統領に対し、トルコが求めていた最新鋭ステルス戦闘機F35とF16の売却について「準備は整っている」と伝えました。トルコは要件を「完全に満たしている」とし、戦闘機は速やかに納入されるとの見通しを示しました。\n\nトランプ氏は前日の14日、首脳会談の後に、トルコがロシア製の地対空ミサイルシステムS400を手放すことで合意したと述べていましたが、移転先は明らかにしていません。トルコは2019年にS400を導入したことで米国から制裁を受け、F35の開発計画から外されました。ロイター通信によると、米国の法律はトルコがS400を保有する限りF35の売却を禁じています。インドネシアへの売却を伝える報道もありましたが、インドネシア国防省は購入の計画はないと否定しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343373"
+            },
+            {
+              "name": "Yahoo News（ロイター）",
+              "url": "https://www.yahoo.com/news/articles/trump-tells-erdogan-f-35s-152958019.html"
+            },
+            {
+              "name": "Türkiye Today",
+              "url": "https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541"
+            }
+          ],
+          "publishedAt": "2026-12-16T00:29:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security",
+            "us"
+          ],
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/6/1200x/img_f6a6d14bfa82a9c1826913b526ee477f43603.jpg",
+          "id": "2026-12-16-0138-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0124",
       "edition": "update",
@@ -11005,68 +11043,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0110",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T01:10:00+09:00",
-      "markets": "",
-      "highlight": "イエメン北部サアダ州の拘束施設への空爆、死者57人に",
-      "articles": [
-        {
-          "id": "2026-12-13-0110-01",
-          "category": "world",
-          "title": "イエメン北部の拘束施設への空爆、死者57人に　フーシ派はサウジ軍の攻撃と主張、サウジ側は確認せず",
-          "summary": "AP通信などによると、イエメンの親イラン武装組織フーシ派が運営する拘束施設への空爆による死者は、12日までに57人に増えました。フーシ派系メディア「アルマシーラ」は、サアダ州の治安・情報機関の拘束施設がサウジアラビア軍の空爆を受け、同日16人の遺体が収容されて死者が57人となり、27人が負傷して病院に運ばれたと伝えています。\n\nフーシ派はサウジの攻撃だと主張していますが、サウジ主導の連合軍は犯行を認めておらず、サウジ当局はAPの取材に応じていません。死者数はフーシ派側の保健当局の発表に基づくもので、独立した確認は得られていません。フーシ派とサウジの間では今週、ジッダやリヤドへの退避警告をめぐる緊張も高まっており、今後はサウジ側の説明や国連などによる調査の動きが焦点になります。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972"
-            },
-            {
-              "name": "CGTN",
-              "url": "https://news.cgtn.com/news/2026-12-12/news-1SOTygDgnwQ/p.html"
-            },
-            {
-              "name": "Infobae",
-              "url": "https://www.infobae.com/america/agencias/2026/12/12/suben-a-57-los-muertos-por-ataque-atribuido-a-riad-contra-un-centro-de-detencion-en-yemen/"
-            }
-          ],
-          "publishedAt": "2026-12-13T00:47:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "imageUrl": "https://news.cgtn.com/resource/default/img/breaking.png"
-        },
-        {
-          "id": "2026-12-13-0110-02",
-          "category": "tech",
-          "title": "レジャー、ビットコインアプリの旧版に欠陥と確認　タプルート口座から送金した利用者に資金移動を呼びかけ",
-          "summary": "暗号資産のハードウェアウォレット大手レジャー（Ledger）は、ビットコインアプリのバージョン2.6.0より前で、Taproot（bc1p）アドレスから送金した利用者について、口座全体が危険にさらされている可能性があるとして、資金を速やかに移すよう呼びかけました。ブロックなどが11日付で伝えています。旧版はTaprootの署名に使う乱数（ノンス）をハードウェアの乱数生成器からそのまま使っており、偏りがあると同じアドレスからの繰り返しの送金で秘密鍵が割り出される恐れがあるとされます。\n\nレジャーによると、レガシーやSegWitのアドレス、受け取りだけのTaproot口座、リカバリーフレーズは影響を受けません。11月12日公開の2.6.0で乱数の作り方が改められており、同じ口座内の別アドレスへ移すだけでは不十分で、新しい口座への移動が必要だと案内しています。開発者のロバート・クラーク氏が、Taprootアドレスの資金が抜かれた複数の利用者を支援する中で問題を指摘し、ギャラクシー・リサーチは潜在的な影響を約1,211BTC（供給量の0.006%）と推計しました。",
-          "sources": [
-            {
-              "name": "Ledger（公式）",
-              "url": "https://support.ledger.com/article/Ledger-security-update-Bitcoin-Taproot"
-            },
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november"
-            }
-          ],
-          "publishedAt": "2026-12-12T14:40:00+09:00",
-          "topics": [
-            "crypto",
-            "security"
-          ],
-          "imageUrl": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9JCA88VYZTZ85JNTGX9747A/2.png"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -11241,8 +11217,8 @@
       "summary": "米マイアミで14日に開幕したG20首脳会議では、ウクライナの終戦を巡り、英国やフランスがロシアに戦闘の終結を求め、トランプ米大統領はロシアとウクライナ双方の関与が必要だと述べました。米国は会議に合わせてベトナムと通商協定、インドと協定の第1段階に署名し、日本とEUは新たな協議の開始を発表しました。14日夜（米東部時間）にはトランプ氏の私邸で夕食会が開かれ、習近平国家主席やロシアのラブロフ外相らが出席しました。日本とイタリアの首脳会談では、イタリア産生ハムの輸入再開に向けた条件で一致しました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-15T23:57:51+09:00",
-      "articleCount": 20
+      "updatedAt": "2026-12-16T00:29:00+09:00",
+      "articleCount": 21
     },
     {
       "id": "ukraine-ceasefire-attacks",
