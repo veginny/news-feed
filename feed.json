@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T05:40:12+09:00",
+  "updatedAt": "2026-12-16T06:00:41+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0600",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T06:00:41+09:00",
+      "markets": "",
+      "highlight": "ロンドン地下鉄、年末年始の運転士ストを見送り　労使協議が進展",
+      "articles": [
+        {
+          "id": "2026-12-16-0600-01",
+          "category": "world",
+          "title": "ロンドン地下鉄、年末年始の運転士ストを見送り　労使協議が進展",
+          "summary": "英鉄道・海運・運輸労組（RMT）は15日、ロンドン地下鉄の運転士が12月と1月に予定していた24時間ストを見送ると発表した。英国の労使調停機関ACASを介した協議で進展があり、クリスマス前の17日と19日から予定されていた運休や減便は回避される見通しとなった。\n\n労組によると、運行側は勤務の通知方法や人員配置などで新たな提案を示した。労組は全ての懸念が解消したわけではないとしており、労使は協議を続ける。",
+          "publishedAt": "2026-12-16T03:49:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "sources": [
+            {
+              "name": "英鉄道・海運・運輸労組（RMT）",
+              "url": "https://www.rmt.org.uk/news/tube-strikes-suspended/"
+            },
+            {
+              "name": "ITV News",
+              "url": "https://www.itv.com/news/2026-12-15/tube-strikes-planned-for-later-this-week-suspended"
+            },
+            {
+              "name": "写真：ロンドン地下鉄（資料写真／Jessica C、CC BY 2.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:London_Underground_in_motion.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/London_Underground_in_motion.jpg"
+        },
+        {
+          "id": "2026-12-16-0600-02",
+          "category": "markets",
+          "title": "アルゼンチンの11月消費者物価、前月比1.5％上昇　今年最低の伸び",
+          "summary": "アルゼンチン国家統計局が15日に発表した11月の消費者物価指数は、前月比1.5％上昇した。10月の2.2％から伸びが鈍り、今年の最低を更新した。\n\n前年同月比でも10月の33.1％から31.9％に低下した。ロイターがまとめた市場予想は前月比1.8％上昇で、実績はこれを下回った。1月から11月までの上昇率は累計で28.3％だった。",
+          "publishedAt": "2026-12-16T04:00:00+09:00",
+          "topics": [],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/americas/argentina-monthly-inflation-slows-15-november-2026-12-15/"
+            },
+            {
+              "name": "TN（アルゼンチン）",
+              "url": "https://tn.com.ar/economia/2026/12/15/la-inflacion-de-noviembre-fue-del-15-y-es-la-mas-baja-del-ano/"
+            },
+            {
+              "name": "写真：ブエノスアイレスのスーパー（資料写真／MewMeowth、CC0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Disco-Supermarket-Inside.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Disco-Supermarket-Inside.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0540",
       "edition": "update",
