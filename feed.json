@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T03:24:30+09:00",
+  "updatedAt": "2026-12-16T03:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,58 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-0345",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T03:45:00+09:00",
+      "markets": "",
+      "highlight": "独ザクセン・アンハルト州のAfD州首相が初の施政方針演説　「再移住」の調整部署を新設へ",
+      "articles": [
+        {
+          "category": "world",
+          "title": "独ザクセン・アンハルト州のAfD州首相が初の施政方針演説　「再移住」の調整部署を新設へ",
+          "summary": "ドイツ東部ザクセン・アンハルト州で12月8日に州首相に選ばれた「ドイツのための選択肢（AfD）」のウルリッヒ・ジークムント氏が15日、州都マグデブルクの州議会で初めての施政方針演説を行いました。AfDの州首相は同氏が初めてです。ロイター通信と独紙ターゲスシュピーゲルによると、同氏は州首相府に「再移住」を担う調整部署を設け、不法移民を呼び込む要因を減らして自発的な出国を進める方針を示しました。\n\nAfDは州議会で過半数を持っておらず、法案を通すには他党の協力が必要です。州政府は支出を凍結しており、新しい予算案は早くても4月になる見通しです。16日には公共放送に関する州間協定の解約が州議会で審議される予定で、ザーラ・ヴァーゲンクネヒト同盟（BSW）が賛成する考えを示しています。ドイツの憲法擁護庁はAfDを「確実な右翼過激派」に分類しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343377"
+            },
+            {
+              "name": "Tagesspiegel",
+              "url": "https://www.tagesspiegel.de/erste-regierungserklarung-siegmund-will-die-hand-ausstrecken-doch-gut-mit-kritik-umgehen-kann-er-nicht-16410756.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T02:20:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/0/1200x/img_40e0be0e492021097686295b789991ec71416.jpg",
+          "id": "2026-12-16-0345-01"
+        },
+        {
+          "category": "business",
+          "title": "アマゾン、30分配達「Amazon Now」を米国の300以上の市や町に拡大　ロサンゼルスやシカゴも対象に",
+          "summary": "米アマゾンは15日、注文から30分ほどで商品を届けるサービス「Amazon Now」の対象を、18州の300以上の市や町に広げたと発表しました。ロサンゼルス、シカゴ、ヒューストン、マイアミ、首都ワシントンなどが新たに加わり、多くの地域で24時間利用できます。食料品や日用品、酒類、家電、化粧品、おもちゃなど数千品目を扱います。\n\n配送料はプライム会員が1回3.99ドル、会員以外は13.99ドルです。年末までは多くの地域で、プライム会員の25ドル以上の注文は配送料が無料になります。TechCrunchによると、同サービスは5月に始まり、アマゾンは年末までに数千万人の顧客が利用できるようになるとしています。",
+          "sources": [
+            {
+              "name": "Amazon",
+              "url": "https://www.aboutamazon.com/news/retail/amazon-now-expansion-300-cities-30-minute-delivery"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"
+            }
+          ],
+          "publishedAt": "2026-12-16T00:02:00+09:00",
+          "topics": [],
+          "importance": 1,
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/about-amazon-hero-amazon-now-expansion-amazon-news-wl-20261214.jpg",
+          "id": "2026-12-16-0345-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-0324",
       "edition": "update",
       "title": "ニュース更新",
@@ -156,7 +208,8 @@
             "ai",
             "stocks"
           ],
-          "id": "2026-12-16-0324-01"
+          "id": "2026-12-16-0324-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -178,7 +231,8 @@
             "ai"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
-          "id": "2026-12-16-0324-02"
+          "id": "2026-12-16-0324-02",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -200,7 +254,8 @@
             "ai",
             "startups"
           ],
-          "id": "2026-12-16-0324-03"
+          "id": "2026-12-16-0324-03",
+          "importance": 1
         }
       ]
     },
@@ -11824,43 +11879,6 @@
             "sports"
           ],
           "imageUrl": "https://www.sankei.com/resizer/v2/PBEHFNUAZVISBCXENTJB344ICE.jpg?auth=1b5517be66a033dc2df69497bdd6cbff14a733d22062a19a00207e2a455ca867&quality=50&focal=1945%2C1351&width=1200&height=675",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-0315",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T03:15:00+09:00",
-      "markets": "",
-      "highlight": "EU環境相理事会、排出量取引制度の改革で合意できず　イタリアが阻止少数派を主導",
-      "articles": [
-        {
-          "id": "2026-12-13-0315-01",
-          "category": "world",
-          "title": "EU、排出量取引制度（ETS）の改革で合意できず　イタリアが阻止少数派を主導、協議は来年に持ち越し",
-          "summary": "EU加盟国の環境相は12日未明（現地時間）、域内の排出量取引制度（ETS）の改革案で合意に至りませんでした。ロイター通信によると、イタリアが阻止少数派を主導して、議長国アイルランドの妥協案の承認を妨げました。ETSは発電所や工場、航空・海運会社に二酸化炭素の排出に見合う排出枠の購入を求める制度で、EU域内の排出量の約4割をカバーします。改革案は欧州委員会が7月に提案し、制度を2030年代に延長してEUの2040年に純排出90%削減の目標と整合させることを狙っています。\n\nイタリア首相府は、妥協案が欧州企業の競争力を守るには不十分だと判断したと説明しました。ピケット・フラティン環境相は、時間を求めることは脱炭素目標を弱めることではなく、各国の利害を考慮して目標を達成するためだと述べました。報道によると、無償排出枠の廃止時期や維持の条件などが争点でした。協議は2027年にやり直しとなり、複数の加盟国で予定される選挙が交渉をさらに難しくする可能性があります。EUの気候政策では、産業界から費用や競争力への影響を指摘する声が強まっています。",
-          "sources": [
-            {
-              "name": "Reuters（FMT配信）",
-              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/13/italy-derails-eu-attempt-to-overhaul-carbon-market"
-            },
-            {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
-            },
-            {
-              "name": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/pichetto-litalia-ferma-il-dossier-ets-guidando-le-minoranze-di-blocco_b5c648b1-c193-469b-b031-ed397ac0a8a1.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T00:04:00+08:00",
-          "topics": [
-            "energy",
-            "politics"
-          ],
-          "imageUrl": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2025/05/a367ad7d-italian-prime-minister-giorgia-meloni-22052025.webp",
           "importance": 1
         }
       ]
