@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T21:59:42+09:00",
+  "updatedAt": "2026-12-15T22:25:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,99 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2225",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T22:25:00+09:00",
+      "markets": "",
+      "highlight": "OpenAI、AIを監督する米連邦機関と国際機関の新設を提案",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "OpenAI、AIを監督する米連邦機関と国際機関の新設を提案　アルトマン氏がG20の場で各国首脳に説明",
+          "summary": "米OpenAIは、AIを監督する新たな米連邦機関と国際機関の設立を提案した。米アクシオスによると、サム・アルトマンCEOは14日、米フロリダ州ドラルで開かれたG20首脳会議に合わせて各国首脳に構想を説明し、15日にはグレッグ・ブロックマン社長とともに米議会と政権に働きかける。\n\nクリス・レヘイン氏によると、新機関は安全確認の節目を設けたうえでAIの能力に上限を定め、開発を直接または独立した専門家を通じて検査し、基準を満たせない企業にはリスクへの対処を先に求める。同氏は「AIは人間が制御できる速さでのみ進むべきだ」と述べた。OpenAIは同日公開したブログで、AIが自らを改良し続ける「完全な再帰的自己改善」は目指していないとした。",
+          "publishedAt": "2026-12-15T20:22:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+            },
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/preserving-human-understanding"
+            }
+          ],
+          "imageUrl": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
+          "id": "2026-12-15-2225-01"
+        },
+        {
+          "category": "tech",
+          "title": "アンソロピック、社内で同時稼働するAIエージェントが約4万3000に　社員数の約8倍、統合コードの9割超を作成",
+          "summary": "米アンソロピックの研究部門アンソロピック・インスティテュートは15日、社内でのAIエージェント活用の現状をまとめた報告を公開した。10月時点で同時に稼働するエージェントは約4万3000と、8月の約3万から増え、社員約5300人を大きく上回った。統合されたコード変更の90%超をエージェントが作成し、AI研究開発のうちClaudeが主導した割合は2月の1%未満から8月には26%に高まった。\n\nエージェントの72%は10体以上のチームで動いており、3月の1%から急増した。出力のうち1週間以上かかる作業に充てる割合は約4%から約70%に上がり、出力トークンの約3分の1は自らの作業の確認に使われている。一方、人間が書いたコードの方が長く残る傾向があり、残存率は人間が約85%、エージェントが約75%だった。同社は10月にも、エージェントの作業時間が社員の6倍に達したとする報告を出していた。",
+          "publishedAt": "2026-12-15T20:25:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/institute/scaling-agents"
+            },
+            {
+              "name": "Anthropic（10月の報告）",
+              "url": "https://www.anthropic.com/research/employment-at-anthropic"
+            }
+          ],
+          "id": "2026-12-15-2225-02"
+        },
+        {
+          "category": "tech",
+          "title": "エヌビディア製半導体の密輸事件、米スーパーマイクロがロビー活動費を急増　起訴された中国人経営者は上場企業会長を辞任",
+          "summary": "エヌビディア製GPUを搭載したサーバーを中国に不正輸出した事件をめぐり、米サーバー大手スーパー・マイクロ・コンピューターが2026年1〜9月に約190万ドルのロビー活動費を支出していたことが分かった。米NPRによると、2025年通年の約1万ドルから大幅に増えた。米司法省の追起訴では同社の元取締役や元台湾事務所長らが起訴されたが、同社自体は起訴されておらず、同社は「両氏との関係はすでにない」としている。\n\nロイターによると、同じ事件で8日に起訴された邵叔維氏は、上海証券取引所上場の電子部品メーカー、江蘇雷特電子の会長と取締役を辞任した。15日の届け出で「個人的な理由」と説明した。米当局は同氏がシンガポールのクラウド企業メガスピード向けなどに規制対象のサーバーを調達し、中国へ送ったとしている。",
+          "publishedAt": "2026-12-15T20:11:00+09:00",
+          "topics": [
+            "semiconductors"
+          ],
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+            },
+            {
+              "name": "ロイター（Investing.com掲載）",
+              "url": "https://www.investing.com/news/stock-market-news/chinese-executive-shao-resigns-from-lettall-days-after-us-nvidiachip-indictment-5086901"
+            }
+          ],
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0YB_L.jpg",
+          "id": "2026-12-15-2225-03"
+        },
+        {
+          "category": "tech",
+          "title": "アップル、米ヒューストンで組み立てたMac miniの出荷を開始　来週から米国の顧客に届く",
+          "summary": "米アップルは15日、テキサス州ヒューストンの工場で最終組み立てしたMac miniの出荷を始めたと発表した。来週から米国の顧客に届く。2月に計画を発表した工場で、ヒューストン拠点の面積は倍になった。同拠点ではすでに、同社のデータセンター向けAIサーバーも出荷している。\n\nアップルは米国で6000億ドルを投資する計画を掲げ、2025〜28年にテキサス州で600億ドル超を投じるとしている。ジョン・ターナスCEOは「ヒューストンが優れた製品が作られる場所として成長を続けることを楽しみにしている」と述べた。",
+          "publishedAt": "2026-12-15T21:00:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "Apple",
+              "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
+            },
+            {
+              "name": "The Apple Post",
+              "url": "https://www.theapplepost.com/2026/12/15/74910/apple-begins-shipping-mac-mini-assembled-in-the-united-states/"
+            }
+          ],
+          "imageUrl": "https://www.apple.com/newsroom/images/2026/12/apple-begins-mac-mini-final-assembly-in-houston/article/Apple-Mac-mini-Houston-Advanced-Manufacturing-Center_big.jpg.large.jpg",
+          "id": "2026-12-15-2225-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-2159",
       "edition": "update",
