@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T23:06:23+09:00",
+  "updatedAt": "2026-12-15T23:27:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,102 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2327",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T23:27:00+09:00",
+      "markets": "",
+      "highlight": "米ニューヨーク・タイムズ、Googleと記事のAI利用で契約を拡大",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "米ニューヨーク・タイムズ、Googleと記事のAI利用で契約拡大　Googleが自社のAI製品で記事を利用可能に",
+          "summary": "米ニューヨーク・タイムズは15日、Googleとの既存の提携を広げ、同社の記事をGoogleのAI製品やサービスで使えるようにするライセンス契約を結んだと発表した。ロイター通信などが報じた。金額や期間などの条件は明らかにしていない。\n\nタイムズは「この新たなAIコンテンツ契約は、こうした提携に対する当社の方針に沿うものだ」としている。Googleの広報担当者は米メディアのラップに対し「合意に至ったことをうれしく思う」と述べた。契約がAIモデルの学習に使うことまで含むかどうかは明らかになっていない。\n\nタイムズは2025年5月に米アマゾンと初めて生成AI向けのライセンス契約を結んだ一方、米OpenAIとMicrosoftを2023年に著作権侵害で提訴しており、その後も無断利用をめぐりAI企業を相次いで訴えている。",
+          "publishedAt": "2026-12-15T22:56:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "Reuters（Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/new-york-times-signs-expanded-ai-content-deal-with-google-5087664"
+            },
+            {
+              "name": "TheWrap",
+              "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
+            }
+          ],
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE1FR_L.jpg",
+          "id": "2026-12-15-2327-01"
+        },
+        {
+          "category": "tech",
+          "title": "米キンドリル、Anthropicの「Claude Mythos」使うセキュリティ診断サービス開始　重要システムの脆弱性を発見",
+          "summary": "米ITサービス大手キンドリルは15日、米AnthropicのAIモデル「Claude Mythos」を使い、企業の基幹インフラやアプリ、AIシステムの脆弱性を見つけるサービスを始めたと発表した。主に規制の厳しい業界の企業を対象とする。\n\nAIで侵入テストなどを効率化しつつ、テストの管理と検証は人のセキュリティ専門家が担う。Mythosは隔離された環境で動き、顧客のネットワークに独自にアクセスすることはなく、作業ごとに環境とデータを消去するという。キンドリルは自社インフラの防御にもMythosを使っている。\n\n同社の調査では、AIを試験段階を超えて業務に導入している組織は84％だった一方、サイバー攻撃に十分備えていると答えたのは26％にとどまった。",
+          "publishedAt": "2026-12-15T23:00:00+09:00",
+          "topics": [
+            "ai",
+            "security"
+          ],
+          "sources": [
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/kyndryl-launches-ai-security-service-powered-by-anthropics-claude-mythos-5087587"
+            },
+            {
+              "name": "Kyndryl（PR Newswire）",
+              "url": "https://www.prnewswire.com/news-releases/kyndryl-launches-security-service-for-mission-critical-systems-with-anthropics-claude-mythos-302967379.html"
+            }
+          ],
+          "imageUrl": "https://content-media.investing.com/news/Kyndryl_800x533_L_1797342737.jpg",
+          "id": "2026-12-15-2327-02"
+        },
+        {
+          "category": "tech",
+          "title": "米メットライフでデータ侵害　団体保険の利用者向けポータルで情報流出",
+          "summary": "米保険大手メットライフは15日、米国の団体向け福利厚生ポータルが11月にデータ侵害を受け、一部の情報が影響を受けたと明らかにした。ロイター通信が報じた。影響を受けた人数や情報の種類は公表していない。\n\n同社によると、検知後に一部のシステムを1日足らず停止した。現時点で情報が不正に使われた形跡は確認しておらず、調査を続けるとともに追加の安全対策を講じた。業績への重大な影響は見込んでいないという。\n\nメットライフは9月末時点で米国の5万5000以上の団体顧客と、従業員や家族5000万人にサービスを提供している。米国では12月に入り保険会社アテネでも情報流出が起きており、ロイターはAIツールの普及で金融業界への攻撃が高度になっていると伝えている。",
+          "publishedAt": "2026-12-15T22:33:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "sources": [
+            {
+              "name": "Business Insurance（Reuters）",
+              "url": "https://www.businessinsurance.com/insurance-giant-metlife-reveals-data-breach-as-cyber-hacks-surge/"
+            },
+            {
+              "name": "Reuters（Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/metlife-reveals-data-breach-as-cyber-hacks-surge-5087139"
+            }
+          ],
+          "imageUrl": "https://www.businessinsurance.com/wp-content/uploads/2026/12/MetLife-building.jpeg",
+          "id": "2026-12-15-2327-03"
+        },
+        {
+          "category": "tech",
+          "title": "米アロー・エレクトロニクス、Google Cloudと提携　中小企業向けにGeminiなどAI販売を拡大",
+          "summary": "米電子部品・IT流通大手アロー・エレクトロニクスは15日、Google Cloudと世界規模で提携し、中小企業のAI導入を後押しすると発表した。同社の販売パートナーが、法人向けGeminiやGoogle WorkspaceなどGoogle CloudのAI機能を扱えるようになる。\n\nGoogle Cloudの契約は、アローのクラウド販売基盤「ArrowSphere」で購入・管理できる。顧客のAIの利用状況や費用、性能をまとめて確認できる画面も用意する。\n\nまず英国、フランス、アイルランド、デンマーク、ノルウェー、スウェーデンで提供を始め、2027年に対象国を広げる。アローの2025年の売上高は310億ドル。",
+          "publishedAt": "2026-12-15T23:00:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "Arrow Electronics（Business Wire, StockTitan）",
+              "url": "https://www.stocktitan.net/news/ARW/arrow-electronics-announces-global-agreement-with-google-cloud-to-1abv3wn9ut42.html"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/company-news/arrow-electronics-partners-with-google-cloud-to-expand-ai-for-smbs-93CH-5087634"
+            }
+          ],
+          "id": "2026-12-15-2327-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-2306",
       "edition": "update",
