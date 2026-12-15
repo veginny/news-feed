@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:40:18+09:00",
+  "updatedAt": "2026-12-15T16:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1600",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T16:00:00+09:00",
+      "markets": "",
+      "highlight": "JAL国内線、2歳から座席購入が必要に　2028年3月26日搭乗分から",
+      "articles": [
+        {
+          "category": "business",
+          "title": "JAL国内線、2歳から座席購入が必要に　2028年3月26日搭乗分から",
+          "summary": "日本航空（JAL）は15日、2028年3月26日搭乗分から国内線で座席を購入せずに大人の膝の上に座れる子どもの年齢を、3歳未満から2歳未満に引き下げると発表しました。2歳の子どもは新ルールの適用後、座席の購入が必要になります。\n\n国内線と国際線のルールをそろえる取り組みの一環です。同日から普通席とクラスJの無料の預け手荷物も、現在の1人あたり合計20キロまでから、1個23キロまでを2個までに改めます。",
+          "publishedAt": "2026-12-15T14:43:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Japan_Airlines_JA14XJ_A350-941_HND_17-09-2024_%281%29.jpg/960px-Japan_Airlines_JA14XJ_A350-941_HND_17-09-2024_%281%29.jpg",
+          "sources": [
+            {
+              "name": "日本航空",
+              "url": "https://www.jal.co.jp/ja-jp/news/general/2026/dom/260915.html"
+            },
+            {
+              "name": "トラベル Watch",
+              "url": "https://travel.watch.impress.co.jp/docs/news/2164936.html"
+            },
+            {
+              "name": "資料写真：羽田を離陸するJAL機、BWard 1997／CC BY 4.0（改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_JA14XJ_A350-941_HND_17-09-2024_(1).jpg"
+            }
+          ],
+          "id": "2026-12-15-1600-01"
+        },
+        {
+          "category": "domestic",
+          "title": "DeNAにFA加入の宗佑磨が入団会見、背番号は「1」",
+          "summary": "オリックスから国内フリーエージェント（FA）権を行使して横浜DeNAに移籍した宗佑磨内野手が15日、横浜市内で入団会見を開きました。背番号は「1」に決まりました。契約は4年総額6億円と報じられています。\n\n横浜隼人高校出身の宗選手は、身近だった球団でプレーできる喜びを語りました。三塁での起用が見込まれ、会見では筒香嘉智選手や宮﨑敏郎選手らから学びながら成長したいと話しました。",
+          "publishedAt": "2026-12-15T15:03:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/YokohamaStadium_view.jpg/960px-YokohamaStadium_view.jpg",
+          "sources": [
+            {
+              "name": "Full-Count（ライブドアニュース）",
+              "url": "https://news.livedoor.com/article/detail/33064089/"
+            },
+            {
+              "name": "TBSテレビ",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3137465"
+            },
+            {
+              "name": "資料写真：横浜スタジアム、横浜1978／CC BY-SA 4.0（改変なし）",
+              "url": "https://commons.wikimedia.org/wiki/File:YokohamaStadium_view.jpg"
+            }
+          ],
+          "id": "2026-12-15-1600-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1540",
       "edition": "update",
