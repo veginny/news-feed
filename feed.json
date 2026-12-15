@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T01:02:27+09:00",
+  "updatedAt": "2026-12-16T01:24:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,59 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0124",
+      "edition": "update",
+      "title": "ニュース更新",
+      "markets": "",
+      "highlight": "広告で無料のAIコーディング支援の米Freebuff、1500万ドルを調達",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "広告収入で無料のAIコーディング支援を提供する米Freebuff、1500万ドルを調達　利用者は100万人超",
+          "summary": "AIによるコーディング支援を広告収入で無料提供する米スタートアップのFreebuffは15日、シリーズAで1500万ドル（約23億円）を調達したと発表した。米テッククランチが報じた。米スタンダード・キャピタルが主導し、Yコンビネーターや米Vercelも参加した。米シリコンアングルは調達額を1330万ドルと伝えている。\n\nAIエージェント「Buffy」がプログラムを書くほか、アプリやゲーム、ウェブサイトも作れる。サブスクリプション料金の代わりに、入力欄の上に表示する文字広告でAIモデルの利用費をまかなう。中国DeepSeekのモデルなどオープンソースのAIを使う。\n\n登録者は100万人を超え、1日あたりの利用者は約5万人、年換算の売上高は700万ドル超。最近は開発者以外の利用者が過半を占める。米国など16カ国では無制限に、その他の地域では1日5時間まで無料で使える。今後は利用者の同意を得てAIが広告主のサービスを組み込む「エージェント型広告」も計画する。社員は10人。",
+          "publishedAt": "2026-12-15T23:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups",
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
+            },
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/"
+            }
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?w=1024",
+          "id": "2026-12-16-0124-01"
+        },
+        {
+          "category": "tech",
+          "title": "アップル、App Storeでチーム向けのサブスク販売を可能に　最大100人分をまとめて購入",
+          "summary": "米アップルは15日、App Storeでアプリのサブスクリプションを個人だけでなくチームや企業向けにも販売できる「グループ購入」の機能を開発者に提供し始めた。米テッククランチが報じた。6月の開発者会議WWDCで予告していた。\n\n購入者は複数人分の利用権を1回のアプリ内課金でまとめて買い、ほかのメンバーを招待する。メンバーは自分のApple IDで参加し、人の入れ替えに合わせて利用権を付け替えられる。1グループは最大100人。開発者向けの管理画面では、この機能が初めから有効になっている。\n\n同じ目的の別のアプリに利用者を移せる「アプリの置き換え」機能も加えた。新しいアプリは古いアプリのアイコンやホーム画面上の位置を引き継ぎ、利用者のデータや設定も残る。テッククランチは、開発者が自社サイトで課金できるようにした米国の判決などでサービス収入の伸びが鈍るなか、アップルが収入増を狙う動きだとみている。",
+          "publishedAt": "2026-12-16T01:07:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/"
+            }
+          ],
+          "id": "2026-12-16-0124-02"
+        }
+      ],
+      "publishedAt": "2026-12-16T01:24:00+09:00"
+    },
     {
       "id": "2026-12-16-0102",
       "edition": "update",
