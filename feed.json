@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T06:40:00+09:00",
+  "updatedAt": "2026-12-16T07:00:49+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,96 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0700",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T07:00:49+09:00",
+      "markets": "",
+      "highlight": "米ミネソタ州、看護師プレッティさん死亡事件で国境警備隊員を起訴",
+      "articles": [
+        {
+          "id": "2026-12-16-0700-01",
+          "category": "world",
+          "title": "米ミネソタ州、看護師プレッティさん死亡事件で国境警備隊員を起訴",
+          "summary": "米ミネソタ州の検察は15日、1月にミネアポリスで看護師アレックス・プレッティさんが死亡した事件で、連邦国境警備隊のヘスス・オチョア隊員を第2級殺人の罪で起訴した。地元裁判所は逮捕状を出した。\n\n事件は連邦政府が移民取り締まりを強化していた時期に起き、その後、現地で抗議が続いた。プレッティさんの遺族は今回の起訴を歓迎した。現場にいた別の連邦職員については、今回の起訴の対象にはなっていない。",
+          "publishedAt": "2026-12-16T04:36:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+            },
+            {
+              "name": "写真：プレッティさんの追悼の場（資料写真／Chad Davis、CC BY 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Candles_at_Alex_Pretti_Memorial,_Minneapolis.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Candles_at_Alex_Pretti_Memorial%2C_Minneapolis.jpg"
+        },
+        {
+          "id": "2026-12-16-0700-02",
+          "category": "world",
+          "title": "習近平氏、AIを巡る米中対話に言及　G20で各国との協力に意欲",
+          "summary": "中国の習近平国家主席は15日、米フロリダ州で開かれたG20首脳会議のAIに関する討議で、中国と米国はAIについて対話の枠組みを設けていると述べた。米国以外の国とも対話し、協力する意向を示した。\n\n習氏は、AIの普及には機会と課題の両方があり、人々の暮らしの向上に役立てるべきだと述べた。トランプ米大統領も中国とAIの安全策を協議する考えを示しているが、両首脳が新たな共通ルールに合意したとの発表はない。",
+          "publishedAt": "2026-12-16T04:28:00+09:00",
+          "topics": [
+            "ai",
+            "china",
+            "diplomacy"
+          ],
+          "storyId": "g20-miami-2026",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3159734?display=1"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
+            },
+            {
+              "name": "写真：習近平氏（2025年の資料写真／エクアドル大統領府）",
+              "url": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_in_2025.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Xi_Jinping_in_2025.jpg"
+        },
+        {
+          "id": "2026-12-16-0700-03",
+          "category": "tech",
+          "title": "欧州宇宙機関、独自の有人宇宙船に向け準備へ　2.6億ユーロを振り替え",
+          "summary": "欧州宇宙機関（ESA）の加盟国は15日、ローマでの閣僚会合で、有人宇宙飛行や月探査などのために既存の予算から2億6000万ユーロを振り替える方針を承認した。このうち1億ユーロは、欧州が独自に宇宙飛行士を軌道へ運ぶ宇宙船の調査や技術開発に充てる。\n\n別の1億ユーロは日本との協力を含む無人の月探査に、残りの6000万ユーロは米国の月探査計画「アルテミス」向けの機器に充てる。ESAは2036年までの独自の有人飛行を視野に入れるが、今回承認されたのは準備段階の資金で、打ち上げ日程が決まったわけではない。",
+          "publishedAt": "2026-12-16T03:24:00+09:00",
+          "topics": [
+            "space",
+            "science"
+          ],
+          "sources": [
+            {
+              "name": "欧州宇宙機関（閣僚会合決議）",
+              "url": "https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/aerospace-defense/esa-chief-seeks-backing-independent-human-spaceflight-2026-12-15/"
+            },
+            {
+              "name": "写真：パリのESA本部（資料写真／ESA/P. Sebirot、CC BY-SA 3.0 IGO）",
+              "url": "https://commons.wikimedia.org/wiki/File:ESA_Headquarters_in_Paris.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/ESA_Headquarters_in_Paris.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0640",
       "edition": "update",
@@ -12219,92 +12309,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0645",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T06:45:00+09:00",
-      "markets": "",
-      "highlight": "トランプ大統領がつなぎ予算に署名、政府機関閉鎖を回避",
-      "articles": [
-        {
-          "id": "2026-12-13-0645-01",
-          "category": "world",
-          "title": "トランプ大統領がつなぎ予算に署名　来年3月19日まで、政府機関閉鎖を回避",
-          "summary": "ロイター通信によると、トランプ米大統領は2027年3月19日までのつなぎ予算に署名しました。ホワイトハウスが12日に明らかにしたもので、2025年1月に発足した第2次トランプ政権で4回目となる政府機関の閉鎖は回避されました。\n\nつなぎ予算は下院が9日、上院が11日夜に可決していました。予算はおおむね現行水準に据え置かれ、海軍の造船と、軍のサイバーおよび人工知能（AI）関連事業に追加資金が盛り込まれています。期限が来る来年3月ごろは、民主党が上下両院の主導権を握っている見通しで、トランプ氏と共和党、民主党の間で予算をめぐる駆け引きが続くとみられています。",
-          "sources": [
-            {
-              "name": "ロイター（dメニューニュース配信）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261213000"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:42:00+09:00",
-          "topics": [
-            "politics",
-            "us"
-          ],
-          "storyId": "us-stopgap-budget",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261213000.jpg",
-          "importance": 3
-        },
-        {
-          "id": "2026-12-13-0645-02",
-          "category": "markets",
-          "title": "来週の相場の焦点はG20、オラクル決算、日銀会合　日銀は17〜18日に1.50%への利上げ見通し",
-          "summary": "フィスコは12日、来週の相場の注目点としてG20首脳会議、米オラクルの決算、日銀の金融政策決定会合を挙げました。日経平均の予想レンジは5万6000円〜6万円とされています。\n\n12日までの週末の米国株は、ダウ平均が154.71ドル安の4万8993.88ドル、ナスダックが253.62ポイント高の2万3587.96で取引を終えました。FRBが利上げ継続の姿勢を示していることが上値を抑える一方、中東情勢の緩和期待による原油の下落や、売られ過ぎとの見方からのハイテク株の買い直しが下支えになりました。日銀は17〜18日の会合で政策金利を1.25%から1.50%に引き上げるとの見方が強く、実施されれば年3回の利上げは37年ぶりとなります。ドル円は米利上げ観測によるドル買いと、日銀利上げや為替介入への警戒による上値の重さが交錯し、161円台での推移が見込まれるとしています。14日にはG20サミットが始まり、日銀短観（大企業製造業）も発表されます。",
-          "sources": [
-            {
-              "name": "Fisco（Investing.com）",
-              "url": "https://jp.investing.com/news/forex-news/article-1788273"
-            }
-          ],
-          "publishedAt": "2026-12-12T16:47:00+09:00",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0645-03",
-          "category": "tech",
-          "title": "SMICの共同CEO「AI向け計算資源は供給不足、2027年のファウンドリ生産能力は非常に逼迫」",
-          "summary": "中国の半導体受託製造大手SMIC（中芯国際）は13日、2026年第3四半期の決算説明会を開きました。GMT EIGHTによると、共同CEOの趙海軍氏は、AIの発展は「上昇局面」にあり、計算需要が供給を上回っていると述べました。\n\n同氏は、2027年は生産能力が非常に逼迫する年になるというのが業界の共通認識で、その状態は2028年の中ごろから後半まで続く見込みだと説明しました。2028年半ば以降はAI関連のメモリー需要が供給とほぼ均衡する可能性がある一方、計算用などその他の周辺チップは不足が続くかもしれないとしています。AI向け半導体の需給は市場の関心が高く、同社の見方は来年の設備投資や供給網の動きを占う材料になります。",
-          "sources": [
-            {
-              "name": "GMT EIGHT",
-              "url": "https://gmteight.com/flash/detail/1606770"
-            }
-          ],
-          "publishedAt": "2026-12-13T06:00:00+09:00",
-          "topics": [
-            "semiconductors",
-            "ai",
-            "china"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0645-04",
-          "category": "world",
-          "title": "ウクライナの冬、UNICEFが「侵攻開始以降で最も命が脅かされる冬になりかねない」と警告　エネルギー施設攻撃で停電が1日最長20時間",
-          "summary": "NHKによると、国連児童基金（UNICEF）は、ロシアによるエネルギー施設への攻撃が激しくなっているため、ウクライナの子どもたちが侵攻開始以降で最も命が脅かされる冬を迎えかねないと警告しました。UNICEFの担当者は、国内には1日最長20時間の停電に見舞われている家庭もあると説明しています。\n\n国連人権高等弁務官事務所（OHCHR）は、エネルギー施設への攻撃が9月下旬から「ほぼ連日」続いており、今年は前年までより早く、広い範囲で停電が起きているとする報告書を公表しました。ウクライナのエネルギー省は、11月下旬時点で火力発電所の設備の90%超が稼働していないとしています。ウクライナ側は電力輸入などで対応しつつ計画停電を続けています。",
-          "sources": [
-            {
-              "name": "NHK WORLD-JAPAN",
-              "url": "https://www3.nhk.or.jp/nhkworld/news/20261213de90732/"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:47:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90732_E0000025748_L.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12529,7 +12533,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T04:34:00+09:00",
-      "articleCount": 24
+      "articleCount": 25
     },
     {
       "id": "ukraine-ceasefire-attacks",
@@ -12537,7 +12541,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介でベラルーシを経由する侵攻後最大の捕虜交換を始め、双方が1702人ずつを解放する計画です。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
       "category": "world",
       "updatedAt": "2026-12-15T22:18:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -12653,8 +12657,8 @@
       "title": "米つなぎ予算と政府閉鎖の回避",
       "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、13日にはトランプ大統領が署名し、成立して政府閉鎖は回避されました。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
       "category": "world",
-      "updatedAt": "2026-12-13T05:42:00+09:00",
-      "articleCount": 2,
+      "updatedAt": "2026-12-10T07:00:00+09:00",
+      "articleCount": 1,
       "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
     }
   ]
