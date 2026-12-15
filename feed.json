@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T11:01:23+09:00",
+  "updatedAt": "2026-12-15T11:43:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,88 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-1143",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T11:43:00+09:00",
+      "markets": "日経平均は午前10時時点で前日比442円安の5万8241円（一時500円超安）。東京外国為替市場のドル円は1ドル＝161円台後半（共同）。",
+      "highlight": "中国の11月の鉱工業生産は4.6％増、小売売上高は0.5％増　いずれも予想を下回る",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "中国の11月の鉱工業生産は4.6％増、小売売上高は0.5％増　いずれも市場予想を下回る",
+          "summary": "中国国家統計局が15日に発表した11月の経済指標で、鉱工業生産は前年同月比4.6％増と、10月の4.8％増から伸びが鈍りました。小売売上高は0.5％増で10月の0.4％増からわずかに加速しましたが、ロイターがまとめた市場予想（生産5％増、小売0.7％増）にはいずれも届きませんでした。\n\n1〜11月の固定資産投資は前年同期比8.9％減で、1〜10月の8.1％減から落ち込みが広がりました。うち不動産開発投資は22.1％減です。都市部の調査失業率は5.1％で、予想どおりでした。指標の発表後、豪ドルは対米ドルで小幅に下げました。",
+          "sources": [
+            {
+              "name": "ロイター（WHTC掲載）",
+              "url": "https://whtc.com/2026/12/14/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly/"
+            },
+            {
+              "name": "FXStreet",
+              "url": "https://www.fxstreet.com/news/chinas-retail-sales-rise-05-in-november-industrial-production-up-46-202612150206"
+            },
+            {
+              "name": "investingLive",
+              "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
+            }
+          ],
+          "publishedAt": "2026-12-15T11:00:00+09:00",
+          "topics": [
+            "china",
+            "real_estate"
+          ],
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T020859Z_2_LYNXNPEMBE04Y_RTROPTP_3_CHINA-ECONOMY-ACTIVITY.JPG",
+          "id": "2026-12-15-1143-01"
+        },
+        {
+          "category": "business",
+          "title": "欧州中銀、ユーロ新紙幣の図柄に「川と鳥」を採用　2030年代初めの流通めざす",
+          "summary": "欧州中央銀行（ECB）は14日、次のユーロ紙幣の図柄として、ドイツを拠点とするデザイナーによる「川と鳥」をテーマにした案を選んだと発表しました。7月に公表した10案の中から、審査委員会の結論と2つの一般調査の結果を踏まえて決めたもので、オンライン調査には1000万件近い回答が寄せられたということです。\n\n新紙幣は5ユーロ札の山の源流から200ユーロ札の海まで川の流れを描き、券種ごとに異なる鳥を配して、裏面にはEUの機関を描きます。ベートーベンやマリー・キュリーなどの人物を描く案は採用されませんでした。最初の券種は2030年代初めに流通する見込みで、現在の紙幣も引き続き使えます。",
+          "sources": [
+            {
+              "name": "欧州中央銀行",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
+            },
+            {
+              "name": "TheJournal.ie",
+              "url": "https://www.thejournal.ie/new-euro-notes-central-bank-7258443-Dec2026/"
+            },
+            {
+              "name": "ユーロニュース（Yahoo!ファイナンス掲載）",
+              "url": "https://ca.finance.yahoo.com/news/ecb-unveils-euro-banknotes-featuring-171753935.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T02:50:00+09:00",
+          "topics": [],
+          "imageUrl": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-50-front.jpg",
+          "id": "2026-12-15-1143-02"
+        },
+        {
+          "category": "world",
+          "title": "アマゾン保護を訴えたブラジル先住民族の指導者ラオニ氏が死去　94歳",
+          "summary": "アマゾンの熱帯雨林の保護と先住民族の権利を訴えてきたブラジルの先住民族カヤポの指導者、ラオニ・メトゥクティレ氏が14日に亡くなりました。94歳でした。ブラジルの先住民族省などが明らかにしました。UPIによると、消化器のがんで9月から緩和ケアを受けており、12日に肺の感染症と急性腎不全で再び入院していました。\n\nラオニ氏は1989年に英国の歌手スティングとともに世界を回り、森林破壊の問題を訴えて国際的に知られるようになりました。1988年のブラジル憲法の制定時には先住民族の権利を求める運動に加わり、ベロモンテ・ダムの建設にも反対しました。2024年にはフランスのレジオン・ドヌール勲章を受けています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91589"
+            },
+            {
+              "name": "UPI（Yahoo!ニュース掲載）",
+              "url": "https://www.yahoo.com/news/world/articles/brazilian-indigenous-leader-raoni-metuktire-194643143.html"
+            },
+            {
+              "name": "dpa（Yahoo!ニュース掲載）",
+              "url": "https://www.yahoo.com/news/world/articles/indigenous-leader-raoni-metuktire-dies-010323894.html"
+            }
+          ],
+          "publishedAt": "2026-12-15T04:46:00+09:00",
+          "topics": [],
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/5ed48eb6b452e36194b294f5ea9693fe31e55b62f1c21b93f7f524a164991165/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F73c9c00875029ea90f040aaf850a1742.jpg",
+          "id": "2026-12-15-1143-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-1101",
       "edition": "update",
@@ -9653,87 +9735,6 @@
           ],
           "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261212012.jpg",
           "storyId": "iran-war-hormuz-oil"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-1110",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T11:10:00+09:00",
-      "markets": "",
-      "highlight": "トランプ大統領、AIでサイバー防衛を強化する覚書「NSPM-19」に署名　連邦機関に30日以内の棚卸しなど期限",
-      "articles": [
-        {
-          "id": "2026-12-12-1110-01",
-          "category": "tech",
-          "title": "トランプ大統領、AIでサイバー防衛を強化する覚書「NSPM-19」に署名　連邦機関に30日以内の棚卸しなど期限",
-          "summary": "トランプ米大統領は米国時間11日、国家安全保障大統領覚書「NSPM-19」（超知能時代における米国のサイバーセキュリティ強化）に署名し、ホワイトハウスが全文を公表しました。軍の省を除く連邦の文民機関に、AIのモデルやツールを使ってネット接続のIT・OTシステムを30日以内に棚卸しし、90日以内にリスクを評価するよう求めています。旧式システムは予算が付く範囲で12か月以内に撤去または置き換えるとしています。\n\n覚書は、重要インフラに古く攻撃に弱いシステムが多く、敵対国が米国のAI技術を盗んで使おうとしているとの認識を示し、AIの能力を防御に生かすことを政策目標に掲げました。6月の大統領令14409号でCISAに防御ツールの整備を指示しており、今回はその上に具体的な期限を設けた形です。実際の効果は各機関の予算と実行力に左右されます。",
-          "sources": [
-            {
-              "name": "MediaDogs",
-              "url": "https://mediadogs.jp/2026/12/12/trump-nspm-19-superintelligence-cybersecurity/"
-            },
-            {
-              "name": "中国証券報系 財聯社（CLS）",
-              "url": "https://www.cls.cn/detail/2560357"
-            }
-          ],
-          "publishedAt": "2026-12-12T09:00:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "us"
-          ],
-          "imageUrl": "https://mediadogs.jp/wp-content/uploads/2026/11/trump-overseas-datacenter-tax-eyecatch.webp"
-        },
-        {
-          "id": "2026-12-12-1110-02",
-          "category": "world",
-          "title": "中国、2027年の経済運営方針を決定　「より積極的で効果的な財政政策」、AIの雇用への影響を監視",
-          "summary": "中国共産党と政府は9〜10日、北京で中央経済工作会議を開き、2027年の経済運営方針を決めました。読売新聞によると、「より積極的で効果的な財政政策」を打ち出し、「効果的」の文言が新たに加わりました。金融政策は「適度に緩和的」の基本路線を維持します。貿易摩擦を念頭に「輸入を適切に拡大し、貿易の均衡発展を促進する」とも盛り込みました。\n\n朝日新聞によると、内需拡大と雇用の安定を最優先とし、AIが雇用に与える影響の監視・評価を強化する方針も示されました。若年層を中心に失業率が高まっている背景があります。中国の貿易黒字は1〜11月で1兆ドルを超え、通年で過去最高を更新する見通しで、不動産不況による内需低迷のなか、外需頼みの成長から構造転換を急ぐ姿勢がうかがえます。具体的な目標値は、ここで確認した報道には含まれていません。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/economy/20261211-GYT1T00015/"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDC10B7VDCUHBI01NM.html"
-            },
-            {
-              "name": "中国政府網",
-              "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm"
-            }
-          ],
-          "publishedAt": "2026-12-11T00:42:00+09:00",
-          "topics": [
-            "china",
-            "ai"
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261211-GYT1I00016-1.jpg?type=ogp"
-        },
-        {
-          "id": "2026-12-12-1110-03",
-          "category": "tech",
-          "title": "ローマン宇宙望遠鏡が初の観測画像を公開　恒星の光を抑えるコロナグラフに日本の技術が貢献",
-          "summary": "NASAは12月8日（日本時間）、ナンシー・グレース・ローマン宇宙望遠鏡が取得した初の観測画像7枚を公開しました。うち6枚は広視野観測装置（WFI）、1枚はコロナグラフ装置（CGI）によるものです。望遠鏡は8月30日にスペースXのファルコン・ヘビーで打ち上げられ、地球から約150万kmの太陽-地球L2のハロー軌道に投入されています。\n\nJAXA宇宙科学研究所によると、コロナグラフ装置は約113光年先のベータ・カリーナ星を観測し、恒星の光を段階的に抑えて周囲の暗い領域を見る様子を示しました。太陽系外惑星は恒星に比べて極めて暗いため、この技術の実証が直接撮影に向けた鍵になります。日本はJAXAを中心に大阪大学や国立天文台などが参画しています。今後は当初計画の5年間の本格観測に入り、ダークエネルギーや暗黒物質、系外惑星の解明を目指します。",
-          "sources": [
-            {
-              "name": "JAXA宇宙科学研究所",
-              "url": "https://www.isas.jaxa.jp/topics/004722.html"
-            },
-            {
-              "name": "CNET Japan",
-              "url": "https://japan.cnet.com/article/35256245/"
-            }
-          ],
-          "publishedAt": "2026-12-11T12:00:00+09:00",
-          "topics": [
-            "space",
-            "science"
-          ],
-          "imageUrl": "https://www.isas.jaxa.jp/topics/files/20261211_1200.jpg"
         }
       ]
     },
