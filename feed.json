@@ -93,6 +93,11 @@
       "icon": "cloud.bolt"
     },
     {
+      "id": "society",
+      "label": "社会・事件",
+      "icon": "person.3"
+    },
+    {
       "id": "baseball",
       "label": "野球",
       "icon": "baseball"
@@ -101,6 +106,11 @@
       "id": "soccer",
       "label": "サッカー",
       "icon": "soccerball"
+    },
+    {
+      "id": "sports",
+      "label": "スポーツ（その他）",
+      "icon": "sportscourt"
     },
     {
       "id": "games",
@@ -1283,7 +1293,9 @@
         {
           "title": "菊池事件の再審請求、検察の取り調べで当初から否認した記録が開示",
           "category": "domestic",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "publishedAt": "2026-12-15T19:10:00+09:00",
           "summary": "ハンセン病患者とされた男性が死刑判決を受けた菊池事件を巡り、検察の取り調べに当初から容疑を否認していたとする記録が弁護団に開示された。第4次再審請求の審理で開示された資料で、15日に共同通信などが弁護団への取材で報じた。\n\n男性は隔離施設に設けられた特別法廷で裁かれ、1962年に死刑が執行された。今回は証拠の開示であり、再審を始めるかどうかについては福岡高裁で審理が続いている。",
           "sources": [
@@ -1606,7 +1618,9 @@
         {
           "title": "鹿児島市、平川動物公園の観覧車を撤去する案　1月29日まで意見募集",
           "category": "domestic",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "publishedAt": "2026-12-15T19:27:00+09:00",
           "summary": "鹿児島市は15日、平川動物公園の遊園地から観覧車を撤去する案を含む再整備計画の素案を公表した。観覧車は1993年に設置され、老朽化に伴う大規模改修には多額の費用がかかるという。跡地には子ども向けコースターを入れる案が示された。\n\n市は遊園地と隣接する錦江湾公園を一体的に整備する方針で、素案への市民意見を2027年1月29日まで受け付ける。",
           "sources": [
@@ -1844,7 +1858,9 @@
         {
           "title": "卵10個の平均価格、12月は314円で調査開始以来の最高値",
           "category": "domestic",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "publishedAt": "2026-12-15T16:22:00+09:00",
           "summary": "農林水産省が15日に公表した12月の食品価格動向調査で、サイズ混合の鶏卵10個入りパックの平均小売価格は314円だった。前月より3円高く、2003年の調査開始以来の最高値を更新した。昨季の鳥インフルエンザで落ち込んだ供給が回復途上にある中、年末年始に向けて需要が増えた。\n\n農水省は、今季の鳥インフルエンザによる採卵鶏の殺処分は限定的で、今回の値上がりの要因ではないとみている。鶏もも肉も100グラム156円と、3カ月連続で過去最高水準だった。",
           "sources": [
@@ -1867,7 +1883,9 @@
         {
           "title": "森永製菓、チョコモナカジャンボなど75品を2月出荷分から値上げ",
           "category": "business",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "publishedAt": "2026-12-15T16:33:00+09:00",
           "summary": "森永製菓は15日、2027年2月1日の出荷分から菓子やアイスなど75品を約3〜16％値上げすると発表した。対象にはチョコモナカジャンボ、おっとっと、ハイチュウの一部などが含まれる。チョコモナカジャンボを含む冷菓8品の改定幅は約6〜11％。\n\n同社は原材料や包装資材、物流にかかる費用の上昇が続き、コスト削減だけでは吸収しきれないと説明した。4月からはベイクやパックンチョなど3品について、価格を据え置いたまま内容量を約5〜16％減らす。",
           "sources": [
@@ -1957,7 +1975,9 @@
             }
           ],
           "publishedAt": "2026-12-15T18:34:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91959/20261215de91959_E0000276595_1_l.jpg",
           "id": "2026-12-15-1842-04"
         }
@@ -2050,7 +2070,9 @@
         },
         {
           "category": "domestic",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "title": "旧統一教会への約6200万円の賠償請求、札幌地裁で初弁論",
           "publishedAt": "2026-12-15T17:43:00+09:00",
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sapporo-High-District-Court-01.jpg/960px-Sapporo-High-District-Court-01.jpg",
@@ -2925,7 +2947,9 @@
           "title": "長崎・大村の女性殺害事件、二審も無罪　遺族は検察に上告求める",
           "category": "domestic",
           "publishedAt": "2026-12-15T14:13:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg/960px-Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg",
           "summary": "福岡高裁が15日、長崎県大村市で2009年に同居女性を殺害した罪に問われた男性に二審でも無罪の判断を示したことを受け、遺族は検察に上告を求めました。長崎放送が15日午後、遺族のコメントを報じました。\n\n高裁は知人の証言の信用性などを踏まえ、男性を実行犯と認定するには合理的な疑いが残ると判断しました。検察側の控訴を棄却し、昨年9月の長崎地裁の無罪判決を支持しました。",
           "sources": [
@@ -3138,7 +3162,9 @@
             }
           ],
           "publishedAt": "2026-12-15T12:44:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91758/20261215de91758_E0000276109_1_l.jpg",
           "id": "2026-12-15-1340-01"
         },
@@ -3199,7 +3225,9 @@
           "title": "海外での同性婚を有効とした家裁審判、尼崎市が即時抗告",
           "summary": "兵庫県尼崎市は15日、フランスで結婚した日本人とフランス人の女性2人の婚姻を日本国内でも有効と認めた家事審判に対し、大阪高裁に即時抗告したと明らかにした。神戸家裁尼崎支部は1日、市にフランスで発行された婚姻証書の謄本を受理するよう命じていた。\n\n市はこの判断を受け、不服を申し立てるかどうかを検討していた。今後、大阪高裁がこの2人の婚姻を巡る家裁の判断を審理する。",
           "publishedAt": "2026-12-15T11:46:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Amagasaki_City_Hall.JPG/960px-Amagasaki_City_Hall.JPG",
           "sources": [
             {
@@ -3324,7 +3352,9 @@
             }
           ],
           "publishedAt": "2026-12-15T10:33:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91699/20261215de91699_E0000275474_1_l.jpg",
           "id": "2026-12-15-1240-02"
         },
@@ -3436,7 +3466,9 @@
           "category": "domestic",
           "title": "糖尿病薬「マンジャロ」の処方実態、厚労省が5医療機関に初の聞き取りへ",
           "summary": "厚生労働省は15日、糖尿病治療薬「マンジャロ」の処方を巡り、東京都内の4カ所と大阪府内の1カ所の医療機関に、月内にも聞き取りを行う方針を明らかにした。長崎県対馬市への配送が多かった医療機関が対象となる。\n\n対馬では、海外からの旅行者が国内の医療機関で処方された薬を受け取る事例が相次ぎ、厚労省はこれまで県や流通事業者から実態を聞いてきた。この問題で医療機関に直接聞き取りを行うのは初めてで、診察や処方が適切に行われていたかを確認する。",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Koseirodosho1.jpg",
           "id": "2026-12-15-1201-02",
           "publishedAt": "2026-12-15T10:36:00+09:00",
@@ -3536,7 +3568,9 @@
             }
           ],
           "publishedAt": "2026-12-15T02:50:00+09:00",
-          "topics": [],
+          "topics": [
+            "rates_fx"
+          ],
           "imageUrl": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-50-front.jpg",
           "id": "2026-12-15-1143-02"
         },
@@ -3559,7 +3593,9 @@
             }
           ],
           "publishedAt": "2026-12-15T04:46:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://s.yimg.com/lo/mysterio/api/5ed48eb6b452e36194b294f5ea9693fe31e55b62f1c21b93f7f524a164991165/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F73c9c00875029ea90f040aaf850a1742.jpg",
           "id": "2026-12-15-1143-03"
         }
@@ -3700,6 +3736,9 @@
             }
           ],
           "publishedAt": "2026-12-15T10:02:00+09:00",
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026121501000551.-.-.CI0003.jpg?itok=56nfgeNF",
           "id": "2026-12-15-1040-02"
         },
@@ -3753,6 +3792,9 @@
             }
           ],
           "publishedAt": "2026-12-15T08:27:08+09:00",
+          "topics": [
+            "rates_fx"
+          ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/RBA_Building.jpg",
           "id": "2026-12-15-1009-01"
         },
@@ -4077,7 +4119,9 @@
             }
           ],
           "publishedAt": "2026-12-15T06:02:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Japanese_Black_Bear_-_01.jpg",
           "id": "2026-12-15-0806-02"
         },
@@ -5456,6 +5500,9 @@
           "title": "「真白先生は甘くない」連載終了、作者が経緯を説明",
           "category": "domestic",
           "publishedAt": "2026-12-14T20:02:00+09:00",
+          "topics": [
+            "society"
+          ],
           "summary": "少女漫画誌「なかよし」で連載していた「真白先生は甘くない」の作者、夏園豪華さんが14日、連載を終える判断に至った経緯を説明した。夏園さんは、編集部との信頼関係を保ちながら制作を続けることは難しいと判断したと述べた。他誌への移籍も検討したが、連載を再開する予定はないという。\n\n講談社の「なかよし」編集部は同日、作者と協議した結果として連載中止を発表し、編集部の対応で信頼を損ねたとして読者に謝罪した。作品は2026年12月号で始まり、翌年1月号に第2話が掲載されていた。",
           "sources": [
             {
@@ -5594,6 +5641,9 @@
           "title": "甲府の豚熱、県が約1600頭すべてを処分へ　対象を一部から拡大",
           "summary": "山梨県は、豚熱が確認された甲府市の養豚場で飼育されている約1600頭すべてを殺処分する方針に切り替えた。当初は子豚約650頭と症状のある豚に対象を絞る予定だったが、国との協議を経て全頭に拡大した。福島放送が配信した報道によると、14日午後2時までに802頭の処分が済んだ。\n\n県内の養豚場で豚熱が確認されたのは2021年以来。今回の全頭処分は、13日の発生確認後に取られた追加措置となる。",
           "publishedAt": "2026-12-14T19:25:00+09:00",
+          "topics": [
+            "society"
+          ],
           "sources": [
             {
               "name": "テレビ山梨",
@@ -5687,7 +5737,9 @@
             }
           ],
           "publishedAt": "2026-12-14T18:00:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91394/20261214de91394_E0000272464_1_l.jpg",
           "id": "2026-12-14-2045-02"
         },
@@ -5728,6 +5780,9 @@
           "title": "織田作之助賞に西川美和さんの小説「わたしの知らない子どもたち」",
           "summary": "第43回織田作之助賞の受賞作が14日に決まり、映画監督の西川美和さんが書いた「わたしの知らない子どもたち」が選ばれた。戦争が終わった直後の日本を舞台に、戦災で親を失った子どもたちの生き方を描く。西川さん自身が監督し、今年公開した同名映画の原案となった小説だ。\n\n同賞は新鋭の作家が刊行した小説を対象とし、今回は5作品が最終候補に残った。賞金は100万円で、贈呈式は2027年3月3日に大阪市で行われる。\n\n写真：西川美和さん（2026年9月、トロント国際映画祭）。撮影：Kacy Bao／CC BY-SA 4.0／縮小のみ。",
           "publishedAt": "2026-12-14T18:40:00+09:00",
+          "topics": [
+            "society"
+          ],
           "sources": [
             {
               "name": "共同通信（熊本日日新聞）",
@@ -6008,7 +6063,9 @@
             }
           ],
           "publishedAt": "2026-12-14T15:03:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91263/20261214de91263_E0000272243_1_l.jpg",
           "id": "2026-12-14-1738-01"
         },
@@ -6106,7 +6163,9 @@
             }
           ],
           "publishedAt": "2026-12-14T15:55:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91080/20261214de91080_E0000272110_1_l.jpg",
           "id": "2026-12-14-1640-01"
         },
@@ -6259,7 +6318,9 @@
             }
           ],
           "publishedAt": "2026-12-14T13:36:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91083/20261214de91083_E0000272180_1_l.jpg",
           "id": "2026-12-14-1604-04"
         }
@@ -6871,7 +6932,9 @@
             }
           ],
           "publishedAt": "2026-12-14T09:12:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-23154099-nbcv-000-1-view.jpg?exp=10800"
         },
         {
@@ -7049,7 +7112,9 @@
             }
           ],
           "publishedAt": "2026-12-14T07:12:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214at07S_o.jpg"
         },
         {
@@ -7207,7 +7272,9 @@
             }
           ],
           "publishedAt": "2026-12-14T04:46:00+09:00",
-          "topics": []
+          "topics": [
+            "sports"
+          ]
         }
       ]
     },
@@ -7364,7 +7431,9 @@
             }
           ],
           "publishedAt": "2026-12-14T00:56:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://fnn.ismcdn.jp/mwimgs/9/5/1200/img_95789adcc00232d89657187d9d967c1e259165.jpg"
         }
       ]
@@ -7450,7 +7519,9 @@
             }
           ],
           "publishedAt": "2026-12-14T06:39:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675"
         },
         {
@@ -8063,7 +8134,9 @@
             }
           ],
           "publishedAt": "2026-12-13T16:33:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://hochi.news/images/2026/12/13/20261213-OHT1I51251-C.jpg"
         }
       ]
@@ -8284,7 +8357,9 @@
             }
           ],
           "publishedAt": "2026-12-13T15:48:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90911/20261213de90911_E0000270536_1_l.jpg"
         },
         {
@@ -8379,7 +8454,9 @@
             }
           ],
           "publishedAt": "2026-12-13T19:59:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "id": "2026-12-13-2115-02",
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90783/20261213de90783_E0000269986_1_l.jpg",
           "storyId": "sadamisaki-training-plane-crash"
@@ -8767,7 +8844,9 @@
             }
           ],
           "publishedAt": "2026-12-13T17:49:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90787/20261213de90787_E0000270147_1_l.jpg"
         }
       ]
@@ -9357,7 +9436,9 @@
             }
           ],
           "publishedAt": "2026-12-13T10:25:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "id": "2026-12-13-1640-01",
           "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261213-GYT1I00104-1.jpg?type=ogp"
         },
@@ -9380,7 +9461,9 @@
             }
           ],
           "publishedAt": "2026-12-13T15:07:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "id": "2026-12-13-1640-02",
           "imageUrl": "https://kyoto-np.ismcdn.jp/mwimgs/0/2/1200wm/img_023dad32f976bb9e7f299f0e034960e21635289.jpg"
         },
@@ -9559,7 +9642,9 @@
             }
           ],
           "publishedAt": "2026-12-13T15:43:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "id": "2026-12-13-1610-05",
           "imageUrl": "https://www.nikkansports.com/keiba/news/img/202612130000680-w500_0.jpg"
         },
@@ -9823,7 +9908,9 @@
             }
           ],
           "publishedAt": "2026-12-13T11:41:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90783/20261213de90783_E0000269986_1_l.jpg",
           "storyId": "sadamisaki-training-plane-crash"
         }
@@ -9972,7 +10059,9 @@
             }
           ],
           "publishedAt": "2026-12-13T08:21:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://www.sankei.com/resizer/v2/LLKYJUXVMVHLHHFGQQYMG24EJI.jpg?auth=7517093f4219cd6cbc603c3e087c88df78ca4915d100968582f0691a2adc3cd1&quality=50&focal=635%2C307&width=1200&height=675"
         },
         {
@@ -9991,7 +10080,9 @@
             }
           ],
           "publishedAt": "2026-12-13T13:12:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg"
         }
       ]
@@ -10085,7 +10176,9 @@
             }
           ],
           "publishedAt": "2026-12-13T08:08:00+09:00",
-          "topics": [],
+          "topics": [
+            "diplomacy"
+          ],
           "imageUrl": "https://static.dw.com/image/80210970_6.jpg"
         }
       ]
@@ -10118,7 +10211,9 @@
             }
           ],
           "publishedAt": "2026-12-13T11:52:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg"
         }
       ]
@@ -10202,7 +10297,10 @@
             }
           ],
           "publishedAt": "2026-12-12T18:57:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports",
+            "society"
+          ],
           "imageUrl": "https://hochi.news/images/2026/12/12/20261212-OHT1I51446-L.jpg"
         }
       ]
@@ -10420,7 +10518,10 @@
             }
           ],
           "publishedAt": "2026-12-12T02:00:00+09:00",
-          "topics": [],
+          "topics": [
+            "politics",
+            "society"
+          ],
           "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261207-GYT1I00181-1.jpg?type=ogp"
         },
         {
@@ -10484,7 +10585,9 @@
             }
           ],
           "publishedAt": "2026-12-12T21:25:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-23153465-tuliptv-000-3-view.jpg?exp=10800"
         }
       ]
@@ -10517,7 +10620,9 @@
             }
           ],
           "publishedAt": "2026-12-13T08:50:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675"
         },
         {
@@ -10660,7 +10765,9 @@
             }
           ],
           "publishedAt": "2026-12-13T06:40:00+09:00",
-          "topics": [],
+          "topics": [
+            "society"
+          ],
           "imageUrl": "https://news.ntv.co.jp/images/society-thumbnail.jpg"
         },
         {
@@ -10988,7 +11095,9 @@
             }
           ],
           "publishedAt": "2026-12-13T05:28:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://static.tokyo-np.co.jp/image/article/size1/8/3/4/b/834be18ac65e0cebed9ef67ba810d54b_1.jpg"
         },
         {
@@ -11079,7 +11188,9 @@
             }
           ],
           "publishedAt": "2026-12-12T22:48:00+09:00",
-          "topics": [],
+          "topics": [
+            "sports"
+          ],
           "imageUrl": "https://www.sankei.com/resizer/v2/PBEHFNUAZVISBCXENTJB344ICE.jpg?auth=1b5517be66a033dc2df69497bdd6cbff14a733d22062a19a00207e2a455ca867&quality=50&focal=1945%2C1351&width=1200&height=675"
         }
       ]
@@ -11206,7 +11317,11 @@
               "url": "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
             }
           ],
-          "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png"
+          "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png",
+          "topics": [
+            "ai",
+            "software"
+          ]
         },
         {
           "id": "2026-12-10-morning-02",
@@ -11223,7 +11338,10 @@
               "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
             }
           ],
-          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill"
+          "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
+          "topics": [
+            "ai"
+          ]
         },
         {
           "id": "2026-12-10-morning-03",
@@ -11257,7 +11375,12 @@
               "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/"
             }
           ],
-          "imageUrl": "https://cdn.geekwire.com/wp-content/uploads/2026/12/overlandAI.jpeg"
+          "imageUrl": "https://cdn.geekwire.com/wp-content/uploads/2026/12/overlandAI.jpeg",
+          "topics": [
+            "startups",
+            "security",
+            "ai"
+          ]
         },
         {
           "id": "2026-12-10-morning-05",
@@ -11275,7 +11398,11 @@
             }
           ],
           "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210ax02S_o.jpg",
-          "storyId": "markets-ai-funding-fed-hikes"
+          "storyId": "markets-ai-funding-fed-hikes",
+          "topics": [
+            "rates_fx",
+            "us"
+          ]
         },
         {
           "id": "2026-12-10-morning-06",
@@ -11292,7 +11419,10 @@
               "url": "https://www.yomiuri.co.jp/national/incident/20261209-GYT1T00360/"
             }
           ],
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261209at22S_o.jpg"
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261209at22S_o.jpg",
+          "topics": [
+            "society"
+          ]
         },
         {
           "id": "2026-12-10-morning-07",
@@ -11310,7 +11440,11 @@
             }
           ],
           "imageUrl": "https://www.sankei.com/resizer/v2/EZOOC5RWXZP7RKVK6IZEPN2NVI.jpg?auth=8176e9102e26c829bc92465c72021bc209dbc9fdd4231c213f86c555aeac0ab3&quality=50&smart=true&width=1200&height=675",
-          "storyId": "gsdf-matsumoto-private-training"
+          "storyId": "gsdf-matsumoto-private-training",
+          "topics": [
+            "security",
+            "society"
+          ]
         },
         {
           "id": "2026-12-10-morning-08",
@@ -11328,7 +11462,11 @@
             }
           ],
           "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/johnsonmike_072226gn06_w.jpg?w=1280",
-          "storyId": "us-stopgap-budget"
+          "storyId": "us-stopgap-budget",
+          "topics": [
+            "us",
+            "politics"
+          ]
         },
         {
           "id": "2026-12-10-morning-09",
@@ -11346,7 +11484,11 @@
             }
           ],
           "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/09/thumbs_b_c_d816b79cd5631831a6e9a392bd9237ea.jpg",
-          "storyId": "ukraine-ceasefire-attacks"
+          "storyId": "ukraine-ceasefire-attacks",
+          "topics": [
+            "diplomacy",
+            "security"
+          ]
         }
       ]
     }
