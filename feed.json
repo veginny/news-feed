@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T02:04:24+09:00",
+  "updatedAt": "2026-12-16T02:25:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,86 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0225",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T02:25:00+09:00",
+      "markets": "",
+      "highlight": "トランプ氏、G20で国際的なAI規制の枠組みを「全面的に拒否」　安全策は習主席と協議へ",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "トランプ氏、G20で国際的なAI規制の枠組みを「全面的に拒否」　安全策は習主席と協議へ",
+          "summary": "トランプ米大統領は15日、米フロリダ州ドラルで開かれている20カ国・地域首脳会議（G20サミット）で、AIを国際的に規制する枠組みづくりを拒否する考えを各国首脳に示した。ロイターによると、トランプ氏はAIを自身が好む呼び方の「スーパーインテリジェンス（超知能）」と呼び、「米国は超知能を制限したり過剰に規制したりする、グローバリストの体制をつくるいかなる試みも全面的に拒否する」と述べた。\n\n一方で、AIの安全策については「われわれは（AIで）大きく先を行く2大リーダーだ」として、中国の習近平国家主席と話し合う考えを示した。米中が共同で、あるいは別々に規制する可能性があるとしている。ロイターは、両首脳が今年3回会談したものの、AIのルールづくりではほとんど合意できていないと伝えた。ブルームバーグによると、G20の首脳宣言の草案はAIを「超知能」と表記し、注釈で「米国の議長国としての立場に敬意を表して」この用語を使うと説明している。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us/trump-tells-world-leaders-us-rejects-over-regulation-of-ai-2026-12-15/"
+            },
+            {
+              "name": "ロイター（Duke FM掲載）",
+              "url": "https://duke.fm/2026/12/15/trump-tells-world-leaders-us-rejects-over-regulation-of-ai/"
+            },
+            {
+              "name": "ブルームバーグ",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us"
+            }
+          ],
+          "publishedAt": "2026-12-16T01:33:00+09:00",
+          "topics": [
+            "ai",
+            "politics",
+            "us"
+          ],
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T163520Z_1_LYNXNPEMBE1QM_RTROPTP_3_G20-SUMMIT.JPG",
+          "id": "2026-12-16-0225-01"
+        },
+        {
+          "category": "tech",
+          "title": "AIの内部の仕組みを解明する米Goodfire、2億ドルを調達　評価額21億ドル、アリババの「Qwen」を1000万ドル超かけて丸ごと解析へ",
+          "summary": "AIモデルの内部で何が起きているかを解き明かす研究に取り組む米スタートアップのGoodfire（グッドファイア）が、2億ドル（約320億円）を調達したことがわかった。米セマフォーが15日、独自に報じた。評価額は調達後で21億ドル。米ベンチャーキャピタルのNEAが主導し、ライトスピード、セールスフォース、メンロなどが参加した。資金は計算資源の確保と人材の採用に充てる。\n\n同社は2024年創業で、モデルのふるまいを内部の「ニューロン」などの仕組みと結びつけて理解する「機械論的解釈可能性」と呼ばれる手法を研究しており、OpenAIなどの大手AI開発企業とも協力している。近く少なくとも1000万ドルを投じ、中国アリババが公開しているAIモデル「Qwen」を丸ごと解析する計画で、「AI版のヒトゲノム計画」と位置づける。創業者のエリック・ホー氏が最高経営責任者（CEO）を務める。",
+          "sources": [
+            {
+              "name": "セマフォー",
+              "url": "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai"
+            },
+            {
+              "name": "セマフォー（Yahoo Finance掲載）",
+              "url": "https://finance.yahoo.com/technology/ai/articles/goodfire-raises-200-million-bid-170013579.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T02:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "id": "2026-12-16-0225-02"
+        },
+        {
+          "category": "tech",
+          "title": "AIで牛を管理する首輪のニュージーランド発Halter、2億5500万ドルを調達　評価額53億ドルに倍増",
+          "summary": "スマートフォンから牛の群れを誘導・管理できるAI搭載の首輪を手がけるHalter（ホルター）は15日、2億5500万ドル（約410億円）を調達したと発表した。調達後の評価額は53億ドルで、年初の評価額の2倍を超える。豪ブラックバードが主導し、ICONIQとDSTグローバルが新たに出資したほか、ファウンダーズ・ファンドなども参加した。\n\n首輪は太陽光で動き、柵を使わずに放牧地に仮想の境界を引いたり、牛を移動させたり、健康状態を見守ったりできる。これまでに世界で250万個超を販売し、うち米国が70万個超を占める。2026年には衛星に直接つながる首輪や、AIアドバイザー「Mav」も投入した。今後はアルゼンチン、ウルグアイ、ブラジル、カナダにも進出する。",
+          "sources": [
+            {
+              "name": "Halter（GlobeNewswire）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/15/3421815/0/en/halter-at-5-3b-raises-us-255m-to-build-more-of-what-ranchers-ask-for.html"
+            },
+            {
+              "name": "ブルームバーグ",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows"
+            }
+          ],
+          "publishedAt": "2026-12-16T00:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "imageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8_WJsEVGn84/v1/1200x857.jpg",
+          "id": "2026-12-16-0225-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0204",
       "edition": "update",
