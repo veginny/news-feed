@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T22:25:28+09:00",
+  "updatedAt": "2026-12-15T22:41:52+09:00",
   "topics": [
     {
       "id": "ai",
@@ -109,6 +109,81 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-15-2241",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-15T22:41:00+09:00",
+      "markets": "北海ブレント原油（2月限）は日本時間20時半ごろ1バレル83.80ドル、一時83.26ドルと8月上旬以来の安値",
+      "highlight": "ロシアとウクライナ、侵攻後最大の捕虜交換を開始",
+      "articles": [
+        {
+          "category": "world",
+          "title": "ロシアとウクライナ、侵攻後最大の捕虜交換を開始　双方1702人ずつ、ベラルーシ経由で",
+          "summary": "ロシアとウクライナは15日、侵攻開始以来最大となる捕虜交換を始めました。独DPA通信によると、双方が1702人ずつを解放する計画で、ベラルーシ南東部のゴメリ州で行われています。交換は米国が仲介したもので、トランプ米大統領は合わせて3404人がクリスマスまでに帰還すると発表していました。\n\nトルコのアナドル通信によると、交換は15日と16日の2日間に分けて、ベラルーシとウクライナの国境にあるノバヤ・グタの検問所を通じて行われます。ウクライナ人捕虜を乗せた航空機3機がゴメリの空港に到着し、ロシアのラントラトワ人権オンブズマンとウクライナのルビネツ人権オンブズマンが現地で会いました。交換を終えた人数はまだ発表されていません。",
+          "sources": [
+            {
+              "name": "DPA（Yahoo News）",
+              "url": "https://www.yahoo.com/news/world/articles/largest-prisoner-exchange-ukraine-war-131839112.html"
+            },
+            {
+              "name": "アナドル通信",
+              "url": "https://www.aa.com.tr/en/eurasia/russia-ukraine-launch-largest-ever-prisoner-exchange-involving-1-702-servicemen-from-each-side/4159811"
+            }
+          ],
+          "publishedAt": "2026-12-15T22:18:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "storyId": "ukraine-ceasefire-attacks",
+          "id": "2026-12-15-2241-01"
+        },
+        {
+          "category": "markets",
+          "title": "北海ブレント原油、8月上旬以来の安値　供給過剰の見通しが重荷、ホルムズのタンカー被害でも上がらず",
+          "summary": "15日の原油先物市場で、北海ブレント（2月限）は英国時間午前11時29分（日本時間20時29分）時点で1バレル83.80ドルと前日比0.98ドル（1.2％）下がり、一時83.26ドルと8月上旬以来の安値をつけました。米国産WTI（1月限）も0.56ドル安の76.96ドルでした。英投資情報サイトのインベズによると、国際エネルギー機関（IEA）が2027年に日量250万バレルの供給過剰を見込んでいることや、年末で取引が薄いことが重荷になっています。\n\nホルムズ海峡周辺ではタンカーへの攻撃が続いていますが、価格を押し上げていません。ロイター通信によると、英海事貿易オペレーション（UKMTO）は14日、オマーンのハサブの西約11カイリでLNG船が正体不明の飛翔体を受け、機関室で火災が起きたと発表しました。けが人はいませんでした。ロイター通信は、サウジアラビアの11月の産油量が日量930万バレルと、1056万バレルから減ったとも伝えています。",
+          "sources": [
+            {
+              "name": "Invezz",
+              "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343351"
+            },
+            {
+              "name": "Global Banking & Finance Review（ロイター）",
+              "url": "https://www.globalbankingandfinance.com/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output/"
+            }
+          ],
+          "publishedAt": "2026-12-15T20:29:00+09:00",
+          "topics": [
+            "energy"
+          ],
+          "storyId": "iran-war-hormuz-oil",
+          "imageUrl": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/2026-12-15-oil-price-today-crude-oil-tanker-port-arthur-texas-featured.jpg",
+          "id": "2026-12-15-2241-02"
+        },
+        {
+          "category": "tech",
+          "title": "中国軍関係の機関、エヌビディア製半導体の調達を304件募集　うち64件は輸出規制品、米CBS報道",
+          "summary": "米CBSニュースは15日、中国軍とその関係機関が2023年6月から2026年9月までに、米エヌビディアの半導体を含む調達を304件募集していたと報じました。米調査会社ストライダーの報告書をもとにしたもので、このうち64件は米国が輸出を規制している半導体を求めていたということです。\n\nCBSによると、2025年3月には中国人民解放軍の入札で、フィリピン北部周辺の衛星画像を分析するため「A100」80GB版を2枚求めていました。また、37万4000ドル規模の監視システムの案件では、A100とRTX 4090をそれぞれ8枚以上求めていたとしています。エヌビディアはCBSに対し、敵対的な軍が自社製品を使うことに反対するとコメントしました。",
+          "sources": [
+            {
+              "name": "CBSニュース",
+              "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/"
+            }
+          ],
+          "publishedAt": "2026-12-15T20:00:00+09:00",
+          "topics": [
+            "semiconductors",
+            "china"
+          ],
+          "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/d4ebfb98-465a-4746-aa02-f6e2d34ab759/thumbnail/1200x630/667382cce0bdf9647e770ae9b61e6c4e/cbsn-fusion-fallout-from-nvidia-continues-after-jensen-huangs-closed-door-testimony-before-house-panel-thumbnail.jpg",
+          "id": "2026-12-15-2241-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-2225",
       "edition": "update",
@@ -10713,173 +10788,6 @@
       ]
     },
     {
-      "id": "2026-12-12-2240",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T22:40:00+09:00",
-      "markets": "",
-      "highlight": "トランプ氏、イスラエルのアイゼンコット新首相をホワイトハウスに招待　新政権は入植者の行政拘束を復活へ",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "政府主催の拉致問題シンポジウム、木原官房長官「手段を選ばず取り組む」　家族会は日朝首脳会談を訴え",
-          "summary": "政府は12日、北朝鮮による日本人拉致問題に関するシンポジウムを東京都内で開きました。拉致問題担当相を兼ねる木原稔官房長官は、被害者や家族の高齢化を踏まえ「解決には一刻の猶予もない」と述べ、「高市内閣が拉致問題を扱う最後の政権であらなければならない」という覚悟で、あらゆる手段を尽くすと強調しました。時事通信によると、高市首相が意欲を示す日朝首脳会談についても「現在も積極的に働き掛けを続けている」と明らかにしました。\n\n家族会代表で横田めぐみさんの弟の拓也さん（58）は「日朝首脳会談の開催しか手がない」と述べ、被害者の一括帰国の実現を訴えました。有本恵子さんの姉の北谷昌子さん（70）は「帰国を諦めたことは一度もない」と語り、来場者に支援を求めました。シンポジウムは10日に始まった北朝鮮人権侵害問題啓発週間（16日まで）の関連行事で、被害者の帰国が実現しない中、政府と家族会がそろって首脳間の協議の重要性を訴えた形です。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261212de90607"
-            },
-            {
-              "name": "産経新聞",
-              "url": "https://www.sankei.com/article/20261212-BVL3MPUKAZLW5H5WFRRM2PKUYY/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121200475"
-            }
-          ],
-          "publishedAt": "2026-12-12T16:20:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "id": "2026-12-12-2240-01",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90607/20261212de90607_E0000268889_1_l.jpg"
-        },
-        {
-          "category": "world",
-          "title": "アフリカ・ウガンダ、ソマリアに残る空軍要員を即時撤収へ　ヘリ墜落で13人死亡、2国間協定の派兵が終了",
-          "summary": "ウガンダ軍は12日、ソマリアに残る空軍の要員を直ちに撤収させると発表しました。ソマリア南部で11日に起きたヘリコプター墜落事故で13人が死亡し、ソマリア国防省によるとウガンダ人パイロット2人も含まれています。ロイター通信によると、撤収によりイスラム過激派アルシャバブと戦うための、ウガンダとソマリアの2国間協定に基づく派兵が終わります。\n\nウガンダは先月からこの枠組みの部隊の撤収を始めており、今回の決定は最終段階にあたります。軍報道官は、2国間の取り決めで派遣された全要員が去ると説明しました。一方、アフリカ連合（AU）の枠組みで駐留する別のウガンダ部隊が対象かどうかは声明では触れていません。事故の原因はまだ報じられておらず、ソマリアの対アルシャバブ作戦への影響が焦点になります。",
-          "sources": [
-            {
-              "name": "ロイター（The Star掲載）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/12/uganda-to-withdraw-remaining-air-crew-from-somalia-after-helicopter-crash-military-says"
-            },
-            {
-              "name": "Daily Monitor（ウガンダ）",
-              "url": "https://www.monitor.co.ug/uganda/news/national/two-ugandan-pilots-killed-in-somalia-chopper-crash-as-updf-orders-full-bilateral-pullout-11247750"
-            }
-          ],
-          "publishedAt": "2026-12-12T22:01:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "id": "2026-12-12-2240-02",
-          "imageUrl": "https://cdn.thestar.com.my/Themes/img/newTsol_logo_socmedia.png"
-        },
-        {
-          "category": "world",
-          "title": "トランプ氏、イスラエルのアイゼンコット新首相をホワイトハウスに招待　新政権は入植者の行政拘束を復活へ",
-          "summary": "AP通信によると、トランプ米大統領は、イスラエル国会が11日に新政権を承認しネタニヤフ氏が退任したのを受けた電話協議で、アイゼンコット新首相をホワイトハウスに招きました。時期は未定です。アイゼンコット氏は両国の「深い友情」を強調し、定期的に緊密に連絡を取り合うことで一致したとしています。ネタニヤフ前政権下で米国との関係は冷え込み、トランプ氏は11月に年40億ドルの援助を2027年から止める可能性を示していました。\n\n新政権は12日、ヨルダン川西岸での入植者による暴力への対応に着手し、リーベルマン新国防相が、暴力で告発された入植者を起訴なしで拘束できる行政拘束の運用を復活させると発表しました。信任投票は賛成58、反対50で、過半数には届かない少数与党の政権です。APによると、アイゼンコット氏はイランやレバノン、ガザでの戦争の継続を支持し、パレスチナとの2国家解決をめぐる交渉の再開にも反対の立場で、ネタニヤフ氏は野党として政権を倒すと表明しています。",
-          "sources": [
-            {
-              "name": "Arab News（AP配信）",
-              "url": "https://www.arabnews.com/middle-east/trump-invites-israels-eisenkot-to-the-white-house-as-both-sides-seek-to-mend-ties-3016176"
-            },
-            {
-              "name": "Times of Israel（ライブブログ）",
-              "url": "https://www.timesofisrael.com/liveblog-december-12-2026/"
-            }
-          ],
-          "publishedAt": "2026-12-12T22:40:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "storyId": "israel-new-government",
-          "id": "2026-12-12-2240-03"
-        },
-        {
-          "category": "tech",
-          "title": "中国系ハッカー集団がAIフレームワーク「ARTEX」で約290組織を標的に　クラウドストライクが調査結果を更新",
-          "summary": "米サイバーセキュリティ大手クラウドストライクは10日、中国系とされる攻撃者「VAPOR PANDA」が、公開されているAI攻撃用フレームワーク「ARTEX」を使い、約60の国・地域の約290組織を標的にしたとする調査結果を公表しました。標的は政府省庁や外務省、防衛、半導体、製薬、重要鉱物、通信、米シンクタンクなどです。10月公表時は200超の組織とされていました。数字は標的にした組織の数で、侵入が確認された数ではありません。\n\n同社によると、AIエージェントが複数の標的に並行して侵入を試み、自らコードを書き、脆弱性をその場で調べながら動きました。確認できた範囲で、LLMの呼び出しは少なくとも約36万回、速いケースでは6〜16時間で標的の1つでコードを実行できたといいます。操作したのは1人とみられ、約200件の短い中国語の指示を出していたとされ、使われたLLMは主にDeepSeekでした。AIで攻撃の規模と速度が上がる一方、防御側にも対応が求められるとしています。",
-          "sources": [
-            {
-              "name": "CrowdStrike",
-              "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
-            },
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/tech/security/chinese-hackers-use-ai-artex-290-organizations-sweeping-global-campai-rcna613896"
-            },
-            {
-              "name": "Cybersecuritynews",
-              "url": "https://cybersecuritynews.com/artex-ai/"
-            }
-          ],
-          "publishedAt": "2026-12-12T22:40:00+09:00",
-          "topics": [
-            "security",
-            "ai",
-            "china"
-          ],
-          "id": "2026-12-12-2240-04",
-          "imageUrl": "https://assets.crowdstrike.com/is/image/crowdstrikeinc/WebShareDefaultImage"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-2210",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-12T22:10:00+09:00",
-      "markets": "",
-      "highlight": "北朝鮮、北海道への長射程ミサイル配備に反発　配備地域を「重要な標的に指定するしかない」と警告、中国・ロシアも懸念を表明",
-      "articles": [
-        {
-          "category": "world",
-          "title": "北朝鮮、北海道への長射程ミサイル配備に反発　配備地域を「重要な標的に指定するしかない」と警告、中国・ロシアも懸念を表明",
-          "summary": "北朝鮮でミサイル開発を担う金正植・朝鮮労働党第1副部長は12日、北海道に長射程ミサイルが配備されたことに反発し、配備地域を「重要な標的に指定するしかない」と警告しました。朝鮮中央通信が報じたと、共同通信が伝えています。\n\n北海道の上富良野駐屯地には、敵基地攻撃能力を持つ「25式高速滑空弾」の発射装置などが搬入されたと北海道ニュースUHBが報じています。配備をめぐっては、中国外務省の毛寧報道官が11日の記者会見で「専守防衛の範囲を超えている」として日本に行動の停止を求め（CGTN）、ロシア外務省も「全く容認できない」と警告し、対抗措置に言及したと伝えられています。日本政府は防衛力整備を進める立場ですが、周辺国の反発が相次ぐ形となっており、地域の緊張への影響が注目されます。",
-          "sources": [
-            {
-              "name": "河北新報（共同通信）",
-              "url": "https://kahoku.news/articles/knp2026121201002039.html"
-            },
-            {
-              "name": "CGTN日本語",
-              "url": "https://japanese.cgtn.com/2026/12/11/ARTI1796987338104191"
-            },
-            {
-              "name": "北海道ニュースUHB（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/a757f35fbd3724a739988555c07a6647b3294737"
-            }
-          ],
-          "publishedAt": "2026-12-12T21:46:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "id": "2026-12-12-2210-01",
-          "imageUrl": "https://38picres.cgtn.com/photoAlbum/page/performance/img/2026/12/11/1796987328663_173.jpg"
-        },
-        {
-          "category": "domestic",
-          "title": "J1第19節、町田と清水が後半逆転勝ち　町田は10戦負けなしで暫定2位、G大阪は東京Vに1-0",
-          "summary": "明治安田J1リーグ第19節の3試合が12日に行われました。町田はC大阪に2-1で逆転勝ちし、後半途中から出場したミッチェル・デュークが2得点を挙げました。時事通信などによると、町田は10戦負けなしで暫定2位に浮上しています。\n\n清水は神戸に3-2で逆転勝ちし、ジャーメインが2得点、藤井智也が1得点を決めました。G大阪は東京Vを1-0で下しています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261212de90677"
-            },
-            {
-              "name": "サンスポ",
-              "url": "https://www.sanspo.com/article/20261212-ZCCWIKXCABIN5FURV5CJPZZKRY/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=spo&k=2026121200502"
-            }
-          ],
-          "publishedAt": "2026-12-12T22:10:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "id": "2026-12-12-2210-02",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261212de90677/20261212de90677_E0000003511_1_l.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -11049,6 +10957,15 @@
   ],
   "stories": [
     {
+      "id": "ukraine-ceasefire-attacks",
+      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
+      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介でベラルーシを経由する侵攻後最大の捕虜交換を始め、双方が1702人ずつを解放する計画です。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
+      "category": "world",
+      "updatedAt": "2026-12-15T22:18:00+09:00",
+      "articleCount": 11,
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は安全保障関連3文書を18日に閣議決定する方針で、自民党と日本維新の会が記述を詰めています。政府案は非核三原則の「堅持」を明記し、維新は「持ち込ませず」の見直しを求めています。15日には原子力潜水艦の導入を「速やかに結論を得る」とする修正案が示されましたが、両党は折り合っていません。",
@@ -11056,6 +10973,15 @@
       "updatedAt": "2026-12-15T20:55:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
+    },
+    {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。14日にはオマーン沖でLNG船が飛翔体を受けて火災が起きるなど、タンカーへの被害が相次いでいます。それでも原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
+      "category": "world",
+      "updatedAt": "2026-12-15T20:29:00+09:00",
+      "articleCount": 8,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "gsdf-matsumoto-private-training",
@@ -11072,17 +10998,8 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決めました。15日にはEUのカラス上級代表がイスラエルを訪れ、前政権からの方針転換を歓迎し、ラピド外相は入植者の暴力への批判は正しいと認めました。",
       "category": "world",
       "updatedAt": "2026-12-15T19:25:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシア国防省は14日、西方教会のクリスマスにあたる12月24〜26日も停戦を守ると発表しました。双方は15日と16日にベラルーシで侵攻後最大規模となる捕虜交換を行う予定です。一方で和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を強めています。",
-      "category": "world",
-      "updatedAt": "2026-12-15T18:54:00+09:00",
-      "articleCount": 10,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
       "id": "fukuoka-overseas-spending",
@@ -11164,15 +11081,6 @@
       "updatedAt": "2026-12-14T22:01:01+09:00",
       "articleCount": 3,
       "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は13日、ホルムズ海峡でタンカー5隻が機雷に触れたと主張しましたが、米中央軍は被害を受けた船舶はないとして否定しました。米下院は議会の承認がないイランでの戦闘の停止を求める決議を213対208で可決し、政権は反対しています。",
-      "category": "world",
-      "updatedAt": "2026-12-14T19:53:00+09:00",
-      "articleCount": 7,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "consumption-tax-cut",
