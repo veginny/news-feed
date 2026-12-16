@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T09:07:35+09:00",
+  "updatedAt": "2026-12-16T09:24:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0924",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T09:24:00+09:00",
+      "markets": "",
+      "highlight": "米保険大手オールステート、11月からのシステム障害は「AIを使ったサイバー攻撃」と開示　顧客対応や新規販売が一時停止",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "米保険大手オールステート、11月からのシステム障害は「AIを使ったサイバー攻撃」と開示　顧客対応や新規販売が一時停止",
+          "summary": "米保険大手オールステートは15日（米国時間）、米証券取引委員会（SEC）に提出した書類で、社内のシステムがAIを使ったサイバー攻撃を受けたとみていると明らかにした。11月18日から不審な動きを確認し、被害を抑えるためにアプリを停止したり一部システムへの接続を止めたりした結果、顧客対応や代理店の支援、新規の契約販売が一時的に止まったという。同社が今回の件をSECに開示するのは初めて。\n\n同社は攻撃の全容や影響をなお調べており、外部の調査会社や捜査当局と協力している。財務への重大な影響はないとしつつ、障害で生じた顧客の損失は補うとしている。保険金の請求やロードサービスは代替手段で続けた。テッククランチによると、障害は米感謝祭の直前に表面化し、ウェブサイトなどが使えない状態が続いていた。開示を受けて、同社株は15日の時間外取引で約2％下落した。",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+            },
+            {
+              "name": "Insurance Journal",
+              "url": "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/allstate-shares-slip-2-after-insurer-discloses-aidriven-cyberattacks-5088487"
+            }
+          ],
+          "publishedAt": "2026-12-16T07:29:00+09:00",
+          "topics": [
+            "security",
+            "ai",
+            "us"
+          ],
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?w=1024",
+          "id": "2026-12-16-0924-01"
+        },
+        {
+          "category": "tech",
+          "title": "OpenAI、米議会に中国のAI企業への学習データ販売を調べるよう書簡　Mercorなどは販売を縮小へ",
+          "summary": "米OpenAIが、米国の企業が中国のAI企業に学習用のデータを売っている問題を調べるよう、米議会に非公開の書簡で求めていたことがわかった。米ビジネス・インサイダーが15日（米国時間）に報じた。書簡は12月上旬に下院外交委員会や上院銀行委員会などに送られ、こうしたデータが簡単に手に入ることを国家安全保障とAIの安全性の両面から問題視しているという。\n\n報道によると、AIの学習データを手がける米Mercorと米Surge AIは、中国企業への販売を縮小する方針を示した。Mercorは中国向けの販売は売上高の1％未満だとしている。米下院の委員会は11月の報告書で、米国のデータが中国のAIモデルの開発を加速させたと指摘しており、超党派の議員もデータ企業に中国向け販売の説明を求めている。",
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/openai-congress-ai-data-sales-china/"
+            }
+          ],
+          "publishedAt": "2026-12-16T08:49:00+09:00",
+          "topics": [
+            "ai",
+            "china",
+            "politics"
+          ],
+          "id": "2026-12-16-0924-02"
+        },
+        {
+          "category": "tech",
+          "title": "米ロケット・ラボによる衛星通信イリジウムの買収、FCCが承認　約80億ドル規模、17日にも完了へ",
+          "summary": "米宇宙企業ロケット・ラボは15日（米国時間）、衛星通信の米イリジウム・コミュニケーションズの買収について、米連邦通信委員会（FCC）の承認を得たと発表した。必要な規制当局の承認はすべてそろい、買収は17日ごろに完了する見通し。買収は6月に合意したもので、1株54ドルの現金と株式の組み合わせ、企業価値は約80億ドル規模。\n\nロケット・ラボは買収後、イリジウムの衛星網を自社の宇宙サービス事業として運用する。ピーター・ベックCEOは、スマートフォンと衛星の直接通信や測位、IoT（モノのインターネット）の新たなサービスを世界に広げられるとしている。発表を受けて、イリジウム株は15日の通常取引で4.82％上昇した。",
+          "sources": [
+            {
+              "name": "Rocket Lab（GlobeNewswire）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
+            },
+            {
+              "name": "Benzinga",
+              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64189549/iridium-stock-jumps-after-fcc-approves-rocket-labs-planned-acquisition"
+            },
+            {
+              "name": "Light Reading",
+              "url": "https://www.lightreading.com/regulatory-politics/fcc-approves-rocket-lab-iridium-deal"
+            }
+          ],
+          "publishedAt": "2026-12-16T06:10:00+09:00",
+          "topics": [
+            "space",
+            "stocks",
+            "us"
+          ],
+          "id": "2026-12-16-0924-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0907",
       "edition": "update",
