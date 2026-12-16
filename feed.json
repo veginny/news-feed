@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:00:01+09:00",
+  "updatedAt": "2026-12-17T02:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0240",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T02:40:00+09:00",
+      "markets": "独VWの監査役会が、傘下アウディにとって初となる米国工場の建設計画を承認しました。",
+      "highlight": "マクロン仏大統領「平和を望む国があるならウクライナだ」",
+      "articles": [
+        {
+          "category": "world",
+          "title": "マクロン仏大統領「平和を望む国があるならウクライナだ」　ゼレンスキー氏とパリで会談、トランプ氏の発言に反論",
+          "summary": "フランスのマクロン大統領は16日、パリのエリゼ宮でウクライナのゼレンスキー大統領と会談し、弾道ミサイルの迎撃をめざす国々の「対弾道ミサイル連合」の会合を共同で主宰しました。会談後の記者会見でマクロン氏は「平和を望む国があるとすれば、それはウクライナだ」と述べ、名指しは避けつつ、トランプ米大統領の「プーチン氏は合意を望んでいるが、ゼレンスキー氏は望んでいない」という発言に異を唱えました。マクロン氏は、ウクライナも欧州も降伏ではない公正で永続的な平和を望んでいると強調しました。\n\nマクロン氏によると、欧州とウクライナが共同で開発する防空システム「フレイヤ」は2027年初めに最初のミサイル試験を行い、同年末までの運用開始をめざします。調達が難しくなっている米国製の地対空ミサイル「パトリオット」に代わる選択肢と位置づけられ、ゼレンスキー氏は米国がパトリオットの引き渡しを止めていると述べました。マクロン氏は、日本や韓国、米国、欧州諸国などミサイル迎撃システムを持つ国々に納入を急ぐよう求めました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343539"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/16/macron-hits-back-at-trump-ukraine-will-not-accept-capitulation-or-loss-of-sovereignty"
+            },
+            {
+              "name": "Ukrinform",
+              "url": "https://www.ukrinform.net/rubric-polytics/4195901-macron-meets-zelensky-at-elysee-palace.html"
+            }
+          ],
+          "publishedAt": "2026-12-17T00:52:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/a/1200x/img_ca4410aca26ecd05409678f6d41fbf0167991.jpg",
+          "id": "2026-12-17-0240-01"
+        },
+        {
+          "category": "business",
+          "title": "VW監査役会、アウディ初の米国工場を承認　ジョージア州に約40億ドル",
+          "summary": "ドイツのフォルクスワーゲン（VW）は16日、臨時の監査役会で、傘下の高級車ブランド、アウディが米ジョージア州に新工場を建設する計画を全会一致で承認しました。アウディの監査役会は7日に承認しており、これでアウディとして初めての米国工場の建設が決まりました。ロイターによると投資額は約40億ドルで、2030年代初めに生産を始め、年間約20万台の生産能力と約4500人の雇用を見込みます。\n\nアウディは米国で売る車をすべて輸入しており、ロイターによると関税の負担は年間約10億ユーロに上ります。VWのブルーメ最高経営責任者（CEO）は北米を「収益性の高い成長に向けた重要な市場」と位置づけました。また、競争力のある条件を確保できればドイツ国内の4工場の操業を続けられるとの考えを示し、従来より柔軟な姿勢をとりました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343540"
+            },
+            {
+              "name": "The EV Report",
+              "url": "https://theevreport.com/audi-georgia-plant-volkswagen-board-approval"
+            }
+          ],
+          "publishedAt": "2026-12-17T00:51:00+09:00",
+          "topics": [
+            "mobility",
+            "us"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/2/1200x/img_f2a0eec6c766d2025addd3ac9ad9274f66134.jpg",
+          "id": "2026-12-17-0240-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0200",
       "edition": "update",
@@ -13145,36 +13206,6 @@
           "storyId": "iran-war-hormuz-oil",
           "imageUrl": "https://dam.mediacorp.sg/image/upload/s--JDu7eM1g--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Strait_of_Hormuz_5197_.jpg?itok=EJpeq-dt",
           "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-0215",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T02:15:00+09:00",
-      "markets": "",
-      "highlight": "小惑星ベンヌの砂に、生命の起源につながるリン酸エステル結合の証拠",
-      "articles": [
-        {
-          "id": "2026-12-14-0215-01",
-          "category": "tech",
-          "title": "小惑星ベンヌの試料から、生命につながるリン酸エステル結合の証拠　海洋機構などの国際チーム",
-          "summary": "海洋研究開発機構（JAMSTEC）などの国際共同研究チームが、NASAの探査機オシリス・レックスが持ち帰った小惑星ベンヌの試料から、生物の働きなしにできたとみられるリン酸エステル結合の証拠を見つけました。この結合は、DNAやRNAの骨格やATPなど、生命を支える分子に共通して使われるものです。産経新聞が13日に報じました。\n\n室内実験では生物なしでこの結合を作れることが知られていましたが、自然界でも起きるのかは確かでなく、地球の物質では生物由来のものと区別しにくい点が課題でした。ベンヌの試料は地球の物質が混じらないよう管理されており、生物の影響を受けない反応の手掛かりになります。研究では、氷が解けて生じた水が岩石から材料を溶かし出し、その水が失われる過程で分子の結合が進んだ可能性が示されています。生命誕生前の化学進化を探る材料として注目されます。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-XCODQ6ZDJRMZ3PRXX3TUYBCJBI/"
-            }
-          ],
-          "publishedAt": "2026-12-13T08:00:00+09:00",
-          "topics": [
-            "science",
-            "space",
-            "tech"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/OB4L4SZA6BOGNHEXDR66AFGFNE.jpg?auth=2c7306f49b45e2dd77c18b23320f59c9ea06de36456f4c02a6c33f1f2cc5065d&quality=50&smart=true&width=1200&height=675",
-          "importance": 1
         }
       ]
     },
