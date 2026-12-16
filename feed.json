@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T11:04:36+09:00",
+  "updatedAt": "2026-12-16T11:23:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,127 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1123",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T11:23:00+09:00",
+      "markets": "",
+      "highlight": "トランプ氏、エヌビディアのフアンCEOを巡る疑惑を習主席と話したと明かす　「不況を招きたくない」",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "トランプ氏、エヌビディアのフアンCEOを巡る疑惑を習主席と話したと明かす　「不況を招きたくない」",
+          "summary": "トランプ米大統領は15日、米フロリダ州ドラルで開いたG20首脳会議後の記者会見で、米エヌビディアのジェンスン・フアンCEOを巡る疑惑について、中国の習近平国家主席と話したと明らかにした。ロイターによると、トランプ氏はこの騒動が米経済に打撃を与えたとし、「不況を招く大統領にはなりたくない」と述べた。\n\nフアン氏は、シンガポールのクラウド企業Megaspeedの元幹部との不倫関係を認めている。米当局はこの元幹部について中国の情報機関とのつながりを指摘しているが、中国側は否定している。フアン氏は報道を受けて11月12日にCEOを退き、エヌビディア株は下落した。その後、トランプ氏が取締役会に復帰を促し、フアン氏は11月23日に職に戻っていた。エヌビディアのコメントは記事に含まれていない。",
+          "sources": [
+            {
+              "name": "ロイター（Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/trump-says-he-spoke-to-chinas-xi-about-nvidias-huang-5088573"
+            },
+            {
+              "name": "ロイター（AsiaOne）",
+              "url": "https://www.asiaone.com/world/trump-says-he-spoke-chinas-xi-about-nvidias-huang"
+            }
+          ],
+          "publishedAt": "2026-12-16T08:16:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai",
+            "china"
+          ],
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE2DD_L.jpg",
+          "id": "2026-12-16-1123-01"
+        },
+        {
+          "category": "tech",
+          "title": "米トリンブル、物流ソフト事業を22億ドルで売却　Transporeonなどは英米ファンドに、建設とAIに集中",
+          "summary": "測位・建設向けソフトウェアの米トリンブルは15日、輸送・物流事業の全体を計22億ドルの現金で売却すると発表した。物流の取引調達や配送管理を手がける独Transporeonと、運送会社向けソフト、林業向け事業は、米投資会社アドベント・インターナショナルと英ジェネレーション・インベストメント・マネジメントが買い取る。商用車の経路案内や地図の事業は、米投資会社ウェルシュ・カーソン・アンダーソン・アンド・ストウが取得する。\n\n売却額は、この事業の直近12カ月の利払い・税引き・償却前利益（約1億3900万ドル）の15.8倍にあたる。税引き後の手取りは約21億ドルの見込み。完了は2027年前半を予定し、規制当局の承認などが条件となる。FreightWavesによると、トリンブルは建設やAIへの投資を強める方針で、ロブ・ペインターCEOは「またとない好機をつかめる位置にいる」と述べた。",
+          "sources": [
+            {
+              "name": "トリンブル（米証券取引委員会への提出資料）",
+              "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm"
+            },
+            {
+              "name": "FreightWaves",
+              "url": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b"
+            }
+          ],
+          "publishedAt": "2026-12-16T06:05:00+09:00",
+          "topics": [
+            "software",
+            "us"
+          ],
+          "imageUrl": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/20266_DEC_sale_Trimble1.jpg",
+          "id": "2026-12-16-1123-02"
+        },
+        {
+          "category": "tech",
+          "title": "豪衣料品店ユニバーサル・ストア、顧客と従業員の情報を持つデータベースに不正アクセス　豪企業でサイバー攻撃続く",
+          "summary": "オーストラリアの衣料品チェーン、ユニバーサル・ストアは16日、外部の第三者が顧客と従業員の個人情報を含むデータベースに不正にアクセスしたと、オーストラリア証券取引所を通じて発表した。11日に把握したという。どの情報が含まれていたかや影響を受けた人数はまだ調べており、念のため対象の顧客と従業員に連絡している。\n\n同社は豪州に134店を展開し、「Thrills」などのブランドも持つ。店舗とネット通販は通常通り営業しており、現時点で業績への大きな影響は見込んでいないとしている。情報保護当局と豪サイバーセキュリティーセンターにも届け出た。豪州では最近、大手企業へのサイバー攻撃が相次いでおり、スマートカンパニーは、外部の通販サービスを経由した他社の流出との関連は分かっていないと伝えている。",
+          "sources": [
+            {
+              "name": "ロイター（Yahoo News）",
+              "url": "https://www.yahoo.com/news/articles/australias-universal-store-reports-cyber-005350687.html"
+            },
+            {
+              "name": "SmartCompany",
+              "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
+            }
+          ],
+          "publishedAt": "2026-12-16T09:53:00+09:00",
+          "topics": [
+            "security",
+            "software"
+          ],
+          "imageUrl": "https://assets.smartcompany.com.au/wp-content/uploads/sites/4/2026/08/Universal_Store_Perth-1.jpg",
+          "id": "2026-12-16-1123-03"
+        },
+        {
+          "category": "tech",
+          "title": "軍用機向けOSの米Lynx Software、ゴールドマンを起用し売却を検討　評価額7.5億ドルの可能性とロイター報道",
+          "summary": "軍用機などの防衛装備向けにリアルタイムOSや仮想化ソフトを手がける米Lynx Softwareが、売却を検討するため米ゴールドマン・サックスを起用したと、ロイターが15日、関係者2人の話として報じた。売却が実現すれば、評価額は約7億5000万ドルになる可能性があるという。\n\n同社は米投資会社オーシャンサウンド・パートナーズが2022年5月に買収した。売上高は約1億2500万ドルで黒字を確保し、4年前の約5倍に伸びた。軍用装備でAIの処理を行う需要の高まりや、約2年前に買収したGPU向けソフト事業が成長を支えているという。顧客は航空機やヘリコプター、衛星、高性能ドローンを手がける大手防衛メーカーが中心。最近は事業会社や投資家から複数の打診があったが、取引に至らない可能性もある。Lynx、オーシャンサウンド、ゴールドマンはいずれもコメントを控えた。",
+          "sources": [
+            {
+              "name": "ロイター（Investing.com）",
+              "url": "https://www.investing.com/news/stock-market-news/lynx-software-hires-goldman-to-explore-sale-sources-say-5088638"
+            },
+            {
+              "name": "ニュー・ストレーツ・タイムズ",
+              "url": "https://www.nst.com.my/business/corporate/2026/12/1600159/lynx-software-hires-goldman-explore-sale-sources-say"
+            }
+          ],
+          "publishedAt": "2026-12-16T09:18:00+09:00",
+          "topics": [
+            "software",
+            "security",
+            "us"
+          ],
+          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBF00Z_L.jpg",
+          "id": "2026-12-16-1123-04"
+        },
+        {
+          "category": "tech",
+          "title": "サムスン電子、米住宅大手メリテージの新築住宅に家電を独占供給　2029年まで、冷蔵庫や洗濯機など",
+          "summary": "韓国サムスン電子は16日、米国の住宅大手メリテージ・ホームズと、同社が建てる新築住宅に家電を独占的に供給する契約を結んだと発表した。期間は2029年までで、冷蔵庫、洗濯機、乾燥機、レンジ、電子レンジ、コンロ、ビルトインオーブン、食器洗い機が対象となる。メリテージは全米で5番目に大きい住宅会社で、アリゾナ州に本社を置き、12州で昨年約1万5000戸を引き渡した。\n\nソウル経済新聞によると、サムスンは長年取引のあった既存の供給元に代わって選ばれた。家電を遠隔で操作できる「SmartThings」や、AIで電力を抑える機能、事故を防ぐ機能を使うと住宅保険料が割り引かれる仕組みが評価されたという。サムスンは来年1月のCES 2027で、この協業と住宅会社向けの事業戦略を紹介する予定。",
+          "sources": [
+            {
+              "name": "ソウル経済新聞",
+              "url": "https://en.sedaily.com/business/2026/12/16/samsung-becomes-exclusive-appliance-supplier-to-no-5-us"
+            },
+            {
+              "name": "亜洲経済",
+              "url": "https://www.ajupress.com/view/20261216084247994"
+            }
+          ],
+          "publishedAt": "2026-12-16T08:44:00+09:00",
+          "topics": [
+            "software",
+            "real_estate"
+          ],
+          "id": "2026-12-16-1123-05"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1104",
       "edition": "update",
