@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T16:40:30+09:00",
+  "updatedAt": "2026-12-16T17:00:35+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,95 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1700",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T17:00:35+09:00",
+      "markets": "",
+      "highlight": "インドネシア中銀、2カ月連続で利上げ　政策金利を6.25％に",
+      "articles": [
+        {
+          "title": "インドネシア中銀、2カ月連続で利上げ　政策金利を6.25％に",
+          "category": "markets",
+          "topics": [
+            "rates_fx"
+          ],
+          "publishedAt": "2026-12-16T16:25:58+09:00",
+          "summary": "インドネシア中央銀行は16日、政策金利を0.25ポイント引き上げ、6.25％とした。利上げは2カ月連続で、ロイターの事前調査では6割超のエコノミストが据え置きを見込んでいた。\n\n通貨ルピアは前日に一時1ドル＝1万8440ルピアと対ドルで過去最安値を付けた。デストリ・ダマヤンティ総裁は、利上げの狙いはルピアの安定を図り、2027年に輸入物価の上昇が国内に波及するのを抑えることだと説明した。\n\nインドネシア中央銀行の資料写真：Medelam／CC BY-SA 4.0（加工なし）",
+          "id": "2026-12-16-1700-01",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Gedung_Bank_Indonesia_di_Jakarta_%282026%29_01.jpg",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728"
+            },
+            {
+              "name": "インドネシア中央銀行の資料写真：Medelam／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Gedung_Bank_Indonesia_di_Jakarta_%282026%29_01.jpg"
+            }
+          ]
+        },
+        {
+          "title": "豪ウールワース、ネット通販の再開は年明けに　店舗は営業を継続",
+          "category": "business",
+          "topics": [
+            "security"
+          ],
+          "publishedAt": "2026-12-16T15:26:59+09:00",
+          "summary": "オーストラリアのスーパー大手ウールワースは16日、サイバー攻撃の影響で止めているネット通販を年内には再開できないと発表した。12月上旬に約1400万人分の顧客情報に不正アクセスがあったと公表し、その後の追加の事案を受けてオンラインでの注文を停止していた。\n\nオーストラリアとニュージーランドのウールワース店舗は営業を続け、配送も行われているが、店舗や商品によっては品薄が残っている。オンラインサービスの具体的な再開日は示していない。\n\nウールワース店舗の資料写真（シドニー）：Nick-D／CC BY-SA 4.0（加工なし）",
+          "id": "2026-12-16-1700-02",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Woolworths_supermarket_in_the_Eastwood_Shopping_Centre_August_2026.jpg",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/"
+            },
+            {
+              "name": "ウールワース・グループ（取引所向け発表）",
+              "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf"
+            },
+            {
+              "name": "ウールワース店舗の資料写真（シドニー）：Nick-D／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Woolworths_supermarket_in_the_Eastwood_Shopping_Centre_August_2026.jpg"
+            }
+          ]
+        },
+        {
+          "title": "BBCの財源、全世帯に年150ポンド負担を求める方針　英首相が表明",
+          "category": "world",
+          "topics": [
+            "politics",
+            "culture"
+          ],
+          "publishedAt": "2026-12-16T15:00:00+09:00",
+          "summary": "英国のアンディ・バーナム首相は、BBCの財源を確保するため、視聴の有無にかかわらず全世帯に年150ポンドの負担を求める方針を示した。英スカイニュースのインタビューで、現在の年180ポンドから引き下げる一方、対象を広げる考えを説明した。\n\n現在の受信料は、テレビの同時放送やBBCの配信サービス「iPlayer」を利用する世帯が主な対象だ。新制度では支払っている世帯の負担額は下がる一方、これまで対象外だった世帯には新たな負担が生じる。\n\nBBC放送センターの資料写真：Fred Romero／CC BY 2.0（加工なし）",
+          "id": "2026-12-16-1700-03",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/London_-_Broadcasting_House.jpg",
+          "sources": [
+            {
+              "name": "Sky News（首相インタビュー）",
+              "url": "https://news.sky.com/story/politics-latest-burnham-ai-warning-social-care-casey-12593360?postid=13052453"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham"
+            },
+            {
+              "name": "BBC放送センターの資料写真：Fred Romero／CC BY 2.0",
+              "url": "https://commons.wikimedia.org/wiki/File:London_-_Broadcasting_House.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1640",
       "edition": "update",
