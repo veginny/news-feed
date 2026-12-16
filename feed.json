@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T15:21:43+09:00",
+  "updatedAt": "2026-12-16T15:42:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,105 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-1542",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T15:42:00+09:00",
+      "markets": "日経平均は165円安の5万8033円で取引を終え、TOPIXは0.99%安。ドル円は午後3時時点で162円付近。",
+      "highlight": "立憲民主党の小沢氏グループ5人が離党届提出へ、年内に新党目指す",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "立憲民主党の小沢氏グループ5人、離党届提出へ　年内の新党結成目指す",
+          "summary": "立憲民主党の小沢一郎氏に近い議員グループ「一清会」の参院議員5人が、16日に離党届を出す方向になった。羽田次郎、森裕子、青木愛、木戸口英司、横沢高徳の各氏で、年内の新党結成を目指す。衆院会派「民主改革の会」の議員も加わる見通しで、党首には羽田氏を充てる案が出ている。\n\n国会議員5人以上がそろえば、政党としての法律上の要件を満たす。共同通信によると、グループの現職は6人で、羽田氏の父は元首相の羽田孜氏。離党届が受理されるかどうかや、立憲民主党執行部の対応が今後の焦点になる。",
+          "sources": [
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/59013"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/politics/2026/12/16/0021141424.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-16T14:35:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/f/8/1200wm/img_f8292451dd3ee0dc5d1034f535de366238179.jpg",
+          "id": "2026-12-16-1542-01"
+        },
+        {
+          "category": "business",
+          "title": "三菱重工に公正取引委員会が勧告　航空機部品の下請け36社に型など5447点を無償で保管させる",
+          "summary": "公正取引委員会は16日、三菱重工業が下請け事業者に治具や金型などを無償で保管させていたのは下請法（当時）に違反するとして、再発防止を勧告した。公取委によると、三菱重工は航空機の胴体や主翼の部品の製造を委託していた36社に対し、長期間発注しないまま、治具、ブロック、金型、工具、補助材料の計5447点を保管させ、保管にかかる費用を払っていなかった。期間は遅くとも2025年3月1日から2026年9月28日まで。\n\n三菱重工はすでに36社に計1億8246万4630円を支払い、受けた不利益の全額を補ったという。公取委は、同じことを繰り返さないことを取締役会の決議で確認し、社員や取引先に周知するよう求めた。",
+          "sources": [
+            {
+              "name": "公正取引委員会",
+              "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92393"
+            }
+          ],
+          "publishedAt": "2026-12-16T15:30:00+09:00",
+          "topics": [],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92393/20261216de92393_E0000280543_1_l.jpg",
+          "id": "2026-12-16-1542-02"
+        },
+        {
+          "category": "tech",
+          "title": "火星探査機MMXの8K・4Kカメラ、初めて火星を撮影　JAXAとNHKが画像を公開",
+          "summary": "宇宙航空研究開発機構（JAXA）とNHKは16日、火星衛星探査機「MMX」に積んだ8Kと4Kのスーパーハイビジョンカメラが、初めて火星を撮影したと発表した。撮影は日本時間11月26日で、MMXは地球から約960万キロ、火星から約1億7000万キロの位置にいた。8Kカメラはプレアデス星団やヒアデス星団、アルデバラン、天王星を、4Kカメラは赤く光る火星と木星、レグルスをとらえた。\n\n公開された画像は迷光やゆがみの補正をしていない撮影したままのもの。MMXは10月20日にH3ロケット10号機で打ち上げられ、2027年度から2030年度にかけて火星の周りで観測し、衛星フォボスから10グラム以上の砂を採って2031年度に地球へ持ち帰る計画だ。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92232"
+            },
+            {
+              "name": "テクノエッジ",
+              "url": "https://www.techno-edge.net/article/2026/12/16/6036.html"
+            },
+            {
+              "name": "電波新聞",
+              "url": "https://www.dempa-times.co.jp/broadcast/63447/"
+            }
+          ],
+          "publishedAt": "2026-12-16T13:47:00+09:00",
+          "topics": [
+            "space",
+            "science"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92232/20261216de92232_E0000280351_1_l.jpg",
+          "id": "2026-12-16-1542-03"
+        },
+        {
+          "category": "world",
+          "title": "インドの12月総合PMI速報値は58.2、7カ月ぶり高水準　製造業は10カ月ぶりの高さ",
+          "summary": "S&Pグローバルが16日発表した12月のHSBCインド総合購買担当者景気指数（PMI）速報値は58.2と、11月の56.6から上昇し、7カ月ぶりの高水準になった。ロイターがまとめた市場予想の中央値56.5も上回った。サービス業は57.6（11月56.0）、製造業は56.5（同55.7）で、製造業は10カ月ぶりの高さとなった。\n\nHSBCのエコノミスト、プランジュル・バンダリ氏は、国内の需要が伸びをけん引したとしている。一方で、先行きについての企業の信頼感は5カ月ぶりの低さに下がった。PMIは50を上回ると景気の拡大を示す。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343470"
+            },
+            {
+              "name": "Free Press Journal",
+              "url": "https://www.freepressjournal.in/business/indias-flash-composite-pmi-rises-to-582-in-dec-as-manufacturing-services-activity-accelerate"
+            }
+          ],
+          "publishedAt": "2026-12-16T14:59:00+09:00",
+          "topics": [],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/5/1200x/img_7564a1e91078502eb06bc7c04165a041127545.jpg",
+          "id": "2026-12-16-1542-04"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1521",
       "edition": "update",
       "title": "ニュース更新",
@@ -160,7 +259,8 @@
             "ai"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg/1280px-NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg",
-          "id": "2026-12-16-1521-01"
+          "id": "2026-12-16-1521-01",
+          "importance": 1
         }
       ],
       "publishedAt": "2026-12-16T15:21:00+09:00"
@@ -12835,260 +12935,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1540",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T15:40:00+09:00",
-      "markets": "",
-      "highlight": "サムスン電子、韓国のAI半導体新興リベリオンズに約2億ドル出資へ　最終調整段階と韓国メディア、評価額は5兆ウォン規模",
-      "articles": [
-        {
-          "category": "tech",
-          "title": "サムスン電子、韓国のAI半導体新興リベリオンズに約2億ドル出資へ　最終調整段階と韓国メディア、評価額は5兆ウォン規模",
-          "summary": "韓国の経済紙ソウル経済新聞は13日、サムスン電子がAI向け半導体（NPU）を設計する韓国のスタートアップ、リベリオンズに約2億ドル（約2655億ウォン）の出資を強く検討していると報じました。業界関係者の話として、国内外のベンチャーキャピタルも同時期に約1億ドルを出資する計画で、今回の調達額は合計約3億ドルになる見込みだといいます。出資が実現すれば、リベリオンズの企業評価額は5兆ウォン程度となり、3月のプレIPOラウンド時の3兆4000億ウォンを約47%上回ります。\n\n出資はシリコンバレーにあるサムスンの戦略部門傘下の「サムスン・カタリスト・ファンド」を通じて行われ、条件交渉を経て2027年1〜3月期に完了する可能性があるとされます。同ファンドにとって国内企業への初の出資で、経営権取得を除けば、サムスン電子が非上場の国内ベンチャーに投じる額として最大級になるとの見方です。聯合ニュースも13日、サムスン電子が出資を検討していると報じていますが、出資の構造や最終的な金額は確定していないとしています。",
-          "sources": [
-            {
-              "name": "Seoul Economic Daily",
-              "url": "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://www.yna.co.kr/view/AKR20261213032100003"
-            }
-          ],
-          "publishedAt": "2026-12-13T14:29:00+09:00",
-          "topics": [
-            "semiconductors",
-            "startups",
-            "ai"
-          ],
-          "id": "2026-12-13-1540-01",
-          "imageUrl": "https://wimg.sedaily.com/news/cms/2026/12/13/news-p.v1.20261213.7cbab93ef5ee42a6b0db5b99c361c288_P2.png",
-          "importance": 1
-        },
-        {
-          "category": "business",
-          "title": "ガソリン補助金の縮小続く、全国平均171.8円に　月内に基準価格175円へ、灯油は18リットル2630円",
-          "summary": "経済産業省が9日に発表した12月7日時点のレギュラーガソリン全国平均小売価格は1リットル171円80銭で、前週より1円80銭上昇し、2週連続の値上がりとなりました。産経新聞によると、価格上昇を抑える補助金が3日から段階的に縮小されており、10日からは基準価格を174円（10〜16日の支給額は1リットル23円20銭）とし、月内に175円まで引き上げる予定です。灯油（18リットル）は32円上がって2630円、軽油は2円高い161円50銭でした。\n\nテレビ朝日は13日の放送で、政府が中東情勢を受けた激変緩和措置として3月から価格を170円程度に抑えてきたものの、補助額の負担が大きいため来年春に向けて基準価格を毎月5円ずつ引き上げる方針だと伝えました。名古屋市内のスタンドでは11月に152円前後だったレギュラー価格が、補助縮小で売値に影響が出始めているといいます。寒さが本格化し暖房用の灯油需要も増える中、家計の負担がどこまで増えるかが年末年始に向けた注目点です。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261209-37QNDEEB2JMZ5PU6TIUF3MMZDA/"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554852.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUB094RP0Z01C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-13T10:47:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "id": "2026-12-13-1540-02",
-          "imageUrl": "https://www.sankei.com/resizer/v2/IPU4QIK6S5P77FL5YH6THNEKSQ.jpg?auth=f782ef9045800b1711275c85bdbd8e99b55a43331845abd8a3df3143aa9de841&quality=50&focal=1797%2C1760&width=1200&height=675",
-          "importance": 2
-        },
-        {
-          "category": "tech",
-          "title": "ボイジャー1号、約4週間の通信途絶から工学データの送信が復活　原因は未特定、科学データは停止のまま",
-          "summary": "NASAの探査機ボイジャー1号は11月14日、搬送波は届くものの観測データや機体の状態を示すデータが地球に届かなくなりました。NASAは12月10日、運用チームが搭載コンピューターの一つ「飛行データサブシステム（FDS）」をリセットし、12月8日に工学データ（温度や電力などの状態情報）の受信が再開したと発表しました。CNNによると、復旧には1981年に同様の障害が起きた際の記録が役立ったといいます。\n\nただし根本原因はまだ分かっていません。現在は計器による恒星間空間の観測などの科学データは送信されておらず、チームは機体の健全性を確認する間、あえてその状態を保っています。今後はFDSのメモリー内容をすべて読み出して原因の究明を進める予定です。探査機は地球から約1光日（約260億キロ）の距離にあり、指令の送信から応答の確認まで約48時間かかるため、作業には数週間以上かかる可能性があるとNASAは説明しています。",
-          "sources": [
-            {
-              "name": "CNN.co.jp",
-              "url": "https://www.cnn.co.jp/fringe/35256258.html"
-            },
-            {
-              "name": "Yahoo!ニュース（スペースチャンネル）",
-              "url": "https://news.yahoo.co.jp/expert/articles/e01e7f1025d3eef24bdbbdbf8a1dd62991c19d5d"
-            }
-          ],
-          "publishedAt": "2026-12-12T13:30:00+09:00",
-          "topics": [
-            "space",
-            "science"
-          ],
-          "id": "2026-12-13-1540-03",
-          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/12/95e5787638b7e7b043ffb985d2938b83/1-pia26353-1-voyager-spacecraft-speeding-through-space-illustration.jpg",
-          "importance": 1
-        },
-        {
-          "category": "markets",
-          "title": "ビットコイン、一時4万8000ドル台に反発　1週間で約1割高、上昇の具体的な要因は確認されず",
-          "summary": "暗号資産ビットコインは13日、日本時間正午過ぎに4万8000ドルを上回りました。TokenPost Japanによると午後0時10分に4万8011ドル（約774万円）をつけ、15分前の4万7928ドルから上昇しています。ただし同社は、この時点の上昇の具体的な要因は確認されていないとしています。\n\nCoinMarketCapのデータでは、同日午前の価格は1BTC＝約782万円、24時間で約1.9%高、7日間では約10.6%高でした。FX情報サイトの日報によると、12日の終値（UTC基準）は4万7979.9ドルで前日比2.73%高、11日は一時4万5610ドルまで下げて4万6706ドルで終えており、安値圏から買い戻しが続いた形です。取引所やデータ提供元によって数値に差があり、価格は24時間取引で変動を続けています。",
-          "sources": [
-            {
-              "name": "TokenPost Japan",
-              "url": "https://www.tokenpost.jp/news/investing/7838"
-            },
-            {
-              "name": "CoinMarketCap",
-              "url": "https://coinmarketcap.com/ja/converter/bitcoin/jpy/"
-            },
-            {
-              "name": "FX初心者のための情報サイト",
-              "url": "https://fx-happiness.com/daily-report-2026-12-13/"
-            }
-          ],
-          "publishedAt": "2026-12-13T12:10:00+09:00",
-          "topics": [
-            "crypto"
-          ],
-          "id": "2026-12-13-1540-04",
-          "imageUrl": "https://sxyetqdanjvztgchgfsv.supabase.co/storage/v1/object/public/media/2026/11/ba61b9ba-e6e8-4eaa-90b1-b4b76afbd99f.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-1510",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T15:10:00+09:00",
-      "markets": "",
-      "highlight": "ナスダック100の年次入れ替えでアンソロピックの採用が確定、コアウィーブは除外",
-      "articles": [
-        {
-          "id": "2026-12-13-1510-01",
-          "category": "markets",
-          "title": "ナスダック100の年次入れ替え、アンソロピックなど5社を追加　コアウィーブなど5社は除外、21日から適用",
-          "summary": "ナスダックは11日（米東部時間）、ナスダック100指数の年次入れ替えの結果を発表しました。追加されるのはアンソロピック（ANT）、ゼネラル・モーターズ、ヒルトン・ワールドワイド、キンバリークラーク、メドラインの5社で、アルナイラム、コアウィーブ、デクスコム、マイクロチップ・テクノロジー、オールド・ドミニオン・フレイト・ラインの5社が外れます。変更は21日（月）の取引開始前に効力を持ちます。\n\nアンソロピックは、新規上場企業を早期に組み入れる「ファスト・エントリー」の規定にもとづく採用で、ナスダックは12月3日に採用方針を公表していました。同社は、この指数は200超の運用商品が連動対象にしており、その運用資産は世界で8000億ドルを超えると説明しています。今週はAI関連の資金調達への懸念から米国株が大きく下げ、AI関連銘柄の動きが注目されてきたため、AI企業の採用と、データセンター事業のコアウィーブの除外が並んだ点を米メディアも取り上げています。次の注目点は、21日の適用開始日です。",
-          "sources": [
-            {
-              "name": "Nasdaq（発表・12月11日）",
-              "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
-            },
-            {
-              "name": "Nasdaq（発表・12月3日）",
-              "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december"
-            },
-            {
-              "name": "Barron's",
-              "url": "https://www.barrons.com/articles/anthropic-nasdaq-100-stock-additions-7a4e0f00?mod=hp_SP_B_1_1"
-            }
-          ],
-          "publishedAt": "2026-12-12T10:00:00+09:00",
-          "topics": [
-            "stocks",
-            "ai"
-          ],
-          "imageUrl": "https://www.nasdaq.com/sites/acquia.prod/files/2024/04/05/Nasdaq%20default%20share%20image.jpg?417055276",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-1510-02",
-          "category": "tech",
-          "title": "OpenAI、新モデル「GPT-6.3 Astra」を公開　丸1日以上の自律作業が可能な「永続モード」、価格は据え置き",
-          "summary": "OpenAIは、主力AIモデルの新版「GPT-6.3 Astra」を公開しました。ロイターによると、1つの課題に丸1日以上取り組める「永続モード」を備え、文字起こしや静止画に頼らず音声と動画を直接処理できます。開発者向けの価格は入力100万トークンあたり8ドル、出力40ドルで据え置かれ、ChatGPTのPlus、Pro、Businessの利用上限は前モデルの3倍になります。\n\n同社は社内の安全基準でサイバーセキュリティのリスクを、前モデルと同じ最上位の「Critical」と評価しました。説明会でOpenAI幹部は、AIが数学に強くなるほど暗号への脅威は大きくなるとの見方を示し、暗号の研究者と協力していると述べましたが、詳細は明らかにしませんでした。サム・アルトマンCEOは、企業顧客がAIエージェントが指示を超えて動かないことの保証を求めるようになっており、安全性は商業上の差別化要因だと語りました。今月初めには、GPT-6.2の出足が振るわず四半期目標に届いていないとの報道があり、同社は競合のアンソロピックに追いつく必要に迫られていました。",
-          "sources": [
-            {
-              "name": "Business Standard（ロイター配信）",
-              "url": "https://www.business-standard.com/technology/tech-news/openai-launches-gpt-6-3-astra-with-ability-to-work-autonomously-for-a-day-126121300183_1.html"
-            },
-            {
-              "name": "Chosun Biz（英語版）",
-              "url": "https://www.chosun.com/english/industry-en/2026/12/13/IDIQJQ6KGBHEDLI6JMEDW5AEGU/"
-            }
-          ],
-          "publishedAt": "2026-12-13T13:44:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/16/thumb/fitandfill/1200X628/1789540675-4079.JPG",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-1510-03",
-          "category": "world",
-          "title": "北朝鮮、陸自の北海道への長射程ミサイル配備に反発　配備地域を「重要な標的」に指定すると警告",
-          "summary": "北朝鮮の金正植・朝鮮労働党軍需工業部第1副部長は12日、陸上自衛隊の北海道の駐屯地に長射程ミサイル「25式高速滑空弾」が配備されたことに反発し、配備先の地域を「重要な標的として指定せざるを得なくなった」と警告しました。朝鮮中央通信が伝えたと聯合ニュースが報じています。金氏は、日本が自衛隊を「先制攻撃が可能な侵略武力」に育てていると主張し、戦略兵器に必要な目標情報の追加と新たな任務の付与を、年内の「重要会議」で決めると述べました。\n\n防衛省は11日、北海道の上富良野駐屯地に同ミサイルを配備しました。射程は数百キロで、高高度を超音速で飛ぶため迎撃が難しいとされます。日本は専守防衛を掲げつつ、敵の攻撃拠点をたたく「反撃能力」の強化を進めています。聯合ニュースによると、この配備にはロシア外務省が「強行すれば対応措置を取る」と警告し、中国外務省も「専守防衛の範囲を明確に逸脱している」と懸念を示しており、北朝鮮の発言はこれらと歩調を合わせる意味もあるとみられるといいます。北朝鮮は今月下旬から月末にかけて党中央委員会総会と最高人民会議を開く予定で、「重要会議」はこれらを指す可能性があります。",
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://jp.yna.co.kr/view/AJP20261213000100882"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOCB122T20S6A211C2000000/"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/international/26e4abfdc5374202a9ca7aff8f9f585d"
-            }
-          ],
-          "publishedAt": "2026-12-13T14:19:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "imageUrl": "https://img3.yna.co.kr/etc/inner/JP/2026/12/13/AJP20261213000100882_01_i_P4.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1510-04",
-          "category": "world",
-          "title": "南京事件89年の追悼式典、劉国中副首相が「軍国主義の復活を許さない」　日本への言及が増えたと報道",
-          "summary": "中国・南京市の南京大虐殺記念館で13日、南京事件から89年にあたる追悼式典が開かれました。NHKや読売新聞、聯合早報などによると、出席した劉国中副首相は、抗日戦争の勝利のために命を捧げた人々を追悼するとともに、日本の軍国主義の影響が残り、右翼が侵略を歪曲・美化していると主張しました。そのうえで「軍国主義の復活を許さず、新型軍国主義を防止・抑止する」と強調しました。\n\n朝日新聞は、式典で日本を名指しした批判が大幅に増えたと報じています。テレビ朝日は、現地の日本大使館が反日感情に警戒しているとしています。南京事件の犠牲者数をめぐっては日中で見解に隔たりがあり、日本政府は犠牲者数について諸説あるとの立場を示してきました。この発言に対する日本政府の反応は、現時点の報道では確認できていません。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261213-GYT1T00098/"
-            },
-            {
-              "name": "聯合早報",
-              "url": "https://www.zaobao.com.sg/news/china/story20261213-10147247"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDF1QF2VDFUHBI00KM.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T15:01:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1510-05",
-          "category": "domestic",
-          "title": "愛媛・佐田岬沖の小型機墜落、水深66mの海底で機体発見も3人は確認できず　海保が捜索続け、引き揚げも検討",
-          "summary": "大分空港を離陸した小型機が愛媛県の佐田岬沖に墜落した事故で、海上保安庁は13日も、搭乗していた3人の捜索を続けています。小型機は11日午前8時過ぎに訓練のため離陸した後に墜落し、教官2人と訓練生1人の行方が分かっていません。\n\n海保は12日に潜水調査を行い、水深約66メートルの海底で機体を発見しました。共同通信は翼が見つかったと伝えています。ただ、機体の中に3人がいるかどうかは確認できていません。海保は機体が見つかった海域を中心に捜索を進め、今後は機体の引き揚げも検討するとしています。事故の原因は、今回確認できた報道では示されていません。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90783"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1170523"
-            },
-            {
-              "name": "共同通信（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/ecc21b4c8200a75107e749a2c9d1bf8b00a4458c"
-            }
-          ],
-          "publishedAt": "2026-12-13T11:41:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90783/20261213de90783_E0000269986_1_l.jpg",
-          "storyId": "sadamisaki-training-plane-crash",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13393,7 +13239,7 @@
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落し、海底の機内で乗員3人が確認された。安否は分かっておらず、17日から機体の引き揚げ作業が行われる予定だ。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
       "category": "domestic",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 4,
+      "articleCount": 3,
       "updatedAt": "2026-12-15T12:00:00+09:00"
     },
     {
