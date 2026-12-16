@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T03:06:16+09:00",
+  "updatedAt": "2026-12-17T03:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,68 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0340",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T03:40:00+09:00",
+      "markets": "",
+      "highlight": "Google、FTCと和解　学校がAI抜きの検索を選べるように",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "Google、FTCと和解　学校や保護者がAI抜きの検索を選べるように　10億ドル支払いと報道",
+          "summary": "Googleは16日（日本時間17日未明）、米連邦取引委員会（FTC）との合意を受け、世界の小中高校（K-12）が「AIによる概要」や「AIモード」などのAI機能を含まない検索を選べるようにすると発表しました。生徒はウェブ・画像・動画などの検索は引き続き使え、保護者も自宅で子どものGoogleアカウントに同じ設定ができます。導入は今後数カ月かけて進めるとしています。\n\nロイターなどによると、Googleは13歳未満の利用者に保護者の同意なく生成AI「Gemini」を提供し、児童オンラインプライバシー保護法（COPPA）に違反したとする訴えを解決するため、10億ドルを支払います。同法に基づく和解としては過去最大とされます。Googleの教育部門責任者クリス・フィリップス氏は「学校や家庭がより多くの管理を望んでいるとの声をはっきり聞いた」と述べました。Googleは学校での検索にAI機能を組み込む方針を巡り、保護者による集団訴訟などの批判を受けていました。",
+          "sources": [
+            {
+              "name": "PBS NewsHour（AP）",
+              "url": "https://www.pbs.org/newshour/education/google-says-it-will-allow-schools-using-its-search-tool-to-opt-out-of-ai-in-an-ftc-settlement"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/"
+            }
+          ],
+          "publishedAt": "2026-12-17T02:39:00+09:00",
+          "topics": [
+            "ai",
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-2213004230-1024x683.jpg",
+          "id": "2026-12-17-0340-01"
+        },
+        {
+          "category": "world",
+          "title": "米最高裁、トランプ氏の上告審理へ　作家キャロル氏への名誉毀損8300万ドル賠償",
+          "summary": "米連邦最高裁は16日、作家E・ジーン・キャロル氏への名誉毀損でトランプ大統領に8300万ドルの賠償を命じた評決について、トランプ氏側の上告を審理すると決めました。司法省は、大統領が職務として行った発言については訴えられないと主張し、公務員を職務上の行為に関する訴訟から守る「ウェストフォール法」の適用を求めていました。一方、2024年の最高裁判決が認めた刑事訴追からの広い免責を根拠とする、トランプ氏の個人弁護士による別の上告は取り上げませんでした。\n\nマンハッタンの陪審は2024年1月、トランプ氏が1期目にキャロル氏の性的暴行の訴えを本を売るための作り話だなどと否定した発言を名誉毀損と認めました。下級審はトランプ氏の控訴を退け、支払いは最高裁の判断まで猶予されています。トランプ氏は不正を否定しています。審理は今後数カ月のうちに行われる見通しです。",
+          "sources": [
+            {
+              "name": "PBS NewsHour（AP）",
+              "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069"
+            }
+          ],
+          "publishedAt": "2026-12-17T00:00:00+09:00",
+          "topics": [
+            "us",
+            "politics",
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://i.abcnewsfe.com/a/ca6fb3e3-3a00-4015-8b90-36c98422313e/carroll-gty-jef-261216_1797432302768_hpMain_16x9.jpg?w=1600",
+          "id": "2026-12-17-0340-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0306",
       "edition": "update",
