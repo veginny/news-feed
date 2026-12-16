@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T15:02:21+09:00",
+  "updatedAt": "2026-12-16T15:21:43+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1521",
+      "edition": "update",
+      "title": "ニュース更新",
+      "markets": "",
+      "highlight": "豪NSW州警察、委託先への不正アクセスでオンライン窓口を一時停止",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "豪NSW州警察、委託先への不正アクセスでオンライン窓口を一時停止　警察幹部「AIで攻撃が容易に、被害報告は最大5割増」",
+          "summary": "オーストラリア・ニューサウスウェールズ（NSW）州警察は16日、ウェブサイトにつながる外部の委託先で不正アクセスがあった疑いを受け、市民向けのオンラインサービスを一時停止したと発表した。豪通信電子局（ASD）と州のサイバー対策当局の助言に従った予防措置で、軽微な犯罪の届け出、犯罪経歴の証明の申請、保険関連の届け出、銃の許可や免許の申請、性被害のオンライン相談などが使えなくなっている。再開の時期は示していない。\n\n警察によると、見られた情報は保険に関する案件のもので、警察の基幹データベースへの侵入や追加の持ち出しを示す証拠はないという。州ではこのほか、法律扶助機関のリーガル・エイドNSWで職員がIT窓口を装った電話にだまされ、外部から遠隔操作されて書類を見られる「重大なサイバー事案」が起きている。州警察のサイバー犯罪対策トップは、AIを使えば専門知識のない人でも素早く攻撃できるようになったとして、国内の被害報告が最大5割増えたと述べた。",
+          "sources": [
+            {
+              "name": "ABC News（オーストラリア）",
+              "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+            },
+            {
+              "name": "Australian Cyber Security Magazine",
+              "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/"
+            },
+            {
+              "name": "Inside State Government",
+              "url": "https://www.insidestategovernment.com.au/nswpf-services-go-offline-after-alleged-data-breach/"
+            }
+          ],
+          "publishedAt": "2026-12-16T09:57:00+09:00",
+          "topics": [
+            "security",
+            "ai"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg/1280px-NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg",
+          "id": "2026-12-16-1521-01"
+        }
+      ],
+      "publishedAt": "2026-12-16T15:21:00+09:00"
+    },
     {
       "id": "2026-12-16-1502",
       "edition": "update",
