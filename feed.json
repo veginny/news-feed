@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T12:26:17+09:00",
+  "updatedAt": "2026-12-16T12:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,65 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-1245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T12:45:00+09:00",
+      "markets": "日経平均は午前の取引を713円安の5万7484円で終え、一時5万7000円を割り込みました。ドル円は1ドル＝161円台後半でもみ合っています。",
+      "highlight": "高市首相、陸自3尉死亡で「事実解明し厳正に対処」　報告遅れは「防衛省で反省を」",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "高市首相、陸自3尉死亡で「事実解明し厳正に対処」　報告遅れは「防衛省で反省を」",
+          "summary": "高市早苗首相は15日（日本時間16日）、G20首脳会議を終えた米マイアミで記者会見し、陸上自衛隊の3等陸尉が私的な訓練に参加した後に死亡した事件について「事実関係を一刻も早く解明して厳正に対処する」と述べました。首相は死亡を「重く受け止めている」とし、遺族にお悔やみを伝えました。\n\n首相への報告が遅れたことについては「私への報告の在り方を含めて防衛省でしっかり反省し、改善すべきものと考えている」と語りました。そのうえで、特別防衛監察を通じて実態の把握と課題の解決策の検討を急ぐよう防衛省に求めました。",
+          "sources": [
+            {
+              "name": "Web東奥（共同）",
+              "url": "https://www.toonippo.co.jp/articles/-/2425373"
+            },
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/59005"
+            }
+          ],
+          "publishedAt": "2026-12-16T09:39:00+09:00",
+          "topics": [
+            "politics",
+            "security",
+            "society"
+          ],
+          "importance": 1,
+          "storyId": "gsdf-matsumoto-private-training",
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/8/e/1200wm/img_8e7592fb3fee5b93b44966e57fadcca248972.jpg",
+          "id": "2026-12-16-1245-01"
+        },
+        {
+          "category": "world",
+          "title": "英首相、G20閉幕でロシア外相の発言を「侮辱的なプロパガンダ」と非難　来年は英国が議長国",
+          "summary": "英国のバーナム首相は15日（日本時間16日）、米マイアミ近郊で開かれたG20首脳会議の閉幕にあたり、ロシアのラブロフ外相がウクライナ政府を「ナチス政権」と呼んだことについて「ロシア代表による、まったく不正確で非常に侮辱的なプロパガンダだ」と非難しました。一方で、会議での議論は生産的だったとも述べました。\n\n会議ではロシアと欧州の首脳が互いを非難し合い、ドイツのメルツ首相もラブロフ氏の主張に反論しました。ラブロフ氏はプーチン大統領の代わりに出席していました。英国は来年のG20議長国を米国から引き継ぎ、バーナム氏は英国が「新たな自信と新たな方向性」を示すと述べました。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667604"
+            },
+            {
+              "name": "Stratford Herald（PA）",
+              "url": "https://www.stratford-herald.com/national/andy-burnham-slaps-down-russian-envoy-at-g20-over-highly-insulting-propaganda-175595/"
+            }
+          ],
+          "publishedAt": "2026-12-16T06:36:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ],
+          "importance": 1,
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/a/8/1620wm/img_a85b7848a3c5bd9c6811d36be8f82efc57884.jpg",
+          "id": "2026-12-16-1245-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1226",
       "edition": "update",
       "title": "ニュース更新",
@@ -158,7 +217,8 @@
             "us",
             "china"
           ],
-          "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/21743e6e-0c06-49c1-ac46-1022a1e9fdcc_58f37a74.jpg"
+          "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/21743e6e-0c06-49c1-ac46-1022a1e9fdcc_58f37a74.jpg",
+          "importance": 2
         },
         {
           "id": "2026-12-16-1226-02",
@@ -180,7 +240,8 @@
             "semiconductors",
             "ai"
           ],
-          "imageUrl": "https://img.sbsnews.co.kr/newimg/news/20261216/202250598_1280.jpg"
+          "imageUrl": "https://img.sbsnews.co.kr/newimg/news/20261216/202250598_1280.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-1226-03",
@@ -203,7 +264,8 @@
           ],
           "publishedAt": "2026-12-16T10:00:00+09:00",
           "topics": [],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/LG_HDTVs.jpg/1280px-LG_HDTVs.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/LG_HDTVs.jpg/1280px-LG_HDTVs.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-1226-04",
@@ -224,7 +286,8 @@
           "topics": [
             "security"
           ],
-          "imageUrl": "https://globalnews.ca/wp-content/uploads/2024/05/20240524140532-df6657995972f42dab6055c9b00f9b5211ba53cb7008b746ab4b2f139004ff9a_8f6af6.jpg"
+          "imageUrl": "https://globalnews.ca/wp-content/uploads/2024/05/20240524140532-df6657995972f42dab6055c9b00f9b5211ba53cb7008b746ab4b2f139004ff9a_8f6af6.jpg",
+          "importance": 1
         }
       ]
     },
@@ -259,7 +322,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Snow_in_Shibuya-ku.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Snow_in_Shibuya-ku.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Snow_in_Shibuya-ku.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-1205-02",
@@ -284,7 +348,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12799,42 +12864,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1210",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T12:10:00+09:00",
-      "markets": "",
-      "highlight": "全中駅伝女子、岡山・京山が史上2校目の4連覇",
-      "articles": [
-        {
-          "id": "2026-12-13-1210-01",
-          "category": "domestic",
-          "title": "全中駅伝女子、岡山の京山が史上2校目の4連覇　2区で首位に立ち42分06秒（速報値）、中西彩葉主将は個人3連覇",
-          "summary": "滋賀県の希望が丘文化公園で13日に開かれた第34回全国中学校駅伝の女子（5区間12km）で、岡山市立京山中学校が42分06秒（速報値）で優勝し、4連覇を達成しました。月刊陸上競技の月陸Onlineと日刊スポーツによると、4連覇は2017年に5連覇を果たした京都市立桂中以来、史上2校目です。48チームが出場し、京山は1区の山内優芽選手（2年）が首位と19秒差の7位でたすきをつなぎました。\n\n2区の永井瑛茉選手（3年）が中継所の手前で首位に立ち、6人抜きで2位と2秒差の先頭に出ると、3区の中西彩葉主将（3年）以下が後続を引き離し、リードを守り切りました。中西選手は個人で史上3人目の「個人3連覇」を果たしたとされます。京山は11月の県予選でも全区間で区間賞を取り、5分18秒の大差で優勝していました。男子の部は午後0時15分にスタートしています。",
-          "sources": [
-            {
-              "name": "月陸Online（月刊陸上競技）",
-              "url": "https://www.rikujyokyogi.co.jp/archives/225225"
-            },
-            {
-              "name": "日刊スポーツ（dメニューニュース配信）",
-              "url": "https://topics.smt.docomo.ne.jp/article/nikkansports/sports/f-sp-tp0-261213-202612130000368"
-            },
-            {
-              "name": "全国中学校駅伝大会（公式サイト）",
-              "url": "https://zenkokuekiden-shiga.jp/"
-            }
-          ],
-          "publishedAt": "2026-12-13T11:52:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13044,6 +13073,15 @@
   ],
   "stories": [
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡し、防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。荒井陸上幕僚長は15日、報道まで防衛大臣に直接報告しなかったのは「私の判断」だったと説明し、高市首相は16日（日本時間）の会見で、事実を解明して厳正に対処するとともに、報告の在り方を含め防衛省は反省すべきだと述べた。",
+      "category": "domestic",
+      "updatedAt": "2026-12-16T09:39:00+09:00",
+      "articleCount": 8,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介で侵攻後最大の捕虜交換を始めましたが、同じ日の夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。トランプ氏はG20閉幕後の会見で、プーチン氏は和平合意を望んでいるがゼレンスキー氏は望んでいないとの見方を示し、ウクライナに選挙の実施を求めました。",
@@ -13068,7 +13106,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T08:43:00+09:00",
-      "articleCount": 28
+      "articleCount": 29
     },
     {
       "id": "iran-war-hormuz-oil",
@@ -13087,15 +13125,6 @@
       "updatedAt": "2026-12-15T20:55:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
-    },
-    {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自隊員が死亡し、長野県警が経緯を捜査している。防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。荒井陸上幕僚長は15日、報道が出るまで防衛大臣に直接報告していなかったと明らかにし、「私の判断」だったと説明した。",
-      "category": "domestic",
-      "updatedAt": "2026-12-15T19:39:00+09:00",
-      "articleCount": 7,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "israel-new-government",
