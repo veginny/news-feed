@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T10:25:11+09:00",
+  "updatedAt": "2026-12-16T10:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,88 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-1040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T10:40:00+09:00",
+      "markets": "東京市場は米国株安を受けて日経平均が続落して始まり、下げ幅は一時1100円を超えました。",
+      "highlight": "トランプ氏「プーチン氏は和平合意を望む」、ゼレンスキー氏には選挙実施を要求",
+      "articles": [
+        {
+          "category": "world",
+          "title": "トランプ氏「プーチン氏は和平合意を望んでいる」　ゼレンスキー氏には疑念示し選挙実施を要求",
+          "summary": "トランプ米大統領は15日（日本時間16日）、米フロリダ州ドラルで開かれた20カ国・地域（G20）首脳会議の閉幕後の記者会見で、ウクライナ戦争の終結に向けた合意について「プーチン氏は合意を望んでいると思う。ゼレンスキー氏は合意を望んでいないと思う」と述べました。ロイター通信によると、トランプ氏は自身の見方が誤っている可能性にも触れました。\n\nAFP通信によると、トランプ氏は「ゼレンスキー氏は選挙を経るべきだと思う」とも述べ、「われわれは数々の戦争を経験してきたが、その最中にも選挙を実施し、延期はしなかった」と主張しました。キーウ・インディペンデントによると、ウクライナが失った領土や死傷者を巡ってもゼレンスキー氏を批判しました。会見は、米国の仲介による侵攻後最大の捕虜交換が進み、キーウがロシア軍のミサイル攻撃を受けたさなかに行われました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343415"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667538"
+            },
+            {
+              "name": "The Kyiv Independent",
+              "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
+            }
+          ],
+          "publishedAt": "2026-12-16T09:38:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "ukraine-ceasefire-attacks",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/8/1200x/img_08a5928689e19cd53e2c019fae38280d43179.jpg",
+          "id": "2026-12-16-1040-01"
+        },
+        {
+          "category": "markets",
+          "title": "チリ中央銀行、予想に反して利上げ　政策金利4.75％、4年ぶりの引き上げ",
+          "summary": "チリ中央銀行は15日（日本時間16日朝）、政策金利を0.25％引き上げて4.75％にすると決めました。ロイター通信によると市場は据え置きを予想しており、チリのビオビオ・チレによると利上げは4年ぶりです。中銀は短期的な期待インフレの高まりを理由に挙げました。\n\n中銀は、インフレ率が目標の3％に戻る時期の見通しを2027年4〜6月期から2028年半ばに先送りし、今後数カ月は5％前後で推移すると警告しました。11月の消費者物価は前年同月比4.8％上昇と、目標レンジの2〜4％を上回っています。国内経済については、燃料価格の高騰や雇用の低迷、企業と消費者の信頼感の悪化で弱まったとの見方を示しました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343416"
+            },
+            {
+              "name": "BioBioChile",
+              "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/banco-central-sube-la-tasa-de-interes-en-25-puntos-base-y-llega-a-475.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-16T06:07:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/b/1200x/img_cb217fd32bb3df0129e03f7f4f945fbf91662.jpg",
+          "id": "2026-12-16-1040-02"
+        },
+        {
+          "category": "tech",
+          "title": "コーセー、肌診断サービスに不正アクセス　氏名や住所、肌の画像など約5700人分が流出",
+          "summary": "コーセーは15日、コスメデコルテのオンラインカウンセリングサービス「パーソナル ビューティ コンシェルジュ」が外部から不正アクセスを受け、利用者の個人情報が漏えいしたと発表しました。8日に不正アクセスがあり、9日に確認したといいます。漏えいしたのはメールアドレス5752件、氏名・住所・生年月日・性別・電話番号5727件、肌解析に使った画像3644件（2958人分）、肌年齢などの解析結果3662件で、パスワードとクレジットカード情報は含まれていないとしています。\n\n10日深夜から11日未明には、一部の利用者に本人が操作していないパスワード再設定の案内メールが届きました。同社はサービスを9日から止めており、再開時期は未定です。個人情報保護委員会と警察に報告し、外部の専門機関に原因の調査を依頼する予定で、同社を装うメールやSMSへの注意を呼びかけています。",
+          "sources": [
+            {
+              "name": "コーセー",
+              "url": "https://koseholdings.co.jp/ja/kose/news/10379/"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004063/"
+            }
+          ],
+          "publishedAt": "2026-12-16T07:47:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "id": "2026-12-16-1040-03"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1025",
       "edition": "update",
       "title": "ニュース更新",
@@ -156,7 +238,8 @@
             "semiconductors"
           ],
           "imageUrl": "https://img.khan.co.kr/news/2026/12/16/news-p.v1.20261011.f833a43f9d3747c1bedc685c9d9aed9d_P1.jpg",
-          "id": "2026-12-16-1025-01"
+          "id": "2026-12-16-1025-01",
+          "importance": 1
         }
       ]
     },
@@ -189,7 +272,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Cabinet_Office_Government_Buildings.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cabinet_Office_Government_Buildings.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cabinet_Office_Government_Buildings.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-1000-02",
@@ -214,7 +298,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_MOTOR_HOMSHA_PLANT_JD19j13a.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/TOYOTA_MOTOR_HOMSHA_PLANT_JD19j13a.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/TOYOTA_MOTOR_HOMSHA_PLANT_JD19j13a.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-1000-03",
@@ -239,7 +324,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Street_Station.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Liverpool_Street_Station.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Liverpool_Street_Station.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12539,91 +12625,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1020",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T10:20:00+09:00",
-      "markets": "",
-      "highlight": "OpenAIが11月の売上目標を大きく下回ったとWSJが報道",
-      "articles": [
-        {
-          "id": "2026-12-13-1020-01",
-          "category": "tech",
-          "title": "OpenAI、11月の売上目標を未達とWSJ報道　企業向け製品は目標を42%下回る、新モデル「GPT-6.3 Astra」で立て直しへ",
-          "summary": "米ウォール・ストリート・ジャーナル（WSJ）は、OpenAIが11月の売上目標の大半を達成できず、夏から初秋にかけての成長が大きく鈍ったと報じました。TechCrunchとブルームバーグによると、企業向け製品の売上は目標を42%下回り、法人向け売上は前月比で1%の伸びにとどまった一方、消費者向けは6%増でした。個人向けの有料プランも目標に届かず、大手広告主の支出を伸ばすのにも苦戦しているとされ、GitHubやJane Streetなど主要顧客の利用額が大きく減ったとも伝えられています。\n\nWSJは先に、11月末時点の年換算売上が約500億ドルで頭打ちになっていると報じていました。TechCrunchは減速の背景として、今年前半の値下げと、評価が分かれた「GPT-6.2」の公開を挙げています。サム・アルトマンCEOは「6.2には人々が気に入らない点があった」と認めたと伝えられ、11日に公開した「GPT-6.3 Astra」で巻き返しを図る構えです。報道は同社の公式発表ではなく、OpenAI側の説明は記事では確認できていません。同社は2027年前半の新規株式公開（IPO）を視野に入れているとも報じられており、AI投資の採算をめぐる市場の見方にも関わる話題です。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-            },
-            {
-              "name": "Bloomberg",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
-            },
-            {
-              "name": "Dealroom News",
-              "url": "https://dealroom.co/news/181284-openai-missed-november-sales-targets-across-its-business-as-it-eyes-an-i/"
-            }
-          ],
-          "publishedAt": "2026-12-13T02:27:00+09:00",
-          "topics": [
-            "ai",
-            "startups"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-1020-02",
-          "category": "world",
-          "title": "谷川萌々子、女子ブンデスで4人を抜いて今季4点目　バイエルンは開幕12連勝、リーグ無敗記録は「54」に",
-          "summary": "サッカーの女子ブンデスリーガ第12節が日本時間12日に行われ、バイエルンがニュルンベルクを5-0で下しました。ダブルボランチで先発した日本代表MFの谷川萌々子は、3-0で迎えた72分、ペナルティーエリア手前で縦パスを受けると相手4人をかわし、左足で右下隅にシュートを決めました。ABEMA de DAZNによると、現地実況は「天性のテクニックの持ち主」と称賛しています。谷川は74分までプレーしました。\n\nこの得点で谷川の今季リーグ戦成績は12試合4ゴール2アシストとなりました。バイエルンは開幕12戦12勝とし、一昨シーズンから続くブンデスリーガ無敗記録を「54」に伸ばして、男女を通じたクラブ新記録を更新したと伝えられています。スポーティングニュースは、半年後に開幕する2027年女子W杯で日本代表の中心を担う存在としても期待が高まっていると報じました。",
-          "sources": [
-            {
-              "name": "テレビ朝日（ABEMA de DAZN）",
-              "url": "https://news.tv-asahi.co.jp/news_sports/articles/900206536.html"
-            },
-            {
-              "name": "スポーティングニュース",
-              "url": "https://www.sportingnews.com/jp/soccer/news/20261212-soccer-japanwomennationalteam-tanikawamomoko-goal/293bcf0d2b78a09891da0da4"
-            }
-          ],
-          "publishedAt": "2026-12-12T21:15:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "imageUrl": "https://news.tv-asahi.co.jp/img/default_1920.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1020-03",
-          "category": "domestic",
-          "title": "放し飼い卵は「うまみ」、ケージ卵は「クリーミー」　同じ餌でも飼育環境で味に違い、東京農工大などが発表",
-          "summary": "東京農工大学などの研究グループは、同じ餌を食べていてもニワトリの飼育環境によって卵の味の特徴が変わることがわかったと発表し、NHKが13日朝に伝えました。研究では、環境を管理した同じ部屋にケージと平飼い（ケージフリー）の両方を設け、同一の飼料を与えて5年間検証し、人の舌による官能評価と代謝産物などの網羅的な解析を組み合わせました。\n\n大学のリリースによると、ケージ飼いは活動量が制限されて脂質代謝が高まり、卵黄の長鎖脂肪酸が増えてクリーミーさが強まり、プリンのような加工でその特徴が際立ちます。一方で、苦味やオフフレーバーの元になる二次胆汁酸も増え、好みを下げる要因になっていました。平飼いは活動量が増えてアミノ酸代謝が高まり、卵白に旨味や甘味に関わるアミノ酸が増えて、茶碗蒸しにするとうまみやなめらかさが目立ちました。研究は英科学誌npj Science of Foodに8月27日付で掲載されました。平飼い卵は価格が高くなりがちで、味や栄養の付加価値を科学的に示した点が、動物福祉と食の関係を考える材料になるとしています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90751"
-            },
-            {
-              "name": "東京農工大学（プレスリリース）",
-              "url": "https://www.tuat.ac.jp/outline/disclosure/pressrelease/2026/20260831_02.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOSG114GB0R10C26A9000000/"
-            }
-          ],
-          "publishedAt": "2026-12-13T09:24:00+09:00",
-          "topics": [
-            "science"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90751/20261213de90751_E0000269943_1_l.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12833,6 +12834,15 @@
   ],
   "stories": [
     {
+      "id": "ukraine-ceasefire-attacks",
+      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
+      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介で侵攻後最大の捕虜交換を始めましたが、同じ日の夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。トランプ氏はG20閉幕後の会見で、プーチン氏は和平合意を望んでいるがゼレンスキー氏は望んでいないとの見方を示し、ウクライナに選挙の実施を求めました。",
+      "category": "world",
+      "updatedAt": "2026-12-16T09:38:00+09:00",
+      "articleCount": 11,
+      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連の資金調達への懸念やFRBの追加利上げ観測から、米国や日本などで株安が続いています。15日の東京市場では日経平均が485円安の5万8198円で取引を終えました。同日の米国株はダウ平均が786ドル安と5日続落して年初来でマイナスに転じ、オラクルが急伸した一方、エヌビディアは10月上旬の高値から約5割下がっています。",
@@ -12849,15 +12859,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T08:38:00+09:00",
       "articleCount": 28
-    },
-    {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介でベラルーシを経由する侵攻後最大の捕虜交換を始めましたが、同じ日の夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を続けています。",
-      "category": "world",
-      "updatedAt": "2026-12-16T07:59:00+09:00",
-      "articleCount": 10,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
       "id": "iran-war-hormuz-oil",
