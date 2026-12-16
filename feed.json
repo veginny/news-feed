@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T07:45:00+09:00",
+  "updatedAt": "2026-12-17T08:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,109 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0845",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T08:45:00+09:00",
+      "markets": "16日のNY株はダウ202ドル高で反発。ドル指数は21カ月ぶりの高値をつけ、ドル円は162円台前半と7月の高値に迫りました。",
+      "highlight": "ドラフト1位の織田翔希投手、巨人に入団の意向",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "ドラフト1位の織田翔希投手、巨人に入団の意向　大リーグ挑戦を表明していた横浜高のエース",
+          "summary": "巨人からドラフト1位で指名された横浜高校の織田翔希投手（18）が、巨人に入団する意向を固めたことが分かりました。NHKが17日朝、関係者への取材として報じ、東京スポーツも16日までの関係者取材で入団を決断したと伝えています。\n\n織田投手は10月、高校卒業後に日本のプロ野球を経ずに大リーグに挑戦する考えを表明していましたが、巨人はドラフト会議で1位指名に踏み切りました。東京スポーツによると、大リーグのロックアウトで海外のアマチュア選手との契約も凍結され、去就が見通せない状況になっていました。巨人は14日、松井秀喜監督が米国から帰国して2度目の交渉に臨み、背番号55を提示していました。近く会見して意思を表明する見通しと報じられています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92765"
+            },
+            {
+              "name": "東スポWEB",
+              "url": "https://www.tokyo-sports.co.jp/articles/-/413518"
+            }
+          ],
+          "publishedAt": "2026-12-17T07:14:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "importance": 2,
+          "imageUrl": "https://tokyo-sports.ismcdn.jp/mwimgs/0/7/1200w/img_07fe37b06a852f02340ef813ecd7ce05151201.jpg",
+          "id": "2026-12-17-0845-01"
+        },
+        {
+          "category": "business",
+          "title": "IHI、航空エンジン部品の試験で不正　一部の製造を停止、防衛装備品向けも",
+          "summary": "大手機械メーカーのIHIは、航空機エンジンの部品を製造する際の試験で社内ルール違反が見つかり、一部の部品で製造を停止していると明らかにしました。NHKが17日に報じました。共同通信によると、不正は福島県相馬市の相馬工場で社内調査により見つかり、自衛隊に納める防衛装備品に組み込まれる製品も含まれていました。\n\n共同通信によると、防衛装備品の品質証明などを担う防衛基盤整備協会は11月、IHIの航空・防衛分野の品質管理の認証を一時停止しました。IHIは社内で是正措置を取り、認証停止の解除に向けた手続きを進めているとしています。納入先との調整を経て16日時点で大部分の生産を再開しており、「製品の安全性に問題はない」と説明しています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92788"
+            },
+            {
+              "name": "OANDA（共同）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121601001244/"
+            }
+          ],
+          "publishedAt": "2026-12-17T08:00:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92788/20261217de92788_E0000283621_1_l.jpg",
+          "id": "2026-12-17-0845-02"
+        },
+        {
+          "category": "tech",
+          "title": "Anthropic、エヌビディア製半導体の購入へ約170億ドルの資金調達を協議　ロイター・ブルームバーグ報道",
+          "summary": "米AI企業のAnthropic（アンソロピック）が、エヌビディアの半導体を購入するため約170億ドルの資金調達を協議していると、ロイターが16日、関係者の話として報じました。協議相手は投資会社のアポロ、ブラックストーンと金融大手ゴールドマン・サックスで、ブルームバーグも同様の内容を報じています。\n\nロイターによると、この調達はエヌビディアが8月に金融6社と設けたAIインフラ向けの5000億ドル規模の資金の枠組みの一環で、最終合意は2027年になる可能性が高いということです。Yahoo Financeは、この枠組みを使う最初の案件になると伝えています。一方、投資家の間では、供給元が顧客に資金を回して自社製品を買わせる「循環型」の資金調達への懸念も出ています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343562"
+            },
+            {
+              "name": "Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html"
+            }
+          ],
+          "publishedAt": "2026-12-17T02:13:00+09:00",
+          "topics": [
+            "ai",
+            "semiconductors"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/8/1200x/img_082d169b00c0032473558d07ed87d2e593362.jpg",
+          "id": "2026-12-17-0845-03"
+        },
+        {
+          "category": "world",
+          "title": "ケニアで炭疽菌に汚染されたカバの肉を食べた5人が死亡　23人入院、1000人超を監視",
+          "summary": "ケニア沿岸部のキリフィ郡で、炭疽（たんそ）菌に汚染されたカバの肉を食べた住民5人が死亡し、23人が入院しました。郡の保健当局者が明らかにしたと、AP通信とAFP通信が16日に伝えました。サバキ川で弱ったカバを見つけた住民が殺して肉を分け合ったということで、AP通信は、カバと患者の検体の検査で炭疽菌が確認されたと伝えています。\n\nAP通信によると、川沿いの村で156人に症状が出ており、当局は肉を食べたとみられる1000人以上を感染の恐れがあるとして監視しています。最初の患者は12月7日に受診し、最も新しい死者は13日に報告されました。当局は治療施設を2カ所に設け、さらされた人への予防的な抗菌薬の投与を始めたほか、年末年始に自宅で家畜を処理しないよう呼びかけ、家畜への一斉ワクチン接種も検討しています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667734"
+            },
+            {
+              "name": "PBS NewsHour（AP）",
+              "url": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya"
+            },
+            {
+              "name": "The Standard",
+              "url": "https://www.standardmedia.co.ke/coast/article/2001564374/five-dead-after-consuming-hippo-meat-in-kilifi"
+            }
+          ],
+          "publishedAt": "2026-12-17T06:22:00+09:00",
+          "topics": [
+            "health"
+          ],
+          "importance": 1,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/4/4/1620wm/img_449508a75867536ca6b77aa37db37afb316292.jpg",
+          "id": "2026-12-17-0845-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0745",
       "edition": "update",
@@ -13000,289 +13103,6 @@
       ]
     },
     {
-      "id": "2026-12-14-0806",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T08:11:00+09:00",
-      "markets": "",
-      "highlight": "高市首相、G20出席のため米マイアミに到着　EU・イタリアとの首脳会談やトランプ氏との対話を模索",
-      "articles": [
-        {
-          "id": "2026-12-14-0806-01",
-          "category": "domestic",
-          "title": "高市首相、G20出席のため米マイアミに到着　EU・イタリアとの首脳会談やトランプ氏との対話を模索",
-          "summary": "共同通信によると、高市早苗首相は米東部時間13日（日本時間14日）、政府専用機で米南部フロリダ州マイアミのマイアミ国際空港に到着しました。首相は13日夕に羽田空港を出発しており、14〜15日（現地時間）に開かれる主要20か国・地域（G20）首脳会議に出席します。\n\n産経新聞によると、首相はサミットに合わせてEUのフォンデアライエン欧州委員長、イタリアのメローニ首相と個別に会談し、EUが検討する欧州製EVなどの優遇策について、日本で組み立てた車両が対象から外れる恐れがある問題への対応を協議する見通しです。首相は出発前、記者団に「G20メンバーが責任を共有して国際社会が直面する具体的課題の解決に取り組むことの重要性を強調し、日本の立場と取り組みをしっかりと発信する」と述べました。サミットに合わせて米中首脳会談が見込まれる中、首相はトランプ米大統領との会談を含めた対話の機会も探っており、帰国は17日の予定です。",
-          "sources": [
-            {
-              "name": "沖縄タイムス（共同通信フラッシュニュース）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1987801"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-S6BTYEI5KROHJEQSQOMR6D3J7A/"
-            },
-            {
-              "name": "テレ朝NEWS",
-              "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554985.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T08:04:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy",
-            "us"
-          ],
-          "imageUrl": "https://oki.ismcdn.jp/mwimgs/5/8/1200wm/img_58df8c6eaf6ac2da58b96831cbd5298d6672.png",
-          "storyId": "g20-miami-2026",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0806-02",
-          "category": "tech",
-          "title": "ウォンテッドリー、不正アクセスで「Wantedly」など全サービスを停止　個人情報への影響は調査中、全利用者のパスワードをリセットへ",
-          "summary": "求人マッチングサイト「Wantedly」などを運営するウォンテッドリー（東証グロース上場）は13日、第三者による不正アクセスを受け、被害拡大を防ぐため全サービスを一時停止したと発表しました。CNET Japanによると、同社は13日午前10時32分ごろに不正アクセスを確認し、午後2時8分に全サービスを停止、午後6時5分に第1報を公表しました。停止したのはWantedlyのほか、名刺管理アプリ「Wantedly People」、採用管理システム「Wantedly Hire」、企業向けツール群「Engagement Suite」、転職AIエージェント「Mendy」です。\n\n同社のQ&Aでは、個人情報の漏えいの有無と範囲は調査中とし、すべてのサービスで利用者のパスワードをリセットすると説明しています。再開時期は未定で、安全性を確認できるまで停止を続けるとしています。CNET Japanによると、Wantedlyの個人ユーザー数は450万人、登録企業数は4万5000社を超えます（12月10日発表時点）。同社はWantedlyを名乗る不審な連絡への注意も呼びかけています。",
-          "sources": [
-            {
-              "name": "ウォンテッドリー（不正アクセスに関するよくあるご質問）",
-              "url": "https://help.wantedly.com/hc/ja/articles/65350076545177"
-            },
-            {
-              "name": "CNET Japan",
-              "url": "https://japan.cnet.com/article/35256282/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003985/"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:05:00+09:00",
-          "topics": [
-            "software",
-            "startups",
-            "tech"
-          ],
-          "imageUrl": "https://help.wantedly.com/hc/theming_assets/01J16TG3V0SKNV9M0Q16H2VKXQ",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0806-03",
-          "category": "world",
-          "title": "グリアUSTR代表、半導体輸出規制強化をめぐる中国の報復警告を一蹴　「国家安全保障も守る必要がある」と発言",
-          "summary": "トランプ米政権の通商政策を担うグリア米通商代表部（USTR）代表は13日（現地時間）、ABCテレビの番組「This Week」に出演し、米国による半導体輸出規制の強化に中国が報復するとの警告について、「中国は、どの国であれ自分たちの気に入らないことをすれば、いつも報復したがる」と述べました。韓国・ニュース1などによると、グリア氏は米国が中国との関係を維持しつつ報復が起きる場面を最小限にしたいとしながらも、「国家安全保障も守る必要がある」と強調しました。\n\nブルームバーグによると、トランプ政権は一部の国への先端半導体の供給に新たな許可要件を導入しており、米議会でも海外での米国製半導体の使用を厳しく管理する法案が審議されています。グリア氏は、機微でない品目の貿易に注力し、機微な品目は管理すると述べる一方、技術の先端性や機微度が下がれば規制を緩めうるとも語りました。発言は15日夜（日本時間）に予定されるトランプ氏と習近平氏の首脳会談を前にしたもので、半導体規制は米中間の懸案の一つとなっています。",
-          "sources": [
-            {
-              "name": "TBS CROSS DIG with Bloomberg",
-              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3154077"
-            },
-            {
-              "name": "Bloomberg Law",
-              "url": "https://news.bloomberglaw.com/international-trade/us-wont-bow-to-china-threats-over-chip-curbs-trade-chief-says"
-            },
-            {
-              "name": "파이낸셜뉴스（ニュース1）",
-              "url": "https://www.fnnews.com/news/202612140548497018"
-            }
-          ],
-          "publishedAt": "2026-12-14T01:50:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "tech"
-          ],
-          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/6/e/1200w/img_6e10c94552891b5c45b3b5ad300782bb499763.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0806-04",
-          "category": "domestic",
-          "title": "小林陵侑が今季初勝利、2回ともトップで通算38勝目　スキーW杯ジャンプ男子第8戦、女子は伊藤有希が2位",
-          "summary": "ノルディックスキーのワールドカップ（W杯）ジャンプは13日、ドイツのティティゼーノイシュタットで男子個人第8戦（ヒルサイズHS142メートル）が行われ、小林陵侑（チームROY）が合計294.0点で優勝しました。産経新聞（共同通信配信）によると、小林は1回目に146メートル、2回目に134.5メートルを飛び、ともにトップの得点をマークしました。今季初勝利で、W杯通算38勝目です。\n\n小林は前日の第7戦で2位に入っており、2戦続けての表彰台となりました。日本勢では二階堂蓮（日本ビール）が4位、佐藤幸椰（雪印メグミルク）が12位、中村直幹（フライングラボラトリー）が13位でした。\n\n時事通信によると、同じ会場で行われた女子個人第8戦では、伊藤有希（土屋ホーム）が合計250.0点で今季最高の2位に入り、第7戦の3位に続いて2戦連続で表彰台に立ちました。丸山希（北野建設）は4位でした。",
-          "sources": [
-            {
-              "name": "産経ニュース（共同通信）",
-              "url": "https://www.sankei.com/article/20261214-FLITCZQAPVJIZBV5AUAZU3BXCA/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://sp.m.jiji.com/article/show/3931703"
-            }
-          ],
-          "publishedAt": "2026-12-14T04:46:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-0739",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T07:49:56+09:00",
-      "markets": "週明けの日経平均は米ハイテク株高を受け反発が見込まれる。日経平均先物は夜間取引で820円高の5万8580円、ドル円は161円台前半",
-      "highlight": "週明けの日経平均、米ハイテク株高を受け反発か　先物は夜間取引で820円高の5万8580円、きょう日銀短観",
-      "articles": [
-        {
-          "id": "2026-12-14-0739-01",
-          "category": "markets",
-          "title": "週明けの日経平均、米ハイテク株高を受け反発か　先物は夜間取引で820円高の5万8580円、きょう日銀短観",
-          "summary": "日本経済新聞は14日朝の「先読み株式相場」で、前週末の米株式市場でハイテク株が上昇した流れを受け、14日の東京株式市場では主力銘柄を中心に買いが先行しそうで、前週末に急落した日本株には自律反発を見込んだ買いも入りやすいとしている。日経平均は前週末（11日）終値の5万7564円に比べ、1400円ほど高い5万9000円が上値めどになるという。\n\n11日の日経平均は前日比2249円安の5万7564円と大幅に反落した。同日の米国株はまちまちで、ダウ工業株30種平均は154.71ドル安の4万8993.88ドル、ナスダック総合指数は253.62ポイント高の2万3587.96となり、半導体株の戻りが支えになった。大阪取引所の日経平均先物は11日の夜間取引で820円高の5万8580円で引けている。14日は8時50分に日銀短観が発表されるほか、週後半の18日には日銀の金融政策決定会合の結果が予定されている。",
-          "sources": [
-            {
-              "name": "日本経済新聞（先読み株式相場）",
-              "url": "https://www.nikkei.com/article/DGXZQOFL131ZC0T11C26A2000000/"
-            },
-            {
-              "name": "Yahoo!ファイナンス（フィスコ・NY市場動向）",
-              "url": "https://finance.yahoo.co.jp/news/detail/776f370837ecbfabf639775c1134c73da0b92bca"
-            },
-            {
-              "name": "ザイFX！",
-              "url": "https://zai.diamond.jp/articles/-/500672"
-            }
-          ],
-          "publishedAt": "2026-12-14T07:30:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022786013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=c217e3230ee543e8496f4fa9f5909719",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0739-02",
-          "category": "tech",
-          "title": "ミネアポリス連銀カシュカリ総裁、AI業界に「完全なバブル」の兆候は見られない　短期的なつまずきはあり得ると指摘",
-          "summary": "米ミネアポリス地区連銀のニール・カシュカリ総裁は13日（現地時間）、CBSの番組「Face the Nation」で、人工知能（AI）業界が「完全なバブル」に陥っている兆候は現時点で見られないと述べました。現在のAIへの投資急増を1990年代のドットコムバブルになぞらえるかと問われたのに対し、企業はAI技術の有意義な活用方法を見いだし、生産性向上の恩恵を得ていると指摘しました。\n\nカシュカリ氏は「長期的にはAIが米経済を押し上げると楽観し、確信を持てる」と述べた一方、「短期的なつまずきや投資判断の誤りはあるだろうか。それは間違いなくあるだろう」とも語りました。番組では暗号資産について「実際の用途がない」と述べ、AIとは一線を画したとも伝えられています。AI投資の資金調達への懸念から先週は米国や日本のハイテク株が大きく下げており、FRB高官のAIを巡る見方は市場の注目材料の一つとなっています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター配信）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343091"
-            },
-            {
-              "name": "CBS News（Face the Nation 発言録）",
-              "url": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/"
-            },
-            {
-              "name": "The Company Chronicle",
-              "url": "https://thecompanychronicle.com/story/kashkari-ai-not-complete-bubble-not-crypto-december-13-2026"
-            }
-          ],
-          "publishedAt": "2026-12-14T07:00:00+09:00",
-          "topics": [
-            "ai",
-            "stocks",
-            "tech"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/d/1200x/img_cda967d36f49a2c5f587af9a6be1261c35696.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0739-03",
-          "category": "world",
-          "title": "イスラエルのラピド新外相、今後数年内のパレスチナ国家樹立「ない」　安保上非現実的で国内の支持もないと説明",
-          "summary": "イスラエルのラピド新外相は13日、外務省で行われた引き継ぎ式で演説し、「今後数年内にパレスチナ国家が樹立されることはない」と述べました。ラピド氏はアイゼンコット新政権の発足に伴い10日に外相に就任しました。国家樹立について「安全保障の観点から現実的ではなく、（2023年10月7日のハマスによる奇襲以降）イスラエル国内では支持されていない」と説明し、「世界に幻想を売り込むことはしない」とも語ったと報じられています。\n\n一方でラピド氏は、パレスチナ側との問題解決を「慎重に進める」としつつ、「敵はためらわず攻撃する」と強調しました。アラブ首長国連邦（UAE）を拠点とする紙The Nationalによると、ラピド氏はガザの「人道的悲劇」はイスラエルの安全に寄与していないと述べ、ヨルダン川西岸での入植者による暴力に厳しい姿勢で臨む考えも示しました。国際的な地位の回復を掲げる新政権のパレスチナ政策がどう具体化するかが注目されます。",
-          "sources": [
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=int&k=2026121400172"
-            },
-            {
-              "name": "The National",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/13/israels-new-foreign-minister-yair-lapid-rules-out-palestinian-state-in-coming-years/"
-            },
-            {
-              "name": "Israel National News",
-              "url": "https://www.israelnationalnews.com/news/438523"
-            }
-          ],
-          "publishedAt": "2026-12-14T06:49:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "storyId": "israel-new-government",
-          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261214at04S_o.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0739-04",
-          "category": "world",
-          "title": "セルビア、爆発物工場の爆発を受け主要な防衛関連施設の警備を強化　死者は14人、組織犯罪担当の検察が捜査引き継ぐ",
-          "summary": "セルビア当局は13日、首都ベオグラード郊外バリチの爆発物製造工場で起きた爆発を受け、主要な防衛関連施設の警備を強化したと発表しました。ロイターによると、爆発による死者は14人、負傷者は1700人超に上っています。原因は依然として不明で、当局は破壊工作の可能性も排除していないとしています。\n\nチュピッチ大統領代行は、政府や軍、治安・情報機関の幹部が出席した国家安全保障会議の後、「他の防衛産業施設や電力システムの安全が懸念される」として警備水準の引き上げを命じたと述べました。捜査は組織犯罪を担当する検察当局（TOK）が引き継ぎました。アナリストは、爆発で兵器に広く使われるTNT火薬を生産する欧州でも数少ない施設の一つが操業できなくなり、防衛需要で逼迫する域内の供給網に影響が及んでいると指摘しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター配信）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343094"
-            },
-            {
-              "name": "Radio Free Europe/Radio Liberty",
-              "url": "https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T07:06:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/b/1200x/img_abb14cfd195b6307552aa12ffd6cbcf3129800.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0739-05",
-          "category": "domestic",
-          "title": "「ふたご座流星群」が今夜ピーク　国立天文台は14日23時頃に極大と予想、月明かりの影響少なく好条件",
-          "summary": "三大流星群の一つ「ふたご座流星群」が14日夜に活動の極大を迎えます。国立天文台は、2026年の極大は14日23時頃と予想しており、14日夜から15日明け方にかけて相当多くの流星が見られそうだとしています。14日夜の月は21時頃までに沈むため、それ以降は月明かりの影響がなくなり、絶好の条件で観察できるとしています。\n\n国立天文台によると、空の暗い場所では15日0時から2時頃に1時間あたりおよそ60個の流星が見られる可能性があります。ウェザーニュースは、今夜最も観測のチャンスが大きいのは北海道の太平洋側で、東北から西日本の太平洋側などでも夜が更けるにつれてチャンスが広がる一方、関東の沿岸部や静岡県、日本海側などは雲が残りやすいと伝えています。観察の際は空の広い範囲を見渡し、十分な防寒対策をするよう呼びかけています。",
-          "sources": [
-            {
-              "name": "国立天文台",
-              "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics02.html"
-            },
-            {
-              "name": "ウェザーニュース",
-              "url": "https://weathernews.jp/news/202612/140021/"
-            },
-            {
-              "name": "日本気象協会 tenki.jp",
-              "url": "https://tenki.jp/forecaster/t_yoshida/2026/12/13/41626.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T07:00:00+09:00",
-          "topics": [
-            "science"
-          ],
-          "imageUrl": "https://www.nao.ac.jp/contents/astro/sky/2026/12/topics02-m.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0739-06",
-          "category": "domestic",
-          "title": "東京・足立区の12階建てマンション最上階で火事、84歳女性が死亡　約40平方メートル焼け、ほかに複数人がけが",
-          "summary": "13日午後7時20分ごろ、東京都足立区保木間の12階建てマンションで、住人から「隣の部屋から煙が出ている」と119番通報がありました。朝日新聞によると、警視庁はマンション12階の一室から出火したとみており、室内から救出された1人が病院に搬送されましたが、午後9時45分ごろに死亡が確認されました。日テレNEWSは、亡くなったのは火元の部屋に住む80代の女性だと伝えています。\n\n東京消防庁によると、部屋の約40平方メートルが焼け、ほかにも数人がけがをして搬送されました。火は午後10時30分ごろに消し止められました。日テレNEWSによると、同じ部屋に住む80代の男性もけがをしましたが、意識があり命に別条はないといい、警視庁は亡くなった女性の身元の確認を進めるとともに、出火原因を調べています。",
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1170811"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/society/b8a8672044004dc5940a28bb18d435b2"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3154064"
-            }
-          ],
-          "publishedAt": "2026-12-14T00:56:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://fnn.ismcdn.jp/mwimgs/9/5/1200/img_95789adcc00232d89657187d9d967c1e259165.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13508,7 +13328,7 @@
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒が、米国やアジアの株式市場に広がっている。15日の米国株はダウ平均が786ドル安と5営業日続落し、年初来で下落に転じた。16日の日経平均は一時1394円超下げたが、終値では165円安の5万8033円まで持ち直した。",
       "category": "markets",
       "updatedAt": "2026-12-17T06:28:00+09:00",
-      "articleCount": 17,
+      "articleCount": 15,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -13535,7 +13355,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 28
+      "articleCount": 27
     },
     {
       "id": "ukraine-ceasefire-attacks",
@@ -13570,7 +13390,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を決め、EUとの関係修復も進めています。一方、新政権に反対する右派の抗議ではアラブ系市民への暴力が起き、アイゼンコット首相は16日、厳しく取り締まると表明しました。",
       "category": "world",
       "updatedAt": "2026-12-16T17:00:00+09:00",
-      "articleCount": 5,
+      "articleCount": 4,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
