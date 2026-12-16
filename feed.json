@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T05:45:00+09:00",
+  "updatedAt": "2026-12-17T06:04:29+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,96 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0604",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T06:04:29+09:00",
+      "markets": "",
+      "highlight": "Google、話しながら映像と音声を理解する「Gemini Live Duplex 1」を公開",
+      "articles": [
+        {
+          "id": "2026-12-17-0604-01",
+          "category": "tech",
+          "importance": 1,
+          "title": "Google、話しながら映像と音声を理解する「Gemini Live Duplex 1」を公開",
+          "summary": "米Googleは米国時間16日、音声と映像を受け取りながら同時に話せるAIモデル「Gemini Live Duplex 1」を発表した。従来のように発言が終わるのを待つ必要がなく、AIが回答中でも、ユーザーが話しかけたりカメラに映すものを変えたりすると反応できる。\n\n同社は音声アシスタント向けの「Gemini Live 1」も発表し、会話を続けながら裏で作業を進められるようにした。両モデルはGoogle AI Studioと開発者向けAPIで利用でき、スマートフォンのGeminiアプリには後者を順次導入する。\n\n資料写真：英ロンドンのGoogle・DeepMindが入居していた建物（Gciriani／CC BY-SA 4.0、加工なし）。",
+          "publishedAt": "2026-12-17T05:00:00+09:00",
+          "topics": [
+            "tech",
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Google-Deep_Mind_headquarters_in_London%2C_6_Pancras_Square.jpg",
+          "sources": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+            },
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/?extended-comments=1"
+            },
+            {
+              "name": "資料写真・ライセンス",
+              "url": "https://commons.wikimedia.org/wiki/File:Google-Deep_Mind_headquarters_in_London,_6_Pancras_Square.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-0604-02",
+          "category": "tech",
+          "importance": 1,
+          "title": "Google HomeのGemini、返答を短くできる設定を追加",
+          "summary": "米Googleは米国時間16日、家庭用音声アシスタント「Gemini for Home」の先行提供版に、返答を短くする設定を順次追加すると発表した。Google Homeアプリで短い返答を選ぶと、自宅に登録したスピーカーとスマートディスプレイにまとめて適用される。\n\n今後数週間で、スマートディスプレイ上の写真を全画面で表示したり、複数の画像から声で選んだりできるようにもする。スポーツの試合予定や途中経過、株価の時間外取引価格なども画面で確認しやすくなる。\n\n資料写真：Google Nest Hub Max（2023年撮影、KKPCW〈Kyu3〉／CC BY-SA 4.0、加工なし）。",
+          "publishedAt": "2026-12-17T05:10:50+09:00",
+          "topics": [
+            "tech",
+            "ai",
+            "software"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Google_Nest_Hub_MAX.jpg",
+          "sources": [
+            {
+              "name": "Google Homeヘルプ",
+              "url": "https://support.google.com/googlehome/answer/15962877"
+            },
+            {
+              "name": "Android Authority",
+              "url": "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361/"
+            },
+            {
+              "name": "資料写真・ライセンス",
+              "url": "https://commons.wikimedia.org/wiki/File:Google_Nest_Hub_MAX.jpg"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-17-0604-03",
+          "category": "tech",
+          "importance": 1,
+          "title": "ロボット向けAIのPhysical Intelligence、約15億ドルを調達と米報道",
+          "summary": "ロボット向けAIを開発する米Physical Intelligenceが、約15億ドルを調達したと米フォーブスとロイターが米国時間16日、関係者の話として報じた。既存投資家のAvenirとLux Capitalが主導し、評価額は206億ドルになったという。フォーブスによると、同社の今年前半の評価額は115億ドルだった。\n\n同社は同日、調理や組み立てのような複数工程の作業をロボットに行わせる新モデル「π1」を別途発表した。ロイターによれば、今回の調達で同社の累計調達額は35億ドルを超えた。",
+          "publishedAt": "2026-12-17T04:04:00+09:00",
+          "topics": [
+            "tech",
+            "ai",
+            "startups"
+          ],
+          "storyId": "physical-intelligence-robotics-ai",
+          "sources": [
+            {
+              "name": "フォーブス",
+              "url": "https://tollbit.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0545",
       "edition": "update",
@@ -492,7 +582,8 @@
             "ai",
             "science"
           ],
-          "importance": 1
+          "importance": 1,
+          "storyId": "physical-intelligence-robotics-ai"
         }
       ]
     },
@@ -13665,6 +13756,14 @@
       "updatedAt": "2026-12-17T05:09:00+09:00",
       "articleCount": 16,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
+      "id": "physical-intelligence-robotics-ai",
+      "title": "Physical IntelligenceのロボットAI",
+      "summary": "米Physical Intelligenceは、家事や組み立てなど複数工程を扱うロボット向けAI「π1」を発表した。米フォーブスとロイターは、同社が約15億ドルを調達したと報じた。",
+      "category": "tech",
+      "updatedAt": "2026-12-17T04:04:00+09:00",
+      "articleCount": 2
     },
     {
       "id": "iran-war-hormuz-oil",
