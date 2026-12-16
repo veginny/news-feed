@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T09:40:00+09:00",
+  "updatedAt": "2026-12-16T10:00:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T10:00:54+09:00",
+      "markets": "",
+      "highlight": "10月の機械受注、前月比0.5％増　2カ月ぶりに増加",
+      "articles": [
+        {
+          "id": "2026-12-16-1000-01",
+          "category": "business",
+          "title": "10月の機械受注、前月比0.5％増　2カ月ぶりに増加",
+          "summary": "内閣府が16日発表した10月の機械受注統計によると、民間設備投資の先行指標となる船舶・電力を除く民需は、季節調整済みで前月比0.5％増の1兆717億円だった。9月は0.3％減で、増加は2カ月ぶり。3カ月移動平均は前月比1.7％増と、3カ月連続で伸びた。\n\n官公需や外需を含む受注総額は8.2％増えた。内閣府は、機械受注に持ち直しの動きがみられるとの基調判断を据え置いた。",
+          "publishedAt": "2026-12-16T08:50:00+09:00",
+          "topics": [],
+          "sources": [
+            {
+              "name": "内閣府・機械受注統計",
+              "url": "https://www.esri.cao.go.jp/jp/stat/juchu/2026/2610juchu.html"
+            },
+            {
+              "name": "Investing.com・経済指標",
+              "url": "https://jp.investing.com/economic-calendar/pemesanan-mesin-inti-60"
+            },
+            {
+              "name": "写真：内閣府庁舎（資料写真／Yuukokusya、CC BY-SA 3.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Cabinet_Office_Government_Buildings.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cabinet_Office_Government_Buildings.jpg"
+        },
+        {
+          "id": "2026-12-16-1000-02",
+          "category": "business",
+          "title": "12月の国内製造業PMI、54.8に上昇　4カ月ぶりの高水準",
+          "summary": "S&Pグローバルが16日に公表した12月の日本の製造業購買担当者景気指数（PMI）速報値は54.8となり、11月の53.6から上がった。生産と新規受注が伸び、拡大と縮小の境目となる50を上回って、8月以来の高水準となった。同社のエコノミストは、AI関連や電子機器の需要が製造業を支えたと指摘した。\n\nサービス業の速報値も50.9から52.7へ上昇し、製造業とサービス業を合わせた総合指数は51.7から53.0になった。一方、先行きへの企業の信頼感は、物価上昇や人手不足などへの懸念から2020年8月以来の水準に落ち込んだとロイターは伝えた。",
+          "publishedAt": "2026-12-16T09:30:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/japan-dec-manufacturing-activity-hits-four-month-high-pmi-shows-2026-12-16/"
+            },
+            {
+              "name": "S&Pグローバル・12月速報の公表案内",
+              "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/resilient-growth-and-stubborn-inflation-five-things-to-watch-in-the-december-pmis"
+            },
+            {
+              "name": "写真：トヨタ自動車本社工場（資料写真／Oka21000、CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_MOTOR_HOMSHA_PLANT_JD19j13a.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/TOYOTA_MOTOR_HOMSHA_PLANT_JD19j13a.jpg"
+        },
+        {
+          "id": "2026-12-16-1000-03",
+          "category": "world",
+          "title": "英国の賃上げ合意、中央値3.3％　3月以来の高水準",
+          "summary": "英調査会社ブライトマインによると、11月までの3カ月間に英国の企業が合意した年間賃上げ率の中央値は3.3％だった。ロイターが16日に報じたもので、10月までの3カ月間の3.1％から上がり、今年1〜3月以来の高水準となった。今回の集計は従業員約52万人を対象とする28件の合意に基づく。\n\n一方、英統計局によると、8〜10月の賞与を除く平均賃金は前年同期比3.4％増と、前の3カ月間の3.6％増から鈍化した。英イングランド銀行は17日の政策金利発表を前に、賃上げが物価に与える影響を注視している。",
+          "publishedAt": "2026-12-16T09:04:17+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/world-at-work/uk-employers-offer-biggest-pay-settlements-since-march-brightmine-says-2026-12-16/"
+            },
+            {
+              "name": "英国統計局・雇用統計",
+              "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
+            },
+            {
+              "name": "写真：ロンドンのリバプール・ストリート駅（資料写真／Nic McPhee、CC BY-SA 2.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Street_Station.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Liverpool_Street_Station.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0940",
       "edition": "update",
@@ -12505,116 +12588,6 @@
             "science"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90751/20261213de90751_E0000269943_1_l.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-0945",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T09:45:00+09:00",
-      "markets": "",
-      "highlight": "高齢者の医療費窓口負担、3割の対象拡大へ　政府・与党が年内結論を目指して調整",
-      "articles": [
-        {
-          "id": "2026-12-13-0945-01",
-          "category": "domestic",
-          "title": "高齢者の医療費窓口負担、3割の対象を拡大へ　70〜74歳は段階的に引き上げ案、後期高齢者は年収基準の引き下げを協議",
-          "summary": "政府・与党は、高齢者の医療費の窓口負担で3割を負担する人の範囲を広げる方向で調整しています。東京新聞（共同通信）などによると、70〜74歳の窓口負担を原則2割から3割に引き上げ、制度改定後に70歳になった人から段階的に適用する案が検討されています。低所得者は2割のままにするか、2.5割とする案もあるとされます。\n\n75歳以上の後期高齢者については、読売新聞などが、現役並み所得とされる年収基準を現在の383万円から250万〜350万円程度に引き下げる方向で協議していると伝えています。日本経済新聞は、年内に結論を出す方針だと報じています。朝日新聞によると、与党の自民党と日本維新の会の間では負担の線引きに差があるとされ、与党内の調整が焦点です。現役世代の保険料負担の抑制と、高齢者の生活への影響のどちらを重視するかで意見が分かれる見通しです。",
-          "sources": [
-            {
-              "name": "東京新聞（共同通信）",
-              "url": "https://www.tokyo-np.co.jp/article/534425"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261207-GYT1T00180/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUA074690X01C26A2000000/"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVD70VCYVD7UTFL006M.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T02:00:00+09:00",
-          "topics": [
-            "politics",
-            "health"
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261207-GYT1I00181-1.jpg?type=ogp",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-0945-02",
-          "category": "markets",
-          "title": "アジア開発銀行、途上アジアの成長率を2026年・27年とも5.0%と予測　27年は5.1%から下方修正",
-          "summary": "アジア開発銀行（ADB）は12月のアジア経済見通しで、アジア太平洋の途上国・地域の成長率を2026年、2027年とも5.0%と予測しました。2026年の予測は9月から据え置きで、2027年は5.1%から0.1ポイント引き下げました。\n\nADBは「逆風が続くなかでも成長は底堅い」としています。ADBのブログでは、成長の鈍化とインフレの上昇が政策当局者の課題になると指摘しています。米国の利上げ継続観測やAI関連投資の資金懸念などで世界の市場が揺れるなか、アジアの景気の下振れリスクが意識されています。",
-          "sources": [
-            {
-              "name": "ADB（プレスリリース）",
-              "url": "https://www.adb.org/news/growth-developing-asia-and-pacific-holds-steady-even-headwinds-persist"
-            },
-            {
-              "name": "Business Recorder",
-              "url": "https://www.brecorder.com/news/40453345/adb-sees-developing-asia-growth-steady-despite-risks"
-            }
-          ],
-          "publishedAt": "2026-12-13T08:00:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0945-03",
-          "category": "world",
-          "title": "マレーシアの中国資本の東海岸鉄道（ECRL）が営業運転を開始　初列車に409人、一度は中止された総事業費約180億ドルの路線",
-          "summary": "マレーシアで、中国の資金協力で建設された東海岸鉄道（ECRL）が12日、初の営業運転を始めました。ニュー・ストレーツ・タイムズによると、記念すべき初列車「ME38エクスプレス」は午後7時45分にゴンバクを出発し、午後11時にコタバルへ到着する予定で、409人の乗客が乗りました。途中、クアラ・トレンガヌなどに停車します。\n\nCNAは、総事業費が約180億ドルで、一度は計画が中止された路線だと伝えています。東海岸の都市と首都圏を結ぶことで、地域経済の活性化が期待されています。同事業は、中国が進める広域経済圏構想「一帯一路」の主要プロジェクトの一つとされてきました。",
-          "sources": [
-            {
-              "name": "New Straits Times",
-              "url": "https://www.nst.com.my/news/nation/2026/12/1598005/409-passengers-take-1st-ride-historic-gombak-kota-baru-ecrl-service"
-            },
-            {
-              "name": "CNA",
-              "url": "https://www.channelnewsasia.com/asia/malaysia-east-coast-rail-link-begin-operations-6711826"
-            },
-            {
-              "name": "The Straits Times",
-              "url": "https://www.straitstimes.com/asia/se-asia/malaysias-new-china-financed-railway-east-coast-rail-link-launches-maiden-journey"
-            }
-          ],
-          "publishedAt": "2026-12-13T07:00:00+09:00",
-          "topics": [
-            "china"
-          ],
-          "imageUrl": "https://storage.googleapis.com/origin-awsassets.nst.com.my/images/socialmedia/5CDD7A610AE5D2F12F031CFE3211EED9_data.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0945-04",
-          "category": "domestic",
-          "title": "富山・砺波市で乗用車が歩行者3人に衝突、30代男性2人が意識不明の重体　警察が事故原因を調査",
-          "summary": "12日午後9時25分ごろ、富山県砺波市太郎丸二丁目の市道で、乗用車が道路を横断していた歩行者の男性3人に衝突しました。チューリップテレビやテレビ朝日などによると、30代の男性2人が意識不明の重体、20代の男性1人が肋骨の骨折などの重傷です。\n\n警察は、車の走行速度や事故が起きた原因を調べています。運転していた人の状況など詳しいことは、報道の時点では明らかになっていません。",
-          "sources": [
-            {
-              "name": "チューリップテレビ（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/7d379f8bd9d55786b75a233b1e9306e09658c4ab"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_society/articles/000554857.html"
-            }
-          ],
-          "publishedAt": "2026-12-12T21:25:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-23153465-tuliptv-000-3-view.jpg?exp=10800",
           "importance": 1
         }
       ]
