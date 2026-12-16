@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:25:31+09:00",
+  "updatedAt": "2026-12-16T19:39:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,137 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-1940",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T19:40:00+09:00",
+      "markets": "日経平均は165円安の5万8033円で取引を終えました。スウェーデン中銀は政策金利を2％で据え置き、クローナは対ユーロで約22カ月ぶりの安値を付けました。",
+      "highlight": "安保3文書、18日に閣議決定の見通し　原潜と非核三原則で自維が歩み寄り",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "安保3文書、18日に閣議決定の見通し　原潜と非核三原則で自維が歩み寄り",
+          "summary": "政府が改定を進める安全保障関連3文書について、自民党と日本維新の会は16日の実務者協議で、原子力潜水艦と非核三原則の記述をめぐって歩み寄りました。両党は17日にも大筋で合意する見通しで、政府は18日の閣議決定を目指しています。維新は前原誠司安保調査会長に対応を一任しました。\n\nロイターによると、文書では潜水艦を原子力潜水艦と明記し、導入するかどうかを判断する期限を設ける方向です。非核三原則については、与党が見直しの是非を議論する新たな場を設ける方針です。自民党内には表現への懸念も残っており、政府は案を修正して17日に改めて示す予定です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343517"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/main/2026/12/16/0021142711.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-16T19:24:00+09:00",
+          "topics": [
+            "politics",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "security-docs-revision",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/0/1200x/img_c08fd76750fd84ca41b677480438db8461393.jpg",
+          "id": "2026-12-16-1940-01"
+        },
+        {
+          "category": "tech",
+          "title": "エヌビディアのフアンCEO、非公開の公聴会で別の外国人女性との関係も認めたと米紙報道",
+          "summary": "米紙ニューヨーク・タイムズは、半導体大手エヌビディアのジェンスン・フアンCEOが先週、下院情報特別委員会の非公開の公聴会で、これまで明らかにしていた女性のほかに、台湾の女性を含む少なくとも2人の外国人女性と関係があったと認めたと報じました。ロイターも関係者2人の話として同様に伝えています。女性の身元や関係の時期は明らかになっていません。\n\nフアン氏は12月1日の下院の聴取で、2023年以降にアリス・ホアン氏以外の外国人と関係を持ったかを問われ、否定していました。同紙は、関係が2023年より前であれば、この答えと直接は矛盾しないとしています。下院情報特別委の民主党トップ、ハイムズ議員は「最初から最後まで防諜上の大惨事だ」と述べました。エヌビディアの広報担当者は、フアン氏の議会での証言に矛盾はないとしています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92657"
+            },
+            {
+              "name": "The Irish Times（ニューヨーク・タイムズ）",
+              "url": "https://www.irishtimes.com/world/us/2026/12/16/nvidias-jensen-huang-admitted-sex-with-more-foreign-women-during-closed-door-hearings/"
+            },
+            {
+              "name": "Forbes",
+              "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:21:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92657/20261216de92657_E0000281869_1_l.jpg",
+          "id": "2026-12-16-1940-02"
+        },
+        {
+          "category": "markets",
+          "title": "スウェーデン中銀、政策金利を2％で据え置き　来年の利上げ見通しは維持",
+          "summary": "スウェーデン中央銀行（リクスバンク）は16日、政策金利を2.00％に据え置きました。市場の予想どおりで、11月には2023年以来となる0.25ポイントの利上げをしていました。中銀は、経済の見通しが変わらなければ2027年に再び利上げするとの見方を示しましたが、年初に利上げする可能性は以前より「やや低い」としました。\n\n中銀は、世界の商品価格の下落や基調的なインフレ率が予想を下回ったことなどから、インフレ率が高くなりすぎるリスクはやや低下したと判断しました。ロイターによると、11月のインフレ率は1.9％と目標の2％に近いものの、9月の選挙前に導入された食料品と燃料の一時的な減税が押し下げています。決定を受けて、クローナは対ユーロで約22カ月ぶりの安値を付けました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343510"
+            },
+            {
+              "name": "The Local Sweden",
+              "url": "https://www.thelocal.se/20261216/swedens-riksbank-leaves-interest-rate-unchanged-at-2-percent"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/economic-indicators/swedish-central-bank-holds-rate-at-2-eyes-2027-hike-93CH-5089204"
+            }
+          ],
+          "publishedAt": "2026-12-16T17:38:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/8/1200x/img_380333c50199579448da1c641765203d116644.jpg",
+          "id": "2026-12-16-1940-03"
+        },
+        {
+          "category": "world",
+          "title": "韓国中銀総裁、本店の地方移転に反対　「独立性と国の信用を損なう」",
+          "summary": "韓国銀行（中央銀行）の申鉉松総裁は16日、職員向けのメッセージで、本店をソウルから移せば中銀の独立性が損なわれ、韓国の中央銀行制度への国際的な信頼も揺らぐと警告しました。政府が中銀を移転対象の公的機関に含める案を検討していると報じられたことを受けたものです。総裁は、本店は金融決済の基盤がある経済・金融の中心地に置くべきだとし、フランクフルトやシドニーの例を挙げました。\n\n李在明政権は、世宗市への政府機関の移転など首都機能の分散を進めています。ロイターによると、韓国紙は2029年までに本店を世宗市へ移す案が検討されていると報じました。中銀の労働組合も移転に反対する声明を出しました。国土交通省の報道官は、個別機関の移転計画についてのコメントを控えました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343516"
+            },
+            {
+              "name": "Korea JoongAng Daily",
+              "url": "https://www.koreajoongangdaily.com/business/bok-governor-speaks-out-against-relocating-central-bank-to-sejong/13026654"
+            }
+          ],
+          "publishedAt": "2026-12-16T17:05:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/c/1200x/img_acebe44fe2116a897870d74148c31bb384272.jpg",
+          "id": "2026-12-16-1940-04"
+        },
+        {
+          "category": "domestic",
+          "title": "陸上の年間最優秀選手に競歩の勝木隼人　36歳で初受賞",
+          "summary": "日本陸上競技連盟は16日、東京都内で年間表彰「日本陸連アスレティックス・アワード2026」を開き、最優秀選手にあたる「アスリート・オブ・ザ・イヤー」に男子マラソン競歩の勝木隼人選手（自衛隊体育学校）を選びました。勝木選手は4月の世界競歩チーム選手権を3時間04分58秒で制して日本の団体優勝にも貢献し、秋の愛知・名古屋アジア大会でも金メダルを獲得しました。月刊陸上競技によると、競歩の選手の受賞は7人目で、36歳での受賞は2012年の室伏広治氏と並んで最年長です。\n\n優秀選手賞には北口榛花選手、三浦龍司選手、村竹ラシッド選手が選ばれました。特別賞は、能登半島地震からの復興支援の活動が評価された「出張輪島朝市」に贈られました。勝木選手は壇上で、これまでの競技人生は順風満帆ではなかったと振り返り、競技を続ける考えを示しました。",
+          "sources": [
+            {
+              "name": "PR TIMES（日本陸上競技連盟）",
+              "url": "https://prtimes.jp/main/html/rd/p/000000816.000025141.html"
+            },
+            {
+              "name": "月刊陸上競技",
+              "url": "https://www.rikujyokyogi.co.jp/archives/225493"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:22:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2026/12/f6fa3b535ff404bec05833a2b119b924.jpg",
+          "id": "2026-12-16-1940-05"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1925",
       "edition": "update",
       "title": "ニュース更新",
@@ -158,7 +289,8 @@
           "publishedAt": "2026-12-16T14:00:00+09:00",
           "topics": [],
           "imageUrl": "https://cphoto.asiae.co.kr/listimglink/1/2026070710133836699_1783386818.jpg",
-          "id": "2026-12-16-1925-01"
+          "id": "2026-12-16-1925-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -185,7 +317,8 @@
             "mobility"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/JR_East_main_office_cropped.jpg",
-          "id": "2026-12-16-1925-02"
+          "id": "2026-12-16-1925-02",
+          "importance": 1
         }
       ]
     },
@@ -12850,111 +12983,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1920",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T19:20:00+09:00",
-      "markets": "米S&P500は最高値から9.6%安（11日終値）、WTI原油は77.20ドル（−5.75%）、ブレントは84.77ドル（−6%）。",
-      "highlight": "イスラエル・テルアビブで新政権への抗議集会と支持集会　ネタニヤフ前首相が参加呼びかけ、高速道路封鎖で30人前後を逮捕",
-      "articles": [
-        {
-          "category": "world",
-          "title": "イスラエル・テルアビブで新政権への抗議集会と支持集会　ネタニヤフ前首相が参加呼びかけ、高速道路封鎖で30人前後を逮捕",
-          "summary": "イスラエルの商都テルアビブで12日夜、10日に発足したアイゼンコット新政権に反対する集会と、支持する集会がそれぞれ開かれました。反対集会はネタニヤフ前首相が動画で参加を呼びかけたもので、地元メディアによると数千人が集まり、右派のベングビール前国家安全保障相も加わりました。共同通信によると、一部の参加者は高速道路に入って車両の通行を妨げ、警察は警察官への暴力行為などで30人を逮捕したと発表しました。タイムズ・オブ・イスラエルは32人の逮捕と警察官5人の負傷、ジェルサレム・ポストは当初の発表として16人の逮捕を伝えており、報道で人数に差があります。\n\nネタニヤフ氏は「立ち上がり、声を上げよ」と述べ、与党連合をつくった新政権を批判しました。現場では「アラブ人に死を」といった叫びも報じられ、治安相のゴラン氏は「暴力の扇動は越えてはならない一線」と非難しました。一方、野党リクードは警察の対応を「選択的な取り締まり」と批判し、警察は否定しています。近くの「人質広場」では、人質の家族らが「変革に賛成、憎しみには反対」を掲げて新政権を支持する集会を開きました。アイゼンコット氏はアラブ系政党の協力を得た少数与党政権で、国内の分断への対応が当面の焦点です。",
-          "sources": [
-            {
-              "name": "日本経済新聞（共同）",
-              "url": "https://www.nikkei.com/article/DGXZQOCB131HE0T11C26A2000000/"
-            },
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/30-arrested-as-right-wing-protest-blocks-tel-aviv-highway-for-5-hours-netanyahu-were-just-getting-started/"
-            },
-            {
-              "name": "The Jerusalem Post",
-              "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:45:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "storyId": "israel-new-government",
-          "id": "2026-12-13-1920-01",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022585013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.59&fp-y=0.71&h=630&w=1200&s=352df94949c806555e22cc6370c9dc82",
-          "importance": 1
-        },
-        {
-          "category": "markets",
-          "title": "米株、ハイテク主導で週間下落　S&P500は最高値から9.6%安、来週はオラクル・マイクロン決算とラトニック商務長官の証言に注目",
-          "summary": "ロイターによると、米株式市場は11日までの週に主要指数が大きく下げ、10月以来の下落基調に戻りました。S&P500は金曜日の終値で10月6日の史上最高値から9.6%低く、年初来の上昇率は3.2%に縮小しました。連邦準備制度理事会（FRB）が予想通り利上げした一方、来年のさらなる利上げの可能性を示したことが重荷になりました。AIインフラ投資の持続性への不安も続き、エヌビディアが出資する英エヌスケールが米ウェストバージニア州のデータセンター建設を一時停止したとの報道が不安を強めたとされます。\n\n来週は、14日にオラクル、17日にマイクロン・テクノロジーが決算を発表するほか、小売売上高や卸売物価などの経済指標が控えます。17日にはラトニック商務長官が上院銀行委員会で輸出管理について証言する予定で、エヌビディアを巡る問題の余波が注目されています。レイモンド・ジェームズのストラテジストは「市場は『悪いことが起きる』ことを織り込んでおり、センチメントが変わるまで持続的な反発は難しい」と述べています。",
-          "sources": [
-            {
-              "name": "ロイター（Business Standard配信）",
-              "url": "https://www.business-standard.com/markets/news/wall-st-week-ahead-investors-look-to-tech-earnings-after-bruising-week-126121300190_1.html"
-            },
-            {
-              "name": "ロイター（Investing.com配信、BIS関連）",
-              "url": "https://www.investing.com/news/economy-news/ai-market-selloff-healthy-development-central-bank-body-bis-says-5070708"
-            }
-          ],
-          "publishedAt": "2026-12-13T13:53:00+09:00",
-          "topics": [
-            "stocks",
-            "ai",
-            "semiconductors"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-13-1920-02",
-          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-01/09/thumb/fitandfill/1200X628/1736440628-4272.jpg",
-          "importance": 2
-        },
-        {
-          "category": "markets",
-          "title": "原油先物が6%急落、8月以来の安値　ブレント84.77ドル、イスラエル新政権発足でイラン情勢の緊張緩和を織り込む",
-          "summary": "11日のニューヨーク原油先物は大幅に下落し、北海ブレント先物は1バレル84.77ドル（5.41ドル、6%安）、米国産WTIは77.20ドル（4.71ドル、5.75%安）で取引を終え、ともに8月以来の安値となりました。ロイターによると、米国の在庫増加や米経済の減速懸念に加え、政治面の動きが相場を押し下げました。米下院が議会の承認がない限り対イラン戦争を止めるよう求める決議を僅差で可決したこと、10日にイスラエルでネタニヤフ氏に代わりアイゼンコット氏が首相に就任したことが、緊張緩和の期待につながりました。\n\n週間ではブレントが6%超、WTIが7%超下落し、2週連続の下げとなる見通しです。SEBの商品アナリストは、イスラエルの単独でのイラン攻撃のリスクが後退したとの見方を示しました。一方で、中東での船舶への攻撃が激化していることは供給見通しの不確実性として残っており、別のアナリストは「市場は平和そのものではなく、平和の可能性を織り込んでいる」と指摘しています。ホルムズ海峡を通る原油の流れが正常化するかが引き続き焦点です。",
-          "sources": [
-            {
-              "name": "ロイター（Business Standard配信）",
-              "url": "https://www.business-standard.com/markets/commodities/oil-prices-slump-6-to-lowest-since-august-on-easing-iran-war-concerns-126121300144_1.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T12:49:00+09:00",
-          "topics": [
-            "energy",
-            "diplomacy"
-          ],
-          "storyId": "iran-war-hormuz-oil",
-          "id": "2026-12-13-1920-03",
-          "imageUrl": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-10/12/thumb/fitandfill/1200X628/1791827567-0417.jpg",
-          "importance": 2
-        },
-        {
-          "category": "world",
-          "title": "ブンデス、ドルトムントが4-2で首位維持　ボルシアMGは堂安のフランクフルトと2-2、宇野フル出場でシャルケは今季2勝目",
-          "summary": "ドイツ・ブンデスリーガ第13節の6試合が11〜12日に行われました。首位ドルトムントはアウクスブルクに前半だけで4点を奪い、4-2で勝って勝ち点30としました。13日に試合を残す2位バイエルンが勝っても勝ち点29のため、第13節終了時点の首位が確定しました。5位ライプツィヒはケルンに1-4で敗れ、2試合で計7失点を喫しています。\n\n日本人選手では、宇野禅斗と町野修斗が先発したボルシアMGが、堂安律が74分から出場したフランクフルトと2-2で引き分け、勝ち点6で最下位のままです。共同通信によると宇野はフル出場、町野は後半18分までプレーしました。シャルケはハンブルガーSVに3-1で勝ち、今季2勝目で16位のまま自動降格圏との差を3に広げました。プレミアでは、田中碧が後半35分まで出たリーズがリバプールと0-0で引き分けています。13日にはマインツ対フライブルク、ホッフェンハイム対バイエルンなども予定されています。",
-          "sources": [
-            {
-              "name": "フットボールチャンネル",
-              "url": "https://www.footballchannel.jp/2026/12/13/post1062380/"
-            },
-            {
-              "name": "産経ニュース（共同）",
-              "url": "https://www.sankei.com/article/20261213-GAAZYQCNXBJNTKCYJTKJBBW5VY/"
-            }
-          ],
-          "publishedAt": "2026-12-13T16:05:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "id": "2026-12-13-1920-04",
-          "imageUrl": "https://www.footballchannel.jp/wordpress/assets/2026/11/7966bae78213db11914ad7af893f8431-1.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13164,12 +13192,21 @@
   ],
   "stories": [
     {
+      "id": "security-docs-revision",
+      "title": "安保3文書の改定と非核三原則をめぐる議論",
+      "summary": "政府は安全保障関連3文書を18日に閣議決定する方針です。自民党と日本維新の会は16日の協議で原子力潜水艦と非核三原則の記述をめぐって歩み寄り、17日にも大筋で合意する見通しです。非核三原則については、与党が見直しの是非を議論する新たな場を設ける方針と伝えられています。",
+      "category": "domestic",
+      "updatedAt": "2026-12-16T19:24:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
+    },
+    {
       "id": "israel-new-government",
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を決め、EUとの関係修復も進めています。一方、新政権に反対する右派の抗議ではアラブ系市民への暴力が起き、アイゼンコット首相は16日、厳しく取り締まると表明しました。",
       "category": "world",
       "updatedAt": "2026-12-16T17:00:00+09:00",
-      "articleCount": 9,
+      "articleCount": 8,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
@@ -13178,7 +13215,7 @@
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒が、米国やアジアの株式市場に広がっている。15日の米国株はダウ平均が786ドル安と5営業日続落し、年初来で下落に転じた。16日の日経平均は一時1394円超下げたが、終値では165円安の5万8033円まで持ち直した。",
       "category": "markets",
       "updatedAt": "2026-12-16T15:30:00+09:00",
-      "articleCount": 16,
+      "articleCount": 15,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -13214,17 +13251,8 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イランのレザイ最高安全保障委員会事務局長は15日、封鎖を破る作戦を始めたと表明し、米艦船や米・イスラエル機の発進拠点への攻撃も警告しました。原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
       "category": "world",
       "updatedAt": "2026-12-16T07:29:00+09:00",
-      "articleCount": 9,
+      "articleCount": 8,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-    },
-    {
-      "id": "security-docs-revision",
-      "title": "安保3文書の改定と非核三原則をめぐる議論",
-      "summary": "政府は安全保障関連3文書を18日に閣議決定する方針で、自民党と日本維新の会が記述を詰めています。政府案は非核三原則の「堅持」を明記し、維新は「持ち込ませず」の見直しを求めています。15日には原子力潜水艦の導入を「速やかに結論を得る」とする修正案が示されましたが、両党は折り合っていません。",
-      "category": "domestic",
-      "updatedAt": "2026-12-15T20:55:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
       "id": "fukuoka-overseas-spending",
