@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T20:24:19+09:00",
+  "updatedAt": "2026-12-16T20:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,67 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-2040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T20:40:00+09:00",
+      "markets": "日経平均は165円安の5万8033円で取引を終えました。",
+      "highlight": "陸自3尉死亡、主催者側が「訓練」口外を理由に数百万円要求か　遺族が死亡当日に防衛省へ伝達",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "陸自3尉死亡、主催者側が「訓練」口外を理由に数百万円要求か　遺族が死亡当日に防衛省へ伝達",
+          "summary": "長野県松本市で「私的な訓練」と称する集まりに参加した陸上自衛隊の3等陸尉（25）が死亡した事件で、遺族によると、隊員は主催者から訓練への参加を口止めされており、家族に話したことを理由に主催者側から数百万円を要求されていました。NHKとテレビ朝日系（ANN）が16日に報じました。遺族はこの内容を、隊員が死亡した9月24日のうちに防衛省に伝えていたということです。ANNによると、同じ訓練は去年も行われ、死亡した隊員も参加して大けがをしていたとされます。\n\n防衛省側は翌25日に「格闘技イベントに参加して死亡した」という第一報を受けたとしており、荒井陸上幕僚長が大臣に直接報告したのは報道が出た後の先週でした。金銭要求の話が陸幕長まで伝わっていたかは分かっておらず、特別防衛監察で聞き取りが行われる見通しです。警察は傷害致死の疑いも視野に捜査しています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92291"
+            },
+            {
+              "name": "KSB瀬戸内海放送（テレビ朝日系ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17138187"
+            }
+          ],
+          "publishedAt": "2026-12-16T19:41:00+09:00",
+          "topics": [
+            "security",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "gsdf-matsumoto-private-training",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92291/20261216de92291_E0000003804_1_l.jpg",
+          "id": "2026-12-16-2040-01"
+        },
+        {
+          "category": "business",
+          "title": "日本と台湾が「経済枠組み協定」に署名　AI・半導体や防災、デジタル貿易など5分野で協力",
+          "summary": "台湾の行政院経済貿易交渉弁公室は16日、台湾側の台湾日本関係協会と日本側の日本台湾交流協会が東京で「台日経済枠組み協定（EFA）」に署名したと発表しました。正式な外交関係がないため、双方で日台関係を担う窓口機関の謝長廷会長と隅修三会長が署名しました。台湾メディアによると、第50回の日台貿易経済会議の会談後に署名されました。\n\n協定は「経済の強靱性とイノベーション」「災害リスク低減のための産業協力」「デジタル貿易」「貿易円滑化」「貿易と持続可能な開発」の5分野を優先協力分野とし、AI、半導体、民生・商業宇宙、量子、資源・エネルギー、新薬開発などを挙げています。同弁公室は、安全で強靱なサプライチェーンの強化を目指すとしたうえで、日本は台湾にとって第4位の貿易相手だと説明しました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343521"
+            },
+            {
+              "name": "経済日報（聯合報系）",
+              "url": "https://udn.com/news/story/7240/9944228"
+            },
+            {
+              "name": "三立新聞網（SETN）",
+              "url": "https://inews.setn.com/news/1956650"
+            }
+          ],
+          "publishedAt": "2026-12-16T18:28:00+09:00",
+          "topics": [
+            "diplomacy",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/1/1200x/img_112ae1f8c98461eba1a3b34ff52a9f85101269.jpg",
+          "id": "2026-12-16-2040-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-2024",
       "edition": "update",
       "title": "ニュース更新",
@@ -161,7 +222,8 @@
             "startups"
           ],
           "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216144918684232.jpeg",
-          "id": "2026-12-16-2024-01"
+          "id": "2026-12-16-2024-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -187,7 +249,8 @@
             "politics"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Official_portrait_of_Liam_Byrne_crop_1.jpg",
-          "id": "2026-12-16-2024-02"
+          "id": "2026-12-16-2024-02",
+          "importance": 1
         }
       ]
     },
@@ -12924,125 +12987,6 @@
       ]
     },
     {
-      "id": "2026-12-13-2015",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T20:15:00+09:00",
-      "markets": "",
-      "highlight": "イラン革命防衛隊、ホルムズ海峡でタンカー3隻が機雷に触れ炎上と主張　米軍機の護衛下、独立した確認はなし",
-      "articles": [
-        {
-          "category": "world",
-          "title": "イラン革命防衛隊、ホルムズ海峡でタンカー3隻が機雷に触れ炎上と主張　米軍機の護衛下、独立した確認はなし",
-          "summary": "イラン革命防衛隊（IRGC）海軍は13日、12日夜以降にホルムズ海峡でタンカー3隻が機雷に触れて爆発・炎上したと発表しました。1隻は海峡東部、2隻はオマーン・ムサンダム半島沖のガンナム島北方で、イランが「無許可」とみなす航路を航行していたとしています。米軍機が護衛していたにもかかわらず起きたとし、米軍の無人機MQ-9を新たに1機失ったとも主張しました。船名や乗組員の状況は明らかにされていません。\n\nロイターやアルアラビーヤは、これらの主張を独立して確認できていないと伝えています。IRGCは今月7日にも同様の機雷被害を発表しましたが、国際的な海事当局は裏付けていません。合同海事情報センター（JMIC）は、12月初め以降にホルムズ海峡でタンカー3隻が被弾したとし、商業航行は開戦前を大きく下回り、米国はイラン港湾の海上封鎖を続けていると説明しています。開戦前は世界の石油消費の約5分の1がこの海峡を通っており、航行の自由をめぐる対立が外交交渉の大きな障害になっています。",
-          "sources": [
-            {
-              "name": "Arab News（ロイター）",
-              "url": "https://www.arabnews.com/middle-east/iran-says-three-tankers-hit-naval-mines-in-strait-of-hormuz-3016298"
-            },
-            {
-              "name": "Al Arabiya English",
-              "url": "https://english.alarabiya.net/News/middle-east/2026/12/13/iran-says-three-tankers-struck-mines-caught-fire-in-strait-of-hormuz"
-            },
-            {
-              "name": "Iran International",
-              "url": "https://www.iranintl.com/en/202612131609"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:06:00+09:00",
-          "topics": [
-            "energy",
-            "diplomacy",
-            "security"
-          ],
-          "storyId": "iran-war-hormuz-oil",
-          "id": "2026-12-13-2015-01",
-          "imageUrl": "https://www.iranintl.com/images/ii/og-fallback.jpg",
-          "importance": 3
-        },
-        {
-          "category": "world",
-          "title": "ロシア国防省、オデーサ港と黒海で貨物船3隻を攻撃と発表　ウクライナ側は船舶への攻撃を確認せず",
-          "summary": "ロシア国防省は13日、夜間のドローン攻撃でウクライナ南部オデーサ港の貨物船1隻と、同市北東の黒海上の2隻の計3隻を攻撃したと発表しました。いずれも武器や軍需物資を積んでいたとしています。同省はこのほか、ジトーミル州とチェルニヒウ州の変電所2カ所と、チェルニヒウ州の石油精製・化学製品の工場も攻撃したと主張しています。\n\nロイターは、ロシア側の主張を独立して確認できておらず、ウクライナ側から直ちにコメントはなかったと伝えました。オデーサ軍事行政府のリサク氏は建設中の建物に被害が出たと報告し、国営通信ウクルインフォルムは住宅にも被害があったとしています。今年は黒海で双方による船舶への攻撃が繰り返され、穀物や石油の輸出に影響しています。国連人権高等弁務官事務所は、ロシアが9月下旬からほぼ連日ウクライナのエネルギー施設を攻撃し、今年は停電が例年より早く深刻になっていると指摘しています。年末年始の一時停戦は31日からの予定です。",
-          "sources": [
-            {
-              "name": "The Straits Times（ロイター）",
-              "url": "https://www.straitstimes.com/world/europe/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa"
-            },
-            {
-              "name": "Antigua News",
-              "url": "https://antigua.news/2026/12/13/russia-ukraine-odesa-three-cargo-ships-black-sea"
-            },
-            {
-              "name": "TASS",
-              "url": "https://tass.com/defense/2234197"
-            }
-          ],
-          "publishedAt": "2026-12-13T16:40:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "storyId": "ukraine-ceasefire-attacks",
-          "id": "2026-12-13-2015-02",
-          "imageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/4e77bf2f50f582021268b732c0c75bc468d09bd4549f5672fd2ca6140ad0dada?t=og",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "セルビア爆発物工場の爆発、死者13人に　暫定大統領が国家安全保障会議を招集、破壊工作の可能性も排除せず",
-          "summary": "セルビアの首都ベオグラード近郊バリッチにある国営防衛・化学企業「プルバ・イスクラ」の爆発物工場の連続爆発で、救助隊は13日、住宅から新たに2人の遺体を見つけ、死者は13人になりました。負傷者は1700人を超え、原因は特定されていません。ロイターによると、チュピッチ暫定大統領は憶測を避けるよう呼びかけ、軍・治安・情報機関の幹部を集めた国家安全保障会議を13日中に開くとしました。3日間の服喪が同日から宣言されています。\n\n退任予定のガシッチ国防相は国営タンユグ通信に「破壊工作の可能性を含め、あらゆる可能性を排除しない」と述べました。治安当局は最近数カ月、ウクライナ向けに武器・弾薬を供給する欧州の防衛企業への脅威について警告していましたが、セルビア政府はウクライナに弾薬を提供していないとしています。ベオグラードの見本市会場が避難者の受け入れ準備を進め、近郊オブレノバツの小学校には300人超が滞在しています。環境への影響を懸念する声も出ています。10月の選挙で学生主導の運動が勝利したものの、新政権は未発足です。",
-          "sources": [
-            {
-              "name": "ロイター（StreetInsider掲載）",
-              "url": "https://www.streetinsider.com/Reuters/Death+toll+from+Serbian+blasts+rises+to+13%2C+government+seeks+cause/27468749.html"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/world-news"
-            },
-            {
-              "name": "共同通信（四国新聞）",
-              "url": "https://www.shikoku-np.co.jp/flash/list.aspx"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:59:00+09:00",
-          "topics": [
-            "security",
-            "disaster"
-          ],
-          "id": "2026-12-13-2015-03",
-          "imageUrl": "https://www.shikoku-np.co.jp/img/home.png",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "南岸低気圧、九州南部と伊豆諸島で非常に激しい雨のおそれ　気象庁は土砂災害や河川増水に警戒呼びかけ",
-          "summary": "NHKは13日夜、本州南岸を進む低気圧の影響で、九州南部と伊豆諸島で非常に激しい雨が降るおそれがあると伝えました。13日19時台の時点で、九州南部や奄美、鹿児島県には大雨警報ではなく大雨・土砂災害注意報（警戒レベル2相当）が出ており、気象庁は雨雲が予想以上に発達したり、激しい雨が同じ場所で続いたりした場合には警報級になる可能性があるとしています。\n\n低気圧は13日午後から14日にかけて九州から関東の広い範囲に激しい雨をもたらす見込みで、各地の放送局は警報級の大雨の可能性を伝えています。気象庁は土砂災害、低い土地の浸水、河川の増水に警戒を呼びかけています。最新の警報・注意報の発表状況は気象庁や自治体の情報で確認してください。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90928"
-            },
-            {
-              "name": "NBC長崎放送（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/nbc/region/nbc-3153449"
-            },
-            {
-              "name": "ウェザーニュース",
-              "url": "https://weathernews.jp/onebox/warn/"
-            }
-          ],
-          "publishedAt": "2026-12-13T19:23:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "id": "2026-12-13-2015-04",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90928/20261213de90928_E0000270644_1_l.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13252,6 +13196,15 @@
   ],
   "stories": [
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡し、防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。高市首相は16日（日本時間）の会見で、報告の在り方を含め防衛省は反省すべきだと述べた。遺族は死亡当日、隊員が訓練の口外を理由に主催者側から数百万円を要求されていたと防衛省に伝えていたとされ、この情報がどこまで上がっていたかも焦点になっている。",
+      "category": "domestic",
+      "updatedAt": "2026-12-16T19:41:00+09:00",
+      "articleCount": 9,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は安全保障関連3文書を18日に閣議決定する方針です。自民党と日本維新の会は16日の協議で原子力潜水艦と非核三原則の記述をめぐって歩み寄り、17日にも大筋で合意する見通しです。非核三原則については、与党が見直しの是非を議論する新たな場を設ける方針と伝えられています。",
@@ -13288,21 +13241,12 @@
       "articleCount": 29
     },
     {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡し、防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。荒井陸上幕僚長は15日、報道まで防衛大臣に直接報告しなかったのは「私の判断」だったと説明し、高市首相は16日（日本時間）の会見で、事実を解明して厳正に対処するとともに、報告の在り方を含め防衛省は反省すべきだと述べた。",
-      "category": "domestic",
-      "updatedAt": "2026-12-16T09:39:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介で侵攻後最大の捕虜交換を始めましたが、同じ日の夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。トランプ氏はG20閉幕後の会見で、プーチン氏は和平合意を望んでいるがゼレンスキー氏は望んでいないとの見方を示し、ウクライナに選挙の実施を求めました。",
       "category": "world",
       "updatedAt": "2026-12-16T09:38:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -13311,7 +13255,7 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イランのレザイ最高安全保障委員会事務局長は15日、封鎖を破る作戦を始めたと表明し、米艦船や米・イスラエル機の発進拠点への攻撃も警告しました。原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
       "category": "world",
       "updatedAt": "2026-12-16T07:29:00+09:00",
-      "articleCount": 8,
+      "articleCount": 7,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
