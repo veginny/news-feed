@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T05:00:00+09:00",
+  "updatedAt": "2026-12-17T05:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0545",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T05:45:00+09:00",
+      "markets": "16日のニューヨーク市場ではドル指数が一時106.24と今回の上昇局面の高値をつけ、ビットコインは一時4万3000ドルを割り込みました。",
+      "highlight": "ベセント米財務長官、FRBは「バックミラーを見過ぎ」と過度な引き締めをけん制",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "ベセント米財務長官、FRBは「バックミラーを見過ぎ」　過度な利上げをけん制",
+          "summary": "ベセント米財務長官は16日、フロリダ州のイベントで講演し、連邦準備理事会（FRB）は過去のインフレを重視し過ぎて足元の状況を見ていないと述べ、利上げで過度に引き締めないよう望むと語りました。米暗号資産メディアのCoinDeskによると、長官は「バックミラーを見過ぎている」と表現し、自動車や住宅など金利に敏感な分野はすでに減速していると指摘しました。\n\nロイターによると、長官はAIの急速な発展に伴う債務などの金融安定リスクは懸念していないとし、AIを使ったサイバー攻撃の大半は中国製のモデルによるものだとの認識も示しました。今年の米経済成長率は3％になるとの見通しも述べました。CoinDeskによると、同じ日にはドル指数が今回の上昇局面の高値をつけ、ビットコインは一時4万3000ドルを割り込みました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343546"
+            },
+            {
+              "name": "CoinDesk",
+              "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
+            }
+          ],
+          "publishedAt": "2026-12-17T05:09:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us",
+            "ai"
+          ],
+          "importance": 1,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/0/1200x/img_f0b7bad7bf6b99663a7a9b32fce59b3249487.jpg",
+          "id": "2026-12-17-0545-01"
+        },
+        {
+          "category": "world",
+          "title": "エルドアン大統領、S400の扱いでインドネシア・ロシアと協議と表明　F35復帰へ米国との対立解消狙う",
+          "summary": "トルコのエルドアン大統領は、ロシアから導入した地対空ミサイルシステム「S400」について、インドネシアと接触してきたことを明らかにしました。トルコのヒュリエト・デイリー・ニュースによると、マイアミでのG20首脳会議からの帰りの機内で記者団に語り、ロシアとも緊密に協議しており、関係するすべての当事者の理解のもとで解決したいと述べました。売却が決まったかどうかは明らかにしていません。\n\nロイターによると、インドネシア政府は取得の計画はないとしています。トルコはS400の購入で米国の制裁を受け、最新鋭戦闘機F35の計画から外されました。米国の法律は、トルコがS400を保有する間はF35の売却を禁じています。エルドアン氏は、トランプ米大統領が15日に対立は解決したと述べたことを歓迎し、F35計画への復帰に向けた政治的な意思が高まっているとの考えを示しました。当初の契約では、S400を第三国に移すにはロシアの同意が必要とされています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343545"
+            },
+            {
+              "name": "Hürriyet Daily News",
+              "url": "https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658"
+            }
+          ],
+          "publishedAt": "2026-12-16T23:28:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy",
+            "us"
+          ],
+          "importance": 1,
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/d/a/1200x/img_da173bd72dc8ae4f6979179126416ccf41550.jpg",
+          "id": "2026-12-17-0545-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0500",
       "edition": "update",
@@ -13387,93 +13447,6 @@
       ]
     },
     {
-      "id": "2026-12-14-0510",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T05:10:00+09:00",
-      "markets": "",
-      "highlight": "中国の習近平主席がG20出席のため米マイアミに到着、15日夜にトランプ氏と今年4回目の首脳会談へ",
-      "articles": [
-        {
-          "id": "2026-12-14-0510-01",
-          "category": "world",
-          "title": "中国の習近平主席、G20出席のため米マイアミに到着　15日夜にトランプ氏と今年4回目の首脳会談、トランプ氏の出迎えはなし",
-          "summary": "中国の習近平国家主席は13日（現地時間）、主要20か国・地域首脳会議（G20サミット）に出席するため、米フロリダ州マイアミに到着しました。中国国営の新華社通信が伝え、共同通信は日本時間14日午前1時36分に報じました。習氏の訪米には、蔡奇・中央書記局書記や王毅外相、何立峰副首相らが同行しています。\n\nトランプ米大統領と習氏は、G20最終日の15日夜（日本時間16日朝）に、今年4回目となる首脳会談を予定しています。読売新聞によると、両首脳は来年1月10日に期限が迫る関税措置や重要鉱物の輸出規制をめぐる「貿易戦争」の休戦延長や、AIのリスク管理などについて協議する見通しです。香港英字紙サウスチャイナ・モーニングポストによると、空港でトランプ氏自身による出迎えはなく、読売新聞は今回が国賓訪問ではないことが理由とみられると伝えています。休戦延長について合意が発表されるかどうかが焦点です。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261214-GYT1T00004/"
-            },
-            {
-              "name": "共同通信（沖縄タイムス）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1987753"
-            },
-            {
-              "name": "朝鮮ビズ",
-              "url": "https://biz.chosun.com/jp/jp-international/2026/12/14/ENIYDVI35ZDTRGAYKJHVYCMTN4/"
-            }
-          ],
-          "publishedAt": "2026-12-14T01:36:00+09:00",
-          "topics": [
-            "china",
-            "us",
-            "diplomacy"
-          ],
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261214-GYT1I00005-1.jpg?type=ogp",
-          "storyId": "g20-miami-2026",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0510-02",
-          "category": "world",
-          "title": "久保建英が今季初のフル出場でPK獲得、ソシエダがヘタフェに2-0　リーグ戦4連敗を止める",
-          "summary": "スペイン1部リーグ第16節で、日本代表MF久保建英が所属するレアル・ソシエダは現地時間13日、ホームでヘタフェに2-0で勝ちました。久保は2試合連続で先発し、今季初めてフル出場しました。\n\n前半36分にカルロス・ソレールが先制点を挙げました。後半、久保がペナルティーエリア内に侵入して相手のハンドを誘い、PKを獲得。これをミケル・オヤルサバルが決めて2-0としました。ソシエダはリーグ戦の4連敗を止め、ヨーロッパリーグに続く公式戦連勝となりました。次節、ソシエダは19日にアウェーでバルセロナと対戦します。",
-          "sources": [
-            {
-              "name": "DAZN News（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/3d171cf70dcee0ef12ea28de1bcd78628711e8c1"
-            },
-            {
-              "name": "サッカーダイジェストWeb",
-              "url": "https://www.soccerdigestweb.com/news/detail/id=200821"
-            }
-          ],
-          "publishedAt": "2026-12-14T04:27:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00010005-dazn-000-1-view.jpg?exp=10800",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0510-03",
-          "category": "domestic",
-          "title": "静岡・三島市長選、新人で元県議の伊丹雅治氏が初当選　5選を目指した現職・豊岡氏を破る、投票率は52.69%",
-          "summary": "任期満了に伴う静岡県三島市長選挙は13日に投開票され、無所属新人で元県議の伊丹雅治氏（50）が初当選しました。静岡朝日テレビによると、伊丹氏は1万7425票を獲得し、5選を目指した現職の豊岡武士氏（1万2187票）、元市議の石井真人氏（1万1572票）、元市議の本間雄次郎氏（4349票）を破りました。投票率は52.69%で、前回の44.97%を7.72ポイント上回りました。\n\n静岡新聞によると、伊丹氏は自民党県連の推薦などを受けて組織戦を展開し、ふるさと納税の返礼品強化による市の「稼ぐ力」の向上や、三島駅南北自由通路の実現、世代交代などを訴えました。朝日新聞は、老朽化した市役所本庁舎の移転建設計画が最大の争点だったと伝えています。",
-          "sources": [
-            {
-              "name": "静岡朝日テレビ",
-              "url": "https://look.satv.co.jp/content_news/politics_economic/105506"
-            },
-            {
-              "name": "静岡新聞",
-              "url": "https://news.at-s.com/article/2119443"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de90998"
-            }
-          ],
-          "publishedAt": "2026-12-13T23:24:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://look.satv.co.jp/wp/wp-content/uploads/2026/12/e1e860335fee34bfc7a867058be804d7.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13685,6 +13658,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連株の先行きと米国の追加利上げへの警戒が、米国やアジアの株式市場に広がっている。15日の米国株はダウ平均が786ドル安と5営業日続落し、年初来で下落に転じた。16日の日経平均は一時1394円超下げたが、終値では165円安の5万8033円まで持ち直した。",
+      "category": "markets",
+      "updatedAt": "2026-12-17T05:09:00+09:00",
+      "articleCount": 16,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "iran-war-hormuz-oil",
       "title": "イラン情勢とホルムズ海峡・原油価格",
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は16日、海峡でタンカー4隻が爆発・炎上したと発表し、通航管理の「新たな段階」を主張しましたが、ロイターは確認できていないとしています。同じ日にはイラク・バスラ港の近くでもタンカーが無人機に攻撃されました。",
@@ -13692,6 +13674,15 @@
       "updatedAt": "2026-12-17T03:41:00+09:00",
       "articleCount": 7,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "category": "world",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+      "updatedAt": "2026-12-16T23:28:00+09:00",
+      "articleCount": 29
     },
     {
       "id": "ukraine-ceasefire-attacks",
@@ -13737,24 +13728,6 @@
       "updatedAt": "2026-12-16T17:00:00+09:00",
       "articleCount": 8,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の追加利上げへの警戒が、米国やアジアの株式市場に広がっている。15日の米国株はダウ平均が786ドル安と5営業日続落し、年初来で下落に転じた。16日の日経平均は一時1394円超下げたが、終値では165円安の5万8033円まで持ち直した。",
-      "category": "markets",
-      "updatedAt": "2026-12-16T15:30:00+09:00",
-      "articleCount": 15,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "category": "world",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T13:56:22+09:00",
-      "articleCount": 29
     },
     {
       "id": "fukuoka-overseas-spending",
