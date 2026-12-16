@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:50:00+09:00",
+  "updatedAt": "2026-12-16T09:07:35+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-0907",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T09:07:35+09:00",
+      "markets": "",
+      "highlight": "11月の貿易赤字は1兆2166億円、7カ月連続　原油・LNGの輸入額膨らむ",
+      "articles": [
+        {
+          "id": "2026-12-16-0907-01",
+          "category": "markets",
+          "title": "11月の貿易赤字は1兆2166億円、7カ月連続　原油・LNGの輸入額膨らむ",
+          "summary": "財務省が16日に発表した11月の貿易統計速報によると、輸出額から輸入額を差し引いた貿易収支は1兆2166億円の赤字だった。赤字は7カ月連続で、輸出・輸入とも11月としては過去最大だった。\n\n輸出額は前年同月比11.5％増の10兆8296億円で、半導体などの電子部品が伸びた一方、輸出数量指数は1.3％下がった。輸入額は27.5％増の12兆462億円で、原油と液化天然ガス（LNG）の輸入額の増加が押し上げた。",
+          "publishedAt": "2026-12-16T08:50:00+09:00",
+          "topics": [
+            "energy",
+            "semiconductors"
+          ],
+          "sources": [
+            {
+              "name": "財務省（11月貿易統計速報）",
+              "url": "https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2026_11.pdf"
+            },
+            {
+              "name": "税関（貿易統計の公表日程）",
+              "url": "https://www.customs.go.jp/toukei/calendar/calend.htm"
+            },
+            {
+              "name": "写真：東京港の大井コンテナターミナル（資料写真／Christophe95、CC BY-SA 4.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Oi_Container_Terminal.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Oi_Container_Terminal.jpg"
+        },
+        {
+          "id": "2026-12-16-0907-02",
+          "category": "world",
+          "title": "英政府、BBC財源として全世帯に年150ポンドの負担案　英紙報道",
+          "summary": "英紙タイムズは15日、英政府が公共放送BBCの受信許可料を廃止し、全世帯から年150ポンドを徴収する案を公表する見通しだと報じた。同紙によると、2028年からの導入を想定している。\n\n現行の受信許可料は年180ポンドで、生放送を視聴したりBBCの配信サービス「iPlayer」を使ったりする世帯が対象となる。新制度は対象を広げる案で、英フィナンシャル・タイムズによると、スコットランド自治政府はBBCを利用しない人にも負担を求めることに反対している。導入はまだ決まっていない。",
+          "publishedAt": "2026-12-16T05:40:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "sources": [
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/uk/politics/article/bbc-tv-licence-fee-all-households-levy-hsft8pk6m"
+            },
+            {
+              "name": "Financial Times",
+              "url": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e"
+            },
+            {
+              "name": "写真：ロンドンのBBC本部（資料写真／Fred Romero、CC BY 2.0）",
+              "url": "https://commons.wikimedia.org/wiki/File:London_-_Broadcasting_House.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/London_-_Broadcasting_House.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-0850",
       "edition": "update",
