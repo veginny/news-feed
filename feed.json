@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T20:00:00+09:00",
+  "updatedAt": "2026-12-16T20:24:19+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,68 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-2024",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T20:24:00+09:00",
+      "markets": "",
+      "highlight": "AIエージェント「Pickle」、韓国で1日の利用者が150万人超　2週間で約3倍に",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "AIエージェント「Pickle」、韓国で1日の利用者が150万人超　2週間で約3倍に",
+          "summary": "代わりに飲食店の予約や列車の切符購入、電話までこなすAIエージェント「Pickle（ピクル）」の韓国での1日あたり利用者数が、15日時点で150万人を超えた。アプリ分析会社のデータを韓国の聯合ニュースやソウル経済などが16日に伝えた。12月1日の約50万8000人から2週間で約3倍に増えた。Pickleは韓国出身の創業者による米シリコンバレーのスタートアップが開発している。\n\n同じ15日時点で、メタのAIエージェント「Muse」は約57万7000人（10日の韓国での正式公開時は約27万人）、Anthropicの「Claude Duet」は約13万5000人だった。15日に始まった韓国政府の無料AIサービス「みんなのAI」のうち、SKテレコムのアプリは初日に約41万人が使った。韓国科学技術情報通信省の裴慶勲（ペ・ギョンフン）長官は15日のラジオで、このサービスとPickleの連携を検討しており、開発会社に面談を申し入れたと明らかにした。一方、ネイバーとクーパンはPickle経由のログインを遮断している。",
+          "sources": [
+            {
+              "name": "コリア・タイムズ（聯合ニュース）",
+              "url": "https://www.koreatimes.co.kr/business/tech-science/20261216/daily-active-users-of-ai-agent-pickle-surpasses-15-mil-in-korea-data"
+            },
+            {
+              "name": "ソウル経済（Seoul Economic Daily）",
+              "url": "https://en.sedaily.com/business/2026/12/16/pickle-tops-15-million-daily-users-ax-all-draws-410000-on"
+            },
+            {
+              "name": "亜洲経済（Aju Press）",
+              "url": "https://www.ajupress.com/view/20261216144740412"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:34:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216144918684232.jpeg",
+          "id": "2026-12-16-2024-01"
+        },
+        {
+          "category": "tech",
+          "title": "英下院委員会、Anthropicに来年2月の公聴会での証言を要求　安全性報告書の全文提出に応じず",
+          "summary": "英下院のビジネス・イノベーション・科学・貿易委員会のリアム・バーン委員長は、米AI企業Anthropicに対し、2027年2月2日の公聴会で証言するよう求めた。英シティAMなどが16日に報じた。委員会は、第三者の評価機関METRがまとめたAnthropicの安全性報告書について黒塗りのない全文の提出を求めてきたが、同社は2度の期限までに応じなかった。委員会は12月22日までの回答を求めている。\n\n公開された黒塗り版の報告書では、Anthropicのモデル改良のペースが前年同期の約2倍になったとされ、METR側は最も重要な分析結果が黒塗りで削られたとしている。Anthropicの英国責任者ピップ・ホワイト氏は委員会への書簡で、黒塗り部分は「他のAI開発企業の開発を加速させかねない」と説明し、安全面と商業面の両方の懸念だとした。そのうえで、委員長らに非公開で説明する場を設けると提案していた。",
+          "sources": [
+            {
+              "name": "シティAM（City AM）",
+              "url": "https://www.cityam.com/anthropic-faces-mp-grilling-over-missing-safety-report/"
+            },
+            {
+              "name": "UK Pulse",
+              "url": "https://ukpulse.co.uk/news/anthropic-faces-parliamentary-grilling-over-unredacted-safety-report"
+            },
+            {
+              "name": "写真：バーン委員長（2017年の英議会公式肖像）：Chris McAndrew、CC BY 3.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Liam_Byrne_crop_1.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-16T18:51:00+09:00",
+          "topics": [
+            "ai",
+            "politics"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Official_portrait_of_Liam_Byrne_crop_1.jpg",
+          "id": "2026-12-16-2024-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-2000",
       "edition": "update",
