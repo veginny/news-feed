@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T03:40:00+09:00",
+  "updatedAt": "2026-12-17T04:05:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0405",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T04:05:06+09:00",
+      "markets": "",
+      "highlight": "Apple Vision Pro、米国の大半の直営店で受け取り不可に　米報道",
+      "articles": [
+        {
+          "id": "2026-12-17-0405-01",
+          "category": "tech",
+          "title": "Apple Vision Pro、米国の大半の直営店で受け取り不可に　米報道",
+          "summary": "米アップルのヘッドセット「Apple Vision Pro」が、米国内の直営店の約99％で、オンライン注文後の店頭受け取りを選べない状態だと米ブルームバーグが16日に報じた。専門メディアのAppleInsiderも同日、受け取り可能な直営店は米国で3店舗に限られ、オンライン販売の在庫も少ないと伝えた。\n\nVision Proは2025年秋にM5搭載モデルへ更新された。ブルームバーグは社内事情に詳しい関係者の話として開発が縮小されたとも報じているが、米アップルのウェブサイトには現在も製品の購入ページと試用の案内がある。米国での店頭在庫の状況は、販売終了や日本での供給変更の発表とは異なる。\n\n米国のApple Storeに展示された初代Vision Proの資料写真（2024年）：Seasider53／CC BY 4.0（加工なし）。",
+          "sources": [
+            {
+              "name": "ブルームバーグ",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup"
+            },
+            {
+              "name": "AppleInsider",
+              "url": "https://appleinsider.com/articles/26/12/16/apple-vision-pro-in-very-short-supply-at-retail-and-online"
+            },
+            {
+              "name": "写真：Seasider53／CC BY 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_on_display.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T03:17:00+09:00",
+          "topics": [
+            "tech",
+            "us"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Apple_Vision_Pro_on_display.jpg"
+        },
+        {
+          "id": "2026-12-17-0405-02",
+          "category": "tech",
+          "title": "Apple、スマートロックなどLG製の住宅機器7製品を米・カナダで発売",
+          "summary": "米アップルは16日、スマートホーム機器のシリーズ「Apple Home Collection」のうち、LG電子と共同設計した7製品が米国とカナダで購入できるようになったと発表した。屋内外のカメラ、ビデオドアベル、温度センサーなどに加え、スマートロックも販売を始めた。ロックの米国価格は349.95ドル。\n\n対応機器はiPhoneで設定し、「ホーム」アプリから操作できる。アップルによると、対応カメラの映像は家庭内の機器または同社のクラウドで処理され、iCloud＋利用者は暗号化した録画を10日間保存できる。英国では一部製品を取り扱うが、日本での発売時期は今回の発表には含まれていない。",
+          "sources": [
+            {
+              "name": "Apple",
+              "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
+            },
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/16/apple-home-collection-all-lg-products-available/"
+            }
+          ],
+          "publishedAt": "2026-12-16T23:25:00+09:00",
+          "topics": [
+            "tech",
+            "software"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0340",
       "edition": "update",
