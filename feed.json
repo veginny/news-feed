@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:40:00+09:00",
+  "updatedAt": "2026-12-17T03:06:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0306",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T03:06:16+09:00",
+      "markets": "",
+      "highlight": "米下院民主党、AI規制の「権利章典」案　子どもの保護など10項目",
+      "articles": [
+        {
+          "id": "2026-12-17-0306-01",
+          "category": "tech",
+          "title": "米下院民主党、AI規制の「権利章典」案　子どもの保護など10項目",
+          "summary": "米下院民主党のAI政策委員会は16日、次期議会でのAI規制を巡る10項目の原則を公表した。次期下院議長に就任する見通しのハキーム・ジェフリーズ氏が支持し、次の議会に決議案として提出する方針だと米政治専門メディアのポリティコが報じた。\n\n原則案は、学校内外でAIを利用する子どもの保護策や、AI用データセンターの設置に際して地域社会の同意を求めることなどを盛り込んだ。AI処理の利用量に応じた課金を検討し、その収入を社会保障などに充てる案にも触れている。現段階では党内の立法方針を示す文書で、規制が成立したわけではない。\n\nハキーム・ジェフリーズ下院議員の公式資料写真：同議員事務所（米国パブリックドメイン）。",
+          "sources": [
+            {
+              "name": "Politico",
+              "url": "https://www.politico.com/news/2026/12/16/house-democrats-release-principles-for-regulating-ai-01214787"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
+            },
+            {
+              "name": "写真：ハキーム・ジェフリーズ議員事務所",
+              "url": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T02:36:04+09:00",
+          "topics": [
+            "tech",
+            "ai",
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rep-Hakeem-Jeffries-Official-Portrait.jpg"
+        },
+        {
+          "id": "2026-12-17-0306-02",
+          "category": "tech",
+          "title": "米Physical Intelligence、調理や組み立てをこなすロボット向けAI「π1」発表",
+          "summary": "米ロボットAI企業Physical Intelligenceは16日、汎用ロボット向けの基盤モデル「π1」を発表した。画像、映像、言語に加え、ロボットの動作も事前学習に組み込み、指示の理解と実際の操作をひとつのモデルで扱う。\n\n同社は、食材の調理、買い物品の整理、電気配線部品の組み立てなど、複数の手順を含む作業の実演を公開した。評価では学習時に見ていない環境で300種類以上の指示を試し、従来モデルより長い作業を遂行できたとしている。結果は同社による研究評価で、一般家庭や工場で同様の性能が得られると確認したものではない。",
+          "sources": [
+            {
+              "name": "Physical Intelligence（研究発表）",
+              "url": "https://www.pi.website/blog/pi1"
+            },
+            {
+              "name": "PANews",
+              "url": "https://www.panewslab.com/ja/articles/01a27f8a-c2b5-7679-b54f-a08a29521c0a"
+            }
+          ],
+          "topics": [
+            "tech",
+            "ai",
+            "science"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0240",
       "edition": "update",
