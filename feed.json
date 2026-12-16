@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T13:00:00+09:00",
+  "updatedAt": "2026-12-16T13:25:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,63 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1325",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T13:25:00+09:00",
+      "markets": "",
+      "highlight": "TSMC、米テキサス州に226億ドルの新工場　州知事が発表、雇用は第1期で2099人",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "TSMC、米テキサス州に226億ドルの新工場　州知事が発表、雇用は第1期で2099人",
+          "summary": "米テキサス州のアボット知事は15日（日本時間16日）、台湾積体電路製造（TSMC）が同州ブラゾス郡に226億ドル（約3兆6000億円）を投じて半導体の製造拠点を建設すると発表した。テキサスA&M大学のあるカレッジステーション周辺で、第1期で2099人の雇用を見込む。州は半導体基金から2億3000万ドル、企業誘致基金から約3150万ドルを助成する。TSMCの魏哲家会長は「責任を持って持続可能な形で拡張していく」とコメントした。\n\nTSMCはアリゾナ州に続く米国の拠点を探していた。ブラゾス郡は15日、TSMCと直接交渉することを全会一致で承認したが、固定資産税の減免はまだ採決していない。住民集会には約900人が集まり、水や交通、環境への影響を心配する声が出た。台湾の中央通訊社などによると、TSMCは近くのグライムス郡でSpaceXのマスク氏が計画する半導体工場「テラファブ」を巡っても協議しているという。",
+          "sources": [
+            {
+              "name": "テキサス州知事室",
+              "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
+            },
+            {
+              "name": "ロイター（Yahoo Finance）",
+              "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html"
+            },
+            {
+              "name": "風傳媒（日本語版）",
+              "url": "https://japan.storm.mg/articles/1191394"
+            }
+          ],
+          "publishedAt": "2026-12-16T11:29:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TSMC_Fab_18_May_2025.jpg/1280px-TSMC_Fab_18_May_2025.jpg",
+          "id": "2026-12-16-1325-01"
+        },
+        {
+          "category": "tech",
+          "title": "韓国企業の7〜9月の営業利益率、18.2%で過去最高　半導体が押し上げ、除くと5%台",
+          "summary": "韓国銀行（中央銀行）は16日、外部監査対象の企業（約2万6500社から4260社を抽出）の7〜9月期の経営分析を発表した。売上高に占める営業利益の割合は18.2%と、前年同期の6.1%から大きく上がり、比べられる2015年以降で最高になった。売上高は前年同期比30.5%増えた。\n\n押し上げたのはメモリー半導体の好況だ。電子・映像・通信機器の営業利益率は53.8%に達した。製造業の売上高は44.3%増えたが、半導体を除くと12.8%増にとどまる。製造業の営業利益率は25.9%だったが、サムスン電子とSKハイニックスを除くと5.4%だった。上場企業でも平均の営業利益率29.1%に対し中央値は2.7%で、4分の1超が赤字だった。一部の半導体大手が全体の数字を大きく見せている形だ。",
+          "sources": [
+            {
+              "name": "Korea Times（聯合ニュース）",
+              "url": "https://www.koreatimes.co.kr/economy/20261216/corporate-sales-profit-growth-improve-in-q3"
+            },
+            {
+              "name": "AJU Press",
+              "url": "https://www.ajupress.com/view/20261216103738541"
+            }
+          ],
+          "publishedAt": "2026-12-16T12:00:00+09:00",
+          "topics": [
+            "semiconductors"
+          ],
+          "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216105214382427.png",
+          "id": "2026-12-16-1325-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1300",
       "edition": "update",
