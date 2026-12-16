@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T00:45:00+09:00",
+  "updatedAt": "2026-12-17T01:05:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0105",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T01:05:25+09:00",
+      "markets": "",
+      "highlight": "サウジ政府系ファンド、ゲーム大手EAを新グループに組み入れへ",
+      "articles": [
+        {
+          "id": "2026-12-17-0105-01",
+          "category": "tech",
+          "title": "サウジ政府系ファンド、ゲーム大手EAを新グループに組み入れへ",
+          "summary": "サウジアラビアの政府系ファンドPIFは16日、ゲーム事業を「Savvy Entertainment」に再編し、米エレクトロニック・アーツ（EA）を傘下に加える計画を発表した。新グループの最高経営責任者（CEO）にはEAのアンドリュー・ウィルソンCEOが就き、EAのトップも兼ねる。\n\n再編では「EA SPORTS FC」や「バトルフィールド」を手がけるEAを、モバイルゲーム大手Scopelyやeスポーツ事業のESL FACEIT Groupと同じ傘下に置く。各社は作品づくりと運営の独立性を維持し、ゲームの知的財産や開発技術などで連携を図るとPIFは説明した。傘下企業の拡大は規制・法務などの手続きに合わせて段階的に進める。\n\n米カリフォルニア州にあるEAの本社の資料写真（2011年撮影）：King of Hearts／CC BY-SA 3.0（加工なし）。",
+          "sources": [
+            {
+              "name": "サウジ公共投資基金（PIF）",
+              "url": "https://annualreport.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/saudi-wealth-fund-pif-combines-ea-savvy-create-video-game-giant-2026-12-16/"
+            },
+            {
+              "name": "写真：King of Hearts／CC BY-SA 3.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Electronic_Arts_Redwood_City_May_2011.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-16T23:33:00+09:00",
+          "topics": [
+            "tech",
+            "games"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Electronic_Arts_Redwood_City_May_2011.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0045",
       "edition": "update",
@@ -13072,69 +13109,6 @@
             "baseball"
           ],
           "imageUrl": "https://tokyo-sports.ismcdn.jp/mwimgs/f/2/1200w/img_f24fa10d7e087529ce56fc5db3db648e88277.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-0045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T00:45:00+09:00",
-      "markets": "",
-      "highlight": "「消せない広告」への苦情が急増　NHKが報道、背景にクリック報酬型のネット広告の収益構造",
-      "articles": [
-        {
-          "id": "2026-12-14-0045-01",
-          "category": "domestic",
-          "title": "「消せない広告」への苦情が急増　NHKが報道、背景にクリック報酬型のネット広告の収益構造",
-          "summary": "NHKは14日、閉じるボタンが見つからない、押しにくいなどの「消せない広告」への苦情が急増していると報じました。見出しでは、背景にネット広告の収益構造があると指摘しています。日本広告審査機構（JARO）に寄せられた2025年度の苦情は1万2000件を超えて過去最多となり、その6割以上がネット広告に関するものだったと、TBSラジオが伝えています。\n\n日経新聞やTBSラジオによると、広告が押されるだけで掲載サイトに0.数円の報酬が入り、誘導先で契約や購入があれば数千円の報酬が出る仕組みがあり、短期の収益を優先して閉じにくい設計が使われやすいとされます。広告配信は入札で自動的に決まるため、サイト側が中身を選びにくい面もあります。日本には閉じるボタンの見せ方など画面設計そのものを規制する法律がなく、現状は業界の自主規制に頼っています。消費者庁は特定商取引法の見直しを検討しており、意見募集を行っていました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/pl/news-nwa-latest-nationwide"
-            },
-            {
-              "name": "TBSラジオ",
-              "url": "https://www.tbsradio.jp/articles/113562/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUD078P40X00C26A9000000/"
-            }
-          ],
-          "publishedAt": "2026-12-14T00:27:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-0045-02",
-          "category": "domestic",
-          "title": "リーグワン第1節、静岡が東京ベイに33-32で逆転勝ち　東京ベイは終了間際のトライもゴールを外す",
-          "summary": "ラグビーのNTTリーグワン2026-27は13日、秩父宮ラグビー場で第1節が行われ、ヤマハ発動機の静岡ブルーレヴズが昨季準優勝のクボタスピアーズ船橋・東京ベイを33-32で下しました。スポーツ報知によると、東京ベイは前半を17-12でリードし、後半5分にはWTB根塚洸雅選手のハットトリックとなるトライで22-12と差を広げました。\n\n静岡は後半16分と20分に連続トライで26-22と逆転し、25分にもトライを加えて33-22としました。東京ベイは後半31分と40分にトライを返して1点差まで迫りましたが、40分のトライ後のゴールキックは決まらず、そのまま試合は終わりました。サンスポは静岡の日野剛志選手の逆転トライなどを伝えています。12日の開幕戦では前季王者の神戸がトヨタに敗れており、昨季上位勢が苦戦する立ち上がりとなっています。",
-          "sources": [
-            {
-              "name": "スポーツ報知",
-              "url": "https://hochi.news/articles/20261213-OHT1T51154.html"
-            },
-            {
-              "name": "サンスポ",
-              "url": "https://www.sanspo.com/article/20261213-EXY75WYXMRNVFHTZQMFMHW6ZYQ/"
-            },
-            {
-              "name": "リーグワン公式",
-              "url": "https://league-one.jp/schedule/"
-            }
-          ],
-          "publishedAt": "2026-12-13T16:33:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "imageUrl": "https://hochi.news/images/2026/12/13/20261213-OHT1I51251-C.jpg",
           "importance": 1
         }
       ]
