@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T20:40:00+09:00",
+  "updatedAt": "2026-12-16T21:04:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-2104",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T21:04:25+09:00",
+      "markets": "",
+      "highlight": "VW、中国開発の車載ソフトを欧州向けに検討　次世代EVは米リビアンとの共同開発を維持",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "VW、中国開発の車載ソフトを欧州向けに検討　次世代EVは米リビアンとの共同開発を維持",
+          "summary": "独フォルクスワーゲン（VW）は、中国で開発した車載ソフトウェア基盤を欧州向けの一部既存車種に使えるよう改修することを検討している。ロイターが16日、計画に詳しい関係者の話として報じた。独紙ハンデルスブラットも、中国の技術を欧州向けに調整する方針を報じた。\n\nロイターによると、改修で中国やインド、南米から一部車種を輸入できるようにする狙いがある。一方、欧州と北米向けの次世代EV基盤では、米リビアンと共同開発した技術を引き続き中心に据えるという。\n\nVWの電気自動車「ID.3」の資料写真（2021年7月。今回の採用車種を示すものではない）：Alexander Migl／CC BY-SA 4.0（加工なし）",
+          "publishedAt": "2026-12-16T18:19:18+09:00",
+          "topics": [
+            "software",
+            "mobility",
+            "china"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/autos-transportation/volkswagen-plans-adjust-its-china-made-car-software-european-market-source-says-2026-12-16/"
+            },
+            {
+              "name": "ハンデルスブラット",
+              "url": "https://www.handelsblatt.com/unternehmen/industrie/volkswagen-vw-macht-china-software-fit-fuer-europa/100278076.html"
+            },
+            {
+              "name": "写真：Alexander Migl／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.3_IMG_4953.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Volkswagen_ID.3_IMG_4953.jpg",
+          "id": "2026-12-16-2104-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-2040",
       "edition": "update",
