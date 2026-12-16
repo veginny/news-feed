@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T18:55:00+09:00",
+  "updatedAt": "2026-12-16T19:02:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,95 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1902",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T19:02:16+09:00",
+      "markets": "",
+      "highlight": "EU一般裁判所、エヌビディア買収の審査開始決定を取り消し",
+      "articles": [
+        {
+          "title": "EU一般裁判所、エヌビディア買収の審査開始決定を取り消し",
+          "category": "tech",
+          "topics": [
+            "ai",
+            "semiconductors"
+          ],
+          "publishedAt": "2026-12-16T17:41:00+09:00",
+          "summary": "欧州連合（EU）の一般裁判所は16日、米エヌビディアによるイスラエルのAIソフトウェア企業Run:aiの買収を巡り、欧州委員会が2024年に審査を引き受けた決定を取り消した。イタリアの競争当局が欧州委に審査を求めた際、必要な情報が伝わった日から15営業日の期限を過ぎていたと判断した。\n\n一方、売上高が通常の届出基準を下回る買収でも、国内法上の権限を持つ加盟国当局の要請があれば欧州委が審査できるとの見解を示した。欧州委は24年12月に取引を無条件で承認しており、判決は承認済みの買収自体には影響しない。\n\nEU司法裁判所の庁舎の資料写真（2026年9月）：FrDr／CC BY-SA 4.0（加工なし）",
+          "sources": [
+            {
+              "name": "EU司法裁判所",
+              "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/"
+            },
+            {
+              "name": "写真：FrDr／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg",
+          "id": "2026-12-16-1902-01",
+          "importance": 1
+        },
+        {
+          "title": "浜岡原発の耐震データ不正、株主が中部電に元取締役3人の提訴を請求",
+          "category": "business",
+          "topics": [
+            "energy"
+          ],
+          "publishedAt": "2026-12-16T17:51:00+09:00",
+          "summary": "中部電力は16日、浜岡原発の耐震データ不正を巡り、個人株主11人から元取締役3人を提訴するよう求める書面を受け取ったと発表した。株主は元取締役らに対して、同社に3160億円と遅延損害金を支払うよう求めている。\n\n株主側は、3、4号機の規制審査などで想定される地震の揺れを過小に抑えるための不正が行われ、取締役としての注意義務に違反したと主張した。中部電の監査等委員会は請求の内容を確認し、対応を検討するとしている。\n\n浜岡原発の資料写真（2010年5月）：E-190／CC BY-SA 3.0（加工なし）",
+          "sources": [
+            {
+              "name": "中部電力",
+              "url": "https://www.chuden.co.jp/publicity/press/1218852_3273.html"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2069431"
+            },
+            {
+              "name": "写真：E-190／CC BY-SA 3.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Hamaoka_NPP_201005.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hamaoka_NPP_201005.jpg",
+          "id": "2026-12-16-1902-02",
+          "importance": 1
+        },
+        {
+          "title": "立憲の羽田次郎氏ら参院議員5人が離党届、党は来週にも対応判断",
+          "category": "domestic",
+          "topics": [
+            "politics"
+          ],
+          "publishedAt": "2026-12-16T16:57:00+09:00",
+          "summary": "立憲民主党の羽田次郎参院議員ら5人は16日、党本部で田名部匡代幹事長に離党届を提出した。5人は小沢一郎元衆院議員のグループに所属し、羽田氏のほか青木愛、木戸口英司、森裕子、横沢高徳の各参院議員が名を連ねた。\n\nフジテレビによると、立憲は離党届を幹事長預かりとし、来週にも扱いを決める方針。年内の新党結成に向けた調整が報じられており、羽田氏は今後の行動について数日中に説明する考えを示した。\n\n国会議事堂の資料写真（2018年10月）：Kakidai／CC BY-SA 4.0（加工なし）",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://kumanichi.com/articles/2069403"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1172771"
+            },
+            {
+              "name": "写真：Kakidai／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:National_Diet_Building.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/National_Diet_Building.jpg",
+          "id": "2026-12-16-1902-03",
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1855",
       "edition": "update",
