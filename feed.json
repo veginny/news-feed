@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:40:30+09:00",
+  "updatedAt": "2026-12-16T22:06:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,100 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-2206",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T22:06:13+09:00",
+      "markets": "",
+      "highlight": "米5州、OpenAIなどAI大手8社を提訴　独立した安全審査を要求",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "米5州、OpenAIなどAI大手8社を提訴　独立した安全審査を要求",
+          "summary": "米ロードアイランド州やケンタッキー州など5州の司法長官は16日、OpenAI、Anthropic、グーグル、DeepSeekなど米中のAI企業8社をロードアイランド州の連邦地裁に提訴した。州側は、先端AIの開発や公開の進め方が子どもや公共の安全を脅かしていると主張した。\n\n訴状によると、州側は損害賠償ではなく、独立した専門家による安全性の監督なしに高リスクなAIモデルを開発・公開することを差し止めるよう求めている。裁判所が差し止めを命じたわけではなく、今後は州側の請求に対する裁判所の判断が焦点となる。\n\nロードアイランド州プロビデンスの連邦地裁の資料写真（2017年2月）：Kenneth Zirkel／CC BY-SA 4.0（加工なし）",
+          "publishedAt": "2026-12-16T21:47:23+09:00",
+          "topics": [
+            "ai",
+            "politics",
+            "us"
+          ],
+          "storyId": "us-states-frontier-ai-safety-suit",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Federal_Building_%28Providence%2C_Rhode_Island%29_2017.jpg",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
+            },
+            {
+              "name": "ワシントン・ポスト",
+              "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
+            },
+            {
+              "name": "写真：Kenneth Zirkel／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Federal_Building_(Providence,_Rhode_Island)_2017.jpg"
+            }
+          ],
+          "id": "2026-12-16-2206-01",
+          "importance": 1
+        },
+        {
+          "category": "tech",
+          "title": "Meta、米国の10代向け保護策を導入開始　2月にSNS利用を1日2時間へ",
+          "summary": "米Metaが、米国の10代の利用者向けにInstagramとFacebookの保護策を段階的に導入し始めたと、米メディアAxiosが16日に報じた。8月に米国の州・地域など52の司法長官と結んだ和解に基づく措置で、Metaは子どもの精神的な健康やプライバシーを害したとする主張を否定している。\n\n報道によると、2027年2月には両サービスを合計して1日2時間とする利用上限を標準設定にする。和解には深夜の利用を制限し、保護者が利用を管理する仕組みも強化する内容が含まれる。\n\nカリフォルニア州メンロパークのMeta本社キャンパスの資料写真（2019年9月）：Pi.1415926535／CC BY-SA 4.0（加工なし）",
+          "publishedAt": "2026-12-16T19:00:06+09:00",
+          "topics": [
+            "software",
+            "society",
+            "us"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG",
+          "sources": [
+            {
+              "name": "Axios（Yahoo Finance掲載）",
+              "url": "https://finance.yahoo.com/media-advertising/articles/meta-just-launched-teen-safety-100006506.html"
+            },
+            {
+              "name": "和解文書（ペンシルベニア州司法長官）",
+              "url": "https://www.attorneygeneral.gov/wp-content/uploads/2026-08-26-META-23-05448-ECF-572-1-Exhibit-1-MDL-Consent-Judgment-FINAL-Settlment-Agreement-Fully-Executed.pdf"
+            },
+            {
+              "name": "写真：Pi.1415926535／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Facebook_campus_in_Menlo_Park,_September_2019.JPG"
+            }
+          ],
+          "id": "2026-12-16-2206-02",
+          "importance": 1
+        },
+        {
+          "category": "tech",
+          "title": "AI向けデータ保護のCyera、10億ドル調達　評価額200億ドル",
+          "summary": "企業向けセキュリティーを手がけるCyeraは16日、シリーズHの資金調達で10億ドルを集め、企業評価額が200億ドルになったと明らかにした。ロイターによると、投資会社Cyberstartsが主導し、BlackstoneやGoldman Sachs Alternativesなども参加した。\n\n同社は、企業の機密データの所在を把握し、従業員やAIエージェントがその情報にアクセスできる範囲を管理する製品を提供している。調達資金は製品開発や海外展開、買収に充てる方針だ。",
+          "publishedAt": "2026-12-16T20:30:00+09:00",
+          "topics": [
+            "security",
+            "ai",
+            "startups"
+          ],
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/cybersecurity-company-cyera-valued-20-billion-latest-funding-round-2026-12-16/"
+            },
+            {
+              "name": "Forbes",
+              "url": "https://tollbit.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/"
+            },
+            {
+              "name": "CTech",
+              "url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme"
+            }
+          ],
+          "id": "2026-12-16-2206-03",
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-16-2140",
       "edition": "update",
@@ -12979,6 +13073,15 @@
     }
   ],
   "stories": [
+    {
+      "id": "us-states-frontier-ai-safety-suit",
+      "title": "米5州による先端AIの安全性をめぐる訴訟",
+      "summary": "米5州がOpenAIなど米中のAI企業8社を提訴した。独立した安全監督なしでの高リスクなAI開発・公開の差し止めを求めている。\n\nカバー資料写真：ロードアイランド州プロビデンスの連邦地裁（2017年2月）、Kenneth Zirkel／CC BY-SA 4.0（加工なし）。写真出典は関連記事に掲載。",
+      "category": "tech",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Federal_Building_%28Providence%2C_Rhode_Island%29_2017.jpg",
+      "articleCount": 1,
+      "updatedAt": "2026-12-16T21:47:23+09:00"
+    },
     {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
