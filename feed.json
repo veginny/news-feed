@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T01:45:00+09:00",
+  "updatedAt": "2026-12-17T02:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,72 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T02:00:01+09:00",
+      "markets": "",
+      "highlight": "Google、サイバー防御向けAI「Gemini Titanium」を発表",
+      "articles": [
+        {
+          "id": "2026-12-17-0200-01",
+          "category": "tech",
+          "title": "Google、サイバー防御向けAI「Gemini Titanium」を発表",
+          "summary": "米Googleは16日、サイバー防御に特化したAIモデル「Gemini Titanium」を発表した。一般には公開せず、既存の防御支援プログラムに設けた「Fairwind Beacon」を通じ、追加の審査と安全管理要件を満たす組織に提供する。\n\nモデルは、専門家によるソフトウェアの安全性評価や修正作業を支援する。Googleは外部研究者による短期間の評価で既存ソフトウェアの安全性上の問題が見つかったとしている。ただし、個別の発見内容は公表しておらず、すべての深刻度や影響範囲が独立に確認されたわけではない。\n\n米カリフォルニア州のGoogle本社の資料写真：David Nagle／CC BY-SA 4.0（加工なし）。",
+          "sources": [
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+            },
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2026/12/16/gemini-titanium/"
+            },
+            {
+              "name": "写真：David Nagle／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Outside_Googleplex_in_Mountain_View,_California.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T01:00:00+09:00",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Outside_Googleplex_in_Mountain_View%2C_California.jpg",
+          "topics": [
+            "tech",
+            "ai",
+            "security"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-17-0200-02",
+          "category": "tech",
+          "title": "AnthropicとArm、AIがロボットなどを扱う共通仕様の対応拡大へ",
+          "summary": "米Anthropicと英Armは16日、AIエージェントがセンサーやロボットなどの機器を扱うための共通仕様「Model Hardware Standard（MHS）」の対応拡大に向けた協業を発表した。MHSは研究プレビュー段階で、機器ごとに設定した安全上の制約の範囲で、異なる機器を共通の仕組みから操作できるようにする。\n\nArmは、複数の機器をまとめて扱う機能や、計算能力が限られたセンサーへの対応を共同開発している。Anthropicによると、Universal Robotsは協働ロボットで検証しており、AWSはAIエージェントの開発ツールに対応機能を追加する。両社と米研究機関HHMIジャネリアは、仕様のオープンソース化を準備している。\n\n米サンフランシスコのAnthropicオフィスを訪問したピーター・カイル英閣僚（右）の資料写真（2024年）：Alecsandra Dragoi／英科学・イノベーション・技術省、CC BY 2.0（加工なし）。",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+            },
+            {
+              "name": "Arm",
+              "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"
+            },
+            {
+              "name": "写真：Alecsandra Dragoi／英科学・イノベーション・技術省、CC BY 2.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T00:50:43+09:00",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
+          "topics": [
+            "tech",
+            "ai",
+            "semiconductors"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0145",
       "edition": "update",
