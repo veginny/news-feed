@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T00:03:03+09:00",
+  "updatedAt": "2026-12-17T00:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0045",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T00:45:00+09:00",
+      "markets": "",
+      "highlight": "ロシア、サハリン1のエクソン旧権益の売却期限を2028年に再延長",
+      "articles": [
+        {
+          "category": "business",
+          "title": "ロシア、サハリン1のエクソン旧権益の売却期限を2028年まで延長　延長は3回目",
+          "summary": "ロシアのプーチン大統領は16日、極東の石油・天然ガス開発事業「サハリン1」で米エクソンモービルが持っていた権益の売却期限を1年延ばし、2028年1月1日とする大統領令に署名しました。大統領令はロシアの法令公開サイトで同日公表されました。ロイター通信とモスクワ・タイムズが報じています。\n\nエクソンは権益30%を持ち事業を運営していましたが、2022年のロシアによるウクライナ侵攻後に撤退を表明しました。ロシアは同年10月、国営ロスネフチの子会社が管理する新しい運営会社に事業を移し、エクソンの権益はロシア企業に売却するよう定めました。売却期限の延長は2026年、2027年に続いて3回目です。事業には日本のサハリン石油ガス開発（SODECO）とインドのONGCビデシュも参加しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343532"
+            },
+            {
+              "name": "The Moscow Times",
+              "url": "https://www.themoscowtimes.com/2026/12/16/russia-again-extends-deadline-to-sell-exxons-former-stake-in-sakhalin-1-a812542"
+            }
+          ],
+          "publishedAt": "2026-12-16T23:44:00+09:00",
+          "topics": [
+            "energy",
+            "diplomacy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/8/1200x/img_88896cc54996962620d74b9a6edaf9a550785.jpg",
+          "id": "2026-12-17-0045-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0003",
       "edition": "update",
@@ -12980,42 +13013,6 @@
             "sports"
           ],
           "imageUrl": "https://hochi.news/images/2026/12/13/20261213-OHT1I51251-C.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-0010",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T00:10:00+09:00",
-      "markets": "",
-      "highlight": "神奈川・逗子市長選、元市議の高野毅氏が初当選　投票率は46.36%",
-      "articles": [
-        {
-          "id": "2026-12-14-0010-01",
-          "category": "domestic",
-          "title": "神奈川・逗子市長選、元市議の高野毅氏が初当選　新人4人の争い、投票率は46.36%で過去2番目の低さ",
-          "summary": "神奈川県逗子市長選は13日に投開票され、無所属新人で元市議の高野毅氏（54）が初当選を確実にしました。産経ニュースによると、得票は高野氏が9807票、元市議の菊池俊一氏（56）が6327票、元市議の加藤秀子氏（63）が5590票、医療法人理事長の田宮秀次郎氏（76）が548票でした。いずれも無所属の新人4人による争いでした。\n\n投票率は46.36%で、前回2022年の51.07%を4.71ポイント下回り、朝日新聞によると1984年以降で2番目の低さです。神奈川新聞などによると、高野氏は退任する桐ケ谷覚市長の路線を引き継ぐ立場で、堅実な財政運営や自治体間の広域連携による事業費の削減、不登校の児童へのサポートなどを訴えました。菊池氏は総合病院の誘致、加藤氏は50億円の財源創出を掲げていました。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-A5JJPDPFGNOUDEYDB3QZGY2V64/"
-            },
-            {
-              "name": "神奈川新聞（カナロコ）",
-              "url": "https://www.kanaloco.jp/news/government/electiondata/article-1328553.html"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDF3R4QVDFULOB013M.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T23:20:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/DYHDT7ULD5C2PFPQNR7WFVZVRI.jpg?auth=77a86cbd9d23cce45b5a8f1581028e46099c9327647d6c5c16947c6eeeedb68a&quality=50&focal=639%2C318&width=1200&height=675",
           "importance": 1
         }
       ]
