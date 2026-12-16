@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T15:42:36+09:00",
+  "updatedAt": "2026-12-16T16:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,97 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1600",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T16:00:00+09:00",
+      "markets": "",
+      "highlight": "日経平均は165円安の5万8033円　朝の1394円安から下げ幅縮小",
+      "articles": [
+        {
+          "title": "日経平均は165円安の5万8033円　朝の1394円安から下げ幅縮小",
+          "category": "markets",
+          "topics": [
+            "stocks"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "publishedAt": "2026-12-16T15:30:00+09:00",
+          "summary": "16日の東京株式市場で、日経平均株価の終値は前日比165円10銭安の5万8033円11銭だった。朝方には5万6803円63銭まで下げ、下げ幅が1394円を超えた。\n\n海外ではAI関連株の先行きや米国の追加利上げへの警戒から、アジア株にも売りが広がった。日経平均は午後に一時プラスに転じたものの、終値では前日を0.28％下回った。\n\n東京証券取引所の資料写真：Lombroso／CC BY-SA 4.0（加工なし）",
+          "id": "2026-12-16-1600-01",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tokyo_Stock_Exchange_Main_Building%2C_at_Nihonbashi-Kabutocho%2C_Chuo%2C_Tokyo_%282019-01-02%29_01.jpg",
+          "sources": [
+            {
+              "name": "日本経済新聞社（日経平均プロフィル）",
+              "url": "https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225"
+            },
+            {
+              "name": "ロイター（Euronext配信）",
+              "url": "https://live.euronext.com/en/financial-news/asian-stocks-struggle-worries-over-ai-trade-us-rate-hikes-weigh"
+            },
+            {
+              "name": "東京証券取引所の資料写真：Lombroso／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building%2C_at_Nihonbashi-Kabutocho%2C_Chuo%2C_Tokyo_%282019-01-02%29_01.jpg"
+            }
+          ]
+        },
+        {
+          "title": "HSBC、中国・交通銀行株の会計処理変更で自己資本85億ドル減へ",
+          "category": "business",
+          "topics": [
+            "stocks",
+            "china"
+          ],
+          "publishedAt": "2026-12-16T13:37:00+09:00",
+          "summary": "英金融大手HSBCは16日、中国の交通銀行への出資について、2027年1月1日から時価を反映する公正価値で評価すると発表した。同社の試算では、9月末時点の数値を基にした場合、連結ベースの株主資本は85億ドル減る。\n\n従来の減損とは異なり、減額は損益計算書を通さず、貸借対照表の資本に直接反映する。HSBCは、自己資本比率への影響は限定的で、2027年と2028年の配当や現在の財務目標は変更しないとしている。\n\nロンドンのHSBC拠点の資料写真：TraumaTractor／CC BY-SA 4.0（加工なし）",
+          "id": "2026-12-16-1600-02",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/8-Canada-Square.jpg",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/finance/hsbc-write-down-85-billion-equity-change-bocom-accounting-2026-12-16/"
+            },
+            {
+              "name": "経済通（ET Net）",
+              "url": "https://mpf.etnet.com.hk/www/eng/news/news-article.php?ad_step=2&category=push&newsid=20261216500&section=categorized"
+            },
+            {
+              "name": "ロンドンのHSBC拠点の資料写真：TraumaTractor／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:8-Canada-Square.jpg"
+            }
+          ]
+        },
+        {
+          "title": "週刊新潮のコラム巡る訴訟、筆者と書籍出版社に55万円の賠償命令",
+          "category": "domestic",
+          "topics": [
+            "society",
+            "culture"
+          ],
+          "publishedAt": "2026-12-16T13:18:35+09:00",
+          "summary": "東京地裁は16日、週刊新潮に掲載されたコラムをめぐる訴訟で、執筆者の高山正之氏と、コラムを収録した書籍の出版社ワックに計55万円の賠償を命じた。作家の深沢潮氏は、2025年7月のコラムでペンネームの使用を否定する内容などを書かれ、名誉感情を侵害されたとして計660万円を求めていた。\n\n高山氏とワック側は、侮辱には当たらないと反論していた。週刊新潮の発行元の新潮社は掲載を謝罪して連載を終了しており、今回の訴訟の被告には含まれていない。\n\n東京地裁などが入る庁舎の資料写真：Kakidai／CC BY-SA 4.0（加工なし）",
+          "id": "2026-12-16-1600-03",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tokyo_Court_Complex_Building.jpg",
+          "sources": [
+            {
+              "name": "毎日新聞",
+              "url": "https://home.kingsoft.jp/amp/news/news/mainichi/20261215k0000m040282000c"
+            },
+            {
+              "name": "共同通信（提訴時の報道）",
+              "url": "https://news.jp/i/1386984712230912573"
+            },
+            {
+              "name": "東京地裁などが入る庁舎の資料写真：Kakidai／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Court_Complex_Building.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1542",
       "edition": "update",
@@ -13144,6 +13235,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連株の先行きと米国の追加利上げへの警戒が、米国やアジアの株式市場に広がっている。15日の米国株はダウ平均が786ドル安と5営業日続落し、年初来で下落に転じた。16日の日経平均は一時1394円超下げたが、終値では165円安の5万8033円まで持ち直した。",
+      "category": "markets",
+      "updatedAt": "2026-12-16T15:30:00+09:00",
+      "articleCount": 16,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "g20-miami-2026",
       "title": "マイアミG20首脳会議と各国の個別会談",
       "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
@@ -13169,15 +13269,6 @@
       "updatedAt": "2026-12-16T09:38:00+09:00",
       "articleCount": 11,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連の資金調達への懸念やFRBの追加利上げ観測から、米国や日本などで株安が続いています。15日の東京市場では日経平均が485円安の5万8198円で取引を終えました。同日の米国株はダウ平均が786ドル安と5日続落して年初来でマイナスに転じ、オラクルが急伸した一方、エヌビディアは10月上旬の高値から約5割下がっています。",
-      "category": "markets",
-      "updatedAt": "2026-12-16T09:05:00+09:00",
-      "articleCount": 15,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "iran-war-hormuz-oil",
