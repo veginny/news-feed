@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T13:41:00+09:00",
+  "updatedAt": "2026-12-16T14:04:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,103 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1404",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T14:04:30+09:00",
+      "markets": "",
+      "highlight": "米中首脳、台湾や日本について意見交換　中国側は半導体協力で一致と報道",
+      "articles": [
+        {
+          "title": "米中首脳、台湾や日本について意見交換　中国側は半導体協力で一致と報道",
+          "category": "world",
+          "topics": [
+            "us",
+            "china",
+            "diplomacy"
+          ],
+          "publishedAt": "2026-12-16T13:56:22+09:00",
+          "storyId": "g20-miami-2026",
+          "summary": "米国のトランプ大統領と中国の習近平国家主席は15日夜、米フロリダ州でG20首脳会議の閉幕後に会談した。中国国営メディアによると、両首脳は台湾や日本、北朝鮮をめぐる問題について意見を交わした。\n\n新華社は、トランプ氏が中国への半導体輸出を増やす用意があると述べ、両首脳が半導体分野の協力で一致したと伝えた。TBSが報じた時点で、米側は会談の詳細を公表しておらず、対象となる半導体や実施時期は明らかになっていない。\n\n米中首脳の資料写真（2019年、大阪）：米ホワイトハウス／Shealah Craighead、パブリックドメイン（加工なし）",
+          "id": "2026-12-16-1404-01",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/President_Trump_at_the_G20_%2848162296741%29.jpg",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3161143?display=1"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/8c93a32c9f9637ec74d31b4d4e047150"
+            },
+            {
+              "name": "米中首脳の資料写真（2019年、大阪）：米ホワイトハウス／Shealah Craighead、パブリックドメイン",
+              "url": "https://commons.wikimedia.org/wiki/File:President_Trump_at_the_G20_%2848162296741%29.jpg"
+            }
+          ]
+        },
+        {
+          "title": "政府、EVの重量税を最大年9400円加算する案　2028年5月から",
+          "category": "domestic",
+          "topics": [
+            "mobility",
+            "politics"
+          ],
+          "publishedAt": "2026-12-16T13:16:55+09:00",
+          "summary": "政府は16日、電気自動車（EV）の自動車重量税に車重に応じた加算を設ける案を自民党の税制調査会に示した。乗用EVは年4200〜9400円を加算し、軽EVは一律で年3000円とする。プラグインハイブリッド車（PHV）の加算額はEVの半分とする方針だ。\n\n2028年5月以降の車検から適用し、新車購入後の最初の車検では加算を免除する。政府・与党は今週中にもまとめる税制改正大綱に盛り込む見通しだ。\n\n電気自動車の資料写真：TTTNIS／CC0 1.0（加工なし）",
+          "id": "2026-12-16-1404-02",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/2022_Toyota_bZ4X.jpg",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3160917?display=1"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://news.livedoor.com/article/detail/33069801/"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://news.mixi.jp/view_news.pl?from=recent_list&id=9070149&media_id=4"
+            },
+            {
+              "name": "電気自動車の資料写真：TTTNIS／CC0 1.0",
+              "url": "https://commons.wikimedia.org/wiki/File:2022_Toyota_bZ4X.jpg"
+            }
+          ]
+        },
+        {
+          "title": "日本製紙、熊本・八代工場の約310人に配置転換案　地震で被災",
+          "category": "business",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "publishedAt": "2026-12-16T11:27:00+09:00",
+          "summary": "日本製紙が、7月の熊本地震で被災した八代工場の従業員の約8割に当たる約310人を、全国の拠点に配置転換する案を労働組合に示したと共同通信が16日に報じた。旭川、石巻、岩国の工場や東京の本社などに約900の受け入れ枠を確保し、年内にも面談を始めるという。\n\n同社は11月に八代工場の印刷・情報用紙とパルプの生産を終了し、被災した設備を再稼働させないと発表していた。共同通信によると、来年3月末までに異動先を決める方向で、退職を希望する人の再就職も熊本県などと連携して支援する。\n\n日本製紙八代工場の資料写真（2026年8月）：Editor0206／CC0 1.0（加工なし）",
+          "id": "2026-12-16-1404-03",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Paper_mill_chimney_damaged_by_the_earthquake.JPG",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2069267"
+            },
+            {
+              "name": "日本製紙（適時開示）",
+              "url": "https://www2.jpx.co.jp/disc/38630/140120261106567448.pdf"
+            },
+            {
+              "name": "日本製紙八代工場の資料写真（2026年8月）：Editor0206／CC0 1.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Paper_mill_chimney_damaged_by_the_earthquake.JPG"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1341",
       "edition": "update",
@@ -12909,64 +13006,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1345",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T13:45:00+09:00",
-      "markets": "",
-      "highlight": "山梨・甲府の養豚場で豚熱を確認、子豚約650頭を殺処分へ",
-      "articles": [
-        {
-          "id": "2026-12-13-1345-01",
-          "category": "domestic",
-          "title": "山梨・甲府市の養豚場で豚熱を確認、約1600頭のうち子豚約650頭を15日までに殺処分へ　県内では2021年8月以来、国内110例目",
-          "summary": "山梨県は13日、甲府市の養豚場で豚熱（CSF）の患畜が確認されたと発表しました。農林水産省によると、国内では110例目で、飼養頭数は約1600頭です。産経ニュースによると、県は約650頭を15日までに選択的殺処分とし、感染状況を確認したうえで追加の処分を検討します。県内の養豚場での確認は2021年8月以来です。\n\n経過は、10日に県がワクチン接種の効果を確認する血液検査で感染の疑いを見つけ、11日の県家畜保健衛生所の遺伝子検査で陽性となり、農研機構動物衛生研究部門の精密検査で13日に患畜と確定しました。県は特定家畜伝染病対策本部を、農水省は防疫対策本部を開き、殺処分や焼埋却などの防疫措置を進めます。国は疫学調査チームを派遣して感染経路を調べます。豚熱は豚とイノシシの病気で、人には感染せず、感染した肉を食べても人体に影響はないと、県と農水省は説明しています。長崎幸太郎知事は「正確な情報に基づいて冷静に対応してほしい」と呼びかけました。現場周辺では、まん延防止のため取材の自粛も求められています。",
-          "sources": [
-            {
-              "name": "農林水産省",
-              "url": "https://www.maff.go.jp/j/press/syouan/douei/261213.html"
-            },
-            {
-              "name": "山梨県畜産課",
-              "url": "https://www.pref.yamanashi.jp/chikusan/261212butanetsu.html"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-JGXHTTEWUZIZHDTUOGIV5JCBDQ/"
-            }
-          ],
-          "publishedAt": "2026-12-13T08:21:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/LLKYJUXVMVHLHHFGQQYMG24EJI.jpg?auth=7517093f4219cd6cbc603c3e087c88df78ca4915d100968582f0691a2adc3cd1&quality=50&focal=635%2C307&width=1200&height=675",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1345-02",
-          "category": "domestic",
-          "title": "全中駅伝男子、群馬の木瀬が2連覇　57分15秒（速報値）で史上4校目、4区の主将・大澤翼が区間賞で首位奪取",
-          "summary": "滋賀県の希望が丘文化公園で13日に開かれた第34回全国中学校駅伝の男子（6区間18km）で、群馬の木瀬中が57分15秒（速報値）で優勝し、2連覇を果たしました。月陸Onlineによると、男子の連覇は史上4校目です。2度目の出場だった木瀬は、1区の木村亮太選手（3年）が12位で出ると、2区の泉琥太朗選手（3年）が8人を抜いて4位に上がり、3区では1年生の大澤翔選手が先頭集団で2位につなぎました。\n\n4区では兄でキャプテンの大澤翼選手（3年）が区間賞の走りで首位に立ち、29秒差のリードをつくりました。日刊スポーツによると、その後は岩本慧、井上結翔の両2年生選手がトップを守り切りました。前回大会で優勝を経験したのは大澤翼選手だけだったと伝えられています。",
-          "sources": [
-            {
-              "name": "月陸Online（月刊陸上競技）",
-              "url": "https://www.rikujyokyogi.co.jp/archives/225239"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/sports/athletics/news/202612130000467.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T13:12:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13176,6 +13215,15 @@
   ],
   "stories": [
     {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "category": "world",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+      "updatedAt": "2026-12-16T13:56:22+09:00",
+      "articleCount": 30
+    },
+    {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡し、防衛省は隊員の私的活動を巡る特別防衛監察を指示した。最初の報告が実態と異なり首相への報告も約2か月半なかったとして、野党からは文民統制に関わる問題だと全容解明を求める声が出ている。荒井陸上幕僚長は15日、報道まで防衛大臣に直接報告しなかったのは「私の判断」だったと説明し、高市首相は16日（日本時間）の会見で、事実を解明して厳正に対処するとともに、報告の在り方を含め防衛省は反省すべきだと述べた。",
@@ -13201,15 +13249,6 @@
       "updatedAt": "2026-12-16T09:05:00+09:00",
       "articleCount": 15,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、日本の提案を踏まえた重要鉱物の不要な輸出規制の回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。ブラジルは気候変動などが抜け落ちているとして宣言を承認しないと表明しました。閉幕後には高市首相とトランプ大統領の会談が行われ、米中首脳の会談も始まりました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "category": "world",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T08:43:00+09:00",
-      "articleCount": 29
     },
     {
       "id": "iran-war-hormuz-oil",
