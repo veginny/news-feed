@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T16:00:00+09:00",
+  "updatedAt": "2026-12-16T16:40:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,107 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T16:40:00+09:00",
+      "markets": "日経平均は165円安の5万8033円で続落。ドル円は午後3時時点で162円付近とやや円安に。",
+      "highlight": "南鳥島沖の海底レアアース、2031年から商用生産目指す　高市首相が表明",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "南鳥島沖の海底レアアース、2031年から商用生産目指す　高市首相が表明",
+          "summary": "高市首相は16日、Xへの投稿で、小笠原諸島・南鳥島周辺の海底にあるレアアース（希土類）について、2031年から商用利用できる形での生産開始を目指すと表明しました。投資枠を活用して生産システムを構築し、事業化に向けてコストを大幅に下げる方針で、同志国との協力のあり方も検討するとしています。\n\n政府の有識者会議は同日、2030年代前半に産業規模での生産開始を目指し、採掘方法やコスト削減のあり方を検討していくことになりました。会議では経済安全保障の観点からの体制整備や採算性の向上が議論され、21日と22日にも開かれる予定です。海外企業との協力は、既存技術を取り込める利点と技術が途絶えるリスクの両面から、今後の検討課題とされています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92448"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343481"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:02:00+09:00",
+          "topics": [
+            "energy",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92448/20261216de92448_E0000280736_1_l.jpg",
+          "id": "2026-12-16-1640-01"
+        },
+        {
+          "category": "business",
+          "title": "11月の訪日客362万人、11月として過去最高　韓国は年累計で初の1000万人超",
+          "summary": "日本政府観光局（JNTO）は16日、11月の訪日外国人客数が前年同月比3.0%増の362万3300人だったと発表しました。11月として過去最高で、紅葉シーズンの旅行や、東南アジアなどで祝日に合わせて来日する人が多かったとされます。\n\n国・地域別では韓国が96万7700人（17.4%増）、台湾が60万0700人（10.8%増）、米国が32万3000人（6.8%増）でした。韓国は11月までの累計が約1026万人となり、1つの国・地域から年間1000万人を超えるのは初めてです。一方、中国は34万0400人と39.5%減り、低迷が続いています。1〜11月の累計は前年同期比2.0%減の約3826万人です。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17137784"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343487"
+            },
+            {
+              "name": "旅行新聞",
+              "url": "https://www.ryoko-net.co.jp/?p=177140"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:15:00+09:00",
+          "topics": [],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/4/1200x/img_e492b21aa92be16d608d4ab9dcc1555888926.jpg",
+          "id": "2026-12-16-1640-02"
+        },
+        {
+          "category": "world",
+          "title": "パキスタン南西部で武装勢力が襲撃、民間人10人と兵士1人死亡　分離主義勢力が犯行声明",
+          "summary": "パキスタン軍によると、南西部バロチスタン州グワダル地区のパスニで15日、武装勢力による襲撃があり、民間人10人と兵士1人が死亡しました。将校を含む治安要員4人と民間人3人がけがをし、銃撃戦と掃討作戦で襲撃者6人が死亡したとしています。\n\n分離主義武装勢力の「バロチ解放戦線（BLF）」が犯行声明を出し、パスニにある海軍・沿岸警備隊の本部を襲撃したと主張しています。同勢力は数日前、カナダの鉱山大手バリックのレコディク銅・金鉱山も襲撃していました。軍は「インドが支援する勢力」による攻撃だと主張し、掃討作戦を続けるとしています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343480"
+            },
+            {
+              "name": "Pakistan Today",
+              "url": "https://www.pakistantoday.com.pk/2026/12/16/11-killed-in-pasni-militant-attack-as-security-forces-eliminate-six-assailants"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:05:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/f/1200x/img_6fda60cb50f29b8c399ceb63c4e97319112047.jpg",
+          "id": "2026-12-16-1640-03"
+        },
+        {
+          "category": "markets",
+          "title": "英国の11月消費者物価は3.6%上昇で横ばい　予想下回る、ガソリン値下がり",
+          "summary": "英国家統計局（ONS）が16日発表した11月の消費者物価指数（CPI）は前年同月比3.6%の上昇で、10月から横ばいでした。市場予想の3.7%を下回りました。エネルギーや食品などを除くコア指数も2.8%で、前月と同じでした。\n\nガソリンなど自動車燃料が前月比3.7%下がり、2年余りで最大の下落となった一方、一部の小売店が値引きを控えたことで衣料品は上がりました。食品の前年比の伸びは3月以来初めて拡大しました。英中央銀行（イングランド銀行）は11月、物価上昇率が2027年4〜6月期に5%でピークを迎えるとの見通しを示しています。",
+          "sources": [
+            {
+              "name": "Yahoo News UK（PA）",
+              "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
+            },
+            {
+              "name": "MoneyWeek",
+              "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:00:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/5ae5737bb9fc2c8218b7973f848339319d02bac75e7b362fb6bc8cf5f9729f32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpa_viral_news_uk_120%2F47cb050414f532536c552806ce977223.jpg",
+          "id": "2026-12-16-1640-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1600",
       "edition": "update",
@@ -12754,278 +12855,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T16:40:00+09:00",
-      "markets": "",
-      "highlight": "クルーズ船「飛鳥II」、相模湾で発電機室から出火し一時漂流　1341人にけがなし、13日の出航は中止",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "クルーズ船「飛鳥II」、相模湾で発電機室から出火し一時漂流　1341人にけがなし、13日の出航は中止",
-          "summary": "横須賀海上保安部は13日、大型クルーズ船「飛鳥II」が12日午後9時40分ごろ、神奈川県藤沢市の江の島から南西約24キロの海上でエンジンが使えなくなり、相模湾で一時漂流したと発表しました。運航する郵船クルーズによると、主発電機のある室内から出火して一部の電源が使えなくなり、乗員の消火で鎮火しました。13日午前5時10分ごろにエンジンが復旧し、船は自力で横浜港へ向かいました。乗客832人と乗組員509人の計1341人にけがはなく、油の流出も確認されていないということです。\n\n同社は13日に横浜から予定していた出航を中止するとしています。出火の原因は海上保安部などが調べています。",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/national/incident/20261213-GYT1T00102/"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_economy/articles/000554872.html"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90727"
-            }
-          ],
-          "publishedAt": "2026-12-13T10:25:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "id": "2026-12-13-1640-01",
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261213-GYT1I00104-1.jpg?type=ogp",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "京都駅南のイオンモールKYOTOで不審物、一時避難誘導と交通規制　けが人なく、午後4時過ぎに規制解除",
-          "summary": "13日午後、京都市南区のイオンモールKYOTOの敷地内で不審物が見つかり、京都府警が周辺の交通を規制して客らの避難誘導にあたりました。JX通信社の情報収集では、府警の爆発物処理班が出動する様子が確認されたと伝えられています。\n\n京都新聞によると、京都市消防局はけが人はないとみており、午後4時過ぎに規制はすべて解除されました。館内では「封鎖中の区画がある」との放送もありましたが、現時点で不審物の中身や、事件性の有無についての警察の発表は確認できていません。現場は京都駅の南側で、日曜の午後で多くの買い物客が訪れていました。",
-          "sources": [
-            {
-              "name": "京都新聞",
-              "url": "https://www.kyoto-np.co.jp/articles/-/1843638"
-            },
-            {
-              "name": "FNNプライムオンライン（関西テレビ）",
-              "url": "https://www.fnn.jp/articles/-/1170554"
-            },
-            {
-              "name": "NewsDigest（JX通信社）",
-              "url": "https://newsdigest.jp/news/1c015fc9-9650-405d-a376-a25030b92787"
-            }
-          ],
-          "publishedAt": "2026-12-13T15:07:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "id": "2026-12-13-1640-02",
-          "imageUrl": "https://kyoto-np.ismcdn.jp/mwimgs/0/2/1200wm/img_023dad32f976bb9e7f299f0e034960e21635289.jpg",
-          "importance": 1
-        },
-        {
-          "category": "tech",
-          "title": "メタ、14日からWhatsAppで汎用AIアシスタントを禁止　英当局は調査開始、米新興「Instinct」は欧州などでのみ継続",
-          "summary": "メタは12月14日から、WhatsApp Business APIで「汎用AIアシスタント」を使うことを認めない方針です。メタの広報はEngadgetに「汎用AIアシスタントはWhatsApp Business APIの利用が認められていない」と説明しました。個人向けAIエージェントを提供する米新興企業Instinctの創業者は、同社のサービスは欧州、ブラジル、トルコでは引き続きWhatsAppで使えるが、それ以外の多くの国では使えなくなるとXで明らかにしました。\n\nこの措置をめぐっては規制当局が動いています。英競争・市場庁（CMA）は9日、メタが競合のAIエージェントを締め出す一方で自社のAIを推していることが支配的地位の乱用にあたるかどうかの調査を始めたと発表しました。欧州委員会も今年、第三者のAIチャットボットを認めるようメタに命じています。メタは英当局に対し、WhatsApp Business APIはこうしたチャットボットの主要な流通経路ではないと反論しています。禁止は14日に始まるため、対象サービスは他のチャット経路などへの移行を求められます。",
-          "sources": [
-            {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
-            },
-            {
-              "name": "英CMA（GOV.UK）",
-              "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/britain-meta-ai-agents-chatbots-b3d5b051e1e6bf8b2bc9a96da98e96a0"
-            }
-          ],
-          "publishedAt": "2026-12-11T07:50:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "id": "2026-12-13-1640-03",
-          "imageUrl": "https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg",
-          "importance": 1
-        },
-        {
-          "category": "tech",
-          "title": "『Path of Exile 2』が正式版1.0に　アーリーアクセスを終了し基本プレイ無料、第5・第6幕と新クラスを追加",
-          "summary": "Grinding Gear Games（GGG）は日本時間12日、アクションRPG『Path of Exile 2』をアーリーアクセスから正式版1.0に移行しました。PC、PS5、Xbox Series X|S、macOSで基本プレイ無料のクライアントが利用でき、物語の第5幕と第6幕、新クラス2種と3つのアセンション（上位職）、新リーグ「Conquerors of Wraeclast」が加わりました。\n\nGGGによると、プレイヤーは10クラスから選べ、26のアセンションクラスと6つのエンドゲームの物語が用意されています。大規模なバランス調整も含まれ、開始に合わせてTwitchドロップや新しい支援者パックも公開されました。本作は2024年12月にアーリーアクセスが始まっており、約2年を経ての正式リリースです。",
-          "sources": [
-            {
-              "name": "RPG Site",
-              "url": "https://www.rpgsite.net/news/21936-path-of-exile-2-now-available-free-to-play-1-0-download"
-            },
-            {
-              "name": "Steam News（GGG）",
-              "url": "https://store.steampowered.com/news/app/2694490/view/698779962638862661"
-            }
-          ],
-          "publishedAt": "2026-12-12T01:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "id": "2026-12-13-1640-04",
-          "imageUrl": "https://images.rpgsite.net/articles/thumbnail/a3ecf1c/21936/original/path-of-exile-2-full-release-free-download.png",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-1610",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T16:10:00+09:00",
-      "markets": "日経平均は週間3.97%安の5万7564円、ドル円は161円台",
-      "highlight": "全日空で不正アクセス、ANAカーゴは国内貨物の受け付けを全面停止　日本郵便・ヤマトも一部で配達遅れ",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "全日空で不正アクセス、ANAカーゴは国内貨物の受け付けを全面停止　日本郵便・ヤマトも一部で配達遅れ",
-          "summary": "全日本空輸は13日、不正アクセスによる被害を防ぐ予防的措置として、会員情報に基づきオンラインで航空券の予約などができるサービスを12日午前から停止していることを明らかにしました。共同通信によると、運航への影響は出ていません。\n\nANAカーゴの公式発表では、システム不具合を調べた結果、一部システムで不正アクセスの試みが確認されたとして、国内貨物システム「ANA FLY CARGO!」「ANA My Cargo」の利用を一時停止しています。全空港で貨物の予約・受託を全面停止中で、すでに受託した貨物の一部は予定便に搭載できず各空港に滞留しているといいます。共同通信は、日本郵便やヤマト運輸、佐川急便が一部の荷物の配達に遅れが出る見込みと明らかにしたと伝えました。ANAカーゴは、サービス再開時にウェブサイトで知らせるとしています。",
-          "sources": [
-            {
-              "name": "ANA Cargo（公式発表）",
-              "url": "https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html"
-            },
-            {
-              "name": "南日本新聞（共同通信配信）",
-              "url": "https://373news.com/news/national/flash/list"
-            },
-            {
-              "name": "日本郵便",
-              "url": "https://www.post.japanpost.jp/newsrelease/pressrelease/021014492328.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T15:57:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "id": "2026-12-13-1610-01",
-          "imageUrl": "https://www.post.japanpost.jp/assets/images/ogp.jpg",
-          "storyId": "ana-mileage-outage-dec-2026",
-          "importance": 2
-        },
-        {
-          "category": "world",
-          "title": "G20首脳会議が14日開幕　米は議題を経済成長・エネルギー・AIに絞る、15日に米中首脳会談の見通し",
-          "summary": "米フロリダ州マイアミ近郊で14〜15日、20カ国・地域（G20）首脳会議が開かれます。議長国の米国は、規制緩和による経済成長、エネルギー供給、AIなど先端技術を主要議題に絞りました。ホワイトハウスのケリー副報道官は12日、「米国はG20を本来の使命に戻している」と記者団に語ったと産経新聞が伝えています。\n\n時事通信によると、トランプ大統領と中国の習近平国家主席は会議に合わせて今年4回目の会談を行う見通しで、来年1月10日が期限の貿易戦争の「休戦」延長が焦点です。朝日新聞は、イラン情勢やウクライナ問題、気候変動対策は公式議題の柱になっていないと報じました。時事通信は、米中の対立などから首脳宣言の採択は難航が予想されると伝えています。日本からは高市首相が出席し、共同通信によると、トランプ氏はプーチン露大統領もオンラインで参加すると12日に語りました。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-UN3N57XXJ5JXBOGD2EIS3REMBQ/"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121200446"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDD6J3JVDDUHBI02WM.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T14:55:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "china"
-          ],
-          "id": "2026-12-13-1610-02",
-          "imageUrl": "https://www.sankei.com/resizer/v2/PMG37G4O7ZNCHLC5SMMZDZUI74.jpg?auth=05fe5a86b8a183556631782702671383c42bc4ff2f8ac664c3a112843881fb4e&quality=50&focal=1275%2C962&width=1200&height=675",
-          "storyId": "g20-miami-2026",
-          "importance": 1
-        },
-        {
-          "category": "markets",
-          "title": "日経平均は週間約4%安、18日に日銀会合　ドル円は161円台、介入警戒続く",
-          "summary": "11日の日経平均株価は前日比2249円43銭（3.76%）安の5万7564円61銭で取引を終え、週間では2380円12銭（3.97%）安と3週ぶりに下落しました。AI関連投資の資金面への懸念や米金利の高止まりが意識されたと各社は伝えています。TOPIXは3779.24でした。\n\nドル円は11日のニューヨークで161円37銭で引け、週間では3週連続で上昇しました。OANDA証券によると、FOMCが0.25%の利上げを決め、2027年末の政策金利見通しの中央値を4.6%に引き上げたことなどが背景で、11日には一時161円74銭と7月30日以来の高値をつけました。片山財務相は11日、必要な場合はちゅうちょなく果断な措置をとると述べたと報じられています。\n\n来週は14日に日銀短観、17〜18日に日銀の金融政策決定会合があり、政策金利を1.25%から1.5%に引き上げるとの見方が強まっています（OIS市場の織り込みは約97%）。12月の会合で利上げが決まれば、年3回の利上げとなります。",
-          "sources": [
-            {
-              "name": "OANDA証券",
-              "url": "https://www.oanda.jp/lab-education/market_news/weekly-usdjpy-20261213/"
-            },
-            {
-              "name": "Alumina モーニングブリーフィング",
-              "url": "https://alumina-ai.jp/morning/"
-            },
-            {
-              "name": "Fisco（investing.com）",
-              "url": "https://jp.investing.com/news/forex-news/article-1788243"
-            }
-          ],
-          "publishedAt": "2026-12-13T08:43:00+09:00",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "storyId": "boj-hike-yen-weakness",
-          "id": "2026-12-13-1610-03",
-          "imageUrl": "https://storage.googleapis.com/oanda-prod-asne1-oj-jp-wordpress/2026/12/weekly-usdjpy-20261213-20261213083215.png",
-          "importance": 2
-        },
-        {
-          "category": "tech",
-          "title": "現代自・起亜、ソウル上岩のレベル4自動運転タクシーに配車基盤「Shucle」　15日から市民向けサービス",
-          "summary": "現代自動車・起亜は13日、ソウル市麻浦区上岩洞の自動運転試験運行地区で新たに導入されるレベル4の自動運転タクシーサービスに、AIを活用したモビリティープラットフォーム「Shucle（シャクル）」を適用し、15日から市民向けのサービスを始めると発表しました。朝鮮日報系のChosunBizが伝えました。\n\n乗客はアプリで車両を呼び、ドアの解錠、乗車、降車まで運転者の助けなしに操作できるといいます。運行管理システムは乗降地点の管理や配車を自動で行い、走行中は車両の位置や状態をリアルタイムで監視し、異常時には自動運転技術企業と連携して対応を支援するとしています。9月にソウル市の「自動運転自動車運送プラットフォーム民間事業者」に選ばれたことに伴う取り組みで、同社は今月末に江南地域の深夜のレベル3自動運転タクシーにも適用を広げる計画です。",
-          "sources": [
-            {
-              "name": "ChosunBiz（日本語版）",
-              "url": "https://biz.chosun.com/jp/jp-industry/2026/12/13/2WUD4SGGKJGQFFAQEDMGWKAHLA/"
-            }
-          ],
-          "publishedAt": "2026-12-13T13:38:00+09:00",
-          "topics": [
-            "mobility",
-            "ai"
-          ],
-          "id": "2026-12-13-1610-04",
-          "imageUrl": "https://biz.chosun.com/resizer/v2/QBJFK77SL5FP3NLEMC4I5CIQO4.jpg?auth=ffa9766629b561b980357e2510c71f42c3e6b6dc61237c596fa651cc5bd2442a&width=1200&height=630&smart=true",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "阪神ジュベナイルフィリーズ、ジーティーマイカが無傷の3連勝　前川恭子調教師がJRA女性調教師初のG1制覇",
-          "summary": "13日に阪神競馬場で行われた2歳牝馬のG1、第78回阪神ジュベナイルフィリーズ（芝1600メートル）は、1番人気のジーティーマイカ（前川恭子厩舎、松山弘平騎手）が優勝しました。新馬戦、中京2歳ステークスに続く無傷の3連勝で、勝ち時計は1分33秒3でした。日刊スポーツによると、最内枠から道中は中団のインを追走し、直線で外を伸びたシルバーウィルに半馬身差をつけました。\n\n開業2年目の前川調教師は4度目のG1挑戦での初勝利で、JRAの女性調教師としては史上初のG1制覇です。共同通信も速報で伝えています。松山騎手は昨年のスターアニスに続く勝利で、阪神JFの連覇は史上4人目とされています。",
-          "sources": [
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/keiba/news/202612130000680.html"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDF0DQ3VDFUTQP00BM.html"
-            },
-            {
-              "name": "南日本新聞（共同通信配信）",
-              "url": "https://373news.com/news/national/flash/list"
-            }
-          ],
-          "publishedAt": "2026-12-13T15:43:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "id": "2026-12-13-1610-05",
-          "imageUrl": "https://www.nikkansports.com/keiba/news/img/202612130000680-w500_0.jpg",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "J1第19節、横浜FMが長崎に1-0　前半アディショナルタイムに谷村が決勝点",
-          "summary": "明治安田J1リーグ第19節は13日に各地で行われ、日産スタジアムの横浜F・マリノス対V・ファーレン長崎は、横浜FMが1-0で勝ちました。Jリーグ公式記録によると、前半45分+2分、天野純の右コーナーキックに合わせて谷村海那がペナルティエリア中央から右足で決めました。入場者数は2万7602人でした。\n\n横浜FMはリーグ戦14試合無敗で臨んだものの直近2試合が引き分けで、3試合ぶりの白星です。長崎は就任2戦目の齊藤俊秀監督のもと、7試合未勝利で降格圏にあり、新体制初勝利はなりませんでした。同日は広島対鹿島などが行われ、日刊スポーツの速報ではこの記事の時点で複数の試合が進行中でした。",
-          "sources": [
-            {
-              "name": "Jリーグ公式",
-              "url": "https://www.jleague.jp/match/j1/2026/121302/"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/soccer/news/202607280001127.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T15:51:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "id": "2026-12-13-1610-06",
-          "imageUrl": "https://www.nikkansports.com/soccer/news/img/202607280001127-w500_0.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13250,7 +13079,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T13:56:22+09:00",
-      "articleCount": 30
+      "articleCount": 29
     },
     {
       "id": "gsdf-matsumoto-private-training",
@@ -13312,7 +13141,7 @@
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-15T16:14:00+09:00",
-      "articleCount": 5,
+      "articleCount": 4,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
@@ -13339,7 +13168,7 @@
       "summary": "ANAは不正アクセスの試みを受けて停止していたマイレージクラブの会員サービスを14日夜に再開した。一方、国内貨物の新規予約・受け付けは15日も止まっており、航空輸送を利用する荷物の配達に影響が出ている。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
       "category": "business",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
-      "articleCount": 3,
+      "articleCount": 2,
       "updatedAt": "2026-12-15T11:22:00+09:00"
     },
     {
