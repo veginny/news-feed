@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:04:25+09:00",
+  "updatedAt": "2026-12-16T21:40:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,88 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-2140",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T21:40:00+09:00",
+      "markets": "日経平均は165円安の5万8033円で取引を終えました。米株価指数先物は日本時間16日夜の時点で上昇しています（ロイター）。",
+      "highlight": "りそな銀行、振込先の口座情報が最大約3万件漏えいの可能性　管理組合向けサービスに不正アクセス",
+      "articles": [
+        {
+          "category": "business",
+          "title": "りそな銀行、振込先の口座情報が最大約3万件漏えいの可能性　管理組合向けサービスに不正アクセス",
+          "summary": "りそな銀行は16日、マンション管理会社や管理組合向けの支払いサービス「りそな振込承認サービス」が不正アクセスを受け、振込先の口座情報が最大で約3万件漏えいした可能性があると発表しました。共同通信によると、金融機関名や口座番号、支払金額などが流出したおそれがあります。NHKは、管理組合の担当者の氏名なども含まれる可能性があると伝えています。\n\n同行は、銀行本体のシステムへの影響はなく、不正送金などの二次被害は確認されていないとしています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92678"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/16/0021143118.shtml"
+            },
+            {
+              "name": "OANDA（共同）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121601001969/"
+            }
+          ],
+          "publishedAt": "2026-12-16T19:24:00+09:00",
+          "topics": [
+            "security",
+            "real_estate"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92678/20261216de92678_E0000282708_1_l.jpg",
+          "id": "2026-12-16-2140-01"
+        },
+        {
+          "category": "domestic",
+          "title": "首都直下地震の都内死者、最大約5100人に　東京都が再推計、2022年想定から17％減",
+          "summary": "東京都は16日、首都直下地震の被害想定について、防災対策の進み具合を反映して数値を計算し直した結果を公表しました。都心南部直下の地震で都内の死者が最も多くなるケースは約5100人で、2022年に公表した約6100人から17.2％減りました。建物の全壊・焼失棟数は約19万4000棟から約15万3000棟へ21.5％減り、負傷者は約8万8000人と約5400人減りました。共同通信によると、耐火性の高い住宅が増えたことなど火災対策の効果が大きいとしています。\n\n都は帰宅困難者数や避難者数、ライフラインの被害について来年3月に中間取りまとめを示し、被害想定全体は2029年度に見直す予定です。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17138741"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/national/2026/12/16/0021143028.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-16T20:04:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://i.daily.jp/society/national/2026/12/16/Images/f_21143052.jpg",
+          "id": "2026-12-16-2140-02"
+        },
+        {
+          "category": "domestic",
+          "title": "能登半島地震の災害関連死、石川で新たに6人認定へ　死者は770人の見通し",
+          "summary": "石川県は16日、2024年の能登半島地震の災害関連死を審査する会合で、新たに6人を認定するよう答申が出たと発表しました。輪島市が3人、珠洲市が2人、能登町が1人で、各市町が近く正式に認定します。この日は5市町の14人を審査し、7人は認めず、1人は審査を続けます。\n\n共同通信によると、認定されると関連死は新潟・富山両県の14人を含め計542人となり、建物の倒壊などによる直接死228人と合わせた死者は770人になる見通しです。関連死が死者全体の7割以上を占めています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92702"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/national/2026/12/16/0021143122.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-16T19:34:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92702/20261216de92702_E0000282790_1_l.jpg",
+          "id": "2026-12-16-2140-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-2104",
       "edition": "update",
@@ -12689,342 +12771,6 @@
       ]
     },
     {
-      "id": "2026-12-13-2135",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T21:35:00+09:00",
-      "markets": "",
-      "highlight": "競馬・阪神JFでジーティーマイカが無敗V　前川恭子調教師がJRA女性調教師で初のG1制覇",
-      "articles": [
-        {
-          "id": "2026-12-13-2135-01",
-          "category": "domestic",
-          "title": "競馬・阪神JFでジーティーマイカが無敗V　前川恭子調教師がJRA女性調教師で初のG1制覇",
-          "summary": "13日に阪神競馬場（芝1600メートル）で行われた第78回阪神ジュベナイルフィリーズ（G1）は、1番人気のジーティーマイカ（牝2歳、栗東・前川恭子厩舎、松山弘平騎手）が1分33秒3で優勝しました。無傷の3連勝でG1初制覇となり、2着は6番人気のシルバーウィル、3着は2番人気のプルヴィナルでした。\n\n管理する前川調教師（49）は2025年3月に開業したJRA初の女性調教師で、女性調教師としてJRA史上初のG1勝利となりました。日本経済新聞によると、G1出走は延べ4頭目での初勝利です。前川調教師は「女性は私しかいないので、なんでも女性初になってしまう」と述べ、注目を喜びました。松山騎手は昨年に続く同レース連覇で、この勝利でJRA通算1500勝も達成しました。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90911"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQODH131560T11C26A2000000/"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-CEEWQDZ4LVP75GGIB3K4A7FSNM/"
-            }
-          ],
-          "publishedAt": "2026-12-13T15:48:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90911/20261213de90911_E0000270536_1_l.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-2135-02",
-          "category": "domestic",
-          "title": "J1第19節、FC東京が福岡に3-1で逆転勝ち首位キープ　広島は鹿島に3-1、川崎Fは浦和に3-0",
-          "summary": "明治安田J1リーグは13日に第19節の7試合が行われました。首位のFC東京は敵地で福岡に先制されながら、60分に俵積田、66分と90分に安斎のゴールで3-1と逆転勝ちし、2位との勝ち点差を6に広げました。福岡は5連敗です。\n\n広島は鹿島に0-1から鈴木のPK、川辺、鮎川のゴールで3-1と逆転し、6試合ぶりの勝利となりました。川崎Fは浦和を3-0で下し、千葉は京都に3-1、名古屋と水戸は1-1、岡山と柏は0-0でした。横浜FMが長崎に1-0で勝った試合などはすでに伝えられています。",
-          "sources": [
-            {
-              "name": "Jリーグ公式",
-              "url": "https://www.jleague.jp/news/article/35592/"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:10:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "imageUrl": "https://www.jleague.jp/images/media/j1news-11.webp",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-2135-03",
-          "category": "tech",
-          "title": "テスラ、南米4カ国でFSD（Supervised）の提供開始を予告　提供国・地域は24に",
-          "summary": "テスラの中南米向け公式Xは12日、チリ、コロンビア、ウルグアイ、アルゼンチンの4カ国で「FSD（Supervised）」の提供をまもなく始めると発表しました。開始日、対象車種、価格は明らかにされていません。テスラの公式サイトでは提供国・地域の一覧に南米4カ国が加わり、24カ国・地域となったと、Touch Labは伝えています。\n\nFSD（Supervised）は車線変更や右左折まで支援するSAEレベル2の運転支援機能で、運転の責任はドライバーに残ります。同アカウントは発表の2日前に、中南米の社員向けにFSD V14を配信したと明らかにしていました。日本ではテスラ日本法人の社長が10月に年内の国内解禁の目標は変わらないと話していましたが、現時点で提供は始まっていません。",
-          "sources": [
-            {
-              "name": "Touch Lab",
-              "url": "https://touchlab.jp/2026/12/tesla-fsd-supervised-south-america-2026/"
-            },
-            {
-              "name": "Tesla Latinoamérica（X）",
-              "url": "https://x.com/Tesla_LatAm"
-            }
-          ],
-          "publishedAt": "2026-12-13T21:35:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://touchlab.jp/wp-content/uploads/2026/12/fsd_supervised_south_america_0.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-2115",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T21:15:00+09:00",
-      "markets": "",
-      "highlight": "プーチン氏、新型ICBM「サルマト」を約2カ月前に実戦配備したと表明　国営テレビのインタビューで",
-      "articles": [
-        {
-          "category": "world",
-          "title": "プーチン氏、新型ICBM「サルマト」を約2カ月前に実戦配備したと表明　国営テレビのインタビューで",
-          "summary": "ロシアのプーチン大統領は、核弾頭を搭載できる最新型の重量級大陸間弾道ミサイル（ICBM）「サルマト」を約2カ月前に実戦配備したと明らかにしました。13日に公開された国営テレビのインタビューで語ったとタス通信や共同通信が伝えています。プーチン氏はロシアの核戦力が強化されているとも述べました。\n\nロシア大統領府は5月にサルマトの発射実験に成功したと発表し、戦略ミサイル部隊の司令官は年末までに東シベリア・クラスノヤルスク地方のウジュルの部隊へ配備すると表明していました。今回の発言は、その計画が予定どおり実施されたことを示すものです。配備場所や基数など詳細は報じられておらず、独立した確認も示されていません。米国が主催するG20サミットを14日に控え、プーチン氏がオンライン参加する見通しと伝えられる中での発言で、米露の核軍備管理をめぐる議論への影響が注目されます。",
-          "sources": [
-            {
-              "name": "共同通信（沖縄タイムス）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1987704"
-            },
-            {
-              "name": "ロイター（dメニューニュース）",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261213007"
-            },
-            {
-              "name": "東京新聞（共同）",
-              "url": "https://www.tokyo-np.co.jp/article/534672"
-            }
-          ],
-          "publishedAt": "2026-12-13T19:10:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "id": "2026-12-13-2115-01",
-          "imageUrl": "https://oki.ismcdn.jp/common/google/GoogleDiscoverThumbnail_2026-06-11.jpg",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "佐田岬沖の墜落小型機、海中の機内に乗員3人を確認　安否は不明、海保は機体引き揚げも検討",
-          "summary": "愛媛県・佐田岬沖に11日に墜落した本田航空（埼玉県）の小型機について、同社が手配した民間サルベージ会社が13日、水中カメラで調べ、機内に乗員3人の姿を確認したと報じられました。ただし安否は確認されておらず、第6管区海上保安本部は巡視船や航空機による捜索を続けています。海保は同日午後4時ごろに本田航空から報告を受け、対応を検討しているといいます。\n\n小型機には教官2人と訓練生1人が搭乗し、操縦訓練のため11日午前8時15分ごろに大分空港を離陸しました。午前9時半ごろに戻る予定でしたが行方が分からなくなり、同日午後に周辺海域で油や機体の一部が、12日には海底で機体が見つかっていました。NHKは機体が水深約66メートルにあり、引き揚げも検討されていると伝えています。事故原因は調査中で、今後の機体の引き揚げ方法や調査の進め方が注目されます。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90783"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDF3DF2VDFTIPE00YM.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T19:59:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "id": "2026-12-13-2115-02",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90783/20261213de90783_E0000269986_1_l.jpg",
-          "storyId": "sadamisaki-training-plane-crash",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "DeNA、前ガーディアンズのC・ヘルナンデス投手と契約合意　最速165キロ右腕、メジャー通算193登板",
-          "summary": "横浜DeNAベイスターズは13日、前ガーディアンズ所属のカルロス・ヘルナンデス投手（29）と2027年シーズンの選手契約を結ぶことで合意したと発表しました。背番号は49です。ベネズエラ出身で193センチ・115キロの右腕は、2020年にロイヤルズでメジャーデビューし、通算193試合で8勝19敗4セーブ20ホールド、防御率5.14を記録しています。\n\n日刊スポーツによると最速は約165キロで、平均球速158キロの直球が投球の半分以上を占めます。今年1月の交通事故で右脚と左腕を骨折し、7月に復帰しました。2023年のWBCではベネズエラ代表に選ばれています。木村洋太球団社長はこれまで、今季埋まらなかった先発の補強が大きなポイントだとしつつ、新外国人投手を探す方針を示していました。来季の外国人陣容は、すでにレイノルズとエンカーナシオンの残留が決まっています。",
-          "sources": [
-            {
-              "name": "横浜DeNAベイスターズ公式",
-              "url": "https://www.baystars.co.jp/news/2026/12/1213_02.php"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/baseball/news/202612130000358.html"
-            },
-            {
-              "name": "スポニチ",
-              "url": "https://www.sponichi.co.jp/baseball/news/2026/12/13/kiji/20261213s00001173098000c.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T11:36:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "id": "2026-12-13-2115-03",
-          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130000358-w500_0.jpg",
-          "importance": 1
-        },
-        {
-          "category": "markets",
-          "title": "来週の日本株は荒い値動きか　14日に日銀短観、18日に日銀会合と11月CPI、AI投資の不透明感が焦点",
-          "summary": "日本経済新聞は13日、14〜18日の日経平均株価はAI・半導体関連を中心に荒い相場展開が続きそうだと伝えました。11日の日経平均は2249円安（3.76%安）の5万7564円61銭で終え、米国ではS&P500とナスダック総合が反発したものの、3指数とも週間では下落しています。米半導体大手マイクロンの決算発表も注目材料とされています。\n\n国内では14日朝に日銀の12月短観が公表され、共同通信がまとめた民間予想の平均では、大企業製造業の業況判断DIは9月調査のプラス24からプラス26へ改善する見通しです。17〜18日の日銀会合では、政策金利を1.25%から1.5%へ引き上げるとの見方が強く、日経は円売り圧力は続くとの声があると伝えています。18日には11月の全国消費者物価指数（生鮮食品を除く）が発表され、10月の前年同月比2.2%上昇から伸びが拡大するとの予想が多くなっています。為替は11日夕方時点で1ドル=161円台前半でした。",
-          "sources": [
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQODL130O60T11C26A2000000/"
-            },
-            {
-              "name": "クリエイティブクラス 市況",
-              "url": "https://www.creative-class.jp/column/market-report-2026-12-13"
-            },
-            {
-              "name": "Alumina モーニングブリーフィング",
-              "url": "https://alumina-ai.jp/morning/"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:00:00+09:00",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "id": "2026-12-13-2115-04",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022222013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=467b886672f95c5bf99d91c4185937ee",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-2105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T21:05:00+09:00",
-      "markets": "",
-      "highlight": "グーグル、AI学習データ企業メルコアとの取引を停止か　フォーブスが報道、中国向け販売をめぐる指摘が波紋",
-      "articles": [
-        {
-          "id": "2026-12-13-2105-01",
-          "category": "tech",
-          "title": "グーグル、AI学習データ企業メルコアとの取引を停止か　フォーブスが報道、中国向け販売をめぐる指摘が波紋",
-          "summary": "米フォーブスは、グーグルがAI向けデータのラベル付けを手がける新興企業メルコア（Mercor）との取引を一時停止したと報じました。メルコアは直近の評価額が約200億ドルとされ、グーグルは最大級の顧客の一つです。関係者は、今回の判断は同社の中国事業とは無関係だと説明したといいます。グーグルの広報はコメントを控え、TechCrunchはメルコアにも取材を申し入れたと伝えています。\n\n発端は、競合のMicro1が公式ブログで、中国のAI企業が米国のモデルの「蒸留」や米国ベンダーの専門家データの購入で米国との差を縮めていると主張したことです。その後、メルコアの従業員を名乗る匿名のXアカウントが、同社が中国企業による蒸留を許していると投稿しました。メルコアのフーディCEOは「指摘は虚偽」とし、蒸留を禁じる厳格な方針があり、中国向けの売り上げは1%未満だと説明しました。同社は英エコノミスト誌に、中国での事業を縮小していると述べたとも報じられています。取引停止の理由や期間は明らかになっておらず、AIの学習データ供給網と米中競争をめぐる議論に影響するかが注目されます。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-            },
-            {
-              "name": "Forbes JAPAN",
-              "url": "https://forbesjapan.com/articles/detail/109690"
-            },
-            {
-              "name": "MLQ.ai",
-              "url": "https://mlq.ai/news/google-suspends-work-with-20b-ai-data-labeler-mercor-forbes-reports/"
-            }
-          ],
-          "publishedAt": "2026-12-13T05:50:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "china"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-2105-02",
-          "category": "tech",
-          "title": "インド、WhatsAppなどに1月1日からSIM紐づけを義務付け　新規登録が対象、既存利用者も最終的にログアウトの対象に",
-          "summary": "インド通信省は12日、WhatsAppなどのメッセージアプリに対し、来年1月1日から新規アカウントをSIMカードと紐づけた場合に限って登録を認めるよう求めると発表しました。10日には、SIMが抜かれたらアプリが使えなくなる措置を任意とする方針に後退していましたが、今回の声明では、既存利用者についてもアプリが自動チェックを行い、従わない場合は最終的にログアウトさせるとしています。ロイターによると、政府高官は、複数回の通知後も対応しない利用者が対象になるとし、期限は未定だとしています。\n\nこの規則は、オンライン詐欺対策として2025年11月に通信省が提案しました。業界団体や権利団体は「法的な権限を超え、不均衡で、詐欺への効果も乏しい」と反対してきました。インターネット・フリーダム財団のアパー・グプタ氏は「同じ義務を、より緩やかな日程で課すもの」と評しています。インドはWhatsAppにとって最大の市場で、利用者は5億人超とされます。メタは同国で、メッセージの発信元追跡規則をめぐる訴訟も抱えており、企業側には約20日間で機能を整える負担が生じます。",
-          "sources": [
-            {
-              "name": "CNA（ロイター）",
-              "url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096"
-            },
-            {
-              "name": "NDTV",
-              "url": "https://www.ndtv.com/india-news/messaging-apps-must-enforce-sim-binding-from-january-1-centre-12455163"
-            },
-            {
-              "name": "インド政府報道局（PIB）",
-              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812&lang=1&reg=3"
-            }
-          ],
-          "publishedAt": "2026-12-12T23:32:00+09:00",
-          "topics": [
-            "software",
-            "security",
-            "politics"
-          ],
-          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--pOCes6NM--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T143247Z_1_LYNXMPEMBB0BA_RTROPTP_3_INDIA-BUSINESS.JPG?itok=r92o4YV7",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-2105-03",
-          "category": "business",
-          "title": "シーゲイト、2027年のHDD生産分が完売　価格を上げても天井見えず、粗利益率は約20%から約60%へ",
-          "summary": "HDD大手シーゲイト・テクノロジーのジャンルカ・ロマーノ最高財務責任者（CFO）は、バークレイズの技術カンファレンスで、2027年に生産できると見込む数量はすでに顧客と数量・納期・価格を取り決め済みだと述べました。追加で確保できた生産能力は四半期中に高めの価格で提示し、需要の上限を探っているものの、「まだ天井には達していない」としています。\n\n同氏は、業界の需給が14四半期連続で供給不足にあり、粗利益率が約20%から約60%に上がったと説明しました。実績では2023年10〜12月期の23.3%から2026年9月期の57.3%に上昇しています。記憶容量の出荷量は今後2〜3年、年率で20%台半ばの伸びを見込み、熱アシスト磁気記録（HAMR）方式がデータセンター向け出荷の約半分を占める見通しです。一方、電子部品やメモリーのコスト上昇で、1テラバイトあたりのコスト低下率は従来の10%台半ばから直近は5〜6%に鈍っており、同社は値上げで一部を補っています。AI向けデータセンター投資が続くなか、ストレージ供給の逼迫が価格や収益にどう表れるかを示す事例です。",
-          "sources": [
-            {
-              "name": "Tom's Hardware",
-              "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage"
-            },
-            {
-              "name": "AveNews",
-              "url": "https://www.avenews.am/en/posts/seagate-hard-drive-output-sold-out"
-            },
-            {
-              "name": "Chip Dispatch",
-              "url": "https://chipdispatch.com/articles/seagate-sells-out-hard-drive-output-margins-hit-60"
-            }
-          ],
-          "publishedAt": "2026-12-13T21:05:00+09:00",
-          "topics": [
-            "semiconductors",
-            "ai",
-            "stocks"
-          ],
-          "imageUrl": "https://cdn.mos.cms.futurecdn.net/4eDU5cTdxeCZ2AdfeYdEyj-2560-80.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-2105-04",
-          "category": "business",
-          "title": "米テキサス州の送電会社ERCOT、データセンター計画429件中286件に顧客なしと報告　大規模負荷18件・約11.2GW分は審査で不適格",
-          "summary": "テキサス州の電力網を運用するERCOTは、系統接続を求めるデータセンターなどの大規模電力需要計画429件のうち、286件（67%、要求電力の61%）が計算資源の最終顧客を確保していないと報告しました。一部の容量に顧客がいるのは39件（9%）、全量に顧客がいるのは104件（24%）です。大規模案件は中規模案件より顧客が決まっている割合が3倍高い（35%対11%）とも指摘しています。\n\n報告は、アボット知事が8月に命じた監査に基づくもので、過去2年間に半数超の施設が所有者変更を申請していることも明らかにしました。別の分析では、審査の「バッチ・ゼロ」で18件・合計約1万1237MWが、用地確保や設備発注の証明、顧客との拘束力ある契約、財務保証などの要件を満たさず不適格となったとされます。州内ではデータセンターに対し、環境や電気料金、水資源への懸念から住民の反対運動も起きており、次期知事に就くヒノホサ氏は新規許可の一時停止を提案しています。AI向け投資の実需を見極める材料として注目されます。",
-          "sources": [
-            {
-              "name": "Business Insider",
-              "url": "https://www.businessinsider.com/texas-ai-data-centers-ercot-audit-ownership-customers-2026-12"
-            },
-            {
-              "name": "ERCOT（監査報告書）",
-              "url": "https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf"
-            },
-            {
-              "name": "MLQ.ai",
-              "url": "https://mlq.ai/news/ercot-286-of-429-texas-data-centers-seeking-power-have-no-customer-yet/"
-            }
-          ],
-          "publishedAt": "2026-12-12T01:36:00+09:00",
-          "topics": [
-            "energy",
-            "ai",
-            "real_estate"
-          ],
-          "imageUrl": "https://i.insider.com/6b1c1c24efeedefff8b7bae8?width=1200&format=jpeg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-2105-05",
-          "category": "tech",
-          "title": "『アンダーグラウンドカジノ』発表、Steam体験版を配信　穴掘り×ギャンブルの最大8人協力ゲーム",
-          "summary": "個人開発者のヤマダ氏は13日、PC（Steam）向けの新作『UNDERGROUND CASINO / アンダーグラウンドカジノ』を発表し、体験版の配信も始めました。火山の噴火で灰に埋もれたカジノを、モグラのギャンブラーとなって掘り出す協力アクションで、ソロから最大8人までの協力プレイに対応します。\n\n土を掘ると出てくるチップを元手に、地中のギャンブルマシンで増やし、制限時間内にノルマ額を稼ぐのが目的です。マシンは35種類以上で、スロットやルーレット、ブラックジャックのほか、クレーンゲームやピンボール、コインプッシャーなどもあります。マシンは7回賭けると爆発し、深部への入口にもなり、深いほど賭け金とリスクが上がります。マルチでは所持金は個別集計ですがノルマは全員の合計で、未達なら全員ゲームオーバーです。ヤマダ氏は『ドキドキAI尋問ゲーム』や『ウーマンコミュニケーション』を手がけた開発者で、協力マルチは初挑戦。発売時期や価格は記事では示されていません。",
-          "sources": [
-            {
-              "name": "AUTOMATON",
-              "url": "https://automaton-media.com/articles/newsjp/20261213-484766/"
-            },
-            {
-              "name": "SAVEPOINT",
-              "url": "https://savepoint.news/?category=new-game"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:39:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261213-484766-header.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13329,7 +13075,7 @@
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落し、海底の機内で乗員3人が確認された。安否は分かっておらず、17日から機体の引き揚げ作業が行われる予定だ。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
       "category": "domestic",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 2,
+      "articleCount": 1,
       "updatedAt": "2026-12-15T12:00:00+09:00"
     },
     {
