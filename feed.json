@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T04:45:00+09:00",
+  "updatedAt": "2026-12-17T05:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0500",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T05:00:00+09:00",
+      "markets": "",
+      "highlight": "Claudeのアカウントで外部サービスにログイン　22の連携機能でベータ開始",
+      "articles": [
+        {
+          "id": "2026-12-17-0500-01",
+          "category": "tech",
+          "title": "Claudeのアカウントで外部サービスにログイン　22の連携機能でベータ開始",
+          "summary": "米Anthropicは16日、チャットAI「Claude」のアカウントで、対応する外部サービスに登録・ログインできる機能をベータ公開した。作業自動化のZapierやデータ管理のAirtable、ウェブ開発のVercelなどが提供する22のプラグインが対象で、サービスごとに別のログイン情報を用意する手間を減らせる。\n\n外部サービスの既存アカウントをClaudeに紐づけることもでき、開発者は自社アプリやウェブサイトのログイン画面にもこの選択肢を追加できる。Claudeの無料プランを含む対象プランで利用できるが、ログイン連携を通じてClaudeの利用枠やクレジットを外部サービスへ持ち込むことはできない。\n\nAnthropicのダリオ・アモデイCEO（右）の資料写真（2023年）：TechCrunch／CC BY 2.0（加工なし）。",
+          "sources": [
+            {
+              "name": "Anthropic",
+              "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/"
+            },
+            {
+              "name": "写真：TechCrunch／CC BY 2.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_05.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T01:59:00+09:00",
+          "topics": [
+            "tech",
+            "ai",
+            "software"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Dario_Amodei_at_TechCrunch_Disrupt_2023_05.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0445",
       "edition": "update",
