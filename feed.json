@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T09:24:03+09:00",
+  "updatedAt": "2026-12-16T09:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,114 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-0940",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T09:40:00+09:00",
+      "markets": "日経平均は711円安の5万7486円で寄り付き、その後下げ幅は一時1100円を超えています。",
+      "highlight": "米下院、国防権限法案の審議入りを再び否決　65年続いた毎年の成立が途切れるおそれ",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "高市首相、G20で重要鉱物の輸出規制などを問題提起したと会見　首脳宣言に日本提案を反映",
+          "summary": "高市首相は16日（日本時間）、G20首脳会議が開かれた米国で記者会見し、会議では重要鉱物をめぐる恣意的な輸出規制や過剰生産の問題を取り上げ、各国に協調した対応を呼びかけたと述べました。エネルギーの安定供給を確保するための原則づくりも訴え、こうした点は首脳宣言に反映されたと説明しました（ロイター）。\n\nNHKによると、ドラル宣言には日本側の提案を踏まえ、重要鉱物などの不要な輸出規制を避けるよう各国に強く求める内容が盛り込まれました。高市首相は15日の会議でも、重要鉱物の恣意的な輸出規制に懸念を示していました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343401"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176"
+            }
+          ],
+          "publishedAt": "2026-12-16T08:38:00+09:00",
+          "topics": [
+            "diplomacy",
+            "energy",
+            "china"
+          ],
+          "importance": 1,
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/8/1200x/img_683770c9f22603764dd8f1e07b1d555c52351.jpg",
+          "id": "2026-12-16-0940-01"
+        },
+        {
+          "category": "markets",
+          "title": "日経平均、711円安で取引開始　米株安を受け続落、下げ幅は一時1100円超",
+          "summary": "16日の東京株式市場で、日経平均株価は前日比711円54銭（1.22％）安の5万7486円67銭で取引を始め、続落しました。前日の米国株安の流れを引き継いで売りが先行し、その後、下げ幅は一時1100円を超えました。業種別では鉱業や石油・石炭製品、銀行などが下げ、空運は底堅い動きです。個別ではトヨタ自動車やソニーグループ、東京エレクトロンが下落し、キオクシアは3％超下げました（ロイター）。\n\nフィスコ配信の財経新聞によると、AI投資の先行きや信用リスクへの警戒感に加え、今週の日銀金融政策決定会合の結果と植田総裁の会見を前に、積極的な買いは控えられています。一方、原油先物の下落や米長期金利の低下は相場の支えになっているといいます。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343407"
+            },
+            {
+              "name": "財経新聞（フィスコ）",
+              "url": "https://www.zaikei.co.jp/article/20261216/882546.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T09:05:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "importance": 1,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/4/1200x/img_84c26790928d59b869dae87967c93408119450.jpg",
+          "id": "2026-12-16-0940-02"
+        },
+        {
+          "category": "world",
+          "title": "米下院、国防権限法案の審議入りを再び否決　65年続いた毎年の成立が途切れるおそれ",
+          "summary": "米下院は15日（日本時間16日未明）、国防政策の大枠を定める国防権限法案（NDAA）の審議入りに必要な議事規則の決議案を212対216の反対多数で否決しました。否決は1週間足らずで2度目です。民主党議員に加え、共和党のマッシー、デビッドソン、バーチェット、スパーツの4議員が反対しました。ABCニュースによると、民主党の多くは、イランでの攻撃的な軍事作戦に資金を使うことを制限するよう求めています。\n\nロールコールによると、上下両院の調整版はまだまとまっておらず、両院は1週間足らずで年内の日程を終える予定です。年内に成立しなければ65年続いてきた毎年の成立が途切れ、1月からは民主党が上下両院で多数派となるため、内容の見直しを求めるとみられます。国防総省の予算は、先週成立したつなぎ予算で確保されています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343408"
+            },
+            {
+              "name": "Roll Call",
+              "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
+            }
+          ],
+          "publishedAt": "2026-12-16T04:12:00+09:00",
+          "topics": [
+            "us",
+            "security",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/e/1200x/img_1ed804cdd5f31cc9e467283a649b0973100342.jpg",
+          "id": "2026-12-16-0940-03"
+        },
+        {
+          "category": "business",
+          "title": "独VW、コスト削減を巡る労使交渉が物別れ　1月にストの可能性",
+          "summary": "独フォルクスワーゲン（VW）の経営陣と労働組合IGメタルは15日、ドイツ東部ツウィッカウの工場で大規模なコスト削減策を巡る2回目の交渉を約3時間行いましたが、合意に至りませんでした。ストライキをしない取り決めは年末で切れるため、1月からストが可能になります。次回の交渉は1月7日にハノーバーで開かれる予定で、ロイターによると、IGメタルの交渉委員会は21日にストを提案するかどうかを決めます。\n\nVWは2027年と28年の賃上げ凍結や、需要に応じた労働時間の調整などを求めており、中国メーカーとの競争激化や関税負担を理由に挙げています。ブルームバーグによると、IGメタルは5％の賃上げと12万人超の雇用の保障を求め、エムデン、ツウィッカウ、ハノーバーの工場の将来について確約がなければ譲歩しない姿勢です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343392"
+            },
+            {
+              "name": "Transport Topics（ブルームバーグ）",
+              "url": "https://www.ttnews.com/articles/vw-pay-talks-fail-risk-strike"
+            }
+          ],
+          "publishedAt": "2026-12-16T03:12:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/a/1200x/img_fa753b094e1227a44cd76fed3a3291c045774.jpg",
+          "id": "2026-12-16-0940-04"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-0924",
       "edition": "update",
       "title": "ニュース更新",
@@ -162,7 +270,8 @@
             "us"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?w=1024",
-          "id": "2026-12-16-0924-01"
+          "id": "2026-12-16-0924-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -184,7 +293,8 @@
             "china",
             "politics"
           ],
-          "id": "2026-12-16-0924-02"
+          "id": "2026-12-16-0924-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -210,7 +320,8 @@
             "stocks",
             "us"
           ],
-          "id": "2026-12-16-0924-03"
+          "id": "2026-12-16-0924-03",
+          "importance": 1
         }
       ]
     },
@@ -246,7 +357,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Oi_Container_Terminal.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Oi_Container_Terminal.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Oi_Container_Terminal.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-0907-02",
@@ -271,7 +383,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:London_-_Broadcasting_House.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/London_-_Broadcasting_House.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/London_-_Broadcasting_House.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12507,60 +12620,6 @@
       ]
     },
     {
-      "id": "2026-12-13-0915",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T09:15:00+09:00",
-      "markets": "",
-      "highlight": "モーグルW杯開幕戦で柳本理乃が2位、堀島行真は12位",
-      "articles": [
-        {
-          "id": "2026-12-13-0915-01",
-          "category": "domestic",
-          "title": "モーグルW杯開幕戦、柳本理乃が2位で自己最高に並ぶ　前季総合王者の堀島行真は決勝2回目に進めず12位",
-          "summary": "フリースタイルスキーのモーグルW杯は12日、フィンランドのルカで今季の開幕戦が行われ、女子の柳本理乃が78.30点で2位に入りました。サンケイスポーツによると、自己最高の順位に並ぶ結果です。\n\n男子では、昨季W杯総合王者の堀島行真が12位でした。決勝1回目で77.57点にとどまり、上位6人による決勝2回目に進めませんでした（共同通信、中日スポーツなど）。開幕戦で日本勢の明暗が分かれた形で、今季の総合争いに向けて次戦以降の巻き返しが注目されます。",
-          "sources": [
-            {
-              "name": "サンケイスポーツ",
-              "url": "https://www.sanspo.com/article/20261213-33WE4EZDCFNRLKTGWJG7P5IZWM/"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=spo&k=2026121300194"
-            },
-            {
-              "name": "中日スポーツ",
-              "url": "https://www.chunichi.co.jp/article/1352756"
-            }
-          ],
-          "publishedAt": "2026-12-13T08:50:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_others_og.jpg?auth=4cbd905ee2877bc51490170a56f88c77fc61203d80f9cc1a5d8d233e1355de50&quality=50&smart=true&width=1200&height=675",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-0915-02",
-          "category": "business",
-          "title": "バイオAIのCraif、約15億円を調達　シリーズD総額は約68億円、米国での製品展開と国内の研究開発を強化",
-          "summary": "尿でがんのリスクを調べる検査などを手がけるバイオAIスタートアップのCraif（東京・新宿）は11日、約15億円の資金調達を実施したと発表しました。これでシリーズDラウンドの総額は約68億円、創業以来の累計は約157億円になります。\n\n今回の内訳は第三者割当増資が約2億円、融資が13億円です。引受先は足利銀行子会社のウイング・キャピタル・パートナーズと米VCのUnreasonableで、あおぞら銀行がアレンジャーを務める金融機関4社のシンジケートローンと商工中金の融資も受けました。資金は、米国での保険償還を見据えた製品展開に向けた現地の研究開発体制の強化と、国内でのがんリスク検査「マイシグナル」の研究開発・事業開発組織の拡大、すい臓がん向け医療機器プログラム（SaMD）の薬事承認に向けた臨床開発に充てるとしています。同社は、がんにとどまらず多様な疾患を早期に捉える「尿解析プラットフォーム」の構築を目指しています。",
-          "sources": [
-            {
-              "name": "Craif（発表）",
-              "url": "https://craif.com/news/20261211"
-            }
-          ],
-          "publishedAt": "2026-12-13T09:15:00+09:00",
-          "topics": [
-            "startups"
-          ],
-          "imageUrl": "https://images.microcms-assets.io/assets/b8cbe598b6664aa3859963266bc3f3ba/840ea3d0491a4b099bccea9184e8eee2/20261211_seriesD.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12770,6 +12829,24 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連の資金調達への懸念やFRBの追加利上げ観測から、米国や日本などで株安が続いています。15日の東京市場では日経平均が485円安の5万8198円で取引を終えました。同日の米国株はダウ平均が786ドル安と5日続落して年初来でマイナスに転じ、オラクルが急伸した一方、エヌビディアは10月上旬の高値から約5割下がっています。",
+      "category": "markets",
+      "updatedAt": "2026-12-16T09:05:00+09:00",
+      "articleCount": 15,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
+      "id": "g20-miami-2026",
+      "title": "マイアミG20首脳会議と各国の個別会談",
+      "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、日本の提案を踏まえた重要鉱物の不要な輸出規制の回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。ブラジルは気候変動などが抜け落ちているとして宣言を承認しないと表明しました。閉幕後には高市首相とトランプ大統領の会談が行われ、米中首脳の会談も始まりました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
+      "category": "world",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
+      "updatedAt": "2026-12-16T08:38:00+09:00",
+      "articleCount": 28
+    },
+    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介でベラルーシを経由する侵攻後最大の捕虜交換を始めましたが、同じ日の夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。和平の取り組みは行き詰まっており、双方が相手のインフラや都市への攻撃を続けています。",
@@ -12779,15 +12856,6 @@
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、重要鉱物の輸出制限回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。ブラジルは気候変動などが抜け落ちているとして宣言を承認しないと表明しました。会期後には高市首相とトランプ大統領の会談が行われ、米中首脳の会談も予定されています。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "category": "world",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T07:46:00+09:00",
-      "articleCount": 27
-    },
-    {
       "id": "iran-war-hormuz-oil",
       "title": "イラン情勢とホルムズ海峡・原油価格",
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イランのレザイ最高安全保障委員会事務局長は15日、封鎖を破る作戦を始めたと表明し、米艦船や米・イスラエル機の発進拠点への攻撃も警告しました。原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
@@ -12795,15 +12863,6 @@
       "updatedAt": "2026-12-16T07:29:00+09:00",
       "articleCount": 9,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連の資金調達への懸念やFRBの追加利上げ観測から、米国や日本などで株安が続いています。15日の東京市場では日経平均が485円安の5万8198円で取引を終えました。同日の米国株はダウ平均が786ドル安と5日続落して年初来でマイナスに転じ、オラクルが急伸した一方、エヌビディアは10月上旬の高値から約5割下がっています。",
-      "category": "markets",
-      "updatedAt": "2026-12-16T06:16:00+09:00",
-      "articleCount": 14,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "security-docs-revision",
