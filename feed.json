@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:41:20+09:00",
+  "updatedAt": "2026-12-16T18:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1800",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T18:00:00+09:00",
+      "markets": "",
+      "highlight": "兵庫・明石で歩道の屋根が崩落、女性3人を搬送",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "兵庫・明石で歩道の屋根が崩落、女性3人を搬送",
+          "summary": "16日午後2時ごろ、兵庫県明石市樽屋町の衣料品店前で、歩道を覆っていたアーケードの屋根が崩れた。70代から90代とみられる女性3人が巻き込まれ、病院に搬送された。共同通信によると、3人とも命に別条はない。\n\n明石市消防局は、うち1人が腰付近を骨折した可能性があると説明した。",
+          "publishedAt": "2026-12-16T16:07:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "sources": [
+            {
+              "name": "MBSニュース",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3161800?display=1"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/articles/2069393"
+            },
+            {
+              "name": "朝日新聞",
+              "url": "https://smart.asahi.com/v/article/ASVDJ2G28VDJPTIL010M.php"
+            }
+          ],
+          "id": "2026-12-16-1800-01",
+          "importance": 1
+        },
+        {
+          "category": "business",
+          "title": "ヒースロー空港の利用料、1人平均29.32ポンドに　英当局が上限案",
+          "summary": "英民間航空局は16日、ヒースロー空港が航空会社から徴収する利用料について、2027年から5年間の上限を旅客1人あたり平均29.32ポンドとする案を公表した。26年末までの期間の平均28.40ポンドを上回る一方、空港側が求めた水準より約14％低い。\n\n提案では、空港が期間中に手荷物輸送設備や保安設備、飛行場のインフラなどに約66億ポンドを投資できるようにする。手荷物の扱いや移動に支援を要する旅客へのサービスを改善するための評価制度も強化する。\n\nヒースロー空港第5ターミナルの資料写真（2026年5月）：APK／CC BY 4.0（加工なし）",
+          "publishedAt": "2026-12-16T16:57:15+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "sources": [
+            {
+              "name": "英民間航空局",
+              "url": "https://www.caa.co.uk/newsroom/news/aviation-regulator-consults-on-heathrow-h8-final-proposals/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/uk/uk-aviation-regulator-proposes-heathrow-charge-cap-below-airports-demand-2026-12-16/"
+            },
+            {
+              "name": "写真：APK／CC BY 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_from_air.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Heathrow_Terminal_5_from_air.jpg",
+          "id": "2026-12-16-1800-02",
+          "importance": 1
+        },
+        {
+          "category": "business",
+          "title": "英政府、BTのトークトーク買収を承認　通信サービスの維持を優先",
+          "summary": "英政府は16日、通信大手BTグループによる同業トークトークの救済買収を承認した。トークトークは資金繰りが悪化し、BTは10月に経営破綻手続きから小売・卸売事業を引き受けることで合意していた。\n\n英競争・市場庁は競争が損なわれるおそれを指摘したが、ナンディ文化相は、医療や緊急通報などにも使われる通信網の途絶を防ぐ公益が上回ると判断した。政府によると、トークトークのネットワークは英国で250万を超える顧客を支え、利用者は今回の承認に伴う手続きをする必要はない。\n\nトークトークの拠点が入るサルフォードのソープワークスの資料写真（2026年3月）：Peter McDermott／CC BY-SA 2.0（加工なし）",
+          "publishedAt": "2026-12-16T16:00:00+09:00",
+          "topics": [],
+          "sources": [
+            {
+              "name": "英国政府",
+              "url": "https://www.gov.uk/government/news/dcms-secretary-of-state-clears-bt-talktalk-deal-to-protect-lives-and-vital-services"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/uk/bt-wins-uk-approval-talktalk-rescue-deal-2026-12-16/"
+            },
+            {
+              "name": "写真：Peter McDermott／CC BY-SA 2.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Soapworks_-_geograph.org.uk_-_8273457.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Soapworks_-_geograph.org.uk_-_8273457.jpg",
+          "id": "2026-12-16-1800-03",
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1741",
       "edition": "update",
