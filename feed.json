@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T12:05:35+09:00",
+  "updatedAt": "2026-12-16T12:26:17+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,105 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1226",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T12:26:00+09:00",
+      "markets": "",
+      "highlight": "トランプ氏と習氏がマイアミで夕食会、AIの「ガードレール」が主要議題に",
+      "articles": [
+        {
+          "id": "2026-12-16-1226-01",
+          "category": "tech",
+          "title": "トランプ氏と習氏がマイアミで夕食会、AIの「ガードレール」が主要議題に",
+          "summary": "トランプ米大統領と中国の習近平国家主席は、G20閉幕後の15日夜（日本時間16日朝）、マイアミで非公開の夕食会を開いた。会談前にトランプ氏は、AIについて「互いにガードレール（安全上の歯止め）を設けるか、どちらも設けないかだ」と述べ、中国が応じないなら米国も設けられないとの考えを示した。AIは中国に対する大きな経済的優位だとも語った。\n\n夕食会では、1月10日に期限を迎える貿易休戦の延長や大豆・ボーイング機の購入、Nvidia製品を巡る問題なども話題になったとされる。会談の具体的な成果は報じられていない。",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
+            },
+            {
+              "name": "AP（KSTP）",
+              "url": "https://kstp.com/ap-top-news/ap-top-news-international/the-latest-trump-meets-chinas-xi-over-private-dinner-in-his-final-scheduled-event-of-the-g20/"
+            }
+          ],
+          "publishedAt": "2026-12-16T11:26:00+09:00",
+          "topics": [
+            "ai",
+            "us",
+            "china"
+          ],
+          "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/21743e6e-0c06-49c1-ac46-1022a1e9fdcc_58f37a74.jpg"
+        },
+        {
+          "id": "2026-12-16-1226-02",
+          "category": "tech",
+          "title": "韓国政府、国産AI半導体に来年4256億ウォン投資　性能認証制度も開始",
+          "summary": "韓国の科学技術情報通信省は16日、ソウルで開いた「2026 AI半導体未来技術カンファレンス」で、来年、国産AI半導体（NPU）の育成に4256億ウォンを投じると発表した。データセンター向けとフィジカルAI向けを2本柱とし、チップ・サーバー・ソフトウェア・AIモデルを一体で検証する実証事業や、AIモデルと連携した次世代チップの研究開発を進める。\n\nあわせて韓国情報通信技術協会（TTA）が運営する性能認証「K-Perf TTA Verified」を始めた。対象モデルを4種から12種に増やし、画像と言語を扱うモデルやエージェント型AIも加えた。結果は革新製品の指定や公共調達の判断に使う。柳済明・第2次官は「実証の成果が実際の需要と購入につながるよう支援を強める」と述べた。",
+          "sources": [
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/16/korea-to-invest-4256-billion-won-in-ai-chips-next-year"
+            },
+            {
+              "name": "SBS News",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008895317"
+            }
+          ],
+          "publishedAt": "2026-12-16T10:14:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai"
+          ],
+          "imageUrl": "https://img.sbsnews.co.kr/newimg/news/20261216/202250598_1280.jpg"
+        },
+        {
+          "id": "2026-12-16-1226-03",
+          "category": "tech",
+          "title": "LG、4色光源の116型テレビ「Quad Color Micro RGB AI」を発表　CESで公開へ",
+          "summary": "LGエレクトロニクスは16日、赤・緑・青に加えてシアン（青緑）の光源を使う116型テレビ「LG Quad Color Micro RGB AI」を発表した。RGBのLEDチップを従来より33%小さくし、色域は放送規格BT.2020比で最大130%に達すると説明している（同社発表。3色モデルは100%）。AI処理チップ「α11 AI Processor」を載せ、最大180Hzの可変リフレッシュレートにも対応する。\n\n同じ116型の「Micro RGB evo AI」とともに、1月にラスベガスで開かれるCESで披露する。価格は明らかにしていない。4色光源テレビは中国のハイセンスが先に製品化している。",
+          "sources": [
+            {
+              "name": "PR Newswire（Yahoo Finance）",
+              "url": "https://finance.yahoo.com/technology/articles/lg-electronics-unveils-quad-color-010000603.html"
+            },
+            {
+              "name": "Seoul Economic Daily",
+              "url": "https://en.sedaily.com/business/2026/12/16/lg-electronics-unveils-first-four-color-light-source-tv"
+            },
+            {
+              "name": "Tom's Guide",
+              "url": "https://www.tomsguide.com/tvs/forget-brightness-lgs-new-116-inch-tv-debuts-worlds-first-ultra-density-rgb-color-tech"
+            }
+          ],
+          "publishedAt": "2026-12-16T10:00:00+09:00",
+          "topics": [],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/LG_HDTVs.jpg/1280px-LG_HDTVs.jpg"
+        },
+        {
+          "id": "2026-12-16-1226-04",
+          "category": "tech",
+          "title": "カナダ書店大手インディゴ、委託先Yotpo経由で顧客の氏名やメールに不正アクセス",
+          "summary": "カナダの書店チェーン、インディゴは15日（日本時間16日朝）、レビュー管理を委託している米Yotpoのシステムを通じて、一部顧客の氏名、メールアドレス、電話番号が不正に閲覧されたと明らかにした。Yotpoから12日に連絡を受けたという。支払い情報やアカウント情報、購入履歴は含まれず、インディゴ自身のシステムは侵害されていないとしている。\n\nYotpoは10日に取引先へ通知し、14日に封じ込めたと説明している。流出した項目は取引先ごとに異なる。インディゴは顧客に特別な対応は不要としつつ、フィッシング詐欺に注意するよう呼びかけている。",
+          "sources": [
+            {
+              "name": "Global News",
+              "url": "https://globalnews.ca/news/12194112/indigo-cyberattack/"
+            },
+            {
+              "name": "Open Class Actions",
+              "url": "https://openclassactions.com/news/data-breaches/yotpo-security-incident-2026.php"
+            }
+          ],
+          "publishedAt": "2026-12-16T08:26:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "imageUrl": "https://globalnews.ca/wp-content/uploads/2024/05/20240524140532-df6657995972f42dab6055c9b00f9b5211ba53cb7008b746ab4b2f139004ff9a_8f6af6.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1205",
       "edition": "update",
