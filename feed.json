@@ -8,6 +8,11 @@
       "icon": "sparkles"
     },
     {
+      "id": "tech",
+      "label": "テック",
+      "icon": "desktopcomputer"
+    },
+    {
       "id": "semiconductors",
       "label": "半導体",
       "icon": "cpu"
@@ -191,7 +196,8 @@
           "publishedAt": "2026-12-16T23:15:00+09:00",
           "topics": [
             "semiconductors",
-            "us"
+            "us",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/IPhone_16e_back_side.jpg",
           "category": "tech",
@@ -218,7 +224,8 @@
           "publishedAt": "2026-12-16T23:00:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Adobe_HQ.jpg",
           "category": "tech",
@@ -240,7 +247,8 @@
           ],
           "publishedAt": "2026-12-16T22:05:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "category": "tech",
           "importance": 1
@@ -266,7 +274,8 @@
           "publishedAt": "2026-12-16T23:00:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "category": "tech",
           "importance": 1,
@@ -349,7 +358,7 @@
           "topics": [
             "ai",
             "software",
-            "startups"
+            "tech"
           ],
           "summary": "米データ分析企業Databricksは16日、企業評価額2360億ドルで40億ドルを調達したと明らかにした。投資会社TPGが主導し、Clearlake、J.P.モルガン・アセット・マネジメント、T.ロウ・プライスが共同で主導した。\n\n同社は、企業が自社データを分析し、そのデータを使うAIアプリを構築するための基盤を提供している。ロイターによると、同社のサービスは世界で2万を超える組織に使われており、米紙ウォール・ストリート・ジャーナルは7〜9月期に売上高の年換算ペースが80億ドルを超えたと報じた。\n\nDatabricksのアリ・ゴドシCEOの資料写真（2026年6月）：MockingBird45／CC BY-SA 4.0（加工なし）",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Databricks_CEO_and_co-founder_Ali_Ghodsi_presents_the_keynote_at_the_2026_Data_%2B_AI_Summit.jpg",
@@ -376,7 +385,8 @@
           "publishedAt": "2026-12-16T20:45:00+09:00",
           "topics": [
             "ai",
-            "us"
+            "us",
+            "tech"
           ],
           "summary": "米誌WIREDは16日、Metaが2026年末までに新たに稼働させる計算設備の規模について、社内目標の2.1ギガワットに達しない見通しだと報じた。同誌が入手した社内資料では、10月中旬時点で約847メガワット不足する可能性があったが、その後、不足の見込みは約300メガワットまで縮まったという。\n\n同誌によると、設計や機器仕様の変更、発注の遅れなどが計画に影響した。一方、Metaの設備部門幹部は同誌に対し、目標の大部分は達成し、自社の年内の計算需要は満たしていると説明した。同社は10月、米オハイオ州のAI計算拠点「Prometheus」の第1段階が完了したと公表している。",
           "sources": [
@@ -419,7 +429,8 @@
           "publishedAt": "2026-12-16T19:50:00+09:00",
           "topics": [
             "security",
-            "mobility"
+            "mobility",
+            "tech"
           ],
           "importance": 2,
           "imageUrl": "https://nippon.ismcdn.jp/mwimgs/a/a/1200wm/img_aa377036b004f03ecc03478af760dfb131824.jpg",
@@ -492,7 +503,7 @@
           "topics": [
             "ai",
             "politics",
-            "us"
+            "tech"
           ],
           "storyId": "us-states-frontier-ai-safety-suit",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Federal_Building_%28Providence%2C_Rhode_Island%29_2017.jpg",
@@ -521,7 +532,7 @@
           "topics": [
             "software",
             "society",
-            "us"
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG",
           "sources": [
@@ -549,7 +560,7 @@
           "topics": [
             "security",
             "ai",
-            "startups"
+            "tech"
           ],
           "sources": [
             {
@@ -599,7 +610,8 @@
           "publishedAt": "2026-12-16T19:24:00+09:00",
           "topics": [
             "security",
-            "real_estate"
+            "real_estate",
+            "tech"
           ],
           "importance": 2,
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92678/20261216de92678_E0000282708_1_l.jpg",
@@ -668,7 +680,7 @@
           "topics": [
             "software",
             "mobility",
-            "china"
+            "tech"
           ],
           "importance": 1,
           "sources": [
@@ -780,7 +792,8 @@
           "publishedAt": "2026-12-16T16:34:00+09:00",
           "topics": [
             "ai",
-            "startups"
+            "startups",
+            "tech"
           ],
           "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216144918684232.jpeg",
           "id": "2026-12-16-2024-01",
@@ -807,7 +820,8 @@
           "publishedAt": "2026-12-16T18:51:00+09:00",
           "topics": [
             "ai",
-            "politics"
+            "politics",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Official_portrait_of_Liam_Byrne_crop_1.jpg",
           "id": "2026-12-16-2024-02",
@@ -829,7 +843,8 @@
           "publishedAt": "2026-12-16T19:08:22+09:00",
           "topics": [
             "security",
-            "ai"
+            "ai",
+            "tech"
           ],
           "summary": "スイス連邦サイバーセキュリティ局は16日、重要インフラの運営事業者から寄せられたサイバー攻撃の報告が、12月の最初の2週間で101件に達したと発表した。従来は月約40件で、11月は82件だった。報告の一部ではAIエージェントが使われたことを確認したという。\n\n同局によると、攻撃による重要インフラの停止は確認されていないが、一部で個人情報を含むデータの流出があった。同局は企業や運営事業者に、対応体制の見直しなど防御対策を急ぐよう求めた。\n\nスイス連邦議会議事堂の資料写真（ベルン、2019年）：Vitold Muratov／CC BY-SA 4.0（加工なし）",
           "sources": [
@@ -1057,7 +1072,9 @@
             }
           ],
           "publishedAt": "2026-12-16T14:00:00+09:00",
-          "topics": [],
+          "topics": [
+            "tech"
+          ],
           "imageUrl": "https://cphoto.asiae.co.kr/listimglink/1/2026070710133836699_1783386818.jpg",
           "id": "2026-12-16-1925-01",
           "importance": 1
@@ -1084,7 +1101,7 @@
           "topics": [
             "ai",
             "security",
-            "mobility"
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/JR_East_main_office_cropped.jpg",
           "id": "2026-12-16-1925-02",
@@ -1105,7 +1122,8 @@
           "category": "tech",
           "topics": [
             "ai",
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "publishedAt": "2026-12-16T17:41:00+09:00",
           "summary": "欧州連合（EU）の一般裁判所は16日、米エヌビディアによるイスラエルのAIソフトウェア企業Run:aiの買収を巡り、欧州委員会が2024年に審査を引き受けた決定を取り消した。イタリアの競争当局が欧州委に審査を求めた際、必要な情報が伝わった日から15営業日の期限を過ぎていたと判断した。\n\n一方、売上高が通常の届出基準を下回る買収でも、国内法上の権限を持つ加盟国当局の要請があれば欧州委が審査できるとの見解を示した。欧州委は24年12月に取引を無条件で承認しており、判決は承認済みの買収自体には影響しない。\n\nEU司法裁判所の庁舎の資料写真（2026年9月）：FrDr／CC BY-SA 4.0（加工なし）",
@@ -1313,7 +1331,8 @@
           ],
           "publishedAt": "2026-12-16T13:00:00+09:00",
           "topics": [
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "imageUrl": "https://news.mynavi.jp/techplus/article/20261216-5555397/images/001l.jpg",
           "id": "2026-12-16-1825-01",
@@ -1340,7 +1359,8 @@
           "publishedAt": "2026-12-16T15:50:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://businessnetwork.jp/wp-content/uploads/2026/12/1-12.jpg",
           "id": "2026-12-16-1825-02",
@@ -1485,7 +1505,8 @@
           "publishedAt": "2026-12-16T16:32:00+09:00",
           "topics": [
             "semiconductors",
-            "ai"
+            "ai",
+            "tech"
           ],
           "importance": 1,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/b/1200x/img_7b43fb87d6f746f70ea8aa74a23b702664920.jpg",
@@ -1555,7 +1576,8 @@
           "title": "豪ウールワース、ネット通販の再開は年明けに　店舗は営業を継続",
           "category": "business",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "publishedAt": "2026-12-16T15:26:59+09:00",
           "summary": "オーストラリアのスーパー大手ウールワースは16日、サイバー攻撃の影響で止めているネット通販を年内には再開できないと発表した。12月上旬に約1400万人分の顧客情報に不正アクセスがあったと公表し、その後の追加の事案を受けてオンラインでの注文を停止していた。\n\nオーストラリアとニュージーランドのウールワース店舗は営業を続け、配送も行われているが、店舗や商品によっては品薄が残っている。オンラインサービスの具体的な再開日は示していない。\n\nウールワース店舗の資料写真（シドニー）：Nick-D／CC BY-SA 4.0（加工なし）",
@@ -1869,7 +1891,8 @@
           "publishedAt": "2026-12-16T13:47:00+09:00",
           "topics": [
             "space",
-            "science"
+            "science",
+            "tech"
           ],
           "importance": 1,
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92232/20261216de92232_E0000280351_1_l.jpg",
@@ -1925,7 +1948,8 @@
           "publishedAt": "2026-12-16T09:57:00+09:00",
           "topics": [
             "security",
-            "ai"
+            "ai",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg/1280px-NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg",
           "id": "2026-12-16-1521-01",
@@ -2091,7 +2115,8 @@
           "publishedAt": "2026-12-16T12:00:00+09:00",
           "topics": [
             "ai",
-            "politics"
+            "politics",
+            "tech"
           ],
           "imageUrl": "https://cphoto.asiae.co.kr/listimglink/1/2026102720091076587_1793099349.jpg",
           "id": "2026-12-16-1423-01",
@@ -2281,7 +2306,8 @@
           "publishedAt": "2026-12-16T11:29:00+09:00",
           "topics": [
             "semiconductors",
-            "us"
+            "us",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TSMC_Fab_18_May_2025.jpg/1280px-TSMC_Fab_18_May_2025.jpg",
           "id": "2026-12-16-1325-01",
@@ -2303,7 +2329,8 @@
           ],
           "publishedAt": "2026-12-16T12:00:00+09:00",
           "topics": [
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216105214382427.png",
           "id": "2026-12-16-1325-02",
@@ -2485,7 +2512,7 @@
           "topics": [
             "ai",
             "us",
-            "china"
+            "tech"
           ],
           "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/21743e6e-0c06-49c1-ac46-1022a1e9fdcc_58f37a74.jpg",
           "importance": 2
@@ -2508,7 +2535,8 @@
           "publishedAt": "2026-12-16T10:14:00+09:00",
           "topics": [
             "semiconductors",
-            "ai"
+            "ai",
+            "tech"
           ],
           "imageUrl": "https://img.sbsnews.co.kr/newimg/news/20261216/202250598_1280.jpg",
           "importance": 1
@@ -2533,7 +2561,9 @@
             }
           ],
           "publishedAt": "2026-12-16T10:00:00+09:00",
-          "topics": [],
+          "topics": [
+            "tech"
+          ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/LG_HDTVs.jpg/1280px-LG_HDTVs.jpg",
           "importance": 1
         },
@@ -2554,7 +2584,8 @@
           ],
           "publishedAt": "2026-12-16T08:26:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "imageUrl": "https://globalnews.ca/wp-content/uploads/2024/05/20240524140532-df6657995972f42dab6055c9b00f9b5211ba53cb7008b746ab4b2f139004ff9a_8f6af6.jpg",
           "importance": 1
@@ -2671,7 +2702,8 @@
           ],
           "publishedAt": "2026-12-16T11:27:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "importance": 1,
           "id": "2026-12-16-1145-02"
@@ -2727,7 +2759,8 @@
           "publishedAt": "2026-12-16T06:05:00+09:00",
           "topics": [
             "software",
-            "us"
+            "us",
+            "tech"
           ],
           "imageUrl": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/20266_DEC_sale_Trimble1.jpg",
           "id": "2026-12-16-1123-02",
@@ -2750,7 +2783,8 @@
           "publishedAt": "2026-12-16T09:53:00+09:00",
           "topics": [
             "security",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://assets.smartcompany.com.au/wp-content/uploads/sites/4/2026/08/Universal_Store_Perth-1.jpg",
           "id": "2026-12-16-1123-03",
@@ -2774,7 +2808,7 @@
           "topics": [
             "software",
             "security",
-            "us"
+            "tech"
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBF00Z_L.jpg",
           "id": "2026-12-16-1123-04",
@@ -2797,7 +2831,8 @@
           "publishedAt": "2026-12-16T08:44:00+09:00",
           "topics": [
             "software",
-            "real_estate"
+            "real_estate",
+            "tech"
           ],
           "id": "2026-12-16-1123-05",
           "importance": 1
@@ -2941,7 +2976,8 @@
           ],
           "publishedAt": "2026-12-16T07:47:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "importance": 1,
           "id": "2026-12-16-1040-03"
@@ -2972,7 +3008,8 @@
           ],
           "publishedAt": "2026-12-16T08:34:00+09:00",
           "topics": [
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "imageUrl": "https://img.khan.co.kr/news/2026/12/16/news-p.v1.20261011.f833a43f9d3747c1bedc685c9d9aed9d_P1.jpg",
           "id": "2026-12-16-1025-01",
@@ -3204,7 +3241,7 @@
           "topics": [
             "security",
             "ai",
-            "us"
+            "tech"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?w=1024",
           "id": "2026-12-16-0924-01",
@@ -3227,8 +3264,8 @@
           "publishedAt": "2026-12-16T08:49:00+09:00",
           "topics": [
             "ai",
-            "china",
-            "politics"
+            "politics",
+            "tech"
           ],
           "id": "2026-12-16-0924-02",
           "importance": 1
@@ -3255,7 +3292,7 @@
           "topics": [
             "space",
             "stocks",
-            "us"
+            "tech"
           ],
           "id": "2026-12-16-0924-03",
           "importance": 1
@@ -3443,7 +3480,8 @@
           "publishedAt": "2026-12-16T07:00:00+09:00",
           "topics": [
             "ai",
-            "politics"
+            "politics",
+            "tech"
           ],
           "sources": [
             {
@@ -3465,7 +3503,8 @@
           "publishedAt": "2026-12-16T06:52:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -3525,7 +3564,8 @@
           "publishedAt": "2026-12-16T07:18:00+09:00",
           "topics": [
             "security",
-            "politics"
+            "politics",
+            "tech"
           ],
           "sources": [
             {
@@ -3642,7 +3682,8 @@
           "publishedAt": "2026-12-16T03:33:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -3666,7 +3707,7 @@
           "topics": [
             "semiconductors",
             "ai",
-            "stocks"
+            "tech"
           ],
           "sources": [
             {
@@ -3693,7 +3734,8 @@
           "publishedAt": "2026-12-16T04:20:00+09:00",
           "topics": [
             "ai",
-            "rates_fx"
+            "rates_fx",
+            "tech"
           ],
           "sources": [
             {
@@ -3754,8 +3796,8 @@
           "publishedAt": "2026-12-16T04:28:00+09:00",
           "topics": [
             "ai",
-            "china",
-            "diplomacy"
+            "diplomacy",
+            "tech"
           ],
           "storyId": "g20-miami-2026",
           "sources": [
@@ -3783,7 +3825,8 @@
           "publishedAt": "2026-12-16T03:24:00+09:00",
           "topics": [
             "space",
-            "science"
+            "science",
+            "tech"
           ],
           "sources": [
             {
@@ -3854,7 +3897,8 @@
           "publishedAt": "2026-12-16T05:43:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -3876,7 +3920,8 @@
           "publishedAt": "2026-12-16T04:13:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -3903,7 +3948,8 @@
           "publishedAt": "2026-12-16T04:44:00+09:00",
           "topics": [
             "security",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -3924,7 +3970,8 @@
           "summary": "米SNS「Bluesky（ブルースカイ）」は15日、投稿を後から直せる編集機能をベータ版として公開した。投稿してから5分以内なら本文と画像の代替テキストを書き換えられ、画面に残り時間が表示される。画像や動画は差し替えられない。\n\n編集した投稿には「編集済み」の表示が付き、タップすると編集の履歴を誰でも確認できる。編集前に投稿を引用していた人には、引用後に内容が変わったことが知らされる。使うには設定の「ベータ機能」でオンにする。",
           "publishedAt": "2026-12-16T02:01:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -3946,7 +3993,8 @@
           "publishedAt": "2026-12-16T02:38:00+09:00",
           "topics": [
             "games",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -4258,7 +4306,7 @@
           "topics": [
             "ai",
             "software",
-            "culture"
+            "tech"
           ],
           "sources": [
             {
@@ -4281,7 +4329,7 @@
           "topics": [
             "ai",
             "security",
-            "politics"
+            "tech"
           ],
           "sources": [
             {
@@ -4305,7 +4353,7 @@
           "topics": [
             "ai",
             "semiconductors",
-            "software"
+            "tech"
           ],
           "sources": [
             {
@@ -4327,7 +4375,8 @@
           "publishedAt": "2026-12-16T03:55:00+09:00",
           "topics": [
             "software",
-            "culture"
+            "culture",
+            "tech"
           ],
           "sources": [
             {
@@ -4351,7 +4400,7 @@
           "topics": [
             "ai",
             "software",
-            "startups"
+            "tech"
           ],
           "sources": [
             {
@@ -4507,7 +4556,8 @@
           "publishedAt": "2026-12-16T02:05:00+09:00",
           "topics": [
             "ai",
-            "stocks"
+            "stocks",
+            "tech"
           ],
           "id": "2026-12-16-0324-01",
           "importance": 1
@@ -4529,7 +4579,8 @@
           "publishedAt": "2026-12-15T23:14:00+09:00",
           "topics": [
             "mobility",
-            "ai"
+            "ai",
+            "tech"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/sterling-anderson-gm.jpg?resize=1081,1200",
           "id": "2026-12-16-0324-02",
@@ -4553,7 +4604,7 @@
           "topics": [
             "security",
             "ai",
-            "startups"
+            "tech"
           ],
           "id": "2026-12-16-0324-03",
           "importance": 1
@@ -4654,7 +4705,8 @@
           "publishedAt": "2026-12-16T01:25:00+09:00",
           "topics": [
             "health",
-            "us"
+            "us",
+            "tech"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T162959Z_1_LYNXNPEMBE1Q5_RTROPTP_3_USA-HEALTH-FDA.JPG",
           "id": "2026-12-16-0245-01",
@@ -4723,7 +4775,7 @@
           "topics": [
             "ai",
             "politics",
-            "us"
+            "tech"
           ],
           "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T163520Z_1_LYNXNPEMBE1QM_RTROPTP_3_G20-SUMMIT.JPG",
           "id": "2026-12-16-0225-01",
@@ -4746,7 +4798,8 @@
           "publishedAt": "2026-12-16T02:00:00+09:00",
           "topics": [
             "ai",
-            "startups"
+            "startups",
+            "tech"
           ],
           "id": "2026-12-16-0225-02",
           "importance": 1
@@ -4768,7 +4821,8 @@
           "publishedAt": "2026-12-16T00:00:00+09:00",
           "topics": [
             "ai",
-            "startups"
+            "startups",
+            "tech"
           ],
           "imageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8_WJsEVGn84/v1/1200x857.jpg",
           "id": "2026-12-16-0225-03",
@@ -4892,8 +4946,8 @@
           "publishedAt": "2026-12-15T23:00:00+09:00",
           "topics": [
             "ai",
-            "startups",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -4915,7 +4969,8 @@
           "summary": "米アップルは15日、App Storeでアプリのサブスクリプションを個人だけでなくチームや企業向けにも販売できる「グループ購入」の機能を開発者に提供し始めた。米テッククランチが報じた。6月の開発者会議WWDCで予告していた。\n\n購入者は複数人分の利用権を1回のアプリ内課金でまとめて買い、ほかのメンバーを招待する。メンバーは自分のApple IDで参加し、人の入れ替えに合わせて利用権を付け替えられる。1グループは最大100人。開発者向けの管理画面では、この機能が初めから有効になっている。\n\n同じ目的の別のアプリに利用者を移せる「アプリの置き換え」機能も加えた。新しいアプリは古いアプリのアイコンやホーム画面上の位置を引き継ぎ、利用者のデータや設定も残る。テッククランチは、開発者が自社サイトで課金できるようにした米国の判決などでサービス収入の伸びが鈍るなか、アップルが収入増を狙う動きだとみている。",
           "publishedAt": "2026-12-16T01:07:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -5046,7 +5101,7 @@
           "topics": [
             "ai",
             "security",
-            "startups"
+            "tech"
           ],
           "sources": [
             {
@@ -5069,7 +5124,8 @@
           "publishedAt": "2026-12-15T22:00:00+09:00",
           "topics": [
             "ai",
-            "startups"
+            "startups",
+            "tech"
           ],
           "sources": [
             {
@@ -5091,7 +5147,8 @@
           "publishedAt": "2026-12-15T21:00:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -5270,7 +5327,8 @@
           "publishedAt": "2026-12-15T22:56:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -5293,7 +5351,8 @@
           "publishedAt": "2026-12-15T23:00:00+09:00",
           "topics": [
             "ai",
-            "security"
+            "security",
+            "tech"
           ],
           "sources": [
             {
@@ -5315,7 +5374,8 @@
           "summary": "米保険大手メットライフは15日、米国の団体向け福利厚生ポータルが11月にデータ侵害を受け、一部の情報が影響を受けたと明らかにした。ロイター通信が報じた。影響を受けた人数や情報の種類は公表していない。\n\n同社によると、検知後に一部のシステムを1日足らず停止した。現時点で情報が不正に使われた形跡は確認しておらず、調査を続けるとともに追加の安全対策を講じた。業績への重大な影響は見込んでいないという。\n\nメットライフは9月末時点で米国の5万5000以上の団体顧客と、従業員や家族5000万人にサービスを提供している。米国では12月に入り保険会社アテネでも情報流出が起きており、ロイターはAIツールの普及で金融業界への攻撃が高度になっていると伝えている。",
           "publishedAt": "2026-12-15T22:33:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "sources": [
             {
@@ -5338,7 +5398,8 @@
           "publishedAt": "2026-12-15T23:00:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -5493,7 +5554,8 @@
           "summary": "米OpenAIは、AIを監督する新たな米連邦機関と国際機関の設立を提案した。米アクシオスによると、サム・アルトマンCEOは14日、米フロリダ州ドラルで開かれたG20首脳会議に合わせて各国首脳に構想を説明し、15日にはグレッグ・ブロックマン社長とともに米議会と政権に働きかける。\n\nクリス・レヘイン氏によると、新機関は安全確認の節目を設けたうえでAIの能力に上限を定め、開発を直接または独立した専門家を通じて検査し、基準を満たせない企業にはリスクへの対処を先に求める。同氏は「AIは人間が制御できる速さでのみ進むべきだ」と述べた。OpenAIは同日公開したブログで、AIが自らを改良し続ける「完全な再帰的自己改善」は目指していないとした。",
           "publishedAt": "2026-12-15T20:22:00+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "sources": [
             {
@@ -5515,7 +5577,8 @@
           "summary": "米アンソロピックの研究部門アンソロピック・インスティテュートは15日、社内でのAIエージェント活用の現状をまとめた報告を公開した。10月時点で同時に稼働するエージェントは約4万3000と、8月の約3万から増え、社員約5300人を大きく上回った。統合されたコード変更の90%超をエージェントが作成し、AI研究開発のうちClaudeが主導した割合は2月の1%未満から8月には26%に高まった。\n\nエージェントの72%は10体以上のチームで動いており、3月の1%から急増した。出力のうち1週間以上かかる作業に充てる割合は約4%から約70%に上がり、出力トークンの約3分の1は自らの作業の確認に使われている。一方、人間が書いたコードの方が長く残る傾向があり、残存率は人間が約85%、エージェントが約75%だった。同社は10月にも、エージェントの作業時間が社員の6倍に達したとする報告を出していた。",
           "publishedAt": "2026-12-15T20:25:00+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "sources": [
             {
@@ -5536,7 +5599,8 @@
           "summary": "エヌビディア製GPUを搭載したサーバーを中国に不正輸出した事件をめぐり、米サーバー大手スーパー・マイクロ・コンピューターが2026年1〜9月に約190万ドルのロビー活動費を支出していたことが分かった。米NPRによると、2025年通年の約1万ドルから大幅に増えた。米司法省の追起訴では同社の元取締役や元台湾事務所長らが起訴されたが、同社自体は起訴されておらず、同社は「両氏との関係はすでにない」としている。\n\nロイターによると、同じ事件で8日に起訴された邵叔維氏は、上海証券取引所上場の電子部品メーカー、江蘇雷特電子の会長と取締役を辞任した。15日の届け出で「個人的な理由」と説明した。米当局は同氏がシンガポールのクラウド企業メガスピード向けなどに規制対象のサーバーを調達し、中国へ送ったとしている。",
           "publishedAt": "2026-12-15T20:11:00+09:00",
           "topics": [
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "sources": [
             {
@@ -5558,7 +5622,8 @@
           "summary": "米アップルは15日、テキサス州ヒューストンの工場で最終組み立てしたMac miniの出荷を始めたと発表した。来週から米国の顧客に届く。2月に計画を発表した工場で、ヒューストン拠点の面積は倍になった。同拠点ではすでに、同社のデータセンター向けAIサーバーも出荷している。\n\nアップルは米国で6000億ドルを投資する計画を掲げ、2025〜28年にテキサス州で600億ドル超を投じるとしている。ジョン・ターナスCEOは「ヒューストンが優れた製品が作られる場所として成長を続けることを楽しみにしている」と述べた。",
           "publishedAt": "2026-12-15T21:00:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -5588,7 +5653,8 @@
           "title": "仏競争当局、メタに2億7500万ユーロの制裁金　SNS広告の検証を巡り",
           "category": "tech",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "publishedAt": "2026-12-15T19:07:00+09:00",
           "summary": "フランス競争当局は15日、SNS広告市場で支配的な地位を乱用したとして、米メタに2億7500万ユーロの制裁金を科したと発表した。当局によると、メタは広告の表示回数などを第三者が検証するために必要なデータへのアクセスを、不公平な条件で制限していた。\n\n調査のきっかけは、フランスの広告検証会社アドルックスの申し立てだった。当局は、メタが制度を変更した後も独立系の検証会社が参入しにくい状況が続いたと判断した。メタは決定に失望したとし、内容を受け取った後に対応を検討するとロイターに説明した。",
@@ -5716,7 +5782,8 @@
           "publishedAt": "2026-12-15T20:06:00+09:00",
           "topics": [
             "security",
-            "software"
+            "software",
+            "tech"
           ],
           "id": "2026-12-15-2145-02",
           "importance": 1
@@ -5761,7 +5828,8 @@
           "publishedAt": "2026-12-15T18:47:00+09:00",
           "topics": [
             "ai",
-            "startups"
+            "startups",
+            "tech"
           ],
           "sources": [
             {
@@ -5783,8 +5851,8 @@
           "publishedAt": "2026-12-15T21:00:00+09:00",
           "topics": [
             "ai",
-            "startups",
-            "energy"
+            "energy",
+            "tech"
           ],
           "sources": [
             {
@@ -5807,7 +5875,8 @@
           "publishedAt": "2026-12-15T15:29:00+09:00",
           "topics": [
             "software",
-            "politics"
+            "politics",
+            "tech"
           ],
           "sources": [
             {
@@ -5829,9 +5898,9 @@
           "summary": "トレンドマイクロは15日、中小企業向けのセキュリティ製品「TrendLife Business」の提供を始めた。ウイルス対策に加え、社員が使うAIツールやAIエージェントを見張り、危険な操作を実行前に止める「AIガードレール」を全プランに入れた。この機能は当初、WindowsのAI PC向けに提供する。AIに入力する文章から個人情報を除く機能も追加する予定。\n\nプランは3種類。上位のプランでは、メールやSMS、電話による詐欺の対策、ダークウェブでの情報漏えいの監視、Microsoft 365とGoogle Workspaceの保護が加わる。IT担当者がいない会社でも、スマートフォンのアプリで端末の保護状態を確認できる。Windows、macOS、Android、iOSに対応し、同社の認定パートナーを通じて販売する。価格は記事で明らかにされていない。",
           "publishedAt": "2026-12-15T17:10:00+09:00",
           "topics": [
-            "security",
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -5853,8 +5922,8 @@
           "publishedAt": "2026-12-15T18:00:00+09:00",
           "topics": [
             "ai",
-            "startups",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -6009,7 +6078,8 @@
           "publishedAt": "2026-12-15T17:06:00+09:00",
           "topics": [
             "security",
-            "ai"
+            "ai",
+            "tech"
           ],
           "id": "2026-12-15-2042-02",
           "importance": 1
@@ -6076,7 +6146,8 @@
           "publishedAt": "2026-12-15T19:40:00+09:00",
           "topics": [
             "mobility",
-            "ai"
+            "ai",
+            "tech"
           ],
           "sources": [
             {
@@ -6099,7 +6170,8 @@
           "publishedAt": "2026-12-15T19:26:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -6120,9 +6192,9 @@
           "summary": "核融合の技術を使う米スタートアップのSHINEテクノロジーズは15日、3億ドル超の資金を調達したと発表した。米フィデリティの運用会社、ディアフィールド、ベイリー・ギフォード、オークツリーなどが出資した。TechCrunchによると、内訳は株式による1億8700万ドルと借り入れの1億3000万ドルで、累計の調達額は13億ドルを超えた。\n\nSHINEは核融合反応で出る中性子を使い、画像診断に使う放射性同位体「モリブデン99」などを作る。米ウィスコンシン州で製造施設「Chrysalis（クリサリス）」を建設中で、米エネルギー省から最大2億6300万ドルの融資の条件付き約束を受けている。今回の資金は施設の完成のほか、使用済み核燃料の再利用技術の開発にも充てる。核融合発電所は2030年代に建てる構想だが、具体的な計画はまだない。",
           "publishedAt": "2026-12-15T20:00:00+09:00",
           "topics": [
-            "startups",
             "energy",
-            "science"
+            "science",
+            "tech"
           ],
           "sources": [
             {
@@ -6144,7 +6216,8 @@
           "summary": "東京都は15日、「都民のAIに関する意識調査」の結果を公表した。AIを知っている人のうち、使ったことがある人は64.0％で、前年度より10.5ポイント増えた。毎日使う人は15.4％だった。年代別では20歳未満が94.6％、70歳以上は48.1％。使ったことがない50代以上の約半数は、今後使ってみたいと答えた。\n\n今回はニューヨーク、ロンドン、パリ、ソウル、シンガポールの5都市とも比べた。海外の利用経験は82.3〜90.3％、毎日使う人は29.0〜36.6％で、東京を上回った。ただ調査の方法が違うため、東京の数字は参考値としている。影響が大きいと思うリスクは、偽の画像や動画による社会の混乱が60.1％で最も多かった。調査は8月に15歳以上の都民1万128人などに行った。都は結果を今後の施策に生かす。",
           "publishedAt": "2026-12-15T15:01:00+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "sources": [
             {
@@ -6166,8 +6239,8 @@
           "publishedAt": "2026-12-15T16:00:00+09:00",
           "topics": [
             "ai",
-            "startups",
-            "energy"
+            "energy",
+            "tech"
           ],
           "sources": [
             {
@@ -6391,7 +6464,7 @@
           "topics": [
             "ai",
             "security",
-            "politics"
+            "tech"
           ],
           "sources": [
             {
@@ -6417,7 +6490,8 @@
           "publishedAt": "2026-12-15T15:16:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "sources": [
             {
@@ -6444,7 +6518,8 @@
           "publishedAt": "2026-12-15T13:30:00+09:00",
           "topics": [
             "semiconductors",
-            "us"
+            "us",
+            "tech"
           ],
           "sources": [
             {
@@ -6474,7 +6549,8 @@
           "title": "名鉄観光の顧客情報、最大約400万件が漏えいの可能性　予約再開は未定",
           "category": "business",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "publishedAt": "2026-12-15T17:44:00+09:00",
           "summary": "名鉄観光サービスは15日、旅行予約システムへの不正アクセスで顧客情報が外部に流出した可能性があると発表した。調査対象は最大約400万件で、漏えいが確定した件数ではない。対象には予約時に登録した氏名、連絡先、パスポート番号などが含まれる可能性がある。\n\n同社は10日からウェブでの予約や変更を停止しており、再開時期は未定。現時点で二次被害は確認されておらず、同社は身に覚えのない連絡に記載されたURLを開かないよう呼びかけている。",
@@ -6650,8 +6726,8 @@
           "publishedAt": "2026-12-15T15:10:00+09:00",
           "topics": [
             "ai",
-            "china",
-            "stocks"
+            "stocks",
+            "tech"
           ],
           "id": "2026-12-15-1824-01",
           "importance": 1
@@ -6672,7 +6748,8 @@
           ],
           "publishedAt": "2026-12-15T17:14:00+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "id": "2026-12-15-1824-02",
           "importance": 1
@@ -6879,8 +6956,8 @@
           "publishedAt": "2026-12-15T13:00:00+09:00",
           "topics": [
             "ai",
-            "china",
-            "startups"
+            "startups",
+            "tech"
           ],
           "id": "2026-12-15-1726-01",
           "importance": 2
@@ -6902,8 +6979,8 @@
           "publishedAt": "2026-12-15T16:14:00+09:00",
           "topics": [
             "ai",
-            "politics",
-            "security"
+            "security",
+            "tech"
           ],
           "id": "2026-12-15-1726-02",
           "importance": 1
@@ -6929,7 +7006,8 @@
           "publishedAt": "2026-12-15T14:50:00+09:00",
           "topics": [
             "software",
-            "mobility"
+            "mobility",
+            "tech"
           ],
           "id": "2026-12-15-1726-03",
           "imageUrl": "https://www.watch.impress.co.jp/img/ipw/docs/2164/934/suipas1_o.jpg",
@@ -7029,7 +7107,8 @@
           ],
           "publishedAt": "2026-12-15T15:36:00+09:00",
           "topics": [
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/1/1200x/img_41d9060b984b5172f0bcdfbb928dbfc831746.jpg",
           "id": "2026-12-15-1640-01",
@@ -7055,7 +7134,8 @@
           ],
           "publishedAt": "2026-12-15T10:51:00+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/4/1200x/img_a4bcc23390a64c51a56ee5d29559519858089.jpg",
           "id": "2026-12-15-1640-02",
@@ -7077,7 +7157,8 @@
           ],
           "publishedAt": "2026-12-15T14:58:00+09:00",
           "topics": [
-            "mobility"
+            "mobility",
+            "tech"
           ],
           "imageUrl": "https://img.khan.co.kr/news/2026/12/13/news-p.v1.20261213.9afe11c7eb3b4682bc37a64758ad147b_P1.jpg",
           "id": "2026-12-15-1640-03",
@@ -7157,7 +7238,8 @@
           "publishedAt": "2026-12-15T15:16:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "id": "2026-12-15-1624-01",
           "importance": 1
@@ -7179,7 +7261,8 @@
           "publishedAt": "2026-12-15T11:55:00+09:00",
           "topics": [
             "ai",
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "id": "2026-12-15-1624-02",
           "importance": 1
@@ -7201,7 +7284,8 @@
           "publishedAt": "2026-12-15T08:13:00+09:00",
           "topics": [
             "ai",
-            "mobility"
+            "mobility",
+            "tech"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg",
           "id": "2026-12-15-1624-03",
@@ -7223,7 +7307,8 @@
           ],
           "publishedAt": "2026-12-15T06:37:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "id": "2026-12-15-1624-04",
           "importance": 1
@@ -7245,7 +7330,8 @@
           "publishedAt": "2026-12-15T05:41:00+09:00",
           "topics": [
             "ai",
-            "startups"
+            "startups",
+            "tech"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg",
           "id": "2026-12-15-1624-05",
@@ -7268,7 +7354,8 @@
           "publishedAt": "2026-12-15T03:56:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg",
           "id": "2026-12-15-1624-06",
@@ -7424,7 +7511,7 @@
           "topics": [
             "semiconductors",
             "ai",
-            "us"
+            "tech"
           ],
           "id": "2026-12-15-1539-01",
           "importance": 1
@@ -7451,7 +7538,7 @@
           "topics": [
             "semiconductors",
             "ai",
-            "china"
+            "tech"
           ],
           "id": "2026-12-15-1539-02",
           "importance": 1
@@ -7474,7 +7561,7 @@
           "topics": [
             "ai",
             "software",
-            "startups"
+            "tech"
           ],
           "id": "2026-12-15-1539-03",
           "importance": 1
@@ -7500,7 +7587,8 @@
           "publishedAt": "2026-12-15T11:48:00+09:00",
           "topics": [
             "ai",
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "imageUrl": "https://asset.watch.impress.co.jp/img/car/docs/2164/817/010_l.jpg",
           "id": "2026-12-15-1539-04",
@@ -7534,7 +7622,7 @@
           "topics": [
             "semiconductors",
             "ai",
-            "china"
+            "tech"
           ],
           "imageUrl": "https://media.zenfs.com/en/reuters.com/e01617857cf366f7ccc9eaba34589855.jpg_up.jpg",
           "id": "2026-12-15-1524-01",
@@ -7560,7 +7648,8 @@
           ],
           "publishedAt": "2026-12-15T08:16:00+09:00",
           "topics": [
-            "semiconductors"
+            "semiconductors",
+            "tech"
           ],
           "imageUrl": "https://image.ajunews.com/content/image/2026/12/15/20261215081124825193.jpg",
           "id": "2026-12-15-1524-02",
@@ -7583,7 +7672,8 @@
           "publishedAt": "2026-12-15T04:38:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
           "id": "2026-12-15-1524-03",
@@ -7605,9 +7695,9 @@
           ],
           "publishedAt": "2026-12-15T03:45:00+09:00",
           "topics": [
-            "security",
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "id": "2026-12-15-1524-04",
           "importance": 1
@@ -7798,7 +7888,8 @@
           "publishedAt": "2026-12-15T11:22:00+09:00",
           "topics": [
             "mobility",
-            "security"
+            "security",
+            "tech"
           ],
           "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%28JPN-Chiba%29_ANA_Cargo_Boeing_767-381ERBCF_JA8970_%40_RJAA_2026-06-13.jpg/960px-%28JPN-Chiba%29_ANA_Cargo_Boeing_767-381ERBCF_JA8970_%40_RJAA_2026-06-13.jpg",
           "storyId": "ana-mileage-outage-dec-2026",
@@ -7893,7 +7984,8 @@
           ],
           "publishedAt": "2026-12-15T10:52:00+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "id": "2026-12-15-1340-03",
           "importance": 1
@@ -8119,7 +8211,8 @@
           "publishedAt": "2026-12-15T06:04:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "id": "2026-12-15-1240-05",
           "importance": 1
@@ -8427,7 +8520,8 @@
           ],
           "publishedAt": "2026-12-15T10:06:22+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "imageUrl": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.f114253a308e4cbe93dde61c99000e63_P1.jpg",
           "id": "2026-12-15-1040-01",
@@ -8624,7 +8718,7 @@
           "topics": [
             "ai",
             "software",
-            "us"
+            "tech"
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBD24F_L.jpg",
           "id": "2026-12-15-0950-02",
@@ -8648,7 +8742,7 @@
           "topics": [
             "ai",
             "security",
-            "us"
+            "tech"
           ],
           "imageUrl": "https://www.thenews.com.pk/assets/uploads/2026-12-15/1427722_043941_updates.jpg",
           "id": "2026-12-15-0950-03",
@@ -8777,7 +8871,7 @@
           "topics": [
             "ai",
             "security",
-            "us"
+            "tech"
           ],
           "imageUrl": "https://s.yimg.com/lo/mysterio/api/56f594d96fbfd31c5465fbaba8b7159fd13247ec5a9c9d7b9a12822f390878a0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Ffa4c188dd0260d71b9c68d95cf4147d6.jpg_up.jpg",
           "id": "2026-12-15-0842-01",
@@ -8814,7 +8908,8 @@
           "publishedAt": "2026-12-15T05:30:00+09:00",
           "topics": [
             "security",
-            "software"
+            "software",
+            "tech"
           ],
           "storyId": "gmo-hosting-outage-dec-2026",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
@@ -8868,7 +8963,8 @@
           "publishedAt": "2026-12-15T07:25:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
           "id": "2026-12-15-0806-03",
@@ -9143,7 +9239,8 @@
           "publishedAt": "2026-12-15T03:11:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1RL_L.jpg",
           "id": "2026-12-15-0640-03",
@@ -9231,7 +9328,7 @@
           "topics": [
             "ai",
             "software",
-            "stocks"
+            "tech"
           ],
           "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/14/Oracle--Silver-Lake-Lead.jpg",
           "id": "2026-12-15-0615-02",
@@ -9359,7 +9456,8 @@
           "publishedAt": "2026-12-15T03:29:07+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/25_Cabot_Square.jpg",
           "id": "2026-12-15-0502-01",
@@ -9385,7 +9483,8 @@
           ],
           "publishedAt": "2026-12-14T23:43:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/GovernmentOfficeComplexNo2.jpg",
           "id": "2026-12-15-0502-02",
@@ -9906,7 +10005,8 @@
           ],
           "publishedAt": "2026-12-14T23:00:00+09:00",
           "topics": [
-            "science"
+            "science",
+            "tech"
           ],
           "importance": 1
         },
@@ -10014,7 +10114,8 @@
           ],
           "publishedAt": "2026-12-14T21:33:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "id": "2026-12-14-2345-03",
           "importance": 1
@@ -10090,7 +10191,8 @@
           "category": "tech",
           "publishedAt": "2026-12-14T21:07:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "summary": "英国のオンライン投資サービスAJ Bellは14日、一部の顧客情報に権限のない第三者がアクセスできる状態になっていたと明らかにした。同社は影響を受けた顧客への連絡を進めており、対象人数は明らかにしていない。顧客の資金や投資資産は保全されていると説明した。\n\nITVによると、同社は対応のため週末に一部のオンラインサービスを止めたが、現在は再開している。同社は英国の情報保護当局や金融行為監督機構などと連携し、詳しい状況を調べている。",
           "sources": [
@@ -10185,7 +10287,8 @@
           "publishedAt": "2026-12-14T21:51:00+09:00",
           "topics": [
             "security",
-            "diplomacy"
+            "diplomacy",
+            "tech"
           ],
           "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-13T203950Z_1018208246_RC287PACCKJI_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
           "id": "2026-12-14-2245-02",
@@ -10671,7 +10774,8 @@
           ],
           "publishedAt": "2026-12-14T18:53:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91356/20261214de91356_E0000273627_1_l.jpg",
           "id": "2026-12-14-1945-03",
@@ -10879,7 +10983,8 @@
           "publishedAt": "2026-12-14T15:40:00+09:00",
           "topics": [
             "security",
-            "software"
+            "software",
+            "tech"
           ],
           "id": "2026-12-14-1738-02",
           "imageUrl": "https://www.techno-edge.net/imgs/ogp_f/36773.png",
@@ -10902,7 +11007,8 @@
           ],
           "publishedAt": "2026-12-14T14:56:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://news.mynavi.jp/techplus/article/20261214-5544738/ogp_images/ogp.jpg",
           "id": "2026-12-14-1738-03",
@@ -10982,7 +11088,8 @@
           ],
           "publishedAt": "2026-12-14T15:42:00+09:00",
           "topics": [
-            "security"
+            "security",
+            "tech"
           ],
           "imageUrl": "https://www.watch.impress.co.jp/img/ipw/list/2164/608/yodo1.jpg",
           "id": "2026-12-14-1640-02",
@@ -11008,7 +11115,8 @@
           ],
           "publishedAt": "2026-12-14T13:56:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "id": "2026-12-14-1640-03",
           "imageUrl": "https://s.yimg.com/lo/mysterio/api/a4905a0ba82f86498658f048726e26b0cae4e4ea56e060a22b167994d243f23b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fitv_news_193%2F5788bf5f6b63fa76567c6b51f643d216.jpg",
@@ -11071,7 +11179,8 @@
           ],
           "publishedAt": "2026-12-14T15:16:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZumXBeY7CSrC287cDeWJWN-1200-80.jpg",
           "id": "2026-12-14-1604-02",
@@ -11142,7 +11251,8 @@
           "summary": "NEDOと日揮ホールディングスは14日、IHI横浜事業所で軽量なフィルム型太陽電池の取り付け方法を検証していると発表した。実証は11月に始まり、約100平方メートルの屋根を使って施工性や耐久性、撤去のしやすさを2027年3月まで調べる。試験では作業員1人あたり1日約150平方メートル相当の施工速度を達成したという。",
           "publishedAt": "2026-12-14T10:10:00+09:00",
           "topics": [
-            "energy"
+            "energy",
+            "tech"
           ],
           "sources": [
             {
@@ -11428,7 +11538,8 @@
           "publishedAt": "2026-12-14T10:30:00+09:00",
           "topics": [
             "ai",
-            "startups"
+            "startups",
+            "tech"
           ],
           "imageUrl": "https://prcdn.freetls.fastly.net/release_image/172692/10/172692-10-00b15d7454d705b90916fbe7cd7ccf8a-2554x1438.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
           "importance": 1
@@ -11565,7 +11676,8 @@
           ],
           "publishedAt": "2026-12-14T09:17:00+09:00",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000038-kyodonews-000-1-view.jpg?exp=10800",
           "importance": 1
@@ -11587,7 +11699,8 @@
           ],
           "publishedAt": "2026-12-14T08:54:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003987/10014578/2048",
           "importance": 1
@@ -11647,7 +11760,8 @@
           ],
           "publishedAt": "2026-12-14T08:50:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://ame-kaze-taiyo.jp/wp-content/uploads/2022/04/newsogp.jpg",
           "importance": 1
@@ -11741,7 +11855,8 @@
           ],
           "publishedAt": "2026-12-14T09:32:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003989/10014586/2048",
           "importance": 2
@@ -11871,7 +11986,8 @@
           ],
           "publishedAt": "2026-12-14T09:00:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "importance": 1
         }
@@ -12066,7 +12182,8 @@
           "publishedAt": "2026-12-13T18:05:00+09:00",
           "topics": [
             "software",
-            "startups"
+            "startups",
+            "tech"
           ],
           "imageUrl": "https://help.wantedly.com/hc/theming_assets/01J16TG3V0SKNV9M0Q16H2VKXQ",
           "importance": 1
@@ -12094,7 +12211,7 @@
           "topics": [
             "semiconductors",
             "us",
-            "china"
+            "tech"
           ],
           "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/6/e/1200w/img_6e10c94552891b5c45b3b5ad300782bb499763.jpg",
           "importance": 1
@@ -12179,7 +12296,8 @@
           "publishedAt": "2026-12-14T07:00:00+09:00",
           "topics": [
             "ai",
-            "stocks"
+            "stocks",
+            "tech"
           ],
           "storyId": "markets-ai-funding-fed-hikes",
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/d/1200x/img_cda967d36f49a2c5f587af9a6be1261c35696.jpg",
@@ -12448,7 +12566,8 @@
           "publishedAt": "2026-12-14T05:00:00+09:00",
           "topics": [
             "security",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3929332025112026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=e32fd83cdb7f4b34ea58a7c09c154a57",
           "importance": 1
@@ -12638,7 +12757,7 @@
           "topics": [
             "ai",
             "us",
-            "china"
+            "tech"
           ],
           "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261214-GYT1I00010-1.jpg?type=ogp",
           "storyId": "g20-miami-2026",
@@ -12662,7 +12781,8 @@
           "publishedAt": "2026-12-14T05:00:00+09:00",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3958523030112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=acf5f2d3c2fba4073e66ddf89b608710",
           "importance": 1
@@ -12886,7 +13006,8 @@
           "publishedAt": "2026-12-13T08:00:00+09:00",
           "topics": [
             "science",
-            "space"
+            "space",
+            "tech"
           ],
           "imageUrl": "https://www.sankei.com/resizer/v2/OB4L4SZA6BOGNHEXDR66AFGFNE.jpg?auth=2c7306f49b45e2dd77c18b23320f59c9ea06de36456f4c02a6c33f1f2cc5065d&quality=50&smart=true&width=1200&height=675",
           "importance": 1
@@ -12984,7 +13105,8 @@
           ],
           "publishedAt": "2026-12-14T00:27:00+09:00",
           "topics": [
-            "software"
+            "software",
+            "tech"
           ],
           "imageUrl": "https://imgu.web.nhk/news/u/nwo/pl/news-nwa-latest-nationwide/eyecatch/medium-20260619134239198.jpg",
           "importance": 1
@@ -13043,7 +13165,8 @@
           "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28390_Sobi_Blog-Graphics_2436x1200_2_1.max-2500x2500.png",
           "topics": [
             "ai",
-            "software"
+            "software",
+            "tech"
           ],
           "importance": 1
         },
@@ -13064,7 +13187,8 @@
           ],
           "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
           "topics": [
-            "ai"
+            "ai",
+            "tech"
           ],
           "importance": 1
         },
