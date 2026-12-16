@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T11:23:42+09:00",
+  "updatedAt": "2026-12-16T11:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,61 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-1145",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T11:45:00+09:00",
+      "markets": "",
+      "highlight": "ラブロフ外相、G20閉幕で「米国はロシアの立場を理解」　欧州の姿勢を批判",
+      "articles": [
+        {
+          "category": "world",
+          "title": "ラブロフ外相、G20閉幕で「米国はロシアの立場を理解」　欧州の姿勢を批判",
+          "summary": "ロシアのラブロフ外相は15日、米フロリダ州で開かれたG20首脳会議の閉幕にあわせて記者会見し、ウクライナ問題で米国とは一定の共通点を見いだしたと述べました。ロイターによると、ラブロフ氏は米国が和平に真剣に取り組んでいるとし、ウィトコフ特使とクシュナー氏が引き続き交渉を主導していると説明しました。AFPによると、首脳宣言のウクライナに関する欧州側の文言には米国も反対したと話しました。\n\nラブロフ氏はウクライナの指導部を「ナチス政権」と呼び、欧州が今の立場に固執すれば交渉は停滞すると批判しました。これに対しドイツのメルツ首相は、ロシアはナチスと戦っているわけではなく、圧力は今後強まると反論しました。プーチン大統領はビデオで演説しましたが、欧州との関係正常化にはつながりませんでした。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667535"
+            },
+            {
+              "name": "ロイター（ニューズウィーク日本版）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343420"
+            }
+          ],
+          "publishedAt": "2026-12-16T08:43:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ],
+          "importance": 1,
+          "storyId": "g20-miami-2026",
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/9/0/1620wm/img_90a5d84c4ca4c23fa548b1fd82b0e16a82207.jpg",
+          "id": "2026-12-16-1145-01"
+        },
+        {
+          "category": "business",
+          "title": "DCM、停止中の通販サイト「DCMオンライン」を閉店　システム老朽化で全面刷新へ",
+          "summary": "ホームセンター大手のDCMは15日、11月5日から止めていた通販サイト「DCMオンライン」を閉店し、新しい通販サイトに切り替えると発表しました。他社で個人情報の流出が相次いだことを受けて予防的に止めていたもので、現行システムが古く、今後さらに厳しくなるセキュリティ基準に対応するため、一時的な復旧ではなく全面刷新を選んだと説明しています。\n\nDCMによると、これまでに顧客の個人情報の流出は確認されていません。クレジットカード情報は自社で保存していませんが、決済の連携をリセットするため、新サイトでは登録し直す必要があります。店舗や会員制度、アプリはこれまで通り使え、DCMポイントも店舗で利用できます。新サイトの開設時期はまだ示されていません。",
+          "sources": [
+            {
+              "name": "DCM（お知らせ）",
+              "url": "https://www.dcm-ekurashi.com/"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/"
+            }
+          ],
+          "publishedAt": "2026-12-16T11:27:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "id": "2026-12-16-1145-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1123",
       "edition": "update",
       "title": "ニュース更新",
@@ -158,7 +213,8 @@
             "china"
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE2DD_L.jpg",
-          "id": "2026-12-16-1123-01"
+          "id": "2026-12-16-1123-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -180,7 +236,8 @@
             "us"
           ],
           "imageUrl": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/20266_DEC_sale_Trimble1.jpg",
-          "id": "2026-12-16-1123-02"
+          "id": "2026-12-16-1123-02",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -202,7 +259,8 @@
             "software"
           ],
           "imageUrl": "https://assets.smartcompany.com.au/wp-content/uploads/sites/4/2026/08/Universal_Store_Perth-1.jpg",
-          "id": "2026-12-16-1123-03"
+          "id": "2026-12-16-1123-03",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -225,7 +283,8 @@
             "us"
           ],
           "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBF00Z_L.jpg",
-          "id": "2026-12-16-1123-04"
+          "id": "2026-12-16-1123-04",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -246,7 +305,8 @@
             "software",
             "real_estate"
           ],
-          "id": "2026-12-16-1123-05"
+          "id": "2026-12-16-1123-05",
+          "importance": 1
         }
       ]
     },
@@ -281,7 +341,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Niigata_District_Court_1.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Niigata_District_Court_1.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Niigata_District_Court_1.jpg",
+          "importance": 1
         },
         {
           "id": "2026-12-16-1104-02",
@@ -306,7 +367,8 @@
               "url": "https://commons.wikimedia.org/wiki/File:Inwit-torre-legno-brugherio-4-2.jpg"
             }
           ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Inwit-torre-legno-brugherio-4-2.jpg"
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Inwit-torre-legno-brugherio-4-2.jpg",
+          "importance": 1
         }
       ]
     },
@@ -12704,45 +12766,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1115",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T11:15:00+09:00",
-      "markets": "",
-      "highlight": "英バーナム首相、G20でAI管理の国際ルール作りを提起へ",
-      "articles": [
-        {
-          "id": "2026-12-13-1115-01",
-          "category": "world",
-          "title": "英バーナム首相、G20でAIの「人間による管理」を提起へ　来年の議長国として2027年11月の首脳合意を目指す、米国の反応が焦点",
-          "summary": "ロイター通信によると、英国のアンディ・バーナム首相は13日、G20首脳会議に出席するため米マイアミに向かいました。英国は同会議の後に米国から議長国を引き継ぎ、2027年11月に英マンチェスターでG20首脳会議を開く予定で、バーナム氏は先端AI（フロンティアAI）を人間の管理下に置くための国際ルールを議論の中心に据え、来年の合意を目指す考えです。英首相府の報道官は「人間が管理し続けるという原則に基づいて支持を広げる」と説明しました。\n\nバーナム氏は、人間による管理、開発者の透明性、独立した検証、AIを「良い目的」に使うことの4原則を軸にするとされ、英AIセキュリティ研究所がまとめた安全基準案も持参します。一方、ロイターによると、トランプ米大統領は成長を妨げる規制には反対ですが、先月のCBSの番組で「ガードレール（安全策）は構わない」と述べており、英側は米国を刺激しないよう慎重に進める方針です。中国も世界のAIガバナンスで主導権を取る意向を示しており、米中という二大AI大国の賛同を得られるかが課題とされています。バーナム氏はウクライナ問題も取り上げる考えで、同国が今回の会議に招かれていないことへの懸念にも触れています。",
-          "sources": [
-            {
-              "name": "ロイター（ThePrint配信）",
-              "url": "https://theprint.in/world/britains-burnham-heads-to-g20-with-ambitious-ai-aims/3125113/"
-            },
-            {
-              "name": "英政府（GOV.UK）",
-              "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a"
-            }
-          ],
-          "publishedAt": "2026-12-13T09:30:00+09:00",
-          "topics": [
-            "ai",
-            "diplomacy",
-            "politics"
-          ],
-          "imageUrl": "https://www.gov.uk/assets/frontend/govuk-opengraph-image-4196a4d6333cf92aaf720047f56cfd91b3532d7635fc21ebcf0d5897df6b5f77.png",
-          "storyId": "g20-miami-2026",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12975,7 +12998,7 @@
       "summary": "米マイアミ近郊ドラルで14・15日に開かれたG20首脳会議は、エネルギー輸送路の安全や規制緩和、日本の提案を踏まえた重要鉱物の不要な輸出規制の回避などを盛り込んだ「ドラル宣言」を発表して閉幕しました。ブラジルは気候変動などが抜け落ちているとして宣言を承認しないと表明しました。閉幕後には高市首相とトランプ大統領の会談が行われ、米中首脳の会談も始まりました。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T08:38:00+09:00",
+      "updatedAt": "2026-12-16T08:43:00+09:00",
       "articleCount": 28
     },
     {
