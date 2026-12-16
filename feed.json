@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T13:25:16+09:00",
+  "updatedAt": "2026-12-16T13:41:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,61 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-1341",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T13:41:00+09:00",
+      "markets": "日経平均は前場で713円安の5万7484円と続落し、一時5万6803円まで下げました。ドル円は161円台後半で推移しています。",
+      "highlight": "インド東部の炭鉱爆発、死者18人に",
+      "articles": [
+        {
+          "category": "world",
+          "title": "インド東部の炭鉱爆発、死者18人に　数十人が地下に取り残され陸軍も救助へ",
+          "summary": "インド東部の西ベンガル州アサンソル近郊にあるチナクリ第3炭鉱で13日に起きた爆発で、当局は16日、死者が18人になったと明らかにしました。炭鉱は国営コール・インディアの子会社イースタン・コールフィールズが運営しています。地下に取り残された作業員について、ロイターは少なくとも50人、ビジネス・スタンダード紙は約40人と伝えています。\n\n有毒ガスや損傷した換気設備、坑道をふさぐがれきが救助を阻んでおり、レッディ石炭相は陸軍の85人を派遣すると発表しました。オーストラリアの専門家も救助に加わる予定です。ロイターによると、インドの鉱山での死者は2022年以降ほぼ倍増しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343443"
+            },
+            {
+              "name": "Business Standard（PTI）",
+              "url": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-army-joins-rescue-operation-126121600198_1.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T12:44:00+09:00",
+          "topics": [
+            "society",
+            "energy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/6/1200x/img_96b6675df4e172a7c92521784f4d7ddc113072.jpg",
+          "id": "2026-12-16-1341-01"
+        },
+        {
+          "category": "domestic",
+          "title": "紅白歌合戦のゲスト審査員8人が決定　松坂桃李さん、村上宗隆選手、りくりゅうら",
+          "summary": "NHKは16日、大みそかの第77回NHK紅白歌合戦のゲスト審査員8人を発表しました。来年の大河ドラマ「逆賊の幕臣」で主演する俳優の松坂桃李さん、俳優の加賀まりこさんと浜辺美波さん、ミラノ・コルティナ五輪のフィギュアスケート・ペアで金メダルを獲得し16日に結婚を発表した三浦璃来さんと木原龍一さん、作家の朝井リョウさん、元スピードスケート選手の高木美帆さん、米大リーグ・ホワイトソックスの村上宗隆選手です。\n\nオリコンによると、翌年の大河ドラマの主演俳優が審査員に選ばれるのは5年連続です。放送は12月31日午後7時20分から11時45分までで、司会は芦田愛菜さん、堺雅人さん、二宮和也さん、NHKの鈴木奈穂子アナウンサーが務めます。",
+          "sources": [
+            {
+              "name": "ORICON NEWS",
+              "url": "https://www.oricon.co.jp/news/2500054/full/"
+            },
+            {
+              "name": "MANTANWEB",
+              "url": "https://mantan-web.jp/article/20261216dog00m200023000a.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T11:19:00+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 1,
+          "imageUrl": "https://contents.oricon.co.jp/upimg/news/2501000/2500054/20261216_111421_p_o_10046077.jpg",
+          "id": "2026-12-16-1341-02"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1325",
       "edition": "update",
       "title": "ニュース更新",
@@ -161,7 +216,8 @@
             "us"
           ],
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TSMC_Fab_18_May_2025.jpg/1280px-TSMC_Fab_18_May_2025.jpg",
-          "id": "2026-12-16-1325-01"
+          "id": "2026-12-16-1325-01",
+          "importance": 2
         },
         {
           "category": "tech",
@@ -182,7 +238,8 @@
             "semiconductors"
           ],
           "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216105214382427.png",
-          "id": "2026-12-16-1325-02"
+          "id": "2026-12-16-1325-02",
+          "importance": 1
         }
       ]
     },
@@ -12905,43 +12962,6 @@
             "sports"
           ],
           "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2020/09/18a1b0dc5d1b64e9b3241f480b9d555a-scaled.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-1315",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T13:15:00+09:00",
-      "markets": "",
-      "highlight": "プーチン氏、G20にオンラインで参加へ　トランプ氏「Zoomで」",
-      "articles": [
-        {
-          "id": "2026-12-13-1315-01",
-          "category": "world",
-          "title": "プーチン氏、G20首脳会議にビデオ会議で参加へ　ロシア代表団はラブロフ外相が率いる、ウクライナは招待されず",
-          "summary": "トランプ米大統領は12日、記者団に対し、ロシアのプーチン大統領が14日からのG20首脳会議にビデオ会議で参加すると述べました。ガーディアンによると、トランプ氏は「プーチン氏はZoomで参加する」と語り、ロシア代表団はラブロフ外相が率いて、プーチン氏の交渉役ドミトリエフ氏も同行し、会議の合間に米政府当局者と協議する予定だと伝えられています。ウクライナは招待されていません。\n\nロイター通信によると、トランプ氏は前日のゼレンスキー大統領との電話を「とても良い雰囲気だった」と説明しつつ、「合意をまとめ、署名し、終わらせなければならない」と早期の和平合意を求めました。ゼレンスキー氏はXで、トランプ氏が提案した年末年始の一時停戦を受け入れたと投稿し、大規模な捕虜交換が準備されていると明らかにしました。一方でスカイニュースの取材には、ウクライナが招かれないのは世界の議題の中心にないことの表れだとして不満を述べています。米当局者はウクライナ情勢も議論されるとしており、複数の欧州首脳も取り上げる意向です。AFPによると、トランプ氏は15日夜に習近平国家主席と少人数の夕食会を開く予定ですが、米側は発表を見込まないとしています。",
-          "sources": [
-            {
-              "name": "ガーディアン",
-              "url": "https://www.theguardian.com/world/2026/dec/13/ukraine-war-briefing-putin-to-join-g20-via-video-call-trump-says-as-zelenskyy-slams-kyivs-absence"
-            },
-            {
-              "name": "ロイター（The Japan News配信）",
-              "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20261213-363900/"
-            },
-            {
-              "name": "AFP",
-              "url": "https://www.afp.com/en/trumps-g20-feature-putin-zoom-dinner-xi"
-            }
-          ],
-          "publishedAt": "2026-12-13T11:55:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "imageUrl": "https://i.guim.co.uk/img/media/706d805311663dfb755bfd16227f8dd0b81407e9/239_0_4592_3675/master/4592.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5cf541e44a935611ee2a34299baac083",
           "importance": 1
         }
       ]
