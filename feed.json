@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T18:25:12+09:00",
+  "updatedAt": "2026-12-16T18:55:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -130,6 +130,110 @@
   ],
   "editions": [
     {
+      "id": "2026-12-16-1855",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T18:55:00+09:00",
+      "markets": "日経平均は165円安の5万8033円で取引を終えました。円相場は1ドル＝162円台前半で、小幅な円安です。",
+      "highlight": "北朝鮮が黄海に向け弾道ミサイルなど複数発射　韓国軍が分析",
+      "articles": [
+        {
+          "category": "world",
+          "title": "北朝鮮が黄海に向け飛翔体を発射　韓国軍「近距離弾道ミサイル含む」",
+          "summary": "韓国軍の合同参謀本部は16日、北朝鮮が黄海に向けて飛翔体を発射したと発表しました。韓国の亜州経済によると、合同参謀本部は北西部の平安北道・定州付近から午後4時20分ごろ発射された複数の飛翔体を探知し、少なくとも1発は近距離弾道ミサイルだとしています。飛行距離などの詳細は分析中で、韓国軍は監視を強め、米国や日本と情報を共有しているということです。\n\nAFP通信によると、北朝鮮は前日、米国や韓国、日本の脅威が高まっているとして核態勢を「再設定」すると表明していました。北朝鮮は10日にも平壌付近から日本海に向けて短距離弾道ミサイルを発射しており、韓国軍によると900キロ以上飛行しました。",
+          "sources": [
+            {
+              "name": "亜州経済（Aju Press）",
+              "url": "https://www.ajupress.com/view/20261216174848289"
+            },
+            {
+              "name": "Malay Mail（AFP）",
+              "url": "https://www.malaymail.com/news/world/2026/12/16/north-korea-fires-unidentified-projectile-after-vowing-to-bolster-nuclear-posture/247422"
+            },
+            {
+              "name": "KSB（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17138065"
+            }
+          ],
+          "publishedAt": "2026-12-16T17:56:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216175340851334.jpg",
+          "id": "2026-12-16-1855-01"
+        },
+        {
+          "category": "business",
+          "title": "曙ブレーキ、インドのマザーサンによるTOBに賛同　300億円で筆頭株主から取得、上場は維持",
+          "summary": "ブレーキ大手の曙ブレーキ工業は16日、インドの自動車部品大手マザーサン・グループが予定する株式公開買い付け（TOB）に賛同を表明し、同社と資本業務提携契約を結んだと発表しました。マザーサンはオランダの子会社を通じ、曙ブレーキの支配株主であるJIS系ファンドから普通株式と優先株式を300億円で取得することで合意しました。\n\nロイターによると、TOBは2027年6月上旬の開始をめざし、普通株1株あたりの買付価格は64円で、16日の終値114円を約43％下回ります。優先株を普通株に換算したマザーサンの出資比率は77.83％になる見通しで、東京証券取引所プライム市場への上場は維持され、一般株主からの応募は基本的に想定していないということです。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343503"
+            },
+            {
+              "name": "日刊自動車新聞",
+              "url": "https://www.netdenjd.com/archives/718664"
+            }
+          ],
+          "publishedAt": "2026-12-16T17:55:00+09:00",
+          "topics": [
+            "mobility",
+            "stocks"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.netdenjd.com/wp-content/uploads/2026/12/20261216dc007.jpg",
+          "id": "2026-12-16-1855-02"
+        },
+        {
+          "category": "business",
+          "title": "エーザイ、内藤景介COOが4月にCEO就任へ　39年ぶりのトップ交代",
+          "summary": "製薬大手のエーザイは16日、代表執行役専務COOの内藤景介氏（38）が2027年4月1日付で代表執行役CEOに昇格する人事を発表しました。内藤晴夫CEO（78）は代表権のない会長に就き、2027年6月の定時株主総会の終結をもって取締役も退任する予定です。景介氏は晴夫氏の長男で、トップの交代は晴夫氏が社長に就いた1988年以来、39年ぶりです。\n\nロイターによると、アルツハイマー病治療薬「レケンビ」の成長を加速させ、次世代の認知症治療薬の開発を担う体制を整えるためだということです。景介氏は2013年に入社し、アルツハイマー病部門のグローバルオフィサーなどを経て、2024年6月からCOOを務めています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343488"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/16/0021142788.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:27:00+09:00",
+          "topics": [
+            "health"
+          ],
+          "importance": 1,
+          "imageUrl": "https://i.daily.jp/society/economics/2026/12/16/Images/f_21142800.jpg",
+          "id": "2026-12-16-1855-03"
+        },
+        {
+          "category": "markets",
+          "title": "ユーロ圏の12月総合PMI速報は51.3、6カ月ぶり低水準　ドイツは53.1に急低下",
+          "summary": "S&Pグローバルなどが16日発表した12月のユーロ圏総合購買担当者景気指数（PMI）速報値は51.3で、11月の51.9から下がり6カ月ぶりの低水準となりました。景気の拡大と縮小の境目の50は6カ月連続で上回っています。サービス業は50.9、製造業PMIは52.1でした。フランスの事業活動は3カ月連続で落ち込みました。\n\nロイターによると、ドイツの総合PMIは53.1と、63カ月ぶりの高水準だった11月の55.9から下がり、予想の55.4も下回りました。製造業では新規受注が7カ月ぶりに縮小しました。S&Pグローバルのクリス・ウィリアムソン氏は、成長の鈍化とインフレの落ち着きで、ユーロ圏の追加利上げ観測は和らぐはずだとの見方を示しています。",
+          "sources": [
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/economic-indicators/eurozone-pmi-slips-to-6month-low-of-513-in-december-93CH-5089277"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343507"
+            }
+          ],
+          "publishedAt": "2026-12-16T18:18:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/3/1200x/img_f3140732010033566e1172742d6e7b8174835.jpg",
+          "id": "2026-12-16-1855-04"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-1825",
       "edition": "update",
       "title": "ニュース更新",
@@ -160,7 +264,8 @@
             "semiconductors"
           ],
           "imageUrl": "https://news.mynavi.jp/techplus/article/20261216-5555397/images/001l.jpg",
-          "id": "2026-12-16-1825-01"
+          "id": "2026-12-16-1825-01",
+          "importance": 1
         },
         {
           "category": "tech",
@@ -186,7 +291,8 @@
             "software"
           ],
           "imageUrl": "https://businessnetwork.jp/wp-content/uploads/2026/12/1-12.jpg",
-          "id": "2026-12-16-1825-02"
+          "id": "2026-12-16-1825-02",
+          "importance": 1
         }
       ]
     },
@@ -12700,303 +12806,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1845",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T18:45:00+09:00",
-      "markets": "",
-      "highlight": "高市首相、G20出席で米マイアミへ出発　EU委員長・伊首相と個別会談、供給網強靱化を訴える方針",
-      "articles": [
-        {
-          "id": "2026-12-13-1845-01",
-          "category": "domestic",
-          "title": "高市首相、G20出席で米マイアミへ出発　EU委員長・伊首相と個別会談、供給網強靱化を訴える方針",
-          "summary": "高市首相は13日夕、20カ国・地域首脳会議（G20サミット）に出席するため、政府専用機で羽田空港を出発し、米南部マイアミへ向かいました。出発前に公邸で記者団に、「日本の立場と取り組みをしっかりと発信する」と述べ、重要鉱物などの供給網（サプライチェーン）強靱化やエネルギー供給の安定化に向けた日本の取り組みを説明する考えを示しました。\n\n滞在中は、EUのフォンデアライエン欧州委員長、イタリアのメローニ首相とそれぞれ会談すると明らかにしました。産経新聞によると、EUが検討する欧州製EVなどの優遇策では、日本で組み立てた車両が対象外となる恐れがあり、この点が協議される見通しです。サミットは現地時間14、15日に開かれ、トランプ米大統領との対話の機会も探る方針です。首相は17日に帰国する予定です。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-S6BTYEI5KROHJEQSQOMR6D3J7A/"
-            },
-            {
-              "name": "共同通信（宮崎日日新聞）",
-              "url": "https://www.the-miyanichi.co.jp/national/national-flash/1337513.html"
-            },
-            {
-              "name": "南日本新聞（共同）",
-              "url": "https://373news.com/news/national/flash/list"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:26:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics",
-            "mobility"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/L56YSIDPWBJZZP6LEFDNWS4SQ4.jpg?auth=3c020e4ce1b6340738df6ef0c6d3eec02393b06b6d372182c77fa4749315b745&quality=50&smart=true&width=1200&height=675",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1845-02",
-          "category": "domestic",
-          "title": "愛媛・佐田岬沖の小型機墜落、水中カメラで機内に「人影らしきもの」　3人の確認を進める",
-          "summary": "大分空港を離陸した本田航空の小型機が訓練中に愛媛県の佐田岬半島沖で墜落し、3人（訓練生1人、教官2人）が行方不明になっている事故で、13日、民間のサルベージ会社が水中カメラで調べたところ、機内に人影らしきものが見つかったとの情報が入りました。NHKによると、第6管区海上保安本部が明らかにしました。\n\n機体は12日に水深約66メートルの海底で見つかっていましたが、乗っていた3人は見つかっていません。人影が搭乗者かどうかは確認が続けられており、海上保安庁も13日、捜索を続けました。国の運輸安全委員会は航空事故調査官を派遣し、原因の調査を始めています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90901"
-            },
-            {
-              "name": "FNNプライムオンライン（テレビ大分）",
-              "url": "https://www.fnn.jp/articles/-/1170659"
-            }
-          ],
-          "publishedAt": "2026-12-13T18:00:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90901/20261213de90901_E0000270195_1_l.jpg",
-          "storyId": "sadamisaki-training-plane-crash",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1845-03",
-          "category": "world",
-          "title": "セルビア首都近郊の爆発物工場で連続爆発、死者11人・負傷者1700人超　原因は調査中、破壊工作の可能性は排除せず",
-          "summary": "ロイターなどによると、ベオグラード南西約20キロのバリッチにある国営の防衛・化学企業「プルバ・イスクラ」の爆発物工場で12日未明から連続爆発が起き、これまでに11人が死亡、1700人以上が負傷しました。周辺の住宅も窓が割れ屋根が吹き飛ぶ被害を受け、数百人が避難しています。中国大使館は、中国人労働者20人以上が負傷し、重傷者はいないと明らかにしました。\n\n同社の工場長はRTSに、最初の爆発は爆薬を自動で乾燥させる施設で起き、飛散した機材が他の建物の爆発を誘発した可能性があると説明しました。原因は不明で、ガシッチ国防相（暫定）は「破壊工作の可能性を含め、あらゆる可能性を排除しない」と述べました。一方、チュピッチ大統領代行は憶測を避けるよう呼びかけ、13日に国家安全保障会議を開きました。同国では3日間の服喪が宣言されています。欧州では近年、軍需関連施設での火災が相次ぎ、ロシアの関与を疑う国もありますが、モスクワは否定しています。",
-          "sources": [
-            {
-              "name": "ロイター（StreetInsider転載）",
-              "url": "https://www.streetinsider.com/Reuters/Serbia+seeks+cause+of+blasts+at+explosives+plant%2C+residents+sift+rubble/27468749.html"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/c6jrevxpgnrgo"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:59:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-13-1845-04",
-          "category": "business",
-          "title": "オアシス、ニデック旧経営陣を提訴　永守氏ら3人に計約4416億円を請求、保有比率は9％",
-          "summary": "香港系の投資ファンド「オアシス・マネジメント」が、ニデックの旧経営陣を相手取り、京都地裁に株主代表訴訟を起こしていたことが13日分かりました。創業者の永守重信氏、元社長の小部博志氏、元社外取締役の酒井貴子氏の3人に対し、内部統制の運用や監督の義務を怠り会社に損害を与えたとして、計約4416億円をニデックに支払うよう求めています。日本経済新聞によると、提訴は10月27日でした。\n\n産経新聞によると、オアシスはニデックの発行済み株式の9％を保有しています。ニデック側も、永守氏や歴代5社長を含む9人の責任を追及する損害賠償請求訴訟を起こす方針で、10月に公表した役員責任調査委員会の報告書は、不正会計の調査費用など276億円の損害との因果関係を認めています。別の株主が約287億円の支払いを求める株主代表訴訟も起こしています。",
-          "sources": [
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-MFVK33NLL5KCTAPK3ODZJZ2IYQ/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOCD034CA0T01C26A2000000/"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121300264"
-            }
-          ],
-          "publishedAt": "2026-12-13T11:18:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/IOYDYQKPORMTHDZNTGRKGUIPGM.jpg?auth=6086239c302efeb05465a113bb3d24468e00c15e556f04529013d89b5ac8eb5b&quality=50&focal=794%2C698&width=1200&height=675",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1845-05",
-          "category": "markets",
-          "title": "ドバイ首長、過去最大の2027〜29年度予算を承認　3年で4035億ディルハム、27年は歳出1191億・歳入1148億",
-          "summary": "ドバイのムハンマド首長は、2027〜2029年の3年間の予算として、歳出総額4035億ディルハム（約1100億ドル）を承認しました。ドバイ政府によると同首長国史上最大の予算です。ハリージ・タイムズによると、2027年は歳出が1191億ディルハム、歳入が1148億ディルハムで、差し引き約43億ディルハムの赤字となる計算です。\n\n2027年の歳出の内訳は、経済・インフラ・運輸が54％、社会開発が21％、治安・公共の安全が20％、行政の優秀性・創造・イノベーションが5％です。最後の分野には研究開発や起業支援、デジタル化・AI導入が含まれます。皇太子のハムダン氏は、この予算が「ドバイの目標達成を加速する」財政計画になると述べました。",
-          "sources": [
-            {
-              "name": "ドバイ政府メディアオフィス（公式）",
-              "url": "https://www.mediaoffice.ae/en/news/2026/december/13-12/dubai-government-general-budget-2027-2029"
-            },
-            {
-              "name": "Khaleej Times",
-              "url": "https://www.khaleejtimes.com/uae/dubai-ruler-approves-largest-budget-dh4035-million-2027-to-2029"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:46:00+09:00",
-          "topics": [],
-          "imageUrl": "https://www.mediaoffice.ae/-/media/official-photos/mohammed-bin-rashid-official.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1845-06",
-          "category": "domestic",
-          "title": "侍ジャパン・井口監督「選出は1月以降、ある程度絞り込む」　来年3月の台湾戦、候補は約120人",
-          "summary": "野球日本代表の井口資仁監督は13日、台北市で、来年3月に台北ドームで行われる台湾代表との交流試合に関する記者会見に出席し、出場選手を来年1月に「ある程度絞り込む」と明らかにしました。「日本野球の総力を挙げる」と述べ、トップレベルの選手で臨む考えを改めて示しました。\n\n現時点の候補は約120人で、米大リーグ勢にも「出たいと言っている選手が数名いる」と説明しました。ただ、大リーグ機構は球団施設の使用などをオーナー側が拒む「ロックアウト」に入っており、オフ期間の調整の状況を考慮しながら、選手と相談するとしています。会見に同席した台湾代表の高志綱監督は「全力でぶつかって追い詰めたい」と意気込みを語りました。（共同）",
-          "sources": [
-            {
-              "name": "サンスポ",
-              "url": "https://www.sanspo.com/article/20261213-VEDZFIZ7CZLZNLY3LQMALVG4YI/"
-            },
-            {
-              "name": "朝日新聞（共同）",
-              "url": "https://www.asahi.com/articles/GCO2026121301000582.html"
-            },
-            {
-              "name": "沖縄タイムス（共同）",
-              "url": "https://www.okinawatimes.co.jp/articles/-/1987676"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:48:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "imageUrl": "https://www.sanspo.com/resizer/v2/https%3A%2F%2Fwww.sanspo.com%2Fcommon%2Fimages%2Fbasic%2Fthumb_baseball_og.jpg?auth=0288f662eba14c97060866ece3b5bc23e0b234157d665e23a29791297133c0d2&quality=50&smart=true&width=1200&height=675",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-1810",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T18:10:00+09:00",
-      "markets": "",
-      "highlight": "米中間選挙の下院、全435議席が確定　民主党260議席は1990年以来、共和党は175議席",
-      "articles": [
-        {
-          "category": "world",
-          "title": "米中間選挙の下院、全435議席が確定　民主党260議席は1990年以来、共和党は175議席",
-          "summary": "11月3日の米中間選挙のうち、過半数に届く候補がいなかった南部ルイジアナ州の2選挙区で12日に決選投票が行われ、米メディアはいずれも共和党候補が勝利したと伝えました。これで下院は全議席が確定し、野党・民主党が260議席、与党・共和党が175議席となりました。民主党の260議席は、267議席を得た1990年の選挙以来の水準だと報じられています。\n\n上院は無所属を含む民主党系が非改選分を合わせて56議席で、民主党は来年1月招集の新議会で上下両院の多数派を握ります。産経新聞によると、民主党は予算案や法案の審議を主導し、トランプ大統領と一族の資産増加をめぐる調査にも着手する方針で、トランプ氏は拒否権で妥協を迫る構えだとしています。朝日新聞は、イラン戦争やガソリン高などの物価高が結果に影響したと分析しています。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90845"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-XLMKYRBILVIRJNWJWJOM7MDDZ4/"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554899.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T14:09:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "id": "2026-12-13-1810-01",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90845/20261213de90845_E0000270166_1_l.jpg",
-          "importance": 2
-        },
-        {
-          "category": "world",
-          "title": "米連邦地裁、トランプ政権のワシントン・ゴルフ場閉鎖を差し止め　「安全上の理由は口実」と判断",
-          "summary": "米連邦地裁のアナ・レイエス判事は12日夜（米東部時間）、首都ワシントンのイースト・ポトマック公園とゴルフ場について、訴訟の間は閉鎖せず運営を続けるよう政権に命じる仮差し止めを出しました。トランプ大統領は同ゴルフ場を大会向けの本格的なコースに改修する計画を進めており、政権は護岸の劣化による洪水など安全上の理由で閉鎖が必要だと主張してきました。\n\nNBCニュースによると、判事は政権の閉鎖理由を「口実」と判断し、公園全体の閉鎖が必要だとの主張にも同意しませんでした。原告の歴史保存団体と地元ゴルファーは、改修計画を進めるための閉鎖だと訴えています。内務省は12月31日の首都計画委員会に事業計画の承認を求めており、今後の手続きが注目されます。",
-          "sources": [
-            {
-              "name": "NBC News",
-              "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/trump-golf-court-dc-judge-potomac-cdf90840e8183f47f1f45d690ce84c7d"
-            },
-            {
-              "name": "POLITICO",
-              "url": "https://www.politico.com/news/2026/12/13/east-potomac-golf-course-ruling"
-            }
-          ],
-          "publishedAt": "2026-12-13T14:10:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "id": "2026-12-13-1810-02",
-          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261211-east-potomac-golf-course-sjr-1241-abd583.jpg",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "日本原燃、六ケ所再処理工場の完成目標を2年程度延期へ　28回目、操業開始時期も先送り",
-          "summary": "日本原燃が青森県六ケ所村に建設中の使用済み核燃料再処理工場について、2026年度中としていた完成目標を2年程度延期する方向で調整していることが13日、関係者への取材で分かりました。延期は28回目で、27年度としていた操業開始時期も先送りされます。共同通信によると、14日の原子力規制委員会の審査会合を踏まえて工程を固め、年内に県や村に示す方針です。\n\n再処理工場は使用済み燃料からウランやプルトニウムを取り出して再利用する核燃料サイクル政策の中核施設で、1993年に着工し、当初は97年の完成予定でした。青森県の宮下宗一郎知事は、完成の見通しが立たないことを理由に、むつ市の中間貯蔵施設への追加搬入を認めず、実現性の高い新工程を示すよう求めていました。朝日新聞は、延期幅は審査会合を踏まえて前後する可能性があり、各地の原発にたまる使用済み燃料の受け入れを通じて原発の運転に影響する可能性もあると伝えています。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15373606.html"
-            },
-            {
-              "name": "東京新聞（共同）",
-              "url": "https://www.tokyo-np.co.jp/article/534658"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVDD2198VDDULFA01XM.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:04:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "id": "2026-12-13-1810-03",
-          "imageUrl": "https://img.cf.47news.jp/public/photo/36d9c9427e1d8ab7e228336f7645a66d/photo.jpg",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "自民・鈴木幹事長、消費税減税法案と衆院定数削減法案の今国会成立を改めて強調　会期は23日まで",
-          "summary": "自民党の鈴木俊一幹事長は13日、盛岡市で開かれた党の会合で、食料品の消費税減税法案と、衆院比例代表の定数を31議席削減する法案について、「結果を出す意味からも成立させなければいけない」と述べました。いずれも先の衆院選で公約に掲げた内容だと説明し、今月23日までに延長した会期内の成立を目指す考えを示しました。\n\n消費税減税法案は11日の参院特別委員会で否決されましたが、与党は本会議での可決を目指しており、採決は14日に予定されています。民主改革の会の後藤祐一国対委員長は13日のBSテレ東の番組で、高市首相と野党党首による党首討論が会期末の23日に行われるとの見通しを示しました。鈴木氏は来年度予算編成についても、高市政権で最初の本格的な自前の予算編成だとして取り組む姿勢を述べました。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://topics.smt.docomo.ne.jp/article/tbs/politics/tbs-3153916"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/pl/news-nwa-politics-nationwide"
-            },
-            {
-              "name": "福島民友（共同）",
-              "url": "http://cms.minyu-net.com/newspack"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:42:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "storyId": "consumption-tax-cut",
-          "id": "2026-12-13-1810-04",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/tbs/m_tbs-3153916.jpg",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "高市首相とEU委員長、経済安全保障の協力深化で合意へ　G20に合わせ会談、EV優遇策も焦点",
-          "summary": "時事通信は13日、高市首相とフォンデアライエン欧州委員長が経済安全保障分野での協力を深めることで合意する見通しだと速報しました。両首脳はマイアミで開かれるG20サミットに合わせて会談する予定で、高市首相は13日午後に羽田空港から出発します。\n\nNHKによると、会談では、EUが検討している域内製の電気自動車を優遇する策が主要な議題になる見通しです。日本政府は、日本の自動車メーカーの車にもEU域内製と同等の扱いを求め、貿易や投資を妨げる措置を避けることの重要性を訴えるとしています。協議の開始で一致する可能性があり、首相は会談の成果をまとめた文書の発出も検討していると伝えられています。",
-          "sources": [
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=flash&k=2026121300361"
-            },
-            {
-              "name": "NHK WORLD-JAPAN",
-              "url": "https://www3.nhk.or.jp/nhkworld/news/20261213de90801/"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:44:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics",
-            "mobility"
-          ],
-          "id": "2026-12-13-1810-05",
-          "imageUrl": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261213de90801_E0000270163_L.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13301,7 +13110,7 @@
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落し、海底の機内で乗員3人が確認された。安否は分かっておらず、17日から機体の引き揚げ作業が行われる予定だ。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
       "category": "domestic",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 3,
+      "articleCount": 2,
       "updatedAt": "2026-12-15T12:00:00+09:00"
     },
     {
@@ -13337,7 +13146,7 @@
       "summary": "飲食料品の消費税率を8％から1％に下げる法律が14日に成立し、2027年4月から2年間実施されます。片山財務相は同日、補助金や基金などの見直しで1兆円を超える財源を確保できるとの見通しを示しました。\n\nカバー：国会議事堂の資料写真（Daderot、CC0）。",
       "category": "domestic",
       "updatedAt": "2026-12-14T18:06:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
