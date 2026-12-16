@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T23:00:53+09:00",
+  "updatedAt": "2026-12-16T23:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-2345",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T23:45:00+09:00",
+      "markets": "日経平均は16日、165円安の5万8033円で取引を終えました。米国の11月の小売売上高は前月比横ばいでした。",
+      "highlight": "米小売売上高、11月は前月比横ばい　ガソリン安が響く",
+      "articles": [
+        {
+          "category": "markets",
+          "title": "米小売売上高、11月は前月比横ばい　ガソリン安が響き、市場予想と一致",
+          "summary": "米商務省が16日発表した11月の小売売上高（季節調整済み）は7487億ドルで、前月からほぼ横ばいでした。ロイターがまとめたエコノミスト予想と一致しました。前年同月比では6.2%増えました。10月は0.3%増に上方修正されました。\n\nロイターによると、ガソリン価格の下落でガソリンスタンドの売り上げが減り、ほかの分野の伸びを打ち消しました。自動車、ガソリン、建設資材、外食を除くコア小売売上高は0.7%増で、予想の0.4%増を上回りました。インフレの高止まりで家計の購買力が削られており、10〜12月期の個人消費の伸びは鈍るとの見方も出ています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343530"
+            },
+            {
+              "name": "米商務省センサス局",
+              "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
+            }
+          ],
+          "publishedAt": "2026-12-16T22:30:00+09:00",
+          "topics": [
+            "us",
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/a/1200x/img_1a2eaf340c48922bf6a6df7fcfc652fc97645.jpg",
+          "id": "2026-12-16-2345-01"
+        },
+        {
+          "category": "world",
+          "title": "上海と台北が都市フォーラム　中台の公式対話が滞る中、ファッションと交通で覚書",
+          "summary": "台北市と上海市の「上海台北城市論壇（双城フォーラム）」が16日、台北で開かれ、台北市の蒋万安市長と上海市の盧山副市長が出席しました。両市はファッション産業と交通の分野で交流・協力する2つの覚書に署名しました。NHKは、中国と台湾の頼清徳政権との公式の対話が滞る中で、主要都市どうしが協力を確認したと伝えています。\n\n中国時報によると、蒋市長は「対話でこそ共に良くなり、平和でこそ美しいものを追求できる」と述べました。香港の東網によると、盧副市長はフォーラムが17年続き、これまでに49件の覚書を結んだと述べました。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92730"
+            },
+            {
+              "name": "中時新聞網",
+              "url": "https://www.chinatimes.com/realtimenews/20261216001879-260407"
+            },
+            {
+              "name": "東網（on.cc）",
+              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216081028331-1216_00822_001.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T22:54:00+09:00",
+          "topics": [
+            "china",
+            "diplomacy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://images.chinatimes.com/newsphoto/2026-12-16/1600/20261216001880.jpg",
+          "id": "2026-12-16-2345-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-2300",
       "edition": "update",
@@ -12844,78 +12904,6 @@
             "politics"
           ],
           "imageUrl": "https://www.sankei.com/resizer/v2/DYHDT7ULD5C2PFPQNR7WFVZVRI.jpg?auth=77a86cbd9d23cce45b5a8f1581028e46099c9327647d6c5c16947c6eeeedb68a&quality=50&focal=639%2C318&width=1200&height=675",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-2341",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T23:41:00+09:00",
-      "markets": "",
-      "highlight": "茨城県議選、全議席が確定　自民は10人が落選し目標の「全員当選」ならず",
-      "articles": [
-        {
-          "id": "2026-12-13-2341-01",
-          "category": "domestic",
-          "title": "茨城県議選、全議席が確定　自民は10人が落選し目標の「全員当選」ならず",
-          "summary": "任期満了に伴う茨城県議選（定数62）は13日夜に全議席が確定しました。共同通信によると、自民党は10人が落選し、目標としていた公認候補の全員当選は実現しませんでした。茨城県選管の集計では、投票率は39.69%でした。\n\n今回は32選挙区に99人が立候補し、うち10選挙区は無投票で計18人の当選が先に決まっていました。朝日新聞によると、県議会最大会派の自民は、改選前に3分の2にあたる41議席を占めており、2月の衆院選の勢いを維持できるかが焦点でした。国民民主党は県南のつくば市でも初めて候補を擁立し、参政党は前回に続く2度目の挑戦で県議会初議席をめざしていました。各党の最終的な獲得議席数は、確定値の公表を待つ必要があります。",
-          "sources": [
-            {
-              "name": "共同通信（下野新聞）",
-              "url": "https://www.shimotsuke.co.jp/articles/-/1477152"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://www.asahi.com/articles/ASVCW3CT9VCWOXIE00CM.html"
-            },
-            {
-              "name": "茨城県",
-              "url": "https://www.pref.ibaraki.jp/somu/shichoson/senkyo/senkan/r8kengisen/r8kengisokuho.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T22:53:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://www.shimotsuke.co.jp/common/soon/images/digital/ogp-image.png",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-2310",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T23:10:00+09:00",
-      "markets": "",
-      "highlight": "バンコクのチャオプラヤ川でフェリーが桟橋に衝突、日本人5人を含む24人負傷　ギア不具合の可能性",
-      "articles": [
-        {
-          "id": "2026-12-13-2310-01",
-          "category": "world",
-          "title": "バンコクのチャオプラヤ川でフェリーが桟橋に衝突、日本人5人を含む24人負傷　ギア不具合の可能性",
-          "summary": "タイの首都バンコクを流れるチャオプラヤ川で13日昼前、渡し船が商業施設「アイコンサイアム」の船着き場に衝突し、日本人5人を含む24人が負傷しました。共同通信が地元メディアの報道として伝えました。現地紙コーラートの報道では、船はサトーン船着き場からアイコンサイアムの1番船着き場へ向かう途中でギア系統が故障し、午前11時35分ごろ4番船着き場に流されたとみられています。\n\n負傷者の内訳は日本人5人、シンガポール人5人、タイ人5人、韓国人4人、マレーシア人2人、フランス人・ミャンマー人・中国人が各1人です。テレビ朝日によると、日本人に重傷者は確認されておらず、タイの日本大使館が詳しい状況を確認中です。警察は防犯カメラの映像などから原因と責任の所在を調べており、運航会社は負傷者の損害を補償する意向を示したということです。タイの運輸副大臣は海事局に原因調査と安全対策の確認を指示したと伝えられています。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15374536.html"
-            },
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_international/articles/000554898.html"
-            },
-            {
-              "name": "Khaosod English",
-              "url": "https://www.khaosodenglish.com/news/2026/12/13/ferry-hits-iconsiam-pier-injuring-19-foreign-visitors-and-five-thais/"
-            }
-          ],
-          "publishedAt": "2026-12-13T22:36:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554898_1200.jpg",
           "importance": 1
         }
       ]
