@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:39:44+09:00",
+  "updatedAt": "2026-12-16T20:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-2000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T20:00:00+09:00",
+      "markets": "",
+      "highlight": "スイスの重要インフラ、サイバー被害の報告が12月前半で101件",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "スイスの重要インフラ、サイバー被害の報告が12月前半で101件",
+          "publishedAt": "2026-12-16T19:08:22+09:00",
+          "topics": [
+            "security",
+            "ai"
+          ],
+          "summary": "スイス連邦サイバーセキュリティ局は16日、重要インフラの運営事業者から寄せられたサイバー攻撃の報告が、12月の最初の2週間で101件に達したと発表した。従来は月約40件で、11月は82件だった。報告の一部ではAIエージェントが使われたことを確認したという。\n\n同局によると、攻撃による重要インフラの停止は確認されていないが、一部で個人情報を含むデータの流出があった。同局は企業や運営事業者に、対応体制の見直しなど防御対策を急ぐよう求めた。\n\nスイス連邦議会議事堂の資料写真（ベルン、2019年）：Vitold Muratov／CC BY-SA 4.0（加工なし）",
+          "sources": [
+            {
+              "name": "スイス連邦政府",
+              "url": "https://www.admin.ch/de/newnsb/e49tO-t4z6Nk"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-2026-12-16/"
+            },
+            {
+              "name": "写真：Vitold Muratov／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Bundeshaus_in_Bern.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bundeshaus_in_Bern.jpg",
+          "id": "2026-12-16-2000-01",
+          "importance": 1
+        },
+        {
+          "category": "markets",
+          "title": "英国の12月総合PMI速報値は50.5、半年ぶり低水準",
+          "publishedAt": "2026-12-16T18:30:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "summary": "S&Pグローバルが16日に発表した英国の12月の総合購買担当者景気指数（PMI）速報値は50.5と、11月の53.4から低下した。好不況の境目となる50を上回ったものの、6月以来の低い水準となった。\n\nサービス業と製造業の双方で伸びが鈍り、新規受注は6月以来初めて減少した。調査会社は、物価やコストの上昇に加え、金利負担が顧客の支出を抑えているとの企業の声を紹介した。\n\nロンドンの金融街の資料写真（2026年6月）：Oleg Yunakov／CC BY-SA 4.0（加工なし）",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/"
+            },
+            {
+              "name": "ガーディアン",
+              "url": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates"
+            },
+            {
+              "name": "写真：Oleg Yunakov／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:City_of_London_Skyline_from_London_Bridge.jpg"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/City_of_London_Skyline_from_London_Bridge.jpg",
+          "id": "2026-12-16-2000-02",
+          "importance": 1
+        },
+        {
+          "category": "domestic",
+          "title": "2025年の水害被害、全国で3114億円　熊本県が最多",
+          "publishedAt": "2026-12-16T17:31:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "summary": "国土交通省は16日、2025年の水害による全国の被害額が暫定値で3114億円だったと発表した。住宅や農作物などの一般資産は約950億円、道路や河川などの土木施設は約1860億円だった。\n\n都道府県別では、8月の豪雨で浸水が相次いだ熊本県が620億円で最も多く、石川県が445億円、鹿児島県が374億円で続いた。国交省は都道府県からの報告や算出に用いる単価を精査し、確定値を公表する。",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html"
+            },
+            {
+              "name": "共同通信（埼玉新聞）",
+              "url": "https://www.saitama-np.co.jp/articles/228064"
+            }
+          ],
+          "id": "2026-12-16-2000-03",
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1940",
       "edition": "update",
@@ -12892,92 +12976,6 @@
           ],
           "id": "2026-12-13-2015-04",
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90928/20261213de90928_E0000270644_1_l.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-1950",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T19:50:00+09:00",
-      "markets": "",
-      "highlight": "サムスン電子、韓国AI半導体新興レベリオンズへ約3000億ウォン出資を検討",
-      "articles": [
-        {
-          "id": "2026-12-13-1950-01",
-          "category": "tech",
-          "title": "サムスン電子、韓国のAI半導体新興レベリオンズへ約3000億ウォンの出資を検討　評価額は約5兆ウォンに",
-          "summary": "聯合ニュースは13日、市場関係者の話として、サムスン電子が韓国の未上場AI半導体設計（ファブレス）企業レベリオンズに約3000億ウォン（約2億2600万ドル）の株式出資を検討していると報じました。出資は米国子会社を通じて行う見込みで、実現すればレベリオンズの企業価値は約5兆ウォンになるとされます。出資の構造など詳細は固まっていません。\n\nレベリオンズは2020年設立で、AI推論向けのNPU（ニューラル処理装置）を設計し、データセンター向けチップの製造をサムスンのファウンドリ事業に委託しています。韓国メディア報道を引用した別の報道では、ラウンド全体の調達額は3億ドル規模とされ、条件調整中で正式な合意は発表されていません。GPU以外の推論向け専用チップを巡る競争が強まるなか、サムスンにはファウンドリやメモリの需要を確保する狙いがあるとみられます。",
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261213001800320"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://jp.investing.com/news/company-news/article-1788414"
-            },
-            {
-              "name": "BigGo ファイナンス",
-              "url": "https://finance.biggo.jp/news/24e9b273-2abb-4990-92fe-d2c6f14c07d0"
-            }
-          ],
-          "publishedAt": "2026-12-13T16:01:00+09:00",
-          "topics": [
-            "semiconductors",
-            "startups",
-            "ai"
-          ],
-          "imageUrl": "https://img6.yna.co.kr/photo/yna/YH/2026/10/29/PYH2026102905910001300_P4.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1950-02",
-          "category": "world",
-          "title": "カナダとインド、包括的経済連携協定（CEPA）の交渉妥結　二国間貿易の95%で関税を削減・撤廃",
-          "summary": "カナダのカーニー首相は12日、首都オタワでインドのモディ首相を迎え、包括的経済連携協定（CEPA）の交渉を終えたと発表しました。両国間の貿易の95%について関税を引き下げるか撤廃するとしています。カナダのシドゥ貿易相はロイターに、インドがレンズ豆や黄エンドウ豆を一定量まで無関税で輸入する枠を設けることや、カナダの年金基金によるインド事業への投資が含まれると述べました。数量は明らかにしていません。\n\nインド側の説明では、乳製品・食肉・穀物・大豆・金・自動車などは関税引き下げの対象外とされました。インド商務省は中小企業や繊維、履物、宝飾などの輸出に追い風になるとしています。協定は法的審査とカナダ議会での審議を経る必要があり、署名は2027年を目指します。両国は米国の関税政策を背景に、貿易相手の分散を進めている形です。",
-          "sources": [
-            {
-              "name": "NBC News（ロイター配信）",
-              "url": "https://www.nbcnews.com/world/canada/canada-clinches-india-trade-deal-farm-tariff-concessions-carney-rcna614288"
-            },
-            {
-              "name": "The Indian Express",
-              "url": "https://indianexpress.com/article/world/india-canada-trade-deal-conclude-cepa-tariff-cut-95-percent-modi-carney-11003403/"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cqp9deerlrgdo"
-            }
-          ],
-          "publishedAt": "2026-12-13T16:51:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261213-canada-nd-01f682.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1950-03",
-          "category": "domestic",
-          "title": "相続人なき国庫帰属の財産、2025年度は1285億円　2年連続で1200億円超",
-          "summary": "NHKは13日、亡くなった人に相続人がいないため国庫に納められた2025年度の財産が1285億円となり、2年連続で1200億円を超えたと報じました。相続人がいない場合、財産は家庭裁判所が選ぶ清算人らによる手続きを経て、最終的に国のものになります。\n\n前年度（2024年度）は1292億円で過去最高水準とされ、身寄りのない高齢者の増加が背景として指摘されています。高水準が続いており、単身世帯の増加に伴う相続や終活のあり方が課題になっています。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261213de90787"
-            },
-            {
-              "name": "TBS CROSS DIG with Bloomberg（前年度）",
-              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/2334246"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:49:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261213de90787/20261213de90787_E0000270147_1_l.jpg",
           "importance": 1
         }
       ]
