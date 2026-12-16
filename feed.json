@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T14:37:52+09:00",
+  "updatedAt": "2026-12-16T15:02:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,102 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1502",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T15:02:21+09:00",
+      "markets": "",
+      "highlight": "レギュラーガソリン全国平均173円50銭、3週連続で上昇",
+      "articles": [
+        {
+          "title": "レギュラーガソリン全国平均173円50銭、3週連続で上昇",
+          "category": "business",
+          "topics": [
+            "energy",
+            "mobility"
+          ],
+          "publishedAt": "2026-12-16T14:08:00+09:00",
+          "summary": "資源エネルギー庁が16日に公表した調査によると、14日時点のレギュラーガソリンの全国平均小売価格は1リットル173円50銭だった。前週より1円70銭高く、3週連続で上昇した。\n\n政府は、ガソリンの店頭価格を抑えるために支給してきた補助金を12月から段階的に縮小している。17日からは補助額を決める目安となる基準価格を1リットル175円に引き上げるため、店頭価格はさらに上がると見込まれる。\n\n給油所の資料写真（宮崎県川南町）：Sanjo／CC BY-SA 4.0（加工なし）",
+          "id": "2026-12-16-1502-01",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Kawaminami_PA_Gas_Station_2026.jpg",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2069302"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3161360?display=1"
+            },
+            {
+              "name": "資源エネルギー庁（石油製品価格調査）",
+              "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html"
+            },
+            {
+              "name": "給油所の資料写真（宮崎県川南町）：Sanjo／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Kawaminami_PA_Gas_Station_2026.jpg"
+            }
+          ]
+        },
+        {
+          "title": "新しい防災気象情報「対応しやすくなった」49％、気象庁が自治体調査",
+          "category": "domestic",
+          "topics": [
+            "disaster"
+          ],
+          "publishedAt": "2026-12-16T14:00:00+09:00",
+          "summary": "気象庁は16日、5月に運用を始めた新しい防災気象情報に関するアンケート結果を公表した。警報の名称に警戒レベルを明記するなどの見直しについて、対応しやすくなったと答えた自治体は49％、対応しにくくなったと答えた自治体は17％だった。\n\n大雨と河川氾濫に関する情報の区分変更に限ると、対応しやすくなったとする回答は26％だった。自治体からは、氾濫警報の対象が広く、実際に危険な地域が分かりにくいとの指摘があり、気象庁は対応を検討している。\n\n気象庁の資料写真：Europeans1145／CC BY-SA 4.0（加工なし）",
+          "id": "2026-12-16-1502-02",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/JMA_Toranomon_office_2020-11-24.jpg",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3161180?display=1"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://news.livedoor.com/article/detail/33071887/"
+            },
+            {
+              "name": "気象庁（新しい防災気象情報の制度）",
+              "url": "https://www.jma.go.jp/jma/kishou/know/bosai/keiho-update2026/"
+            },
+            {
+              "name": "気象庁の資料写真：Europeans1145／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg"
+            }
+          ]
+        },
+        {
+          "title": "宝HD、臨時株主総会で社外取締役1人の解任可決　米ファンド提案",
+          "category": "business",
+          "topics": [
+            "stocks"
+          ],
+          "publishedAt": "2026-12-16T12:49:00+09:00",
+          "summary": "宝ホールディングスが16日に開いた臨時株主総会で、社外取締役の友常理子氏を解任する議案が可決された。筆頭株主の米投資ファンド、バリューアクト・キャピタルは社外取締役3人の解任と後任3人の選任を提案していたが、残る5議案は否決された。\n\n友常氏は弁護士で、2018年に社外取締役に就任した。会社側の取締役会は、現体制で進める企業価値向上の取り組みが停滞するなどとして、株主提案の全議案に反対していた。",
+          "id": "2026-12-16-1502-03",
+          "importance": 1,
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2069285"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://news.livedoor.com/article/detail/33071505/"
+            },
+            {
+              "name": "宝ホールディングス（株主提案への意見）",
+              "url": "https://ir.takara.co.jp/ja/IRInformation/Filing/Filing-2026111004.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1437",
       "edition": "update",
@@ -12957,125 +13053,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1440",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T14:40:00+09:00",
-      "markets": "",
-      "highlight": "ANA、不正アクセスの試みを検知し会員サービスを停止　約4700万人の会員基盤、情報流出は確認されず",
-      "articles": [
-        {
-          "id": "2026-12-13-1440-01",
-          "category": "tech",
-          "title": "ANA、不正アクセスの試みを検知し会員サービスを停止　約4700万人のマイレージ基盤、個人情報の流出は確認されず",
-          "summary": "全日本空輸（ANA）は13日、一部システムで不正アクセスの試みを検知したため、会員情報を守る予防的措置として、12日午前から「ANAマイレージクラブ」の会員向けサービスを停止していると明らかにしました。会員数は2025年度末で約4700万人で、現時点で個人情報の流出は確認されておらず、運航にも大きな支障は出ていないとしています（時事・日経）。\n\n特典航空券の新規予約・変更・払い戻し、ANA Payへのチャージやログイン、ANA SKYコインでの支払いなどが使えず、再開の時期は示されていません（ANA、CNET Japan）。ログアウトした状態であれば、予約番号と搭乗者氏名でオンラインチェックインや通常の予約はできます。マイルの積算はサービス再開後か搭乗後の事後登録になります。ANAは当初、12日には「システム不具合」と案内しており、原因の調査と安全性の確認を続けています。",
-          "sources": [
-            {
-              "name": "ANA（お知らせ）",
-              "url": "https://www.ana.co.jp/ja/jp/special-notice/001661.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121300258"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC1302U0T11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-13T08:42:00+09:00",
-          "topics": [
-            "security",
-            "software"
-          ],
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4022024013122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=deab9a53d0ab56e982fef3569746e114",
-          "storyId": "ana-mileage-outage-dec-2026",
-          "importance": 3
-        },
-        {
-          "id": "2026-12-13-1440-02",
-          "category": "business",
-          "title": "香港のオアシス、ニデック旧経営陣3人に約4416億円を請求する株主代表訴訟　京都地裁に提訴",
-          "summary": "「物言う株主」として知られる香港のファンド、オアシス・マネジメント傘下の4ファンドが、ニデックの会計不正をめぐり、創業者の永守重信氏、元会長の小部博志氏、元社外取締役の酒井貴子氏の3人を相手取り、計約4416億円を会社に支払うよう求める株主代表訴訟を京都地裁に起こしていたことが分かりました。提訴は10月27日で、内部統制の構築・運用や監督の義務を怠り会社に損害を与えたと主張しています（時事・産経）。ニデックは訴訟について「コメントしない」としています。\n\n株主代表訴訟のため、勝訴した場合の賠償金は原告ファンドではなくニデックに入ります。4416億円は原告側の請求額で、責任や損害額が認められたものではありません。ニデック自身も同じ日に、役員責任調査委員会の報告を受けて永守氏ら9人への損害賠償請求の方針を公表しており、同委員会は調査費用などの損害を約276億円と算定しています。これとは別に、個人株主が約287億円を求める代表訴訟も起こされており、産経によるとオアシスはニデック株の保有比率を9%に高めています。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121300264"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261213-MFVK33NLL5KCTAPK3ODZJZ2IYQ/"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOCD034CA0T01C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-12T17:15:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/IOYDYQKPORMTHDZNTGRKGUIPGM.jpg?auth=6086239c302efeb05465a113bb3d24468e00c15e556f04529013d89b5ac8eb5b&quality=50&focal=794%2C698&width=1200&height=675",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1440-03",
-          "category": "domestic",
-          "title": "高市首相、G20出席のため米国へ出発　トランプ氏との接触を模索、防衛費の方針を説明する考え",
-          "summary": "高市首相は13日午後、米フロリダ州マイアミで14〜15日に開かれるG20首脳会議に出席するため、米国へ出発します。議長を務めるトランプ大統領との接触を探っており、実現すれば、2027〜31年度の防衛費を総額66.3兆円程度とする政府方針を自ら説明し、理解を得たい考えです（テレビ朝日、読売）。官邸幹部は「トランプ大統領に目を付けられないことが大事だ」と話しています。\n\n米国が同盟国に求めるGDP比3.5%の水準には及びませんが、着実に増額する姿勢を示す狙いとされます。会議に合わせて米中首脳が15日に夕食会を行う予定で、中国に対する認識を日米間ですり合わせることも目的に挙げられています。一方、国内では防衛費の財源をめぐり、野党側から「財源が曖昧」との指摘も出ています。党首討論は国会会期末の23日に行われるとの見通しを民主改革の会の後藤氏が示しました（共同）。",
-          "sources": [
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_politics/articles/000554866.html"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/politics/20261212-GYT1T00275/"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261212-MYBVTU3YKVOU3JDIC7VPL64MAM/"
-            }
-          ],
-          "publishedAt": "2026-12-13T12:07:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy",
-            "security"
-          ],
-          "storyId": "defense-budget-66t",
-          "imageUrl": "https://news.tv-asahi.co.jp/articles_img/000554866_1200.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1440-04",
-          "category": "domestic",
-          "title": "DeNA、前ガーディアンズのC・ヘルナンデス投手と契約合意　最速165キロの右腕、背番号49",
-          "summary": "横浜DeNAベイスターズは13日、今季米大リーグのガーディアンズ傘下でプレーしたベネズエラ出身のカルロス・ヘルナンデス投手（29）と、2027年シーズンの契約で合意したと発表しました。背番号は49です。193センチ、115キロの右投げ右打ちで、最速165キロ前後の速球が持ち味の救援右腕とされています（日刊スポーツ）。\n\n球団の発表によると、ロイヤルズ、フィリーズ、タイガース、ガーディアンズでプレーし、メジャー通算は7シーズンで193試合に登板しています（球団発表）。今季はメジャーで2試合、3Aで16試合に投げました。NPBのオフは外国人選手の補強が進む時期で、DeNAは救援陣の厚みを増す狙いとみられます。",
-          "sources": [
-            {
-              "name": "横浜DeNAベイスターズ（発表）",
-              "url": "https://www.baystars.co.jp/news/2026/12/1213_02.php"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/baseball/news/202612130000358.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOKC130OK0T11C26A2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-13T11:48:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612130000358-w500_0.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13371,7 +13348,7 @@
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。政府は15日、追加で必要な16兆円程度の財源のうち、予算編成改革で7.5兆円程度を確保し、防衛力強化資金の残高からも3兆〜4兆円程度を充てる内訳案を自民党税調に示しました。賄いきれない分は法人税増税を含む税制措置で対応する考えです。",
       "category": "domestic",
       "updatedAt": "2026-12-15T14:34:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
@@ -13389,7 +13366,7 @@
       "summary": "ANAは不正アクセスの試みを受けて停止していたマイレージクラブの会員サービスを14日夜に再開した。一方、国内貨物の新規予約・受け付けは15日も止まっており、航空輸送を利用する荷物の配達に影響が出ている。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
       "category": "business",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
-      "articleCount": 4,
+      "articleCount": 3,
       "updatedAt": "2026-12-15T11:22:00+09:00"
     },
     {
