@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T17:00:35+09:00",
+  "updatedAt": "2026-12-16T17:41:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-1741",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T17:41:20+09:00",
+      "markets": "日経平均は165円安の5万8033円で続落。ドル円は午後3時時点で162円付近。",
+      "highlight": "ニデック、今期の純利益予想を1600億円に上方修正　監査法人は中間決算の結論表明せず",
+      "articles": [
+        {
+          "category": "business",
+          "title": "ニデック、今期の純利益予想を1600億円に上方修正　監査法人は中間決算の結論表明せず",
+          "summary": "ニデックは16日、2027年3月期の業績予想を引き上げ、売上高を2兆9500億円、営業利益を2500億円、親会社株主に帰属する純利益を1600億円（従来予想1000億円）としました。4〜9月期の実績も売上高1兆5349億円、営業利益1620億円と従来予想を上回り、データセンター向けの発電機や蓄電システムの需要が伸びたとしています。\n\n一方、監査を担うPwC Japan有限責任監査法人は、第1四半期決算短信と半期報告書について、レビューの結論を表明しませんでした。第三者委員会が見つけた不適切な会計処理の影響が重要で広範に及ぶ可能性があり、関与した従業員の特定やデジタル調査も終わっていないことを理由に挙げています。ニデックは期限を延ばしていた半期報告書を同日提出しました。",
+          "sources": [
+            {
+              "name": "ニデック（業績予想の修正）",
+              "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-05/261216-05jp.pdf"
+            },
+            {
+              "name": "ニデック（レビュー結論の不表明）",
+              "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-02/261216-02jp.pdf"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343499"
+            }
+          ],
+          "publishedAt": "2026-12-16T17:30:00+09:00",
+          "topics": [
+            "stocks",
+            "energy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/7/1200x/img_274b67d8078257a006334293b73c680164057.jpg",
+          "id": "2026-12-16-1741-01"
+        },
+        {
+          "category": "tech",
+          "title": "STマイクロ、AWSにAIデータセンター向けレーザーを大量供給　数十億ドル規模の複数年契約",
+          "summary": "欧州半導体大手STマイクロエレクトロニクスは16日、アマゾン・ウェブ・サービス（AWS）と、AIデータセンターの光通信に使うレーザーを大量に供給する複数年契約を結んだと発表しました。両社の数十億ドル規模の契約は2件目で、AWSはSTの株式を最大1360万株取得できる新株予約権を受け取ります。権利の確定はAWSの購入額に応じて決まる仕組みです。\n\nロイターによると、この新株予約権は発行済み株式の約1.5％、約5億5500万ドル相当で、2月に結んだ分と合わせると約4.3％になります。STは仏アルマエ・テクノロジーズからレーザーの技術と生産能力を買収し、仏トゥール工場に今後数年で2億5000万ドル超を投じて、数億個規模のレーザーを生産する計画です。",
+          "sources": [
+            {
+              "name": "STマイクロエレクトロニクス（GlobeNewswire）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343489"
+            }
+          ],
+          "publishedAt": "2026-12-16T16:32:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/b/1200x/img_7b43fb87d6f746f70ea8aa74a23b702664920.jpg",
+          "id": "2026-12-16-1741-02"
+        },
+        {
+          "category": "world",
+          "title": "イスラエルのアイゼンコット首相、アラブ系市民への「人種差別的」暴力を厳しく取り締まると表明",
+          "summary": "イスラエルのアイゼンコット首相は16日、新政権に反対する右派の抗議活動の中で起きたアラブ系市民への暴力を厳しく取り締まると表明しました。15日夜のエルサレムや12日のテルアビブでは、ネタニヤフ前首相の支持者らがアラブ系の運転手を取り囲み、「アラブ人に死を」と叫んで脅したと報じられています。首相は声明で、こうした行為は「イスラエル社会にあってはならない一線を越えた」とし、扇動と社会の分断を非難しました。\n\nゴラン公安相は警察に逮捕を指示し、厳しく対応するよう求めました。エルサレムでは封鎖された幹線道路を空けるため放水車が使われ、警官に暴行した1人が逮捕されています。ネタニヤフ氏の陣営は、人口の約5分の1を占めるアラブ系の票に頼った新政権の正統性を疑問視しています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667664"
+            },
+            {
+              "name": "ユーロニュース（Yahoo!ニュース）",
+              "url": "https://au.news.yahoo.com/israels-pm-gadi-eisenkot-vows-080120621.html"
+            }
+          ],
+          "publishedAt": "2026-12-16T17:00:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 1,
+          "storyId": "israel-new-government",
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/0/d/1620wm/img_0daef440add4e6a745c14f0e285b07cd59978.jpg",
+          "id": "2026-12-16-1741-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-1700",
       "edition": "update",
@@ -12767,183 +12851,6 @@
       ]
     },
     {
-      "id": "2026-12-13-1740",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T17:40:00+09:00",
-      "markets": "",
-      "highlight": "プーチン氏、G20サミットにオンライン参加へ　ゼレンスキー氏は招待されず、露大統領報道官も確認",
-      "articles": [
-        {
-          "category": "world",
-          "title": "プーチン氏、G20サミットにオンライン参加へ　ゼレンスキー氏は招待されず、露大統領報道官も確認",
-          "summary": "トランプ米大統領は12日、14〜15日に米フロリダ州で開かれるG20サミットに、ロシアのプーチン大統領がオンラインで参加すると記者団に述べました。トランプ氏は「ズーム経由になる。どうなるかはまだ分からないが、何とかする」と語り、プーチン氏には対面での出席も打診したものの辞退されたと、アルジャジーラ（AFP・AP・ロイター配信）は伝えています。ロシアのペスコフ大統領報道官は13日、RIA通信に対し、オンライン参加の技術的な詳細を主催側と詰めていると述べ、参加を確認しました。ラブロフ外相は現地に出席する予定です。\n\n一方、ウクライナのゼレンスキー大統領は英スカイニュースの取材で、招待されていないことに不満を示し、「ウクライナが招かれないなら、世界の議題の中心にないということだ」と述べました。読売新聞によると、トランプ氏は「ウクライナはG20のメンバーではない」と説明しています。ゼレンスキー氏はX上で、トランプ氏と約50分間電話で協議し、米大統領が提案した年末年始の一時停戦を受け入れたこと、捕虜交換が近く行われる見通しであることも明らかにしました。サミットでは、ウクライナ戦争、貿易、エネルギーなどが議題になる見込みです。",
-          "sources": [
-            {
-              "name": "アルジャジーラ（AFP・AP・ロイター配信）",
-              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
-            },
-            {
-              "name": "RIA通信",
-              "url": "https://ria.ru/20261213/peskov-2138069182.html"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/world/20261213-GYT1T00096/"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=flash&k=2026121300332"
-            }
-          ],
-          "publishedAt": "2026-12-13T16:49:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "storyId": "ukraine-ceasefire-attacks",
-          "id": "2026-12-13-1740-01",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "トランプ氏、G20でベトナムと通商合意に署名へ　習近平氏との夕食会は15日、米政権は「発表の予定なし」と期待を抑制",
-          "summary": "ホワイトハウスは12日、トランプ米大統領が14〜15日のG20サミット中にベトナムとの通商協定に署名すると明らかにしました。ロイターによると、米側はインドとの同様の協議も進展しているとしていますが、米中関係をめぐる発表は予定されていないとしています。トランプ氏は、サミット最終日の15日夜に習近平国家主席と夕食をともにする予定です。\n\nアルジャジーラ（AFP・AP・ロイター配信）によると、ホワイトハウスのケリー副報道官は夕食会について「発表は予定していない」と述べ、米当局者は突破口への期待を抑えています。今年4回目となる両首脳の会談は、米中の貿易休戦の延長につながる可能性が指摘される一方、エヌビディアをめぐる中国のスパイ疑惑など個別の問題は議題にならない見通しだと伝えられています。メキシコ、カナダとの合意は見込まれていません。米国は今回でG20の輪番議長国を終え、来年は英国が議長を務めます。",
-          "sources": [
-            {
-              "name": "ロイター（Devdiscourse転載）",
-              "url": "https://www.devdiscourse.com/article/international/4020483-reuters-world-news-summary"
-            },
-            {
-              "name": "アルジャジーラ（AFP・AP・ロイター配信）",
-              "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
-            }
-          ],
-          "publishedAt": "2026-12-13T08:53:00+09:00",
-          "topics": [
-            "us",
-            "china",
-            "diplomacy"
-          ],
-          "id": "2026-12-13-1740-02",
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1e39a61a6a-1797142950.jpg?resize=1920%2C1440",
-          "importance": 1
-        },
-        {
-          "category": "tech",
-          "title": "米カリフォルニア州のニューサム知事、AIの緊急停止ガイダンス策定や暗号強化を州機関に命令　新たな法律なしに停止権限は生じず",
-          "summary": "カリフォルニア州のニューサム知事は11日、先端AIモデルの緊急停止に備えた指針づくりなどを州機関に指示する行政命令（N-16-26）に署名しました。CBSサクラメントによると、州緊急事態管理局が緊急時にモデルを停止するためのガイドラインを作成し、政府運営庁がAI開発者に報告を求め得る「AIによる研究開発の自動化」に関する指標案をまとめます。AIが自らより高性能な後継モデルを設計する「再帰的自己改善（RSI）」への上限設定をめぐる議論の材料にする狙いです。\n\n命令は州技術局に、72時間以内に州の各機関へ脆弱な暗号方式の廃止と、AIや量子コンピューターによる攻撃に耐える方式への置き換えを指示するよう求めています。ただ、同命令自体は停止権限やRSIの上限を創設するものではなく、実施には新たな立法が必要だと州知事室の発表やCBSは説明しています。9月の行政命令に基づく専門家報告（11月公表）を受けたもので、今週にはマクナーニー州上院議員が、安全対策が整うまで自己改善型AIの一部開発を一時停止する法案を提出しました。",
-          "sources": [
-            {
-              "name": "カリフォルニア州知事室",
-              "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
-            },
-            {
-              "name": "CBSサクラメント",
-              "url": "https://www.cbsnews.com/sacramento/news/california-ai-emergency-shutdown-safeguards-newsom-order/"
-            },
-            {
-              "name": "POLITICO",
-              "url": "https://www.politico.com/news/2026/12/11/newsom-new-ai-safety-measures-01206254"
-            }
-          ],
-          "publishedAt": "2026-12-12T05:35:00+09:00",
-          "topics": [
-            "ai",
-            "security"
-          ],
-          "id": "2026-12-13-1740-03",
-          "imageUrl": "https://www.gov.ca.gov/wp-content/uploads/2026/12/Governor-Newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-RSI-and-stronger-encryption-to-inform-pending-legislation-SEO-GFX-v2.png",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-13-1710",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-13T17:10:00+09:00",
-      "markets": "",
-      "highlight": "アストラゼネカ、肥満症薬の米ライズムを約100億ドルで買収へ　FT報道",
-      "articles": [
-        {
-          "id": "2026-12-13-1710-01",
-          "category": "business",
-          "title": "アストラゼネカ、米ライズム・ファーマシューティカルズを約100億ドルで買収へ　FTが報道、来週にも発表の可能性",
-          "summary": "英製薬大手アストラゼネカが、希少な肥満症の治療薬を手がける米ライズム・ファーマシューティカルズを約100億ドルで買収する交渉の最終段階にあると、英フィナンシャル・タイムズ（FT）が13日に報じました。ロイターによると、FTは両社が10月の提示額（約100億ドル）をわずかに上積みした条件を協議していると伝えており、ウォール街の複数の銀行から多額の融資枠も確保済みで、早ければ来週にも発表される可能性があるとしています。FTは「交渉が合意に至る保証はなく、時期も変わりうる」としており、アストラゼネカはロイターの取材にコメントを控え、ライズムは回答していません。\n\nロイターは11月、アストラゼネカが非拘束の提案として、成功報酬を含め1株最大134ドルを示したと報じていました。買収は、同社が2021年に390億ドルで取得した希少疾患部門アレクシオンを通じて進められる見通しです。ライズムの「イムシブリー（Imcivree）」は、今年3月に米食品医薬品局（FDA）が脳の損傷による希少な肥満症へ適応を広げた治療薬で、成立すれば同社は急成長する肥満症薬分野に足場を築くことになります。現時点で正式な発表はなく、いずれも報道ベースの情報です。",
-          "sources": [
-            {
-              "name": "ロイター（The Hindu BusinessLine転載）",
-              "url": "https://www.thehindubusinessline.com/companies/astrazeneca-nears-deal-to-buy-obesity-drugmakerrhythm-for-10-billion-ft-reports/article71810143.ece"
-            },
-            {
-              "name": "ロイター（11月4日）",
-              "url": "https://www.investing.com/news/stock-market-news/astrazeneca-made-10-billion-offer-for-obesity-drugmaker-rhythm-sources-say-5001694"
-            }
-          ],
-          "publishedAt": "2026-12-13T15:49:00+09:00",
-          "topics": [
-            "startups"
-          ],
-          "imageUrl": "https://bl-i.thgim.com/public/incoming/jfo0xz/article71810149.ece/alternates/LANDSCAPE_1200/2026-12-13T060507Z_914543902_RC2U6PAH3GLU_RTRMADP_3_RHYTHM-PHARMS-M-A-ASTRAZENECA.JPG",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1710-02",
-          "category": "domestic",
-          "title": "皇室典範改正に「愛子さまの皇位継承」求める声続く　APが抗議活動を報道、署名は12万筆超",
-          "summary": "米AP通信は13日、今年7月に成立した改正皇室典範が男系男子による皇位継承を維持し、天皇陛下の長女・愛子さまが皇位継承の対象から外れたことをめぐり、支持者の抗議活動が続いていると報じました。APは、高市首相が男系継承を維持する新ルールを進めたことに、愛子さまのファンが衝撃を受けていると伝えています。\n\n改正皇室典範は7月17日に参院本会議で可決・成立し、10月24日に施行されました。読売新聞や産経新聞によると、女性皇族は結婚後も皇族の身分を保持でき、旧宮家の男系男子が皇族の養子となることが可能になりました。東京新聞によると、5日には東京都心で約170人が「愛子さまを皇太子に」と訴えるデモ行進を行い、市民団体は来年1月に京都で女性天皇をめぐるシンポジウムを開く予定です。デモの主催側は、共同通信が法成立後に実施した世論調査で女性天皇容認が81％だったと紹介しています。一方、制度は男系継承の維持を前提に設計されており、与野党や有識者の間でも意見が分かれています。今後は、改正法に盛り込まれた見直しの規定や国会での議論の行方が焦点です。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/japan-monarchy-emperor-aiko-takaichi-politics-right-wing-e02aef112dd236c4657c0aee72beb908"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20260717-C65RP5ZUJ5HB7EDYQ3PFPTA5DE/"
-            },
-            {
-              "name": "東京新聞",
-              "url": "https://www.tokyo-np.co.jp/article/532926"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:07:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/RX2OMEVMMRLJNMTG5E22JVKFOU.jpg?auth=16a689c004f414a75d274c415398d09679012716b695351f98fc6003cc9ff3f4&quality=50&smart=true&width=1200&height=675",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-13-1710-03",
-          "category": "markets",
-          "title": "サウジのキングダム・ホールディング、リヤド銀行17％を約143億リヤルで取得へ　PIFと拘束力のない覚書",
-          "summary": "サウジアラビアの投資会社キングダム・ホールディングは、同国の政府系ファンド（PIF）が保有するリヤド銀行株17％（6億8000万株）を、1株21リヤル、総額142.8億リヤル（約38億ドル）で取得する可能性について、12日にPIFと覚書を結んだとサウジ取引所（タダウル）に開示しました。ロイターなどが13日に伝えています。\n\n覚書に法的拘束力はなく、有効期間は3カ月です。実現には最終的な株式売買契約の締結と、規制当局や社内の承認が必要で、条件が変わる可能性もあるとしています。アルガーム（Argaam）の試算では、提示価格は10日終値（20.61リヤル）に1.9％上乗せした水準で、実現すればPIFの持ち株比率は21.75％から4.75％に下がり、キングダム・ホールディングが筆頭株主になります。資金は、米国や英国、中国など海外投資の一部売却などで賄う方針で、PIFはキングダム・ホールディングの株式16.865％を持つ関連当事者である点も開示されています。",
-          "sources": [
-            {
-              "name": "Argaam",
-              "url": "https://www.argaam.com/en/article/articledetail/id/1960585"
-            },
-            {
-              "name": "Forbes Middle East",
-              "url": "https://forbesmiddleeast.com/money/banking-finance/kingdom-holding-to-acquire-17-stake-in-riyad-bank-from-pif-for-%2438b"
-            }
-          ],
-          "publishedAt": "2026-12-13T17:10:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "imageUrl": "https://argaamplus.s3.amazonaws.com/3865a042-7c4d-4975-bcdd-573e05d5fbc2.png",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13153,6 +13060,15 @@
   ],
   "stories": [
     {
+      "id": "israel-new-government",
+      "title": "イスラエル新政権の発足と連立課題",
+      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を決め、EUとの関係修復も進めています。一方、新政権に反対する右派の抗議ではアラブ系市民への暴力が起き、アイゼンコット首相は16日、厳しく取り締まると表明しました。",
+      "category": "world",
+      "updatedAt": "2026-12-16T17:00:00+09:00",
+      "articleCount": 9,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒が、米国やアジアの株式市場に広がっている。15日の米国株はダウ平均が786ドル安と5営業日続落し、年初来で下落に転じた。16日の日経平均は一時1394円超下げたが、終値では165円安の5万8033円まで持ち直した。",
@@ -13185,7 +13101,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日、米国の仲介で侵攻後最大の捕虜交換を始めましたが、同じ日の夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。トランプ氏はG20閉幕後の会見で、プーチン氏は和平合意を望んでいるがゼレンスキー氏は望んでいないとの見方を示し、ウクライナに選挙の実施を求めました。",
       "category": "world",
       "updatedAt": "2026-12-16T09:38:00+09:00",
-      "articleCount": 11,
+      "articleCount": 10,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -13205,15 +13121,6 @@
       "updatedAt": "2026-12-15T20:55:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
-    },
-    {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は14日の閣議で、2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決めました。15日にはEUのカラス上級代表がイスラエルを訪れ、前政権からの方針転換を歓迎し、ラピド外相は入植者の暴力への批判は正しいと認めました。",
-      "category": "world",
-      "updatedAt": "2026-12-15T19:25:00+09:00",
-      "articleCount": 8,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
       "id": "fukuoka-overseas-spending",
