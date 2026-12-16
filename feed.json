@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T04:05:06+09:00",
+  "updatedAt": "2026-12-17T04:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-0445",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T04:45:00+09:00",
+      "markets": "FRBが発表した米国の11月の鉱工業生産は前月比0.1％低下し、製造業は0.2％低下しました。",
+      "highlight": "イラン革命防衛隊、ホルムズ海峡でタンカー4隻が爆発・炎上と発表",
+      "articles": [
+        {
+          "category": "world",
+          "title": "イラン革命防衛隊、ホルムズ海峡でタンカー4隻が爆発・炎上と発表　通航管理の「新たな段階」を主張",
+          "summary": "イラン革命防衛隊（IRGC）は16日、ホルムズ海峡で石油タンカー4隻が爆発し炎上していると国営メディアを通じて発表しました。ロイター通信によると、IRGCは海峡東部で2隻が船舶間の原油積み替え（STS）中に爆発し、西部では別の2隻が機雷に接触して大規模な爆発と火災が起きたとしています。ロイターはこの発表を独自に確認できていないとしています。\n\nレバノンのニュースサイト「ディス・イズ・ベイルート」によると、IRGC海軍は4隻のうち2隻が米国の保護の下で海峡を通ろうとしていたと主張し、通航管理の「新たな章」が始まったとして、海峡を通過する船舶には海峡を出た後も法的な追及などの措置をとると警告しました。イランは14日にもタンカーが機雷に触れたと主張し、米中央軍が否定していました。同じ16日には、イラク南部バスラ港の近くで無人機がタンカー2隻を攻撃したとイラク治安当局が明らかにしており、湾岸でのタンカーへの攻撃が相次いでいます。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343541"
+            },
+            {
+              "name": "This is Beirut",
+              "url": "https://thisisbeirut.com.lb/news/politics/irans-irgc-navy-claims-4-tankers-struck-in-strait-of-hormuz"
+            },
+            {
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/16/drones-hit-tankers-basra/"
+            }
+          ],
+          "publishedAt": "2026-12-17T03:41:00+09:00",
+          "topics": [
+            "energy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-war-hormuz-oil",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/c/1200x/img_9c6f2ee6356b856129ee3a768bbeebdb40023.jpg",
+          "id": "2026-12-17-0445-01"
+        },
+        {
+          "category": "world",
+          "title": "イスラエル軍の砲弾、シリア南部の国連施設に着弾　ネパール人の平和維持要員が死亡",
+          "summary": "国連は16日、ゴラン高原の国連兵力引き離し監視隊（UNDOF）の施設に砲弾が着弾し、ネパール人の平和維持要員2人が死亡、12人が負傷したと発表しました。イスラエル軍は、シリア南部の安全保障地帯での作戦中に発射した砲弾が「意図せず」国連施設に着弾したと認め、遺憾の意を示しました。イスラエル紙タイムズ・オブ・イスラエルは、負傷者のうち1人が搬送中に、1人が搬送先のイスラエルの病院で死亡し、イスラエル軍の説明では死者は4人になったと伝えています。\n\nグテレス国連事務総長は深い悲しみと遺族への哀悼の意を表明しました。イスラエルのアイゼンコット首相は徹底した調査を指示し、ラピド外相はネパールの外相に電話で弔意を伝えました。シリア外務省は「国際法への重大な違反」だと強く非難し、イスラエル軍の撤退を求めました。イスラエルは2024年12月のアサド政権崩壊以降、シリア南部に事実上の安全保障地帯を設けて巡回や検問を続けています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343542"
+            },
+            {
+              "name": "The Times of Israel",
+              "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers"
+            }
+          ],
+          "publishedAt": "2026-12-17T02:57:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/5/1200x/img_558745d132b5410eba38b1941155d33557550.jpg",
+          "id": "2026-12-17-0445-02"
+        },
+        {
+          "category": "markets",
+          "title": "米鉱工業生産、11月は0.1％低下　製造業は予想外のマイナス、自動車などの耐久財が落ち込む",
+          "summary": "米連邦準備制度理事会（FRB）が16日に発表した11月の鉱工業生産指数は前月比0.1％低下しました。10月の0.4％低下に続くマイナスです。製造業の生産は0.2％低下し、ロイター通信がまとめたエコノミスト予想の0.2％上昇に反しました。耐久財が0.6％低下し、自動車・同部品は1.6％、コンピューター・電子製品は1.1％それぞれ低下しました。非耐久財は0.2％上昇しました。\n\n鉱業は2.1％上昇した一方、公益事業は2.2％低下しました。鉱工業全体の設備稼働率は76.7％に下がり、1972〜2025年の長期平均を2.7ポイント下回りました。前年同月比では鉱工業生産が1.8％、製造業が2.0％の上昇でした。",
+          "sources": [
+            {
+              "name": "米連邦準備制度理事会（FRB）",
+              "url": "https://www.federalreserve.gov/RELEASES/G17/Current/g17.txt"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343543"
+            }
+          ],
+          "publishedAt": "2026-12-16T23:15:00+09:00",
+          "topics": [
+            "us"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/9/1200x/img_89092689de0746a956c2e7cde875295782548.jpg",
+          "id": "2026-12-17-0445-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-0405",
       "edition": "update",
@@ -13353,44 +13436,6 @@
       ]
     },
     {
-      "id": "2026-12-14-0425",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T04:25:00+09:00",
-      "markets": "",
-      "highlight": "イラン革命防衛隊「ホルムズ海峡でタンカー5隻が機雷に触れ炎上」と主張",
-      "articles": [
-        {
-          "id": "2026-12-14-0425-01",
-          "category": "world",
-          "title": "イラン革命防衛隊、ホルムズ海峡でタンカー5隻が機雷に触れたと主張　前回の3隻から拡大、米無人機MQ-9の喪失も",
-          "summary": "イラン革命防衛隊の海軍は、13日未明からホルムズ海峡でタンカー5隻が機雷に触れて炎上したと、2回の声明で主張しました。東部海域で1隻、オマーン・ムサンダム半島沖のガンナム島北方で2隻、さらにケシム島北方などで2隻としています。革命防衛隊は、被害船が同国が「認可していない」航路を使っていたと説明し、米軍機が護衛していた船もあったと述べました。\n\n革命防衛隊はまた、米軍がMQ-9無人機をもう1機失ったとも主張し、指示に従わない船舶には措置を取ると警告しました。ロイターは、これらの主張を独立に確認できていないと伝えています。米側の公式な反応は、確認できた範囲ではまだ出ていません。ホルムズ海峡は世界の原油輸送の要衝で、被害の実態と米国の対応が、原油相場や海運保険、中東情勢の今後を左右する焦点です。",
-          "sources": [
-            {
-              "name": "CNA（ロイター配信）",
-              "url": "https://www.channelnewsasia.com/world/iran-five-tankers-hit-strait-hormuz-6713441"
-            },
-            {
-              "name": "The Straits Times",
-              "url": "https://www.straitstimes.com/world/middle-east/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz"
-            },
-            {
-              "name": "Middle East Eye",
-              "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-five-oil-tankers-exploded-after-hitting-hormuz-naval-mines"
-            }
-          ],
-          "publishedAt": "2026-12-14T00:17:00+09:00",
-          "topics": [
-            "energy",
-            "diplomacy"
-          ],
-          "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://dam.mediacorp.sg/image/upload/s--JDu7eM1g--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/Strait_of_Hormuz_5197_.jpg?itok=EJpeq-dt",
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13602,6 +13647,15 @@
   ],
   "stories": [
     {
+      "id": "iran-war-hormuz-oil",
+      "title": "イラン情勢とホルムズ海峡・原油価格",
+      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は16日、海峡でタンカー4隻が爆発・炎上したと発表し、通航管理の「新たな段階」を主張しましたが、ロイターは確認できていないとしています。同じ日にはイラク・バスラ港の近くでもタンカーが無人機に攻撃されました。",
+      "category": "world",
+      "updatedAt": "2026-12-17T03:41:00+09:00",
+      "articleCount": 7,
+      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
+    },
+    {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日と16日、米国の仲介で侵攻後最大の捕虜交換を行い、ウクライナ側に計1002人が戻ったほか、年内に約700人の追加交換で暫定合意したとされています。一方、15日夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。",
@@ -13663,15 +13717,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T13:56:22+09:00",
       "articleCount": 29
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イランのレザイ最高安全保障委員会事務局長は15日、封鎖を破る作戦を始めたと表明し、米艦船や米・イスラエル機の発進拠点への攻撃も警告しました。原油相場は供給過剰の見通しから下がり、北海ブレントは15日に8月上旬以来の安値をつけました。",
-      "category": "world",
-      "updatedAt": "2026-12-16T07:29:00+09:00",
-      "articleCount": 7,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
       "id": "fukuoka-overseas-spending",
