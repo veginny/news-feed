@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T22:41:13+09:00",
+  "updatedAt": "2026-12-16T23:00:53+09:00",
   "topics": [
     {
       "id": "ai",
@@ -129,6 +129,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-16-2300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-16T23:00:53+09:00",
+      "markets": "",
+      "highlight": "Databricks、40億ドルを調達　企業評価額は2360億ドル",
+      "articles": [
+        {
+          "category": "tech",
+          "title": "Databricks、40億ドルを調達　企業評価額は2360億ドル",
+          "publishedAt": "2026-12-16T22:00:00+09:00",
+          "topics": [
+            "ai",
+            "software",
+            "startups"
+          ],
+          "summary": "米データ分析企業Databricksは16日、企業評価額2360億ドルで40億ドルを調達したと明らかにした。投資会社TPGが主導し、Clearlake、J.P.モルガン・アセット・マネジメント、T.ロウ・プライスが共同で主導した。\n\n同社は、企業が自社データを分析し、そのデータを使うAIアプリを構築するための基盤を提供している。ロイターによると、同社のサービスは世界で2万を超える組織に使われており、米紙ウォール・ストリート・ジャーナルは7〜9月期に売上高の年換算ペースが80億ドルを超えたと報じた。\n\nDatabricksのアリ・ゴドシCEOの資料写真（2026年6月）：MockingBird45／CC BY-SA 4.0（加工なし）",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Databricks_CEO_and_co-founder_Ali_Ghodsi_presents_the_keynote_at_the_2026_Data_%2B_AI_Summit.jpg",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1"
+            },
+            {
+              "name": "写真：MockingBird45／CC BY-SA 4.0",
+              "url": "https://commons.wikimedia.org/wiki/File:Databricks_CEO_and_co-founder_Ali_Ghodsi_presents_the_keynote_at_the_2026_Data_%2B_AI_Summit.jpg"
+            }
+          ],
+          "id": "2026-12-16-2300-01",
+          "importance": 1
+        },
+        {
+          "category": "tech",
+          "title": "Metaのデータセンター増強、年内目標に届かない見通しと米誌報道",
+          "publishedAt": "2026-12-16T20:45:00+09:00",
+          "topics": [
+            "ai",
+            "us"
+          ],
+          "summary": "米誌WIREDは16日、Metaが2026年末までに新たに稼働させる計算設備の規模について、社内目標の2.1ギガワットに達しない見通しだと報じた。同誌が入手した社内資料では、10月中旬時点で約847メガワット不足する可能性があったが、その後、不足の見込みは約300メガワットまで縮まったという。\n\n同誌によると、設計や機器仕様の変更、発注の遅れなどが計画に影響した。一方、Metaの設備部門幹部は同誌に対し、目標の大部分は達成し、自社の年内の計算需要は満たしていると説明した。同社は10月、米オハイオ州のAI計算拠点「Prometheus」の第1段階が完了したと公表している。",
+          "sources": [
+            {
+              "name": "WIRED",
+              "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
+            },
+            {
+              "name": "Meta（米オハイオ拠点の発表）",
+              "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/"
+            }
+          ],
+          "id": "2026-12-16-2300-02",
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-16-2241",
       "edition": "update",
