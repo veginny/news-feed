@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T16:35:25+09:00",
+  "updatedAt": "2026-12-17T17:35:29+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,87 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1730",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T17:30:00+09:00",
+      "highlight": "羽田の衝突事故、日航機から海保機の視認は「困難」　運輸安全委が報告書案",
+      "articles": [
+        {
+          "id": "2026-12-17-1730-01",
+          "category": "domestic",
+          "title": "羽田の衝突事故、日航機から海保機の視認は「困難」　運輸安全委が報告書案",
+          "summary": "2024年1月に羽田空港で日本航空機と海上保安庁機が衝突した事故について、国の運輸安全委員会は17日、事実調査に関する報告書案を公表しました。当時の状況を再現した検証で、旅客機は滑走路上に止まっていた海保機を目で確認できなかったことが分かったと、NHKと時事通信が報じました。\n\n時事通信によると、再現映像を見た第三者の機長4人は全員、操縦しながら見つけるのは難しいと評価しました。海保機の衝突防止灯は、事故時と同じ角度から測ると新品の約2％の明るさしかなかったということです。運輸安全委は2027年1月20日に関係者や有識者から意見を聞く会を開き、事故原因の分析と再発防止策を盛り込んだ最終報告書をまとめる予定です。",
+          "sources": [
+            {
+              "name": "リスク対策.com（時事）",
+              "url": "https://www.risktaisaku.com/articles/369212317372"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92772"
+            }
+          ],
+          "publishedAt": "2026-12-17T10:30:00+09:00",
+          "topics": [
+            "mobility",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92772/20261217de92772_E0000283520_1_l.jpg"
+        },
+        {
+          "id": "2026-12-17-1730-02",
+          "category": "domestic",
+          "title": "佐田岬沖の小型機墜落、機内から乗員3人を引き揚げ　いずれも心肺停止",
+          "summary": "愛媛県の佐田岬沖で訓練用の小型機が墜落した事故で、第6管区海上保安本部は17日、海中の機体から乗員3人が引き揚げられたと発表しました。3人はいずれも心肺停止の状態だと、時事通信とNHKが報じました。\n\n時事通信によると、機体を所有する本田航空の委託を受けたサルベージ会社が17日から作業を始め、午前10時50分ごろ機内で3人を見つけました。小型機には同社の教官2人と訓練生1人が乗っており、11日に大分空港を離陸した後に消息を絶っていました。機体は18日にも引き揚げる予定で、運輸安全委員会が事故の原因を調べています。",
+          "sources": [
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/59106"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93001"
+            }
+          ],
+          "publishedAt": "2026-12-17T15:53:00+09:00",
+          "topics": [
+            "disaster",
+            "mobility"
+          ],
+          "importance": 1,
+          "storyId": "sadamisaki-training-plane-crash"
+        },
+        {
+          "id": "2026-12-17-1730-03",
+          "category": "business",
+          "title": "世界の石炭需要、2026年は過去最高の89億トンへ　中東紛争でガス高騰とIEA",
+          "summary": "国際エネルギー機関（IEA）は17日、石炭市場の年次報告書「Coal 2026」を公表し、2026年の世界の石炭需要がわずかに増える見通しを示しました。ロイターとAFPは、需要が過去最高の89億トンに達すると伝えています。中東紛争で天然ガスの価格が上がり、ドイツや日本、韓国などが液化天然ガス（LNG）の代わりに石炭火力を増やしたことが背景です。\n\nIEAによると、インドの消費は7％増え、国別で最も大きな伸びとなります。中国は2年続けてほぼ横ばいの見通しです。IEAは、今後5年で石炭需要はゆっくり減り始める可能性があるとしつつ、見通しの不確実性は高いとしています。",
+          "sources": [
+            {
+              "name": "IEA（発表）",
+              "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343641"
+            },
+            {
+              "name": "Free Malaysia Today（AFP）",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/17/mideast-war-driving-coal-consumption-to-new-high-in-2026-says-iea"
+            }
+          ],
+          "publishedAt": "2026-12-17T16:00:00+09:00",
+          "topics": [
+            "energy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/d/1200x/img_7d92b3dc909f70c189b0639ff4ac1a3b192651.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1630",
       "edition": "update",
@@ -12849,92 +12930,6 @@
       ]
     },
     {
-      "id": "2026-12-14-1640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T16:40:00+09:00",
-      "markets": "日経平均の終値は1118円高の5万8683円。東京外国為替市場のドル円は午後に1ドル=161円60銭近辺まで円安・ドル高が進みました。",
-      "highlight": "「ルフィ」広域強盗のリーダー格・渡辺優樹被告に死刑判決　強盗致死罪で初",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "「ルフィ」広域強盗のリーダー格・渡辺優樹被告に死刑判決　強盗致死罪では初めて、東京地裁",
-          "summary": "「ルフィ」などと名乗る指示役らによる広域強盗事件で、強盗致死などの罪に問われた特殊詐欺グループのリーダー格、渡辺優樹被告（42）に対し、東京地裁は14日、求刑どおり死刑を言い渡しました。TBS NEWS DIGによると、強盗致死罪での死刑判決は初めてで、判決は「過去の強盗致死事件とは同列に扱えない」としました。地裁は判決の主文を後回しにし、理由の説明から始めました。\n\n東京都狛江市で2023年1月に90歳の女性が死亡した事件などが審理の対象で、検察側は、自ら手を下さずに強盗集団を育てた首謀者だとして一連の事件で初めて死刑を求刑していました。被告側は特殊詐欺への関与を認める一方、強盗の一部は無罪、狛江市の事件を含む一部はほう助にとどまるとして有期刑を求めていました。刑法上、強盗致死の法定刑は死刑か無期懲役で、殺意がなく死者1人の事件で死刑が選ばれた例はないと指摘されていました。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG（Cubeニュース）",
-              "url": "https://news.cube-soft.jp/article/4123581"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91080"
-            },
-            {
-              "name": "弁護士ドットコムニュース",
-              "url": "https://www.bengo4.com/c_1009/c_1206/n_21270/"
-            }
-          ],
-          "publishedAt": "2026-12-14T15:55:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91080/20261214de91080_E0000272110_1_l.jpg",
-          "id": "2026-12-14-1640-01",
-          "importance": 3
-        },
-        {
-          "category": "tech",
-          "title": "ヨドバシカメラ、顧客のメールアドレス1043万件が流出　外部サービス連携システムに不正アクセス",
-          "summary": "ヨドバシカメラは14日、外部サービスとの連携に使うシステムが第三者の不正アクセスを受け、顧客のメールアドレス1043万2119件が外部に流出したと発表しました。不正アクセスは11月18日から12月6日まで続いており、同社は12月10日に把握してシステムを停止し、通信を遮断しました。流出したのはメールアドレスのみで、氏名や住所、電話番号、パスワード、クレジットカード情報は含まれていないとしています。\n\n同社は14日から対象者に個別に案内を送り、メールニュースの配信を一時停止しました。注文確認や発送通知など取引に関わるメールは通常どおり送るとしています。流出したアドレスを悪用し、同社や実在の企業を装うフィッシング詐欺メールが届くおそれがあるとして注意を呼びかけています。",
-          "sources": [
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2164608.html"
-            },
-            {
-              "name": "テクノエッジ",
-              "url": "https://www.techno-edge.net/article/2026/12/14/6002.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T15:42:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/list/2164/608/yodo1.jpg",
-          "id": "2026-12-14-1640-02",
-          "importance": 2
-        },
-        {
-          "category": "tech",
-          "title": "Instagram・Facebook・WhatsAppなどMetaのサービスで世界的な障害　日本でも14日午後から不具合の報告",
-          "summary": "米MetaのInstagramやFacebook、WhatsApp、Messenger、Threadsで、14日に世界的な障害が起きました。ITmedia AI＋によると、日本では14日午後1時ごろからX上で不具合の報告が相次ぎ、Instagramでストーリーズを閲覧できず、AIサービス「Muse」にログインできない状態が確認されました。\n\n英ITVニュースは、障害情報サイトのDowndetectorに米国でInstagramについて約3万4600件、Facebookについて約8000件の報告が寄せられ、英国やオーストラリア、インド、欧州でも報告が相次いだと伝えました。インドのGadgetbridgeによると、Metaは一部の利用者がサービスにアクセスしにくくなっていることを認めて謝罪しましたが、原因や復旧の見通しは明らかにしていません。",
-          "sources": [
-            {
-              "name": "ITmedia AI＋",
-              "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/"
-            },
-            {
-              "name": "ITV News（Yahoo News UK配信）",
-              "url": "https://uk.news.yahoo.com/facebook-instagram-messenger-down-meta-063908497.html"
-            },
-            {
-              "name": "Gadgetbridge",
-              "url": "https://www.gadgetbridge.com/meta-outage-hits-whatsapp-instagram-and-facebook-across-india-and-globally-whats-affected-and-what-meta-says/"
-            }
-          ],
-          "publishedAt": "2026-12-14T13:56:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "id": "2026-12-14-1640-03",
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/a4905a0ba82f86498658f048726e26b0cae4e4ea56e060a22b167994d243f23b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fitv_news_193%2F5788bf5f6b63fa76567c6b51f643d216.jpg",
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13146,6 +13141,15 @@
   ],
   "stories": [
     {
+      "id": "sadamisaki-training-plane-crash",
+      "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
+      "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、いずれも心肺停止の状態だった。機体は18日にも引き揚げられる予定で、運輸安全委員会が原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
+      "category": "domestic",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
+      "articleCount": 2,
+      "updatedAt": "2026-12-17T15:53:00+09:00"
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
@@ -13260,15 +13264,6 @@
       "updatedAt": "2026-12-15T14:34:00+09:00",
       "articleCount": 1,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
-    },
-    {
-      "id": "sadamisaki-training-plane-crash",
-      "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
-      "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落し、海底の機内で乗員3人が確認された。安否は分かっておらず、17日から機体の引き揚げ作業が行われる予定だ。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
-      "category": "domestic",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 1,
-      "updatedAt": "2026-12-15T12:00:00+09:00"
     },
     {
       "id": "ana-mileage-outage-dec-2026",
