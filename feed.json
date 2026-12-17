@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T17:35:29+09:00",
+  "updatedAt": "2026-12-17T18:04:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1804",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T18:04:33+09:00",
+      "markets": "",
+      "highlight": "お名前.comとConoHa WING、Web表示の復旧は18時時点で20％",
+      "articles": [
+        {
+          "id": "2026-12-17-1804-01",
+          "category": "tech",
+          "importance": 1,
+          "title": "お名前.comとConoHa WING、Web表示の復旧は18時時点で20％",
+          "summary": "GMOインターネットは17日18時時点で、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が20％に達したと発表した。14時時点の10％から10ポイント進んだが、両サービスの全サーバーが再開する時期はまだ示していない。\n\n不正アクセスを受けて停止していたWeb表示は17日8時から順次再開している。再開後も正常に表示されないサイトが一部あり、同社は対応を続けている。サーバーが再開した利用者には個別にメールで知らせ、次の進捗は同日22時に報告する予定だ。\n\n資料写真：GMOインターネットグループ本社が入るセルリアンタワー（2023年撮影、Syced／CC0 1.0、加工なし）。",
+          "publishedAt": "2026-12-17T18:00:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "sources": [
+            {
+              "name": "GMOインターネット（18時の定期報告）",
+              "url": "https://internet.gmo/info/news/6"
+            },
+            {
+              "name": "ConoHa WING（サービス再開案内）",
+              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
+            },
+            {
+              "name": "資料写真・ライセンス",
+              "url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1730",
       "edition": "update",
@@ -12796,140 +12834,6 @@
       ]
     },
     {
-      "id": "2026-12-14-1802",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T18:02:32+09:00",
-      "markets": "",
-      "highlight": "京都・福井で約7万2千軒が停電、関西電力送配電が原因調査",
-      "articles": [
-        {
-          "id": "2026-12-14-1802-01",
-          "category": "domestic",
-          "title": "京都・福井で約7万2千軒が停電、関西電力送配電が原因調査",
-          "summary": "14日午後、京都府と福井県の広い範囲で停電が発生した。関西電力送配電の情報を伝えたJX通信社によると、発生は午後3時32分ごろで、両府県で約7万1660軒に影響した。\n\nFNNは京都府北部だけで約4万9000軒が停電したと報じた。発生後の発表時点で、同社は原因を調べていた。",
-          "publishedAt": "2026-12-14T15:45:00+09:00",
-          "topics": [
-            "disaster",
-            "energy"
-          ],
-          "sources": [
-            {
-              "name": "NewsDigest（JX通信社）",
-              "url": "https://newsdigest.jp/news/174c23ca-fbe2-485e-a6a5-5f0a0865191f"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1171030"
-            }
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-1738",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T17:38:00+09:00",
-      "markets": "日経平均は前週末比1118円高の5万8683円で取引を終えました。ドル円は午後に円安が進み、16時半時点で1ドル=161円60銭近辺です。",
-      "highlight": "常陸宮さまが脳梗塞で入院",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "常陸宮さまが脳梗塞で入院　定期検査で判明、意識があり会話もできる状態と宮内庁",
-          "summary": "宮内庁によると、上皇さまの弟の常陸宮さま（91）は14日午前、病院での定期検査で脳梗塞と診断され、入院されました。意識があり、会話もできる状態だということです。\n\n英国の王室ニュースサイトは、入院先は東京都江東区のがん研有明病院だと伝えています。宮内庁はこのほかの詳しい病状を明らかにしていません。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91263"
-            },
-            {
-              "name": "The Royal News Organisation",
-              "url": "https://www.royal-news.org/asian-royals/prince-hitachi-hospitalised-following-stroke/"
-            }
-          ],
-          "publishedAt": "2026-12-14T15:03:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91263/20261214de91263_E0000272243_1_l.jpg",
-          "id": "2026-12-14-1738-01",
-          "importance": 2
-        },
-        {
-          "category": "tech",
-          "title": "お名前.comとConoHa WINGのレンタルサーバー、全サーバー停止が続く　不正アクセスの可能性、再開時期は未定",
-          "summary": "GMOインターネットは12日午後7時50分ごろ、「お名前.com レンタルサーバー」の一部のウェブサーバーで第三者による不正アクセスの可能性を検知し、13日午後1時20分ごろから同サービスと「ConoHa WING」の全サーバーを停止しています。14日午前8時の時点で、ウェブサイトの表示、SSH/FTP、ウェブメール、phpMyAdmin、コントロールパネルの操作ができない状態です。\n\nメールの送受信は13日午後7時ごろに再開しましたが、遅延や不達が起きる可能性があるとしています。メールサーバーへの不正アクセスの痕跡はこれまで見つかっていないということです。同社は外部との通信を遮断して影響範囲を調べていますが、再開時期や情報流出の有無は明らかにしておらず、この件に便乗した不審なメールやSMSへの注意を呼びかけています。",
-          "sources": [
-            {
-              "name": "テクノエッジ",
-              "url": "https://www.techno-edge.net/article/2026/12/14/6000.html"
-            },
-            {
-              "name": "すまほん!!",
-              "url": "https://smhn.info/202612-onamae-rental-server-all-servers-stopped-unauthorized-access"
-            }
-          ],
-          "publishedAt": "2026-12-14T15:40:00+09:00",
-          "topics": [
-            "security",
-            "software",
-            "tech"
-          ],
-          "id": "2026-12-14-1738-02",
-          "imageUrl": "https://www.techno-edge.net/imgs/ogp_f/36773.png",
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "importance": 2
-        },
-        {
-          "category": "business",
-          "title": "パナソニックHD、米ブルーヨンダーの上場方針を撤回　コネクトなど3社を一体経営へ、片山栄一氏が3社の社長を兼務",
-          "summary": "パナソニックホールディングスは14日、米ブルーヨンダーを中心とするサプライチェーン管理（SCM）事業の株式上場方針を取り下げると発表しました。同日の投資家向け説明会で明らかにしたもので、ブルーヨンダーのソフトウェアやAIをグループの機器やサービスと組み合わせて成長につなげるとしています。楠見雄規グループCEOは「早々に上場しなければならない状況でもない」と述べました。\n\nまた2027年4月から、パナソニック コネクト、パナソニック エレクトリックワークス、パナソニック HVAC & CCの3社を「BSOセクター」として一体で経営します。HVAC & CC社長の片山栄一氏が持ち株会社の代表取締役副社長とBSOセクターCEOに就き、3社の社長を兼ねます。BSOの2026年度の売上高見通しは約4.3兆円で、調整後営業利益は29年度に4000億円以上を目指します。",
-          "sources": [
-            {
-              "name": "マイナビニュース TECH+",
-              "url": "https://news.mynavi.jp/techplus/article/20261214-5544738/"
-            },
-            {
-              "name": "mediadogs",
-              "url": "https://mediadogs.jp/2026/12/14/panasonic-blue-yonder-ipo-withdrawn/"
-            }
-          ],
-          "publishedAt": "2026-12-14T14:56:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://news.mynavi.jp/techplus/article/20261214-5544738/ogp_images/ogp.jpg",
-          "id": "2026-12-14-1738-03",
-          "importance": 1
-        },
-        {
-          "category": "business",
-          "title": "日産、新型「スカイライン」を先行公開　3.0リッターV6ツインターボのFRで6速MTも設定、2027年春に正式発表",
-          "summary": "日産自動車は14日午後5時、新型「スカイライン」を先行公開しました。正式発表は2027年春の予定で、詳細は順次公開するとしています。パワートレインはV型6気筒3.0リッターツインターボエンジンと後輪駆動（FR）の組み合わせで、変速機は9速ATに加えて6速MTを設定します。\n\n新しい開発プロセスを採用し、約26カ月で開発したということです。外観には丸型4灯テールランプやサーフィンラインなど歴代モデルの特徴を取り入れました。エスピノーサ社長は、人の心を動かす車を「ハートビートモデル」と呼び、新型スカイラインもその1台だと説明しています。価格やエンジン出力はまだ公表されていません。",
-          "sources": [
-            {
-              "name": "日産自動車ニュースルーム",
-              "url": "https://global.nissannews.com/ja-JP/releases/261214-01-j"
-            },
-            {
-              "name": "Car Watch",
-              "url": "https://car.watch.impress.co.jp/docs/news/2164408.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T17:00:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://www.nissan.co.jp/SP/SKYLINE/ASSETS/IMAGES/gallery_01.jpg",
-          "id": "2026-12-14-1738-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13141,6 +13045,15 @@
   ],
   "stories": [
     {
+      "id": "gmo-hosting-outage-dec-2026",
+      "title": "GMOのレンタルサーバー停止と復旧状況",
+      "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。18時時点の復旧進捗は20％で、一部の表示不具合への対応が続く。全サーバーの復旧完了時期は未定で、次の報告は同日22時の予定。",
+      "category": "tech",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+      "updatedAt": "2026-12-17T18:00:00+09:00",
+      "articleCount": 4
+    },
+    {
       "id": "sadamisaki-training-plane-crash",
       "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、いずれも心肺停止の状態だった。機体は18日にも引き揚げられる予定で、運輸安全委員会が原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
@@ -13157,15 +13070,6 @@
       "updatedAt": "2026-12-17T15:30:00+09:00",
       "articleCount": 13,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。14時時点の復旧進捗は10％で、一部の表示不具合に対応している。全サーバーの復旧完了時刻は未定。",
-      "category": "tech",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-17T14:00:00+09:00",
-      "articleCount": 4
     },
     {
       "id": "gsdf-matsumoto-private-training",
