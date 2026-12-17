@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T00:00:00+09:00",
+  "updatedAt": "2026-12-18T00:35:29+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0030",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T00:30:00+09:00",
+      "markets": "NYダウは17日、続伸して始まり、午前9時45分時点で前日比約395ドル高の4万8311ドル台（共同）。",
+      "highlight": "モデルナとメルクのmRNAがんワクチン、膀胱がんの中間解析で再発抑制の兆し",
+      "articles": [
+        {
+          "id": "2026-12-18-0030-01",
+          "category": "business",
+          "title": "モデルナとメルクのmRNAがんワクチン、膀胱がんの中間解析で再発抑制の兆し",
+          "summary": "米製薬大手メルクと米モデルナは17日、患者ごとに作る個別化mRNAがんワクチン「インティスメラン・オートジーン」を免疫治療薬キイトルーダと併用する膀胱がんの臨床試験（第2相、INTerpath-005）で、事前に計画した中間解析の結果が良好だったと発表しました。手術を受けた再発リスクの高い筋層浸潤性尿路上皮がんの患者210人を対象に、キイトルーダ単独と比べたもので、両社は無病生存期間が改善し、臨床開発を広げる基準を満たしたと説明しました。安全性はこれまでの試験と同様だったとしています。ロイター通信とSTATが報じました。\n\n具体的な有効性のデータは公表されていません。このワクチンは今年、皮膚がんの一種のメラノーマを対象にした大規模な試験で、キイトルーダとの併用により死亡や再発のリスクを42％下げる結果が出ています。発表を受け、17日の米株式市場の取引開始前にモデルナ株は22％、メルク株は4％上昇しました。両社はほかのがんへの開発拡大を進める方針です。",
+          "sources": [
+            {
+              "name": "ロイター（CP24）",
+              "url": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/"
+            },
+            {
+              "name": "STAT",
+              "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
+            },
+            {
+              "name": "Fierce Biotech",
+              "url": "https://www.fiercebiotech.com/biotech/merck-moderna-hail-encouraging-step-mrna-vaccines-expansion-bladder-cancer"
+            }
+          ],
+          "publishedAt": "2026-12-17T22:40:00+09:00",
+          "topics": [
+            "health",
+            "stocks",
+            "us"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.cp24.com/resizer/v2/GARWW6UZX5GLQ2P2R7DDFTCBVE.jpg?smart=true&auth=34cda83cf8d1c0b75bd961f819d15394a6322b188ac4e58d9b379f77be309c99&width=1200&height=630"
+        },
+        {
+          "id": "2026-12-18-0030-02",
+          "category": "markets",
+          "title": "米新規失業保険申請、18万1000件に減少　1969年以来の低水準",
+          "summary": "米労働省が17日発表した12日までの1週間の新規失業保険申請件数（季節調整済み）は、前の週から1万4000件減って18万1000件でした。ロイター通信がまとめた市場予想（19万5000件）を下回り、1969年以来、57年余りぶりの低い水準です。4週間の平均は18万7000件でした。失業保険を受け取り続けている人の数は、5日までの1週間で3万件増えて168万3000件でした。\n\nロイター通信によると、少なくとも17州で失業保険のシステムがサイバー攻撃を受け、一部の州が申請窓口のサイトを一時止めたため、申請件数の減少が大きく出た可能性があります。労働省は監察官室とともに攻撃について刑事捜査を始めています。11月の雇用統計では非農業部門の就業者数が6000人減っていました。",
+          "sources": [
+            {
+              "name": "ロイター（WHTC）",
+              "url": "https://whtc.com/2026/12/17/us-weekly-jobless-claims-lowest-in-more-than-57-years/"
+            },
+            {
+              "name": "ANI（The Tribune）",
+              "url": "https://www.tribuneindia.com/news/business/us-initial-jobless-claims-fall-by-14000-to-181000-in-week-ended-december-12"
+            }
+          ],
+          "publishedAt": "2026-12-17T22:30:00+09:00",
+          "topics": [
+            "us"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0000",
       "edition": "update",
