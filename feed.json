@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T01:35:39+09:00",
+  "updatedAt": "2026-12-18T02:03:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,98 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0203",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T02:03:20+09:00",
+      "markets": "",
+      "highlight": "ロケット・ラボ、衛星通信イリジウムの買収を完了　衛星の製造から運用まで手がける",
+      "articles": [
+        {
+          "id": "2026-12-18-0203-01",
+          "category": "tech",
+          "title": "ロケット・ラボ、衛星通信イリジウムの買収を完了　衛星の製造から運用まで手がける",
+          "summary": "米宇宙企業ロケット・ラボは17日、衛星通信会社イリジウムの買収を完了したと発表した。米連邦通信委員会（FCC）が15日に総額約80億ドルの買収を承認し、完了に必要な規制当局の承認がそろっていた。イリジウム株1株に対し、現金27ドルとロケット・ラボ株0.4株を交付する。\n\nロケット・ラボは打ち上げや衛星製造に加え、イリジウムが運用してきた衛星網で音声・データ通信などのサービスを提供することになる。買収の完了によって、衛星の製造、打ち上げ、通信サービスの運用を同じ企業グループで手がける体制になった。\n\n資料写真：イリジウムNEXT衛星を載せたスペースXの打ち上げ（2017年、Ian Dudley／米空軍、パブリックドメイン、加工なし）",
+          "sources": [
+            {
+              "name": "ロケット・ラボ（買収完了の公式発表）",
+              "url": "https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/"
+            },
+            {
+              "name": "米連邦通信委員会（買収承認の発表）",
+              "url": "https://eu-assets.contentstack.com/v3/assets/blt23eb5bbc4124baa6/blt4e764dbefe8a33ae/6b2190a09d42bab2603e8f8a/FCC_approves_Rocket_Lab-Iridium_PR_12-15-2026.pdf"
+            },
+            {
+              "name": "Wikimedia Commons（米空軍の資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Falcon_9_launches_from_Vandenberg_Air_Force_Base_(3105284).jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:01:00Z",
+          "topics": [
+            "space",
+            "tech"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Falcon_9_launches_from_Vandenberg_Air_Force_Base_%283105284%29.jpg"
+        },
+        {
+          "id": "2026-12-18-0203-02",
+          "category": "tech",
+          "title": "米マイクロン、AI向けメモリーの後工程拠点に250億ドル　米国内で初",
+          "summary": "米マイクロン・テクノロジーは17日、ニューヨーク州マーシーに広帯域メモリー（HBM）の先端パッケージング拠点を建設するため、250億ドルを投じる計画を発表した。同社が米国内に設ける初のHBM向け先端パッケージング拠点で、2031年の生産開始を見込む。HBMはAIの計算に使われる半導体に大量のデータを高速で供給するメモリーで、半導体を積層して組み立てる後工程が必要になる。\n\n本格稼働に先立ち、近隣にあるウルフスピードの既存施設の一部を借りて、2028年までに研究開発と小規模な試験生産を始める計画だ。同社は拠点全体の整備後、直接雇用約3000人を含む約1万8000人の雇用創出を見込む。\n\n資料写真：マイクロンの展示を説明するサンジェイ・メロートラCEO（2024年、Adam Schultz／米ホワイトハウス、パブリックドメイン、加工なし）",
+          "sources": [
+            {
+              "name": "マイクロン（公式発表）",
+              "url": "https://micron.gcs-web.com/node/51301/pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/"
+            },
+            {
+              "name": "Wikimedia Commons（米ホワイトハウスの資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:P20240425AS-0363_(53784945505).jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:20:00Z",
+          "topics": [
+            "ai",
+            "tech",
+            "semiconductors"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/P20240425AS-0363_%2853784945505%29.jpg"
+        },
+        {
+          "id": "2026-12-18-0203-03",
+          "category": "tech",
+          "title": "Spotify、手持ちの音声を別の端末でも再生可能に　最大10人と共有も",
+          "summary": "Spotifyは17日、利用者が手持ちの音声ファイルをアップロードし、スマートフォンやパソコン、テレビなど別の端末でも聴ける機能の提供を始めた。従来のローカルファイル機能では、取り込んだ端末でのみ再生できた。アップロードした音声は初期設定で非公開だが、最大10人に共有でき、後からアクセスを取り消せる。\n\n対象は一部市場の18歳以上の利用者で、無料プランは10時間、有料のPremiumは100時間まで取り込める。アップロードした音声はSpotifyの検索、おすすめ、ランキングには表示されず、収益化もできない。\n\n資料写真：ストックホルムのSpotify本社（2024年、Goombah／CC0、加工なし）",
+          "sources": [
+            {
+              "name": "Spotify（公式発表）",
+              "url": "https://newsroom.spotify.com/2026-12-17/local-files-import-your-audio/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真・ライセンス）",
+              "url": "https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T15:41:55Z",
+          "topics": [
+            "tech",
+            "software"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Spotify_HK_Stockholm.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0130",
       "edition": "update",
@@ -12469,43 +12561,6 @@
           ],
           "imageUrl": "https://aerospaceglobalnews.com/wp-content/uploads/2026/05/K66778-08.jpg",
           "id": "2026-12-15-0250-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T02:00:00+09:00",
-      "markets": "",
-      "highlight": "スペースX株、米国の子ども約200万人の投資口座に初回分を配布",
-      "articles": [
-        {
-          "id": "2026-12-15-0200-01",
-          "category": "world",
-          "title": "スペースX株、米国の子ども約200万人の投資口座に初回分を配布",
-          "summary": "米財務省は14日、スペースXのグウィン・ショットウェル社長兼最高執行責任者と夫のロバート氏が寄付した同社株の初回分を、子ども約200万人の投資口座に入れたと発表しました。対象は、世帯所得の水準が比較的低い地域に暮らす11〜17歳の子どもです。口座は「トランプ・アカウント」と呼ばれ、米国の子ども向けに設けられた税制優遇付きの投資口座です。今回配られたのは夫妻が個人で寄付した株で、スペースX自身が拠出を表明した分や、対象年齢の異なる連邦政府の1000ドルの拠出とは別です。\n\n資料写真：2013年の記者会見でのグウィン・ショットウェル氏。NASA／Kim Shiflett（米国でパブリックドメイン、縮小のみ）。",
-          "sources": [
-            {
-              "name": "米財務省・トランプ・アカウント",
-              "url": "https://trumpaccounts.gov/news/trump-accounts-receive-first-spacex-shares/"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/economy-news/spacex-shares-donated-to-2-million-trump-accounts-5085468"
-            },
-            {
-              "name": "写真：NASA／Kim Shiflett（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_(KSC-2013-1704).jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T00:15:00+09:00",
-          "topics": [
-            "us",
-            "space"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg/960px-Gwynne_Shotwell_at_pre-launch_briefing_for_CRS-2_mission_%28KSC-2013-1704%29.jpg",
           "importance": 1
         }
       ]
