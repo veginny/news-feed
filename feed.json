@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T03:35:00+09:00",
+  "updatedAt": "2026-12-18T04:04:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0404",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T04:04:51+09:00",
+      "markets": "",
+      "highlight": "NASA、月面基地と有人火星探査の計画文書を刷新　月面での電力・物流整備を具体化",
+      "articles": [
+        {
+          "id": "2026-12-18-0404-01",
+          "category": "tech",
+          "title": "NASA、月面基地と有人火星探査の計画文書を刷新　月面での電力・物流整備を具体化",
+          "summary": "米航空宇宙局（NASA）は17日、月と火星の有人探査に向けた新たな計画文書を公表し、従来の「月から火星へ」の計画文書を置き換えた。新たに設けた月面基地の巻では、月面での電力網や物資輸送、複数地点に設備を展開する構想について、整備段階ごとの目標と達成基準を示した。月面基地の整備に先立って必要なデータを13項目に絞り、観測や既存データの活用で埋める方針も示した。\n\n火星の巻には、有人探査を支える通信網などが計画の正式文書に初めて盛り込まれた。NASAは、月での長期活動を通じて得た知見を、将来の有人火星探査の準備に生かすとしている。\n\n資料写真：アルテミスIIの宇宙船から撮影した月（2026年4月、NASAジョンソン宇宙センター、パブリックドメイン、加工なし）",
+          "sources": [
+            {
+              "name": "NASA（計画文書の公表）",
+              "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+            },
+            {
+              "name": "NASA（有人探査計画の文書一覧）",
+              "url": "https://www.nasa.gov/architecture/"
+            },
+            {
+              "name": "Wikimedia Commons（NASAの資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:ART002-E-9018.JPG"
+            }
+          ],
+          "publishedAt": "2026-12-17T16:52:46Z",
+          "topics": [
+            "space",
+            "tech"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/ART002-E-9018.JPG"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0330",
       "edition": "update",
@@ -12479,140 +12516,6 @@
       ]
     },
     {
-      "id": "2026-12-15-0400",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T04:00:13+09:00",
-      "markets": "",
-      "highlight": "G20で習主席が保護主義を批判、トランプ氏は関税を擁護　米中会談控え",
-      "articles": [
-        {
-          "category": "world",
-          "title": "G20で習主席が保護主義を批判、トランプ氏は関税を擁護　米中会談控え",
-          "summary": "米マイアミで14日に開かれたG20首脳会議の初日の討議で、中国の習近平国家主席は、貿易不均衡の解消には取引の制限ではなく協力の拡大が必要だと述べました。先に発言したトランプ米大統領は、関税が企業を米国内での投資に向かわせたと主張しました。両首脳は15日に個別に会談し、米中間の関税引き上げを一時停止する取り決めの延長を協議する見通しです。ロイターによると、現行の取り決めは1月10日に期限を迎えます。\n\n資料写真：2026年5月の北京での米中首脳会談。今回のG20とは別の会談。米ホワイトハウス撮影（米国でパブリックドメイン、縮小のみ）。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/xi-trump-split-tariffs-ahead-trade-talks-g20-summit-2026-12-14/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/57633b4da949fe97cfe275ca7741b48d"
-            },
-            {
-              "name": "写真：米ホワイトハウス（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_visit_to_China,_May_2026_P20260514DT-2432.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:28:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "china"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Donald_Trump_visit_to_China%2C_May_2026_P20260514DT-2432.jpg/960px-Donald_Trump_visit_to_China%2C_May_2026_P20260514DT-2432.jpg",
-          "id": "2026-12-15-0400-01",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "厚労省、介護報酬に物価高対策の加算を検討　訪問介護やデイケアなど対象に",
-          "summary": "厚生労働省が2027年度の介護報酬改定に向け、物価高に対応する費用を介護事業所への報酬に上乗せする制度を検討していると、共同通信が報じました。訪問介護やデイケアなど、大半のサービスを対象とする方向です。介護報酬は原則3年に一度改定しますが、上乗せ額を毎年増やす案も出ています。光熱費や食費の上昇で事業所の経営が圧迫されるなか、制度の詳細と改定率は年内に結論をまとめる方針だとしています。\n\n資料写真：厚生労働省が入る中央合同庁舎第5号館（2007年撮影）。BlackRiver／CC BY 3.0（縮小のみ）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2068649"
-            },
-            {
-              "name": "厚生労働省・介護給付費分科会（制度の背景）",
-              "url": "https://www.mhlw.go.jp/stf/shingi/shingi-hosho_126698.html"
-            },
-            {
-              "name": "写真：BlackRiver（CC BY 3.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:GovernmentOfficeComplexNo5.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T02:01:00+09:00",
-          "topics": [
-            "politics",
-            "health"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/GovernmentOfficeComplexNo5.jpg/960px-GovernmentOfficeComplexNo5.jpg",
-          "id": "2026-12-15-0400-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0345",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T03:45:00+09:00",
-      "markets": "米国株は14日昼（日本時間15日2時ごろ）時点でダウ平均が0.5％安、S&P500が0.3％安、ナスダックが0.1％安。取引終了後に決算発表を控えるオラクルは3.7％高。WTI原油は1バレル78ドル近辺、ビットコインは4万6800ドル台。",
-      "highlight": "トランプ政権の委員会、FRBのクック理事の解任理由を検討する聴聞を非公開で開催",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "トランプ政権の委員会、FRBのクック理事の解任理由を検討する聴聞を開催　理事側は欠席",
-          "summary": "トランプ大統領が設けた3人の委員会は14日午前（米東部時間）、ホワイトハウスでFRB（連邦準備制度理事会）のリサ・クック理事について、住宅ローンの申請で不正があったとされる疑いが解任の理由に当たるかを検討する非公開の聴聞を開きました。委員会は国家経済会議（NEC）のハセット委員長ら政権の当局者3人で構成され、クック氏は手続きが不公正だとして出席しませんでした。クック氏は不正を否定しています。\n\n委員会は11日付の書簡で、司法省による刑事捜査は現在行われていないと伝えられたと理事側に説明しました。クック氏の弁護士は、刑事訴追の根拠さえないなら解任の理由もないと主張し、聴聞を「待ち伏せ」と批判しています。委員会は今後、解任の理由があるかどうかを大統領に報告し、最終判断はトランプ氏が行います。連邦最高裁は6月、訴訟が続く間はクック氏が職にとどまることを認めており、解任されれば理事側はすぐに裁判で争う見通しだとAP通信は伝えています。",
-          "sources": [
-            {
-              "name": "PBS（AP通信）",
-              "url": "https://pbs.org/newshour/politics/white-house-says-there-is-no-active-criminal-investigation-of-federal-reserve-governor-lisa-cook"
-            },
-            {
-              "name": "Axios",
-              "url": "https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud"
-            },
-            {
-              "name": "Yahoo News（USA TODAY）",
-              "url": "https://www.yahoo.com/news/politics/articles/white-house-holds-lisa-cook-154830199.html"
-            },
-            {
-              "name": "Washington Examiner",
-              "url": "https://www.washingtonexaminer.com/news/white-house/4833155/kevin-hassett-no-criminal-investigation-lisa-cook/"
-            }
-          ],
-          "publishedAt": "2026-12-15T00:48:00+09:00",
-          "topics": [
-            "rates_fx",
-            "us",
-            "politics"
-          ],
-          "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348486649278.jpg",
-          "id": "2026-12-15-0345-01",
-          "importance": 2
-        },
-        {
-          "category": "business",
-          "title": "新潟の地域航空会社トキエア、民事再生法の適用申請へ　負債総額は約89億円の見通し",
-          "summary": "新潟空港を拠点とする地域航空会社「トキエア」（新潟市）が、民事再生法の適用を裁判所に申請する方向で最終調整に入ったことが14日、関係者への取材で分かったと共同通信などが報じました。UX新潟テレビ21によると、早ければ15日にも申請する見通しで、負債総額は約89億円とみられ、15日の取締役会で決める見通しです。燃料費の高騰などで赤字経営が続き、資金繰りが悪化していました。\n\nトキエアは2020年に設立され、新潟と神戸、中部、札幌（丘珠）を結ぶ定期路線を運航しています。新規路線の開拓に苦戦し、2026年3月期決算で29億円を超える債務超過に陥っていました。実業家の堀江貴文氏が昨年秋に取締役に就任して注目を集めていました。同社は15日午後にも記者会見を開く予定です。",
-          "sources": [
-            {
-              "name": "UX新潟テレビ21",
-              "url": "https://www.uxtv.co.jp/ux-news/20261214-ux-011/"
-            },
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2068637"
-            },
-            {
-              "name": "JC-NET",
-              "url": "https://n-seikei.jp/2026/12/tokiair-niigata-airline-minji-saisei-2026.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T23:48:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://www.uxtv.co.jp/wp-content/uploads/2026/11/20261126204157_3300875.jpg",
-          "id": "2026-12-15-0345-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12901,7 +12804,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 23
+      "articleCount": 22
     },
     {
       "id": "ukraine-ceasefire-attacks",
