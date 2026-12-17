@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T12:40:26+09:00",
+  "updatedAt": "2026-12-17T13:44:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,82 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1345",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T13:45:00+09:00",
+      "markets": "日経平均は午前、前日比1491円97銭高の5万9525円08銭と大幅反発しました。午後の取引と日銀の金融政策決定会合（18日に結果）が注目されます。",
+      "highlight": "PHPに最高深刻度の脆弱性、17日午後11時から修正版を公開へ",
+      "articles": [
+        {
+          "id": "2026-12-17-1345-01",
+          "category": "tech",
+          "title": "PHPに最高深刻度の脆弱性、17日午後11時から修正版を公開へ",
+          "summary": "Webサービスで広く使われるプログラミング言語PHPのセキュリティーチームは、サポート中のすべての系列に影響する脆弱性を修正すると予告しました。修正対象には深刻度が最も高い「CRITICAL」の問題が含まれ、修正版は日本時間17日午後11時から11時半の間に公開される予定だと、Security NEXTと週刊アスキーが報じました。\n\nセキュリティーチームによると、CRITICALとされた問題が影響するのは、初期設定から変更した構成や一般的でない環境に限られます。脆弱性の詳しい内容と修正版のバージョン番号は、公開と同時に発表されるとしています。",
+          "sources": [
+            {
+              "name": "Security NEXT",
+              "url": "https://www.security-next.com/194345"
+            },
+            {
+              "name": "週刊アスキー",
+              "url": "https://weekly.ascii.jp/elem/000/004/461/4461723/"
+            }
+          ],
+          "publishedAt": "2026-12-17T09:55:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "importance": 2,
+          "imageUrl": "https://ascii.jp/img/2026/12/17/4566645/l/79d6cf894507bf3b.png"
+        },
+        {
+          "id": "2026-12-17-1345-02",
+          "category": "world",
+          "title": "英政府、BBC受信料を全世帯負担の年150ポンドに見直す方針",
+          "summary": "英国のバーナム首相は16日、BBCの受信料制度を見直し、テレビを見るかどうかにかかわらず全世帯が年150ポンド（約3万1000円）を負担する仕組みにする方針を明らかにしました。現在の受信料は年180ポンドで、政権は2割の引き下げだと説明していると、AFP通信と英ITVが報じました。\n\nAFP通信によると、一部の世帯には年100ポンドの割引料金を適用し、75歳超の免除など今の優遇措置は続けるとしています。バーナム首相は支払わない世帯には厳しい措置を取ると述べました。ITVによると、徴収の方法や開始時期はまだ示されていません。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667754"
+            },
+            {
+              "name": "ITV News",
+              "url": "https://www.itv.com/news/2026-12-16/every-household-to-pay-150-levy-to-replace-bbc-licence-fee-burnham-reveals"
+            }
+          ],
+          "publishedAt": "2026-12-17T10:01:00+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 1,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/0/0/1620wm/img_00b48f51ba89795dea9ecf4f2e3d3419125038.jpg"
+        },
+        {
+          "id": "2026-12-17-1345-03",
+          "category": "world",
+          "title": "バンクシー、英ウェールズの店の壁画を自作と公表　電線に絡まるスマイルの気球",
+          "summary": "正体を明かしていない芸術家バンクシーは16日、英ウェールズ南部ニューポートにある携帯電話や電子たばこを扱う店の外壁に描かれた壁画を、自分の作品だと公式インスタグラムで明らかにしました。黄色いスマイルマークの熱気球が電線に突っ込む様子を描いたもので、投稿には「The office party」と添えられていたと、AFP通信と英ガーディアン紙が報じました。\n\nガーディアン紙によると、壁画は11月20日に見つかっていました。店を営む男性は「バンクシーだろうと思っていた。誰にも壊されないことを願う」と話しています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3667774"
+            },
+            {
+              "name": "The Guardian（AOL転載）",
+              "url": "https://www.aol.co.uk/articles/banksy-confirms-mural-wall-newport-224924000.html"
+            }
+          ],
+          "publishedAt": "2026-12-17T10:54:00+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 1,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/c/5/1620wm/img_c5d02abc7e212a37ccc80e3f33ccba19115947.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1240",
       "edition": "update",
