@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:44:09+09:00",
+  "updatedAt": "2026-12-17T14:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1400",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T14:00:00+09:00",
+      "markets": "",
+      "highlight": "Anthropic、学習データ委託先への攻撃で「顧客データへの影響示す証拠なし」",
+      "articles": [
+        {
+          "id": "2026-12-17-1400-01",
+          "category": "tech",
+          "importance": 1,
+          "title": "Anthropic、学習データ委託先への攻撃で「顧客データへの影響示す証拠なし」",
+          "summary": "米AI企業Anthropicは、AIの学習用データを提供する米Mercorへのサイバー攻撃を巡り、自社のモデルや顧客データがアクセスされたり影響を受けたりした証拠はないとロイターに回答した。米フォーブスは、11月下旬に起きた攻撃の後、AnthropicがMercorとの業務を停止したと関係者の話として報じた。\n\nMercorは、AIモデルの学習や評価を手伝う専門家をテック企業につなぐ事業を手掛ける。攻撃の詳しい内容は明らかになっておらず、Mercorはロイターのコメント要請にすぐには応じなかった。",
+          "publishedAt": "2026-12-17T12:08:16+09:00",
+          "topics": [
+            "tech",
+            "ai",
+            "security"
+          ],
+          "sources": [
+            {
+              "name": "ロイター（Anthropicの回答）",
+              "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/"
+            },
+            {
+              "name": "フォーブス",
+              "url": "https://tollbit.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1345",
       "edition": "update",
