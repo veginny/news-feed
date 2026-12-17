@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:04:55+09:00",
+  "updatedAt": "2026-12-17T21:38:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,61 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-2130",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T21:30:00+09:00",
+      "markets": "英中銀（イングランド銀行）は政策金利を4.0％に据え置きました。",
+      "highlight": "英中銀、政策金利を4％に据え置き　5対4の僅差、2月の利上げに含み",
+      "articles": [
+        {
+          "id": "2026-12-17-2130-01",
+          "category": "markets",
+          "title": "英中銀、政策金利を4％に据え置き　5対4の僅差、2月の利上げに含み",
+          "summary": "英国の中央銀行イングランド銀行は17日（日本時間同日夜）、政策金利を4.0％に据え置くと発表しました。金融政策委員会の採決は5対4で、4人は0.25％の利上げを主張しました。ベイリー総裁は「僅差の判断だった」と述べ、中東情勢を受けた物価上昇の見通しについて、来年半ばに約4％まで上がる可能性があるとの見方を示しました。11月の見通しでは約5％としていました。\n\n英国の11月の消費者物価上昇率は前年比3.6％で、目標の2％を大きく上回っています。英中銀は11月に3年3カ月ぶりの利上げに踏み切っており、議事要旨では、賃金や価格設定の動向しだいで早ければ2月にも追加利上げがありうるとしました。市場では連続利上げを予想する見方もありました（共同、PA通信）。",
+          "sources": [
+            {
+              "name": "共同通信（OANDA）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701002176/"
+            },
+            {
+              "name": "PA通信（Rutland Times）",
+              "url": "https://www.rutland-times.co.uk/national/bank-of-england-holds-interest-rates-at-4-but-warns-another-hike-possible-175677/"
+            }
+          ],
+          "publishedAt": "2026-12-17T21:00:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.rutland-times.co.uk/_media/img/SPA1IT8UKX09XKQZDSFC.jpg"
+        },
+        {
+          "id": "2026-12-17-2130-02",
+          "category": "world",
+          "title": "インド東部の炭鉱爆発、死者33人に　坑内で新たに15人の遺体を確認",
+          "summary": "インド東部西ベンガル州クルティのチナクリ第3炭鉱で13日夜に起きた爆発で、救助隊が坑内で新たに15人の遺体を確認し、死者は33人になりました。救助活動は5日目に入り、なお数十人が地下に取り残されているとみられると、デカン・ヘラルド紙とPTI通信が17日に報じました。\n\n警察は、鉱山を運営する民間会社の関係者2人に続き、17日に3人目を逮捕しました。警察への告発状には会社の所有者を含む7人の名前があり、ほかの人の行方を捜しています。",
+          "sources": [
+            {
+              "name": "Deccan Herald",
+              "url": "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-15-more-bodies-found-death-toll-rises-to-33-as-rescue-ops-enter-fifth-day-4257588"
+            },
+            {
+              "name": "Deccan Chronicle（PTI）",
+              "url": "https://www.deccanchronicle.com/nation/current-affairs/bengal-coal-mine-blast-death-toll-rises-to-33-third-accused-arrested-2014756"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:53:00+09:00",
+          "topics": [
+            "disaster",
+            "energy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://media.assettype.com/deccanherald%2F2026-12-17%2F3uwrb6ng%2Ffile88xhdji712qjx58zssf.jpg?rect=0%2C45%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-2104",
       "edition": "update",
@@ -12761,94 +12816,6 @@
       ]
     },
     {
-      "id": "2026-12-14-2105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T21:05:06+09:00",
-      "markets": "",
-      "highlight": "インドの11月消費者物価、6.17％上昇　中銀の許容上限を2カ月連続で超過",
-      "articles": [
-        {
-          "id": "2026-12-14-2105-01",
-          "category": "markets",
-          "title": "インドの11月消費者物価、6.17％上昇　中銀の許容上限を2カ月連続で超過",
-          "summary": "インド統計・計画実施省が14日に発表した11月の消費者物価指数は、前年同月比6.17％上昇した。伸び率は10月の6.09％から上がったが、ロイターがまとめた市場予想の6.30％は下回った。食品の物価上昇率は10月の8.94％から11月は9.04％に上がった。\n\nインド準備銀行が許容する上限の6％を超えるのは、新しい指数で2カ月連続。同行は今月すでに政策金利を0.5ポイント引き上げており、物価の伸びが鈍るかが今後の焦点になる。\n\n写真：インド・デリーの青果市場（2020年の資料写真）。Fowler&fowler／CC BY-SA 4.0／加工なし。",
-          "publishedAt": "2026-12-14T19:30:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Produce_Market_in_Delhi.jpg",
-          "sources": [
-            {
-              "name": "インド政府報道局",
-              "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&lang=2&reg=48"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/india/indias-november-retail-inflation-617-on-year-2026-12-14/"
-            },
-            {
-              "name": "写真：Fowler&fowler（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Produce_Market_in_Delhi.jpg"
-            }
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-2105-02",
-          "category": "domestic",
-          "title": "甲府の豚熱、県が約1600頭すべてを処分へ　対象を一部から拡大",
-          "summary": "山梨県は、豚熱が確認された甲府市の養豚場で飼育されている約1600頭すべてを殺処分する方針に切り替えた。当初は子豚約650頭と症状のある豚に対象を絞る予定だったが、国との協議を経て全頭に拡大した。福島放送が配信した報道によると、14日午後2時までに802頭の処分が済んだ。\n\n県内の養豚場で豚熱が確認されたのは2021年以来。今回の全頭処分は、13日の発生確認後に取られた追加措置となる。",
-          "publishedAt": "2026-12-14T19:25:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "sources": [
-            {
-              "name": "テレビ山梨",
-              "url": "https://newsdig.tbs.co.jp/articles/uty/3156135?display=1"
-            },
-            {
-              "name": "福島放送",
-              "url": "https://www.kfb.co.jp/news/article/17132032"
-            },
-            {
-              "name": "農林水産省（発生発表）",
-              "url": "https://www.maff.go.jp/j/press/syouan/douei/261213.html"
-            }
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-2105-03",
-          "category": "domestic",
-          "title": "食料品の消費減税、片山財務相「見直しで1兆円超の財源」",
-          "summary": "片山さつき財務相は14日、補助金や基金、税の優遇措置などの見直しで、1兆円を超える財源を確保できるとの見通しを示した。同日成立した食料品の消費税減税の財源に充てる考えだ。減税は2027年4月から2年間、対象の税率を8％から1％に引き下げる。\n\n日テレの報道によれば、政府は年間約5兆円の税収減を見込み、税収の上振れや税外収入なども組み合わせる方針を示してきた。見直しで得られる金額は財務相が示した見通しで、実績ではない。\n\n写真：片山財務相（2025年10月22日の会見）。財務省／CC BY 4.0／加工なし。",
-          "publishedAt": "2026-12-14T18:06:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "storyId": "consumption-tax-cut",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Satsuki_Katayama_20251022_kaiken.jpg",
-          "sources": [
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.livedoor.com/article/detail/33057679/"
-            },
-            {
-              "name": "熊本朝日放送",
-              "url": "https://www.kab.co.jp/news/article/17131991"
-            },
-            {
-              "name": "写真：財務省（CC BY 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Satsuki_Katayama_20251022_kaiken.jpg"
-            }
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13083,7 +13050,7 @@
       "summary": "飲食料品の消費税率を8％から1％に下げる法律が14日に成立し、2027年4月から2年間実施されます。片山財務相は同日、補助金や基金などの見直しで1兆円を超える財源を確保できるとの見通しを示しました。\n\nカバー：国会議事堂の資料写真（Daderot、CC0）。",
       "category": "domestic",
       "updatedAt": "2026-12-17T16:10:00+09:00",
-      "articleCount": 2,
+      "articleCount": 1,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
