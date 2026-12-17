@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T07:36:21+09:00",
+  "updatedAt": "2026-12-18T08:37:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,95 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0830",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T08:30:00+09:00",
+      "markets": "17日のNY株はダウが1000ドルあまり上昇。日銀は18日正午ごろに金融政策決定会合の結果を発表する予定です。",
+      "highlight": "米人口の伸び、記録上最低の0.15％　72年ぶりに出国が入国を上回る",
+      "articles": [
+        {
+          "id": "2026-12-18-0830-01",
+          "category": "world",
+          "title": "米人口の伸び、記録上最低の0.15％　72年ぶりに出国が入国を上回る",
+          "summary": "米国勢調査局が17日に公表した推計によると、2026年7月1日時点の米国の人口は約3億4230万人で、1年間の増加は50万7881人（0.15％）にとどまりました。AP通信によると、記録が残る中で最も低い伸びです。国外への出国と国内への入国を差し引いた純移動は約2万8000人の流出となり、出国が入国を上回ったのは72年ぶりだと国勢調査局は説明しています。人口が増えたのは、出生数が死亡数を上回ったためです。\n\nAP通信によると、純移動は2024年に約270万人、2025年に約130万人の流入でした。人口が減ったのは17州と首都ワシントンで、1945年以来の多さです。AP通信とアルジャジーラは、トランプ政権による移民の取り締まりが背景にあると伝えており、AP通信が取材した専門家は、働き手や消費者が増えにくくなり経済成長の重荷になるとの見方を示しています。",
+          "sources": [
+            {
+              "name": "米国勢調査局（ワーキングペーパー）",
+              "url": "https://www.census.gov/library/working-papers/2026/demo/pop-wps-110.html"
+            },
+            {
+              "name": "AP通信（WOKV）",
+              "url": "https://www.wokv.com/news/more-people-left-us/YPWEP5J7FI7HFPV43WRFLTTN6U/"
+            },
+            {
+              "name": "アルジャジーラ",
+              "url": "https://aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz"
+            }
+          ],
+          "publishedAt": "2026-12-18T06:18:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-18-0830-02",
+          "category": "tech",
+          "title": "米上院委、エヌビディア取締役会議長らに公開証言を要請　AI半導体の中国流出問題",
+          "summary": "米上院銀行委員会のティム・スコット委員長（共和党）と民主党トップのエリザベス・ウォーレン議員は17日、エヌビディアのハービー・ジョーンズ取締役会議長と、輸出管理を監督する委員会の取締役3人、ティム・テター法務責任者に対し、公開の場で証言するよう求めました。先端AI半導体が中国に流れた問題の調査の一環で、輸出管理を担う商務省のジェフリー・ケスラー次官にも証言を求めています。テッククランチによると、応じない場合は召喚状を出す構えです。\n\nThe InferenceとStocktwitsによると、12月31日までの回答と、6週間以内の証言を求めています。書簡は、ラトニック商務長官が出席した17日の同委員会の公聴会の場で公表されました。ロイターによると、エヌビディアは取材にすぐには回答しませんでした。",
+          "sources": [
+            {
+              "name": "テッククランチ",
+              "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+            },
+            {
+              "name": "ロイター（SRN News）",
+              "url": "https://srnnews.com/exclusive-us-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says/"
+            },
+            {
+              "name": "The Inference",
+              "url": "https://theinference.org/article/senators-summon-nvidia-s-board-and-top-lawyer-to-testify-on-china-chips"
+            }
+          ],
+          "publishedAt": "2026-12-18T04:46:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us",
+            "china"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-18-0830-03",
+          "category": "business",
+          "title": "ナイキ、9〜11月期は11％減収の110億ドル　純利益31％減、通期見通しは据え置き",
+          "summary": "米スポーツ用品大手ナイキが17日に発表した9〜11月期の決算は、売上高が前年同期比11％減の110億ドル、純利益が31％減の5億4300万ドルでした。1株利益は0.37ドルで、ベンジンガなどによると市場予想（売上高111億ドル、1株利益0.39ドル）を下回りました。地域別では北米が8％減、中華圏が29％減でした。\n\n販売先別では卸売りが12％減、自社の店舗やネットによる直販が9％減でした。粗利益率は0.2ポイント改善して40.8％でした。同社は、2027年5月期の売上高が1桁台後半の減少になるとの見通しを据え置きました。エリオット・ヒル最高経営責任者（CEO）は、立て直しの進展が全体の業績に表れるまでには「時間がかかる」と述べました。",
+          "sources": [
+            {
+              "name": "ナイキ（決算発表）",
+              "url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results"
+            },
+            {
+              "name": "ベンジンガ",
+              "url": "https://www.benzinga.com/markets/earnings/26/12/64278283/nike-posts-q2-double-miss-affirms-fy27-outlook"
+            },
+            {
+              "name": "StockAnalysis",
+              "url": "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/"
+            }
+          ],
+          "publishedAt": "2026-12-18T06:15:00+09:00",
+          "topics": [
+            "us",
+            "stocks"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0730",
       "edition": "update",
@@ -12091,217 +12180,6 @@
       ]
     },
     {
-      "id": "2026-12-15-0806",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T08:06:18+09:00",
-      "markets": "",
-      "highlight": "GMO、停止中のレンタルサーバーを15日夕方から順次再開へ",
-      "articles": [
-        {
-          "category": "tech",
-          "title": "GMO、停止中のレンタルサーバーを15日夕方から順次再開へ",
-          "summary": "GMOインターネットは15日、不正アクセスを受けて停止している「お名前.com レンタルサーバー」と「ConoHa WING」を、同日夕方から順次再開すると発表した。利用できるようになる時期は契約者ごとにメールで知らせる。\n\n同社は新たに構築した環境に、不正アクセスを検知する前のバックアップを復元する。復元に使うバックアップより後に行った更新が反映されない場合があり、同社は利用者にサイトの内容を確認し、必要に応じて更新し直すよう求めている。利用者のウェブサイトやデータベースのデータに第三者がアクセスしたかは引き続き調べている。\n\n資料写真：GMOインターネットが本社を置く東京・渋谷のセルリアンタワー（2023年、Syced／CC0）。",
-          "sources": [
-            {
-              "name": "GMOインターネット（再開の告知）",
-              "url": "https://internet.gmo/info/news/4/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004026/"
-            },
-            {
-              "name": "写真：Syced／CC0",
-              "url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T05:30:00+09:00",
-          "topics": [
-            "security",
-            "software",
-            "tech"
-          ],
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "id": "2026-12-15-0806-01",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "環境省、自治体のクマ対策専門職に求める役割を明示　捕獲や被害予防",
-          "summary": "環境省は野生鳥獣の管理に関する基本指針を改め、自治体がクマ対策などのために雇う「ガバメントハンター」に求める役割を初めて明示した。捕獲に加え、クマを人里に近づけないための環境管理や被害防止、住民や関係機関との調整も担える人材が望ましいとした。\n\n指針は、自治体に中長期の視点で人材を確保・育成し、継続雇用に必要な財源の確保に努めるよう求めている。クマの行動範囲が自治体の境界を越えることも踏まえ、広域での管理も盛り込んだ。\n\n資料写真：上野動物園のツキノワグマ（2010年、Kabacchi／CC BY 2.0、加工なし）。",
-          "sources": [
-            {
-              "name": "環境省（基本指針の改正）",
-              "url": "https://www.env.go.jp/press/press_05956.html"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91270"
-            },
-            {
-              "name": "写真：Kabacchi／CC BY 2.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Japanese_Black_Bear_-_01.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T06:02:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Japanese_Black_Bear_-_01.jpg",
-          "id": "2026-12-15-0806-02",
-          "importance": 1
-        },
-        {
-          "category": "tech",
-          "title": "ChatGPTの通常チャットと「Work」を統合　Codexと利用枠を共通化",
-          "summary": "米OpenAIは14日、資料作成や情報収集など複数の手順がある作業を任せられる「Work」を、ChatGPTの通常チャットに統合すると発表した。これまでは専用タブに切り替える必要があったが、同じ会話で質問への回答から作業の依頼に移れるようになる。\n\n統合はPlus、Pro、Businessの利用者から順次始まり、Enterpriseにも今後提供する。あわせて、対象となるChatGPTとコーディング支援の「Codex」の利用枠を共通化する。応答速度を重視した「Instant」でのテキストチャットは、その利用枠を消費しないとしている。\n\n資料写真：米サンフランシスコのOpenAI本社（2025年、Coolcaesar／CC BY 4.0、加工なし）。",
-          "sources": [
-            {
-              "name": "OpenAI（12月14日発表）",
-              "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/"
-            },
-            {
-              "name": "写真：Coolcaesar／CC BY 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T07:25:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
-          "id": "2026-12-15-0806-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0740",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T07:40:00+09:00",
-      "markets": "",
-      "highlight": "北朝鮮、核戦力の増強目標を見直しへ　日本の長射程ミサイル配備に反発、日本を「重要な標的」と",
-      "articles": [
-        {
-          "category": "world",
-          "title": "北朝鮮、核戦力の増強目標を見直しへ　日本の長射程ミサイル配備に反発、日本を「重要な標的」と",
-          "summary": "北朝鮮の朝鮮中央通信は15日、ミサイル開発を担う朝鮮労働党の金正植（キム・ジョンシク）第1副部長の談話を伝えました。談話は日本の長射程ミサイル配備などを挙げ、地域の情勢に応じて核戦力の増強目標を見直すとし、今月開かれる党中央委員会総会で「国家核武力の強化」に向けた追加措置を協議すると述べました。日本が北海道に25式高速滑空弾を配備したことで、日本は自らの領土を「重要な標的」にしたとしています。\n\nロイターによると、談話は米韓の核協議が北朝鮮の核開発を加速させたとし、核戦力の拡大は「不可逆的で変わらない」と主張しました。これに先立ち、金正恩（キム・ジョンウン）総書記が核関連の重要基地を訪れたと伝えられています。北朝鮮は12日にも、日本の長射程兵器の配備先を主要な軍事目標に指定する方針を示していました。\n\n写真は朝鮮中央通信が配信した、金正恩総書記の視察の様子（ロイター経由）。",
-          "sources": [
-            {
-              "name": "ロイター（配信記事）",
-              "url": "https://d2233.cms.socastsrm.com/2026/12/14/north-korea-to-revise-nuclear-buildup-plans-names-japan-as-target/"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/world/2026/12/15/0021137683.shtml"
-            },
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667083"
-            }
-          ],
-          "publishedAt": "2026-12-15T07:16:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T221624Z_1_LYNXNPEMBD213_RTROPTP_3_SOUTHKOREA-USA-NUCLEAR.JPG",
-          "id": "2026-12-15-0740-01",
-          "importance": 3
-        },
-        {
-          "category": "business",
-          "title": "日本とEU、「信頼できるパートナーシップ」の協議開始へ共同声明　EUの域内製EV優遇案が念頭、高市首相はメローニ首相にも懸念伝達か",
-          "summary": "高市首相と欧州委員会のフォンデアライエン委員長は14日（日本時間15日）、G20首脳会議が開かれている米マイアミで会談し、共同声明を出しました。声明は、双方の措置が日EU間の貿易や投資を意図せず妨げないようにするとし、互恵と透明性に基づく「信頼できるパートナーシップ」について、次回の首脳会談で正式な協議を始めるとしました。自動車、鉄鋼、クリーン技術やデジタル技術、重要鉱物を戦略分野に挙げ、EUの「産業加速法」と日本のクリーンエネルギー車（CEV）補助金を引き続き協議するとしています。\n\nNHKによると、会談はEUが検討する域内製EVの優遇措置を念頭に置いたものです。高市首相はイタリアのメローニ首相とも会談し、この優遇措置への強い懸念を伝えたとみられます。2027年初めには日EUの高官による経済対話を開く予定です。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91563"
-            },
-            {
-              "name": "Agenzia Nova",
-              "url": "https://www.agenzianova.com/news/g20-von-der-leyen-e-takaichi-puntano-a-un-partenariato-di-fiducia-tra-ue-e-giappone/"
-            },
-            {
-              "name": "NHKニュース（日伊首脳会談）",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91565"
-            }
-          ],
-          "publishedAt": "2026-12-15T05:51:00+09:00",
-          "topics": [
-            "diplomacy",
-            "mobility"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91563/20261215de91563_E0000274939_1_l.jpg",
-          "id": "2026-12-15-0740-02",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "診療報酬「本体」、来年度の臨時改定見送りで最終調整　厚労省、病院経営の改善を踏まえ",
-          "summary": "厚生労働省は、医療従事者の人件費などに充てる診療報酬の「本体」部分について、来年度（2027年度）の臨時改定を見送る方向で最終調整に入りました。NHKが15日報じました。病院の経営が全体として改善していることを理由としています。\n\n厚労省が2日に公表した調査では、今年6〜9月に経常利益が黒字だった病院は56.8％で、前年同期から14.3ポイント上がりました。物価高に対応した2026年度の報酬引き上げが寄与したとされます（共同通信）。一方、日本医師会など3団体は9日、物価高で医療機関や薬局の経営が厳しいとして、上野厚労相に臨時改定を要望していました。診療報酬は通常2年ごとに改定され、次の定期改定は2028年度で、最終的には中央社会保険医療協議会（中医協）の議論を経て決まります。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91550"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/economics/2026/12/02/0021095168.shtml"
-            },
-            {
-              "name": "NHKニュース（12月9日）",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261209de89244"
-            }
-          ],
-          "publishedAt": "2026-12-15T07:01:00+09:00",
-          "topics": [
-            "politics",
-            "health"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91550/20261215de91550_E0000274916_1_l.jpg",
-          "id": "2026-12-15-0740-03",
-          "importance": 2
-        },
-        {
-          "category": "world",
-          "title": "プレミアリーグ、昇格組ハルがトッテナムに2-0　6位に浮上",
-          "summary": "サッカーのイングランド・プレミアリーグは14日、ハル・シティが本拠地でトッテナム・ホットスパーと対戦し、2-0で勝ちました。前半10分、クロスをトッテナムのGKキンスキーがはじいたボールが自陣ゴールに入って先制し、21分にはクドゥスのハンドで得たPKをマクバーニーが決めました。\n\nOneFootballによると、ハルはこの勝利で6位に上がり、4位のリバプールとの勝ち点差は2になりました。トッテナムは勝ち点20で12位です。",
-          "sources": [
-            {
-              "name": "OneFootball（Yahoo Sports掲載）",
-              "url": "https://sports.yahoo.com/soccer/articles/premier-league-spurs-lose-hull-215600656.html"
-            },
-            {
-              "name": "The Independent（Yahoo Sports掲載）",
-              "url": "https://sports.yahoo.com/soccer/articles/hull-sweep-aside-tottenham-continue-221130713.html"
-            },
-            {
-              "name": "Sky Sports",
-              "url": "https://www.skysports.com/football/hull-city-vs-tottenham-hotspur/live/559589"
-            }
-          ],
-          "publishedAt": "2026-12-15T06:56:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "imageUrl": "https://e0.365dm.com/26/12/768x432/skysports-oli-mcburnie-hull_7433355.jpg?20261214203032",
-          "id": "2026-12-15-0740-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12537,7 +12415,7 @@
       "category": "tech",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-17T18:00:00+09:00",
-      "articleCount": 4
+      "articleCount": 3
     },
     {
       "id": "consumption-tax-cut",
@@ -12590,7 +12468,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 19
+      "articleCount": 18
     },
     {
       "id": "ukraine-ceasefire-attacks",
