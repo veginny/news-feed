@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:38:25+09:00",
+  "updatedAt": "2026-12-17T15:03:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1503",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T15:03:33+09:00",
+      "markets": "",
+      "highlight": "お名前.comとConoHa WING、Web表示の復旧進捗は14時時点で10％",
+      "articles": [
+        {
+          "id": "2026-12-17-1503-01",
+          "category": "tech",
+          "importance": 1,
+          "title": "お名前.comとConoHa WING、Web表示の復旧進捗は14時時点で10％",
+          "summary": "GMOインターネットは17日14時、不正アクセスで停止していた「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が10％だと発表した。両サービスは同日8時から順次再開しているが、全サーバーの復旧完了時刻は引き続き未定としている。\n\n再開後も一部の利用者でサイトが正常に表示されない事象があり、同社は順次対応している。利用者にはサーバー単位で再開をメールで知らせ、次の進捗は17日18時に公表する予定だ。\n\n資料写真：GMOインターネットのグループ本社が入るセルリアンタワー（2023年撮影、Syced／CC0 1.0、加工なし）。",
+          "publishedAt": "2026-12-17T14:00:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "sources": [
+            {
+              "name": "GMOインターネット（14時の定期報告）",
+              "url": "https://internet.gmo/info/news/6"
+            },
+            {
+              "name": "ConoHa WING（サービス再開案内）",
+              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
+            },
+            {
+              "name": "資料写真・ライセンス",
+              "url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+            }
+          ],
+          "storyId": "gmo-hosting-outage-dec-2026"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1430",
       "edition": "update",
@@ -13120,6 +13158,15 @@
   ],
   "stories": [
     {
+      "id": "gmo-hosting-outage-dec-2026",
+      "title": "GMOのレンタルサーバー停止と復旧状況",
+      "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。14時時点の復旧進捗は10％で、一部の表示不具合に対応している。全サーバーの復旧完了時刻は未定。",
+      "category": "tech",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+      "updatedAt": "2026-12-17T14:00:00+09:00",
+      "articleCount": 4
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
@@ -13127,15 +13174,6 @@
       "updatedAt": "2026-12-17T11:46:00+09:00",
       "articleCount": 13,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットは不正アクセスを受けて停止していた「お名前.com レンタルサーバー」と「ConoHa WING」で、17日午前8時からWeb表示を順次再開した。全サーバーの復旧時期は未定で、利用者がサーバーに保存していた情報へのアクセスの有無は調査が続いている。",
-      "category": "tech",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-17T08:00:00+09:00",
-      "articleCount": 3
     },
     {
       "id": "gsdf-matsumoto-private-training",
