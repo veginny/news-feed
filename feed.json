@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:04:33+09:00",
+  "updatedAt": "2026-12-17T18:36:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,104 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1830",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T18:30:00+09:00",
+      "highlight": "フィリピン上院、サラ・ドゥテルテ副大統領に有罪評決　罷免され公職から追放",
+      "articles": [
+        {
+          "id": "2026-12-17-1830-01",
+          "category": "world",
+          "title": "フィリピン上院、サラ・ドゥテルテ副大統領に有罪評決　罷免され公職から追放",
+          "summary": "フィリピン上院の弾劾裁判所は17日、サラ・ドゥテルテ副大統領を有罪とする評決を出しました。有罪15票、無罪4票で、有罪に必要な14票を上回りました。審理されたのは弾劾条項の第2条で、資産・負債の報告書（SALN）をめぐる虚偽の記載や説明のつかない資産の疑惑です。評決によって副大統領を罷免され、公職に就く資格も失ったと、現地紙のインクワイアラーとフィルスターが報じました。\n\nインクワイアラーによると、ドゥテルテ氏は審理で疑惑を否定し、弾劾は政治的な迫害だと主張していました。フィルスターによると、後任の副大統領はマルコス大統領が上下両院の議員から指名し、両院それぞれの過半数の承認を得て就任します。任期は2028年6月30日までです。インクワイアラーは、この評決で2028年の大統領選にも立候補できなくなると伝えています。",
+          "sources": [
+            {
+              "name": "Philippine Daily Inquirer",
+              "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+            },
+            {
+              "name": "The Philippine Star",
+              "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-removed-office-historic-impeachment-vote"
+            }
+          ],
+          "publishedAt": "2026-12-17T17:58:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://media.philstar.com/photos/2026/12/17/defense-team-sara-duterte-verdict-judgment-day_2026-12-17_16-21-43.jpg"
+        },
+        {
+          "id": "2026-12-17-1830-02",
+          "category": "tech",
+          "title": "ドコモ、11月の5G障害3件で謝罪　原因は交換機ソフトの2つの不具合と作業判断の誤り",
+          "summary": "NTTドコモは、11月5日、11日、16日に起きた「5G SA」サービスの通信障害について報告書を総務省に提出し、17日に坪谷寿一副社長が謝罪しました。通話やデータ通信がしづらくなった時間は合わせて28時間を超え、影響は延べ約495万人に及んだと、テレビ朝日とImpress Watchが報じました。\n\nImpress Watchによると、原因は5G SA専用の交換機にある2つのソフトウェアの不具合と、復旧や保守の作業での判断の誤りです。不具合の改修は11月26日までに終え、その後同じような障害は起きていないということです。ドコモは複数の装置を同時に復旧させる手順と道具を取り入れ、同様の障害でも1時間以内に復旧できるようにしたとしています。障害の広がりを抑えるためのネットワーク構成の見直しは、2027年度の早い時期に行う予定です。",
+          "sources": [
+            {
+              "name": "Impress Watch",
+              "url": "https://watch.impress.co.jp/docs/news/2165682.html"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17141719"
+            }
+          ],
+          "publishedAt": "2026-12-17T16:12:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/list/2165/682/docomo1.jpg"
+        },
+        {
+          "id": "2026-12-17-1830-03",
+          "category": "domestic",
+          "title": "所得に応じた支援金、費用は国が3分の2・地方が3分の1で合意",
+          "summary": "食料品の消費税減税とあわせて導入される所得に応じた支援金（就業者負担軽減支援金）について、国と地方の協議が17日に開かれ、支給にかかる費用を国が3分の2、地方が3分の1負担することで合意しました。NHKとテレビ朝日が報じました。\n\nテレビ朝日によると、地方分の3分の1は都道府県と市町村が半分ずつ負担します。あとから追加で必要になった費用や職員の配置などは、地方の財政運営に支障が出ないよう、その都度対応するとしています。地方から不安の声が出ていた住民からの問い合わせについては、国が自治体向けのコールセンターを設けるなどして対応を進める考えです。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93089"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17141544"
+            }
+          ],
+          "publishedAt": "2026-12-17T16:10:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 1,
+          "storyId": "consumption-tax-cut"
+        },
+        {
+          "id": "2026-12-17-1830-04",
+          "category": "business",
+          "title": "日本航空も燃油サーチャージ引き上げ　1〜2月発券分、欧米線は片道6万5000円",
+          "summary": "日本航空（JAL）は17日、国際線の燃油特別付加運賃（燃油サーチャージ）を、2027年1月1日から2月28日までの発券分で引き上げると発表しました。日本と北米・欧州・中東・オセアニアを結ぶ路線は片道6万5000円（往復13万円）、ハワイやインドネシアなどは4万400円、韓国は7400円になると、トライシーが伝えています。\n\nテレビ朝日によると、中東情勢などで燃油価格が上がったためで、引き上げ幅は最大3000円です。全日空（ANA）もすでに同じ期間の引き上げを発表しており、両社とも過去最高の水準になります。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17141095"
+            },
+            {
+              "name": "TRAICY",
+              "url": "https://www.traicy.com/posts/20261217397162/"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:06:00+09:00",
+          "topics": [
+            "mobility",
+            "energy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.traicy.com/wp-content/uploads/2024/01/JL_A350-1000_JA01WJ-2.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1804",
       "edition": "update",
@@ -13054,6 +13152,15 @@
       "articleCount": 4
     },
     {
+      "id": "consumption-tax-cut",
+      "title": "消費税減税法と国会会期延長",
+      "summary": "飲食料品の消費税率を8％から1％に下げる法律が14日に成立し、2027年4月から2年間実施されます。片山財務相は同日、補助金や基金などの見直しで1兆円を超える財源を確保できるとの見通しを示しました。\n\nカバー：国会議事堂の資料写真（Daderot、CC0）。",
+      "category": "domestic",
+      "updatedAt": "2026-12-17T16:10:00+09:00",
+      "articleCount": 2,
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
+    },
+    {
       "id": "sadamisaki-training-plane-crash",
       "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、いずれも心肺停止の状態だった。機体は18日にも引き揚げられる予定で、運輸安全委員会が原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
@@ -13186,15 +13293,6 @@
       "updatedAt": "2026-12-14T22:01:01+09:00",
       "articleCount": 1,
       "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
-    },
-    {
-      "id": "consumption-tax-cut",
-      "title": "消費税減税法と国会会期延長",
-      "summary": "飲食料品の消費税率を8％から1％に下げる法律が14日に成立し、2027年4月から2年間実施されます。片山財務相は同日、補助金や基金などの見直しで1兆円を超える財源を確保できるとの見通しを示しました。\n\nカバー：国会議事堂の資料写真（Daderot、CC0）。",
-      "category": "domestic",
-      "updatedAt": "2026-12-14T18:06:00+09:00",
-      "articleCount": 1,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
       "id": "us-stopgap-budget",
