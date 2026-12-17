@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T15:37:46+09:00",
+  "updatedAt": "2026-12-17T16:35:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1630",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T16:30:00+09:00",
+      "markets": "日経平均は1732円85銭高の5万9765円96銭で3日ぶりに大幅反発し、高値引け。TOPIXは67.63ポイント高の3815.97（日本インタビュ新聞社、フィスコ）。",
+      "highlight": "今年度の国の税収、初めて90兆円を超える見通し",
+      "articles": [
+        {
+          "id": "2026-12-17-1630-01",
+          "category": "domestic",
+          "title": "今年度の国の税収、初めて90兆円を超える見通し",
+          "summary": "今年度（2026年度）の国の税収が初めて90兆円を超える見通しになったと、NHKとテレビ朝日（ANN）が17日に報じました。ANNは政府関係者の話として、当初見込みの83兆7000億円余りから大きく上振れすると伝えています。\n\nNHKによると、堅調な企業業績を背景に法人税が伸びたほか、所得税と消費税も増えたことが要因です。ANNは、来年度予算で新たに発行する国債について、高市首相の方針に沿って40兆円程度とする方向で調整が続いていると報じています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92987"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17140986"
+            }
+          ],
+          "publishedAt": "2026-12-17T13:27:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92987/20261217de92987_E0000284620_1_l.jpg"
+        },
+        {
+          "id": "2026-12-17-1630-02",
+          "category": "markets",
+          "title": "日経平均が大引けで1732円高の5万9765円　3日ぶり反発、半導体株がけん引",
+          "summary": "17日の東京株式市場で、日経平均株価は前日比1732円85銭高の5万9765円96銭で取引を終え、3営業日ぶりに反発しました。この日の高値で引け、節目の6万円まで234円に迫りました。TOPIXは67.63ポイント高の3815.97でした。\n\n前日の米国市場でフィラデルフィア半導体株指数（SOX）が約6％上昇した流れを受け、アドバンテストや東京エレクトロンなど半導体関連株が買われたと、日本インタビュ新聞社とフィスコが伝えています。一方、原油高を背景に空運株は軟調だったとフィスコは報じています。",
+          "sources": [
+            {
+              "name": "日本インタビュ新聞社",
+              "url": "https://www.media-ir.com/news/?p=191761"
+            },
+            {
+              "name": "財経新聞（フィスコ）",
+              "url": "https://www.zaikei.co.jp/article/20261217/882910.html"
+            },
+            {
+              "name": "ザイFX！（フィスコ）",
+              "url": "https://zai.diamond.jp/articles/-/500961"
+            }
+          ],
+          "publishedAt": "2026-12-17T15:30:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 1,
+          "storyId": "markets-ai-funding-fed-hikes"
+        },
+        {
+          "id": "2026-12-17-1630-03",
+          "category": "business",
+          "title": "11月の首都圏新築マンション、平均9835万円で4カ月ぶり上昇　23区は1億4385万円",
+          "summary": "不動産経済研究所が17日に発表した11月の首都圏（1都3県）の新築マンションの平均価格は9835万円で、前年同月比7.1％上昇し、4カ月ぶりに上がったと、共同通信とテレビ朝日（ANN）が報じました。東京23区は15.8％上昇の1億4385万円で、2カ月ぶりの上昇でした。\n\n都心などで高額物件が発売されたことが価格を押し上げた一方、ANNによると23区の契約率は約3割にとどまりました。共同通信は、金利上昇で消費者の動きが鈍り、値下がり傾向の中古物件に客が流れていると伝えています。11月末の販売在庫は7590戸で、2021年4月以来の7千戸台となりました。",
+          "sources": [
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/17/0021145621.shtml"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17140996"
+            }
+          ],
+          "publishedAt": "2026-12-17T15:12:00+09:00",
+          "topics": [
+            "real_estate"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-17-1630-04",
+          "category": "tech",
+          "title": "日本ピザハット、不正アクセスで顧客データ約407万件が漏えい　一部にカード番号下4桁と有効期限",
+          "summary": "日本ピザハットは16日、10月に受けた不正アクセスの第2報を公表し、顧客ID、メールアドレス、電話番号、取引記録など計407万4382件のデータが漏えいしたと発表しました。取引記録のうち1万4570件にはクレジットカード番号の下4桁と有効期限が含まれますが、全桁とセキュリティコードは含まれないとしています。件数は実際の人数とは異なる場合があるとしています。\n\n同社によると、10月19日に国内向けオンライン注文サービスに関連する決済APIの脆弱性を悪用され、データベースの一部が抜き取られました。脆弱性は修正済みで、現時点で二次被害は確認されていないとしています。対象の顧客には個別にメールで連絡し、同社を装ったフィッシングへの注意を呼びかけていると、ITmedia NEWSも報じています。",
+          "sources": [
+            {
+              "name": "日本ピザハット（第2報）",
+              "url": "https://corp.pizzahut.jp/info/5652"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004131/"
+            }
+          ],
+          "publishedAt": "2026-12-17T13:22:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004131/10015064/2048"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1530",
       "edition": "update",
@@ -12833,150 +12935,6 @@
       ]
     },
     {
-      "id": "2026-12-14-1604",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T16:04:00+09:00",
-      "markets": "日経平均は前週末比1118円95銭高の5万8683円56銭で大引け、TOPIXは36.12ポイント高の3815.36",
-      "highlight": "日経平均が1118円高と大幅反発、前週末の急落からハイテク株中心に買い戻し",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "日経平均、大引けは1118円高の5万8683円　前週末の急落からハイテク株中心に買い戻し、一時5万9000円台",
-          "summary": "14日の東京株式市場で日経平均株価は大幅に反発し、前週末比1118円95銭高の5万8683円56銭で取引を終えました。共同通信によると、前週末11日にAI関連株や半導体株を中心に2200円超下落した反動で、ハイテク株を中心に買い戻しが広がり、上げ幅は一時1400円を超えて5万9000円台を回復しました。前週末の米ハイテク株高も支えになりました。\n\n東証株価指数（TOPIX）は36.12ポイント高の3815.36、出来高は22億615万株でした。メディアIRによると、日中の高値は午前10時5分の5万9053円59銭で、アドバンテストやソフトバンクグループ、キオクシアホールディングスが上昇しました。市場では17〜18日の日銀金融政策決定会合に注目が集まっています。",
-          "sources": [
-            {
-              "name": "共同通信（OANDA）",
-              "url": "https://oanda.jp/lab-education/market_news/kn_2026121401000799"
-            },
-            {
-              "name": "財経新聞（フィスコ）",
-              "url": "https://www.zaikei.co.jp/article/20261214/882179.html"
-            },
-            {
-              "name": "メディアIR",
-              "url": "https://www.media-ir.com/news/?p=191363"
-            },
-            {
-              "name": "共同通信（デイリースポーツ）",
-              "url": "https://daily.co.jp/society/economics/2026/12/14/0021135456.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-14T15:38:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-14-1604-01",
-          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21135462.jpg",
-          "importance": 3
-        },
-        {
-          "category": "tech",
-          "title": "Microsoft Azureの大規模障害、約11時間で復旧　ストレージ管理ソフトのメモリ破損が一因、根本原因は調査中",
-          "summary": "ITmedia NEWSによると、日本時間14日午前2時20分ごろから続いていたMicrosoft Azureの大規模障害は、午後1時30分に復旧しました。障害は約11時間10分続き、複数のリージョンでストレージサービス「Azure Storage」の基盤の一部が使えなくなり、これに依存する仮想マシンやデータベースなどにも影響が出ました。\n\nMicrosoftは、Azure Storageのサーバを管理する「Host Agent（RDAgent）」のメモリ破損が一因だと説明しています。引き金となった処理は特定して止めましたが、どの変更がメモリ破損を起こしたかは調査中で、初期調査ではサイバー攻撃を示す証拠は見つかっていないとしています。完全復旧から72時間以内に暫定の事後報告書を公開する予定です。",
-          "sources": [
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/"
-            },
-            {
-              "name": "ITPro",
-              "url": "https://www.itpro.com/workplace-technology/microsoft/microsoft-outage-what-we-know-so-far-as-agent-memory-corruption-sparks-lengthy-azure-storage-disruption"
-            }
-          ],
-          "publishedAt": "2026-12-14T15:16:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://cdn.mos.cms.futurecdn.net/ZumXBeY7CSrC287cDeWJWN-1200-80.jpg",
-          "id": "2026-12-14-1604-02",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "ホルムズ海峡を出たタンカーに飛翔体が命中し火災　英UKMTO、オマーン沖で負傷者なし　クウェートはドローン攻撃に対処",
-          "summary": "AFP通信によると、英国の海上安全機関UKMTOは14日、ホルムズ海峡を出ようとしていたタンカーの右舷に正体不明の飛翔体が命中し、火災が起きたと発表しました。現場はオマーンのリマの北東約20キロで、負傷者は出ていません。UKMTOは船名や飛翔体の種類を明らかにしていません。\n\nまた、クウェート軍は防空部隊が「敵対的な」ドローン攻撃に対処していると発表しましたが、ドローンの発射元や迎撃の有無は明らかにしていません。イラン革命防衛隊はタンカー5隻が機雷に触れたと主張しており、米中央軍は主要航路に機雷はないとしてこれを否定しています。",
-          "sources": [
-            {
-              "name": "AFP（Arab News配信）",
-              "url": "https://www.arabnews.pk/middle-east/tanker-struck-in-hormuz-as-kuwait-responds-to-hostile-drone-attacks-3009915"
-            },
-            {
-              "name": "24 News HD（AFP）",
-              "url": "https://www.24newshd.tv/14-Dec-2026/tanker-struck-strait-hormuz"
-            },
-            {
-              "name": "Arab Times",
-              "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-off-oman-coast/"
-            }
-          ],
-          "publishedAt": "2026-12-14T12:05:00+09:00",
-          "topics": [
-            "security",
-            "energy"
-          ],
-          "storyId": "iran-war-hormuz-oil",
-          "id": "2026-12-14-1604-03",
-          "imageUrl": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/14/thumbs/400x400/153874.jpg",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "今年の漢字は「嵐」　嵐の活動終了や豪雨・台風、物価高を反映　2位は「高」、3位は「雨」",
-          "summary": "日本漢字能力検定協会は14日、2026年の世相を表す「今年の漢字」に「嵐」が選ばれたと発表しました。京都・清水寺で森清範貫主が「嵐」の字を書き上げました。リセマムによると、応募総数は21万8570票で、「嵐」は4万5473票（20.80%）を集めました。\n\n選ばれた理由として、アイドルグループ「嵐」が約26年半の活動を終えたことや、大雨や台風などの自然災害、物価高による家計の圧迫、ミラノ・コルティナ冬季五輪での「りくりゅう」ペアの活躍などが挙げられました。2位は物価高や株高を反映した「高」（1万7076票）、3位は台風や線状降水帯による水害などの「雨」（1万1606票）でした。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91083"
-            },
-            {
-              "name": "リセマム",
-              "url": "https://resemom.jp/article/2026/12/14/88662.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T13:36:00+09:00",
-          "topics": [
-            "culture"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91083/20261214de91083_E0000272180_1_l.jpg",
-          "id": "2026-12-14-1604-04",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-1556",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T15:56:02+09:00",
-      "articles": [
-        {
-          "id": "2026-12-14-1556-01",
-          "category": "tech",
-          "title": "日揮、工場屋根でフィルム型太陽電池の施工法を実証",
-          "summary": "NEDOと日揮ホールディングスは14日、IHI横浜事業所で軽量なフィルム型太陽電池の取り付け方法を検証していると発表した。実証は11月に始まり、約100平方メートルの屋根を使って施工性や耐久性、撤去のしやすさを2027年3月まで調べる。試験では作業員1人あたり1日約150平方メートル相当の施工速度を達成したという。",
-          "publishedAt": "2026-12-14T10:10:00+09:00",
-          "topics": [
-            "energy",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "NEDO",
-              "url": "https://www.nedo.go.jp/news/press/AA5_101989.html"
-            },
-            {
-              "name": "日揮ホールディングス",
-              "url": "https://prtimes.jp/main/html/rd/p/000000358.000065135.html"
-            }
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13188,6 +13146,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
+      "category": "markets",
+      "updatedAt": "2026-12-17T15:30:00+09:00",
+      "articleCount": 13,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
       "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。14時時点の復旧進捗は10％で、一部の表示不具合に対応している。全サーバーの復旧完了時刻は未定。",
@@ -13195,15 +13162,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-17T14:00:00+09:00",
       "articleCount": 4
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
-      "category": "markets",
-      "updatedAt": "2026-12-17T11:46:00+09:00",
-      "articleCount": 13,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "gsdf-matsumoto-private-training",
@@ -13228,7 +13186,7 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は16日、海峡でタンカー4隻が爆発・炎上したと発表し、通航管理の「新たな段階」を主張しましたが、ロイターは確認できていないとしています。同じ日にはイラク・バスラ港の近くでもタンカーが無人機に攻撃されました。",
       "category": "world",
       "updatedAt": "2026-12-17T03:41:00+09:00",
-      "articleCount": 5,
+      "articleCount": 4,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
