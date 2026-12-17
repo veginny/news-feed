@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T23:34:42+09:00",
+  "updatedAt": "2026-12-18T00:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "markets": "",
+      "highlight": "米上院、AI半導体の対中輸出管理を検証　ラトニック商務長官が公聴会で証言",
+      "articles": [
+        {
+          "id": "2026-12-18-0000-01",
+          "category": "tech",
+          "title": "米上院、AI半導体の対中輸出管理を検証　ラトニック商務長官が公聴会で証言",
+          "summary": "米上院銀行委員会は17日、先端AI半導体の対中輸出を巡り、商務省が規制をどう運用してきたかを検証する公聴会を開いた。共和党のティム・スコット委員長は、規制対象のエヌビディア製半導体が中国側に渡った疑いについて、商務省がいつ把握したのかをラトニック商務長官にただした。民主党のエリザベス・ウォーレン議員は、輸出許可の判断や違反への対応を批判した。\n\nラトニック氏は、現政権は前政権より厳しく規制を執行してきたと反論し、輸出許可は関係省庁で審査したと説明した。公聴会で問われたのは既存規制の執行で、委員会が新たな輸出規制を決めたわけではない。\n\n資料写真：米商務長官の公式肖像（2025年、米商務省、パブリックドメイン、加工なし）",
+          "sources": [
+            {
+              "name": "米上院銀行委員会（公聴会）",
+              "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+            },
+            {
+              "name": "TIME",
+              "url": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:42:51Z",
+          "topics": [
+            "ai",
+            "tech",
+            "semiconductors"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-2330",
       "edition": "update",
@@ -12437,251 +12475,6 @@
       ]
     },
     {
-      "id": "2026-12-15-0000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T00:00:00+09:00",
-      "markets": "",
-      "highlight": "ふるさと納税の仲介手数料、政府・与党が2029年度までに上限3％案",
-      "articles": [
-        {
-          "id": "2026-12-15-0000-01",
-          "category": "domestic",
-          "title": "ふるさと納税の仲介手数料、政府・与党が2029年度までに上限3％案",
-          "summary": "政府・与党は、ふるさと納税の仲介サイトに自治体が支払う手数料について、上限を設ける方向で最終調整に入った。共同通信によると、上限を9％、6％、3％と段階的に下げ、2029年度までに3％とする案だ。仲介サイト経由の2025年度の寄付総額に対し、自治体が支払った手数料は11.5％だった。\n\n上限を超える分を寄付者が負担することを認める案もある。与党は2027年度税制改正大綱への反映を目指しており、制度改正はまだ決まっていない。\n\n資料写真：東京・永田町の自民党本部（2024年撮影）。Lombroso／CC BY-SA 4.0（縮小のみ）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068615"
-            },
-            {
-              "name": "財務省・財政制度等審議会（制度見直しの背景）",
-              "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_fiscal_system/report/zaiseia20261120/05.pdf#page=21"
-            },
-            {
-              "name": "写真：Lombroso（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Liberal_Democratic_Party_(Japan),_2024-09-15_(1).jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg/960px-Headquarters_of_Liberal_Democratic_Party_%28Japan%29%2C_2024-09-15_%281%29.jpg",
-          "publishedAt": "2026-12-14T21:17:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-15-0000-02",
-          "category": "world",
-          "title": "中国・甘粛地震、被災地の道路が復旧　省内の負傷者142人に",
-          "summary": "中国甘粛省会寧県で起きたマグニチュード5.8の地震で、地元当局は14日、被災地域の道路がすべて通行できるようになったと発表した。新華社によると、電力と通信もおおむね復旧した。甘粛省内の負傷者は142人に増え、死者は同省の60人と隣接する寧夏回族自治区の2人を合わせて62人となった。現地では被災住民の避難先の確保や、冬を越すための物資の手配が進められている。",
-          "sources": [
-            {
-              "name": "新華社（道路・電力の復旧）",
-              "url": "https://www.xinhuanet.com/politics/20261214/3c77f5d826c04b49b05578f5f4efc18e/c.html"
-            },
-            {
-              "name": "新華社（両地域の死者数）",
-              "url": "https://www1.xinhuanet.com/politics/20261214/778003158ad444fc992cd0c4a71494fa/c.html"
-            },
-            {
-              "name": "聯合早報",
-              "url": "https://www.zaobao.com.sg/news/china/story20261214-10153802"
-            }
-          ],
-          "publishedAt": "2026-12-14T22:01:01+09:00",
-          "topics": [
-            "china",
-            "disaster"
-          ],
-          "storyId": "gansu-earthquake-dec-2026",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-15-0000-03",
-          "category": "business",
-          "title": "米USAレアアース、3億ドルの新株発行で機関投資家と合意",
-          "summary": "米USAレアアースは14日、機関投資家に普通株約5540万株を販売する契約を結んだと発表した。発行価格は1株5.42ドルで、費用を差し引く前の調達額は約3億ドルとなる。発行手続きは通常の条件を満たせば15日前後に完了する見込みで、14日の時点では資金調達は完了していない。会社は事業拡大や成長投資、一般事業資金に充てるとしている。",
-          "sources": [
-            {
-              "name": "USA Rare Earth",
-              "url": "https://www.globenewswire.com/news-release/2026/12/14/3420750/0/en/usa-rare-earth-announces-equity-offering-of-300-0-million.html"
-            },
-            {
-              "name": "米証券取引委員会への提出書類",
-              "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026129151/ea0315374-8k_usarare.htm"
-            }
-          ],
-          "publishedAt": "2026-12-14T23:00:00+09:00",
-          "topics": [
-            "stocks",
-            "us"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-15-0000-04",
-          "category": "tech",
-          "title": "イスラエルのQTREX、極低温向け量子機器の製造基盤を商用化",
-          "summary": "イスラエルのQTREX Quantumは14日、量子機器向け部品の製造基盤「Quantum Monolith Platform」の商用提供を始めたと発表した。同社によると、導体、遮蔽層、絶縁材料を一体で作るため、複数の基板を貼り合わせる工程が不要になる。量子コンピューターの接続部品に加え、量子センサーや量子状態を制御・読み出すモジュールを用途に挙げている。今回の発表は製造基盤の商用化で、量子コンピューター本体の発売ではない。",
-          "sources": [
-            {
-              "name": "QTREX Quantum",
-              "url": "https://www.globenewswire.com/news-release/2026/12/14/3420751/0/en/qtrex-launches-the-quantum-monolith-platform-qmp-for-active-quantum-devices-and-integrated-cryogenic-modules.html"
-            },
-            {
-              "name": "米SEC・製造技術の既報資料",
-              "url": "https://www.sec.gov/Archives/edgar/data/1837493/000118518526002558/qtrexex99-1.htm"
-            }
-          ],
-          "publishedAt": "2026-12-14T23:00:00+09:00",
-          "topics": [
-            "science",
-            "tech"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-15-0000-05",
-          "category": "world",
-          "title": "米カリフォルニア州、幹細胞・遺伝子治療の初期開発に研究助成を新設",
-          "summary": "米カリフォルニア州の再生医療研究機関CIRMは14日、幹細胞治療や遺伝子治療の初期開発に向けた新たな助成計画を承認したと発表した。研究で見つかった候補を、ヒトでの試験に入る前の開発段階へ進める取り組みを支援する。治療標的などを探す基礎研究と、既存の非臨床開発支援との間を埋める制度だ。初回の申請受け付けは2027年春に始める予定で、採択はまだ行われていない。",
-          "sources": [
-            {
-              "name": "カリフォルニア再生医療研究機関（発表）",
-              "url": "https://www.globenewswire.com/news-release/2026/12/14/3420731/0/en/cirm-approves-plans-for-early-development-research-awards.html"
-            },
-            {
-              "name": "CIRM理事会・会議資料",
-              "url": "https://www.cirm.ca.gov/agendas/december-10-icoc-ars-meeting/"
-            }
-          ],
-          "publishedAt": "2026-12-14T23:00:00+09:00",
-          "topics": [
-            "science",
-            "us",
-            "health"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-2345",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T23:45:00+09:00",
-      "markets": "米国株は14日、ダウ平均・S&P500・ナスダック総合がそろって小幅高で取引を始めました。",
-      "highlight": "ロシア国防省、西方教会のクリスマスに合わせ12月24〜26日もウクライナで停戦へ",
-      "articles": [
-        {
-          "category": "world",
-          "title": "ロシア国防省、西方教会のクリスマスに合わせ12月24〜26日もウクライナで停戦へ　年末年始・正教会のクリスマスに続き",
-          "summary": "ロシア国防省は14日、西方教会のクリスマスに合わせて、モスクワ時間の12月24日午前0時1分から26日午前0時1分までウクライナとの停戦を守ると発表しました。ロイター通信が伝えました。年末年始（12月31日〜1月2日）とロシア正教会のクリスマス（1月6日〜8日）の停戦に加わる形で、米国はこうした祝日の停戦を支持しています。\n\nただ、トランプ大統領が主導する和平の取り組みは行き詰まっており、ウクライナはロシアの製油所を、ロシアはウクライナ各地の都市を攻撃するなど、双方が攻撃を強めています。これまでの一時停戦は、双方が相手の違反を非難し合うなど成果はまちまちでした。ロシア外務省は同じ14日、凍結されたロシア資産をウクライナ支援に使うとする欧州委員会の発言をめぐってモスクワ駐在のEU大使を呼び、「容認できない」と伝えました。",
-          "sources": [
-            {
-              "name": "ロイター（MIX-FM掲載）",
-              "url": "https://mymixfm.com/2026/12/14/russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25/"
-            },
-            {
-              "name": "The Jerusalem Post",
-              "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-918155"
-            },
-            {
-              "name": "ロイター（MIX-FM掲載）",
-              "url": "https://mymixfm.com/2026/12/14/russia-summons-eu-envoy-over-plans-to-pass-frozen-assets-to-ukraine/"
-            }
-          ],
-          "publishedAt": "2026-12-14T22:16:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T131638Z_1_LYNXNPEMBD17A_RTROPTP_3_CHRISTMAS-SEASON-UKRAINE.JPG",
-          "id": "2026-12-14-2345-01",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "政府、核融合発電の実用化へ来年度から5年間で最大1兆円を投資へ　技術開発と実証炉の建設に",
-          "summary": "政府は、核融合発電の実用化に向けて、来年度から5年間で最大1兆円を投資する方針です。NHKが14日夜に報じました。資金は技術開発や、発電を実証する施設の建設に充てるとしています。\n\n政府が7月に決めた核融合エネルギーの官民投資ロードマップは、2030年代に「世界に先駆けて発電実証を達成する」ことを目標に掲げています。ロードマップでは、2040年度までの研究開発と実証にかかる費用を、発電実証プラント1基を前提に3.1兆円と見積もっています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91509"
-            },
-            {
-              "name": "内閣府（核融合エネルギー官民投資ロードマップ）",
-              "url": "https://www8.cao.go.jp/cstp/fusion/260721_roadmap.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-14T22:26:00+09:00",
-          "topics": [
-            "energy",
-            "science",
-            "politics"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91509/20261214de91509_E0000274863_1_l.jpg",
-          "id": "2026-12-14-2345-02",
-          "importance": 2
-        },
-        {
-          "category": "tech",
-          "title": "ひとまいる、「カクヤスネットショッピング」で129万アカウントの個人情報が漏えい　ECサイトに不正アクセス",
-          "summary": "酒類販売のひとまいるは14日、運営する通販サイト「カクヤスネットショッピング by ひとまいる」が不正アクセスを受け、129万1116アカウント分の氏名、生年月日、性別、住所、電話番号、メールアドレスが漏えいしたと発表しました。不正アクセスは11日午後8時40分から10時47分にかけてあり、顧客情報を管理するシステムのプログラムの不具合を第三者に突かれたとしています。\n\nパスワードやクレジットカード、銀行口座の情報は漏えいしていないということです。同社は攻撃元を遮断し、個人情報保護委員会への報告と警察への相談・届け出を進めるとしています。16日までに対象の顧客へメールで個別に知らせ、18日午前9時に専用の問い合わせ窓口を開く予定で、偽のメールやSMSなどへの注意も呼びかけています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91511"
-            },
-            {
-              "name": "ひとまいる（開示資料）",
-              "url": "https://japanir.jp/wp-content/uploads/2026/12/7686-20261214-01.pdf"
-            },
-            {
-              "name": "SmartScope",
-              "url": "https://smartscope.blog/blog/kakuyasu-net-shopping-hitomile-1-291-116-accounts-2026"
-            }
-          ],
-          "publishedAt": "2026-12-14T21:33:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "id": "2026-12-14-2345-03",
-          "importance": 1
-        },
-        {
-          "category": "business",
-          "title": "米ブリストル・マイヤーズ、J&Jと開発の抗血栓薬ミルベキシアンが脳卒中の再発予防で治験失敗　株価は9％超下落",
-          "summary": "米製薬大手ブリストル・マイヤーズ スクイブ（BMS）は14日、米ジョンソン・エンド・ジョンソン（J&J）と共同開発する抗血栓薬候補「ミルベキシアン」が、脳卒中や一過性脳虚血発作を最近起こした患者を対象とする後期臨床試験で、再発予防の効果がプラセボを上回らなかったと発表しました。BMS株は取引開始前に7％超下がり、14日の取引では9％を超える下落となっています。\n\nBMSは、2028年に特許が切れる抗血栓薬「エリキュース」（2025年の売上高は144億4000万ドルで全体の約3割）の後継として期待していました。ミルベキシアンは2025年11月にも急性冠症候群の治験が打ち切られており、STATは今回を2度目の大きなつまずきとしています。心房細動を対象とする別の治験は続いており、結果は2027年1〜3月期に出る見通しです。",
-          "sources": [
-            {
-              "name": "ロイター（KELO掲載）",
-              "url": "https://kelo.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial/"
-            },
-            {
-              "name": "STAT",
-              "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial/"
-            },
-            {
-              "name": "24/7 Wall St.",
-              "url": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/"
-            }
-          ],
-          "publishedAt": "2026-12-14T21:06:00+09:00",
-          "topics": [
-            "stocks",
-            "us",
-            "health"
-          ],
-          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/14/2026-12-14T120641Z_1_LYNXNPEMBD12X_RTROPTP_3_HALIA-M-A-BRISTOL-MYERS.JPG",
-          "id": "2026-12-14-2345-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12978,7 +12771,7 @@
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日と16日、米国の仲介で侵攻後最大の捕虜交換を行い、ウクライナ側に計1002人が戻ったほか、年内に約700人の追加交換で暫定合意したとされています。一方、15日夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。",
       "category": "world",
       "updatedAt": "2026-12-16T22:35:00+09:00",
-      "articleCount": 7,
+      "articleCount": 6,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -13043,15 +12836,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
       "articleCount": 2,
       "updatedAt": "2026-12-15T11:22:00+09:00"
-    },
-    {
-      "id": "gansu-earthquake-dec-2026",
-      "title": "中国・甘粛省の地震と捜索・被災者支援",
-      "summary": "中国甘粛省会寧県で発生したマグニチュード5.8の地震で、甘粛省と寧夏回族自治区で合わせて62人が死亡した。甘粛省の被災地域では道路が通行可能となり、電力・通信もおおむね復旧した。被災者の生活支援が続いている。",
-      "category": "world",
-      "updatedAt": "2026-12-14T22:01:01+09:00",
-      "articleCount": 1,
-      "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
     },
     {
       "id": "us-stopgap-budget",
