@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T10:45:00+09:00",
+  "updatedAt": "2026-12-17T11:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T11:00:00+09:00",
+      "markets": "",
+      "highlight": "お名前.comとConoHa WING、停止していたWeb表示を順次再開",
+      "articles": [
+        {
+          "id": "2026-12-17-1100-01",
+          "category": "tech",
+          "importance": 1,
+          "title": "お名前.comとConoHa WING、停止していたWeb表示を順次再開",
+          "summary": "GMOインターネットは17日午前8時から、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を順次再開した。第三者による不正アクセスを受け、両サービスは13日から停止していた。10時時点で全サーバーの復旧時刻は未定で、利用者にはサーバーごとに再開をメールで知らせる。\n\nメールの送受信は14日夜に再開済みで、利用者がサーバーに保存していた情報へのアクセスの有無は引き続き調査中という。次の進捗報告は17日14時を予定している。\n\n資料写真：GMOインターネットのグループ本社が入るセルリアンタワー（2023年撮影、Syced／CC0 1.0、加工なし）。",
+          "publishedAt": "2026-12-17T08:00:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "sources": [
+            {
+              "name": "GMOインターネット（定期報告）",
+              "url": "https://internet.gmo/info/news/6"
+            },
+            {
+              "name": "ASCII.jp",
+              "url": "https://ascii.jp/elem/000/004/461/4461722/"
+            },
+            {
+              "name": "資料写真・ライセンス",
+              "url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+            }
+          ],
+          "storyId": "gmo-hosting-outage-dec-2026"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1045",
       "edition": "update",
@@ -12957,6 +12995,15 @@
   ],
   "stories": [
     {
+      "id": "gmo-hosting-outage-dec-2026",
+      "title": "GMOのレンタルサーバー停止と復旧状況",
+      "summary": "GMOインターネットは不正アクセスを受けて停止していた「お名前.com レンタルサーバー」と「ConoHa WING」で、17日午前8時からWeb表示を順次再開した。全サーバーの復旧時期は未定で、利用者がサーバーに保存していた情報へのアクセスの有無は調査が続いている。",
+      "category": "tech",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+      "updatedAt": "2026-12-17T08:00:00+09:00",
+      "articleCount": 3
+    },
+    {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
@@ -13080,15 +13127,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
       "articleCount": 2,
       "updatedAt": "2026-12-15T11:22:00+09:00"
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」は、12月15日夕方から順次再開する予定。GMOインターネットは利用者のデータが第三者にアクセスされたかを調べている。\n\n資料写真：同社本社が入るセルリアンタワー（2023年、Syced／CC0）。",
-      "category": "tech",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-15T05:30:00+09:00",
-      "articleCount": 2
     },
     {
       "id": "gansu-earthquake-dec-2026",
