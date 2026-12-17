@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T18:36:20+09:00",
+  "updatedAt": "2026-12-17T19:36:39+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,104 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1930",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T19:30:00+09:00",
+      "highlight": "グテーレス国連事務総長が最後の記者会見　「戦争が当たり前になりつつある」",
+      "articles": [
+        {
+          "id": "2026-12-17-1930-01",
+          "category": "world",
+          "title": "グテーレス国連事務総長が最後の記者会見　「戦争が当たり前になりつつある」",
+          "summary": "国連のグテーレス事務総長は米国時間16日、ニューヨークの国連本部で、任期中最後となる記者会見を開きました。ロイターによると、グテーレス氏は「戦争が当たり前のことになりつつあり、最後の手段であるべきものが最初の選択肢になっている」と述べ、名指しは避けながら、安全保障理事会の一部の理事国が戦争を始めていると批判しました。ANNによると、平和を進める最も確かな方法は戦争を始めず、対話で解決し、国際法を守ることだと訴えました。\n\nグテーレス氏は12月31日で2期10年の任期を終えます。ロイターによると、ウクライナについて「ウクライナの分割を仲介することはできない」とも述べました。後任選びでは、安保理が16日に11回目の非公式投票を行いましたが、まだ決まっていません。ANNによると、グテーレス氏は後任が決まらない場合は暫定の事務総長が選ばれるとの見方を示し、その期間ができるだけ短くなることを望むと述べました。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17141953"
+            },
+            {
+              "name": "The Star（ロイター）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/17/departing-un-chief-guterres-blames-big-powers-for-war-ridden-world"
+            }
+          ],
+          "publishedAt": "2026-12-17T18:39:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/17/4265671.jpg"
+        },
+        {
+          "id": "2026-12-17-1930-02",
+          "category": "tech",
+          "title": "ソニー銀行に不正アクセス、顧客121人の氏名・住所・口座番号が漏えい",
+          "summary": "ソニー銀行は17日、ウェブサイト上の一部のアプリケーションで、顧客情報を照会する機能に外部から不正アクセスがあり、顧客121人の漢字氏名、住所、店番、口座番号が漏えいしたと発表しました。15日にサイトの異常を検知して調査を始め、ログの確認で外部からの不正アクセスと確認したということです。パスワードやデビットカード番号、本人確認書類は含まれていないとしています。\n\nソニー銀行によると、問題のアプリケーションはすでに修正し、今回の件に関係する不正な取引や、漏えいした情報がネット上で公開・拡散されたことは確認されていません。インターネットバンキングのサービスや取引には影響がないとしています。対象の顧客には個別に連絡するということです。ITmedia NEWSも報じました。",
+          "sources": [
+            {
+              "name": "ソニー銀行（発表）",
+              "url": "https://sonybank.jp/info/2026/1217-02.html"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004153/"
+            }
+          ],
+          "publishedAt": "2026-12-17T18:39:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004153/10015124/2048"
+        },
+        {
+          "id": "2026-12-17-1930-03",
+          "category": "business",
+          "title": "バッファロー、外付けSSD30機種を値下げ　下げ幅は最大60.1％",
+          "summary": "周辺機器メーカーのバッファローは16日、外付けSSD30機種とカードリーダー・ライター3機種の価格を同日から改定し、値下げすると発表しました。希望小売価格のある外付けSSD18機種は0.9〜58.4％、オープン価格の外付けSSD12機種は7.0〜60.1％、カードリーダー・ライター3機種は5.3〜10.7％下げます。\n\nITmedia NEWSによると、バッファローは1月以降、個人向け・法人向けのHDDやSSDを1〜3カ月ごとに値上げしてきました。今回の値下げについて同社はITmedia NEWSに、最近の調達環境の変化に加え、コスト削減や在庫管理の徹底などを続けた結果、販売価格を見直す余地が生まれたと説明しています。",
+          "sources": [
+            {
+              "name": "バッファロー（価格改定のお知らせ）",
+              "url": "https://www.buffalo.jp/press/detail/20261216-02.html"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/"
+            }
+          ],
+          "publishedAt": "2026-12-17T19:03:00+09:00",
+          "topics": [
+            "semiconductors",
+            "tech"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004155/10015134/2048"
+        },
+        {
+          "id": "2026-12-17-1930-04",
+          "category": "domestic",
+          "title": "新海誠監督の新作アニメ映画は「窓」　2027年公開、ヒロインの声は稲垣来泉さん",
+          "summary": "新海誠監督の新作アニメ映画のタイトルが「窓」に決まり、2027年に公開されることが17日、東京で開かれた製作発表会見で明らかになりました。新海監督が原作・脚本・監督を務め、2022年の「すずめの戸締まり」以来の新作です。ヒロインのイナホの声は、およそ1400人が参加したオーディションで選ばれた15歳の稲垣来泉さんが演じます。\n\n映画.comとAV Watchによると、物語は幼いころに母親を亡くし、父親に育てられた少女イナホが主人公で、古いラジオから流れる音楽が若い登場人物たちを動かしていくということです。AV Watchによると、アニメーション制作はコミックス・ウェーブ・フィルム、配給は東宝です。",
+          "sources": [
+            {
+              "name": "映画.com",
+              "url": "https://eiga.com/news/20261217/16/"
+            },
+            {
+              "name": "AV Watch",
+              "url": "https://av.watch.impress.co.jp/docs/news/2165672.html"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:46:00+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 1,
+          "imageUrl": "https://media.eiga.com/images/buzz/131394/af9cb428dd7ba3c5.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1830",
       "edition": "update",
@@ -12811,127 +12909,6 @@
       ]
     },
     {
-      "id": "2026-12-14-1904",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T19:04:02+09:00",
-      "markets": "",
-      "highlight": "日本プロサッカー選手会が30周年、都内で記念式典",
-      "articles": [
-        {
-          "id": "2026-12-14-1904-01",
-          "category": "domestic",
-          "title": "日本プロサッカー選手会が30周年、都内で記念式典",
-          "summary": "日本プロサッカー選手会は14日、設立30周年の記念式典を東京都内で開いた。共同通信によると、吉田麻也会長や歴代会長、現役選手ら約200人が出席した。\n\n選手会は1996年に設立された。選手に関わるルールづくりや社会貢献活動に取り組んでいる。\n\n写真：吉田麻也会長（2018年撮影、式典当日ではありません）。撮影：Светлана Бекетова／CC BY-SA 3.0／加工なし。",
-          "publishedAt": "2026-12-14T17:55:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068549"
-            },
-            {
-              "name": "日本プロサッカー選手会",
-              "url": "https://www.j-pfa.or.jp/about/"
-            },
-            {
-              "name": "写真の出典（Wikimedia Commons）",
-              "url": "https://commons.wikimedia.org/wiki/File:Maya_Yoshida_2018.jpg"
-            },
-            {
-              "name": "写真のライセンス",
-              "url": "https://creativecommons.org/licenses/by-sa/3.0/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Maya_Yoshida_2018.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-1839",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T18:39:00+09:00",
-      "markets": "日経平均は1118円高の5万8683円で大引け。ドル円は161円60銭近辺、欧州株は小幅高で始まる。",
-      "highlight": "小泉防衛相、陸自隊員の「私的な訓練」死亡事件で特別防衛監察を表明",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "小泉防衛相、陸自隊員の「私的な訓練」死亡事件で特別防衛監察を表明　全職員・隊員が対象、遺族とは11日に面会",
-          "summary": "陸上自衛隊弘前駐屯地に所属する25歳の隊員が、長野県で行われた「私的な訓練」と称する集まりに参加したあと死亡した事件を受けて、小泉防衛大臣は14日、実態を調べるため特別防衛監察を行うと明らかにしました。TBS NEWS DIGによると、小泉氏は「本日付で防衛省職員と自衛隊員の全員を対象とする特別防衛監察を実施することとしました」と述べ、特別防衛監察は今回で8例目になるということです。\n\n監察では、防衛省・自衛隊が何を把握し、どの段階で何ができたのかを調べ、報告や公表の判断も含めて組織的な課題を洗い出し、再発防止の仕組みを急いで作るとしています。小泉氏は、危険やその兆しが確認された場合は最終報告を待たずに隊員を守る措置をとるとし、今月11日に遺族と面会したことも明らかにしました。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://news.cube-soft.jp/article/4123601"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91212"
-            }
-          ],
-          "publishedAt": "2026-12-14T17:14:00+09:00",
-          "topics": [
-            "security",
-            "politics"
-          ],
-          "imageUrl": "https://news.cube-soft.jp/assets/out/images/jnn/3156127.jpg",
-          "id": "2026-12-14-1839-01",
-          "storyId": "gsdf-matsumoto-private-training",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "EUのカラス外交安全保障上級代表、イスラエルを「近く」訪問へ　アイゼンコット新政権との対話再開をめざす",
-          "summary": "EUのカラス外交安全保障上級代表は14日、イスラエルを「ごく近いうちに」訪問する考えを示しました。先週アイゼンコット首相の新政権が発足したことを受けたもので、前政権との間で冷え込んだ関係の立て直しをめざします。UAE紙ザ・ナショナルによると、カラス氏は夏以降、前政権とは接触がなく、新政権について「地域に変化をもたらす機会になる」と述べ、ガザの和平計画や入植者による暴力の問題などで前向きな兆しがあるとしました。\n\nDaily Beirutが伝えたイタリアの外交官の話では、まずEU・イスラエル連合協定に基づく分科会の再開を協議し、その後、閣僚級の連合理事会の開催を探るということです。14日にブリュッセルで開かれるEU外相理事会では、対ロシア制裁の第22弾や、仏スーパーの冷蔵設備へのサイバー攻撃をめぐるイラン関連の制裁が議題になる見通しです。",
-          "sources": [
-            {
-              "name": "The National",
-              "url": "https://www.thenationalnews.com/news/europe/2026/12/14/eu-foreign-affairs-chief-to-visit-israel-very-soon-in-attempt-to-mend-damaged-relations/"
-            },
-            {
-              "name": "Daily Beirut",
-              "url": "https://dailybeirut.com/en/world/eu-foreign-policy-chief-kallas-plans-israel-visit-amid-dialogue-push/"
-            }
-          ],
-          "publishedAt": "2026-12-14T17:45:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "storyId": "israel-new-government",
-          "imageUrl": "https://www.thenationalnews.com/resizer/v2/VN7WRHUUPC23A2Q3X5MDCHG27A.jpg?auth=1eebd082d412d866f3633afc0d754739fed55809ba1f53ba9fde3fc131ccd195&smart=true&width=1200&height=630",
-          "id": "2026-12-14-1839-02",
-          "importance": 1
-        },
-        {
-          "category": "markets",
-          "title": "欧州株、2週間ぶり安値から小幅反発して始まる　今週はECB・英中銀・日銀の会合が集中",
-          "summary": "14日の欧州株式市場は、2週間ぶりの安値から小幅に反発して始まりました。Investing.comによると、STOXX600は0.1〜0.2%高、独DAXは0.42%高、仏CAC40は0.3%高で、英FTSE100はほぼ横ばいでした。みんかぶによると、取引開始時点では英FT指数が0.05%高、独DAX指数が0.25%高でした。\n\n今週はECB、英中銀、日銀の会合が続き、Investing.comは3行とも0.25%の利上げが見込まれ、ECBと日銀はほぼ確実視される一方、英中銀の判断はきっ抗していると伝えています。ハイテク株は割高感から売りが出やすく、今週のオラクルとマイクロンの決算がAI投資の行方を占う材料として注目されています。",
-          "sources": [
-            {
-              "name": "Investing.com",
-              "url": "https://jp.investing.com/news/stock-market-news/article-1788804"
-            },
-            {
-              "name": "みんかぶ",
-              "url": "https://fx.minkabu.jp/news/387049"
-            }
-          ],
-          "publishedAt": "2026-12-14T17:10:00+09:00",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-14-1839-03",
-          "imageUrl": "https://content-media.investing.com/news/moved_LYNXMPEHA40IP_L.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13175,7 +13152,7 @@
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
       "category": "markets",
       "updatedAt": "2026-12-17T15:30:00+09:00",
-      "articleCount": 13,
+      "articleCount": 12,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -13184,7 +13161,7 @@
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
       "category": "domestic",
       "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
@@ -13246,7 +13223,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を決め、EUとの関係修復も進めています。一方、新政権に反対する右派の抗議ではアラブ系市民への暴力が起き、アイゼンコット首相は16日、厳しく取り締まると表明しました。",
       "category": "world",
       "updatedAt": "2026-12-16T17:00:00+09:00",
-      "articleCount": 4,
+      "articleCount": 3,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
