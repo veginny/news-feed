@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:06:10+09:00",
+  "updatedAt": "2026-12-17T22:37:14+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,81 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-2230",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T22:30:00+09:00",
+      "markets": "欧州中央銀行が中銀預金金利を2.75％に引き上げ（23日から適用）",
+      "highlight": "欧州中銀が今年3回目の利上げ　預金金利2.75％に、エネルギー高に対応",
+      "articles": [
+        {
+          "id": "2026-12-17-2230-01",
+          "category": "markets",
+          "title": "欧州中銀が今年3回目の利上げ　預金金利2.75％に、エネルギー高に対応",
+          "summary": "欧州中央銀行（ECB）は17日（日本時間同日夜）の理事会で、中銀預金金利を0.25％引き上げて2.75％にすると決めました。利上げは今年3回目で、9月以来2会合ぶりです。新しい金利は23日から適用されます。中東情勢を受けたエネルギー価格の上昇が続いていることへの対応だと、共同通信が報じました。\n\nユーロ圏の11月のインフレ率は前年同月比3.7％で、前月から下がったものの、目標の2％を大きく上回っています。ECBは6月に2年9カ月ぶりの利上げに踏み切り、9月にも引き上げていました。AP通信によると、ラガルド総裁にとっては2月4日の会合が総裁として最後になる予定で、後任にはスペインのデコス氏が決まっています（共同、AP通信）。",
+          "sources": [
+            {
+              "name": "共同通信（OANDA）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701002242/"
+            },
+            {
+              "name": "AP通信（WSLS）",
+              "url": "https://www.wsls.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/"
+            }
+          ],
+          "publishedAt": "2026-12-17T22:26:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/RHDYIZSXDBAMNDQJTRTZCGLYNI.jpg?api_key=wsls_8c3a4bc35af7684e"
+        },
+        {
+          "id": "2026-12-17-2230-02",
+          "category": "tech",
+          "title": "SBI子会社の地銀向けアプリ基盤に不正アクセス　口座番号など顧客情報が漏えい",
+          "summary": "SBIホールディングスの子会社SBIネオバンキングシステムは、地方銀行に提供しているバンキングアプリのシステムが不正アクセスを受け、利用者の氏名やメールアドレス、口座番号などが漏えいしたと発表しました。NHKは、一部の振込先の情報も漏えいした可能性があると報じています。\n\n共同通信によると、影響は愛媛銀行、宮崎銀行、山口フィナンシャルグループ（山口銀行、もみじ銀行、北九州銀行）などに及んでいます。不正アクセスは16日に検知され、資金が外部に流出した被害は確認されていないということです（共同、NHK）。",
+          "sources": [
+            {
+              "name": "共同通信（OANDA）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701002201/"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93179"
+            }
+          ],
+          "publishedAt": "2026-12-17T21:44:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-17-2230-03",
+          "category": "business",
+          "title": "日立・東芝、台湾高速鉄道から新幹線型車両12編成を追加受注　約1240億円",
+          "summary": "日立製作所と東芝の企業連合は17日、台湾高速鉄道と、東海道新幹線のN700Sをもとにした新型車両「N700ST」12編成（144両）を追加で納入する契約を結んだと発表しました。契約額は約1240億円で、2028年から順次納入する予定です。\n\n両社は2023年5月にも12編成の契約を結んでおり、今回と合わせて24編成になります。1編成目は2026年7月に日立の笠戸事業所から出荷されました。台湾高速鉄道は利用者が想定を上回るペースで増えているため車両を増やし、輸送力を7割余り高める計画だと、ANNが報じました（ANN、マイナビニュース）。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17142275"
+            },
+            {
+              "name": "マイナビニュース",
+              "url": "https://news.mynavi.jp/article/20261217-5560610/"
+            }
+          ],
+          "publishedAt": "2026-12-17T18:30:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "importance": 1,
+          "imageUrl": "https://news.mynavi.jp/article/20261217-5560610/ogp_images/ogp.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-2206",
       "edition": "update",
