@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T02:03:20+09:00",
+  "updatedAt": "2026-12-18T02:35:17+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,68 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0230",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T02:30:00+09:00",
+      "highlight": "米議会、中国車の販売・製造を15年間禁じる法案を可決　トランプ氏の署名待ち",
+      "articles": [
+        {
+          "id": "2026-12-18-0230-01",
+          "category": "world",
+          "title": "米議会、中国車の販売・製造を15年間禁じる法案を可決　トランプ氏の署名待ち",
+          "summary": "米下院は現地時間17日、中国製の自動車の輸入・販売・米国内での製造を15年間禁じる「コネクテッド車両安全法」の修正案を可決しました。上院は16日に可決しており、法案はトランプ大統領の署名を待つ段階になったと、ブルームバーグ通信とUSAトゥデイが報じました。違反した場合は1台あたり最低150万ドル、または取引額の5倍の罰金が科されるとUSAトゥデイは伝えています。\n\n上院での修正で、中国資本の出資比率の上限は25％とされ、2030年からは20％に下がります。中国資本が約20％を持つメルセデス・ベンツへの影響を避けるため、ランド・ポール上院議員が求めた変更だと、ブルームバーグは伝えました。中国商務省は先週末に対抗措置を示唆し、GMなど米自動車メーカーを呼び出していたとしています。ホワイトハウスは署名するかどうかを明らかにしていないと、ヤフー・ファイナンスが報じています。",
+          "sources": [
+            {
+              "name": "ブルームバーグ（Claims Journal）",
+              "url": "https://www.claimsjournal.com/news/national/2026/12/17/341916.htm"
+            },
+            {
+              "name": "USAトゥデイ（Yahoo!ニュース）",
+              "url": "https://yahoo.com/news/politics/articles/house-senate-pass-15-chinese-170310687.html"
+            },
+            {
+              "name": "ヤフー・ファイナンス",
+              "url": "https://finance.yahoo.com/markets/stocks/article/house-follows-senate-in-passing-china-car-ban-bill-with-trumps-signature-the-last-hurdle-164528356.html"
+            }
+          ],
+          "publishedAt": "2026-12-18T01:17:00+09:00",
+          "topics": [
+            "mobility",
+            "politics",
+            "us",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.claimsjournal.com/app/uploads/2026/12/479121183-scaled.jpg"
+        },
+        {
+          "id": "2026-12-18-0230-02",
+          "category": "tech",
+          "title": "アマゾンとマイクロソフト、ホワイトハウスの「超知能」協定に参加へ　トランプ氏が署名を容認",
+          "summary": "トランプ大統領は、アマゾンとマイクロソフトがホワイトハウスの「超知能に関する協定」に署名することを認めたと、SNSのトゥルース・ソーシャルに投稿しました。「2つの偉大な米テクノロジー企業に、ほかの署名企業と同じ約束をすることを認めた」としています。フォックス・ビジネスが報じ、Quartzは両社が協定に加わったとするCNBCの報道を伝えました。\n\n協定は9月29日に公表された法的拘束力のない自主的な取り決めで、罰則や監督機関はありません。署名企業は、サイバーや生物・化学分野のリスクを監視する仕組み、社内の安全チーム、外部の評価機関による検証、取締役会レベルの監督を設けるとしています。当初の署名企業にはエヌビディア、メタ、OpenAIなどが含まれます。フォックス・ビジネスによると、アマゾンのデビッド・ザポルスキー氏は協定の考え方が「自社の取り組みに沿う」とし、マイクロソフトのブラッド・スミス社長は「協定の実行に取り組む」と述べました。",
+          "sources": [
+            {
+              "name": "フォックス・ビジネス",
+              "url": "https://www.foxbusiness.com/fox-news-tech/trump-says-amazon-microsoft-sign-white-house-super-intelligence-accord"
+            },
+            {
+              "name": "Quartz（CNBCの報道を引用）",
+              "url": "https://qz.com/amazon-microsoft-join-white-house-ai-safety-accord-121726"
+            }
+          ],
+          "publishedAt": "2026-12-17T21:28:00+09:00",
+          "topics": [
+            "ai",
+            "politics",
+            "us"
+          ],
+          "importance": 1,
+          "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-press-conference-g20-summit.jpg?ve=1&tl=1"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0203",
       "edition": "update",
