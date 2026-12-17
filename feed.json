@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T11:45:00+09:00",
+  "updatedAt": "2026-12-17T12:03:55+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1203",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T12:03:55+09:00",
+      "markets": "",
+      "highlight": "テンセントとアリババ、米国内のAI計算基盤の利用を検討と報道",
+      "articles": [
+        {
+          "id": "2026-12-17-1203-01",
+          "category": "tech",
+          "importance": 1,
+          "title": "テンセントとアリババ、米国内のAI計算基盤の利用を検討と報道",
+          "summary": "中国のテンセントとアリババが、米国内のデータセンターでAI向けの計算能力を借りることを検討したと、ロイターが関係者の話として報じた。米政府は11月、米国外のデータセンターが中国の顧客に提供できる計算能力を制限する規則を公表している。両社はロイターのコメント要請にすぐには応じなかった。\n\n米下院の中国特別委員会の委員長は商務長官に書簡を送り、米国内のデータセンターへの中国からの遠隔利用にも規制を広げる法案に議会が取り組んでいると伝えた。ウォール・ストリート・ジャーナルは、先端半導体の中国への不正流出について、商務省内で春の時点から警告が出ていたとも報じた。\n\n資料写真：米商務省が入るハーバート・C・フーバー・ビル東側（米一般調達局資料／Wikimedia Commons掲載、CC0 1.0、加工なし）。",
+          "publishedAt": "2026-12-17T09:05:32+09:00",
+          "topics": [
+            "tech",
+            "ai",
+            "semiconductors"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Eastern_facade_of_the_Herbert_C._Hoover_Commerce_Building.jpg",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/chinese-companies-hunt-access-ai-chips-cat-and-mouse-game-with-us-2026-12-17/"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db"
+            },
+            {
+              "name": "資料写真・ライセンス",
+              "url": "https://commons.wikimedia.org/wiki/File:Eastern_facade_of_the_Herbert_C._Hoover_Commerce_Building.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1145",
       "edition": "update",
