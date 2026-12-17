@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T22:37:14+09:00",
+  "updatedAt": "2026-12-17T23:07:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-2307",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T23:07:54+09:00",
+      "markets": "",
+      "highlight": "ESA、JAXAとの衛星レーザー通信協定の署名を承認　2027年予算は79億ユーロ",
+      "articles": [
+        {
+          "id": "2026-12-17-2307-01",
+          "category": "tech",
+          "title": "ESA、JAXAとの衛星レーザー通信協定の署名を承認　2027年予算は79億ユーロ",
+          "summary": "欧州宇宙機関（ESA）は17日、宇宙航空研究開発機構（JAXA）と衛星レーザー通信で協力する協定について、理事会が署名を承認したと発表した。両機関は日本の衛星と地上局を光で結ぶ共同試験を行い、通信できる機会や地域を広げられるかを調べる。ESAは、成果が将来の高速通信や量子通信に役立つ可能性があるとしている。\n\n同じ理事会では、2027年の予算総額79億ユーロも採択した。理事会はまた、チリのラ・シヤ天文台にESAで5基目となる深宇宙通信用アンテナを設置するため、チリ政府と欧州南天天文台との協定を承認した。\n\n資料写真：ESAのヨーゼフ・アシュバッハー長官（2020年撮影、Kedrik.space／CC BY-SA 4.0、加工なし）",
+          "sources": [
+            {
+              "name": "欧州宇宙機関（第353回理事会の公式発表）",
+              "url": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting"
+            },
+            {
+              "name": "JAXA（光衛星通信技術の研究）",
+              "url": "https://www.ard.jaxa.jp/research/pastres/opt_communication.html"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真・ライセンス）",
+              "url": "https://commons.wikimedia.org/wiki/File:Josef_Aschbacher.jpg"
+            }
+          ],
+          "topics": [
+            "space",
+            "tech"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Josef_Aschbacher.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-2230",
       "edition": "update",
@@ -12592,197 +12628,6 @@
       ]
     },
     {
-      "id": "2026-12-14-2306",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T23:06:12+09:00",
-      "markets": "",
-      "highlight": "カナダの11月消費者物価、2.4％上昇に鈍化　ガソリン値下がりが寄与",
-      "articles": [
-        {
-          "id": "2026-12-14-2306-01",
-          "title": "カナダの11月消費者物価、2.4％上昇に鈍化　ガソリン値下がりが寄与",
-          "category": "markets",
-          "publishedAt": "2026-12-14T22:30:00+09:00",
-          "topics": [
-            "rates_fx",
-            "energy"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Petro-Canada_Gas_Station_at_Queen_and_Walnut_in_Toronto%2C_August_26_2026.jpg/960px-Petro-Canada_Gas_Station_at_Queen_and_Walnut_in_Toronto%2C_August_26_2026.jpg",
-          "summary": "カナダ統計局が14日に発表した11月の消費者物価指数は、前年同月比で2.4％上昇した。10月の3.1％より伸びが鈍り、市場予想の2.6％も下回った。前月比では0.6％低下し、ロイターによると4年近くで最大の低下幅だった。\n\nガソリン価格の下落が、物価全体の伸びを抑えた。ウォール・ストリート・ジャーナルによると、ガソリン価格は前月比13.6％下がった一方、前年同月比では11.1％高かった。\n\n写真：トロントの給油所（2026年8月の資料写真）。Dillan Payne／CC BY-SA 4.0／縮小のみ。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://new.streetinsider.com/Reuters/Canada%27s%2Bannual%2Binflation%2Brate%2Bfalls%2Bsharply%2Bto%2B2.4%25%2Bin%2BNovember/27469848.html"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/economy/central-banking/canada-inflation-cools-to-2-4-in-november-6a99997c"
-            },
-            {
-              "name": "写真：Dillan Payne（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Petro-Canada_Gas_Station_at_Queen_and_Walnut_in_Toronto,_August_26_2026.jpg"
-            }
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-2306-02",
-          "title": "英投資サービスAJ Bell、一部顧客の情報に第三者がアクセス",
-          "category": "tech",
-          "publishedAt": "2026-12-14T21:07:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "summary": "英国のオンライン投資サービスAJ Bellは14日、一部の顧客情報に権限のない第三者がアクセスできる状態になっていたと明らかにした。同社は影響を受けた顧客への連絡を進めており、対象人数は明らかにしていない。顧客の資金や投資資産は保全されていると説明した。\n\nITVによると、同社は対応のため週末に一部のオンラインサービスを止めたが、現在は再開している。同社は英国の情報保護当局や金融行為監督機構などと連携し、詳しい状況を調べている。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/uk/uks-aj-bell-hit-by-customer-data-breach-2026-12-14/"
-            },
-            {
-              "name": "ITV News",
-              "url": "https://www.itv.com/news/2026-12-14/aj-bell-reveals-some-customer-data-accessed-in-cyber-attack"
-            }
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-2306-03",
-          "title": "英デジタル銀行モンゾが5億ドル調達、評価額94億ドルに",
-          "category": "business",
-          "publishedAt": "2026-12-14T20:02:00+09:00",
-          "topics": [
-            "startups"
-          ],
-          "summary": "英国のデジタル銀行モンゾは14日、新たに5億ドルを調達したと発表した。今回の資金調達で評価額は94億ドルとなり、2024年10月の約59億ドルを上回った。ロイターによると、同行の顧客数は約1700万で、このうち約100万が事業者向け口座の顧客だ。\n\n調達資金は欧州での事業拡大などに充てる。アイリッシュ・タイムズによると、同行はアイルランドの銀行免許を取得しており、ダブリンの子会社を足がかりに欧州への展開を進めている。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/finance/uk-bank-monzo-raises-500-million-94-billion-valuation-2026-12-14/"
-            },
-            {
-              "name": "アイリッシュ・タイムズ",
-              "url": "https://www.irishtimes.com/business/financial-services/2026/12/14/monzos-value-hits-94bn-in-funding-raised-partly-to-expand-in-eu-through-dublin/"
-            }
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-2245",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T22:45:00+09:00",
-      "markets": "米株価指数先物は日本時間19時半時点でダウとS&P500が小幅高、ナスダック100は小幅安（ロイター）。ドル円は161円台後半、ビットコインは4万6000ドル台後半で推移しています。",
-      "highlight": "安保3文書の改定、政府が非核三原則「堅持」を明記する考え　「持ち込ませず」の考え方の明記には触れず",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "安保3文書の改定、政府が非核三原則「堅持」を明記する考え　「持ち込ませず」の考え方の明記には触れず",
-          "summary": "政府は14日夜、安全保障関連3文書の改定に向けた自民党の関係部会の合同会議で、非核三原則を「堅持する」と明記する考えを示しました。NHKによると、政府が検討してきた「持ち込ませず」についての考え方を明記するかどうかには言及しませんでした。\n\n政府はこれまで、緊急時に核兵器を積んだ米艦船の一時寄港などを例外として認める記載を検討していましたが、自民党内からは「政治的なリスクがある」などの異論が相次ぎ、TBSは14日昼、例外の明記は見送られる方向だと報じていました。一方、日本維新の会は「持ち込ませず」の見直しを求めています。政府は3文書を年内に改定することをめざしています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91516"
-            },
-            {
-              "name": "TBS NEWS DIG（Cubeニュース）",
-              "url": "https://news.cube-soft.jp/summary/4123560"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91449"
-            }
-          ],
-          "publishedAt": "2026-12-14T22:18:00+09:00",
-          "topics": [
-            "politics",
-            "security"
-          ],
-          "storyId": "security-docs-revision",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg",
-          "id": "2026-12-14-2245-01",
-          "importance": 2
-        },
-        {
-          "category": "world",
-          "title": "英政府、ロシアFSBのサイバー部隊「第16センター」に制裁　6月の英エネルギー部門へのサイバー攻撃に「ほぼ確実に関与」",
-          "summary": "英国のバーナム首相は14日、6月に英国のエネルギー部門を狙ったサイバー攻撃について、ロシアの連邦保安庁（FSB）が「ほぼ確実に」関与したと発表し、FSBでサイバー作戦を担う「第16センター」に資産凍結などの制裁を科しました。英政府は攻撃の影響は限られ、エネルギー供給への脅威はなかったとしていて、詳しい内容は公表していません。バーナム首相は、同じ部隊が2025年12月のポーランドの電力網への攻撃にも関わった可能性が高いと述べました。ロシア大統領府のペスコフ報道官は「全く根拠がない」と否定しています。\n\n同じ14日、EUもブリュッセルでの外相会合で、10月にフランスのスーパー約700店の冷蔵システムが止まったサイバー攻撃などをめぐり、イラン革命防衛隊の電子戦・サイバー部門と司令官3人に制裁を科しました。G20首脳会議に出席するため訪米したバーナム首相は、ビデオで参加するとされるプーチン大統領に対し、ウクライナでの即時停戦を求める考えを示しています。",
-          "sources": [
-            {
-              "name": "PBS（AP通信）",
-              "url": "https://www.pbs.org/newshour/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june"
-            },
-            {
-              "name": "KBC九州朝日放送",
-              "url": "https://kbc.co.jp/news/detail.php?id=202612142136_0001&cat=international&date=0"
-            },
-            {
-              "name": "KSAT（AP通信）",
-              "url": "https://www.ksat.com/news/2026/12/14/eu-slaps-sanctions-on-iranian-state-actors-linked-to-cyberattacks-on-supermarkets/"
-            }
-          ],
-          "publishedAt": "2026-12-14T21:51:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy",
-            "tech"
-          ],
-          "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-13T203950Z_1018208246_RC287PACCKJI_RTRMADP_3_G20-SUMMIT-1024x683.jpg",
-          "id": "2026-12-14-2245-02",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "イスラエル政府、ハマスの奇襲を防げなかった原因を調べる国家調査委員会の設置を全会一致で決定",
-          "summary": "イスラエルのアイゼンコット政権は14日の閣議で、2023年10月7日のイスラム組織ハマスによる奇襲攻撃と、それに至る経緯を調べる国家調査委員会の設置を全会一致で承認しました。タイムズ・オブ・イスラエルによると、調査は2014年以降の失敗を対象とし、個人や機関への勧告もできます。犠牲者の遺族や人質の家族は、長く国家調査委員会の設置を求めてきました。\n\nTBSによると、委員会は証言や資料の提出を求める権限を持ち、ネタニヤフ前首相や当時の軍幹部のほか、元参謀総長のアイゼンコット首相も検証の対象になる可能性があります。アイゼンコット首相は「長い間、疑問符が残されたままだった」と述べました。ネタニヤフ氏が率いるリクードは、委員会は政治的に偏っていると批判しています。調査は数年かかる可能性があります。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG（Cubeニュース）",
-              "url": "https://news.cube-soft.jp/article/4123654"
-            },
-            {
-              "name": "タイムズ・オブ・イスラエル",
-              "url": "https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry"
-            }
-          ],
-          "publishedAt": "2026-12-14T21:27:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "storyId": "israel-new-government",
-          "imageUrl": "https://static-cdn.toi-media.com/www/uploads/2026/12/AP23308440636826-e1797240850802.jpg",
-          "id": "2026-12-14-2245-03",
-          "importance": 1
-        },
-        {
-          "category": "markets",
-          "title": "米ストラテジー、ビットコインを500BTC追加購入　保有は85万3500BTC、平均取得価格は1BTC＝7万5392ドル",
-          "summary": "ビットコインを大量に保有する米ストラテジーは14日、12月7〜13日に500BTCを約2380万ドル、1BTCあたり平均4万7590ドルで追加購入したと明らかにしました。保有量は85万3500BTCとなり、累計の取得額は約643億5000万ドル、平均取得価格は1BTC＝7万5392ドルです。\n\n購入資金などは普通株の売り出しで調達した約3億6490万ドルで、うち3億720万ドルは優先株「STRC」の買い戻しに充てました。コインテレグラフによると、優先株の買い戻し枠は10億ドル引き上げて50億ドルにしました。ビットコインは前週、9週ぶりに上昇して4万7500ドル台で週を終えましたが、14日は4万6000ドル台で推移しています。",
-          "sources": [
-            {
-              "name": "The Block",
-              "url": "https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
-            },
-            {
-              "name": "コインテレグラフ",
-              "url": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion"
-            }
-          ],
-          "publishedAt": "2026-12-14T22:07:00+09:00",
-          "topics": [
-            "crypto"
-          ],
-          "imageUrl": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302328486-scaled.jpg",
-          "id": "2026-12-14-2245-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13097,7 +12942,7 @@
       "summary": "政府は安全保障関連3文書を18日に閣議決定する方針です。自民党と日本維新の会は16日の協議で原子力潜水艦と非核三原則の記述をめぐって歩み寄り、17日にも大筋で合意する見通しです。非核三原則については、与党が見直しの是非を議論する新たな場を設ける方針と伝えられています。",
       "category": "domestic",
       "updatedAt": "2026-12-16T19:24:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
@@ -13106,7 +12951,7 @@
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を決め、EUとの関係修復も進めています。一方、新政権に反対する右派の抗議ではアラブ系市民への暴力が起き、アイゼンコット首相は16日、厳しく取り締まると表明しました。",
       "category": "world",
       "updatedAt": "2026-12-16T17:00:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     },
     {
