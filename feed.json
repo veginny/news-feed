@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:00:00+09:00",
+  "updatedAt": "2026-12-17T14:38:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,62 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1430",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T14:30:00+09:00",
+      "markets": "",
+      "highlight": "東京・江戸川区のタワーマンションで外壁工事のゴンドラが落下　作業員とみられる男性3人死亡",
+      "articles": [
+        {
+          "id": "2026-12-17-1430-01",
+          "category": "domestic",
+          "title": "東京・江戸川区のタワーマンションで外壁工事のゴンドラが落下　作業員とみられる男性3人死亡",
+          "summary": "17日午前11時前、東京都江戸川区南小岩の29階建てタワーマンションで、作業用のゴンドラが5階付近の屋根の部分に落下しました。ゴンドラには男性3人が乗っていて、3人とも死亡したと、NHKや共同通信、テレビ朝日系（ANN）が報じました。3人はマンションの外壁工事をしていたということです。\n\n現場はJR小岩駅から南に約200メートルの、飲食店や商店が並ぶ地域です。警視庁は現場の作業員から話を聞くなどして、ゴンドラが落下した経緯を調べています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92935"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17140756"
+            },
+            {
+              "name": "カナロコ（共同）",
+              "url": "https://www.kanaloco.jp/news/social/article-1329651.html"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:01:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-17-1430-02",
+          "category": "business",
+          "title": "明治、ヨーグルトやプロテインなど100品目を値上げ　来年2月出荷分から3〜29％",
+          "summary": "明治は17日、「ブルガリアヨーグルト」や「プロビオヨーグルトR-1」、プロテインの「ザバス」などの家庭用100品目を、2027年2月1日の出荷・納品分から値上げすると発表しました。上げ幅は出荷価格で約3〜29％です。\n\n内訳は、ヨーグルトとドリンク類が75品目で約4〜15％、粉末プロテインなどのスポーツ栄養商品が19品目で約6〜29％、ゼリードリンクが6品目で約3〜5％です。明治は、原材料費や人件費、エネルギーコストの上昇で製造や物流の費用が増え、今の価格での販売が難しくなったとしています。",
+          "sources": [
+            {
+              "name": "明治（価格改定のお知らせ）",
+              "url": "https://kyodonewsprwire.jp/release/202612162434"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17140534"
+            }
+          ],
+          "publishedAt": "2026-12-17T13:06:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1400",
       "edition": "update",
@@ -12853,95 +12909,6 @@
       ]
     },
     {
-      "id": "2026-12-14-1425",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T14:25:00+09:00",
-      "markets": "日経平均は後場寄りで前週末比1000円70銭高の5万8565円31銭、TOPIXは33.61ポイント高の3812.85",
-      "highlight": "飲食料品の消費税1%に、減税法が成立　参院特別委の否決から本会議で可決、2027年4月から2年間",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "飲食料品の消費税1%に、減税法が成立　参院特別委の否決から本会議で可決、2027年4月から2年間",
-          "summary": "飲食料品の消費税率を8%から1%に引き下げる法律が14日、参院本会議で可決・成立しました。共同通信によると、消費税の減税は1989年の導入以来初めてで、2027年4月から2年間に限って実施されます。法案は11日の参院特別委員会で否決されていましたが、本会議では賛否が拮抗する中、わずかな差で可決されました。\n\n同時に、所得に応じて現金を給付する「就業者負担軽減支援金」も創設されます。対象は就業者の約6割にあたる約3400万人で、年収の下限は雇用保険の適用基準（直近では56万円）、上限は480万円です。支給額は2027年度と28年度が1人あたり最大2万5000円、29年度以降は最大10万円で、子どもの数に応じて加算されます。政府は支援金と合わせて税負担を「実質ゼロ」にすると説明しています。",
-          "sources": [
-            {
-              "name": "共同通信（OANDA）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121401000368/"
-            },
-            {
-              "name": "山陰中央新報（Beloud）",
-              "url": "https://www.beloud.com/news/152277135"
-            },
-            {
-              "name": "nippon.com（時事通信）",
-              "url": "https://www.nippon.com/ja/articles/-/58876"
-            }
-          ],
-          "publishedAt": "2026-12-14T14:08:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "storyId": "consumption-tax-cut",
-          "id": "2026-12-14-1425-01",
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/0/d/1200wm/img_0d684386b580c76e59e47cd4577f9f2777542.jpg",
-          "importance": 3
-        },
-        {
-          "category": "world",
-          "title": "中国甘粛省の地震、死者61人・負傷者121人に　国家地震災害の応急対応を二級に引き上げ",
-          "summary": "中国甘粛省白銀市会寧県で14日早朝に起きたマグニチュード5.8の地震で、国営新華社通信は、死者が甘粛省で59人、隣接する寧夏回族自治区で2人の計61人に増えたと伝えました。負傷者は計121人です。台湾の聯合報は、甘粛省では捜索救助がほぼ終わったと報じています。\n\n国務院の抗震救災指揮部と応急管理部は、国家地震災害の応急対応を三級から二級に引き上げました。中国財政省と応急管理部は14日、中央の災害救助資金1億4000万元を拠出し、捜索救助や被災者の避難・生活支援、損壊した家屋の修理などにあてます。現地では雪が続き、道路が凍結しているということです。",
-          "sources": [
-            {
-              "name": "聯合報",
-              "url": "https://udn.com/news/story/7331/9938979"
-            },
-            {
-              "name": "民視新聞",
-              "url": "https://www.ftvnews.com.tw/news/detail/2026C14W0337"
-            },
-            {
-              "name": "Fox News",
-              "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
-            }
-          ],
-          "publishedAt": "2026-12-14T14:11:00+09:00",
-          "topics": [
-            "china",
-            "disaster"
-          ],
-          "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg",
-          "id": "2026-12-14-1425-02",
-          "storyId": "gansu-earthquake-dec-2026",
-          "importance": 2
-        },
-        {
-          "category": "markets",
-          "title": "日経平均、後場は1000円高の5万8565円で開始　半導体株を中心に買い優勢が続く",
-          "summary": "東京株式市場で14日、日経平均株価は前週末比1000円70銭高の5万8565円31銭で午後の取引を始めました。前引けの5万8771円65銭からは上げ幅をやや縮めています。TOPIXは33.61ポイント高の3812.85でした。\n\nフィスコによると、午前はAI・半導体関連の主力株を中心に買い戻しが先行し、日経平均は一時5万9053円59銭まで上がりました。午後も主力株に一服感が出始めているものの、買いが優勢です。売買代金の上位ではアドバンテスト、ソフトバンクグループ、レーザーテック、イビデン、東京エレクトロンなどが上がり、フジクラ、任天堂、東京海上は下がっています。",
-          "sources": [
-            {
-              "name": "財経新聞（フィスコ）",
-              "url": "https://www.zaikei.co.jp/article/20261214/882144.html"
-            },
-            {
-              "name": "共同通信（デイリースポーツ）",
-              "url": "https://www.daily.co.jp/society/economics/2026/12/14/0021134869.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-14T13:03:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "id": "2026-12-14-1425-03",
-          "imageUrl": "https://i.daily.jp/society/economics/2026/12/14/Images/f_21134872.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13158,7 +13125,7 @@
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
       "category": "markets",
       "updatedAt": "2026-12-17T11:46:00+09:00",
-      "articleCount": 14,
+      "articleCount": 13,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -13292,7 +13259,7 @@
       "summary": "中国甘粛省会寧県で発生したマグニチュード5.8の地震で、甘粛省と寧夏回族自治区で合わせて62人が死亡した。甘粛省の被災地域では道路が通行可能となり、電力・通信もおおむね復旧した。被災者の生活支援が続いている。",
       "category": "world",
       "updatedAt": "2026-12-14T22:01:01+09:00",
-      "articleCount": 2,
+      "articleCount": 1,
       "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
     },
     {
@@ -13301,7 +13268,7 @@
       "summary": "飲食料品の消費税率を8％から1％に下げる法律が14日に成立し、2027年4月から2年間実施されます。片山財務相は同日、補助金や基金などの見直しで1兆円を超える財源を確保できるとの見通しを示しました。\n\nカバー：国会議事堂の資料写真（Daderot、CC0）。",
       "category": "domestic",
       "updatedAt": "2026-12-14T18:06:00+09:00",
-      "articleCount": 2,
+      "articleCount": 1,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
