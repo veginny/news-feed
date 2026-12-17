@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T04:04:51+09:00",
+  "updatedAt": "2026-12-18T04:36:56+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,60 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0430",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T04:30:00+09:00",
+      "highlight": "英首相、貴族院を廃止する方針を表明　次の総選挙後に「国と地域の上院」へ",
+      "articles": [
+        {
+          "id": "2026-12-18-0430-01",
+          "category": "world",
+          "title": "英首相、貴族院を廃止する方針を表明　次の総選挙後に「国と地域の上院」へ",
+          "summary": "英国のバーナム首相は17日、下院で政府の10年計画について演説し、次の総選挙以降は上院にあたる貴族院を廃止すると表明しました。CBSニュースによると、首相は政府が公表した声明で「貴族院を2030年代まで続けさせるわけにはいかない」とし、終身で選挙を経ない約800人の議員が法律づくりに大きな役割を持つことは「もはや民主主義の一部であるべきではない」と述べました。代わりに「次の総選挙の投票結果をもとにした『国と地域の上院』」を設けるとしています。\n\n下院が引き続き主な立法機関となり、新しい上院は法案を審議・修正するという貴族院の役割を引き継ぐ計画です。労働党政権は2027年に関連法案を議会に提出する方針で、次の総選挙は2029年8月までに行われます。新しい上院の議員の選び方の詳細は示されていません。CBSニュースは、貴族院自身が法案の成立を阻もうとする可能性もあり、実現までの道のりは険しいとする英BBCの見方を伝えています。",
+          "sources": [
+            {
+              "name": "CBSニュース",
+              "url": "https://www.cbsnews.com/news/uk-house-of-lords-andy-burnham-plan-to-abolish-parliamentary-chamber/"
+            },
+            {
+              "name": "フォックス・ニュース",
+              "url": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament"
+            }
+          ],
+          "publishedAt": "2026-12-17T22:06:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/17/928573c7-ea41-4da5-abde-0161c476f096/thumbnail/1200x630/ec732b440b4e92cb03dd0d3005821d07/house-of-lords-75835461.jpg"
+        },
+        {
+          "id": "2026-12-18-0430-02",
+          "category": "world",
+          "title": "米議会、航空安全法案「ROTOR法」を可決　航空機に周辺機の位置を受信する装置を義務付け",
+          "summary": "米下院は16日（日本時間17日）、2025年1月にワシントンのレーガン・ナショナル空港付近で起きた旅客機と陸軍ヘリコプターの空中衝突事故を受けた航空安全法案「ROTOR法」を、413対9の賛成多数で可決しました。上院は前の週に全会一致で可決しており、法案はトランプ大統領の署名を待つことになります。\n\nCBSニュースとフライング誌によると、法案は2031年12月までに、周辺の航空機の位置情報を受信する装置（ADS-B In）の搭載を義務付けます。軍機が混雑した民間空域で自機の位置を発信しなくてよい例外をなくし、同空港周辺のヘリコプターの飛行ルートを見直すほか、運輸省と国防総省の調整室を新設します。事故では両機の67人全員が死亡し、ヘリは位置を発信していませんでした。国防総省は2月に以前の案への支持を撤回しましたが、11月中旬に上下両院の4委員会が妥協案で合意していました。",
+          "sources": [
+            {
+              "name": "CBSニュース",
+              "url": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/"
+            },
+            {
+              "name": "フライング誌",
+              "url": "https://flyingmag.com/congress-rotor-act-2-years-after-dca-fatal-crash"
+            }
+          ],
+          "publishedAt": "2026-12-17T12:47:00+09:00",
+          "topics": [
+            "us",
+            "mobility",
+            "politics"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0404",
       "edition": "update",
