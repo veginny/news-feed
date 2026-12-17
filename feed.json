@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T21:38:00+09:00",
+  "updatedAt": "2026-12-17T22:06:10+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-2206",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T22:06:10+09:00",
+      "markets": "",
+      "highlight": "Android版WeChatに監視ソフトの標的となる欠陥、テンセントは修正済みと説明",
+      "articles": [
+        {
+          "id": "2026-12-17-2206-01",
+          "category": "tech",
+          "importance": 1,
+          "title": "Android版WeChatに監視ソフトの標的となる欠陥、テンセントは修正済みと説明",
+          "summary": "カナダ・トロント大学の研究機関シチズンラボは17日、中国テンセントの通信アプリ「WeChat」と中国本土向けの「微信」のAndroid版に、端末を監視されるおそれのある欠陥があったと発表した。研究チームは、この欠陥を悪用できる監視ソフトをイスラエルの業者Candiruに関連づけた。\n\nテンセントは影響が限定的で、すでに修正を完了したと説明した。同社によると利用者に特別な対応は不要で、引き続き通常どおり利用できる。\n\n資料写真：中国・深圳にあるテンセントの本社ビル（2023年撮影、花浅葱／CC0 1.0、加工なし）。",
+          "publishedAt": "2026-12-17T21:00:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/TencentBinhaiMansion.jpg",
+          "sources": [
+            {
+              "name": "ロイター（研究結果とテンセントの回答）",
+              "url": "https://www.reuters.com/legal/government/canadian-researchers-find-israeli-made-hacking-tool-capable-spying-on-wechat-2026-12-17/"
+            },
+            {
+              "name": "資料写真・ライセンス",
+              "url": "https://commons.wikimedia.org/wiki/File:TencentBinhaiMansion.jpg"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-17-2130",
       "edition": "update",
@@ -12675,147 +12708,6 @@
       ]
     },
     {
-      "id": "2026-12-14-2200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T22:00:21+09:00",
-      "markets": "",
-      "highlight": "インド東部の炭鉱事故、3つの救助隊が坑内に　50人超が取り残された可能性",
-      "articles": [
-        {
-          "id": "2026-12-14-2200-01",
-          "title": "インド東部の炭鉱事故、3つの救助隊が坑内に　50人超が取り残された可能性",
-          "category": "world",
-          "publishedAt": "2026-12-14T21:45:28+09:00",
-          "topics": [
-            "disaster",
-            "energy"
-          ],
-          "summary": "インド東部の西ベンガル州で起きた炭鉱爆発を受け、インド石炭省は14日、3つの救助隊が坑内で作業していると明らかにした。救助隊は作業員がいるとみられる場所にたどり着くため、換気の復旧を進めている。地上でも追加の救助隊が待機している。\n\nAP通信は、事故で少なくとも50人を超える作業員が取り残されたと報じた。正確な人数は報道や当局の発表で異なり、救助活動が続いている。",
-          "sources": [
-            {
-              "name": "ヒンドゥスタン・タイムズ",
-              "url": "https://www.hindustantimes.com/india-news/asansol-coal-mine-blast-live-updates-west-bengal-workers-trapped-toll-rescue-efforts-protests-police-bjp-tmc-suvendu-101797248385267.html"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/india-coal-mine-blast-workers-trapped-bengal-304b8e98350fbb9a80dd95726b3e0b69"
-            }
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-14-2200-02",
-          "title": "「真白先生は甘くない」連載終了、作者が経緯を説明",
-          "category": "domestic",
-          "publishedAt": "2026-12-14T20:02:00+09:00",
-          "topics": [
-            "culture"
-          ],
-          "summary": "少女漫画誌「なかよし」で連載していた「真白先生は甘くない」の作者、夏園豪華さんが14日、連載を終える判断に至った経緯を説明した。夏園さんは、編集部との信頼関係を保ちながら制作を続けることは難しいと判断したと述べた。他誌への移籍も検討したが、連載を再開する予定はないという。\n\n講談社の「なかよし」編集部は同日、作者と協議した結果として連載中止を発表し、編集部の対応で信頼を損ねたとして読者に謝罪した。作品は2026年12月号で始まり、翌年1月号に第2話が掲載されていた。",
-          "sources": [
-            {
-              "name": "スポニチアネックス",
-              "url": "https://news.livedoor.com/article/detail/33058699/"
-            },
-            {
-              "name": "講談社・なかよし編集部",
-              "url": "https://nakayosi.kodansha.co.jp/news/261214.html"
-            }
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-2200-03",
-          "title": "ノルウェーの航空大手、北欧旅行会社の買収を欧州委に届け出",
-          "category": "business",
-          "publishedAt": "2026-12-14T19:00:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Norwegian_Air_Shuttle_Boeing_737_LN-NGK_Oslo_Gardermoen_2024_%2801%29.jpg/960px-Norwegian_Air_Shuttle_Boeing_737_LN-NGK_Oslo_Gardermoen_2024_%2801%29.jpg",
-          "summary": "ノルウェーの航空会社ノルウェー・エアシャトルは14日、旅行会社ノルディック・レジャー・トラベル・グループの買収計画を欧州委員会に届け出た。6月に合意した取引で、同社によると株主の承認など、欧州委員会の競争審査以外に必要な承認は得ている。\n\n買収が完了すれば、現金35億スウェーデン・クローナと自社株3億株を支払う。条件付きだった最大3000万株の追加発行は、株価条件を満たさなかったため行わない。完了は2027年1〜3月を見込む。\n\n写真：ノルウェー・エアシャトル機（2024年、オスロ空港）。Bahnfrend／CC BY-SA 4.0／縮小のみ。",
-          "sources": [
-            {
-              "name": "ノルウェー・エアシャトル（オスロ取引所）",
-              "url": "https://newsweb.oslobors.no/message/688856"
-            },
-            {
-              "name": "同社の開示全文（MFN）",
-              "url": "https://www.mfn.se/ob/a/norwegian-air-shuttle/proposed-acquisition-of-nordic-leisure-travel-group-nltg-european-commission-filing-and-consideration-shares-fc61ee16"
-            },
-            {
-              "name": "写真：Bahnfrend（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Norwegian_Air_Shuttle_Boeing_737_LN-NGK_Oslo_Gardermoen_2024_%2801%29.jpg"
-            }
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-2145",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T21:45:00+09:00",
-      "markets": "日経平均は1118円高の5万8683円で取引終了。ドル円は夜に一時161円98銭と7月30日以来の円安水準をつけ、162円手前で足踏み。ブレント原油は85ドル台。",
-      "highlight": "ドル円、一時161円98銭　7月末以来の円安水準で162円目前",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "ドル円、一時161円98銭　7月末以来の円安水準、節目の162円手前で足踏み",
-          "summary": "14日の欧州時間の外国為替市場で円安・ドル高が進み、ドル円は20時前に一時1ドル＝161円98銭をつけました。ザイFX！（DZH）によると、7月30日以来の円安・ドル高水準で、ユーロ円も一時174円35銭まで上がりました。ユーロドルは1.0753ドルと昨年3月以来の安値をつけ、欧州通貨に対するドル買いも広がっています。\n\n財経新聞（フィスコ）は、米10年債利回りが4.9％台に上がったことや株高がドル買い・円売りを支えたと伝えています。162円台に乗せれば7月の大規模な為替介入以来となり、市場では介入への警戒もあります。21時過ぎは高値警戒感から161円80銭台に押し戻されており、17〜18日の日銀の金融政策決定会合を前に、円相場の動きが注目されます。",
-          "sources": [
-            {
-              "name": "ザイFX！",
-              "url": "https://zai.diamond.jp/articles/-/500721"
-            },
-            {
-              "name": "ザイFX！",
-              "url": "https://zai.diamond.jp/articles/-/500723"
-            },
-            {
-              "name": "財経新聞",
-              "url": "https://www.zaikei.co.jp/article/20261214/882251.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T21:21:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "storyId": "boj-hike-yen-weakness",
-          "id": "2026-12-14-2145-01",
-          "importance": 2
-        },
-        {
-          "category": "world",
-          "title": "スペインのサンチェス首相とフェイホー氏が会談、政権移行の手続き始まる　国民党は極右ボックスと連立協議中",
-          "summary": "スペインで11月29日の総選挙に敗れたサンチェス首相（社会労働党）は14日、次の首相になる見通しの国民党のフェイホー党首と首相府で約2時間会談し、政権移行の手続きを始めました。会談は現地時間午前10時に始まり、正午すぎに終わりました。スペインのデモクラタによると、サンチェス氏はボラニョス大統領府相と首相官房のルビオ室長に国民党との移行の調整を任せることを提案しました。\n\nフェイホー氏は移行のための交渉チームを正式に任命するよう求め、国民党は新たな歳出や前検事総長への恩赦を控えることなど93項目を求める文書を政府に送っています。政府側はこれに反発しています。国民党は総選挙で350議席中132議席にとどまり、52議席を得た極右のボックスと政権づくりを協議していますが、首相指名の時期は決まっていません。連立が実現すれば、1975年のフランコ死去後で初めて極右が国政の政権に加わることになると、ユーロニュースは伝えています。",
-          "sources": [
-            {
-              "name": "ユーロニュース（Yahoo News）",
-              "url": "https://ca.news.yahoo.com/spains-outgoing-pm-pedro-nchez-105623379.html"
-            },
-            {
-              "name": "Ara in English",
-              "url": "https://en.ara.cat/politics/the-meeting-between-feijoo-and-sanchez-for-the-transfer-of-powers-ends-after-two-hours_1_5942844.html"
-            },
-            {
-              "name": "Demócrata",
-              "url": "https://www.democrata.es/en/politics/sanchez-proposes-to-feijoo-that-bolanos-and-rubio-coordinate-the-transfer-of-powers-with-the-pp/"
-            }
-          ],
-          "publishedAt": "2026-12-14T21:05:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://static1.ara.cat/clip/b119f439-1a8c-4e8c-9a36-98f767c004ca_facebook-aspect-ratio_default_0.jpg",
-          "id": "2026-12-14-2145-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13157,7 +13049,7 @@
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
       "category": "markets",
       "updatedAt": "2026-12-15T16:14:00+09:00",
-      "articleCount": 2,
+      "articleCount": 1,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
