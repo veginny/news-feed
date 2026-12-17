@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:34:02+09:00",
+  "updatedAt": "2026-12-18T06:34:07+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0630",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T06:30:00+09:00",
+      "highlight": "米マイクロン、9〜11月期の売上高は前年の約4.7倍の636億ドル　自社株買い枠を360億ドル追加",
+      "articles": [
+        {
+          "id": "2026-12-18-0630-01",
+          "category": "business",
+          "title": "米マイクロン、9〜11月期の売上高は前年の約4.7倍の636億ドル　自社株買い枠を360億ドル追加",
+          "summary": "米半導体メモリー大手のマイクロン・テクノロジーは17日（日本時間18日朝）、2027年度第1四半期（9〜11月）の決算を発表しました。売上高は636億1000万ドルで、前年同期の136億4000万ドルから大きく伸び、純利益は472億1000万ドル、調整後の1株利益は39.93ドルでした。AP通信によると、売上高・1株利益ともに市場予想（売上高623億9000万ドル、1株利益38.47ドル）を上回りました。\n\n会社は12〜2月期の売上高を680億ドル前後（上下15億ドル）、粗利益率を約87％と見込み、自社株買いの枠を360億ドル追加すると発表しました。サンジェイ・メロトラCEOは「第2四半期も過去最高を見込む」としています。株価は17日の通常取引で7.5％上がった後、時間外取引では4％近く下がったと、TipRanksが報じました。",
+          "sources": [
+            {
+              "name": "マイクロン（決算発表、GlobeNewswire配信）",
+              "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+            },
+            {
+              "name": "AP（ヤフー・ファイナンス）",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/micron-fiscal-q1-earnings-snapshot-211549568.html"
+            },
+            {
+              "name": "TipRanks",
+              "url": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
+            }
+          ],
+          "publishedAt": "2026-12-18T06:01:00+09:00",
+          "topics": [
+            "semiconductors",
+            "stocks",
+            "ai"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0530",
       "edition": "update",
@@ -12416,159 +12452,6 @@
       ]
     },
     {
-      "id": "2026-12-15-0615",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T06:15:00+09:00",
-      "markets": "",
-      "highlight": "米国とベトナムが通商協定に署名　ベトナムは米国の工業製品への関税をゼロに",
-      "articles": [
-        {
-          "category": "world",
-          "title": "米国とベトナムが通商協定に署名　ベトナムは米国の工業製品への関税をゼロに",
-          "summary": "トランプ米大統領は14日（日本時間15日朝）、米マイアミ近郊ドラルで開かれているG20首脳会議の合間に、ベトナムのトー・ラム共産党書記長兼国家主席と通商協定に署名したと述べました。AP通信によると、協定にはベトナムによるボーイング機の購入と、米国製品に対するほぼすべての関税の撤廃が含まれます。グリア米通商代表は、ベトナムが米国の工業製品への関税をゼロにし、農産品の関税もほぼすべてゼロにすると説明していました。\n\nブルームバーグ通信によると、米国は11月にベトナム製品へ最大35％の関税を課す可能性を示し、合意すれば20％になるとしていました。APが伝えた米国勢調査局のデータでは、米国の対ベトナム貿易赤字は今年1〜10月で2250億ドルに広がっています。ベトナム通信によると、13日にはベトナムの航空会社によるボーイング777X最大20機の購入合意や、ハノイの「トランプ・タワー」計画の投資承認なども両国の企業などの間で交わされました。",
-          "sources": [
-            {
-              "name": "AP通信（KSAT）",
-              "url": "https://www.ksat.com/news/politics/2026/12/14/us-vietnam-sign-trade-deal-that-includes-boeing-planes-and-end-to-nearly-all-tariffs-on-us-goods/"
-            },
-            {
-              "name": "Taipei Times（ブルームバーグ）",
-              "url": "https://taipeitimes.com/News/world/archives/2026/12/15/2003869508"
-            },
-            {
-              "name": "ベトナム通信（VietnamPlus）",
-              "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chung-kien-le-trao-cac-van-kien-hop-tac-viet-nam-hoa-ky-post1154391.vnp"
-            }
-          ],
-          "publishedAt": "2026-12-15T05:45:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/DKIEOEAZY5A2PNVTQEXR7KEVZM.jpg?api_key=ksat_9a37fc89631abedf",
-          "id": "2026-12-15-0615-01",
-          "importance": 2
-        },
-        {
-          "category": "business",
-          "title": "米オラクルの9〜11月期、売上高38％増の221億ドル　クラウド基盤は146％増",
-          "summary": "米オラクルは14日、2026年9〜11月期（27年5月期の第2四半期）の決算を発表し、売上高は前年同期比38％増の221億ドルでした。ベンジンガがまとめた市場予想の213億ドルを上回りました。クラウド売上高は80％増の143億ドルで、このうちクラウド基盤（IaaS）は146％増の100億ドルでした。受注残高にあたる残存履行義務（RPO）は6380億ドルで、前年同期より1150億ドル増えました。\n\n調整後の1株利益は2.04ドルで、市場予想の1.89ドルを上回りました。一方、AI向けデータセンターへの投資が続き、四半期のフリーキャッシュフローは244億ドルのマイナスでした。会社は27年5月期の設備投資を900億〜950億ドルとする見通しを据え置き、通期の売上高は900億ドルを超えると見込んでいます。",
-          "sources": [
-            {
-              "name": "オラクル（PR Newswire）",
-              "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
-            },
-            {
-              "name": "Benzinga",
-              "url": "https://www.benzinga.com/markets/tech/26/12/64113396/whats-going-on-with-oracle-stock-monday-5"
-            }
-          ],
-          "publishedAt": "2026-12-15T06:05:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://cdn.benzinga.com/cdn-cgi/image/width=1200,height=800,fit=crop/files/images/story/2026/12/14/Oracle--Silver-Lake-Lead.jpg",
-          "id": "2026-12-15-0615-02",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0600",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T06:00:01+09:00",
-      "markets": "",
-      "highlight": "欧州議会の委員会、EV優遇案を可決　日本・韓国の部品も対象に",
-      "articles": [
-        {
-          "category": "business",
-          "title": "欧州議会の委員会、EV優遇案を可決　日本・韓国の部品も対象に",
-          "summary": "欧州議会の産業、域内市場、国際貿易を担当する3委員会は14日、電気自動車（EV）などを公共調達や税優遇の対象にする際の原産地要件を盛り込んだ法案を可決した。委員会案は、英国やノルウェー、スイスなどのEVに加え、日本と韓国の自動車部品も対象に含める。\n\n対象には、EVや風力タービンのほか、鉄鋼、アルミニウムなども含まれる。日本や韓国は、自動車の供給網が国境をまたいでいるとして、自国の生産品も対象にするよう求めてきた。今回の採決は欧州議会側の立場を固める手続きで、最終的な要件はEU加盟国側との協議で決まる。\n\n資料写真：仏ストラスブールの欧州議会（2020年、© European Union 2020 – Source: EP／CC BY 4.0、加工なし）。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe-2026-12-14/"
-            },
-            {
-              "name": "Agence Europe",
-              "url": "https://agenceurope.eu/en/bulletin/article/14002/12/iaa-on-14-december-meps-will-directly-decide-whether-to-open-negotiations-with-eu-council"
-            },
-            {
-              "name": "写真：欧州議会／CC BY 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Outside_the_building_of_the_European_Parliament_in_Strasbourg_(49524887603).jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:38:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Outside_the_building_of_the_European_Parliament_in_Strasbourg_%2849524887603%29.jpg",
-          "id": "2026-12-15-0600-01",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "陸自隊員が死亡した私的訓練、別の参加隊員も負傷　長野県警が捜査",
-          "summary": "陸上自衛隊の3等陸尉が長野県松本市で私的な訓練に参加した後に死亡した事件で、別の参加隊員も負傷していたことが捜査関係者への取材で分かった。共同通信によると、負傷した隊員の命に別条はない。\n\n長野県警は、訓練を主催した陸自OBらが負傷した隊員にも暴行した疑いがあるとみて、事実関係を調べている。小泉防衛相は14日、警察の捜査とは別に、省内での報告や対応に問題がなかったかを調べる特別防衛監察を行うと表明している。\n\n資料写真：東京・市ケ谷の防衛省（2018年、Ominae／CC BY-SA 4.0、加工なし）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞掲載）",
-              "url": "https://kumanichi.com/articles/2068653"
-            },
-            {
-              "name": "防衛省（防衛大臣臨時記者会見）",
-              "url": "https://www.mod.go.jp/j/press/kisha/2026/1214a_r.html"
-            },
-            {
-              "name": "写真：Ominae／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Ministry_of_Defense_Ichigaya_Building.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:16:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "storyId": "gsdf-matsumoto-private-training",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg",
-          "id": "2026-12-15-0600-02",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "米連邦地裁、防災・治安の補助金に選挙・移民政策の条件を付ける措置を無効に",
-          "summary": "米ロードアイランド州の連邦地裁は14日、トランプ政権が連邦緊急事態管理庁（FEMA）の補助金に付けた選挙・移民政策に関する条件を無効とした。25州と首都ワシントンが起こした訴訟で、対象の補助金はテロ対策や災害への備えなどに使われる。\n\n政権側は、手書きの紙の投票用紙に対応する機器の導入計画を州に求め、移民法の執行に協力することも条件にしていた。司法省は選挙関連の条件について、別の裁判所がすでに執行を止めているため、この訴訟で争う必要はないと主張した。今回の地裁は、政権がその別件判決に上訴していることを指摘し、条件は補助金の目的と合理的な関係がなく、法令や憲法に反すると判断した。\n\n資料写真：米ワシントンのFEMA本部の入り口（2025年、G. Edward Johnson／CC BY 4.0、縮小のみ）。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-administrations-election-immigration-conditions-2026-12-14/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/eb6c244a9947c40b9a34cacda0e185a1"
-            },
-            {
-              "name": "写真：G. Edward Johnson／CC BY 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:21:50+09:00",
-          "topics": [
-            "us",
-            "politics",
-            "disaster"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg/960px-2025-02-07_FEMA_entrance_sign_Washington_DC_14-12-51.jpg",
-          "id": "2026-12-15-0600-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12830,7 +12713,7 @@
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
       "category": "domestic",
       "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 9,
+      "articleCount": 8,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
@@ -12857,7 +12740,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 21
+      "articleCount": 20
     },
     {
       "id": "ukraine-ceasefire-attacks",
