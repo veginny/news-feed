@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T15:03:33+09:00",
+  "updatedAt": "2026-12-17T15:37:46+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1530",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T15:30:00+09:00",
+      "markets": "ドル／円は午後3時時点で1ドル＝162円台前半でもみ合い（ロイター）。",
+      "highlight": "トランプ米大統領、エプスタイン関連文書の追加公開を義務付ける法案に拒否権",
+      "articles": [
+        {
+          "id": "2026-12-17-1530-01",
+          "category": "world",
+          "title": "トランプ米大統領、エプスタイン関連文書の追加公開を義務付ける法案に拒否権",
+          "summary": "トランプ米大統領は16日（米国時間）、少女買春などの罪で起訴され自殺した富豪ジェフリー・エプスタイン氏に関する司法省の資料の追加公開を義務付ける法案に拒否権を行使したと、ロイター通信とAP通信が報じました。法案は今月、上院が反対なしで、下院もほぼ全会一致で可決しており、日本時間17日午後2時の期限までに拒否権が行使されなければ自動的に成立する予定でした。トランプ氏は期限の数分前に拒否権を行使しました。\n\nトランプ氏は議会への声明で、法案は「明白に違憲」で、被害者に関する機微な情報を本人の同意なしに開示させるものだと説明しました。民主党のシューマー上院院内総務は拒否権を覆すと表明し、AP通信によると、下院は米東部時間17日朝に再可決の採決を予定しています。拒否権を覆すには上下両院でそれぞれ3分の2以上の賛成が必要です。AP通信によると、トランプ氏の拒否権行使は2025年1月の政権復帰後3回目です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343629"
+            },
+            {
+              "name": "KSAT（AP）",
+              "url": "https://www.ksat.com/news/politics/2026/12/17/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+            }
+          ],
+          "publishedAt": "2026-12-17T15:01:00+09:00",
+          "topics": [
+            "politics",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/3/1200x/img_43f99f6c35cc8bc7984317e9f69f060637609.jpg"
+        },
+        {
+          "id": "2026-12-17-1530-02",
+          "category": "world",
+          "title": "米上院、中国車の販売を少なくとも2042年まで禁じる法案を全会一致で可決　下院で再採決へ",
+          "summary": "米上院は16日（米国時間）、中国の自動車メーカーの車を米国で輸入・販売・製造することを禁じる「コネクテッド車両安全法案」を全会一致で可決したと、ロイター通信とフォーブスが報じました。ロイターによると、禁止は少なくとも2042年まで続き、商務省は国家安全保障を理由に期間を延ばせます。\n\n上院は、中国の投資家の出資比率が一定以上の企業を対象とする基準を、2029年までは25％、その後は20％とする修正を加えました。ロイターによると、修正した法案は下院で改めて採決され、可決されればトランプ大統領に送られます。ホワイトハウスはコメントしておらず、トランプ氏は中国メーカーが米国内で車を生産することには反対しないとの考えを示してきました。中国はこの法案に強く反対しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343605"
+            },
+            {
+              "name": "Forbes",
+              "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/senate-passes-sweeping-ban-on-chinese-cars-ahead-of-house-vote/"
+            }
+          ],
+          "publishedAt": "2026-12-17T13:19:00+09:00",
+          "topics": [
+            "mobility",
+            "china",
+            "us",
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/4/1200x/img_34fa70162f65d89f649b2f37b4615f81152916.jpg"
+        },
+        {
+          "id": "2026-12-17-1530-03",
+          "category": "world",
+          "title": "サウジ南部ジザンの発電所に攻撃、一部で停電　連合軍はフーシ派の発射と発表",
+          "summary": "サウジアラビア南部ジザンの発電所が16日（現地時間）に攻撃を受け、周辺の一部で電力の供給が止まったと、ロイター通信とアラブ・ニュースが報じました。サウジ主導の連合軍は、イエメンの親イラン武装組織フーシ派が発射体を撃ち込んだと発表しました。サウジのエネルギー省は、けが人はいないと説明しています。\n\nエネルギー省によると、影響を受けた利用者の大半は復旧し、残りも作業を続けています。連合軍の報道官は、攻撃には「対応する」とXに投稿しました。ロイターによると、フーシ派はサウジのエネルギー施設や空港などへの無人機・ミサイル攻撃を続けており、サウジ側もイエメン国内のフーシ派の拠点を攻撃しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343611"
+            },
+            {
+              "name": "Arab News（SPA）",
+              "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765"
+            }
+          ],
+          "publishedAt": "2026-12-17T14:05:00+09:00",
+          "topics": [
+            "energy",
+            "security"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/8/1200x/img_088b407ff8a3d48ded74608990d63e3e50390.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1503",
       "edition": "update",
@@ -12886,61 +12971,6 @@
               "name": "日揮ホールディングス",
               "url": "https://prtimes.jp/main/html/rd/p/000000358.000065135.html"
             }
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-14-1528",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T15:28:42+09:00",
-      "articles": [
-        {
-          "id": "2026-12-14-1528-01",
-          "category": "world",
-          "title": "中国で服役のアステラス製薬社員が帰国、刑期満了で出所",
-          "summary": "中国で拘束されていたアステラス製薬の日本人社員が14日、刑期を終えて出所し、日本に帰国した。在中国日本大使館が帰国を明らかにした。男性は2023年3月に北京で拘束され、中国の裁判所でスパイ罪により実刑判決を受けていた。",
-          "sources": [
-            {
-              "name": "朝日新聞",
-              "url": "https://smart.asahi.com/v/article/ASVDG151WVDGUHBI01MM.php"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3155187"
-            },
-            {
-              "name": "広島ホームテレビ",
-              "url": "https://www.home-tv.co.jp/news/content/?news_id=000555024"
-            }
-          ],
-          "publishedAt": "2026-12-14T12:57:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-14-1528-02",
-          "category": "business",
-          "title": "JCRファーマの希少疾患薬、日本創薬支援が国内事業化に最大15億円",
-          "summary": "JCRファーマは14日、デュシェンヌ型筋ジストロフィー治療薬givinostatの国内事業化に向け、日本創薬支援と資金面での協力を始めたと発表した。日本政策投資銀行が設立した日本創薬支援は、承認取得や販売開始に向けた費用の一部として最大15億円を拠出する予定。JCRファーマは2026年内の国内承認申請を目指す。",
-          "sources": [
-            {
-              "name": "JCRファーマ",
-              "url": "https://www.jcrpharm.co.jp/news/002571.html"
-            },
-            {
-              "name": "適時開示情報（MONEY BOX）",
-              "url": "https://moneybox.jp/disclosure/article.php?id=1300751&src=tdnet"
-            }
-          ],
-          "publishedAt": "2026-12-14T13:00:00+09:00",
-          "topics": [
-            "health"
           ],
           "importance": 1
         }
