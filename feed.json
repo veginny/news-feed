@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T05:02:48+09:00",
+  "updatedAt": "2026-12-18T05:34:02+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0530",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T05:30:00+09:00",
+      "highlight": "米上院も拒否権を覆し、エプスタイン文書法が成立",
+      "articles": [
+        {
+          "id": "2026-12-18-0530-01",
+          "category": "world",
+          "title": "米上院も拒否権を覆し、エプスタイン文書法が成立　トランプ氏2期目で初",
+          "summary": "米上院は17日（日本時間18日未明）、トランプ大統領が拒否権を行使したエプスタイン関連文書の追加公開を求める法案について、98対1で拒否権を覆しました。下院も同じ日に415対5で覆しており、法案は成立しました。トランプ氏の2期目で議会が拒否権を覆したのは初めてだと、AP通信が報じました。反対したのはタバービル上院議員（共和党）だけでした。\n\n法律は、州の司法長官や被害者、議員が司法省を相手に文書の公開を求めて提訴できるようにし、黒塗りの理由を一つずつ示すよう求めます。記録を隠したり壊したりした当局者には刑事罰の可能性もあります。トランプ氏は拒否権を行使した際、「昔のニュース」だとしていました。ブランシュ司法長官は、法律の一部は憲法に反すると考えており、その部分は法廷で争い、従わない考えを示したと、AP通信が伝えています。",
+          "sources": [
+            {
+              "name": "PBSニュースアワー（AP）",
+              "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
+            },
+            {
+              "name": "フォックス・ニュース",
+              "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote"
+            },
+            {
+              "name": "ABCニュース",
+              "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
+            }
+          ],
+          "publishedAt": "2026-12-18T04:03:00+09:00",
+          "topics": [
+            "politics",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T125811Z_2038321029_RC2O9PAUZ89X_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x681.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0502",
       "edition": "update",
