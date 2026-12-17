@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T12:03:55+09:00",
+  "updatedAt": "2026-12-17T12:40:26+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,92 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-17-1240",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-17T12:40:00+09:00",
+      "markets": "日経平均は午前、前日比1491円97銭高の5万9525円08銭と大幅反発（TOPIXは3805.07）。半導体関連株に買いが広がりました。",
+      "highlight": "法人事業税の地方への再配分、割合引き上げで合意　高市首相と小池都知事",
+      "articles": [
+        {
+          "category": "domestic",
+          "title": "法人事業税の地方への再配分、割合引き上げで合意　高市首相と小池都知事",
+          "summary": "東京とそれ以外の地域の税収格差の是正をめぐり、高市首相と東京都の小池知事が17日に首相官邸で会談し、法人事業税のうち地方に再配分する割合を、現在のおよそ30％から引き上げることで合意したと、NHKが報じました。\n\n政府・与党は、この割合を約52％に引き上げる方向で調整していると、NHKとテレビ朝日系のANNが報じています。来年度の税制改正で最大の焦点とされてきた問題です。引き上げ幅の詳細や都側の要望の扱いは、今後まとまる税制改正大綱の内容が注目されます。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92770"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92873"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17140236"
+            }
+          ],
+          "publishedAt": "2026-12-17T12:13:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92770/20261217de92770_E0000283475_1_l.jpg",
+          "id": "2026-12-17-1240-01"
+        },
+        {
+          "category": "tech",
+          "title": "AppleとMicron、米国製メモリで提携拡大　自社製5Gモデム向けに約85億ドル",
+          "summary": "米アップルと米半導体大手マイクロン・テクノロジーは16日（米国時間）、提携を広げると発表しました。アップルの自社製5Gモデム向けのメモリを、マイクロンの米バージニア州マナサス工場で生産し、アップルは約85億ドルの購入を約束します。\n\n生産するのは低消費電力DRAM「LPDDR5X」で、両社は米国で初めての生産になるとしています。2028年に生産を始め、2030年以降も続ける予定です。マイクロンはマナサス工場の能力拡大に10億ドル超を投じ、バージニア州への投資は数年で計35億ドル超になります。アップルのジョン・ターナスCEOは、消費者向け機器のメモリは供給がなお逼迫していると述べました。",
+          "sources": [
+            {
+              "name": "Apple Newsroom",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004123/"
+            }
+          ],
+          "publishedAt": "2026-12-17T11:34:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us"
+          ],
+          "importance": 1,
+          "id": "2026-12-17-1240-02"
+        },
+        {
+          "category": "markets",
+          "title": "日経平均、午前は1491円高の5万9525円　半導体関連株に買い",
+          "summary": "17日午前の東京株式市場で日経平均株価は大幅に反発し、上げ幅は一時1500円を超えました。午前の終値は前日比1491円97銭高の5万9525円08銭、東証株価指数（TOPIX）は56.73ポイント高の3805.07でした。\n\n共同通信は、米中両政府が半導体分野での協力に同意したと伝わり、前日の米国市場で半導体株が上昇した流れを受けたとしています。ロイターは、米マイクロン・テクノロジーとアップルの提携などAI・半導体関連の好材料が安心感につながったと伝えました。一方で、日銀の金融政策決定会合やマイクロンの決算を控え、午後は伸び悩む可能性も指摘されています。",
+          "sources": [
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/17/0021145030.shtml"
+            },
+            {
+              "name": "OANDA（共同）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701000821/"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343598"
+            }
+          ],
+          "publishedAt": "2026-12-17T11:46:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 1,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/0/1200x/img_c0b39ac76d281f83fa36dae19e22bde394602.jpg",
+          "id": "2026-12-17-1240-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-1203",
       "edition": "update",
@@ -12747,157 +12833,6 @@
       ]
     },
     {
-      "id": "2026-12-14-1207",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-14T12:07:00+09:00",
-      "markets": "日経平均は前引け1207円高の5万8771円、ドル円は161円台前半、ブレント原油は85ドル台に反発",
-      "highlight": "中国甘粛省でM5.8の地震、死者39人に　家屋倒壊で閉じ込めも、国家地震災害三級応急対応を発動",
-      "articles": [
-        {
-          "id": "2026-12-14-1207-01",
-          "category": "world",
-          "title": "中国甘粛省でM5.8の地震、死者39人に　家屋倒壊で閉じ込めも、国家地震災害三級応急対応を発動",
-          "summary": "中国甘粛省白銀市会寧県で14日午前5時13分（日本時間同6時13分）、マグニチュード5.8の地震が発生しました。国営新華社通信によると、現地時間14日午前10時時点で甘粛省で37人、隣接する寧夏回族自治区で2人の計39人が死亡しました。香港の公共放送RTHKは、88人が負傷し、41人ががれきなどに閉じ込められたと伝えています。\n\n震源の深さは約10キロの浅い地震で、国務院の抗震救災指揮部と応急管理部は国家地震災害三級応急対応を発動しました。甘粛省の消防当局は900人を動員して救助にあたり、G20出席のため米マイアミに滞在中の習近平国家主席も、捜索と負傷者の救護に全力を挙げるよう指示したと報じられています。被害の全容はまだ調査中で、冬季の厳しい寒さの中での救助と被災者支援が焦点になります。",
-          "sources": [
-            {
-              "name": "新華社",
-              "url": "https://www.xinhuanet.com/20261214/b7bed2e4e5b645b08e44b106f40dc4a7/c.html"
-            },
-            {
-              "name": "産経ニュース（共同）",
-              "url": "https://www.sankei.com/article/20261214-FSEBVPWJQBITBM27AJFIYYMTV4/"
-            },
-            {
-              "name": "RTHK",
-              "url": "https://news.rthk.hk/rthk/ch/component/k2/1881426-20261214.htm"
-            }
-          ],
-          "publishedAt": "2026-12-14T11:32:00+09:00",
-          "topics": [
-            "china",
-            "disaster"
-          ],
-          "imageUrl": "https://www.sankei.com/resizer/v2/CKBDP6DDYVOURJILP6JZZJ3NCU.jpg?auth=94bdfcccc7543bef8963948f38895d5607c8c24ea4ad067ac7c6d067fed31980&quality=50&smart=true&width=1200&height=675",
-          "storyId": "gansu-earthquake-dec-2026",
-          "importance": 3
-        },
-        {
-          "id": "2026-12-14-1207-02",
-          "category": "domestic",
-          "title": "安保3文書の原案が判明　VLS搭載潜水艦の動力は「原子力について検討の上、速やかに結論」、対中は「最大の戦略的な挑戦」を維持",
-          "summary": "政府が月内に改定する安全保障関連3文書の原案が14日判明しました。共同通信と産経新聞によると、反撃能力強化のための垂直ミサイル発射装置（VLS）搭載潜水艦の次世代動力について「原子力について検討の上、速やかに結論を得る」と明記しました。産経新聞によれば、政府素案の段階では「原子力動力の検討に着手し、早期に結論を得る」としており、表現が修正された形です。VLS搭載潜水艦自体は「導入する」と記載し、次期防衛力整備計画で1隻の建造を含む1兆円超の経費を計上する方針とされます。\n\n対中国では、日中共同声明など「四つの基本文書の諸原則と共通認識を堅持する」と記す一方、中国の対外姿勢や軍事動向を「最大の戦略的な挑戦」とする現行表現は維持しました。中国・ロシア・北朝鮮の「関係深化」に関する項目も新たに設けたとされます。今週は自民・維新の与党内協議が本格化する見通しで、原子力潜水艦や非核三原則の扱いをめぐる調整が注目されます。",
-          "sources": [
-            {
-              "name": "47NEWS（共同通信）",
-              "url": "https://www.47news.jp/15375456.html"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261214-2BCKRU4VGBLTDMP454JN6PQBKM/"
-            },
-            {
-              "name": "中日新聞",
-              "url": "https://www.chunichi.co.jp/article/1353087"
-            }
-          ],
-          "publishedAt": "2026-12-14T10:46:00+09:00",
-          "topics": [
-            "security",
-            "politics",
-            "china"
-          ],
-          "storyId": "defense-budget-66t",
-          "imageUrl": "https://www.sankei.com/resizer/v2/MLTM2VF4EZPTFM7QHAPFPAQRTA.jpg?auth=81fabd7cbab8108fd56e203be08142472b08cc2e9eea43359bf2f066a757e39c&quality=50&smart=true&width=1200&height=675",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-14-1207-03",
-          "category": "markets",
-          "title": "日経平均、前引けは1207円高の5万8771円　米ハイテク株高と原油安で買い戻し、一時5万9000円台回復",
-          "summary": "14日午前の東京株式市場で、日経平均株価は前週末比1207円04銭高の5万8771円65銭で前場を終え、大幅に反発しました。先物主導で一時1500円近く上昇し5万9000円台を回復する場面もありましたが、その後は戻り売りに押されました。みんかぶによると、プライム市場の値上がり銘柄数は1304と全体の8割以上を占め、売買代金は概算3兆4709億円でした。\n\n前週末は大幅に下落していたことに加え、米国市場で原油価格の大幅下落や金利低下を背景にハイテク株が買い戻された流れを引き継ぎました。アドバンテストやレーザーテック、ソフトバンクグループが買われた一方、キオクシアホールディングスやフジクラは伸び悩みました。外国為替市場ではドル円が1ドル＝161円台前半で推移しており、18日の日銀金融政策決定会合を控えて相場の方向感が注目されます。",
-          "sources": [
-            {
-              "name": "みんかぶ",
-              "url": "https://minkabu.jp/news/4683967"
-            },
-            {
-              "name": "時事ドットコム",
-              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121400498"
-            },
-            {
-              "name": "財経新聞（フィスコ）",
-              "url": "https://www.zaikei.co.jp/article/20261214/882104.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T11:47:00+09:00",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://assets.minkabu.jp/images/ogp/og_news_market.webp",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-1207-04",
-          "category": "markets",
-          "title": "原油先物が反発、4カ月ぶり安値から　フーシ派によるサウジへの追加攻撃を警戒、ブレントは85ドル台",
-          "summary": "14日のアジア時間の原油先物は、11日に付けた約4カ月ぶりの安値から反発しています。ロイター通信によると、日本時間午前10時10分時点で北海ブレント先物は0.65ドル高の1バレル＝85.42ドル、米WTI先物は0.51ドル高の77.71ドルでした。両先物は先週、7%超下落していました。\n\n先週は、米下院が議会承認なしの対イラン戦争の停止を求める決議案を可決し、イスラエルで新首相が就任したことなどから、イラン情勢がこれ以上激化しないとの見方が広がり、原油は大きく売られました。一方、イエメンのフーシ派は12日、サウジアラビアのジッダ港や東西石油パイプラインのポンプ施設などへの作戦を実施したと発表しており、投資家は追加攻撃を警戒しています。国際エネルギー機関（IEA）は11日、2027年の世界の石油供給過剰幅の予測を3分の1超引き下げました。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://topics.smt.docomo.ne.jp/article/reuters/world/reuters-20261214044"
-            }
-          ],
-          "publishedAt": "2026-12-14T11:04:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261214044.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-1207-05",
-          "category": "business",
-          "title": "ヒューマノイド開発のアトムと大日本印刷が基本合意　フィジカルAI・部材・セキュリティで共同開発、国産機の実用化めざす",
-          "summary": "双腕二足型のヒューマノイドロボットを開発するスタートアップのアトム（東京・江東区）と大日本印刷（DNP）は14日、国産ヒューマノイドロボットの開発・製造・社会実装に向けたパートナーシップの基本合意書を締結したと発表しました。両社はフィジカルAI、ロボット向け部材、セキュリティの3テーマで共同開発を進め、DNPの事業拠点や顧客ネットワークを使った実証と事業化を検討します。\n\n発表によると、製造や物流、小売、商業施設などでは人手不足への対応が課題となっており、人と同じ空間や設備で危険・高負荷な作業を担えるヒューマノイドへの期待が高まっています。一方で、実用化にはAIの高度化に加え、機体の耐久性や保守性、安全性、経済性の確立が必要とされています。アトムは自律的な認識・判断・行動を担うフィジカルAI基盤モデルも自社開発しており、国内企業の連携による国産ヒューマノイドの事業化の進み具合が注目されます。",
-          "sources": [
-            {
-              "name": "PR TIMES（アトム発表）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000010.000172692.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T10:30:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "tech"
-          ],
-          "imageUrl": "https://prcdn.freetls.fastly.net/release_image/172692/10/172692-10-00b15d7454d705b90916fbe7cd7ccf8a-2554x1438.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-14-1207-06",
-          "category": "business",
-          "title": "SBIホールディングス、韓国Kbankとステーブルコインによる日韓送金で基本合意　SBI新生銀行と共同で概念実証へ",
-          "summary": "SBIホールディングスは14日、韓国初のインターネット専業銀行であるKbankと、ステーブルコインを活用したクロスボーダー送金・決済分野での協業に向けた基本合意書を締結したと発表しました。日本円建てと韓国ウォン建てのステーブルコインの活用も含め、ブロックチェーン技術を使った日韓間の新たな送金の仕組みを共同で検討します。\n\nその一環として、SBI新生銀行とKbankがテストネットを使った概念実証（PoC）を実施する予定です。日本円建てステーブルコイン「JPYSC」などを用い、金融機関同士のシステム連携、ステーブルコインの流動性管理、マネーロンダリング対策（AML/CFT）や本人確認（KYC）など、実際の金融サービスに必要な要件を検証するとしています。具体的な手順は今後協議するとしており、ステーブルコインが既存の国際送金を補完する手段として実用化に向かうかが焦点です。",
-          "sources": [
-            {
-              "name": "SBIホールディングス（発表）",
-              "url": "https://www.sbigroup.co.jp/news/2026/1214_16791.html"
-            }
-          ],
-          "publishedAt": "2026-12-14T12:07:00+09:00",
-          "topics": [
-            "crypto"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -13109,6 +13044,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
+      "category": "markets",
+      "updatedAt": "2026-12-17T11:46:00+09:00",
+      "articleCount": 14,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
       "summary": "GMOインターネットは不正アクセスを受けて停止していた「お名前.com レンタルサーバー」と「ConoHa WING」で、17日午前8時からWeb表示を順次再開した。全サーバーの復旧時期は未定で、利用者がサーバーに保存していた情報へのアクセスの有無は調査が続いている。",
@@ -13127,15 +13071,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の追加利上げへの警戒が、米国やアジアの株式市場に広がっている。15日の米国株はダウ平均が786ドル安と5営業日続落し、年初来で下落に転じた。16日の日経平均は一時1394円超下げたが、終値では165円安の5万8033円まで持ち直した。",
-      "category": "markets",
-      "updatedAt": "2026-12-17T06:28:00+09:00",
-      "articleCount": 14,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
       "id": "physical-intelligence-robotics-ai",
       "title": "Physical IntelligenceのロボットAI",
       "summary": "米Physical Intelligenceは、家事や組み立てなど複数工程を扱うロボット向けAI「π1」を発表した。米フォーブスとロイターは、同社が約15億ドルを調達したと報じた。",
@@ -13149,7 +13084,7 @@
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は16日、海峡でタンカー4隻が爆発・炎上したと発表し、通航管理の「新たな段階」を主張しましたが、ロイターは確認できていないとしています。同じ日にはイラク・バスラ港の近くでもタンカーが無人機に攻撃されました。",
       "category": "world",
       "updatedAt": "2026-12-17T03:41:00+09:00",
-      "articleCount": 6,
+      "articleCount": 5,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
@@ -13221,7 +13156,7 @@
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。政府は15日、追加で必要な16兆円程度の財源のうち、予算編成改革で7.5兆円程度を確保し、防衛力強化資金の残高からも3兆〜4兆円程度を充てる内訳案を自民党税調に示しました。賄いきれない分は法人税増税を含む税制措置で対応する考えです。",
       "category": "domestic",
       "updatedAt": "2026-12-15T14:34:00+09:00",
-      "articleCount": 2,
+      "articleCount": 1,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
@@ -13248,7 +13183,7 @@
       "summary": "中国甘粛省会寧県で発生したマグニチュード5.8の地震で、甘粛省と寧夏回族自治区で合わせて62人が死亡した。甘粛省の被災地域では道路が通行可能となり、電力・通信もおおむね復旧した。被災者の生活支援が続いている。",
       "category": "world",
       "updatedAt": "2026-12-14T22:01:01+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/china-earthquake.jpg"
     },
     {
