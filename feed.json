@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T06:34:07+09:00",
+  "updatedAt": "2026-12-18T07:36:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,40 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0730",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T07:30:00+09:00",
+      "markets": "17日のニューヨーク市場ではダウ平均が1000ドルあまり高い4万8900ドル台、ナスダック総合指数は4％あまり上がりました。",
+      "highlight": "NY株、ダウ1000ドル超高　エヌビディア約12％高でナスダック4％上昇",
+      "articles": [
+        {
+          "id": "2026-12-18-0730-01",
+          "category": "markets",
+          "title": "NY株、ダウ1000ドル超高　エヌビディア約12％高でナスダック4％上昇",
+          "summary": "17日のニューヨーク株式市場で、ダウ工業株30種平均は前日比1000ドルあまり（約2.2％）高い4万8900ドル台で取引を終えました。S&P総合500種は約3.2％高の7197前後、ナスダック総合指数は4％あまり高い2万4420前後と、ハイテク株を中心に大きく値上がりしました。エヌビディアは約12％上昇しました。\n\n米投資情報サイトのモトリーフールは、AI向け半導体の需要が続くとの見方や、Anthropicがエヌビディア製半導体の購入に向けて資金調達を協議していると伝わったこと、取引終了後のマイクロンの決算発表を控えた買いを材料に挙げています。投資情報サイトのInvezzは、AI投資や金利上昇への懸念で売られていた銘柄が買い戻されたと伝え、アナリストはラトニック商務長官の上院での証言とは直接の関係はないとみていると報じました。",
+          "sources": [
+            {
+              "name": "モトリーフール",
+              "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-nvidia-jumps-on-renewed-ai-chip-demand-ahead-of-micron-earnings/"
+            },
+            {
+              "name": "Invezz",
+              "url": "https://invezz.com/ng/news/2026/12/17/nasdaq-jumps-41percent-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+            }
+          ],
+          "publishedAt": "2026-12-18T06:46:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0630",
       "edition": "update",
@@ -12268,190 +12302,6 @@
       ]
     },
     {
-      "id": "2026-12-15-0701",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T07:01:21+09:00",
-      "markets": "",
-      "highlight": "日本、国際刑事裁判所の2027年分担金を前倒しで全額支払い",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "日本、国際刑事裁判所の2027年分担金を前倒しで全額支払い",
-          "summary": "国際刑事裁判所（ICC）のロザリオ・アイタラ第1副所長は14日、日本による2027年分の分担金の支払いが完了したと共同通信に明らかにした。高市首相は11月、ICCの赤根智子所長に、2027年分を年内に全額支払うと伝えていた。\n\n米国がICCを制裁対象に指定したことを受け、ICCは加盟国に早期の支払いを求めている。米国の制裁が来年4月に全面発動すると加盟国からの送金が難しくなるおそれがあり、最大の拠出国である日本の前払いは、ICCが活動資金を確保する助けになる。\n\n資料写真：オランダ・ハーグのICC本部（2016年、Hypergio／CC BY-SA 4.0、加工なし）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞掲載）",
-              "url": "https://kumanichi.com/articles/2068701"
-            },
-            {
-              "name": "外務省（11月の表敬記録）",
-              "url": "https://www.mofa.go.jp/mofaj/ila/ila/pageit_000001_00003.html"
-            },
-            {
-              "name": "写真：Hypergio／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_Headquarters,_Netherlands.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T05:13:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/International_Criminal_Court_Headquarters%2C_Netherlands.jpg",
-          "id": "2026-12-15-0701-01",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "米政権、人員削減で解雇した連邦職員の再雇用を優遇へ　労組などと和解",
-          "summary": "米トランプ政権は、昨年の連邦政府の人員削減で解雇された元職員を一部の職で優先的に採用することで、労働組合や自治体などと和解した。双方が14日、サンフランシスコの連邦地裁に合意内容を提出した。\n\n政権は各機関に人員削減計画を求めた昨年の通達を撤回し、10人以上を対象にした未実施の解雇通知も取り消す。今後、10人以上を解雇しようとする機関は、原則として少なくとも60日前に計画を公表し、一般から意見を募る。合意は2028年4月まで適用される。\n\n資料写真：サンフランシスコの連邦地裁が入るフィリップ・バートン連邦ビル（2025年、Marincyclist／CC BY-SA 4.0、加工なし）。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/world-at-work/trump-administration-gives-re-hire-priority-former-federal-workers-settlement-2026-12-14/"
-            },
-            {
-              "name": "Bloomberg Law",
-              "url": "https://news.bloomberglaw.com/daily-labor-report/federal-unions-cities-settle-lawsuit-against-trumps-doge-cuts"
-            },
-            {
-              "name": "写真：Marincyclist／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Phillip_Burton_Federal_Building_%26_United_States_Courthouse.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T04:02:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Phillip_Burton_Federal_Building_%26_United_States_Courthouse.jpg",
-          "id": "2026-12-15-0701-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T06:40:00+09:00",
-      "markets": "14日の米国株はダウ平均が494ドル安の4万8499ドル、S&P500が1.2％安の6984.58、ナスダック総合指数が1.2％安で終了。米10年債利回りは4.85％に低下、ドル円は161円台後半（ブルームバーグ、ニューヨーク午後4時ごろ）。",
-      "highlight": "米国とインド、通商協定の第1段階に署名　G20の会場でモディ首相とトランプ氏が立ち会い",
-      "articles": [
-        {
-          "category": "world",
-          "title": "米国とインド、通商協定の第1段階に署名　G20の会場でモディ首相とトランプ氏が立ち会い",
-          "summary": "インドのゴヤル商工相と米国のグリア通商代表は14日（日本時間15日朝）、米マイアミ近郊ドラルで開かれているG20首脳会議の合間に、両国の通商協定に署名しました。インドのANI通信によると、署名はモディ首相とトランプ大統領の会談に合わせて行われました。デカン・クロニクル紙は、これが協定の第1段階で、詳しい関税の内訳や分野別の譲歩は近く公表されると伝えています。\n\nANI通信によると、協定には関税の見直しや幅広い品目での関税ゼロ、デジタル・技術分野での協力が含まれ、インド側が慎重な農業分野は例外扱いとされました。米国は11月、協定がまとまればインド製品への関税の上限を17％とし、まとまらなければ25％に引き上げる考えを示していましたが、最終的な税率はまだ明らかになっていません。トランプ氏は「5000億ドルを超える史上最大級の取引の一つだ」と述べ、モディ首相は「インドと米国の新たな歴史を刻むものだ」と述べました。",
-          "sources": [
-            {
-              "name": "トリビューン（ANI）",
-              "url": "https://www.tribuneindia.com/news/usa-news/india-us-ink-historic-bilateral-trade-agreement-potentially-unlocks-30-trillion-us-market-for-indian-exports"
-            },
-            {
-              "name": "デカン・クロニクル",
-              "url": "https://www.deccanchronicle.com/business/india-us-sign-first-phase-trade-deal-at-miami-g20-summit-2013991"
-            },
-            {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/world/trump-confirms-us-signing-trade-deal-with-india-at-g20/story"
-            }
-          ],
-          "publishedAt": "2026-12-15T06:27:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://www.deccanchronicle.com/h-upload/2026/12/14/2126600-aa-8806328xxxxx.jpg",
-          "id": "2026-12-15-0640-01",
-          "importance": 2
-        },
-        {
-          "category": "markets",
-          "title": "NY株4日続落、ダウ494ドル安　S&P500は1.2％安で7000割れ、オラクルは時間外で上昇",
-          "summary": "14日の米国株式市場は、ダウ平均が4日続落し、前週末比494ドル33セント安の4万8499ドル55セントで取引を終えました。AP通信によると、S&P500は81.59ポイント（1.2％）安の6984.58、ナスダック総合指数は279.21ポイント（1.2％）安の2万3308.75でした。朝方の上昇は続かず、銀行株が下げを主導しました。その理由についてAPは金利上昇が景気を冷やすとの懸念を、共同通信はサイバー攻撃への警戒感を挙げています。共同通信によると、AIの先行きへの警戒感も根強く、対中輸出規制などへの懸念からエヌビディアが下落しました。\n\n取引終了後に決算を発表したオラクルは、ロイター通信によると時間外取引で4％ほど上昇しました。同社は12〜2月期の売上高が前年同期比36〜40％増の233億8000万〜240億7000万ドルになるとの見通しを示し、LSEGがまとめた市場予想の233億5000万ドルを上回りました。",
-          "sources": [
-            {
-              "name": "AP（ヤフー・ファイナンス）",
-              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
-            },
-            {
-              "name": "共同通信（OANDA）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121501000180/"
-            },
-            {
-              "name": "ロイター（StreetInsider転載）",
-              "url": "https://www.streetinsider.com/Reuters/Oracle+forecasts+third-quarter+revenue+above+estimates+on+AI+cloud+demand/27470380.html"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://jp.investing.com/news/earnings/article-1789444"
-            }
-          ],
-          "publishedAt": "2026-12-15T06:22:00+09:00",
-          "topics": [
-            "stocks",
-            "us"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://content-media.investing.com/news/LYNXMPEB2H0Q1_L.jpg",
-          "id": "2026-12-15-0640-02",
-          "importance": 2
-        },
-        {
-          "category": "tech",
-          "title": "グーグル、GeminiアプリにAIエージェントを無料で導入　メール整理や買い物を代行、米加豪韓で開始",
-          "summary": "米グーグルは14日、対話型AI「Gemini（ジェミニ）」のアプリに、利用者に代わって作業を進めるAIエージェントを導入しました。ロイター通信によると、新設の「エージェント」タブから使え、急ぎのメールの通知や予定の整理、Gmailの返信の下書き、価格比較などをバックグラウンドで行います。メッセージの送信や購入などは利用者の承認が必要だとしています。\n\n米国、カナダ、オーストラリア、韓国の対象利用者は無料で使え、他の国には来年初めから広げる予定です。米クオーツによると、店舗への電話とGoogle Payでの購入は米国に限られます。米メタは買い物や旅行の予約などを行うエージェント「Muse」を、米オープンAIは複数のアプリをまたいで動くエージェント「dots」を出しており、消費者向けAIエージェントをめぐる競争が強まっています。",
-          "sources": [
-            {
-              "name": "ロイター（Investing.com配信）",
-              "url": "https://investing.com/news/stock-market-news/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-5085732"
-            },
-            {
-              "name": "Quartz",
-              "url": "https://qz.com/google-gemini-agent-consumer-meta-muse-openai-121426"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:11:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBD1RL_L.jpg",
-          "id": "2026-12-15-0640-03",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "子どものSNS利用「年齢で一律に規制すべき」66％　NHK世論調査",
-          "summary": "NHKが行った12月の世論調査で、子どものSNS利用を年齢によって一律に規制すべきかを尋ねたところ、「規制すべきだ」が66％、「規制する必要はない」が22％でした。NHKが15日に伝えました。同じ調査で、高市内閣の支持率は51％、不支持は34％でした。\n\n子どものSNS利用をめぐっては、こども家庭庁が年齢による一律の制限は設けず、SNS事業者に利用者の年齢確認を義務づける方向で検討していると、NHKが今月3日に報じています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91078"
-            },
-            {
-              "name": "NHKニュース（12月3日）",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261203de85365"
-            },
-            {
-              "name": "NHKニュース（内閣支持率）",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261214de91071"
-            }
-          ],
-          "publishedAt": "2026-12-15T05:14:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261203de85365/20261203de85365_E0000003451_1_l.jpg",
-          "id": "2026-12-15-0640-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12663,6 +12513,15 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
+      "category": "markets",
+      "updatedAt": "2026-12-18T06:46:00+09:00",
+      "articleCount": 12,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "eu-tiktok-dsa-design-dec-2026",
       "category": "tech",
       "title": "TikTokへのEU制裁とアプリ設計見直し",
@@ -12699,15 +12558,6 @@
       "updatedAt": "2026-12-17T15:53:00+09:00"
     },
     {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
-      "category": "markets",
-      "updatedAt": "2026-12-17T15:30:00+09:00",
-      "articleCount": 12,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
@@ -12740,7 +12590,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "ukraine-ceasefire-attacks",
