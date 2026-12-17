@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T04:36:56+09:00",
+  "updatedAt": "2026-12-18T05:02:48+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,72 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0502",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T05:02:48+09:00",
+      "markets": "",
+      "highlight": "Claude、他アプリへの音声入力をベータ提供　スマホではリアルタイム通訳も",
+      "articles": [
+        {
+          "id": "2026-12-18-0502-01",
+          "category": "tech",
+          "title": "Claude、他アプリへの音声入力をベータ提供　スマホではリアルタイム通訳も",
+          "summary": "米アンソロピックは17日、デスクトップ版Claudeで、メールやブラウザーなど他のアプリに話した内容を直接入力できる「quick write」のベータ提供を始めた。Mac、Windows、Linuxで、入力欄を選んでショートカットを押しながら話すと文字が入る。無料プランでも使えるが、Team・Enterpriseプランやパスワード欄、ターミナルには対応しない。\n\niPhoneとAndroidのClaudeアプリでは、1台のスマートフォンを使って異なる言語を話す2人の会話を音声で通訳する機能もベータで提供する。通訳は音声モードが対応する50言語で使え、対象はPro、Max、Ultraの利用者に限られる。\n\n資料写真：アンソロピックのダリオ・アモデイCEO（2023年、Kimberly White/Getty Images for TechCrunch／CC BY 2.0、加工なし）",
+          "sources": [
+            {
+              "name": "Claude by Anthropic（公式発表）",
+              "url": "https://claude.com/resources/articles/talk-instead-of-type"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真・ライセンス）",
+              "url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T18:12:25Z",
+          "topics": [
+            "ai",
+            "tech",
+            "software"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg"
+        },
+        {
+          "id": "2026-12-18-0502-02",
+          "category": "tech",
+          "title": "Meta、音声対話AI「Muse Realtime Voice」を開発者に公開　日本語など11言語",
+          "summary": "米メタは17日、自社のAIサービス「Muse」で使う音声対話モデル「Muse Realtime Voice」を、開発者向けのMeta Model APIで提供し始めた。音声を受け取って音声で応答するモデルで、日本語を含む11言語と200種類を超える声に対応する。利用者は会話の途中で言語を切り替えられる。\n\n開発者は自社アプリに音声対話を組み込み、情報検索などの処理を既存のAIエージェントに任せられる。料金は接続時間1分あたり0.02ドルで、別のモデルに推論を任せた場合は、その利用分が加算される。\n\n資料写真：米カリフォルニア州メンローパークのメタ本社（2022年、LPS.1／CC0、加工なし）",
+          "sources": [
+            {
+              "name": "Meta for Developers（公式発表）",
+              "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice?project_id=1775916636764246"
+            },
+            {
+              "name": "The New Stack",
+              "url": "https://thenewstack.io/meta-muse-realtime-voice/"
+            },
+            {
+              "name": "Wikimedia Commons（資料写真・ライセンス）",
+              "url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-17T18:00:00Z",
+          "topics": [
+            "ai",
+            "tech",
+            "software"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0430",
       "edition": "update",
@@ -12467,109 +12533,6 @@
       ]
     },
     {
-      "id": "2026-12-15-0502",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T05:02:09+09:00",
-      "markets": "",
-      "highlight": "英当局、WhatsAppで他社AIの利用継続をメタに命令　競争法の調査中",
-      "articles": [
-        {
-          "category": "tech",
-          "title": "英当局、WhatsAppで他社AIの利用継続をメタに命令　競争法の調査中",
-          "summary": "英国の競争・市場庁（CMA）は14日、対話アプリ「WhatsApp」で他社のAIエージェントを引き続き利用できるよう、メタに暫定措置を命じた。メタは競争法に基づく調査が始まる直前と同じ条件で、他社サービスの提供を認める必要がある。\n\nCMAは、メタが自社のAIエージェント「Muse」を目立つ位置に表示する一方、他社のサービスを制限し、英国の利用者の選択肢を狭めていないかを調べている。メタは調査開始時、WhatsAppはこうしたサービスの主要な提供経路ではないと反論していた。暫定措置は調査中に適用され、競争法に違反したかどうかはまだ判断されていない。\n\n資料写真：英CMAが入るロンドンのThe Cabot（2025年12月、Rc1959／CC BY-SA 4.0、加工なし）。",
-          "sources": [
-            {
-              "name": "英国競争・市場庁（暫定措置の発表）",
-              "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
-            },
-            {
-              "name": "写真：Rc1959／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:25_Cabot_Square.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:29:07+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/25_Cabot_Square.jpg",
-          "id": "2026-12-15-0502-01",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "身代金要求型のサイバー犯罪を支えた基盤を無害化　日本など12カ国が共同捜査",
-          "summary": "警察庁は14日、日本や米英を含む12カ国の共同捜査で、企業などに身代金を要求するサイバー犯罪に使われた基盤を無害化したと発表した。犯罪グループにサーバーを提供していた事業者の運営者がルーマニアで拘束された。\n\n警察庁によると、この基盤を利用していた犯罪グループ「アキラ」は2023年以降に世界で1万2千社以上を標的とし、被害額は約617億円に上った。日本でも今年11月までに13都道府県で49件の被害が確認されている。日本の警察は被害企業が支払った暗号資産の流れを調べ、運営者の特定に協力した。\n\n資料写真：警察庁などが入る中央合同庁舎第2号館（2007年、BlackRiver／CC BY 3.0、加工なし）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞掲載）",
-              "url": "https://kumanichi.com/articles/2068639"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3156678?display=1"
-            },
-            {
-              "name": "写真：BlackRiver／CC BY 3.0",
-              "url": "https://commons.wikimedia.org/wiki/File:GovernmentOfficeComplexNo2.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-14T23:43:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/GovernmentOfficeComplexNo2.jpg",
-          "id": "2026-12-15-0502-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0445",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T04:45:00+09:00",
-      "markets": "",
-      "highlight": "高市首相、G20で中東の早期安定化と海上航行の安全を訴え　重要鉱物の恣意的な輸出規制に懸念",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "高市首相、G20で中東の早期安定化と海上航行の安全を訴え　重要鉱物の恣意的な輸出規制に懸念",
-          "summary": "米マイアミで14日（日本時間15日未明）に始まったG20首脳会議で、高市早苗首相は経済成長などをテーマにした最初の会合で発言し、中東地域全体の早期の安定化が不可欠だと強調しました。アナドル通信などによると、首相はホルムズ海峡とバブ・エル・マンデブ海峡の自由で安全な航行を求め、欧州・大西洋とインド太平洋の安全保障は切り離せなくなっているとして、力や威圧による一方的な現状変更はどの地域でも認められないと述べました。\n\n首相はルールに基づく自由で公正な国際経済秩序の重要性を訴え、不透明で過大な補助金などの非市場的な政策と、重要鉱物の恣意的な輸出規制が供給網を脅かしていると指摘しました。悪意あるサイバー活動への対処を急ぐべき課題に挙げたほか、途上国の債務問題ではG20の「共通枠組み」の着実な実施を求めました。アナドル通信は、中国が軍民両用品やレアアースの輸出管理を強めていると伝えています。サミットは15日まで開かれます。\n\n写真：マイアミのG20会場での首脳の記念撮影（NHK）。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91554"
-            },
-            {
-              "name": "アナドル通信（USMuslims転載）",
-              "url": "https://www.usmuslims.com/japans-premier-urges-middle-east-stabilization-safe-navigation-at-g20-387201h.htm"
-            },
-            {
-              "name": "Report（アゼルバイジャン）",
-              "url": "https://report.az/en/foreign-politics/takaichi-urges-g20-action-on-security-and-economic-imbalances"
-            }
-          ],
-          "publishedAt": "2026-12-15T02:30:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91554/20261215de91554_E0000274920_1_l.jpg",
-          "id": "2026-12-15-0445-01",
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12858,7 +12821,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 22
+      "articleCount": 21
     },
     {
       "id": "ukraine-ceasefire-attacks",
