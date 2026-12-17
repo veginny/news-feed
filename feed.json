@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T03:04:40+09:00",
+  "updatedAt": "2026-12-18T03:35:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,62 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0330",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T03:30:00+09:00",
+      "highlight": "アクセンチュア、9〜11月期は4％増収の194億ドル　通期の売上高見通しは据え置き",
+      "articles": [
+        {
+          "id": "2026-12-18-0330-01",
+          "category": "business",
+          "title": "アクセンチュア、9〜11月期は4％増収の194億ドル　通期の売上高見通しは据え置き",
+          "summary": "米コンサルティング大手アクセンチュアは17日、2026年9〜11月期（2027年8月期の第1四半期）の決算を発表しました。売上高は前年同期比4％増（現地通貨ベースでは5％増）の194億4000万ドル、新規受注額は2％増の215億ドルでした。1株利益は4.06ドルで、15％増えました。\n\n通期の売上高見通しは、現地通貨ベースで3〜6％増のまま据え置きました。1株利益の見通しは為替の影響を織り込んで14.11〜14.53ドルとし、為替の影響を除いた範囲は変えていません。ジュリー・スウィート最高経営責任者（CEO）は「AIが生み出す新たな機会を取り込んでいる」と述べました。米メディアのQuartzは、市場予想を上回る決算だったと報じています。",
+          "sources": [
+            {
+              "name": "アクセンチュア（決算発表）",
+              "url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2027/q1-fy27-accenture-earnings-news-release.pdf"
+            },
+            {
+              "name": "Quartz",
+              "url": "https://qz.com/accenture-earnings-beat-revenue-bookings-climb-121726"
+            }
+          ],
+          "publishedAt": "2026-12-17T21:33:16+09:00",
+          "topics": [
+            "software"
+          ],
+          "importance": 1,
+          "imageUrl": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Accenture-logo-121726-1200x630.jpg"
+        },
+        {
+          "id": "2026-12-18-0330-02",
+          "category": "world",
+          "title": "ドイツ、トラック搭載型のパトリオット射撃ユニットを発注　レイセオンが19億ドルで受注",
+          "summary": "米防衛大手RTX傘下のレイセオンは17日、ドイツ向けにトラックに載せたパトリオット防空システムの射撃ユニットを製造する19億ドルの契約を受注したと発表しました。ドイツの現在の構成をもとに、ウクライナでの教訓を反映して展開や配置換えを速くするほか、発射機やレーダー、交戦管制装置の電源も新しくします。設計や主要部品、最終組み立てには欧州の企業が加わります。ユニットの数や納入時期は明らかにしていません。\n\nロイター通信によると、北大西洋条約機構（NATO）の調達機関は今週、レイセオンとMBDAドイツの合弁会社に、ドイツ、オランダ、スペイン、スウェーデン向けのパトリオット迎撃ミサイルを24億2000万ユーロで発注しています。防衛専門メディアのディフェンス・ポストは、ドイツ連邦議会の予算委員会が、総額207億ユーロの装備調達の一部としてパトリオットの新しい運搬車両を承認していたと伝えました。",
+          "sources": [
+            {
+              "name": "レイセオン（公式発表）",
+              "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html"
+            },
+            {
+              "name": "ロイター（KELO）",
+              "url": "https://kelo.com/2026/12/17/rtxs-raytheon-to-make-patriot-fire-units-for-germany-in-1-9-billion-deal/"
+            },
+            {
+              "name": "ディフェンス・ポスト",
+              "url": "https://thedefensepost.com/2026/12/17/raytheon-patriot-fire-units-germany/"
+            }
+          ],
+          "publishedAt": "2026-12-17T23:00:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0304",
       "edition": "update",
@@ -12552,47 +12608,6 @@
           ],
           "imageUrl": "https://www.uxtv.co.jp/wp-content/uploads/2026/11/20261126204157_3300875.jpg",
           "id": "2026-12-15-0345-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0307",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T03:07:01+09:00",
-      "markets": "",
-      "highlight": "佐藤琢磨、2027年のインディ500参戦決定　新チームで3勝目に挑む",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "佐藤琢磨、2027年のインディ500参戦決定　新チームで3勝目に挑む",
-          "summary": "米ドレイヤー＆レインボールド・レーシングは14日、2027年のインディアナポリス500マイル（インディ500）に佐藤琢磨が参戦すると発表しました。佐藤はホンダエンジンを搭載する23号車に乗り、同チームからコナー・デイリーとともに出場します。佐藤は2017年に日本人で初めてこのレースを制し、2020年にも優勝しました。2027年の決勝は現地時間5月30日で、佐藤は自身3度目の優勝を目指します。\n\n資料写真：2017年のインディ500で優勝した佐藤琢磨。Taka anzai／CC BY-SA 4.0（縮小のみ）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068646"
-            },
-            {
-              "name": "Motorsport.com",
-              "url": "https://au.motorsport.com/indycar/news/takuma-sato-chases-third-indy-500-title-with-dreyer-reinbold-racing-in-2027/10882776/"
-            },
-            {
-              "name": "インディアナポリス・モーター・スピードウェイ",
-              "url": "https://www.indianapolismotorspeedway.com/news-multimedia/news/2026/12/14/12-14-sato-500-news"
-            },
-            {
-              "name": "写真：Taka anzai（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Takuma_Sato_at_Indy500_2017.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-14T23:15:00+09:00",
-          "topics": [
-            "mobility",
-            "us"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Takuma_Sato_at_Indy500_2017.jpg/960px-Takuma_Sato_at_Indy500_2017.jpg",
-          "id": "2026-12-15-0307-01",
           "importance": 1
         }
       ]
