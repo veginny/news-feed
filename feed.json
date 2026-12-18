@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T19:17:00+09:00",
+  "updatedAt": "2026-12-18T20:12:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,126 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-2012",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T20:12:00+09:00",
+      "markets": "日経平均の終値は前日比716円39銭高の6万0482円35銭でした。ドル円は18日午後5時時点で前日比1円03銭円高ドル安の1ドル＝161円13～15銭でした。NY原油先物1月限は17日、1バレル81.51ドルで取引を終えました。",
+      "highlight": "ルネサス、米Arasを約3645億円で買収へ　製品ライフサイクル管理に事業拡大",
+      "articles": [
+        {
+          "id": "2026-12-18-2012-01",
+          "title": "ルネサス、米Arasを約3645億円で買収へ　製品ライフサイクル管理に事業拡大",
+          "summary": "ルネサスエレクトロニクスは18日、製品ライフサイクルマネジメント（PLM）とデジタルスレッドのプラットフォームを提供する米Aras（アラス、マサチューセッツ州アンドーバー）を買収する契約を結んだと発表しました。基本取得価額は22億5000万ドル（1ドル162円換算で約3645億円）の現金で、米国の完全子会社を通じてArasの全株式を取得します。資金は手元資金で充てる予定で、規制当局の承認などを経て2027年上半期中の完了を見込んでいます。\n\nロイターによると、ルネサスはArasの顧客でもありました。ルネサスは2024年に電子機器設計ソフト大手のAltiumを買収しており、Arasの技術と組み合わせて、製品の構想から廃棄までを対象とする統合デジタルプラットフォームの構築を目指すとしています。Arasの技術は電子機器にとどまらず、機械やソフトウェアを含む幅広い製造業の製品データ管理に使われています。",
+          "sources": [
+            {
+              "name": "ルネサスエレクトロニクス",
+              "url": "https://www.renesas.com/ja/about/newsroom/regarding-acquisition-aras-corporation"
+            },
+            {
+              "name": "ロイター（dメニューニュース）",
+              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261218060"
+            }
+          ],
+          "publishedAt": "2026-12-18T12:22:00+09:00",
+          "topics": [
+            "semiconductors",
+            "software"
+          ],
+          "importance": 2,
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261218060.jpg"
+        },
+        {
+          "id": "2026-12-18-2012-02",
+          "title": "自動車総連、2027年春闘のベア要求目安「1万5000円以上」　過去最高の水準",
+          "summary": "自動車メーカーなどの労働組合でつくる自動車総連は18日、2027年春闘に向け、基本給を底上げするベースアップ（ベア）に相当する賃金改善分の要求目安を月額「1万5000円以上」とする方針を発表しました。2026年春闘で掲げた「1万2000円以上」より水準を引き上げ、要求額の目安としては過去最高です。\n\n共同通信によると、自動車総連は物価上昇を上回る賃上げによる実質賃金の改善や、産業競争力の強化に向けた人材確保を訴えています。中国メーカーなどの台頭で競争が激しくなっていることを踏まえ、今後5年を産業基盤の強化を実現するための変革期と位置付けました。方針は来年1月に開く中央委員会で正式に決めるとしています。金子晃浩会長は記者会見で「設備投資も必要だが、それを使いこなすのは人だ」と述べました。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121801163"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15399458.html"
+            }
+          ],
+          "publishedAt": "2026-12-18T19:04:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261218at69S_ogp.jpg"
+        },
+        {
+          "id": "2026-12-18-2012-03",
+          "title": "ロシア中銀、政策金利を14％に据え置き　3会合連続、今後の利上げの可能性にも言及",
+          "summary": "ロシア中央銀行は18日の理事会で、主要政策金利を14％に据え置くことを決めました。共同通信によると、据え置きは3会合連続です。ロシア中銀は声明で、2026年後半の経済は全体として緩やかに成長している一方、足元の物価上昇圧力は強まり、インフレ期待も高いまま推移していると説明しました。\n\nロシア中銀は、今後の会合で政策金利の引き上げの是非を、インフレとインフレ期待の動向や内外の環境によるリスクの評価に応じて判断するとしています。また、実施している金融政策のもとで、年間のインフレ率は2027年に4.0％に戻り、その後も目標水準で推移すると見込んでいます。",
+          "sources": [
+            {
+              "name": "ロシア中央銀行",
+              "url": "https://cbr.ru/press/keypr/"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15400059.html"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/economy/2237657"
+            }
+          ],
+          "publishedAt": "2026-12-18T19:47:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 1,
+          "imageUrl": "https://cbr.ru/common/images/share-1.jpg"
+        },
+        {
+          "id": "2026-12-18-2012-04",
+          "title": "ソフトバンク、前巨人のウィットリー投手を獲得　1年契約、背番号は32",
+          "summary": "ソフトバンクは18日、巨人を自由契約となっていた米国出身のフォレスト・ウィットリー投手（29）の獲得を発表しました。背番号は32です。日刊スポーツによると、契約は1年で、年俸は6億円超に出来高払いを加えたものです。\n\nウィットリー投手は身長201センチで、時事通信によると、今季は巨人で14試合に登板し3勝4敗、防御率2.31でした。日刊スポーツは、シーズン後半は上半身のコンディション不良で登板がなかったと伝えています。同紙によると、ソフトバンクは今季リーグ3連覇と2年連続日本一を果たしましたが、先発陣の補強を最優先課題とし、広島から国内FA権を行使した森下暢仁投手も獲得しています。ウィットリー投手は球団を通じて「機会をいただけたことに感謝している。あらゆる形でチームに貢献したい」とコメントしました。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?g=spo&k=2026121800961"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/baseball/news/202612180001326.html"
+            }
+          ],
+          "publishedAt": "2026-12-18T16:19:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.nikkansports.com/baseball/news/img/202612180001326-w500_0.jpg"
+        },
+        {
+          "id": "2026-12-18-2012-05",
+          "title": "理研と東大、二酸化炭素から「超分子プラスチック」を高速合成　常温常圧・触媒なしで",
+          "summary": "理化学研究所と東京大学の研究グループは18日までに、二酸化炭素（CO2）を原料に使い、常温・常圧、触媒なしで高速に合成できる新しい「超分子プラスチック」を開発したと発表しました。成果は米科学誌サイエンスに掲載されました。理研によると、複数のアミノ基を持つ化合物と複数のグアニジン基を持つ化合物の混合物にCO2ガスを吹き込むと、CO2が分子同士をつなぐ構造の一部となり、約2秒で分子集合体が急速に成長しました。大気中に含まれるCO2でも反応が進むことを確認したとしています。\n\n理研によると、原料の構造を変えることで、柔らかい材料から強度の高い材料まで作り分けられ、多くの材料は加熱してさまざまな形に再成形できます。使用後は材料を水酸化カルシウム水溶液に入れることで、CO2を炭酸カルシウムとして固定し、原料を回収できました。時事通信によると、開発に携わった桑山元伸さんは、現状は水や湿気で分解しやすく、実用化には耐久性を高める必要があると話しています。",
+          "sources": [
+            {
+              "name": "理化学研究所",
+              "url": "https://www.riken.jp/press/2026/20261218_1/"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?g=soc&k=2026121800797"
+            }
+          ],
+          "publishedAt": "2026-12-18T14:35:00+09:00",
+          "topics": [
+            "science"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.riken.jp/medialibrary/riken/pr/press/2026/20261218_1/20261218_1_twitter.png"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1917",
       "edition": "update",
@@ -10314,275 +10434,6 @@
         }
       ],
       "publishedAt": "2026-12-15T20:24:00+09:00"
-    },
-    {
-      "id": "2026-12-15-2005",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T20:05:05+09:00",
-      "markets": "",
-      "highlight": "ロシアで拘束の北海道新聞記者、勾留延長に弁護側が不服申し立て",
-      "articles": [
-        {
-          "title": "ロシアで拘束の北海道新聞記者、勾留延長に弁護側が不服申し立て",
-          "topics": [
-            "diplomacy"
-          ],
-          "publishedAt": "2026-12-15T17:06:00+09:00",
-          "summary": "北海道新聞社は15日、ロシア当局に拘束されている今井裕紀記者の弁護側が、勾留延長に対する不服をモスクワ市裁判所に申し立てたと明らかにした。申し立ては14日付で、審理は年明け以降になる見通しだ。モスクワの地区裁判所は9日、勾留期限を2027年3月13日まで延長した。\n\n今井記者は10月にロシア極東のサハリン州で拘束された。ロシア当局が主張するスパイ容疑について、今井記者は否定している。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068968"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3159562?display=1"
-            },
-            {
-              "name": "北海道新聞社本社・資料写真：Ezo-fuji（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E9%81%93%E6%96%B0%E8%81%9E%E7%A4%BE_%E6%96%B0%E7%A4%BE%E5%B1%8B_02.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%E5%8C%97%E6%B5%B7%E9%81%93%E6%96%B0%E8%81%9E%E7%A4%BE_%E6%96%B0%E7%A4%BE%E5%B1%8B_02.jpg/960px-%E5%8C%97%E6%B5%B7%E9%81%93%E6%96%B0%E8%81%9E%E7%A4%BE_%E6%96%B0%E7%A4%BE%E5%B1%8B_02.jpg",
-          "id": "2026-12-15-2005-01",
-          "importance": 2
-        },
-        {
-          "title": "ドイツのZEW景況感、12月は24.0に低下　市場予想下回る",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "publishedAt": "2026-12-15T19:03:00+09:00",
-          "summary": "ドイツの欧州経済研究センター（ZEW）が15日に発表した12月の景況感指数は24.0と、11月の35.6から11.6ポイント低下した。ロイターが集計した市場予想の30.8も下回った。\n\nこの指数は金融市場の専門家に今後の景気見通しを尋ねる調査で、プラスは改善を見込む回答が悪化を見込む回答を上回ることを示す。一方、現況指数は前月のマイナス33.2からマイナス38.1へ低下し、足元の景気に対する評価も悪化した。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/retail-consumer/german-investor-morale-falls-more-than-expected-december-zew-finds-2026-12-15/"
-            },
-            {
-              "name": "dts通信（Förde.news）",
-              "url": "https://www.foerde.news/news/eil-zew-konjunkturerwartungen-im-dezember-gesunken-1797328601920.html"
-            },
-            {
-              "name": "フランクフルト金融街・資料写真：Epizentrum（CC BY-SA 3.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Frankfurt_Bankenviertel.20130616.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Frankfurt_Bankenviertel.20130616.jpg/960px-Frankfurt_Bankenviertel.20130616.jpg",
-          "id": "2026-12-15-2005-02",
-          "importance": 1
-        },
-        {
-          "title": "鹿児島市、平川動物公園の観覧車を撤去する案　1月29日まで意見募集",
-          "topics": [
-            "society"
-          ],
-          "publishedAt": "2026-12-15T19:27:00+09:00",
-          "summary": "鹿児島市は15日、平川動物公園の遊園地から観覧車を撤去する案を含む再整備計画の素案を公表した。観覧車は1993年に設置され、老朽化に伴う大規模改修には多額の費用がかかるという。跡地には子ども向けコースターを入れる案が示された。\n\n市は遊園地と隣接する錦江湾公園を一体的に整備する方針で、素案への市民意見を2027年1月29日まで受け付ける。",
-          "sources": [
-            {
-              "name": "鹿児島市（基本計画の素案・意見募集）",
-              "url": "https://www.city.kagoshima.lg.jp/kanshin/hirakawa-kinkouwankihonkeikaku.html"
-            },
-            {
-              "name": "南日本放送（TBS NEWS DIG）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3159503?display=1"
-            },
-            {
-              "name": "平川動物公園入口・資料写真：Sakoppi（CC BY 3.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Kagoshima_City_Hirakawa_Zoological_Park.JPG"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Kagoshima_City_Hirakawa_Zoological_Park.JPG",
-          "id": "2026-12-15-2005-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1942",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T19:42:48+09:00",
-      "markets": "欧州株は小幅安で始まり、STOXX600は0.3%安、独DAXは0.4%安、仏CAC40は0.3%安となりました（日本時間17時43分時点）。東京市場で日経平均は485円安の5万8198円で取引を終えています。",
-      "highlight": "ロシアとウクライナが侵攻後で最大規模となる捕虜交換を15日から始める予定です。イスラエルを訪れたEUのカラス上級代表は新政権の方針転換を歓迎しました。",
-      "articles": [
-        {
-          "title": "ロシアとウクライナ、侵攻後最大の捕虜交換へ　ベラルーシで15・16日",
-          "summary": "ベラルーシ国営ベルタ通信は、ロシアとウクライナが15日と16日にベラルーシ国内で捕虜交換を行うと報じました。11月の直接協議での合意に基づくもので、ロシアの人権担当者を乗せた機体がベラルーシ南東部ゴメリの空港に着いたと伝えています。ロシア大統領府は、プーチン大統領がトランプ米大統領との電話協議でクリスマス前の交換を提案したとしています。\n\nトランプ氏は11日、双方1702人ずつ計3404人が交換されると述べており、2022年2月の侵攻開始以降で最大規模になる見通しです。ロシアのRTは15日に双方501人ずつが解放されると伝え、ゼレンスキー大統領は双方が複数段階の交換を準備していると述べました。侵攻以降これまでに1万8000人以上が解放・帰還していますが、現在も拘束されている人数は公表されていません。",
-          "sources": [
-            {
-              "name": "AFPBB News（AFP）",
-              "url": "https://www.afpbb.com/articles/-/3667500"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343353"
-            }
-          ],
-          "publishedAt": "2026-12-15T18:54:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/8/5/1620wm/img_8585244bee731c2ee94c91918c63f7fe178664.jpg",
-          "id": "2026-12-15-1942-01",
-          "importance": 1
-        },
-        {
-          "title": "EUのカラス上級代表がイスラエル訪問　ラピド新外相「入植者の暴力への批判は正しい」",
-          "summary": "EUのカラス外交安全保障上級代表は15日、イスラエルを訪れ、新政権が前政権の「過激な政策」から転換したことを歓迎しました。そのうえで、ヨルダン川西岸やガザ地区を巡る懸念に対応するよう求めました。カラス氏は、ラピド外相が就任後に迎えた最初の外国要人です。\n\nラピド氏はEUを基本的な価値観を共有するパートナーだと述べ、入植者による暴力を批判してきた人たちに「あなた方の言う通りだ」と語り、前政権の対応は十分ではなかったと認めました。ガザについてはハマスに責任があるとしつつ、イスラエルも住民の生活状況に取り組む必要があるとして「子どもたちが大人の戦争で死ぬべきではない」と述べました。",
-          "sources": [
-            {
-              "name": "AFPBB News（AFP）",
-              "url": "https://www.afpbb.com/articles/-/3667504"
-            },
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/liveblog_entry/lapid-touts-shared-values-with-visiting-eu-foreign-chief-says-israel-must-help-gaza-recover/"
-            }
-          ],
-          "publishedAt": "2026-12-15T19:25:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "storyId": "israel-new-government",
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/9/e/1620wm/img_9e3c23f995250280096bac6e77b0b0ca93570.jpg",
-          "id": "2026-12-15-1942-02",
-          "importance": 1
-        },
-        {
-          "title": "ライアンエアー、欧州航空業界団体A4Eを脱退　ルフトハンザなどと対立",
-          "summary": "欧州格安航空大手のライアンエアーは15日、2015年に創設メンバーとして加わった業界団体「欧州航空会社協会（A4E）」を脱退したと発表しました。EUの所有・支配規則を巡り、エールフランスKLMとルフトハンザが別の団体ENAAを通じて、業界で合意した立場を損なっていると批判しています。\n\nENAAはアイルランドの航空当局を相手取って手続きを起こしており、審理を進められるかを判断するダブリン高等法院の審問が16日に予定されています。ENAAは10月、ライアンエアーの株式のうちEU域内の保有は3月末時点で30%にとどまると主張しましたが、ライアンエアーは規則を完全に守っているとしています。オリアリーCEOは「戻ることはない」と述べ、A4Eは決定を尊重するとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343350"
-            },
-            {
-              "name": "Ryanair",
-              "url": "https://corporate.ryanair.com/news/ryanair-leaves-a4e-today-as-lufthansa-air-france-klm-lobby-against-agreed-industry-reforms/"
-            }
-          ],
-          "publishedAt": "2026-12-15T17:40:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/5/1200x/img_85b9b61f90216d0f05b2b32d8f3cbe7340101.jpg",
-          "id": "2026-12-15-1942-03",
-          "importance": 1
-        },
-        {
-          "title": "陸幕長、報道まで防衛相に直接報告せず「私の判断」　隊員死亡の私的訓練",
-          "summary": "長野県松本市の山中で行われた私的な訓練に参加した陸上自衛隊の20代の3等陸尉が死亡した問題で、荒井正芳陸上幕僚長は15日の記者会見で、今月報道が出るまで小泉防衛大臣に直接報告していなかったと明らかにしました。隊員は陸自OBが企画した9月19日から22日の訓練に参加し、24日に亡くなりました。防衛省は9月27日に死因を把握し、荒井氏は28日に警察の捜査に協力するよう部隊に指示していました。\n\n荒井氏は、報道前に大臣へ詳細を報告しなかったのは捜査への協力を考えた「私の判断」だったと説明しました。大臣への最初の報告は「格闘技イベントに参加し死亡」という内容で、荒井氏自身も当初はそう聞いていたとしています。小泉大臣は15日、文民統制の観点から問題があった可能性があると述べており、荒井氏はこうした批判を重く受け止めるとしています。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/58963"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91678"
-            }
-          ],
-          "publishedAt": "2026-12-15T19:39:00+09:00",
-          "topics": [
-            "security",
-            "politics"
-          ],
-          "storyId": "gsdf-matsumoto-private-training",
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/8/f/1200wm/img_8febda5582edda4178d8128a7ed6377243529.jpg",
-          "id": "2026-12-15-1942-04",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1924",
-      "edition": "update",
-      "title": "ニュース更新",
-      "markets": "",
-      "highlight": "政府、米OpenAIとサイバー対策で覚書　AI悪用の情報や企業システムの未公開の脆弱性を共有",
-      "articles": [
-        {
-          "title": "政府、米OpenAIとサイバー対策で覚書　AI悪用の情報や企業システムの未公開の脆弱性を共有",
-          "summary": "政府の国家サイバー統括室は15日、米OpenAIとサイバーセキュリティー分野で協力する覚書を結んだ。テレビ朝日によると、OpenAIは自社が検知したAIの悪用に関する情報や、企業のシステムで見つかった公表前の脆弱性を政府と共有する。サイバー対策にAIを使う政府職員の研修や、AIの新しい活用方法の検証にも協力する。\n\n共同通信によると、OpenAIのジェイソン・クォン最高戦略責任者が同日、東京都内で古川俊治サイバー安全保障担当相と会談した。AIを悪用した攻撃の増加が課題になっている。政府は先月まとめたサイバー対策の緊急パッケージにAI企業との連携を盛り込んでいた。OpenAIは今年5月、金融分野から始める「日本サイバー・アクションプラン」を発表している。",
-          "publishedAt": "2026-12-15T18:43:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "テレビ朝日（ANN、KSB瀬戸内海放送掲載）",
-              "url": "https://news.ksb.co.jp/ann/article/17135130"
-            },
-            {
-              "name": "共同通信（OANDA掲載）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121501001771/"
-            },
-            {
-              "name": "INTERNET Watch（5月の日本サイバー・アクションプラン）",
-              "url": "https://internet.watch.impress.co.jp/docs/news/2113409.html"
-            }
-          ],
-          "id": "2026-12-15-1924-01",
-          "importance": 2
-        },
-        {
-          "title": "「AIエージェント博」が東京・新宿で開幕　自律的に仕事を進めるAIのサービスを実演",
-          "summary": "自律的に仕事を進める「AIエージェント」を使ったサービスを集めた展示会「AIエージェント博 2026」が15日、東京・新宿の新宿住友ビルで始まった。AI専門メディアを運営するアイスマイリーが主催し、16日まで開かれる。NHKによると、AIエージェントを使ったサービスが来場者の注目を集めている。\n\n主催者によると、講演は55本。今回は出展企業のAIの動きを大画面で見せる「AIライブデモステージ」を新設し、社外秘の文書を専用端末の中だけで扱うAIエージェントや、発注書を読み取って受注処理をするAIエージェントを実演する。初日は日本マイクロソフトの担当者が基調講演し、AIエージェントを会社のデータや業務の流れとつなぐことの重要性を話した。",
-          "publishedAt": "2026-12-15T15:16:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91833"
-            },
-            {
-              "name": "AIsmiley（主催者の開催報告）",
-              "url": "https://aismiley.co.jp/ai_news/aiagant-haku2026-01/"
-            },
-            {
-              "name": "アイスマイリーの発表（ドリームニュース）",
-              "url": "https://www.dreamnews.jp/press/0000371415"
-            }
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91833/20261215de91833_E0000276454_1_l.jpg",
-          "id": "2026-12-15-1924-02",
-          "importance": 1
-        },
-        {
-          "title": "米ナビタス、X-FABの米テキサス工場に最大1億ドルを共同投資へ　AIデータセンター向けSiC半導体を増産",
-          "summary": "米半導体メーカーのナビタス・セミコンダクターと、欧州の半導体受託製造会社X-FABは、炭化ケイ素（SiC）半導体の生産での長期提携を拡大すると発表した。ナビタスは、X-FABの米テキサス州ラボックの工場に最大1億ドルを共同で投資する計画。X-FAB自身の投資と合わせて設備を増やし、拡張が終わる2030年までにX-FABのSiCの生産能力を月1万4000枚（ウエハー投入ベース）にする。\n\nSiCは電力を効率よく変換するパワー半導体の材料で、両社は次世代のAIデータセンター向けの需要を見込む。今回の発表は提携の大枠で、最終的な契約はまだ結ばれていない。",
-          "publishedAt": "2026-12-15T13:30:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "ナビタスとX-FABの発表（GlobeNewswire、StockTitan掲載）",
-              "url": "https://www.stocktitan.net/news/NVTS/navitas-and-x-fab-announce-long-term-strategic-partnership-to-boost-17hve5dijhcy.html"
-            },
-            {
-              "name": "Option Finance（AOF）",
-              "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-x-fab-silicon-renforce-son-partenariat-avec-navitas-semiconductor.html"
-            }
-          ],
-          "id": "2026-12-15-1924-03",
-          "importance": 1
-        }
-      ],
-      "publishedAt": "2026-12-15T19:24:00+09:00"
     },
     {
       "id": "2026-12-10-morning",
