@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T09:37:16+09:00",
+  "updatedAt": "2026-12-18T09:59:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0959",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T09:59:20+09:00",
+      "markets": "",
+      "highlight": "欧州の気象衛星Metop-SGB1、アリアン6での打ち上げを延期",
+      "articles": [
+        {
+          "id": "2026-12-18-0959-01",
+          "category": "tech",
+          "title": "欧州の気象衛星Metop-SGB1、アリアン6での打ち上げを延期",
+          "summary": "フランス国立宇宙研究センター（CNES）は18日朝（日本時間）、欧州の気象衛星Metop-SGB1を載せたアリアン6の打ち上げ手順を中止したと発表しました。ロケットは仏領ギアナの宇宙センターから打ち上げられる予定でしたが、この回は離陸しませんでした。衛星を運用する欧州気象衛星機構（EUMETSAT）は、新たな打ち上げ日時はアリアンスペースが確認した後に発表するとしています。\n\nMetop-SGB1は欧州宇宙機関（ESA）が開発した次世代の気象衛星で、2025年に打ち上げられたMetop-SGA1と異なる観測機器を搭載しています。降水や雲、風などの観測を補い、天気予報や気候の監視に役立てる計画です。\n\n写真：仏領ギアナの発射台で試験中のアリアン6（資料写真）。ESA / M. Pedoussaut、CC BY-SA 3.0 IGO、改変なし。ライセンス：https://creativecommons.org/licenses/by-sa/3.0/igo/",
+          "sources": [
+            {
+              "name": "CNES（打ち上げ延期の発表）",
+              "url": "https://bsky.app/profile/cnes.fr/post/3n4vr6pkth22c"
+            },
+            {
+              "name": "EUMETSAT（運用機関の発表）",
+              "url": "https://bsky.app/profile/eumetsat.int/post/3n4vribhkpc2t"
+            },
+            {
+              "name": "Wikimedia Commons（ESAの資料写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Ariane_6_ESA-CC.jpg"
+            }
+          ],
+          "topics": [
+            "space",
+            "tech"
+          ],
+          "publishedAt": "2026-12-18T09:42:45+09:00",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ariane_6_ESA-CC.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0930",
       "edition": "update",
@@ -12038,95 +12075,6 @@
           "storyId": "g20-miami-2026",
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Balmoral_Castle.jpg",
           "id": "2026-12-15-1009-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0950",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T09:50:00+09:00",
-      "markets": "日経平均は前日比320円安の5万8363円で取引を始め、9時5分時点で454円安。ドル円は1ドル＝161円台後半。",
-      "highlight": "スマートニュースが東証グロースに上場、初値は公開価格を7.5％下回る1295円",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "スマートニュースが東証グロースに上場　初値は公開価格を7.5％下回る1295円",
-          "summary": "ニュースアプリ「SmartNews」を運営するスマートニュース（証券コード676A）が15日、東京証券取引所グロース市場に上場しました。財経新聞が伝えたフィスコの配信によると、初値は公開価格の1400円を7.5％下回る1295円で、初値がつくまでの出来高は137万8500株でした。\n\n同社は2012年創業で、今回の上場は新株を発行しない既存株主の売り出しのみのため、会社に手取金は入りません。国内の月間利用者は2026年9月末時点で2340万人、米国は310万人で、2026年12月期は売上収益約377億円、営業利益約44億円を見込んでいます。広告事業の強化やAIを使った機能の拡充、地図アプリなど新アプリの展開を成長戦略に掲げています。",
-          "sources": [
-            {
-              "name": "財経新聞（フィスコ）",
-              "url": "https://www.zaikei.co.jp/article/20261215/882305.html"
-            },
-            {
-              "name": "BRIDGE",
-              "url": "https://thebridge.jp/2026/11/smartnews-tse-growth-ipo-approved"
-            },
-            {
-              "name": "スマートニュース（PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000770.000007945.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T09:14:00+09:00",
-          "topics": [
-            "stocks",
-            "startups"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_Bell_of_Tokyo_Stock_Exchange.jpg",
-          "id": "2026-12-15-0950-01",
-          "importance": 2
-        },
-        {
-          "category": "tech",
-          "title": "米クラウドフレア、米AI企業と86億ドル超の7年契約　CPU計算基盤を専用で提供",
-          "summary": "米ネットサービス大手クラウドフレアは14日、名前を明らかにしていない米国のAI企業と、総額86億ドル超の7年契約を結んだと発表しました。ロイターなどによると、内訳はCPUの計算基盤が79億ドル、クラウドサービスが7億5000万ドル超で、同社が1社の顧客に設備を専用で割り当てるのは初めてです。2027年6月末までに容量の約45％、2027年末までに全量を提供する計画です。\n\n同社は新たな設備に約23億ドルを投じる見込みで、手元資金でまかなうとしています。ロイターによると、2026年通期の売上高見通しは29億9300万〜29億9400万ドルに引き上げられ、株価は時間外取引で約4％上昇しました。同社は、AIエージェントはこうした汎用のCPUで動くと説明しています。",
-          "sources": [
-            {
-              "name": "Investing.com（ロイター）",
-              "url": "https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-stock-rises-4-8-220135890.html"
-            },
-            {
-              "name": "The Next Web",
-              "url": "https://thenextweb.com/news/cloudflare-8-6b-cpu-deal-unnamed-ai-company"
-            }
-          ],
-          "publishedAt": "2026-12-15T07:01:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBD24F_L.jpg",
-          "id": "2026-12-15-0950-02",
-          "importance": 1
-        },
-        {
-          "category": "tech",
-          "title": "米フロリダ州司法長官、メタのAIエージェント「Muse」を調査　私的なメッセージ閲覧の疑い",
-          "summary": "米フロリダ州のウスマイヤー司法長官は14日、メタのAIエージェント「Muse」について、州の消費者保護法やプライバシー法に違反していないか調査を始め、メタに召喚状を出したと発表しました。司法長官は、Museが利用者の明確な許可なく私的なメッセージを読んだり、利用者やその連絡先の詳しい情報を集めたりしているとの報告があると指摘しています。\n\nモンタナ州の司法長官も先月、複数の州による調査を始めています。メタの広報担当者は、Museは安全でプライバシーに配慮して設計されており、利用者がアクセスの範囲を管理できると説明し、司法長官に詳しく説明したいとしています。Museは買い物やメッセージなどの作業を代行するAIエージェントです。",
-          "sources": [
-            {
-              "name": "MediaPost",
-              "url": "https://www.mediapost.com/publications/article/420098/florida-ag-investigates-metas-muse-over-privacy.html"
-            },
-            {
-              "name": "The News International",
-              "url": "https://www.thenews.com.pk/latest/1427722-florida-joins-us-states-investigating-metas-muse-ai-agent-over-privacy"
-            }
-          ],
-          "publishedAt": "2026-12-15T08:39:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "tech"
-          ],
-          "imageUrl": "https://www.thenews.com.pk/assets/uploads/2026-12-15/1427722_043941_updates.jpg",
-          "id": "2026-12-15-0950-03",
           "importance": 1
         }
       ]
