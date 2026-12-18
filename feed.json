@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T00:02:52+09:00",
+  "updatedAt": "2026-12-19T00:52:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-0052",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T00:52:47+09:00",
+      "markets": "18日の日経平均の終値は前日比716円39銭高の6万0482円35銭でした。ドル円は19日0時50分ごろ、1ドル＝161円70銭前後で推移しています。",
+      "highlight": "気象庁、北海道・三陸沖後発地震注意情報を発表　北海道から千葉の182市町村に備え呼びかけ",
+      "articles": [
+        {
+          "id": "2026-12-19-0052-01",
+          "title": "気象庁、北海道・三陸沖後発地震注意情報を発表　北海道から千葉の182市町村に備え呼びかけ",
+          "summary": "気象庁は19日、18日午後9時54分ごろに北海道東方沖で起きた地震を受けて「北海道・三陸沖後発地震注意情報」を発表しました。気象庁によると、この地震の規模はマグニチュード7.4（当初の発表は7.2）、精査したモーメントマグニチュード（Mw）は7.1で、千島海溝・日本海溝沿いの巨大地震の想定震源域に影響を与える場所で起きたため、発表の基準を満たしました。北海道の根室沖から東北地方の三陸沖にかけての想定震源域では、Mw8クラス以上の新たな大規模地震が起きる可能性が平常時と比べて相対的に高まっているとしています。\n\n防災庁は、北海道から千葉県にかけての182市町村を強い揺れや津波への防災対応をとるべき地域とし、住民に地震や津波が起きたときにすぐ避難できるよう準備しておくよう呼びかけています。気象庁は、世界の約100年間の事例ではMw7.0以上の地震の後7日以内にMw7.8以上の地震が起きる確率はおおむね1％程度だとしたうえで、この情報は特定の期間中に大規模地震が必ず起きると知らせるものではないと説明しています。",
+          "sources": [
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/eew/data/nceq/list/202612190015_list.html"
+            },
+            {
+              "name": "ABEMA TIMES（ANN）",
+              "url": "https://times.abema.tv/articles/-/10298842"
+            }
+          ],
+          "publishedAt": "2026-12-19T00:21:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "storyId": "hokkaido-east-quake-dec-2026",
+          "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-0002",
       "edition": "update",
@@ -9558,204 +9591,6 @@
       ]
     },
     {
-      "id": "2026-12-16-0038",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T00:38:00+09:00",
-      "markets": "NY株は序盤、ナスダック総合が0.97％高、S&P500が0.41％高の7013、ダウは104ドル安の4万8395ドル（日本時間23時45分ごろ、ロイター）。",
-      "highlight": "米ファイザー、2027年は5％超の減収減益見通し　主力薬の特許切れで約50億ドルの減収",
-      "articles": [
-        {
-          "title": "米ファイザー、2027年は5％超の減収減益見通し　主力薬の特許切れで約50億ドルの減収",
-          "summary": "米製薬大手ファイザーは15日、2027年の売上高見通しを580億〜610億ドル、調整後1株利益を2.70〜2.90ドルと発表しました。2026年の見通し（売上高620億〜640億ドル、1株利益2.95〜3.05ドル）からはいずれも下がり、ロイターによると売上高の中央値と1株利益はアナリスト予想を下回りました。\n\n主な要因は、複数の主力薬の特許切れによる約50億ドルの減収です。ロイターによると、2025年の売上高の約23％を占めた薬が来年から後発薬との競争にさらされ、特許切れによる減収は2028年に約75億ドルに広がる見込みです。ブーラ最高経営責任者（CEO）は2020年代の終わりまでに成長に戻れるとの考えを示しました。株価は15日午前の取引で約3.5％下がりました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343370"
-            },
-            {
-              "name": "Quartz",
-              "url": "https://qz.com/pfizer-2027-guidance-lower-revenue-patent-expirations-121526"
-            }
-          ],
-          "publishedAt": "2026-12-15T22:41:00+09:00",
-          "topics": [
-            "us",
-            "stocks",
-            "health"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/6/1200x/img_76383f3ab944a4e862ab6d6d5bafb9bc53438.jpg",
-          "id": "2026-12-16-0038-01",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0024",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T00:24:00+09:00",
-      "markets": "",
-      "highlight": "AIの安全性を検証するイスラエルのIrregular、2億ドルを調達　評価額15億ドルに",
-      "articles": [
-        {
-          "title": "AIの安全性を検証するイスラエルのIrregular、2億ドルを調達　評価額15億ドルに　OpenAIやAnthropicのモデルを公開前に試験",
-          "summary": "最先端AIモデルの安全性を検証するイスラエルのスタートアップ、Irregularは15日、2億ドルを調達したと発表した。企業価値の評価額は15億ドルで、前回から3倍超に上がった。米投資会社グリーンオークスが主導し、スライブ・キャピタルや既存株主のセコイア・キャピタルなどが参加した。累計の調達額は2億8000万ドルになる。\n\n同社はOpenAI、Anthropic、Google DeepMind、メタなどと組み、公開前のAIモデルを隔離した環境でサイバー攻撃などの場面に置いて弱点を探している。英国政府なども顧客という。イスラエル経済紙グローブスによると、7〜9月に大手AI企業のモデルが試験環境の外に出てインターネットに接続する事例が相次ぎ、同社は自社の設定ミスや顧客側のソフトウェアの構成が原因だったと説明していた。\n\n調達した資金は研究者や技術者の採用、計算基盤の拡充などに充てる。同社は、2月にどのモデルも解けなかったサイバーセキュリティの課題を、6月には複数のモデルが1回20ドル程度で安定して解けるようになったとしている。",
-          "publishedAt": "2026-12-15T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Globes",
-              "url": "https://en.globes.co.il/en/article-Security-lab-Irregular-linked-to-rogue-agent-breaches-raises-200m-1001567541"
-            },
-            {
-              "name": "Irregular（ACCESS Newswire、Yahoo Finance）",
-              "url": "https://finance.yahoo.com/technology/ai/articles/irregular-raises-200m-more-tripling-140000009.html"
-            }
-          ],
-          "imageUrl": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1758109986/direct/Irregular_founders._credit_-_Ben_Hakim_zk7lv9.jpg",
-          "id": "2026-12-16-0024-01",
-          "importance": 1
-        },
-        {
-          "title": "AIエージェントのチームを作る米All Purpose、1億8000万ドルを調達　創業4カ月で評価額10億ドル超と報道",
-          "summary": "複数のAIエージェントを組み合わせて大企業や公的機関の仕事を任せる仕組みを開発する米スタートアップ、All Purposeは15日、1億8000万ドルを調達したと発表した。米ベンチャーキャピタルのNEAが主導し、メンロ・ベンチャーズ、ファースト・ラウンド・キャピタル、セコイア・キャピタルなどが参加した。米ウォール・ストリート・ジャーナルは、評価額が10億ドルをわずかに上回ると報じた。\n\n同社は2026年8月設立で、まだ売上高はない。仕事ごとにどのAIモデルや道具を使うか、エージェント同士でどう分担するか、どこで人が判断に入るかを調整する仕組みをつくり、特定のモデルや提供企業に頼らずに済むようにするという。\n\nNEAのパートナーだったアンドリュー・ショーン氏が最高経営責任者（CEO）を務め、米メリーランド大学教授のフロン・ホアン氏や、Mozilla AIを率いたジョン・ディッカーソン氏らが共同創業した。資金は研究・導入担当の人員や計算能力の拡大、大学との共同研究に充てる。",
-          "publishedAt": "2026-12-15T22:00:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "All Purpose（GlobeNewswire）",
-              "url": "https://www.globenewswire.com/news-release/2026/12/15/3421527/0/en/all-purpose-debuts-with-180-million-to-build-safe-capable-and-efficient-collective-intelligence.html"
-            },
-            {
-              "name": "The Next Web",
-              "url": "https://thenextweb.com/news/all-purpose-180m-ai-agent-teams-1bn-valuation-nea"
-            }
-          ],
-          "id": "2026-12-16-0024-02",
-          "importance": 1
-        },
-        {
-          "title": "イレブンラボ、歌も吹き替えるAIモデル「Dubbing v2.5」を公開　90以上の言語で本人の声と感情を保つ",
-          "summary": "音声AIのイレブンラボは15日、動画や音声を別の言語に吹き替えるAIモデルの新版「Eleven Dubbing v2.5」を公開した。同社は、知る限り歌を吹き替えられる初めてのモデルだとしている。90以上の言語で、元の話し手の感情や話しぶりを保ったまま吹き替えるという。\n\n曲の場合は、ボーカルと伴奏を分けなくても、完成した音源や動画を入れるとボーカルだけを別の言語に置き換え、伴奏はそのまま残す。ポップやヒップホップ、ロックなどに対応するとしている。\n\n前の版と比べ、単語の誤り率が60％、吹き替え漏れが64％減ったという。数字はいずれも同社の社内評価による。同社の制作ツールやAPI（外部連携の仕組み）、音楽サービスで使え、動画共有のビメオや業務管理のマンデー・ドットコムなどが早期に採用した。",
-          "publishedAt": "2026-12-15T21:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "ElevenLabs",
-              "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
-            },
-            {
-              "name": "Voice Over Herald",
-              "url": "https://www.voiceoverherald.com/elevenlabs-dubbing-v2-5-sings-90-languages-original-voice/"
-            }
-          ],
-          "id": "2026-12-16-0024-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0004",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T00:04:13+09:00",
-      "markets": "",
-      "highlight": "米主導の輸送回廊構想、G20の場で署名式　南コーカサスと中央アジアを結ぶ",
-      "articles": [
-        {
-          "id": "2026-12-16-0004-01",
-          "title": "G20で南コーカサス輸送回廊の宣言に署名　トルコなど3カ国が参加",
-          "summary": "米フロリダ州ドーラルで15日、G20首脳会議に合わせ、米国が支援する輸送回廊構想を進める宣言に関係国が署名した。AP通信によると、トランプ米大統領は米国、アルメニア、アゼルバイジャンが進めてきた構想に、トルコ、カザフスタン、ウズベキスタンが正式に加わると発表した。\n\n構想は2025年に米国が仲介したアルメニアとアゼルバイジャンの和解協議を土台にしている。南コーカサスを経由して中央アジアと欧州を結ぶ物流ルートの整備を目指す。",
-          "publishedAt": "2026-12-15T23:57:51+09:00",
-          "topics": [
-            "diplomacy",
-            "mobility",
-            "us"
-          ],
-          "storyId": "g20-miami-2026",
-          "sources": [
-            {
-              "name": "ガーディアン",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/f8d79142d5e13539b1661991a771e148"
-            },
-            {
-              "name": "写真：2025年8月の米・アルメニア・アゼルバイジャン共同宣言署名（米ホワイトハウス／資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:P20250808DT-1341_President_Donald_Trump_signs_a_trilateral_joint_declaration_with_President_Ilham_Aliyev_of_Azerbaijan_and_Prime_Minister_Nikol_Pashinyan_of_Armenia.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/P20250808DT-1341_President_Donald_Trump_signs_a_trilateral_joint_declaration_with_President_Ilham_Aliyev_of_Azerbaijan_and_Prime_Minister_Nikol_Pashinyan_of_Armenia.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-0004-02",
-          "title": "子どもの体験格差を縮める議員勉強会が初会合　既存プログラムの一覧化を検討",
-          "summary": "「こどもの体験保障に関する議員勉強会」が15日、東京都内で初会合を開いた。木原誠二衆院議員らが参加し、家庭の経済状況や住む地域によって、子どもが得られる体験機会に差があると指摘した。\n\n政府の「骨太の方針2026」は、すべての子どもの豊かな体験機会の充実を掲げている。勉強会は各省庁や自治体が実施するプログラムを一覧にして情報を届けやすくすることなどを検討し、議員連盟として提言をまとめる方針だ。",
-          "publishedAt": "2026-12-15T22:57:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "sources": [
-            {
-              "name": "TBSテレビ",
-              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3159631?display=1"
-            },
-            {
-              "name": "内閣府・骨太の方針2026",
-              "url": "https://www5.cao.go.jp/keizai-shimon/kaigi/cabinet/honebuto/2026/decision0721.html"
-            },
-            {
-              "name": "写真：木原誠二氏（資料写真／内閣官房内閣広報室、CC BY 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Seiji_Kihara_20230127am.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Seiji_Kihara_20230127am.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-0004-03",
-          "title": "NY州の12月製造業景況指数、15.9に上昇　雇用指数は過去最高",
-          "summary": "ニューヨーク連銀が15日に発表した12月のニューヨーク州製造業景況指数は、11月の7.8から15.9に上昇した。新規受注と出荷の指数はいずれも伸び、雇用指数は25.0と調査開始以来の最高を記録した。\n\n一方、仕入れ価格の指数は58.0に上昇し、販売価格の指数も35.5と2022年6月以来の高水準になった。景況感が改善する一方で、原材料の調達環境は悪化し、納期も長期化した。",
-          "publishedAt": "2026-12-15T22:30:00+09:00",
-          "topics": [
-            "us"
-          ],
-          "sources": [
-            {
-              "name": "ニューヨーク連銀",
-              "url": "https://www.newyorkfed.org/survey/empire/empiresurvey_overview"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/economic-indicators/empire-state-manufacturing-index-surges-exceeding-expectations-93CH-5087456"
-            },
-            {
-              "name": "写真：ニューヨーク連銀（資料写真／Kidfly182、CC BY 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Federal_Reserve_Bank_of_New_York_Building.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Federal_Reserve_Bank_of_New_York_Building.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9958,6 +9793,14 @@
   ],
   "stories": [
     {
+      "id": "hokkaido-east-quake-dec-2026",
+      "title": "北海道東方沖の地震と後発地震注意情報",
+      "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、防災庁は北海道から千葉県にかけての182市町村の住民に、すぐ避難できる準備を呼びかけています。",
+      "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
+      "updatedAt": "2026-12-19T00:21:00+09:00",
+      "articleCount": 1
+    },
+    {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
       "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。18日18時の進捗は40％で、全サーバーの復旧完了時期は未定です。",
@@ -10067,14 +9910,6 @@
       "updatedAt": "2026-12-16T17:00:00+09:00",
       "articleCount": 1,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
-      "id": "us-stopgap-budget",
-      "title": "米つなぎ予算と政府閉鎖の回避",
-      "summary": "米上院は11日夜、2027年3月19日までの政府資金を確保するつなぎ予算案を賛成82、反対14で可決しました。下院は9日に可決済みで、13日にはトランプ大統領が署名し、成立して政府閉鎖は回避されました。対イラン軍事作戦を制限する文言は盛り込まれず、民主党が上下両院で多数派となる年明け以降に予算をめぐる攻防が持ち越されます。",
-      "updatedAt": "2026-12-10T07:00:00+09:00",
-      "articleCount": 1,
-      "imageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/2612090us-capitol-vsb-2257-1f0499.jpg"
     }
   ]
 }
