@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T09:59:20+09:00",
+  "updatedAt": "2026-12-18T10:01:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1001",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T10:01:27+09:00",
+      "markets": "",
+      "highlight": "GMOのレンタルサーバー復旧、進捗30％に　全体の再開時期は未定",
+      "articles": [
+        {
+          "id": "2026-12-18-1001-01",
+          "category": "tech",
+          "title": "GMOのレンタルサーバー復旧、進捗30％に　全体の再開時期は未定",
+          "summary": "GMOインターネットは18日10時、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」の復旧進捗が30％になったと発表しました。同日6時時点の20％から10ポイント進みましたが、全サーバーの再開時期は示していません。\n\nWebサイトの表示は17日8時から順次再開しており、復旧したサーバーの利用者には個別にメールで案内します。一部のサイトでは再開後も表示に不具合があり、同社は順次対応しています。次の進捗報告は18日14時を予定しています。\n\n写真：GMOインターネットの本社が入るセルリアンタワー（資料写真、Syced、CC0、改変なし）。",
+          "sources": [
+            {
+              "name": "GMOインターネット（18日10時の定期報告）",
+              "url": "https://internet.gmo/info/news/6"
+            },
+            {
+              "name": "お名前.com（利用者向け案内）",
+              "url": "https://www.onamae.com/news/article/11718"
+            },
+            {
+              "name": "Wikimedia Commons（写真・CC0）",
+              "url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-18T10:00:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0959",
       "edition": "update",
@@ -12291,6 +12329,15 @@
   ],
   "stories": [
     {
+      "id": "gmo-hosting-outage-dec-2026",
+      "title": "GMOのレンタルサーバー停止と復旧状況",
+      "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。18日10時時点の復旧進捗は30％で、一部の表示不具合への対応が続く。全サーバーの復旧時期は未定で、次回報告は18日14時の予定。",
+      "category": "tech",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+      "updatedAt": "2026-12-18T10:00:00+09:00",
+      "articleCount": 4
+    },
+    {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げ観測と円安",
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
@@ -12316,15 +12363,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Berlaymont-Building-1.Jpg",
       "articleCount": 1,
       "updatedAt": "2026-12-17T20:13:22+09:00"
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。18時時点の復旧進捗は20％で、一部の表示不具合への対応が続く。全サーバーの復旧完了時期は未定で、次の報告は同日22時の予定。",
-      "category": "tech",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-17T18:00:00+09:00",
-      "articleCount": 3
     },
     {
       "id": "consumption-tax-cut",
