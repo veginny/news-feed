@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T10:01:27+09:00",
+  "updatedAt": "2026-12-18T10:37:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1030",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T10:30:00+09:00",
+      "markets": "日経平均は18日午前9時15分時点で前日比700円62銭高の6万466円58銭（共同）。",
+      "highlight": "日経平均、約1週間ぶりに6万円台を回復　米国のハイテク株高を受け",
+      "articles": [
+        {
+          "id": "2026-12-18-1030-01",
+          "category": "markets",
+          "title": "日経平均、約1週間ぶりに6万円台を回復　米国のハイテク株高を受け",
+          "summary": "18日の東京株式市場で日経平均株価は続伸して始まり、取引時間中としては約1週間ぶりに6万円台を回復しました。始値は前日比402円17銭高の6万168円13銭で、午前9時15分時点では700円62銭高の6万466円58銭をつけたと、日本経済新聞と共同通信が報じました。上げ幅は一時700円を超えたと、テレビ朝日系（ANN）も伝えています。\n\n前日の米国市場でハイテク株を中心に買われた流れを引き継ぎました。日経新聞によると、フィラデルフィア半導体株指数は8.64％上昇しました。ANNは、割安感が強まっていたところに、米国の主要なAI・半導体関連企業の利益予想の引き上げが追い風になっているとの市場関係者の見方を伝えています。18日は日銀の金融政策決定会合の結果発表が予定されています。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17143009"
+            },
+            {
+              "name": "OANDA（共同）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121801000327/"
+            },
+            {
+              "name": "日本経済新聞（Beloud）",
+              "url": "https://www.beloud.com/news/153016617"
+            }
+          ],
+          "publishedAt": "2026-12-18T09:25:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 1,
+          "storyId": "markets-ai-funding-fed-hikes"
+        },
+        {
+          "id": "2026-12-18-1030-02",
+          "category": "domestic",
+          "title": "防災庁、避難所の「TKBB」を発生48時間以内に確保する目標　災害関連死を防ぐため",
+          "summary": "防災庁は、災害関連死を減らすため、避難所の生活環境を災害発生から48時間以内に整える目標を初めて示しました。トイレ・キッチン・ベッドの「TKB」に入浴を加えた「TKBB」について、発生後48時間以内に一定の水準を確保することを目指すと、テレビ朝日系（ANN）と共同通信が報じました。\n\nANNによると、国が被災地からの要請を待たずに物資を送る「プッシュ型支援」が届くまでの目安を48時間とし、携帯トイレの活用や、高齢者・子どもなど支援が必要な人へのベッドの優先提供などを盛り込みました。災害前の備えとして多様な食料の備蓄や温浴施設との協定も挙げ、48時間以降も段階的に環境を改善するとしています。防災庁は、支援物資を避難所まで届ける体制づくりに向けて都道府県との連携を強める考えです。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17143041"
+            },
+            {
+              "name": "中日新聞（共同）",
+              "url": "https://www.chunichi.co.jp/article/1354912"
+            }
+          ],
+          "publishedAt": "2026-12-18T09:29:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1001",
       "edition": "update",
@@ -12026,98 +12085,6 @@
       ]
     },
     {
-      "id": "2026-12-15-1009",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T10:09:43+09:00",
-      "markets": "",
-      "highlight": "豪中銀、金準備の半分弱にあたる36トンを売却　外貨に振り替え",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "豪中銀、金準備の半分弱にあたる36トンを売却　外貨に振り替え",
-          "summary": "オーストラリア準備銀行（中央銀行）のケント総裁補佐は15日、保有する金の半分弱にあたる約36トンを売却したと明らかにした。売却で得た約72億豪ドルは外貨で保有する。ロイターによると、同行が金準備を売却するのは約30年ぶりで、保有量は1997年以降、80トンで推移していた。\n\n同行は、金の価格が主要通貨に比べて変動しやすく、市場の混乱時などに必要な資金をすぐに動かしにくくなることを理由に挙げた。為替ヘッジをしていない外貨準備の運用枠では、金の目標比率を10％に設定した。\n\n資料写真：シドニーの豪準備銀行庁舎（2008年）。Danausi／パブリックドメイン。",
-          "sources": [
-            {
-              "name": "豪準備銀行",
-              "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/rare-move-australias-central-bank-sells-36-metric-tons-gold-reserves-2026-12-14/"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:RBA_Building.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T08:27:08+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/RBA_Building.jpg",
-          "id": "2026-12-15-1009-01",
-          "importance": 1
-        },
-        {
-          "category": "markets",
-          "title": "日経平均は320円安で取引開始、前日の大幅高から反落",
-          "summary": "15日の東京株式市場で、日経平均株価は前日の終値を320円56銭下回る5万8363円ちょうどで取引を始めた。下落率は約0.55％だった。前日は5万8683円56銭で引け、週末の終値から1100円あまり上昇していた。フィスコによると、東京外国為替市場では午前9時1分時点で1ドル＝161円76銭付近で取引された。\n\n資料写真：東京証券取引所本館の入口（2024年3月）。Suicasmo／CC0 1.0。",
-          "sources": [
-            {
-              "name": "株探",
-              "url": "https://s.kabutan.jp/news/n202612150258/"
-            },
-            {
-              "name": "フィスコ（Yahoo!ファイナンス）",
-              "url": "https://finance.yahoo.co.jp/news/detail/5fc059853bc18ed48ff7a2dc0a38cd5515385c0a"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T09:02:00+09:00",
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg/960px-The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg",
-          "id": "2026-12-15-1009-02",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "英首相、中国の李強首相が1月に訪英へ　国王がバルモラル城に招待する意向",
-          "summary": "英国のバーナム首相は14日、米マイアミで開かれたG20首脳会議に合わせ、中国の習近平国家主席と初めて会談した。バーナム氏は、中国の李強首相が2027年1月に英国を訪れると述べ、チャールズ国王がスコットランドのバルモラル城に招く意向を習氏に伝えた。\n\n英首相官邸の説明を報じたロイターによると、両首脳は協力できる分野で取り組みを進め、意見の違う分野でも対話を続けることで一致した。バーナム氏は会談で、英国が2027年のG20議長国として重視するAIについても取り上げた。\n\n資料写真：バルモラル城（2004年7月）。Stuart Yeates／CC BY-SA 2.0（https://creativecommons.org/licenses/by-sa/2.0/、加工なし）。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/china/uks-burnham-tell-chinas-xi-its-time-act-cyberattacks-ai-2026-12-14/"
-            },
-            {
-              "name": "The Independent",
-              "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-g20-nato-ww3-b3102007.html"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Balmoral_Castle.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T08:50:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy",
-            "ai"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Balmoral_Castle.jpg",
-          "id": "2026-12-15-1009-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12338,6 +12305,15 @@
       "articleCount": 4
     },
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
+      "category": "markets",
+      "updatedAt": "2026-12-18T09:25:00+09:00",
+      "articleCount": 13,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げ観測と円安",
       "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
@@ -12345,15 +12321,6 @@
       "updatedAt": "2026-12-18T08:30:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
-      "category": "markets",
-      "updatedAt": "2026-12-18T06:46:00+09:00",
-      "articleCount": 12,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
       "id": "eu-tiktok-dsa-design-dec-2026",
@@ -12415,7 +12382,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 17
+      "articleCount": 16
     },
     {
       "id": "ukraine-ceasefire-attacks",
