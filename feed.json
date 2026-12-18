@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T10:37:57+09:00",
+  "updatedAt": "2026-12-18T11:35:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,82 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1130",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T11:30:00+09:00",
+      "markets": "日経平均は18日朝、約1週間ぶりに6万円台を回復しました。日銀は18日、金融政策決定会合の結果を発表する予定です。",
+      "highlight": "東関道で観光バスと乗用車が衝突、乗用車の複数人が重体",
+      "articles": [
+        {
+          "id": "2026-12-18-1130-01",
+          "category": "domestic",
+          "title": "東関道で観光バスと乗用車が衝突　乗用車の複数人が重体",
+          "summary": "18日朝、千葉県の東関東自動車道の上り線、湾岸千葉インターチェンジと習志野本線料金所の間で、観光バスと乗用車が衝突しました。テレビ朝日系（ANN）は、乗用車を運転していた男性ら3人が意識不明の重体で、ほかに1人がけがをしていると報じました。日本テレビ系（NNN）は、乗用車に乗っていた4人が病院に運ばれ、うち2人が心肺停止の状態だと報じています。\n\nNNNによると、事故は午前8時前に起き、上り線は2車線が規制されました。けが人の詳しい状態や事故の原因は、まだ明らかになっていません。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17143205"
+            },
+            {
+              "name": "dメニューニュース（日テレNEWS NNN）",
+              "url": "https://topics.smt.docomo.ne.jp/topnews/nation/1000/b3fc8d0bcb0a056701db00c77406d486"
+            }
+          ],
+          "publishedAt": "2026-12-18T10:24:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-18-1130-02",
+          "category": "tech",
+          "title": "政府、年末年始のサイバー攻撃に注意呼びかけ　休暇前に連絡体制や更新状況の確認を",
+          "summary": "情報処理推進機構（IPA）と国家サイバー統括室は17日、「2026年度 年末年始におけるセキュリティ対策について」を公表しました。組織に対し、長期休暇の前に、社内ネットワークへの機器接続のルールや外部に公開しているシステムの扱い、緊急時の連絡体制を確認するよう求めています。\n\n18日には古川サイバー安全保障担当相も、年末までの間に必要な対策が取られているか確かめるよう企業に呼びかけたと、テレビ朝日系（ANN）が報じました。休暇中は人員が手薄になり、被害への対応が遅れるおそれがあるとして、システムの更新状況や脆弱性が見つかったときの対応方針を点検するよう促しています。",
+          "sources": [
+            {
+              "name": "情報処理推進機構（IPA、国家サイバー統括室と連名）",
+              "url": "https://www.ipa.go.jp/pressrelease/2026/press20261217.html"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17143104"
+            }
+          ],
+          "publishedAt": "2026-12-18T09:57:00+09:00",
+          "topics": [
+            "security",
+            "tech"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg"
+        },
+        {
+          "id": "2026-12-18-1130-03",
+          "category": "business",
+          "title": "三菱自動車の新型パジェロ、受注7000台超で年度販売目標を上回る　7年ぶりに国内販売",
+          "summary": "三菱自動車は17日、新型「パジェロ」を発売しました。国内での生産が2019年に終わって以来、7年ぶりの復活です。10月1日に受注を始め、16日時点で7000台を超えて、年度の販売目標を大きく上回ったと、Car Watch とテレビ朝日系（ANN）が報じました。\n\nCar Watch によると、受注の7割は最上級グレードの「SUPER EXCEED」でした。ANNは、大型で本格的なSUVへの需要の高まりに応えるために復活させたと伝えています。初代パジェロは1982年に登場しました。",
+          "sources": [
+            {
+              "name": "Car Watch（Impress Watch）",
+              "url": "https://car.watch.impress.co.jp/docs/news/2165637.html"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17143164"
+            }
+          ],
+          "publishedAt": "2026-12-18T10:20:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "importance": 1,
+          "imageUrl": "https://car.watch.impress.co.jp/img/car/list/2165/637/001.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1030",
       "edition": "update",
@@ -11914,177 +11990,6 @@
       ]
     },
     {
-      "id": "2026-12-15-1101",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T11:01:23+09:00",
-      "markets": "",
-      "highlight": "中国の新築住宅価格、11月は前月比0.1％下落　前年比の下げ幅は縮小",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "中国の新築住宅価格、11月は前月比0.1％下落　前年比の下げ幅は縮小",
-          "summary": "中国の11月の新築住宅価格は、国家統計局のデータを基にしたロイターの集計で、前月から0.1％下がった。下落率は10月と同じだった。\n\n前年同月比では2.2％下がり、10月の2.4％から下げ幅が縮まった。ロイターによると、一部の大都市には改善の兆しがあるものの、消費者の先行きへの不安が住宅需要の重荷になっている。\n\n資料写真：上海の住宅群（2020年1月）、kallerna／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、加工なし）。",
-          "sources": [
-            {
-              "name": "ロイター（11月集計）",
-              "url": "https://www.reuters.com/world/china/chinas-new-home-prices-fall-again-november-2026-12-15/"
-            },
-            {
-              "name": "ロイター（10月集計）",
-              "url": "https://www.reuters.com/markets/asia/drop-chinas-new-home-prices-narrows-11-month-low-2026-11-16/"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Residential_buildings_Shanghai.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T10:47:42+09:00",
-          "topics": [
-            "china",
-            "real_estate"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Residential_buildings_Shanghai.jpg",
-          "id": "2026-12-15-1101-01",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "東京・赤坂の内閣府公用車事故、警視庁が運転手を書類送検",
-          "summary": "東京・赤坂で今年1月に起きた内閣府の公用車の事故をめぐり、警視庁は15日、公用車を運転していた70歳の男性を過失運転致死傷の疑いで書類送検した。公用車は特許庁前の赤信号の交差点に進入し、タクシーなどを巻き込んだ。事故で1人が死亡し、複数の人が負傷した。\n\nテレビ朝日系の報道によると、警視庁はアクセルとブレーキを踏み間違えたとみている。男性は任意の事情聴取に対し、車が加速を続け、パニック状態だったと話したという。\n\n資料写真：現場近くの特許庁庁舎（2015年9月）、そらみみ／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、加工なし）。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3156808?display=1"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1163383"
-            },
-            {
-              "name": "福島放送（テレビ朝日系）",
-              "url": "https://www.kfb.co.jp/news/article/17132775"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Japan_Patent_Office_Building_20150915.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T10:00:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Japan_Patent_Office_Building_20150915.jpg",
-          "id": "2026-12-15-1101-02",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "陸自隊員死亡、官房長官が再発防止を表明　防衛相「初報に規模や内容なし」",
-          "summary": "長野県で行われた陸上自衛隊員らの私的な訓練に参加した隊員が死亡した問題を受け、木原稔官房長官は15日、事実関係を早急に解明し、再発防止を徹底する考えを示した。小泉進次郎防衛相は同日の記者会見で、最初の報告では行事の規模や内容を推察できる説明はなかったと述べた。\n\n防衛相は、最初に部外者主催の格闘技イベントに参加した後の死亡だと報告を受けたと説明している。防衛省は特別防衛監察を進め、警察の捜査にも協力する方針だ。\n\n資料写真：木原稔官房長官（2026年9月）、首相官邸／CC BY 4.0（https://creativecommons.org/licenses/by/4.0/、配信時の追加加工なし）。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3156900?display=1"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1171543"
-            },
-            {
-              "name": "首相官邸（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Minoru_Kihara2026.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T10:32:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "storyId": "gsdf-matsumoto-private-training",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Minoru_Kihara2026.jpg",
-          "id": "2026-12-15-1101-03",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T10:40:00+09:00",
-      "markets": "",
-      "highlight": "韓国、国産AIを全国民に無料で提供する「AI for All」開始　電話やカカオトークで利用",
-      "articles": [
-        {
-          "category": "tech",
-          "title": "韓国、国産AIを全国民に無料で提供する「AI for All」開始　電話やカカオトークで利用",
-          "summary": "韓国で15日午前10時、政府が支援するAIサービス「AI for All（モドゥのAI）」が始まりました。科学技術情報通信省の事業で、SKテレコム、KT、カカオがそれぞれ率いる企業連合が「A.ll」「Eeumcube」「Dr.TalkTalk」の3つのAIエージェントを提供し、専用アプリを入れなくても電話やショートメッセージ、カカオトーク、テレビなどから使えます。韓国製のAIモデルを使い、質問に答えるだけでなく、公共サービスの手続きなどを利用者に代わってこなすのが特徴で、高速鉄道KTXの予約や証明書の発行もできるとしています。\n\n聯合ニュースによると、各社は社内の評価で、海外の無料AIサービスのおよそ9割の性能があるとしています。政府は来年2500億ウォンを投じ、少なくとも2030年まで、汎用のチャットや行政と連携したサービスを無料で無制限に提供する方針で、健康相談や教育支援など一部の専門サービスは有料になる可能性があります。サービスは李在明大統領の選挙公約で、利用者からの意見は30日まで受け付けます。",
-          "sources": [
-            {
-              "name": "Korea Herald（聯合ニュース）",
-              "url": "https://www.koreaherald.com/article/10969618"
-            },
-            {
-              "name": "京郷新聞",
-              "url": "https://www.khan.co.kr/en/article/202612150717137/"
-            },
-            {
-              "name": "Korea Herald",
-              "url": "https://www.koreaherald.com/article/10968849"
-            }
-          ],
-          "publishedAt": "2026-12-15T10:06:22+09:00",
-          "topics": [
-            "ai",
-            "tech"
-          ],
-          "imageUrl": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.f114253a308e4cbe93dde61c99000e63_P1.jpg",
-          "id": "2026-12-15-1040-01",
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "就活の採用選考、大学3年の3月から　政府が新指針、内定は卒業年の7月に",
-          "summary": "政府は15日、大学生の就職活動に関する新しい指針を公表しました。採用選考は卒業前年の3月1日（大学3年の3月）から、正式な内定は卒業年の7月1日からとし、いずれも3カ月前倒しします。対象は現在大学2年生の2029年3月卒業予定者で、会社説明会などの広報活動の開始時期は定めません。\n\n共同通信によると、政府はこれまで毎年ルールを決めて経済団体に守るよう求めてきましたが、学生を早く囲い込む「青田買い」が続き、ルールは形骸化していました。新しい指針は採用の実態に合わせたうえで、大学や学生に直接知らせて早期化を抑える狙いです。インターンシップなどを装った非公開の選考は認めず、企業に採用日程の公表を求めています。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068757"
-            }
-          ],
-          "publishedAt": "2026-12-15T10:02:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026121501000551.-.-.CI0003.jpg?itok=56nfgeNF",
-          "id": "2026-12-15-1040-02",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "特定技能、病院・介護施設の給食は「飲食料品製造業」で受け入れ　外食業の上限5万人は据え置き",
-          "summary": "政府は15日、即戦力の外国人を受け入れる在留資格「特定技能」などの運用方針の改正を閣議決定しました。外食業分野で受け入れが止まっている医療・福祉施設の給食事業は、病院や介護施設の利用者の食事に支障が出ないよう、緊急措置として飲食料品製造業分野に移し、2027年4月から受け入れます。\n\n外食業分野は上限を超える見込みとなったため2026年4月に受け入れを止めており、業界団体は上限の引き上げを求めていましたが、政府は経済情勢に大きな変化がないとして5万人の上限を据え置き、再開時期も示しませんでした。介護分野では、特定技能1号の枠を2万人増やし、2027年4月に始まる「育成就労」の枠を2万人減らします。共同通信によると、特定技能1号の19分野のうち7分野で見直しました。\n\n資料写真：東京・霞が関の法務省旧本館（2018年11月）。Kakidai／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、トリミングあり）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068740"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Ministry_of_Justice_Building_03_(cropped).jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T08:59:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ministry_of_Justice_Building_03_%28cropped%29.jpg",
-          "id": "2026-12-15-1040-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12355,7 +12260,7 @@
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
       "category": "domestic",
       "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 8,
+      "articleCount": 7,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
