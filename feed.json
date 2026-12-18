@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T01:00:00+09:00",
+  "updatedAt": "2026-12-19T02:05:26+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,47 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-0205",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T02:05:26+09:00",
+      "markets": "",
+      "highlight": "GMOのレンタルサーバー、Web表示の復旧進捗が55％に　全体の完了時期は未定",
+      "articles": [
+        {
+          "id": "2026-12-19-0205-01",
+          "title": "GMOのレンタルサーバー、Web表示の復旧進捗が55％に　全体の完了時期は未定",
+          "summary": "GMOインターネットは19日午前2時、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が55％になったと発表しました。18日午後6時の40％、同日午後10時の50％から進みました。両サービスは不正アクセスを受けて停止し、17日午前8時からWeb表示を順次再開しています。\n\n再開後も一部のサイトが正常に表示されない問題があり、同社は順次対応しています。全サーバーの復旧完了時期は未定で、次回の進捗報告は19日午前6時の予定です。",
+          "sources": [
+            {
+              "name": "GMOインターネット（19日2時の定期報告）",
+              "url": "https://internet.gmo/info/news/6"
+            },
+            {
+              "name": "ConoHa WING（利用者向け案内）",
+              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
+            },
+            {
+              "name": "ASCII.jp（復旧開始の報道）",
+              "url": "https://ascii.jp/elem/000/004/461/4461722/"
+            }
+          ],
+          "publishedAt": "2026-12-19T02:00:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1,
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "imageCredit": {
+            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-19-0100",
       "edition": "update",
@@ -9408,220 +9449,6 @@
       ]
     },
     {
-      "id": "2026-12-16-0204",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T02:04:24+09:00",
-      "markets": "",
-      "highlight": "ブラジル・カナダ・メキシコ、G20で貿易協力を強化　メキシコと米国の合意は見送り",
-      "articles": [
-        {
-          "id": "2026-12-16-0204-01",
-          "title": "ブラジル・カナダ・メキシコ、G20で貿易協力を強化　メキシコと米国の合意は見送り",
-          "summary": "ブラジル、カナダ、メキシコの首脳は15日、米フロリダ州で開かれたG20首脳会議に合わせて会談し、貿易・投資の拡大に向けた協力枠組みを設けた。共同声明には重要鉱物や食料安全保障、気候変動などで連携する方針を盛り込んだ。ブラジルのルラ大統領は2027年に再び会談するとしている。\n\n一方、メキシコと米国はG20での暫定的な貿易合意を見送った。ロイターによると、メキシコのシェインバウム大統領は交渉を翌週に再開すると述べており、自動車や鉄鋼、アルミニウムへの米関税の引き下げが焦点だ。",
-          "publishedAt": "2026-12-16T00:15:12+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "mobility"
-          ],
-          "storyId": "g20-miami-2026",
-          "sources": [
-            {
-              "name": "ロイター：3カ国の協力枠組み",
-              "url": "https://www.reuters.com/world/americas/brazil-canada-mexico-agree-deepen-cooperation-after-g20-talks-2026-12-15/"
-            },
-            {
-              "name": "ロイター：米メキシコ貿易協議",
-              "url": "https://www.reuters.com/business/autos-transportation/mexico-leaves-g20-without-us-trade-deal-tariffs-weigh-manufacturers-2026-12-15/"
-            },
-            {
-              "name": "写真：シェインバウム氏とルラ氏（2025年G7／Ricardo Stuckert・ブラジル大統領府、CC BY-SA 2.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:17.06.2025_-_Encontro_com_Chefes_de_Estado_Durante_C%C3%BApula_do_G7_(54596592718).jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/17.06.2025_-_Encontro_com_Chefes_de_Estado_Durante_C%C3%BApula_do_G7_%2854596592718%29.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-0204-02",
-          "title": "スペインのサンタンデール、IT部門の人員削減案を1952人に縮小　労組発表",
-          "summary": "スペインの銀行大手サンタンデールが、国内のIT部門で人員削減の対象を従来案の2308人から1952人に減らす修正案を示した。労組UGTが15日に明らかにした。\n\n修正後も対象は国内の関連部門の従業員約6600人の3割に当たる。労組は交渉でさらに対象者を減らすよう求める方針で、サンタンデールはロイターの取材にコメントを控えた。",
-          "publishedAt": "2026-12-15T23:42:00+09:00",
-          "topics": [],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/world-at-work/santander-reduces-proposed-job-cuts-tech-unit-below-2000-union-says-2026-12-15/"
-            },
-            {
-              "name": "Economía Digital",
-              "url": "https://www.economiadigital.es/empresas/santander-reduce-1-952-afectados-ere-filial-tecnologica.html"
-            },
-            {
-              "name": "写真：サンタンデールの本部地区（資料写真／Claudio Lobos、CC BY 2.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Ciudad_financiera_del_Santander_(8624411285).jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Ciudad_financiera_del_Santander_%288624411285%29.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0138",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T01:38:00+09:00",
-      "markets": "NY株は序盤、ナスダック総合が0.97％高、S&P500が0.41％高、ダウは0.22％安（日本時間23時45分ごろ、ロイター）。オラクルが一時8％超上昇。",
-      "highlight": "トランプ氏、トルコへのF35売却「準備は整った」　エルドアン氏に伝達",
-      "articles": [
-        {
-          "title": "トランプ氏、トルコへのF35売却「準備は整った」　エルドアン氏に伝達",
-          "summary": "トランプ米大統領は15日（日本時間16日未明）、米フロリダ州で開かれているG20首脳会議に合わせた署名式で、トルコのエルドアン大統領に対し、トルコが求めていた最新鋭ステルス戦闘機F35とF16の売却について「準備は整っている」と伝えました。トルコは要件を「完全に満たしている」とし、戦闘機は速やかに納入されるとの見通しを示しました。\n\nトランプ氏は前日の14日、首脳会談の後に、トルコがロシア製の地対空ミサイルシステムS400を手放すことで合意したと述べていましたが、移転先は明らかにしていません。トルコは2019年にS400を導入したことで米国から制裁を受け、F35の開発計画から外されました。ロイター通信によると、米国の法律はトルコがS400を保有する限りF35の売却を禁じています。インドネシアへの売却を伝える報道もありましたが、インドネシア国防省は購入の計画はないと否定しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343373"
-            },
-            {
-              "name": "Yahoo News（ロイター）",
-              "url": "https://www.yahoo.com/news/articles/trump-tells-erdogan-f-35s-152958019.html"
-            },
-            {
-              "name": "Türkiye Today",
-              "url": "https://www.turkiyetoday.com/world/trump-says-turkiye-and-us-struck-f-35-deal-in-talks-with-erdogan-at-g20-3234541"
-            }
-          ],
-          "publishedAt": "2026-12-16T00:29:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security",
-            "us"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/6/1200x/img_f6a6d14bfa82a9c1826913b526ee477f43603.jpg",
-          "id": "2026-12-16-0138-01",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0124",
-      "edition": "update",
-      "title": "ニュース更新",
-      "markets": "",
-      "highlight": "広告で無料のAIコーディング支援の米Freebuff、1500万ドルを調達",
-      "articles": [
-        {
-          "title": "広告収入で無料のAIコーディング支援を提供する米Freebuff、1500万ドルを調達　利用者は100万人超",
-          "summary": "AIによるコーディング支援を広告収入で無料提供する米スタートアップのFreebuffは15日、シリーズAで1500万ドル（約23億円）を調達したと発表した。米テッククランチが報じた。米スタンダード・キャピタルが主導し、Yコンビネーターや米Vercelも参加した。米シリコンアングルは調達額を1330万ドルと伝えている。\n\nAIエージェント「Buffy」がプログラムを書くほか、アプリやゲーム、ウェブサイトも作れる。サブスクリプション料金の代わりに、入力欄の上に表示する文字広告でAIモデルの利用費をまかなう。中国DeepSeekのモデルなどオープンソースのAIを使う。\n\n登録者は100万人を超え、1日あたりの利用者は約5万人、年換算の売上高は700万ドル超。最近は開発者以外の利用者が過半を占める。米国など16カ国では無制限に、その他の地域では1日5時間まで無料で使える。今後は利用者の同意を得てAIが広告主のサービスを組み込む「エージェント型広告」も計画する。社員は10人。",
-          "publishedAt": "2026-12-15T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
-            },
-            {
-              "name": "SiliconANGLE",
-              "url": "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-of-life-with-13-3m-in-funding/"
-            }
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?w=1024",
-          "id": "2026-12-16-0124-01",
-          "importance": 1
-        },
-        {
-          "title": "アップル、App Storeでチーム向けのサブスク販売を可能に　最大100人分をまとめて購入",
-          "summary": "米アップルは15日、App Storeでアプリのサブスクリプションを個人だけでなくチームや企業向けにも販売できる「グループ購入」の機能を開発者に提供し始めた。米テッククランチが報じた。6月の開発者会議WWDCで予告していた。\n\n購入者は複数人分の利用権を1回のアプリ内課金でまとめて買い、ほかのメンバーを招待する。メンバーは自分のApple IDで参加し、人の入れ替えに合わせて利用権を付け替えられる。1グループは最大100人。開発者向けの管理画面では、この機能が初めから有効になっている。\n\n同じ目的の別のアプリに利用者を移せる「アプリの置き換え」機能も加えた。新しいアプリは古いアプリのアイコンやホーム画面上の位置を引き継ぎ、利用者のデータや設定も残る。テッククランチは、開発者が自社サイトで課金できるようにした米国の判決などでサービス収入の伸びが鈍るなか、アップルが収入増を狙う動きだとみている。",
-          "publishedAt": "2026-12-16T01:07:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions"
-            },
-            {
-              "name": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/01/apple-prepares-to-expand-app-store-subscriptions-to-groups-and-organizations/"
-            }
-          ],
-          "id": "2026-12-16-0124-02",
-          "importance": 1
-        }
-      ],
-      "publishedAt": "2026-12-16T01:24:00+09:00"
-    },
-    {
-      "id": "2026-12-16-0102",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T01:02:27+09:00",
-      "markets": "",
-      "highlight": "欧州委、資源循環の法案を公表　電子廃棄物の回収を進め、重要鉱物を再利用へ",
-      "articles": [
-        {
-          "id": "2026-12-16-0102-01",
-          "title": "欧州委、資源循環の法案を公表　電子廃棄物の回収を進め、重要鉱物を再利用へ",
-          "summary": "欧州委員会は15日、EUの廃棄物・リサイクル規則を見直す法案を公表した。廃棄物や副産物、使用済み製品を再利用する際の基準をEU内でそろえ、重要鉱物を域内で回収・再利用しやすくする狙いがある。\n\nロイターによると、EUの電子廃棄物は6割超が回収されていない。法案には、自治体が分別回収した生ごみなどのうち、2035年までに少なくとも40％をバイオガスなどの製造に利用する案も盛り込まれた。",
-          "publishedAt": "2026-12-15T23:26:52+09:00",
-          "topics": [
-            "energy",
-            "politics"
-          ],
-          "sources": [
-            {
-              "name": "欧州委員会・循環経済法案",
-              "url": "https://environment.ec.europa.eu/publications/circular-economy-act_en"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/environment/european-commission-proposes-new-recycling-rules-boost-industry-security-2026-12-15/"
-            },
-            {
-              "name": "写真：欧州委員会本部（資料写真／acediscovery、CC BY 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Berlaymont_EU_Building-Brussels.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Berlaymont_EU_Building-Brussels.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-0102-02",
-          "title": "ステランティス、イタリア・メルフィ工場の生産を2月10日まで停止へ　労組発表",
-          "summary": "欧米自動車大手ステランティスが、イタリア南部メルフィの工場で12月21日から2027年2月10日まで生産を停止する。イタリアの金属労組が15日、会社から説明を受けた内容を共同で発表した。\n\n労組によると、停止期間中に部品供給上の問題への対応や工場内の作業を進める。工場では「ジープ・コンパス」や発売を進めている「ランチア・ガンマ」など4車種を生産している。",
-          "publishedAt": "2026-12-15T22:04:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "sources": [
-            {
-              "name": "ANSA通信",
-              "url": "https://www.ansa.it/sito/notizie/economia/2026/12/15/alla-stellantis-di-melfi-fermo-produttivo-dal-21-dicembre-al-10-febbraio_921c8f0d-cc88-4e9f-a060-1850b4abae90.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/autos-transportation/stellantis-halt-jeep-factory-italy-almost-two-months-unions-say-2026-12-15/"
-            },
-            {
-              "name": "写真：メルフィ工場（資料写真／Generale Lee、CC BY-SA 3.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Sata_Melfi.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Sata_Melfi.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -9824,20 +9651,20 @@
   ],
   "stories": [
     {
+      "id": "gmo-hosting-outage-dec-2026",
+      "title": "GMOのレンタルサーバー停止と復旧状況",
+      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午前2時時点の復旧進捗は55％で、全サーバーの復旧完了時期は未定です。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+      "updatedAt": "2026-12-19T02:00:00+09:00",
+      "articleCount": 6
+    },
+    {
       "id": "hokkaido-east-quake-dec-2026",
       "title": "北海道東方沖の地震と後発地震注意情報",
       "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、防災庁は北海道から千葉県にかけての182市町村の住民に、すぐ避難できる準備を呼びかけています。",
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
       "updatedAt": "2026-12-19T00:21:00+09:00",
       "articleCount": 1
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。18日18時の進捗は40％で、全サーバーの復旧完了時期は未定です。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-18T18:00:00+09:00",
-      "articleCount": 5
     },
     {
       "id": "security-docs-revision",
@@ -9916,7 +9743,7 @@
       "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 12
+      "articleCount": 10
     },
     {
       "id": "ukraine-ceasefire-attacks",
