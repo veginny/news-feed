@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T11:35:57+09:00",
+  "updatedAt": "2026-12-18T12:38:40+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,86 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1230",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T12:30:00+09:00",
+      "markets": "日経平均の前引けは前日比586円23銭高の6万352円19銭でした。日銀の利上げ発表後、ドル円は1ドル＝161円台前半で推移しています。",
+      "highlight": "日銀、政策金利を1.5％程度に引き上げ",
+      "articles": [
+        {
+          "id": "2026-12-18-1230-01",
+          "category": "markets",
+          "title": "日銀、政策金利を1.5％程度に引き上げ　9人中2人が反対",
+          "summary": "日本銀行は18日、金融政策決定会合で政策金利を0.25％引き上げ、1.5％程度にすることを決めました。発表は午前11時53分ごろで、新しい金利は21日から適用されます。ロイターによると、政策金利は31年ぶりの高い水準です。決定は賛成7、反対2で、浅田委員と佐藤委員が据え置きを主張しました。\n\nOANDA Labによると、浅田委員はこれまでの利上げの効果が時間差で表れることを、佐藤委員は経済と物価の先行きの不確実性が高まっていることを、反対の理由に挙げました。ロイターは、物価が2％の目標を上回り続けるリスクを抑えるための利上げだと伝えています。発表直後、ドル円は161円台前半に、日経平均は6万400円台に上がりました。植田総裁は午後3時30分から記者会見します。",
+          "sources": [
+            {
+              "name": "ロイター（WTVB）",
+              "url": "https://wtvbam.com/2026/12/17/boj-raises-interest-rates-to-31-year-high/"
+            },
+            {
+              "name": "OANDA Lab",
+              "url": "https://www.oanda.jp/lab-education/market_news/boj-dec-2026-review/"
+            }
+          ],
+          "publishedAt": "2026-12-18T11:53:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 3,
+          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T025936Z_2_LYNXNPEMBH07B_RTROPTP_3_JAPAN-BOJ-REPORT.JPG",
+          "storyId": "boj-hike-yen-weakness"
+        },
+        {
+          "id": "2026-12-18-1230-02",
+          "category": "world",
+          "title": "日本、ウクライナに35億ドルを追加支援　世界銀行の融資を通じて",
+          "summary": "日本政府は、ロシアの侵攻が続くウクライナに35億ドル（約5600億円）を追加で支援すると表明しました。17日にオンラインで開かれた主要7カ国（G7）財務相・中央銀行総裁会議で表明したと、共同通信と時事通信が報じました。時事通信によると、表明したのは片山財務相です。\n\n時事通信によると、支援は世界銀行がウクライナに貸し出す融資の信用を日本が補う形で行い、来年のウクライナの資金需要に充てます。片山財務相は記者会見で、円安が続くなか、必要なら米国と協調して為替介入する用意があるとも述べました。",
+          "sources": [
+            {
+              "name": "北海道新聞（共同）",
+              "url": "https://www.hokkaido-np.co.jp/article/1428871/"
+            },
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/en/articles/-/59161"
+            }
+          ],
+          "publishedAt": "2026-12-18T11:53:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/f/4/1200wm/img_f4e184e34267f8b043b6a14dec5b886d59207.jpg"
+        },
+        {
+          "id": "2026-12-18-1230-03",
+          "category": "business",
+          "title": "米エネルギー長官、中国で精製する原油の輸出へ「初期段階の協議」　民間取引として",
+          "summary": "米国のライト・エネルギー長官は17日、米国産の原油を中国に送って精製してもらう取引について、中国側と初期段階の協議をしていると述べました。ワシントンで全米鉱業協会の催しに出席したあと、記者団に語ったと、ロイターと英字紙ザ・ナショナルが報じました。長官は、合意しても政府間ではなく民間企業どうしの取引になるとし、輸出量の見通しは示しませんでした。\n\nロイターによると、トランプ大統領は14日、フロリダ州で開かれたG20首脳会議で、中国政府と原油の取引を進めていると話していました。米国から中国への原油輸出は、貿易摩擦の影響で2025年初めを最後に途絶えています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343719"
+            },
+            {
+              "name": "ザ・ナショナル",
+              "url": "https://www.thenationalnews.com/news/us/2026/12/17/us-considers-sending-oil-to-china-for-refining-energy-chief-says/"
+            }
+          ],
+          "publishedAt": "2026-12-18T08:35:00+09:00",
+          "topics": [
+            "energy",
+            "us",
+            "china"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/d/5/1200x/img_d59a971d9b4b045914e2c0093552c6b057557.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1130",
       "edition": "update",
@@ -11811,185 +11891,6 @@
       ]
     },
     {
-      "id": "2026-12-15-1201",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T12:01:37+09:00",
-      "markets": "",
-      "highlight": "陸自隊員が死亡した私的訓練、企画側に数万円の受講料か",
-      "articles": [
-        {
-          "category": "domestic",
-          "title": "陸自隊員が死亡した私的訓練、企画側に数万円の受講料か",
-          "summary": "長野県松本市で私的な訓練に参加した陸上自衛隊員が死亡した問題で、信越放送は15日、企画者側に数万円の受講料が支払われていたとみられると報じた。捜査関係者などによると、訓練には亡くなった隊員を含む2人が受講者として参加し、現場には企画した陸自のOBや指導役もいたという。\n\n長野県警は当時の経緯を捜査している。防衛省はこの問題を受け、隊員の私的活動を巡る特別防衛監察を指示している。",
-          "topics": [
-            "security"
-          ],
-          "storyId": "gsdf-matsumoto-private-training",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/JGSDF_Camp_Matsumoto_main_gate.jpg",
-          "id": "2026-12-15-1201-01",
-          "publishedAt": "2026-12-15T11:30:00+09:00",
-          "sources": [
-            {
-              "name": "信越放送（TBS NEWS DIG）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3157103?display=1"
-            },
-            {
-              "name": "防衛省（特別防衛監察の説明）",
-              "url": "https://www.mod.go.jp/j/press/kisha/2026/1214a_r.html"
-            },
-            {
-              "name": "資料写真：陸上自衛隊松本駐屯地正門（2018年、陸上自衛隊、CC BY 4.0、改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:JGSDF_Camp_Matsumoto_main_gate.jpg"
-            }
-          ],
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "糖尿病薬「マンジャロ」の処方実態、厚労省が5医療機関に初の聞き取りへ",
-          "summary": "厚生労働省は15日、糖尿病治療薬「マンジャロ」の処方を巡り、東京都内の4カ所と大阪府内の1カ所の医療機関に、月内にも聞き取りを行う方針を明らかにした。長崎県対馬市への配送が多かった医療機関が対象となる。\n\n対馬では、海外からの旅行者が国内の医療機関で処方された薬を受け取る事例が相次ぎ、厚労省はこれまで県や流通事業者から実態を聞いてきた。この問題で医療機関に直接聞き取りを行うのは初めてで、診察や処方が適切に行われていたかを確認する。",
-          "topics": [
-            "health"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Koseirodosho1.jpg",
-          "id": "2026-12-15-1201-02",
-          "publishedAt": "2026-12-15T10:36:00+09:00",
-          "sources": [
-            {
-              "name": "テレビ朝日（広島ホームテレビ掲載）",
-              "url": "https://www.home-tv.co.jp/news/content/?news_id=000555303"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3157026?display=1"
-            },
-            {
-              "name": "資料写真：厚生労働省の庁舎（2005年、っ、CC BY-SA 3.0、改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:Koseirodosho1.jpg"
-            }
-          ],
-          "importance": 1
-        },
-        {
-          "category": "domestic",
-          "title": "JR釜石線の一部運休で無料の通学バス、遠野市と花巻市が運行開始",
-          "summary": "岩手県の遠野市と花巻市は15日、JR釜石線の一部運休で通学に影響が出ている生徒らを対象に、無料の代替バスの運行を始めた。釜石線は7日に並行する国道283号ののり面が崩落した影響で、花巻駅と遠野駅の間で運転を見合わせている。\n\n遠野市のバスは高校生や大学・専門学校などに通う学生が対象で、花巻市のバスは晴山駅付近から花巻駅までを結ぶ。花巻市では高校生を優先し、空席があれば一般の利用者も乗車できる。",
-          "topics": [
-            "disaster",
-            "mobility"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/JR_Kamaishi_line_Miyamori_river_bridge.jpg/960px-JR_Kamaishi_line_Miyamori_river_bridge.jpg",
-          "id": "2026-12-15-1201-03",
-          "publishedAt": "2026-12-15T10:51:00+09:00",
-          "sources": [
-            {
-              "name": "IBC岩手放送（TBS NEWS DIG）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3156879?display=1"
-            },
-            {
-              "name": "花巻市",
-              "url": "https://www.city.hanamaki.iwate.jp/kurashi/douro_kotsu/1026379.html"
-            },
-            {
-              "name": "資料写真：JR釜石線・宮守川橋梁（2024年、Niiryoku2910、CC BY 4.0、改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:JR_Kamaishi_line_Miyamori_river_bridge.jpg"
-            }
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1143",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T11:43:00+09:00",
-      "markets": "日経平均は午前10時時点で前日比442円安の5万8241円（一時500円超安）。東京外国為替市場のドル円は1ドル＝161円台後半（共同）。",
-      "highlight": "中国の11月の鉱工業生産は4.6％増、小売売上高は0.5％増　いずれも予想を下回る",
-      "articles": [
-        {
-          "category": "markets",
-          "title": "中国の11月の鉱工業生産は4.6％増、小売売上高は0.5％増　いずれも市場予想を下回る",
-          "summary": "中国国家統計局が15日に発表した11月の経済指標で、鉱工業生産は前年同月比4.6％増と、10月の4.8％増から伸びが鈍りました。小売売上高は0.5％増で10月の0.4％増からわずかに加速しましたが、ロイターがまとめた市場予想（生産5％増、小売0.7％増）にはいずれも届きませんでした。\n\n1〜11月の固定資産投資は前年同期比8.9％減で、1〜10月の8.1％減から落ち込みが広がりました。うち不動産開発投資は22.1％減です。都市部の調査失業率は5.1％で、予想どおりでした。指標の発表後、豪ドルは対米ドルで小幅に下げました。",
-          "sources": [
-            {
-              "name": "ロイター（WHTC掲載）",
-              "url": "https://whtc.com/2026/12/14/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly/"
-            },
-            {
-              "name": "FXStreet",
-              "url": "https://www.fxstreet.com/news/chinas-retail-sales-rise-05-in-november-industrial-production-up-46-202612150206"
-            },
-            {
-              "name": "investingLive",
-              "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/"
-            }
-          ],
-          "publishedAt": "2026-12-15T11:00:00+09:00",
-          "topics": [
-            "china",
-            "real_estate"
-          ],
-          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T020859Z_2_LYNXNPEMBE04Y_RTROPTP_3_CHINA-ECONOMY-ACTIVITY.JPG",
-          "id": "2026-12-15-1143-01",
-          "importance": 2
-        },
-        {
-          "category": "business",
-          "title": "欧州中銀、ユーロ新紙幣の図柄に「川と鳥」を採用　2030年代初めの流通めざす",
-          "summary": "欧州中央銀行（ECB）は14日、次のユーロ紙幣の図柄として、ドイツを拠点とするデザイナーによる「川と鳥」をテーマにした案を選んだと発表しました。7月に公表した10案の中から、審査委員会の結論と2つの一般調査の結果を踏まえて決めたもので、オンライン調査には1000万件近い回答が寄せられたということです。\n\n新紙幣は5ユーロ札の山の源流から200ユーロ札の海まで川の流れを描き、券種ごとに異なる鳥を配して、裏面にはEUの機関を描きます。ベートーベンやマリー・キュリーなどの人物を描く案は採用されませんでした。最初の券種は2030年代初めに流通する見込みで、現在の紙幣も引き続き使えます。",
-          "sources": [
-            {
-              "name": "欧州中央銀行",
-              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html"
-            },
-            {
-              "name": "TheJournal.ie",
-              "url": "https://www.thejournal.ie/new-euro-notes-central-bank-7258443-Dec2026/"
-            },
-            {
-              "name": "ユーロニュース（Yahoo!ファイナンス掲載）",
-              "url": "https://ca.finance.yahoo.com/news/ecb-unveils-euro-banknotes-featuring-171753935.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T02:50:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "imageUrl": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/shared/img/banknote-design-proposal-h-50-front.jpg",
-          "id": "2026-12-15-1143-02",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "アマゾン保護を訴えたブラジル先住民族の指導者ラオニ氏が死去　94歳",
-          "summary": "アマゾンの熱帯雨林の保護と先住民族の権利を訴えてきたブラジルの先住民族カヤポの指導者、ラオニ・メトゥクティレ氏が14日に亡くなりました。94歳でした。ブラジルの先住民族省などが明らかにしました。UPIによると、消化器のがんで9月から緩和ケアを受けており、12日に肺の感染症と急性腎不全で再び入院していました。\n\nラオニ氏は1989年に英国の歌手スティングとともに世界を回り、森林破壊の問題を訴えて国際的に知られるようになりました。1988年のブラジル憲法の制定時には先住民族の権利を求める運動に加わり、ベロモンテ・ダムの建設にも反対しました。2024年にはフランスのレジオン・ドヌール勲章を受けています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91589"
-            },
-            {
-              "name": "UPI（Yahoo!ニュース掲載）",
-              "url": "https://www.yahoo.com/news/world/articles/brazilian-indigenous-leader-raoni-metuktire-194643143.html"
-            },
-            {
-              "name": "dpa（Yahoo!ニュース掲載）",
-              "url": "https://www.yahoo.com/news/world/articles/indigenous-leader-raoni-metuktire-dies-010323894.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T04:46:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/5ed48eb6b452e36194b294f5ea9693fe31e55b62f1c21b93f7f524a164991165/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F73c9c00875029ea90f040aaf850a1742.jpg",
-          "id": "2026-12-15-1143-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12201,6 +12102,15 @@
   ],
   "stories": [
     {
+      "id": "boj-hike-yen-weakness",
+      "title": "日銀の利上げと円安",
+      "summary": "日銀は18日の金融政策決定会合で、政策金利を0.25％引き上げて1.5％程度にすることを決めました（賛成7、反対2）。新しい金利は21日から適用されます。11月の全国消費者物価（生鮮食品除く）は前年同月比2.6％上昇と伸びが拡大していました。円安は続いており、ドル円は15日夕方に一時162円台をつけ、利上げ発表後も161円台で推移しています。",
+      "category": "markets",
+      "updatedAt": "2026-12-18T11:53:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T025936Z_2_LYNXNPEMBH07B_RTROPTP_3_JAPAN-BOJ-REPORT.JPG"
+    },
+    {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
       "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。18日10時時点の復旧進捗は30％で、一部の表示不具合への対応が続く。全サーバーの復旧時期は未定で、次回報告は18日14時の予定。",
@@ -12217,15 +12127,6 @@
       "updatedAt": "2026-12-18T09:25:00+09:00",
       "articleCount": 13,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "boj-hike-yen-weakness",
-      "title": "日銀の利上げ観測と円安",
-      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
-      "category": "markets",
-      "updatedAt": "2026-12-18T08:30:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
     },
     {
       "id": "eu-tiktok-dsa-design-dec-2026",
@@ -12260,7 +12161,7 @@
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
       "category": "domestic",
       "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 7,
+      "articleCount": 6,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
