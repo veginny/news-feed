@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:36:48+09:00",
+  "updatedAt": "2026-12-18T15:36:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,79 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1530",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T15:30:00+09:00",
+      "markets": "",
+      "highlight": "ドコモ、情報流出の顧客に1人1000円分のクオカード　来年1月末までに送付",
+      "articles": [
+        {
+          "id": "2026-12-18-1530-01",
+          "title": "ドコモ、情報流出の顧客に1人1000円分のクオカード　来年1月末までに送付",
+          "summary": "NTTドコモは18日、不正アクセスで個人情報が流出した顧客に対し、見舞金として1人あたり1000円分のクオカードを送ると明らかにしました。対象者には今月中にはがきで連絡を始め、来年1月末までに送付すると、ANNが報じました。共同通信も同様に伝えています。\n\nANNによりますと、11月4日に「My docomo」とオンラインショップが不正アクセスを受け、個人と法人あわせて29万4000件余りの情報が流出しました。氏名や住所、本人確認書類の番号、携帯電話番号などが含まれるとしています。ドコモは11月6日の記者会見で、見舞金について「誠意を持った対応ができるよう検討中」と説明していました。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17144629"
+            },
+            {
+              "name": "四国新聞（共同、Beloud掲載）",
+              "url": "https://www.beloud.com/news/153029349"
+            }
+          ],
+          "publishedAt": "2026-12-18T15:05:00+09:00",
+          "topics": [
+            "security",
+            "tech"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-18-1530-02",
+          "title": "タリーズコーヒー、12月26日から10〜40円値上げ　「本日のコーヒー」は430円に",
+          "summary": "タリーズコーヒーは、12月26日からドリンクやフードなど一部商品の価格を10円から40円引き上げると発表しました。ショートサイズの「本日のコーヒー」は390円から430円に、カフェラテは460円から480円になると、食品産業新聞が報じました。ANNも「本日のコーヒー」が400円を超えると伝えています。\n\n会社は理由として、原材料価格や物流費、人件費など店舗運営に必要なコストの上昇を挙げています。おかわりサービスの価格やコーヒー豆、グッズ（一部を除く）の価格は据え置くとしています。",
+          "sources": [
+            {
+              "name": "食品産業新聞（食品産業新聞社）",
+              "url": "https://www.ssnp.co.jp/foodservice/717081/"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17144647"
+            }
+          ],
+          "publishedAt": "2026-12-18T11:28:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.ssnp.co.jp/uploads/2026/12/261218tullys-1.jpg"
+        },
+        {
+          "id": "2026-12-18-1530-03",
+          "title": "佐田岬沖の小型機墜落、乗員3人の死亡を確認　機体の引き揚げ作業も",
+          "summary": "愛媛県の佐田岬沖に訓練用の小型機が墜落した事故で、17日に機内から引き揚げられた教官2人と訓練生1人の計3人の死亡が確認されたと、ANNと時事通信が報じました。\n\nANNによりますと、海上保安庁は、本田航空が手配したサルベージ会社による機体の引き揚げ作業が18日朝から始まったとしています。小型機は11日に大分空港を離陸した後に連絡が途絶え、水深約66メートルの海底で見つかっていました。海上保安庁は機体を引き揚げた後、墜落の原因を調べるとしており、運輸安全委員会も調査しています。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17143878"
+            },
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/59106"
+            }
+          ],
+          "publishedAt": "2026-12-18T12:19:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "storyId": "sadamisaki-training-plane-crash"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1430",
       "edition": "update",
@@ -11104,246 +11177,6 @@
       ]
     },
     {
-      "id": "2026-12-15-1524",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T15:24:00+09:00",
-      "markets": "",
-      "highlight": "エヌビディア、米規制に適合した中国向けAI半導体の出荷を停止　L20など4製品、ロイター報道",
-      "articles": [
-        {
-          "title": "エヌビディア、米規制に適合した中国向けAI半導体の出荷を停止　L20など4製品、ロイター報道",
-          "summary": "米エヌビディアが、米国の輸出規制に適合するよう設計した中国向けAI半導体の一部について、中国の顧客に出荷の停止を伝えたと、ロイターが15日、関係者2人の話として報じた。対象は「L20」「RTX Pro 5000」「RTX Pro 6000D」を含む4製品で、12月に予定していた新製品「RTX Pro 5500」の小規模な出荷も取りやめたという。\n\n関係者は停止の理由や期間を明らかにしておらず、エヌビディアはロイターのコメント要請にすぐには応じなかった。ロイターは10月、バイトダンス、アリババ、テンセントの3社がRTX Pro 5500を計300万枚超、定価で350億ドル超を発注したと報じていた。同社の中国・香港の顧客向け売上高は10月25日までの四半期で110億5000万ドルと前年同期の29億7000万ドルから増えており、ロイターは中国向けの販売を最大化してきた戦略の大きな転換だと伝えている。",
-          "sources": [
-            {
-              "name": "ロイター（Yahoo Finance）",
-              "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
-            },
-            {
-              "name": "StratNews Global",
-              "url": "https://stratnewsglobal.com/technology/nvidia-suspends-china-ai-chip-shipments/"
-            }
-          ],
-          "publishedAt": "2026-12-15T14:09:00+09:00",
-          "topics": [
-            "semiconductors",
-            "ai",
-            "tech"
-          ],
-          "imageUrl": "https://media.zenfs.com/en/reuters.com/e01617857cf366f7ccc9eaba34589855.jpg_up.jpg",
-          "id": "2026-12-15-1524-01",
-          "importance": 2
-        },
-        {
-          "title": "SKハイニックス、宮城県で日本初の後工程工場を検討　数千億円規模、2027年の計画発表めざすと日経報道",
-          "summary": "韓国の半導体大手SKハイニックスが、宮城県に半導体の後工程（組み立て・検査）を担う工場の建設を検討していると、日本経済新聞が15日に報じた。投資額は数千億円規模の見通しで、韓国と日本の両政府と調整しながら2027年中の計画発表をめざすという。実現すれば、韓国の半導体企業が日本に設ける初の生産拠点になる。\n\n報道によると、同社は前工程の工場も検討したが、韓国政府が懸念する技術流出の問題や投資負担の大きさから、後工程を先行させる方向だという。東京近郊での研究開発拠点の設置や、東京大学などとの連携も計画している。SKハイニックスは「メモリー事業の競争力を高めるため様々な選択肢を検討しているが、決まったことはない」としている。",
-          "sources": [
-            {
-              "name": "亜洲経済",
-              "url": "https://japan.ajunews.com/view/20261215081670745"
-            },
-            {
-              "name": "コリア・ヘラルド",
-              "url": "https://www.koreaherald.com/article/10970081"
-            },
-            {
-              "name": "ソウル経済",
-              "url": "https://en.sedaily.com/world/2026/12/15/nikkei-sk-hynix-to-build-chip-packaging-plant-in-japans"
-            }
-          ],
-          "publishedAt": "2026-12-15T08:16:00+09:00",
-          "topics": [
-            "semiconductors",
-            "tech"
-          ],
-          "imageUrl": "https://image.ajunews.com/content/image/2026/12/15/20261215081124825193.jpg",
-          "id": "2026-12-15-1524-02",
-          "importance": 2
-        },
-        {
-          "title": "OpenAI、声でMacを操作する「Skydive」を公開　従来のPC操作機能より最大26倍速く、Pro利用者などに提供",
-          "summary": "米OpenAIは14日（米国時間）、ChatGPTのmacOS版アプリに、音声や文字の指示でパソコンを操作できる新機能「Skydive」を追加したと発表した。画面のライブ映像と音声をAIモデルに直接入力し、複数のアプリにまたがる作業をこなす。モデルは「GPT-6.1 Terra」で、画面の認識からクリックまでの応答は、同じモデルを使う従来のPC操作機能に比べて標準モードで17倍、最速モードで26倍速いという。\n\n対象は日本を含む地域のChatGPT Pro利用者と、ChatGPT BusinessのPremiumシート利用者で、Windows版も近く提供する予定。テッククランチによると、利用時間は月額100ドルのプランで週5時間、500ドルのプランで週25時間が上限となる。リアルタイムで動くため、モデル内部の状態から問題のある動きを検知する2段階の安全確認の仕組みを設けたとしている。",
-          "sources": [
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/"
-            },
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
-            }
-          ],
-          "publishedAt": "2026-12-15T04:38:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
-          "id": "2026-12-15-1524-03",
-          "importance": 1
-        },
-        {
-          "title": "マイクロソフト、独DEUTZの診断ソフトの更新機能を悪用した攻撃を報告　数百社の1000台超に感染、AIエージェント型の攻撃基盤を使った可能性",
-          "summary": "米マイクロソフトは14日（米国時間）、独エンジン大手DEUTZのエンジン診断ソフト「SerDia」の更新機能が悪用され、数百の企業の1000台を超える端末に情報を盗むマルウェアが配布されたと発表した。攻撃者は更新の配信を担うホスティングサービスに侵入しており、DEUTZの公式サイトが侵害された形跡はないという。最初の不正ファイルは12月2日に配られ、ブラウザーに保存されたパスワードやクラウド・開発用の認証情報、VPNの設定などが収集の対象になっていた。\n\nマイクロソフトは、攻撃の全部または一部が「エージェント型の攻撃フレームワーク」で自動化されたと評価する一方、特定のフレームワークだと断定する確度は低く、スクリプトの書き換えの速さや命名の特徴だけでは証明にならないとも説明している。同社は、影響を受けた更新ツールの停止や端末の隔離、パスワードや鍵などの認証情報の変更を呼びかけている。",
-          "sources": [
-            {
-              "name": "Microsoft Security Blog",
-              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
-            },
-            {
-              "name": "Cyber Press",
-              "url": "https://cyberpress.org/ai-assisted-hackers-compromise-updates/"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:45:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "id": "2026-12-15-1524-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1500",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T15:00:00+09:00",
-      "markets": "",
-      "highlight": "長崎・大村の女性殺害事件、二審も無罪　遺族は検察に上告求める",
-      "articles": [
-        {
-          "title": "長崎・大村の女性殺害事件、二審も無罪　遺族は検察に上告求める",
-          "publishedAt": "2026-12-15T14:13:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg/960px-Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg",
-          "summary": "福岡高裁が15日、長崎県大村市で2009年に同居女性を殺害した罪に問われた男性に二審でも無罪の判断を示したことを受け、遺族は検察に上告を求めました。長崎放送が15日午後、遺族のコメントを報じました。\n\n高裁は知人の証言の信用性などを踏まえ、男性を実行犯と認定するには合理的な疑いが残ると判断しました。検察側の控訴を棄却し、昨年9月の長崎地裁の無罪判決を支持しました。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068782"
-            },
-            {
-              "name": "長崎放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3158118"
-            },
-            {
-              "name": "資料写真：福岡高裁、そらみみ／CC BY-SA 4.0（改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_High_Court_and_Fukuoka_District_Court_20181231.jpg"
-            }
-          ],
-          "id": "2026-12-15-1500-01",
-          "importance": 2
-        },
-        {
-          "title": "福岡県の海外活動費問題、服部知事が刑事告発や返還請求の検討を表明",
-          "publishedAt": "2026-12-15T12:20:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
-          "summary": "福岡県の服部誠太郎知事は15日の県議会で、海外活動を巡る公費の不適切な支出について、調査結果を踏まえ刑事告発や返還請求を検討する考えを示しました。県は、記録の残る過去5年分の海外活動について監査を求めています。\n\n読売新聞によると、県スポーツ局は2025年5月のカタールでの世界卓球選手権誘致を巡る不適切な支出を同年7月に把握していましたが、公表せず、第三者委員会にも報告していませんでした。この誘致活動では、約235万円が旅行会社への委託費に上乗せされるなどしていました。",
-          "sources": [
-            {
-              "name": "読売新聞（ライブドアニュース）",
-              "url": "https://news.livedoor.com/article/detail/33060853/"
-            },
-            {
-              "name": "RKB毎日放送",
-              "url": "https://newsdig.tbs.co.jp/articles/rkb/3156397"
-            },
-            {
-              "name": "資料写真：福岡県庁、Nkmr844／CC BY-SA 4.0（改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_Prefectural_Government_Building_2018.jpg"
-            }
-          ],
-          "id": "2026-12-15-1500-02",
-          "storyId": "fukuoka-overseas-spending",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1441",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T14:41:00+09:00",
-      "markets": "",
-      "highlight": "新潟のトキエア、民事再生法の適用を申請　運航は継続",
-      "articles": [
-        {
-          "title": "新潟のトキエア、民事再生法の適用を東京地裁に申請　運航は継続、負債は約93億円",
-          "summary": "新潟空港を拠点とする地域航空会社トキエアは15日午前、臨時の取締役会を開き、民事再生法の適用を申請することを決めました。UX新潟テレビ21によりますと、同日中に東京地方裁判所へ申請する方針で、関係者によりますと負債総額は約93億円にのぼります。会社は来年3月末までの資金を確保しているとしており、運航は続けます。\n\n航空ニュースサイトのTRAICYによりますと、トキエアは15日に東京地裁へ申請し、受理されました。2026年3月期は24億2290万円の純損失を計上し、約29億円の債務超過となっていました。今後は新たなスポンサーの選定を進め、地元企業などにも支援を求めるということです。",
-          "sources": [
-            {
-              "name": "UX新潟テレビ21（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/94e11f2da10109a7e3f46e46be0a1bbb59cedb23"
-            },
-            {
-              "name": "TRAICY",
-              "url": "https://www.traicy.com/posts/20261215396475/"
-            }
-          ],
-          "publishedAt": "2026-12-15T14:32:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://www.traicy.com/wp-content/uploads/2024/01/BV_ATR72-600-1.jpg",
-          "id": "2026-12-15-1441-01",
-          "importance": 2
-        },
-        {
-          "title": "防衛費増額の財源内訳案、予算編成改革で7.5兆円　政府が自民党税調に提示",
-          "summary": "政府は15日、2027年度から31年度までの5年間の防衛費約66兆3千億円に向けた財源の内訳案を、自民党の税制調査会に示しました。共同通信によりますと、新たに必要となる16兆円程度の追加財源のうち、歳出や歳入を見直す予算編成改革で7兆5千億円程度を確保します。その内訳は、過去の防衛費の積み増しで実施した法人税増税などによる想定以上の税収増で4兆円弱、無駄な歳出の削減継続で4兆円弱、使われていない基金の国庫への返納などの一時的な税外収入で1兆円程度です。\n\nさらに、特別会計の剰余金などを集めた「防衛力強化資金」の残高からも3兆〜4兆円程度を活用します。産経新聞によりますと、税外収入の1兆円程度は、租税特別措置や基金を見直す「日本版DOGE」などの取り組みで賄う考えです。これらで賄いきれない分について、高市首相は法人税増税を含む新たな税制措置で対応する考えを示しています。",
-          "sources": [
-            {
-              "name": "共同通信（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/2190c183161bcfe8e2df4287c51600ef5470a14f"
-            },
-            {
-              "name": "産経新聞（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/4616f8d814dc95317380e4127b3869d820e96d41"
-            }
-          ],
-          "publishedAt": "2026-12-15T14:34:00+09:00",
-          "topics": [
-            "politics",
-            "security"
-          ],
-          "storyId": "defense-budget-66t",
-          "id": "2026-12-15-1441-02",
-          "importance": 2
-        },
-        {
-          "title": "陸自隊員死亡、国民・玉木氏「文民統制に直結する深刻な問題」　公明・岡本氏も全容解明を要求",
-          "summary": "陸上自衛隊の3等陸尉が「私的な訓練」に参加して死亡した事件をめぐり、15日、野党の党首から防衛省や政府の情報伝達を問題視する声が相次ぎました。国民民主党の玉木代表は記者会見で、正しい情報が大臣に上がっていないのは極めて深刻な問題で、シビリアンコントロール（文民統制）に直結すると指摘しました。そのうえで、警察の捜査を待たずに高市首相や小泉防衛相が全容解明と再発防止策を進めるよう求め、事実関係を速やかに明らかにしなければ防衛費を増やすのは難しいとも述べました。\n\n公明党の岡本代表は、隊員が死亡した翌日に小泉防衛相が受けた最初の報告が「格闘技イベントに参加した後に死亡」という内容だったことについて、「全く嘘の理由で報告をされていた」と疑問を示しました。また、高市首相に約2か月半報告が上がっていなかった点を「大問題だ」と指摘し、事実関係をすべて明らかにするよう求めました。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/55aaf9cea85e1e49207aabb13baac0d571807bbd"
-            },
-            {
-              "name": "FNNプライムオンライン（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/8904712d4ac8a6fc713a6f61d021c807f9773356"
-            }
-          ],
-          "publishedAt": "2026-12-15T14:36:00+09:00",
-          "topics": [
-            "politics",
-            "security"
-          ],
-          "storyId": "gsdf-matsumoto-private-training",
-          "id": "2026-12-15-1441-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -11546,6 +11379,14 @@
   ],
   "stories": [
     {
+      "id": "sadamisaki-training-plane-crash",
+      "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
+      "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、その後死亡が確認された。18日朝から機体の引き揚げ作業が始まり、運輸安全委員会などが原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
+      "articleCount": 2,
+      "updatedAt": "2026-12-18T12:19:00+09:00"
+    },
+    {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げと円安",
       "summary": "日銀は18日の金融政策決定会合で、政策金利を0.25％引き上げて1.5％程度にすることを決めました（賛成7、反対2）。新しい金利は21日から適用されます。11月の全国消費者物価（生鮮食品除く）は前年同月比2.6％上昇と伸びが拡大していました。円安は続いており、ドル円は15日夕方に一時162円台をつけ、利上げ発表後も161円台で推移しています。",
@@ -11586,19 +11427,11 @@
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
-      "id": "sadamisaki-training-plane-crash",
-      "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
-      "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、いずれも心肺停止の状態だった。機体は18日にも引き揚げられる予定で、運輸安全委員会が原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 1,
-      "updatedAt": "2026-12-17T15:53:00+09:00"
-    },
-    {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
       "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 6,
+      "articleCount": 5,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
@@ -11662,14 +11495,14 @@
       "summary": "福岡県のカタール訪問などを巡り、公費の不適切な処理が明らかになった。県は担当部局が把握していた範囲や第三者委員会に報告しなかった経緯を調べ、知事は刑事告発や返還請求の検討を表明した。",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
       "updatedAt": "2026-12-15T18:49:00+09:00",
-      "articleCount": 2
+      "articleCount": 1
     },
     {
       "id": "defense-budget-66t",
       "title": "防衛費66.3兆円と財源議論",
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。政府は15日、追加で必要な16兆円程度の財源のうち、予算編成改革で7.5兆円程度を確保し、防衛力強化資金の残高からも3兆〜4兆円程度を充てる内訳案を自民党税調に示しました。賄いきれない分は法人税増税を含む税制措置で対応する考えです。",
       "updatedAt": "2026-12-15T14:34:00+09:00",
-      "articleCount": 1,
+      "articleCount": 0,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
     },
     {
