@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T21:07:00+09:00",
+  "updatedAt": "2026-12-18T22:07:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,109 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-2207",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T22:07:00+09:00",
+      "markets": "日経平均の終値は前日比716円39銭高の6万0482円35銭でした。ドル円は18日22時時点で前日比67銭円安ドル高の1ドル＝161円49～50銭でした。",
+      "highlight": "北海道で震度5強　別海町、M7.2の地震　若干の海面変動も被害の心配なし",
+      "articles": [
+        {
+          "id": "2026-12-18-2207-01",
+          "title": "北海道で震度5強　別海町、M7.2の地震　若干の海面変動も被害の心配なし",
+          "summary": "18日午後9時55分ごろ、北海道東方沖を震源とする地震があり、北海道別海町で最大震度5強を観測しました。気象庁によると、震源の深さは約40キロ、地震の規模はマグニチュード7.2でした。震度5弱は根室市、中標津町、標津町、浜中町、清里町で観測され、震度4は北海道のほか青森県八戸市、岩手県盛岡市などでも観測されました。\n\n気象庁は、この地震により日本の沿岸では若干の海面変動があるかもしれないが、被害の心配はないと発表しました。この地震について緊急地震速報も出しています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93994"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15400612.html"
+            },
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/bosai/quake/data/20261218215953_20261218215508_VXSE5k_1.json"
+            }
+          ],
+          "publishedAt": "2026-12-18T21:58:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93994/20261218de93994_E0000291545_1_l.jpg"
+        },
+        {
+          "id": "2026-12-18-2207-02",
+          "title": "ニデック、冷蔵庫製氷機の部品で食品衛生法の基準超え　家電6社で最大約2230万台",
+          "summary": "ニデックは18日、子会社のニデックインスツルメンツが製造した冷蔵庫の製氷機用給水ポンプの樹脂部品に、食品衛生法の基準値を超える化学物質「ビスフェノールA類」が含まれていたと発表しました。対象は1994年から2025年3月までに製造された部品で、パナソニック、日立グローバルライフソリューションズ、シャープ、三洋電機、アクア、ハイセンスジャパンの6社の冷蔵庫、最大約2230万台に使われています。厚生労働省によると、材質規格は500μg/g以下で、ニデックインスツルメンツの検査では最大830μg/gの製品があったと報告されています。\n\n読売新聞によると、ニデックは2019年に一部メーカーから指摘を受け、社内調査で法令違反を把握していましたが、公表していませんでした。第三者機関の試験では部品から水に化学物質が溶け出すことは確認されず、健康への影響も確認されていないとしています。各社は製氷機能を使うことに問題はないとし、日立は無償で部品の交換に応じるとしています。",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/economy/20261218-GYT1T00288/"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUF189X50Y6A211C2000000/"
+            },
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/stf/newpage_77696.html"
+            }
+          ],
+          "publishedAt": "2026-12-18T21:17:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.yomiuri.co.jp/media/2026/12/20261218-GYT1I00289-1.jpg?type=ogp"
+        },
+        {
+          "id": "2026-12-18-2207-03",
+          "title": "全トヨタ労連、2027年春闘でベア1万5000円　7年ぶりに具体的な要求水準",
+          "summary": "トヨタ自動車グループの労働組合でつくる全トヨタ労働組合連合会は18日、2027年の春季労使交渉で、基本給を底上げするベースアップ（ベア）相当分の要求水準を月額1万5000円とする方針を示しました。物価上昇率分に上乗せした「2.5％＋α」を目安にしています。具体的な金額や率を示すのは7年ぶりで、2021年の春闘からはグループで統一した要求金額を掲げていませんでした。\n\n日本経済新聞によると、全トヨタ労連が2026年春闘で妥結したベア相当分は月額1万1945円でした。要求案は2027年1月の中央委員会で正式に決める見通しです。全トヨタ労連には314組合、約36万人が加盟しています。同じ日に自動車総連も、2027年春闘のベア要求目安を「1万5000円以上」とする執行部案をまとめています。",
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASVDL3RP7VDLULFA01LM.html"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOFD184TS0Y6A211C2000000/"
+            }
+          ],
+          "publishedAt": "2026-12-18T20:37:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgopt.asahi.com/ogp/AS20261218004907_comm.jpg"
+        },
+        {
+          "id": "2026-12-18-2207-04",
+          "title": "広陵高校野球部の副部長、体罰と暴言で6か月の謹慎　日本学生野球協会が処分",
+          "summary": "日本学生野球協会は18日、広島の広陵高校野球部の副部長（43）に対し、部内での体罰と暴言、報告義務違反を理由に、2026年11月26日から2027年5月25日までの6か月間の謹慎処分を決めました。同協会の審査室会議で、大学1件、高校12件の処分の一つとして決まりました。\n\nスポニチによると、副部長は11月19日、クラスメートとけんかになった1年生部員の胸ぐらを両手でつかむなどし、「野球部辞めろ」などと暴言を繰り返したとされています。副部長は11月26日から自主的に野球部の指導を外れていました。広陵は2025年夏、部内の暴力問題を受けて甲子園を大会途中で出場辞退し、当時の中井哲之監督がその後退任しました。",
+          "sources": [
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/baseball/highschool/news/202612180001327.html"
+            },
+            {
+              "name": "スポニチ",
+              "url": "https://www.sponichi.co.jp/baseball/news/2026/12/18/kiji/20261218s00001002287000c.html"
+            }
+          ],
+          "publishedAt": "2026-12-18T17:19:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.nikkansports.com/baseball/highschool/news/img/202612180001327-w500_0.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-2107",
       "edition": "update",
@@ -9982,296 +10085,6 @@
           "importance": 1
         }
       ]
-    },
-    {
-      "id": "2026-12-15-2159",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T21:59:42+09:00",
-      "markets": "",
-      "highlight": "仏競争当局、メタに2億7500万ユーロの制裁金　SNS広告の検証を巡り",
-      "articles": [
-        {
-          "title": "仏競争当局、メタに2億7500万ユーロの制裁金　SNS広告の検証を巡り",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "publishedAt": "2026-12-15T19:07:00+09:00",
-          "summary": "フランス競争当局は15日、SNS広告市場で支配的な地位を乱用したとして、米メタに2億7500万ユーロの制裁金を科したと発表した。当局によると、メタは広告の表示回数などを第三者が検証するために必要なデータへのアクセスを、不公平な条件で制限していた。\n\n調査のきっかけは、フランスの広告検証会社アドルックスの申し立てだった。当局は、メタが制度を変更した後も独立系の検証会社が参入しにくい状況が続いたと判断した。メタは決定に失望したとし、内容を受け取った後に対応を検討するとロイターに説明した。",
-          "sources": [
-            {
-              "name": "フランス競争当局",
-              "url": "https://www.autoritedelaconcurrence.fr/en/article/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against-independent"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/french-competition-watchdog-fines-meta-275-million-abusing-position-online-ad-2026-12-15/"
-            },
-            {
-              "name": "メタ本社・資料写真：LPS.1（CC0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg/960px-Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
-          "id": "2026-12-15-2159-01",
-          "importance": 2
-        },
-        {
-          "title": "EUの太陽光発電、新設容量は2026年に69.2GW　前年比0.1％増にとどまる",
-          "topics": [
-            "energy"
-          ],
-          "publishedAt": "2026-12-15T19:30:00+09:00",
-          "summary": "太陽光発電の業界団体ソーラーパワー・ヨーロッパは15日、EUで2026年に新設される太陽光発電設備の容量を69.2ギガワットと見込んだ。過去最高を更新するものの、増加率は前年比0.1％にとどまる。\n\n同団体は、EUの発電量に占める太陽光の割合が2025年の13.8％から2026年は15.4％に上昇すると推計した。一方、年間の新設容量は2027年に減少するとの見通しを示している。",
-          "sources": [
-            {
-              "name": "ソーラーパワー・ヨーロッパ（市場見通し）",
-              "url": "https://www.solarpowereurope.org/insights/outlooks/eu-solar-market-outlook-2026-2030/detail"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/energy/eu-solar-installations-plateau-2026-after-decade-expansion-group-says-2026-12-15/"
-            },
-            {
-              "name": "ドイツの太陽光発電所・資料写真：Michael Foertsch（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Solarpark_Anzing.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Solarpark_Anzing.jpg/960px-Solarpark_Anzing.jpg",
-          "id": "2026-12-15-2159-02",
-          "importance": 1
-        },
-        {
-          "title": "英国、南スーダンの和平を妨げた疑いで4人に制裁",
-          "topics": [
-            "diplomacy"
-          ],
-          "publishedAt": "2026-12-15T19:23:00+09:00",
-          "summary": "英国は15日、南スーダンでの暴力や政情不安に関与した疑いがあるとして、4人を制裁対象に加えた。対象者には資産凍結と渡航制限を科す。\n\n英政府は、和平合意の履行や治安の安定を妨げた疑いなどを指定の理由に挙げた。英国は南スーダン向けの既存の制裁制度に基づき、今回の4人を制裁リストに追加した。",
-          "sources": [
-            {
-              "name": "英国外務省（制裁通知）",
-              "url": "https://assets.publishing.service.gov.uk/media/6b2108e906c5a490a9c730d1/Sanctions_Notice__South_Sudan__15_December_2026.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/uk/uk-sanctions-south-sudan-individuals-suspected-driving-atrocities-instability-2026-12-15/"
-            },
-            {
-              "name": "南スーダンの首都ジュバ・2016年の資料写真：Rigan123（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Juba_City.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Juba_City.jpg/960px-Juba_City.jpg",
-          "id": "2026-12-15-2159-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2145",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T21:45:00+09:00",
-      "markets": "",
-      "highlight": "拉致被害者家族会の元事務局長、蓮池透さんが死去　71歳",
-      "articles": [
-        {
-          "title": "拉致被害者家族会の元事務局長、蓮池透さんが死去　71歳",
-          "summary": "北朝鮮による拉致被害者、蓮池薫さんの兄で、拉致被害者家族会の事務局長を務めた蓮池透さんが15日、新潟県柏崎市の病院で亡くなりました。71歳でした。共同通信によると死因は急性大動脈解離で、15日に体調を崩して病院に運ばれていました。\n\n薫さんは1978年7月、後に妻となる奥土祐木子さんと共に柏崎市で行方不明になりました。透さんは1997年に横田滋さんらと家族会を結成して事務局長となり、2002年10月に帰国した薫さんと24年ぶりに再会しました。2010年に家族会を離れた後は、政府の拉致問題への取り組みを批判する発言を続け、国政選挙にも立候補しました。通夜は20日、葬儀は21日に柏崎市で営まれます。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://kumanichi.com/articles/2069021"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17135372"
-            }
-          ],
-          "publishedAt": "2026-12-15T20:55:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026121501001932.-.-.CI0003.jpg?itok=Rv9ZdERE",
-          "id": "2026-12-15-2145-01",
-          "importance": 2
-        },
-        {
-          "title": "トレンドマイクロ、パートナー向けサイトの利用者情報が流出　IISの脆弱性「NemesIIS」を突かれる",
-          "summary": "セキュリティ大手のトレンドマイクロは15日、販売パートナー向けポータルサイトの利用者情報が外部に流出したと発表しました。流出したのは氏名、会社名、メールアドレス、ユーザー名と、ポータルのログイン用パスワードです。\n\n同社によると、今月公表されたMicrosoftのWebサーバーIISの脆弱性「NemesIIS」を悪用した攻撃が世界で広がっており、グループ全体で影響を受ける恐れのある5万台超の資産を特定して対策を取ったものの、IISサーバー1台から情報が漏れました。この脆弱性は認証なしで外部からプログラムを実行される恐れがあるものです。不正ログインは確認されておらず、製品やサービスへの影響はないとしています。全員のパスワードを初期化し、対象者に個別に連絡しています。",
-          "sources": [
-            {
-              "name": "INTERNET Watch",
-              "url": "https://internet.watch.impress.co.jp/docs/news/2165089.html"
-            },
-            {
-              "name": "トレンドマイクロ",
-              "url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://kumanichi.com/articles/2069032"
-            }
-          ],
-          "publishedAt": "2026-12-15T20:06:00+09:00",
-          "topics": [
-            "security",
-            "software",
-            "tech"
-          ],
-          "id": "2026-12-15-2145-02",
-          "importance": 1
-        },
-        {
-          "title": "安保3文書の改定、自民と維新が原潜・非核三原則の記述で折り合わず　政府は修正案を提示",
-          "summary": "自民党と日本維新の会は15日、安全保障関連3文書の改定に向けた実務者協議を国会内で開きました。政府は原子力潜水艦について「原子力を使用する潜水艦の導入について検討の上、速やかに結論を得る」とする修正案を示しましたが、両党は折り合わず持ち帰りました。前日の案より踏み込んだ表現で、原潜の導入を前提とした記述を求める維新に配慮したとみられます。\n\n非核三原則については、政府案が「堅持」を明記し、自民党はおおむね了承しています。一方、維新の前原誠司氏は「持ち込ませず」の現実的な見直しを求め、受け入れられないとの立場です。政府は18日の閣議決定を目指しており、与党は16日も協議を続けます。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://kumanichi.com/articles/2068917"
-            },
-            {
-              "name": "nippon.com（時事通信）",
-              "url": "https://www.nippon.com/ja/articles/-/58975"
-            }
-          ],
-          "publishedAt": "2026-12-15T20:55:00+09:00",
-          "topics": [
-            "politics",
-            "security"
-          ],
-          "storyId": "security-docs-revision",
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/7/f/1200wm/img_7f786cc69308f6acf10a5dbc1e4df09028584.jpg",
-          "id": "2026-12-15-2145-03",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2124",
-      "edition": "update",
-      "title": "ニュース更新",
-      "markets": "",
-      "highlight": "仏ミストラルAI、仏政府保証付きで2億2900万ユーロを借り入れ　パリ近郊の計算基盤を増強",
-      "articles": [
-        {
-          "title": "仏ミストラルAI、仏政府保証付きで2億2900万ユーロを借り入れ　パリ近郊の計算基盤を増強",
-          "summary": "フランスのAI企業ミストラルAIは15日、パリ南郊のレズリスでAIの計算能力を増やすため、銀行団から2億2900万ユーロの融資を受けると発表した。貸し手はBNPパリバ、クレディ・アグリコルCIB、ナティクシスCIB、ラ・バンク・ポスタル、仏公的投資銀行Bpifrance、HSBCの6行。仏政府がBpifranceアシュアランス・エクスポートを通じて一部を保証する。\n\nこの保証制度「戦略的プロジェクト保証」がAI専用の計算基盤に使われるのは初めてだという。融資の期間や保証の割合は公表していない。ミストラルは3月にも、三菱UFJ銀行を含む銀行団から8億3000万ドルを借りてパリ近郊のデータセンター向けGPUを調達した。2027年末までに欧州で200メガワットの計算能力を持つ計画で、9月には韓国サムスン電子が主導した30億ユーロの増資で、企業価値が210億ユーロを超えた。",
-          "publishedAt": "2026-12-15T18:47:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Le Monde Informatique",
-              "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis"
-            },
-            {
-              "name": "The Next Web",
-              "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing"
-            }
-          ],
-          "id": "2026-12-15-2124-01",
-          "importance": 1
-        },
-        {
-          "title": "米Neuralwatt、700万ドルを調達　GPUの電力を細かく制御し、既存のデータセンターでAIの処理能力を倍増へ",
-          "summary": "米シアトルのスタートアップNeuralwattは15日、シードラウンドで700万ドルを調達したと発表した。米ブルー・ベア・キャピタルが主導し、累計の調達額は925万ドルになった。米マイクロソフト出身の2人が創業した。\n\n同社のソフトはGPUの電力を0.1秒ごとに調整し、応答の速さを約束の範囲に保ちながら消費電力を減らす。米国の大手電力会社などとの試験では、サーバー群全体の電力を23.3％減らしたという。TechCrunchによると、同社はAIの推論を動かすすべてのデータセンターに入れれば、電力を増やさずに計算能力を2倍にできると見積もる。AI向けの電力不足でデータセンターの建設が遅れる中、発電所を増やさずに今ある設備を使い切る手法として売り込む。",
-          "publishedAt": "2026-12-15T21:00:00+09:00",
-          "topics": [
-            "ai",
-            "energy",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/"
-            },
-            {
-              "name": "Neuralwatt発表（PR Newswire、Yahoo Finance掲載）",
-              "url": "https://finance.yahoo.com/technology/ai/articles/neuralwatt-secures-7m-seed-round-120000996.html"
-            }
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg",
-          "id": "2026-12-15-2124-02",
-          "importance": 1
-        },
-        {
-          "title": "総務省検討会、SNSで中傷の投稿前に警告表示を求める報告書案　生成AIで作った投稿の表示も",
-          "summary": "総務省の有識者検討会は15日、SNSなどでの誹謗中傷や偽情報への追加の対策をまとめた報告書案を示した。共同通信とNHKによると、不適切な投稿をする前に画面に警告を出すよう、SNSの事業者に求める。\n\n報告書案は、投稿の削除のような事後の対応だけでは被害者を救うのに限界があるとした。投稿や共有の前に警告を出して、安易な「炎上」への参加を思いとどまらせる。悪質な投稿では収益の分配を受けられないと利用者に伝えることや、生成AIで作ったコンテンツにその旨を示して混乱を防ぐことも挙げた。情報の広がり方を研究者が分析できるよう、事業者にデータの提供を求める。災害時は国や自治体の投稿を優先して表示するなど、信頼できる情報に触れやすくすることを目標にした。",
-          "publishedAt": "2026-12-15T15:29:00+09:00",
-          "topics": [
-            "software",
-            "politics",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "共同通信（OANDA掲載）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121501001169/"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de92105"
-            }
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de92105/20261215de92105_E0000003813_1_l.jpg",
-          "id": "2026-12-15-2124-03",
-          "importance": 2
-        },
-        {
-          "title": "トレンドマイクロ、中小企業向けセキュリティ製品を発売　社員が使うAIエージェントの危険な操作を実行前に止める",
-          "summary": "トレンドマイクロは15日、中小企業向けのセキュリティ製品「TrendLife Business」の提供を始めた。ウイルス対策に加え、社員が使うAIツールやAIエージェントを見張り、危険な操作を実行前に止める「AIガードレール」を全プランに入れた。この機能は当初、WindowsのAI PC向けに提供する。AIに入力する文章から個人情報を除く機能も追加する予定。\n\nプランは3種類。上位のプランでは、メールやSMS、電話による詐欺の対策、ダークウェブでの情報漏えいの監視、Microsoft 365とGoogle Workspaceの保護が加わる。IT担当者がいない会社でも、スマートフォンのアプリで端末の保護状態を確認できる。Windows、macOS、Android、iOSに対応し、同社の認定パートナーを通じて販売する。価格は記事で明らかにされていない。",
-          "publishedAt": "2026-12-15T17:10:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "マイナビニュース",
-              "url": "https://news.mynavi.jp/article/20261215-5550283/"
-            },
-            {
-              "name": "Impress AI Watch",
-              "url": "https://ai.watch.impress.co.jp/docs/news/2165054.html"
-            }
-          ],
-          "id": "2026-12-15-2124-04",
-          "importance": 1
-        },
-        {
-          "title": "AIエージェント向けの顧客データ基盤を手がけるMentiora、1200万ユーロを調達　元Google DeepMindの技術者が創業",
-          "summary": "企業のAIエージェントが顧客の情報を安全に使えるようにするスタートアップのMentioraは15日、シードラウンドで1200万ユーロを調達したと発表した。tech.euによると、創業時から出資するOneTargetが主導した。創業者のアレクサンダー・タボリスキー氏は米グーグル・ディープマインドでGeminiアプリの品質を担当していた。\n\n同社は、企業の既存のシステムに散らばる顧客情報を一つにまとめ、やり取りのたびに更新する。その上で動くAIエージェントが、音声やチャット、メールで返金や配送の変更などの問い合わせに対応する。同社は、応答時間が約3分から10秒に縮み、最大9割の問い合わせを自動で解決できるとしている。英健康食品チェーンのホランド・アンド・バレットが初期の顧客。資金は製品の拡大と世界での顧客開拓に使う。",
-          "publishedAt": "2026-12-15T18:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Tech.eu",
-              "url": "https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai"
-            },
-            {
-              "name": "AI Brief",
-              "url": "https://dailyaibrief.com/news/mentiora-raises-12-million-seed-customer-data-ai-agents-xh6PRFdT"
-            }
-          ],
-          "imageUrl": "https://cdn.tech.eu/uploads/2026/12/mentiora-featured-311.png",
-          "id": "2026-12-15-2124-05",
-          "importance": 1
-        }
-      ],
-      "publishedAt": "2026-12-15T21:24:00+09:00"
     },
     {
       "id": "2026-12-10-morning",
