@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T17:10:00+09:00",
+  "updatedAt": "2026-12-18T18:05:10+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,47 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1805",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T18:05:10+09:00",
+      "markets": "",
+      "highlight": "GMOのレンタルサーバー、Web表示の復旧進捗が40％に　完了時期は未定",
+      "articles": [
+        {
+          "id": "2026-12-18-1805-01",
+          "title": "GMOのレンタルサーバー、Web表示の復旧進捗が40％に　完了時期は未定",
+          "summary": "GMOインターネットは18日18時、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が40％に達したと発表しました。同日14時時点の30％から10ポイント上がりました。両サービスでは、17日8時から安全性を確認したサーバーのWeb表示を順次再開しています。\n\n同社は、再開後も一部の利用者のサイトが正常に表示されない問題を確認し、順次解消していると説明しました。全サーバーの復旧完了時期は未定で、次回の進捗報告は18日22時の予定です。",
+          "sources": [
+            {
+              "name": "GMOインターネット（18日18時の定期報告）",
+              "url": "https://internet.gmo/info/news/6"
+            },
+            {
+              "name": "お名前.com（利用者向け案内）",
+              "url": "https://www.onamae.com/news/article/11718"
+            },
+            {
+              "name": "ASCII.jp（復旧開始の報道）",
+              "url": "https://ascii.jp/elem/000/004/461/4461722/"
+            }
+          ],
+          "publishedAt": "2026-12-18T18:00:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1,
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "imageCredit": {
+            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1710",
       "edition": "update",
@@ -10534,256 +10575,6 @@
       "publishedAt": "2026-12-15T18:24:00+09:00"
     },
     {
-      "id": "2026-12-15-1804",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T18:04:41+09:00",
-      "markets": "",
-      "highlight": "石川県、公立高校の配置・規模見直しへ　2040年の生徒数は34％減の見通し",
-      "articles": [
-        {
-          "topics": [
-            "politics"
-          ],
-          "title": "石川県、公立高校の配置・規模見直しへ　2040年の生徒数は34％減の見通し",
-          "publishedAt": "2026-12-15T17:47:00+09:00",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ishikawa_Prefectural_Government_Building.jpg",
-          "summary": "石川県は15日、高校教育改革の実行計画の中間案を公表し、公立高校の配置と規模を見直す方針を示しました。県内の公立高校の生徒数は、少子化などにより2040年には現在より34％減ると見込まれています。\n\n北陸放送によると、いまの定員を維持した場合、約8100人分、およそ200クラス相当の定員が埋まらない見通しです。中間案は、専門高校の機能強化や普通科の特色づくりも柱としています。県は16日の総合教育会議でこの案を議題にします。",
-          "sources": [
-            {
-              "name": "北陸放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3159201"
-            },
-            {
-              "name": "石川県",
-              "url": "https://www.pref.ishikawa.lg.jp/zaisei/kyouikukaigi/202612kaisai.html"
-            },
-            {
-              "name": "資料写真：石川県庁舎、RESPITE／CC0（改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:Ishikawa_Prefectural_Government_Building.jpg"
-            }
-          ],
-          "id": "2026-12-15-1804-01",
-          "importance": 1
-        },
-        {
-          "topics": [
-            "society"
-          ],
-          "title": "旧統一教会への約6200万円の賠償請求、札幌地裁で初弁論",
-          "publishedAt": "2026-12-15T17:43:00+09:00",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Sapporo-High-District-Court-01.jpg/960px-Sapporo-High-District-Court-01.jpg",
-          "summary": "旧統一教会の元信者の女性が教団に約6200万円の損害賠償を求めた訴訟の初弁論が、15日に札幌地裁で開かれました。女性は33年間にわたって多額の献金をさせられたなどと主張しています。\n\n共同通信によると、女性は2025年12月に提訴しました。北海道放送は、教団側が2027年2月の弁論準備手続きまでに主張をまとめる予定だと伝えています。",
-          "sources": [
-            {
-              "name": "北海道放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3158849"
-            },
-            {
-              "name": "共同通信（熊本日日新聞、提訴時）",
-              "url": "https://kumanichi.com/articles/1935406"
-            },
-            {
-              "name": "資料写真：札幌高裁・地裁、J o／CC BY-SA 3.0（改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:Sapporo-High-District-Court-01.jpg"
-            }
-          ],
-          "id": "2026-12-15-1804-02",
-          "importance": 1
-        },
-        {
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "title": "日本、ジブチの港湾整備をODAで支援する計画　共同通信報道",
-          "publishedAt": "2026-12-15T16:57:00+09:00",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Obock_ferry.jpg",
-          "summary": "日本政府が政府開発援助（ODA）を使い、アフリカ東部のジブチで港湾を整備する計画を進めていると、共同通信が15日に報じました。報道によると、同国の沿岸警備を支援する狙いがあり、国際協力機構（JICA）が現地で調査を始めています。\n\nJICAはオボック港の開発に関する調査案件を公示しています。港湾整備の事業内容は検討段階で、今後ジブチ側と調整する見通しです。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2068928"
-            },
-            {
-              "name": "国際協力機構（調査案件公示）",
-              "url": "https://www2.jica.go.jp/ja/announce/index.php?contract=1&p=5"
-            },
-            {
-              "name": "資料写真：オボックのフェリー、Charles Roffey／CC BY-SA 3.0（改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:Obock_ferry.jpg"
-            }
-          ],
-          "id": "2026-12-15-1804-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1739",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T17:39:00+09:00",
-      "markets": "ドル円は夕方に一時162円台と7月30日以来の円安水準。アジア株は台湾加権指数が2.50％安、韓国総合株価指数が2.36％安で引けた。",
-      "highlight": "上海市の副市長ら中国代表団が台北入り、16日の「双城フォーラム」出席へ",
-      "articles": [
-        {
-          "title": "上海市の副市長ら中国代表団が台北入り　16日の「双城フォーラム」出席へ、台湾は上海の台湾事務担当2人の参加認めず",
-          "summary": "上海市の盧山副市長が率いる中国の代表団が15日、台湾に到着しました。16日に台北で開かれる毎年恒例の都市交流行事「双城フォーラム」に出席します。フォーラムは2010年に始まり、台北市と上海市が交互に開いています。台北市はこれを中台間で直接の交流経路として唯一続いている場だとしています。到着時には、台湾独立を訴える小グループが抗議する一方、統一派が歓迎の声を上げたとロイターは伝えています。\n\nAFPによると、台湾当局は上海市台湾事務弁公室の主任と副主任の参加を認めず、2人がそろって拒まれたのはフォーラム開始以来初めてです。中国の国務院台湾事務弁公室は民進党当局が交流を妨げていると非難し、台湾の大陸委員会は代表団約100人の訪問を許可したと説明しました。大陸委はフォーラムを「地方レベルの交流活動」としています。15日夜には国民党の蒋万安台北市長が歓迎の夕食会を開き、16日のフォーラムではファッション産業と交通分野の協力に関する合意文書が交わされる見通しです。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667484"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343334"
-            }
-          ],
-          "publishedAt": "2026-12-15T16:51:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy"
-          ],
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/b/b/1620wm/img_bbf37280f376fe53dad29e156e7f678f84982.jpg",
-          "id": "2026-12-15-1739-01",
-          "importance": 1
-        },
-        {
-          "title": "ドル円、一時162円台に　7月30日以来4カ月半ぶりの円安水準",
-          "summary": "15日の外国為替市場で円安・ドル高が進み、ドル円はロイターによると一時1ドル＝162.02円まで上がりました。7月30日以来の円安水準で、前日につけた161.98円を上回りました。ロイターは、米国の追加利上げ観測が根強く、ドルが買われやすい地合いになっていると伝えています。\n\n外為どっとコムによると、アジア時間の高値は161.96円で、いったん161円70銭台に下がった後、夕方に162.004円まで上昇しました。ダイヤモンド・ザイは、全般にドル買いの流れが続くなかでの上昇だとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343329"
-            },
-            {
-              "name": "ザイFX!",
-              "url": "https://zai.diamond.jp/articles/-/500789"
-            },
-            {
-              "name": "外為どっとコム",
-              "url": "https://www.gaitame.com/media/entry/2026/12/15/171552"
-            }
-          ],
-          "publishedAt": "2026-12-15T16:14:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "storyId": "boj-hike-yen-weakness",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/2/1200x/img_82827537f607c89462f0a9bd7ce6980951210.jpg",
-          "id": "2026-12-15-1739-02",
-          "importance": 3
-        },
-        {
-          "title": "英国の賃金伸び率、8〜10月は3.4％に鈍化　統計局は「伸びを過小評価の可能性」、英中銀は17日に政策発表",
-          "summary": "英国立統計局（ONS）が15日発表した8〜10月の統計で、ボーナスを除く週平均賃金は前年同期比3.4％増となり、7〜9月の3.6％から伸びが鈍りました。ボーナスを含む賃金は3.3％増でした。失業率は4.7％で、前年同期より0.4ポイント低い一方、ロイターによると今年に入って初めて上昇しました。\n\nONSは、歳入関税庁（HMRC）の給与データ処理の変更により、今年初め以降の賃金の伸びが約0.2ポイント低く出ている可能性があるとの暫定分析を示し、詳しい検証を続けるとしています。ロイターによると、英中銀（イングランド銀行）の政策委員の多くは、賃金の伸びが3.0〜3.5％を超えるとインフレ率を2％目標に戻すのが難しくなるとみています。英中銀は17日に金融政策を発表します。",
-          "sources": [
-            {
-              "name": "英国立統計局（ONS）",
-              "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343337"
-            }
-          ],
-          "publishedAt": "2026-12-15T16:00:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/6/1200x/img_568308839b5609335e0793583978bd9744102.jpg",
-          "id": "2026-12-15-1739-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1726",
-      "edition": "update",
-      "title": "ニュース更新",
-      "markets": "",
-      "highlight": "OpenAI、中国の広告代理店3社と提携しChatGPT広告を販売　上場前に収入拡大、ブルームバーグ報道",
-      "articles": [
-        {
-          "title": "OpenAI、中国の広告代理店3社と提携しChatGPT広告を販売　上場前に収入拡大、ブルームバーグ報道",
-          "summary": "米ブルームバーグ通信は15日、米OpenAIが中国の広告代理店と組み、対話AI「ChatGPT」に表示する広告の販売を始めたと報じた。提携先は北京の藍色光標（ブルーフォーカス）傘下のBlueMedia、上海のMeetsocial、広州のTec-Doの3社で、いずれも中国企業の海外向け広告を扱っている。OpenAIの広報担当者は提携を認めた。ChatGPTでは旅行大手のトリップ・ドットコムや家電大手TCLの広告が確認されたという。\n\nOpenAIは8月、ChatGPTの広告事業が200日足らずで年換算10億ドル（約1600億円）の売上規模に達したと明らかにしていた。一方、米ウォール・ストリート・ジャーナルは、11月時点で10〜12月期の広告目標を2割近く下回っていたと報じている。OpenAIは2027年前半の株式上場をめざしており、海外の広告主を増やして収入を伸ばす狙いとみられる。",
-          "sources": [
-            {
-              "name": "Bloomberg",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-15/openai-taps-chinese-ad-firms-to-boost-revenue-ahead-of-ipo"
-            },
-            {
-              "name": "Stock Analysis",
-              "url": "https://stockanalysis.com/news/openai-chinese-ad-agencies-chatgpt/"
-            },
-            {
-              "name": "MarketScreener",
-              "url": "https://www.marketscreener.com/news/openai-taps-chinese-ad-firms-to-expand-revenue-ahead-of-ipo-ce7850dedf8ef120"
-            }
-          ],
-          "publishedAt": "2026-12-15T13:00:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "tech"
-          ],
-          "id": "2026-12-15-1726-01",
-          "importance": 2
-        },
-        {
-          "title": "国民・玉木代表、フロンティアAIは「人間の手に負えない」　核物質と同様の国際管理を提唱",
-          "summary": "国民民主党の玉木雄一郎代表は15日の記者会見で、最先端の高性能AI（フロンティアAI）について「開発自体のペースをコントロールしないと、もう人間の手に負えなくなっている」と述べた。プルトニウムなどの核物質を国家や国際的な枠組みで管理しているのと同様に、AIの能力そのものも国際的に管理する必要があると訴え、米国や中国、ロシアにも同じ制御が必要だとした。\n\n玉木氏は、党が近くまとめる安全保障政策の柱として、攻撃用ドローンへの迎撃体制の強化と、フロンティアAIを使ったサイバー攻撃への防御体制の早急な整備を挙げた。防衛装備品の納入には6〜8年かかる場合があるとして、AIによる社会インフラへの攻撃への備えに集中すべきだとの考えを示した。",
-          "sources": [
-            {
-              "name": "ITmedia NEWS（産経新聞）",
-              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/"
-            },
-            {
-              "name": "Yahoo!ニュース（産経新聞）",
-              "url": "https://news.yahoo.co.jp/articles/200b95208dd9a1cc4e91b57bc227ff2bdc7715ae"
-            }
-          ],
-          "publishedAt": "2026-12-15T16:14:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "tech"
-          ],
-          "id": "2026-12-15-1726-02",
-          "importance": 1
-        },
-        {
-          "title": "SuicaとPASMO、2027年3月13日に「サーバー型」の新改札システムへ移行　運賃計算を改札機からサーバーに",
-          "summary": "JR東日本とPASMO協議会は15日、SuicaとPASMOのエリア全域で、2027年3月13日から新たな共通基盤「新しい改札システム」に移行すると発表した。これまで改札機や精算機で行っていた運賃計算などの処理をサーバーで行う方式に切り替え、新しいサービスの追加や制度変更に柔軟に対応できるようにする。参加するのはSuicaの鉄道事業者9社と、PASMO協議会の鉄道事業者27社。\n\n乗客の使い方は変わらず、通信が一時的にできない場合も通常どおりタッチして改札を通れる。その場合は原則として翌日以降の入場時に自動で精算する「後日精算」を行う。SuicaとPASMOの相互利用は27年3月で20周年を迎える。JR東日本は同日のダイヤ改正に合わせ、Suicaのエリア統合も行う。",
-          "sources": [
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2164934.html"
-            },
-            {
-              "name": "JR東日本 ニュースリリース",
-              "url": "https://www.jreast.co.jp/press/2026/20261215_ho03.pdf"
-            },
-            {
-              "name": "PASMO協議会 ニュースリリース",
-              "url": "https://www.pasmo.co.jp/src/info/files/20261215_press_release_new_ticket_%20gate_system.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-15T14:50:00+09:00",
-          "topics": [
-            "software",
-            "mobility",
-            "tech"
-          ],
-          "id": "2026-12-15-1726-03",
-          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/docs/2164/934/suipas1_o.jpg",
-          "importance": 2
-        }
-      ],
-      "publishedAt": "2026-12-15T17:26:00+09:00"
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10986,28 +10777,28 @@
   ],
   "stories": [
     {
-      "id": "sadamisaki-training-plane-crash",
-      "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
-      "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、その後死亡が確認された。18日朝から機体の引き揚げ作業が始まり、運輸安全委員会などが原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 2,
-      "updatedAt": "2026-12-18T12:19:00+09:00"
+      "id": "gmo-hosting-outage-dec-2026",
+      "title": "GMOのレンタルサーバー停止と復旧状況",
+      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。18日18時の進捗は40％で、全サーバーの復旧完了時期は未定です。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+      "updatedAt": "2026-12-18T18:00:00+09:00",
+      "articleCount": 5
+    },
+    {
+      "id": "security-docs-revision",
+      "title": "安保3文書の改定と非核三原則をめぐる議論",
+      "summary": "政府は18日、安全保障関連3文書を閣議決定しました。2027年度からの5年間の防衛費は約66兆3000億円とし、原子力潜水艦の導入は検討の上、2027年度中をめどに結論を得るとしました。非核三原則は堅持すると記載し、「持ち込ませず」の例外の明文化は見送りました。",
+      "updatedAt": "2026-12-18T16:27:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げと円安",
       "summary": "日銀は18日の金融政策決定会合で、政策金利を0.25％引き上げて1.5％程度にすることを決めました（賛成7、反対2）。植田和男総裁は会合後の記者会見で、利上げ後も「緩和的な金融環境は維持される」との認識を示し、経済・物価・金融情勢に応じて利上げを続ける考えを述べました。円安は続いており、ドル円は18日午後4時時点で1ドル＝161円13銭前後でした。",
       "updatedAt": "2026-12-18T16:11:00+09:00",
-      "articleCount": 4,
+      "articleCount": 3,
       "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T025936Z_2_LYNXNPEMBH07B_RTROPTP_3_JAPAN-BOJ-REPORT.JPG"
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットは、不正アクセスで停止した「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を17日8時から順次再開した。18日10時時点の復旧進捗は30％で、一部の表示不具合への対応が続く。全サーバーの復旧時期は未定で、次回報告は18日14時の予定。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-18T10:00:00+09:00",
-      "articleCount": 4
     },
     {
       "id": "markets-ai-funding-fed-hikes",
@@ -11016,6 +10807,14 @@
       "updatedAt": "2026-12-18T15:44:00+09:00",
       "articleCount": 12,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+    },
+    {
+      "id": "sadamisaki-training-plane-crash",
+      "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
+      "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、その後死亡が確認された。18日朝から機体の引き揚げ作業が始まり、運輸安全委員会などが原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
+      "articleCount": 2,
+      "updatedAt": "2026-12-18T12:19:00+09:00"
     },
     {
       "id": "eu-tiktok-dsa-design-dec-2026",
@@ -11062,7 +10861,7 @@
       "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 15
+      "articleCount": 13
     },
     {
       "id": "ukraine-ceasefire-attacks",
@@ -11079,14 +10878,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Federal_Building_%28Providence%2C_Rhode_Island%29_2017.jpg",
       "articleCount": 1,
       "updatedAt": "2026-12-16T21:47:23+09:00"
-    },
-    {
-      "id": "security-docs-revision",
-      "title": "安保3文書の改定と非核三原則をめぐる議論",
-      "summary": "政府は18日、安全保障関連3文書を閣議決定しました。2027年度からの5年間の防衛費は約66兆3000億円とし、原子力潜水艦の導入は検討の上、2027年度中をめどに結論を得るとしました。非核三原則は堅持すると記載し、「持ち込ませず」の例外の明文化は見送りました。",
-      "updatedAt": "2026-12-18T16:27:00+09:00",
-      "articleCount": 3,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
       "id": "israel-new-government",
