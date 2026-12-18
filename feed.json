@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T20:12:00+09:00",
+  "updatedAt": "2026-12-18T21:03:19+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,47 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-2103",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T21:03:19+09:00",
+      "markets": "",
+      "highlight": "AI投資でオランダの半導体関連輸出が伸長　中銀、2026年の成長率予測を1.8％に引き上げ",
+      "articles": [
+        {
+          "id": "2026-12-18-2103-01",
+          "title": "AI投資でオランダの半導体関連輸出が伸長　中銀、2026年の成長率予測を1.8％に引き上げ",
+          "summary": "オランダ中央銀行は18日、2026年の実質国内総生産（GDP）の成長率予測を、6月時点の0.8％から1.8％に引き上げました。上方修正のうち約4分の3は、輸出が想定を上回ったことによるものです。ロイターによると、世界的なAI投資がオランダの半導体関連産業の輸出を押し上げています。\n\nオランダ公共放送NOSは、半導体製造装置メーカーのASMLだけでなく、部品やサービスを供給する中小企業にも需要が広がっていると報じました。中銀は2027年の成長率も1.8％、2028年は1.4％と見込み、AIの進展が国内企業のソフトウェアや情報通信機器への投資も促すとしています。",
+          "sources": [
+            {
+              "name": "オランダ中央銀行",
+              "url": "https://www.dnb.nl/publicaties/publicaties-dnb/eov/najaarsraming-2026/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/finance/ai-boom-fuels-stronger-dutch-economic-growth-central-bank-says-2026-12-18/"
+            },
+            {
+              "name": "オランダ公共放送（NOS）",
+              "url": "https://nos.nl/artikel/2644485-economie-trekt-zich-weinig-aan-van-energiecrisis-hogere-groei-dan-verwacht"
+            }
+          ],
+          "publishedAt": "2026-12-18T19:33:00+09:00",
+          "topics": [
+            "ai",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/124901_ASML_Gebouw3-001b_%281%29.jpg",
+          "imageCredit": {
+            "author": "ReynaersAlu1（ASMLの資料写真、2023年撮影、改変なし）",
+            "license": "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:124901_ASML_Gebouw3-001b_(1).jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-18-2012",
       "edition": "update",
@@ -10132,310 +10173,6 @@
       "publishedAt": "2026-12-15T21:24:00+09:00"
     },
     {
-      "id": "2026-12-15-2102",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T21:02:38+09:00",
-      "markets": "",
-      "highlight": "福岡県の海外出張費問題、担当局長が「7月時点で不正は把握せず」と説明",
-      "articles": [
-        {
-          "title": "福岡県の海外出張費問題、担当局長が「7月時点で不正は把握せず」と説明",
-          "topics": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-15T18:49:00+09:00",
-          "summary": "福岡県のカタール訪問を巡る公費の不適切な支出について、担当のスポーツ局長は15日午後、不正があったことは7月の時点で認識していなかったと説明した。県の担当者は同日午前、局長が当時から把握していたとの見方を示しており、説明が変わった。\n\n一部の職員が不適切な処理を把握していたものの、第三者委員会に申告していなかったという。県は、関係者が何を把握し、なぜ報告しなかったのかを調べる方針だ。",
-          "sources": [
-            {
-              "name": "FBS福岡放送（ライブドアニュース）",
-              "url": "https://news.livedoor.com/article/detail/33066091/"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2068883"
-            },
-            {
-              "name": "福岡県庁・資料写真：Nkmr844（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_Prefectural_Government_Building_2018.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
-          "storyId": "fukuoka-overseas-spending",
-          "id": "2026-12-15-2102-01",
-          "importance": 1
-        },
-        {
-          "title": "菊池事件の再審請求、検察の取り調べで当初から否認した記録が開示",
-          "topics": [
-            "society"
-          ],
-          "publishedAt": "2026-12-15T19:10:00+09:00",
-          "summary": "ハンセン病患者とされた男性が死刑判決を受けた菊池事件を巡り、検察の取り調べに当初から容疑を否認していたとする記録が弁護団に開示された。第4次再審請求の審理で開示された資料で、15日に共同通信などが弁護団への取材で報じた。\n\n男性は隔離施設に設けられた特別法廷で裁かれ、1962年に死刑が執行された。今回は証拠の開示であり、再審を始めるかどうかについては福岡高裁で審理が続いている。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2068999"
-            },
-            {
-              "name": "産経新聞（dメニュー）",
-              "url": "https://www.sugotoku.docomo.ne.jp/cs/cpsite.html?url=https%3A%2F%2Fsmp.sankei.co.jp%2Fdsc%2Fsnews%3Ftp%3Dhttps%3A%2F%2Fsmp.sankei.co.jp%2Fdsc%2Fsnews%2Fweb%2Fwest%2F261215%2Fxx-20261215-3GWW36Y22ZNK7J3F6GLRVLA2HY_1.html"
-            },
-            {
-              "name": "福岡高裁・資料写真：Hirho（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg/960px-Courthouse_of_Fukuoka_High-District-Family-Summary_Court_Ropponmatsu-4-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_City_20230505.jpg",
-          "id": "2026-12-15-2102-02",
-          "importance": 1
-        },
-        {
-          "title": "ユーロ圏の10月鉱工業生産、前月比0.2％増　ドイツは3.2％減",
-          "topics": [
-            "rates_fx"
-          ],
-          "publishedAt": "2026-12-15T19:00:00+09:00",
-          "summary": "EU統計局が15日に公表した速報値によると、ユーロ圏の10月の鉱工業生産は前月比0.2％増えた。9月の0.3％増に続くプラスだったが、前年同月比では0.2％減だった。\n\n国別ではアイルランドが前月比11.5％増、フランスが1.7％増だった一方、ドイツは3.2％減少した。業種別では資本財が1.4％増え、耐久消費財は3.0％減った。EU全体の生産は前月比で横ばいだった。",
-          "sources": [
-            {
-              "name": "EU統計局（Eurostat）",
-              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-15122026-ap"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/economy/eurozone-industrial-production-rises-on-jump-in-irish-output-fdb5b9ac"
-            },
-            {
-              "name": "フランスの自動車工場・資料写真：Ottaviani Serge（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg/960px-Usine_Stellantis_d%27Hordain_-_atelier_Montage_%2823%29.jpg",
-          "id": "2026-12-15-2102-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2042",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T20:42:47+09:00",
-      "markets": "ビットコインが4.7％安の4万4662ドル前後（18時25分時点）、ドル指数は106台",
-      "highlight": "米財務省、サハリン2の制裁の例外を2027年6月まで延長　日本向けの原油輸送などを認める",
-      "articles": [
-        {
-          "title": "ステランティス、タカタ製エアバッグ問題でフランスの利用者に補償へ　消費者団体と和解、裁判所が承認",
-          "summary": "欧州自動車大手ステランティスは、タカタ製エアバッグの不具合で車の使用中止（ストップ・ドライブ）を求められたフランスの利用者に補償することで、消費者団体UFC-Que Choisirと合意しました。団体は2025年7月にパリの裁判所へ集団訴訟を起こしており、裁判所が和解を承認したことで訴訟は終わります。\n\n対象は、フランスで登録されたシトロエン、DS、オペルの車のうち、使用中止の対象となり2023年6月1日から2026年8月31日までに修理を受け、修理を求めてから15日を超えて乗れなかった車です。補償額は車種や車の年数で変わり、保険料やレンタカー代などの費用も証明があれば払い戻されます。申請の受付は2027年1月27日に始まり、締め切りは7月25日です。ステランティスは補償の総額を明らかにしていません。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343339"
-            },
-            {
-              "name": "UFC-Que Choisir",
-              "url": "https://www.quechoisir.org/action-que-choisir-ensemble-airbags-takata-que-choisir-ensemble-et-stellantis-concluent-un-accord-pour-indemniser-les-consommateurs-concernes-par-les-stop-drive-en-france-n180160/"
-            }
-          ],
-          "publishedAt": "2026-12-15T17:24:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/8/1200x/img_3883c08b72a401bd0221d065cd06a64061038.jpg",
-          "id": "2026-12-15-2042-01",
-          "importance": 1
-        },
-        {
-          "title": "金融庁、AI時代のサイバー対策で報告書　経営主導の計画と攻撃の早期発見を求める",
-          "summary": "金融庁は15日、官民連携会議の作業部会がまとめた報告書「AI時代における金融機関等のサイバーセキュリティ対策の高度化」を公表しました。AIを使った攻撃が速く巧妙になっていることを受け、金融機関に対策の強化を求める内容です。\n\n報告書は、経営陣が主導して優先順位と期限を決めた計画を作ること、AIを使った攻撃をいち早く見つけること、被害を受けても業務を続けられる備えをすることを柱にしています。防御にAIを使う際の注意点や、外部への業務委託に伴うリスクも取り上げ、委託しても最終的な責任は金融機関にあるとしています。11月6日に打ち出した「サイバーセキュリティ緊急対策パッケージ」を踏まえたものです。",
-          "sources": [
-            {
-              "name": "金融庁",
-              "url": "https://www.fsa.go.jp/news/r8/sonota/20261215_2/20261215_2.html"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343336"
-            }
-          ],
-          "publishedAt": "2026-12-15T17:06:00+09:00",
-          "topics": [
-            "security",
-            "ai",
-            "tech"
-          ],
-          "id": "2026-12-15-2042-02",
-          "importance": 1
-        },
-        {
-          "title": "ビットコイン、4万5000ドルを割り込む　ドル高やFRBの利上げが重荷",
-          "summary": "暗号資産（仮想通貨）のビットコインが15日、値下がりしました。インベスティング・ドットコムによると、日本時間18時25分時点で4.7％安の4万4662.9ドルとなり、今月初めにつけたおよそ3年ぶりの安値に近づきました。イーサリアムは6.1％安の1373.30ドル、XRPは4.4％安でした。\n\n背景として、FRB（米連邦準備制度理事会）が今年2回目の利上げをしたことや、株式の売りが広がっていることが挙げられています。コインデスク・ジャパンによると、ドルの強さを示すドル指数は2025年3月以来初めて106を超え、中国の11月の工業生産も前年比4.6％増と予想の5.0％増に届きませんでした。今週は欧州中央銀行、英イングランド銀行、日銀の会合が予定されています。",
-          "sources": [
-            {
-              "name": "インベスティング・ドットコム",
-              "url": "https://jp.investing.com/news/cryptocurrency-news/article-1789683"
-            },
-            {
-              "name": "コインデスク・ジャパン",
-              "url": "https://coindesk.com/ja/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
-            }
-          ],
-          "publishedAt": "2026-12-15T18:25:00+09:00",
-          "topics": [
-            "crypto",
-            "rates_fx"
-          ],
-          "imageUrl": "https://content-media.investing.com/news/LYNXMPEE6N0TG_L.jpg",
-          "id": "2026-12-15-2042-03",
-          "importance": 2
-        },
-        {
-          "title": "米財務省、サハリン2の制裁の例外を2027年6月まで延長　日本向けの原油輸送などを認める",
-          "summary": "米財務省の外国資産管理局（OFAC）は14日（米国時間）、ロシアの石油・天然ガス開発事業「サハリン2」に関わる取引を制裁の例外として認める一般許可を改定し、新しい「55G」を出しました。これまでの許可は12月18日に期限を迎える予定でしたが、新しい許可は2027年6月18日まで有効です。\n\n許可の対象は、サハリン2の原油を日本に輸入するためだけの海上輸送、事業に関わる石油関連サービス、事業に関係するガスプロムバンクや運営会社サハリンエナジーとの取引です。民生用の原子力に関わる取引を認める一般許可「115E」もあわせて改定されました。サハリンエナジーには三井物産と三菱商事が出資しています。",
-          "sources": [
-            {
-              "name": "米財務省 外国資産管理局",
-              "url": "https://ofac.treasury.gov/recent-actions/20261214"
-            },
-            {
-              "name": "MLQ.ai",
-              "url": "https://mlq.ai/news/us-extends-sakhalin-2-and-nuclear-waivers-on-russia-sanctions-to-2027/"
-            }
-          ],
-          "publishedAt": "2026-12-15T09:06:00+09:00",
-          "topics": [
-            "energy",
-            "diplomacy",
-            "us"
-          ],
-          "id": "2026-12-15-2042-04",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2024",
-      "edition": "update",
-      "title": "ニュース更新",
-      "markets": "",
-      "highlight": "テスラの運転支援システム、EU加盟国が全域での承認を支持　欧州委員会の公表後に配信へ",
-      "articles": [
-        {
-          "title": "テスラの運転支援システム、EU加盟国が全域での承認を支持　欧州委員会の公表後に配信へ",
-          "summary": "ロイターによると、EU加盟国は15日、米テスラの運転支援システムをEU全域で使えるようにすることを支持した。旧「FSD（Supervised）」で、欧州では「Tesla Assisted Driving」の名前で売られている。車がハンドル操作や加速・減速をするが、運転者は常に注意を払う必要がある。この決定で、審査を主導したオランダの当局がEU全域の承認を出せるようになる。テスラは「欧州委員会が承認を公表したら配信を始める。ソフトは準備ができている」とXに投稿した。\n\nEUの承認には、加盟27カ国のうち15カ国以上、人口の65％以上の賛成が必要だった。これまではオランダが4月に暫定承認し、ベルギーやイタリアなど12カ国が国ごとに利用を認めていた。ドイツやフランスは使えなかった。テスラは各国の求めに応じ、制限速度を超えられる幅を10％までに抑え、名前も変えていた。欧州では月99ユーロの定額制でも提供している。テスラの株価は15日の米国の取引開始前に2.4％上がった。",
-          "publishedAt": "2026-12-15T19:40:00+09:00",
-          "topics": [
-            "mobility",
-            "ai",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "ロイター（Yahoo Finance掲載）",
-              "url": "https://finance.yahoo.com/technology/articles/eu-countries-approve-tesla-assisted-104022482.html"
-            },
-            {
-              "name": "Electric Vehicles",
-              "url": "https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/"
-            }
-          ],
-          "imageUrl": "https://eletric-vehicles.com/wp-content/uploads/2026/09/Tesla_FSD_Croatia-1600x900.jpg",
-          "id": "2026-12-15-2024-01",
-          "importance": 2
-        },
-        {
-          "title": "韓国ネイバー、AIエージェント「Bird」を16日に公開　検索・地図・決済をつなぎ予約や買い物を代行",
-          "summary": "韓国のネット大手ネイバーは、利用者の代わりに作業をするAIエージェントのアプリ「Bird（バード）」を16日朝に公開する。電子新聞などによると、AppleとGoogleのアプリストアの審査を終えた。対象は本人確認を済ませた19歳以上のネイバー会員。\n\nBirdはネイバーの検索、ショッピング、地図、予約、決済の「ネイバーペイ」とつながり、商品の比較や店探しから予約、支払いまでを進める。別のブラウザー環境を使い、外部のサービスでも作業できる。まずスマートフォンのアプリで提供し、パソコンやウェブへの拡大は利用状況を見て決める。韓国では米メタが10日にAIエージェント「Muse」を始めたほか、米OpenAIのサービスも国内のアプリと連携しており、AIエージェントの競争が激しくなっている。",
-          "publishedAt": "2026-12-15T19:26:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "電子新聞（etnews）",
-              "url": "https://www.etnews.com/20261215000447"
-            },
-            {
-              "name": "イーデイリー（英語版）",
-              "url": "https://en.edaily.co.kr/news/eda202612155670"
-            }
-          ],
-          "id": "2026-12-15-2024-02",
-          "importance": 1
-        },
-        {
-          "title": "米核融合スタートアップのSHINE、3億ドル超を調達　医療用の放射性同位体を量産、核燃料の再利用にも",
-          "summary": "核融合の技術を使う米スタートアップのSHINEテクノロジーズは15日、3億ドル超の資金を調達したと発表した。米フィデリティの運用会社、ディアフィールド、ベイリー・ギフォード、オークツリーなどが出資した。TechCrunchによると、内訳は株式による1億8700万ドルと借り入れの1億3000万ドルで、累計の調達額は13億ドルを超えた。\n\nSHINEは核融合反応で出る中性子を使い、画像診断に使う放射性同位体「モリブデン99」などを作る。米ウィスコンシン州で製造施設「Chrysalis（クリサリス）」を建設中で、米エネルギー省から最大2億6300万ドルの融資の条件付き約束を受けている。今回の資金は施設の完成のほか、使用済み核燃料の再利用技術の開発にも充てる。核融合発電所は2030年代に建てる構想だが、具体的な計画はまだない。",
-          "publishedAt": "2026-12-15T20:00:00+09:00",
-          "topics": [
-            "energy",
-            "science",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "SHINEの発表（PR Newswire）",
-              "url": "https://www.prnewswire.com/news-releases/shine-raises-more-than-300-million-from-leading-institutional-investors-to-accelerate-commercial-fusion-technology-302967332.html"
-            },
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/"
-            }
-          ],
-          "imageUrl": "https://mmx.prnewswire.com/media/MS2053703/shine_photo_facility_chrysalis_exterior-02.jpg?id=OA3130648&p=medium",
-          "id": "2026-12-15-2024-03",
-          "importance": 1
-        },
-        {
-          "title": "都民のAI利用経験は64％、前年度から10ポイント上昇　ニューヨークなど海外5都市は8割超、東京都調査",
-          "summary": "東京都は15日、「都民のAIに関する意識調査」の結果を公表した。AIを知っている人のうち、使ったことがある人は64.0％で、前年度より10.5ポイント増えた。毎日使う人は15.4％だった。年代別では20歳未満が94.6％、70歳以上は48.1％。使ったことがない50代以上の約半数は、今後使ってみたいと答えた。\n\n今回はニューヨーク、ロンドン、パリ、ソウル、シンガポールの5都市とも比べた。海外の利用経験は82.3〜90.3％、毎日使う人は29.0〜36.6％で、東京を上回った。ただ調査の方法が違うため、東京の数字は参考値としている。影響が大きいと思うリスクは、偽の画像や動画による社会の混乱が60.1％で最も多かった。調査は8月に15歳以上の都民1万128人などに行った。都は結果を今後の施策に生かす。",
-          "publishedAt": "2026-12-15T15:01:00+09:00",
-          "topics": [
-            "ai",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "東京都の発表（PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000007164.000052467.html"
-            },
-            {
-              "name": "マイナビニュース TECH+",
-              "url": "https://news.mynavi.jp/techplus/article/20261215-5550406/"
-            }
-          ],
-          "id": "2026-12-15-2024-04",
-          "importance": 1
-        },
-        {
-          "title": "仏スタートアップのCalcore、3100万ユーロを調達　発電所の近くにAIデータセンターを建設",
-          "summary": "フランス・パリのスタートアップCalcore（カルコア）は15日、シード段階で3100万ユーロを調達したと発表した。欧州のベンチャーキャピタルSerenaと、実業家ジャック・ヴェラ氏の持ち株会社Impalaが主導した。2025年設立で、欧州でAI向けのデータセンターを建てて運営する。\n\n発電所の近くにある工場跡地などを使い、既存の送電網への接続や変電所をそのまま生かす。発電事業者と組んで、発電と蓄電と計算設備を1カ所にまとめる。パリなどでは送電網への接続に7〜10年待つこともあるといい、同社は用地選びから稼働まで約2年をめざす。最初の拠点は仏ノルマンディー地方で、第1期は22メガワット、2027年12月の稼働予定。仏ジロンド県とフィンランドでも計画を進めている。",
-          "publishedAt": "2026-12-15T16:00:00+09:00",
-          "topics": [
-            "ai",
-            "energy",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Tech.eu",
-              "url": "https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute/"
-            },
-            {
-              "name": "EU-Startups",
-              "url": "https://www.eu-startups.com/2026/12/paris-based-calcore-raises-e31-million-in-seed-funding-to-bring-ai-data-centres-to-where-the-power-is"
-            }
-          ],
-          "id": "2026-12-15-2024-05",
-          "importance": 1
-        }
-      ],
-      "publishedAt": "2026-12-15T20:24:00+09:00"
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10698,7 +10435,7 @@
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
       "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 5,
+      "articleCount": 4,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
@@ -10729,7 +10466,7 @@
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日と16日、米国の仲介で侵攻後最大の捕虜交換を行い、ウクライナ側に計1002人が戻ったほか、年内に約700人の追加交換で暫定合意したとされています。一方、15日夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。",
       "updatedAt": "2026-12-16T22:35:00+09:00",
-      "articleCount": 6,
+      "articleCount": 5,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
@@ -10745,16 +10482,8 @@
       "title": "イスラエル新政権の発足と連立課題",
       "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を決め、EUとの関係修復も進めています。一方、新政権に反対する右派の抗議ではアラブ系市民への暴力が起き、アイゼンコット首相は16日、厳しく取り締まると表明しました。",
       "updatedAt": "2026-12-16T17:00:00+09:00",
-      "articleCount": 2,
+      "articleCount": 1,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
-    },
-    {
-      "id": "fukuoka-overseas-spending",
-      "title": "福岡県の海外出張を巡る公費支出と第三者調査",
-      "summary": "福岡県のカタール訪問などを巡り、公費の不適切な処理が明らかになった。県は担当部局が把握していた範囲や第三者委員会に報告しなかった経緯を調べ、知事は刑事告発や返還請求の検討を表明した。",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fukuoka_Prefectural_Government_Building_2018.jpg/960px-Fukuoka_Prefectural_Government_Building_2018.jpg",
-      "updatedAt": "2026-12-15T18:49:00+09:00",
-      "articleCount": 1
     },
     {
       "id": "us-stopgap-budget",
