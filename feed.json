@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T00:52:47+09:00",
+  "updatedAt": "2026-12-19T01:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,37 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-0100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T01:00:00+09:00",
+      "markets": "",
+      "highlight": "ウォルターズ・クルワー、法律AIのZenoを買収　最大3000万ユーロ",
+      "articles": [
+        {
+          "id": "2026-12-19-0100-01",
+          "title": "ウォルターズ・クルワー、法律AIのZenoを買収　最大3000万ユーロ",
+          "summary": "オランダの情報サービス大手ウォルターズ・クルワーは18日、法律分野のAIを開発するオランダの新興企業Zenoの買収を完了したと発表しました。買収額は最大3000万ユーロで、2000万ユーロを先に支払い、残りは業績目標の達成に応じて支払います。Zenoはオランダで200を超える法律事務所にサービスを提供しています。\n\nウォルターズ・クルワーは、法令や判例などの自社資料とZenoの調査技術を、法律実務向けのAIサービス「Libra」と組み合わせる方針です。Zenoの従業員34人は同社の法務・規制部門に移り、Libraの開発チームと連携します。",
+          "sources": [
+            {
+              "name": "ウォルターズ・クルワー（発表）",
+              "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno"
+            },
+            {
+              "name": "Unite.AI",
+              "url": "https://www.unite.ai/wolters-kluwer-completes-acquisition-of-legal-ai-startup-zeno/"
+            }
+          ],
+          "publishedAt": "2026-12-18T22:07:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-19-0052",
       "edition": "update",
@@ -9885,7 +9916,7 @@
       "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 13
+      "articleCount": 12
     },
     {
       "id": "ukraine-ceasefire-attacks",
