@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T16:03:45+09:00",
+  "updatedAt": "2026-12-18T17:10:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,137 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1710",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T17:10:00+09:00",
+      "markets": "日経平均の終値は前日比716円39銭高の6万0482円35銭でした。ドル円は18日午後4時時点で1ドル＝161円13銭前後でした。NY原油先物1月限は17日、1バレル81.51ドルで取引を終えました。",
+      "highlight": "政府、安保3文書を閣議決定　防衛費は5年で66兆3000億円程度",
+      "articles": [
+        {
+          "id": "2026-12-18-1710-01",
+          "title": "政府、安保3文書を閣議決定　防衛費は5年で66兆3000億円程度",
+          "summary": "政府は18日、新たな国家安全保障戦略など安全保障関連3文書を臨時閣議で決定しました。共同通信によりますと、反撃能力の強化のため、原子力潜水艦の導入について「検討の上、2027年度中をめどに結論を得る」と明記しました。2027年度から5年間の防衛費の総額は約66兆3000億円で、現行の計画の約1.5倍です。\n\nFNNは、非核三原則について「政策上の方針として堅持する」と記載し、「持ち込ませず」の例外の明文化は見送られたと伝えました。時事通信は、例外を明記する案が検討されたものの、自民党の反発で見送られたと報じています。関連経費を合わせると5年間で90兆円程度で、2031年度には国内総生産（GDP）比約3％に達する見込みだと、共同通信とFNNが伝えています。",
+          "sources": [
+            {
+              "name": "47NEWS（共同通信）",
+              "url": "https://www.47news.jp/15398830.html"
+            },
+            {
+              "name": "Yahoo!ニュース（FNNプライムオンライン）",
+              "url": "https://news.yahoo.co.jp/articles/49b4c77ebae3615c763be5d46082ba01bf4bcd99"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121800992"
+            }
+          ],
+          "publishedAt": "2026-12-18T16:27:00+09:00",
+          "topics": [
+            "politics",
+            "security"
+          ],
+          "importance": 3,
+          "storyId": "security-docs-revision",
+          "imageUrl": "https://img.cf.47news.jp/public/photo/d1074f27a212f1f66034ff898de370b2/photo.jpg"
+        },
+        {
+          "id": "2026-12-18-1710-02",
+          "title": "自民・維新、2027年度税制改正大綱を決定　東京の税収約4800億円を地方へ再配分",
+          "summary": "自民党と日本維新の会は18日、2027年度与党税制改正大綱を決定しました。時事通信によりますと、東京都に地方税収が偏る問題の是正に向け、法人事業税を国税化する比率を現在の約30％から約52％に引き上げ、新たに都の税収約4800億円を地方に再配分します。NHKも、再配分割合をおよそ30％からおよそ52％に引き上げることなどを盛り込んだと伝えています。\n\n時事通信によりますと、防衛力強化に必要な財源については、法人税増税も含め、2027年末までに具体策を検討します。ベビーシッターや家事支援サービスの利用者に、利用額の20％を所得税額から差し引き、税負担を年間最大10万円軽減する措置も盛り込み、2028年1月から5年間の時限措置とするとしています。新築マンションを空室のまま1年以内に売却した場合の譲渡益の税率は、現行より重い52％とするとしています。",
+          "sources": [
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=pol&k=2026121800194"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261218de93423"
+            },
+            {
+              "name": "47NEWS（共同通信）",
+              "url": "https://www.47news.jp/15397904.html"
+            }
+          ],
+          "publishedAt": "2026-12-18T16:35:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261218at45S_o.jpg"
+        },
+        {
+          "id": "2026-12-18-1710-03",
+          "title": "日銀の植田総裁、利上げ後も「緩和的な金融環境は維持」　情勢に応じて利上げ継続へ",
+          "summary": "日銀の植田和男総裁は18日、金融政策決定会合後の記者会見で、今回の利上げ後も「緩和的な金融環境は維持される」との認識を示しました。ロイターによりますと、植田総裁は引き続き経済・物価・金融情勢に応じて利上げしていくことになると語りました。共同通信も、利上げ後も「緩和的な金融環境」との認識を示したと伝えています。\n\nロイターによりますと、利上げの時期やペースについて植田総裁は、中東情勢やAIを巡る動向、為替相場の変動などの影響を含め、経済・物価の見通しが実現する確度やリスクを点検しながら検討すると述べました。現時点で特定の利上げペースは「念頭に置いていない」とも説明しています。日銀はこの日の会合で、政策金利を1.25％程度から1.5％程度に引き上げることを7対2の賛成多数で決めていました。",
+          "sources": [
+            {
+              "name": "dメニューニュース（ロイター）",
+              "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261218084"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2070254"
+            }
+          ],
+          "publishedAt": "2026-12-18T16:11:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "storyId": "boj-hike-yen-weakness",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/reuters/m_reuters-20261218084.jpg"
+        },
+        {
+          "id": "2026-12-18-1710-04",
+          "title": "日経平均、716円高の6万482円で終了　6万円台を回復して続伸",
+          "summary": "18日の東京株式市場で、日経平均株価は前日比716円39銭高の6万0482円35銭で取引を終えました。共同通信と時事通信が伝えています。共同通信は、AIビジネスの先行き不透明感が後退し、米国市場で主要株価指数がそろって大幅高となった流れを引き継いだと報じました。\n\n株探の大引け記事によりますと、東証株価指数（TOPIX）は28.41ポイント高の3844.38でした。日経平均は一時1100円を超える上昇となり、終値では今月8日以来となる6万円台を回復したとしています。前日の米国市場では、NYダウが前日比1057ドル高と大幅続伸していました。",
+          "sources": [
+            {
+              "name": "dメニューニュース（共同通信）",
+              "url": "https://topics.smt.docomo.ne.jp/article/kyodo_nor/business/kyodo_nor-2026121801001287"
+            },
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?g=eco&k=2026121800915"
+            },
+            {
+              "name": "松井証券（株探）",
+              "url": "https://finance.matsui.co.jp/news/650961/index"
+            }
+          ],
+          "publishedAt": "2026-12-18T15:44:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://img.topics.smt.news.goo.ne.jp/picture/kyodo_nor/m_kyodo_nor-2026121801001287.jpg"
+        },
+        {
+          "id": "2026-12-18-1710-05",
+          "title": "ペルー・アンデスで土石流、少なくとも19人死亡　当局が捜索を継続",
+          "summary": "南米ペルーのアンデス山中で土石流が発生し、少なくとも19人が死亡したと、AFPとロイターが伝えました。AFPによりますと、当局は17日、13人が行方不明になったと明らかにしました。泥と岩石の濁流が16日夜、中部ワンカベリカのアセンシオン地区を襲い、山の斜面にある複数の住宅が埋まりました。\n\nAFPによりますと、土石流で住宅40棟が全壊し、さらに48棟が損壊しました。エドウィン・セガーラ国防副大臣は、照明不足と不安定な地盤のため夜間の作業が難航しているとし、捜索は18日も続けると述べました。ロイターは、地域当局が復旧作業を続けていると伝え、国全体がエルニーニョ現象の影響に対応するための非常事態下にあると報じています。",
+          "sources": [
+            {
+              "name": "AFPBB News（AFP）",
+              "url": "https://www.afpbb.com/articles/-/3668114"
+            },
+            {
+              "name": "ThePrint（ロイター）",
+              "url": "https://theprint.in/world/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19/3129956/"
+            }
+          ],
+          "publishedAt": "2026-12-18T16:24:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/e/4/1620wm/img_e44b5fdbb1c55d359007c4e005fed45d258604.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1603",
       "edition": "update",
@@ -10653,340 +10784,6 @@
       "publishedAt": "2026-12-15T17:26:00+09:00"
     },
     {
-      "id": "2026-12-15-1703",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T17:03:55+09:00",
-      "markets": "",
-      "highlight": "韓国KOSPI、2.36％安の5010　半導体株が下落、一時5000割れ",
-      "articles": [
-        {
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "title": "韓国KOSPI、2.36％安の5010　半導体株が下落、一時5000割れ",
-          "publishedAt": "2026-12-15T15:30:00+09:00",
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C_2025.jpg/500px-%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C_2025.jpg",
-          "summary": "15日の韓国株式市場で、総合株価指数（KOSPI）は前日比121.20ポイント（2.36％）安の5010.04で取引を終えました。取引時間中に5000を割り込む場面もありましたが、引けにかけて下げ幅を縮めました。\n\nサムスン電子は2.39％、SKハイニックスは3.44％下落しました。韓国の毎日経済は、AI投資を巡る不透明感や外国人投資家の売りが相場の重しになったと伝えています。",
-          "sources": [
-            {
-              "name": "毎日経済",
-              "url": "https://stock12.mk.co.kr/news/view/1217647"
-            },
-            {
-              "name": "ニュースピム",
-              "url": "https://search.newspim.com/news/view/20261215001017"
-            },
-            {
-              "name": "資料写真：韓国取引所ソウル事務所、Narubaru7／CC BY 4.0（改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:%ED%95%9C%EA%B5%AD%EA%B1%B0%EB%9E%98%EC%86%8C_2025.jpg"
-            }
-          ],
-          "id": "2026-12-15-1703-01",
-          "importance": 2
-        },
-        {
-          "topics": [
-            "mobility"
-          ],
-          "title": "長野市街地と戸隠を結ぶ「七曲り」、18日から通行止めを一時解除へ",
-          "publishedAt": "2026-12-15T16:33:00+09:00",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/%E4%B8%83%E6%9B%B2%E3%82%8A_-_panoramio_-_Yobito_KAYANUMA.jpg",
-          "summary": "長野市街地と戸隠方面を結ぶ市道「七曲り」は、18日から通行止めが一時解除される見通しです。信越放送が15日、長野市の対応を報じました。\n\nこの道路は11月のトラック事故で、雪から道路を守るスノーシェッドの一部が損傷し、通行止めになっていました。市によると、シェッドの一部がない状態での開放となるため、積雪や路面の凍結に注意が必要です。",
-          "sources": [
-            {
-              "name": "信越放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3158257"
-            },
-            {
-              "name": "長野市（通行止めと復旧方針）",
-              "url": "https://www.city.nagano.nagano.jp/n182000/news/p000001.html"
-            },
-            {
-              "name": "資料写真：七曲り、Yobito KAYANUMA／CC BY-SA 3.0（改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%83%E6%9B%B2%E3%82%8A_-_panoramio_-_Yobito_KAYANUMA.jpg"
-            }
-          ],
-          "id": "2026-12-15-1703-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T16:40:00+09:00",
-      "markets": "ドル円は一時1ドル＝162円02銭と7月30日以来の円安・ドル高水準（ロイター）。日経平均は485円安の5万8198円で大引け。",
-      "highlight": "シャープ、亀山第2工場をルネサスに850億円で売却　AIデータセンター向けパワー半導体の拠点に",
-      "articles": [
-        {
-          "title": "シャープ、亀山第2工場をルネサスに850億円で売却　AIデータセンター向けパワー半導体の拠点に",
-          "summary": "シャープは15日、三重県亀山市の亀山第2工場の土地、建物、付帯設備をルネサス エレクトロニクスに850億円で売却する契約を結んだと発表しました。譲渡は2027年4月9日の予定で、シャープは2028年3月期の第1四半期に固定資産売却益として約824億円の特別利益を計上する見込みです。\n\nルネサスは工場に300mmウエハーに対応した前工程から後工程までの一貫生産ラインを設け、AIデータセンター向けの需要が見込まれるパワー半導体を中心に生産する計画です。量産開始の時期や生産能力は明らかにしていません。亀山第2工場は2006年に液晶パネルの生産拠点として完成した工場で、シャープは2025年5月に鴻海精密工業への譲渡を発表しましたが、今年2月に不成立となっていました。両社は次世代技術の開発での協業についても検討を始めます。",
-          "sources": [
-            {
-              "name": "PR TIMES（シャープ・ルネサス発表）",
-              "url": "https://prtimes.jp/main/html/rd/p/000001643.000012900.html"
-            },
-            {
-              "name": "EE Times Japan",
-              "url": "https://eetimes.itmedia.co.jp/ee/articles/2612/15/news077.html"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343327"
-            }
-          ],
-          "publishedAt": "2026-12-15T15:36:00+09:00",
-          "topics": [
-            "semiconductors",
-            "tech"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/1/1200x/img_41d9060b984b5172f0bcdfbb928dbfc831746.jpg",
-          "id": "2026-12-15-1640-01",
-          "importance": 2
-        },
-        {
-          "title": "アンソロピック、シドニーのデータセンターを15年間賃借　契約総額30億豪ドル超",
-          "summary": "米AI企業アンソロピックが、オーストラリア・シドニー北部のデータセンター「IC3スーパーウエスト」（55メガワット）を15年間賃借する契約を結びました。豪データセンター開発のマッコーリー・テクノロジー・グループが15日に発表したもので、ロイターによると契約総額は30億豪ドル（19億米ドル）を超え、アンソロピックが唯一のテナントになります。マッコーリーの株価は発表を受けて約40％上昇しました。\n\nマッコーリーによると、施設の建設・内装費は約11億豪ドルで、最初の区画は2027年6月、次の区画は9月から賃料が発生し、全面稼働後は年間のEBITDA（利払い・税・償却前利益）が約2億3000万豪ドル増える見込みです。アンソロピックは9月にクイーンズランド州で計画中の1.44ギガワット規模の施設でも賃借契約を結んでいますが、こちらは地元自治体の承認がまだ得られておらず、住民の反対も出ています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343326"
-            },
-            {
-              "name": "The Standard（ロイター）",
-              "url": "https://www.thestandard.com.hk/innovation/article/351411/Anthropic-signs-15-year-lease-for-another-Australian-data-center-in-A3-billion-deal"
-            },
-            {
-              "name": "Small Caps",
-              "url": "https://smallcaps.com.au/article/macquarie-technology-group-signs-15-year-data-centre-lease-with-anthropic"
-            }
-          ],
-          "publishedAt": "2026-12-15T10:51:00+09:00",
-          "topics": [
-            "ai",
-            "tech"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/4/1200x/img_a4bcc23390a64c51a56ee5d29559519858089.jpg",
-          "id": "2026-12-15-1640-02",
-          "importance": 1
-        },
-        {
-          "title": "韓国初の無人運転タクシー、ソウルで運行開始　当面は無料、助手席に安全担当者",
-          "summary": "韓国で初めての無人運転タクシーが15日、首都ソウルで運行を始めました。ロイターによると、車両は現代自動車のジェネシスGV80で、国内スタートアップのライドフラックスが開発した自動運転ソフトを搭載しています。運転席は無人ですが、当初は緊急時に対応できる担当者が助手席に同乗します。\n\n運行はソウル北西部のデジタルメディアシティ（上岩洞）周辺で、平日の午前10時から午後5時まで。現代自動車の配車アプリで呼ぶことができ、当面は無料です。京郷新聞によると開始時は1台で、12月中に2台目を加え、2027年1〜3月期までに3台に増やす予定です。ソウル市は2028年までに江南など主要地域へ広げる計画です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343312"
-            },
-            {
-              "name": "京郷新聞",
-              "url": "https://www.khan.co.kr/en/article/202612131156037"
-            }
-          ],
-          "publishedAt": "2026-12-15T14:58:00+09:00",
-          "topics": [
-            "mobility",
-            "tech"
-          ],
-          "imageUrl": "https://img.khan.co.kr/news/2026/12/13/news-p.v1.20261213.9afe11c7eb3b4682bc37a64758ad147b_P1.jpg",
-          "id": "2026-12-15-1640-03",
-          "importance": 1
-        },
-        {
-          "title": "トランプ氏、私邸でG20の夕食会　習主席やラブロフ外相、米IT大手トップも出席",
-          "summary": "トランプ米大統領は14日夜（日本時間15日朝）、G20首脳会議に合わせて、フロリダ州パームビーチの私邸「マールアラーゴ」で夕食会を開きました。CNNによると、トランプ氏がカメラの前で出迎えたのは、アフリカ連合（AU）委員会の代表、ロシアのラブロフ外相、スペインのクエルポ第1副首相、中国の習近平国家主席の4人で、最後に到着した習氏とは並んで宴会場に入りました。\n\nAFP通信によると、夕食会にはスペースXのイーロン・マスク氏、オープンAIのサム・アルトマン氏、アンソロピックのダリオ・アモデイ氏、アップルのティム・クック氏ら米IT大手のトップも出席し、トランプ氏は出席者に「皆さんは世界で最も影響力のある人々だ」と述べました。夕食会の前の首脳会議では、ドイツのメルツ首相がラブロフ外相に「この戦争のために、あと何人のロシア兵を犠牲にするつもりなのか」と問いかけていました。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667426"
-            },
-            {
-              "name": "CNN.co.jp",
-              "url": "https://www.cnn.co.jp/usa/35256372.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T13:20:00+09:00",
-          "topics": [
-            "us",
-            "diplomacy"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/15/6188ff2af51b592ea788816e91983421/gettyimages-2309928529__1200_.jpeg",
-          "id": "2026-12-15-1640-04",
-          "importance": 1
-        },
-        {
-          "title": "日伊首脳、イタリア産生ハムの輸入再開で一致　2027年の早い時期めざす",
-          "summary": "高市早苗首相は米国でのG20首脳会議に合わせてイタリアのメローニ首相と会談し、アフリカ豚熱の発生で2022年1月から止まっているイタリア産生ハムの輸入について、再開に向けた輸入条件で一致したことを歓迎しました。時事通信によると、両首脳は2027年の早い時期の再開をめざします。生ハム以外の豚肉や豚肉製品の輸入停止は続きます。\n\n外務省によると、会談は日本時間15日午前5時45分から約15分間行われ、両首脳は共同声明を出しました。高市首相はEUの産業加速化法案について日本の産業界に大きな懸念があると伝え、日本から輸出されるEVがEU域内で同等に扱われるよう求め、メローニ首相は懸念への対処に努める考えを示しました。輸入停止前の2021年には、輸入生ハムの約7割をイタリア産が占めていました。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/58939"
-            },
-            {
-              "name": "外務省",
-              "url": "https://www.mofa.go.jp/mofaj/erp/erp_1/it/pageit_000001_00009.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T12:05:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/e/2/1200wm/img_e24c32eb29c88393c8fce674b34ebea349484.jpg",
-          "id": "2026-12-15-1640-05",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1624",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T16:24:00+09:00",
-      "markets": "",
-      "highlight": "エヌビディア、インドL&TのAIインフラ子会社に14％出資　チェンナイのAI拠点を強化",
-      "articles": [
-        {
-          "title": "ソフトバンク、AI技術を海外の通信会社に提供する新ブランド「AI INNOVENDOR」　来年3月のMWCで宮川社長が基調講演",
-          "summary": "ソフトバンクは15日、自社で培ったAIの技術やサービスを世界の通信会社に提供していく新たなブランドコンセプト「AI INNOVENDOR（エーアイ・イノベンダー）」を発表した。「イノベーター」と「ベンダー」を組み合わせた造語で、AIインフラを自ら構築・検証・運用する役割と、そこで開発した技術や製品を海外の通信会社に提供する役割を表すとしている。通信会社の課題への理解と、AIインフラから大規模言語モデル、AIサービスまでをそろえる点を強みに挙げた。\n\n同社は2027年3月1〜4日にスペイン・バルセロナで開かれるモバイル関連の展示会「MWC27 Barcelona」に出展し、AIと通信を組み合わせる「AI-RAN」製品「AITRAS」、AIデータセンター向けソフト「Infrinia AI Cloud OS」、成層圏から通信を届けるHAPSなどを紹介する。初日には宮川潤一社長が基調講演し、通信会社が「AIプラットフォーマー」へ転換するためのAIインフラ戦略を示す予定。",
-          "sources": [
-            {
-              "name": "AI Watch",
-              "url": "https://ai.watch.impress.co.jp/docs/news/2164944.html"
-            },
-            {
-              "name": "ケータイ Watch",
-              "url": "https://k-tai.watch.impress.co.jp/docs/news/2164949.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T15:16:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "id": "2026-12-15-1624-01",
-          "importance": 1
-        },
-        {
-          "title": "エヌビディア、インドL&TのAIインフラ子会社に14％出資　チェンナイのAI拠点を強化",
-          "summary": "インドの複合企業ラーセン・アンド・トゥブロ（L&T）は14日、AI向けの計算基盤を手がける子会社LTNコンピュートに米エヌビディアが出資すると開示した。エヌビディアは新株2186株を1株100万ルピーで引き受け、出資額は21億8600万ルピー、出資比率は14.04％になる。L&Tの完全子会社Vyoma.AIも123億8500万ルピーを追加で出資し、出資後の比率は85.96％。取締役の過半数を指名する権利はVyoma.AI側が持つ。\n\nL&Tは、今回の提携でギガワット規模に対応できる「AIファクトリー」の整備を進め、データセンター事業を強化するとしている。インドのIT専門メディアによると、出資はチェンナイのAI拠点に関連し、同拠点では米Together AI向けにエヌビディアの最新GPU「B300」を1万基規模で使うクラスターを運用する計画という。L&Tとエヌビディアは2026年2月、インドで大規模なAIファクトリーを共同で整備すると発表していた。",
-          "sources": [
-            {
-              "name": "Analytics India Magazine",
-              "url": "https://analyticsindiamag.com/ai-news/nvidia-invests-2186-crore-in-lt-subsidiary-to-build-ai-infrastructure-in-india"
-            },
-            {
-              "name": "Elets CIO",
-              "url": "https://cio.eletsonline.com/artificial-intelligence/nvidia-lt-ltn-compute-stake/77274/"
-            }
-          ],
-          "publishedAt": "2026-12-15T11:55:00+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "tech"
-          ],
-          "id": "2026-12-15-1624-02",
-          "importance": 1
-        },
-        {
-          "title": "米コディアックAI、イケアの荷物で運転席無人の長距離トラック輸送を開始　テキサス州の高速道路で",
-          "summary": "自動運転トラックを開発する米コディアックAI（Kodiak AI）が、米テキサス州のダラスとヒューストンを結ぶ州間高速道路45号線で、運転席に人が乗らない状態での商用の貨物輸送を始めた。米テッククランチが14日に報じた。顧客は家具大手のイケアで、同社向けの車両には12月5日まで常に安全監視員が乗っていたという。現在、無人で走っているトラックは1台で、年末までに高速道路を走る無人トラックを5台に増やす計画としている。\n\n無人で走る区間は、イケアの物流拠点（ベイタウン）と店舗（フリスコ）を結ぶ約292マイルの路線のうち、約219マイル（約350キロ）にあたる。コディアックはこの路線で4年間、安全監視員を乗せて1300回以上の配送を行い、75万マイル以上を走ってきた。創業者のドン・バーネット氏は「業界として、安全性を証明することがどれほど複雑かを過小評価していた」と述べた。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
-            },
-            {
-              "name": "FreightWaves",
-              "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-freight-i-45"
-            }
-          ],
-          "publishedAt": "2026-12-15T08:13:00+09:00",
-          "topics": [
-            "ai",
-            "mobility",
-            "tech"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg",
-          "id": "2026-12-15-1624-03",
-          "importance": 1
-        },
-        {
-          "title": "ジャストシステムの直販サイト「Just MyShop」に不正アクセス　最大148万件の会員情報が閲覧可能な状態に",
-          "summary": "ジャストシステムは14日、直販サイト「Just MyShop」が不正アクセスを受け、最大148万5216件の会員情報が閲覧可能な状態にあったと発表した。対象は氏名、生年月日、住所、電話番号、メールアドレス、会員種別、法人名で、パスワードとクレジットカード情報は含まれないとしている。同社は12月8日に事態を把握した。\n\n同社は、実際に情報が閲覧されたことは確認していないと説明している。攻撃の手口や原因、閲覧可能だった期間は明らかにしていない。調査は完了し、原因の究明や再発防止などの対応を進めているとしており、対象の会員には個別に連絡する。不審なメールや電話への注意も呼びかけている。",
-          "sources": [
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004024/"
-            },
-            {
-              "name": "テクノエッジ",
-              "url": "https://www.techno-edge.net/article/2026/12/15/6018.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T06:37:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "id": "2026-12-15-1624-04",
-          "importance": 1
-        },
-        {
-          "title": "米パープレキシティ、エヌビディアの出資を受け評価額350億ドルに　企業向けが売上の48％",
-          "summary": "AI検索サービスの米パープレキシティは14日、米エヌビディアなどから新たに資金を調達し、企業評価額が350億ドルになったと明らかにした。アラビンド・スリニバスCEOがビジネスSNSのLinkedInへの投稿で、「エヌビディアから大きな支援を受けた」と説明した。調達額は公表していない。前回の調達は2025年9月で、評価額は200億ドルだった。\n\nスリニバス氏によると、売上高は前年の4.5倍に増え、企業向けが売上の48％を占める。顧客には米フォーチュン100社のうち52社が含まれるという。今年処理したトークン（AIが扱うデータの単位）は1000兆を超え、その74％はAIが作業を代行する「Computer」や「Teammates」で使われたとしている。数字はいずれも同社側の説明による。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-            },
-            {
-              "name": "SiliconANGLE",
-              "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
-            }
-          ],
-          "publishedAt": "2026-12-15T05:41:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "tech"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg",
-          "id": "2026-12-15-1624-05",
-          "importance": 1
-        },
-        {
-          "title": "アップル、Apple Watchで会話を要約するAI機能の一般公開を無期限延期　14日配信の「27.3」更新から外す",
-          "summary": "米アップルは14日、Apple Watchで周囲の音声を文字に起こして使うAI機能「Siri Recap」と「Live Rewind」の一般公開を延期すると明らかにした。同日配信を始めた「27.3」のソフトウェア更新に含まれる予定だったが、公開時期は示していない。同社は「改良を続ける間、一般公開を延期する」との声明を出した。米ブルームバーグが最初に報じた。\n\nSiri Recapは会話の要点や取るべき行動を箇条書きにまとめ、Live Rewindは直前約15秒の発言を文字で見返せる機能。録音そのものは保存しない仕組みだが、周囲の会話を記録・分析することにプライバシー面の懸念が出ていた。2つの機能は開発者向けと一般向けのベータ版では引き続き使える。27.3の更新では、Siriの対応言語の追加やヘルスケアアプリの刷新などが行われた。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
-            },
-            {
-              "name": "The Next Web",
-              "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai"
-            }
-          ],
-          "publishedAt": "2026-12-15T03:56:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg",
-          "id": "2026-12-15-1624-06",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -11199,9 +10996,9 @@
     {
       "id": "boj-hike-yen-weakness",
       "title": "日銀の利上げと円安",
-      "summary": "日銀は18日の金融政策決定会合で、政策金利を0.25％引き上げて1.5％程度にすることを決めました（賛成7、反対2）。新しい金利は21日から適用されます。11月の全国消費者物価（生鮮食品除く）は前年同月比2.6％上昇と伸びが拡大していました。円安は続いており、ドル円は15日夕方に一時162円台をつけ、利上げ発表後も161円台で推移しています。",
-      "updatedAt": "2026-12-18T11:53:00+09:00",
-      "articleCount": 3,
+      "summary": "日銀は18日の金融政策決定会合で、政策金利を0.25％引き上げて1.5％程度にすることを決めました（賛成7、反対2）。植田和男総裁は会合後の記者会見で、利上げ後も「緩和的な金融環境は維持される」との認識を示し、経済・物価・金融情勢に応じて利上げを続ける考えを述べました。円安は続いており、ドル円は18日午後4時時点で1ドル＝161円13銭前後でした。",
+      "updatedAt": "2026-12-18T16:11:00+09:00",
+      "articleCount": 4,
       "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/18/2026-12-18T025936Z_2_LYNXNPEMBH07B_RTROPTP_3_JAPAN-BOJ-REPORT.JPG"
     },
     {
@@ -11215,9 +11012,9 @@
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
-      "updatedAt": "2026-12-18T09:25:00+09:00",
-      "articleCount": 11,
+      "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。17日の米国株はNYダウが前日比1057ドル高と大幅続伸した。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
+      "updatedAt": "2026-12-18T15:44:00+09:00",
+      "articleCount": 12,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -11286,9 +11083,9 @@
     {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
-      "summary": "政府は安全保障関連3文書を18日に閣議決定する方針です。自民党と日本維新の会は16日の協議で原子力潜水艦と非核三原則の記述をめぐって歩み寄り、17日にも大筋で合意する見通しです。非核三原則については、与党が見直しの是非を議論する新たな場を設ける方針と伝えられています。",
-      "updatedAt": "2026-12-16T19:24:00+09:00",
-      "articleCount": 2,
+      "summary": "政府は18日、安全保障関連3文書を閣議決定しました。2027年度からの5年間の防衛費は約66兆3000億円とし、原子力潜水艦の導入は検討の上、2027年度中をめどに結論を得るとしました。非核三原則は堅持すると記載し、「持ち込ませず」の例外の明文化は見送りました。",
+      "updatedAt": "2026-12-18T16:27:00+09:00",
+      "articleCount": 3,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
