@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T22:07:00+09:00",
+  "updatedAt": "2026-12-19T00:02:52+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,46 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-0002",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T00:02:52+09:00",
+      "markets": "",
+      "highlight": "英高等法院、メタの異議申し立てを棄却　SNS規制の手数料・制裁金の算定ルールを維持",
+      "articles": [
+        {
+          "id": "2026-12-19-0002-01",
+          "title": "英高等法院、メタの異議申し立てを棄却　SNS規制の手数料・制裁金の算定ルールを維持",
+          "summary": "ロンドンの高等法院は18日、英国のオンライン安全法に基づく手数料と制裁金の上限の算定方法を巡り、米メタの異議申し立てを棄却しました。メタは、英情報通信庁（Ofcom）が算定対象となる世界売上高の範囲を広く取りすぎ、法で認められた権限を超えたと主張していました。裁判所は、争われた規定は議会がOfcomに与えた権限の範囲内だと判断しました。\n\n同法違反に対する制裁金の上限は、1800万ポンドと算定対象となる世界売上高の10％のうち、高い方です。今回の判決は算定ルールについてのもので、メタに新たな制裁金を科したものではありません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/"
+            },
+            {
+              "name": "インディペンデント（PA）",
+              "url": "https://www.independent.co.uk/tech/facebook-instagram-meta-ofcom-fine-b3105193.html"
+            },
+            {
+              "name": "Ofcom（制度説明）",
+              "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/online-safety-fees-and-penalties"
+            }
+          ],
+          "publishedAt": "2026-12-18T19:28:09+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+          "imageCredit": {
+            "author": "LPS.1（資料写真：米メタ本社の入口、2022年撮影、改変なし）",
+            "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-18-2207",
       "edition": "update",
@@ -9716,377 +9756,6 @@
       ]
     },
     {
-      "id": "2026-12-15-2344",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T23:44:00+09:00",
-      "markets": "",
-      "highlight": "米司法省、トランプ氏の凱旋門の建設差し止めで控訴裁に効力停止を申し立て",
-      "articles": [
-        {
-          "title": "米司法省、トランプ氏の凱旋門の建設差し止めで控訴裁に効力停止を申し立て　「首都防衛に必要」と主張",
-          "summary": "米司法省は14日、トランプ大統領がワシントンに計画する高さ250フィート（約76メートル）の凱旋門をめぐり、建設を差し止めた連邦地裁の仮処分の効力停止を首都ワシントンの連邦控訴裁判所に申し立てた。停止が認められない場合でも、国立公園局による用地の準備作業は認めるよう求めている。\n\n申し立てでは、国防総省と国土安全保障省が、凱旋門は首都圏をドローンなどから守る防衛に役立つと説明している。連邦地裁のチュトカン判事は3日、安全保障上の計画は「あいまいで未完成」だとして建設を差し止めていた。バージニア州と首都ワシントンは議会の承認がないとして提訴しており、一部の退役軍人も建設に反対している。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343358"
-            },
-            {
-              "name": "International Business Times UK",
-              "url": "https://www.ibtimes.co.uk/trump-250-foot-arch-national-security-appeal-1838787"
-            }
-          ],
-          "publishedAt": "2026-12-15T19:52:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/a/1200x/img_ba09e54c1654087df208a745404b942756699.jpg",
-          "id": "2026-12-15-2344-01",
-          "importance": 1
-        },
-        {
-          "title": "トランプ・メディア株主、核融合企業TAEとの合併を承認　18日までに完了見込み",
-          "summary": "トランプ米大統領のSNS「トゥルース・ソーシャル」を運営するトランプ・メディア・アンド・テクノロジー・グループは、核融合技術を開発する米TAEテクノロジーズとの合併案が株主総会で承認されたと届け出た。新株発行の議案には約1億7590万票が賛成し、反対は約172万票で、TAE側の株主も合併を承認した。\n\n取引は遅くとも18日までに完了する見込みで、TAEはトランプ・メディアの完全子会社になる。TAEは1800件を超える特許を持ち、これまでに17億ドル超を調達している。米下院民主党のラスキン議員は両社に関係書類の保存を求めており、トランプ・メディアの広報担当者は民主党の調査を「政治的な動機によるもの」と批判している。",
-          "sources": [
-            {
-              "name": "Fox Business",
-              "url": "https://www.foxbusiness.com/markets/trump-media-shareholders-approve-tae-technologies-merger"
-            },
-            {
-              "name": "Benzinga",
-              "url": "https://www.benzinga.com/markets/small-cap/26/12/64152394/trump-media-shareholders-approve-tae-technologies-merger"
-            }
-          ],
-          "publishedAt": "2026-12-15T20:34:00+09:00",
-          "topics": [
-            "energy",
-            "stocks"
-          ],
-          "imageUrl": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/trump-truth-social-phone.jpg?ve=1&tl=1",
-          "id": "2026-12-15-2344-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2327",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T23:27:00+09:00",
-      "markets": "",
-      "highlight": "米ニューヨーク・タイムズ、Googleと記事のAI利用で契約を拡大",
-      "articles": [
-        {
-          "title": "米ニューヨーク・タイムズ、Googleと記事のAI利用で契約拡大　Googleが自社のAI製品で記事を利用可能に",
-          "summary": "米ニューヨーク・タイムズは15日、Googleとの既存の提携を広げ、同社の記事をGoogleのAI製品やサービスで使えるようにするライセンス契約を結んだと発表した。ロイター通信などが報じた。金額や期間などの条件は明らかにしていない。\n\nタイムズは「この新たなAIコンテンツ契約は、こうした提携に対する当社の方針に沿うものだ」としている。Googleの広報担当者は米メディアのラップに対し「合意に至ったことをうれしく思う」と述べた。契約がAIモデルの学習に使うことまで含むかどうかは明らかになっていない。\n\nタイムズは2025年5月に米アマゾンと初めて生成AI向けのライセンス契約を結んだ一方、米OpenAIとMicrosoftを2023年に著作権侵害で提訴しており、その後も無断利用をめぐりAI企業を相次いで訴えている。",
-          "publishedAt": "2026-12-15T22:56:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Reuters（Investing.com）",
-              "url": "https://www.investing.com/news/stock-market-news/new-york-times-signs-expanded-ai-content-deal-with-google-5087664"
-            },
-            {
-              "name": "TheWrap",
-              "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
-            }
-          ],
-          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE1FR_L.jpg",
-          "id": "2026-12-15-2327-01",
-          "importance": 1
-        },
-        {
-          "title": "米キンドリル、Anthropicの「Claude Mythos」使うセキュリティ診断サービス開始　重要システムの脆弱性を発見",
-          "summary": "米ITサービス大手キンドリルは15日、米AnthropicのAIモデル「Claude Mythos」を使い、企業の基幹インフラやアプリ、AIシステムの脆弱性を見つけるサービスを始めたと発表した。主に規制の厳しい業界の企業を対象とする。\n\nAIで侵入テストなどを効率化しつつ、テストの管理と検証は人のセキュリティ専門家が担う。Mythosは隔離された環境で動き、顧客のネットワークに独自にアクセスすることはなく、作業ごとに環境とデータを消去するという。キンドリルは自社インフラの防御にもMythosを使っている。\n\n同社の調査では、AIを試験段階を超えて業務に導入している組織は84％だった一方、サイバー攻撃に十分備えていると答えたのは26％にとどまった。",
-          "publishedAt": "2026-12-15T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/stock-market-news/kyndryl-launches-ai-security-service-powered-by-anthropics-claude-mythos-5087587"
-            },
-            {
-              "name": "Kyndryl（PR Newswire）",
-              "url": "https://www.prnewswire.com/news-releases/kyndryl-launches-security-service-for-mission-critical-systems-with-anthropics-claude-mythos-302967379.html"
-            }
-          ],
-          "imageUrl": "https://content-media.investing.com/news/Kyndryl_800x533_L_1797342737.jpg",
-          "id": "2026-12-15-2327-02",
-          "importance": 1
-        },
-        {
-          "title": "米メットライフでデータ侵害　団体保険の利用者向けポータルで情報流出",
-          "summary": "米保険大手メットライフは15日、米国の団体向け福利厚生ポータルが11月にデータ侵害を受け、一部の情報が影響を受けたと明らかにした。ロイター通信が報じた。影響を受けた人数や情報の種類は公表していない。\n\n同社によると、検知後に一部のシステムを1日足らず停止した。現時点で情報が不正に使われた形跡は確認しておらず、調査を続けるとともに追加の安全対策を講じた。業績への重大な影響は見込んでいないという。\n\nメットライフは9月末時点で米国の5万5000以上の団体顧客と、従業員や家族5000万人にサービスを提供している。米国では12月に入り保険会社アテネでも情報流出が起きており、ロイターはAIツールの普及で金融業界への攻撃が高度になっていると伝えている。",
-          "publishedAt": "2026-12-15T22:33:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Business Insurance（Reuters）",
-              "url": "https://www.businessinsurance.com/insurance-giant-metlife-reveals-data-breach-as-cyber-hacks-surge/"
-            },
-            {
-              "name": "Reuters（Investing.com）",
-              "url": "https://www.investing.com/news/stock-market-news/metlife-reveals-data-breach-as-cyber-hacks-surge-5087139"
-            }
-          ],
-          "imageUrl": "https://www.businessinsurance.com/wp-content/uploads/2026/12/MetLife-building.jpeg",
-          "id": "2026-12-15-2327-03",
-          "importance": 1
-        },
-        {
-          "title": "米アロー・エレクトロニクス、Google Cloudと提携　中小企業向けにGeminiなどAI販売を拡大",
-          "summary": "米電子部品・IT流通大手アロー・エレクトロニクスは15日、Google Cloudと世界規模で提携し、中小企業のAI導入を後押しすると発表した。同社の販売パートナーが、法人向けGeminiやGoogle WorkspaceなどGoogle CloudのAI機能を扱えるようになる。\n\nGoogle Cloudの契約は、アローのクラウド販売基盤「ArrowSphere」で購入・管理できる。顧客のAIの利用状況や費用、性能をまとめて確認できる画面も用意する。\n\nまず英国、フランス、アイルランド、デンマーク、ノルウェー、スウェーデンで提供を始め、2027年に対象国を広げる。アローの2025年の売上高は310億ドル。",
-          "publishedAt": "2026-12-15T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Arrow Electronics（Business Wire, StockTitan）",
-              "url": "https://www.stocktitan.net/news/ARW/arrow-electronics-announces-global-agreement-with-google-cloud-to-1abv3wn9ut42.html"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/company-news/arrow-electronics-partners-with-google-cloud-to-expand-ai-for-smbs-93CH-5087634"
-            }
-          ],
-          "id": "2026-12-15-2327-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2306",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T23:06:23+09:00",
-      "markets": "",
-      "highlight": "米11月の生産者物価、前月比0.1％下落　エネルギー安もサービスは上昇",
-      "articles": [
-        {
-          "id": "2026-12-15-2306-01",
-          "title": "米11月の生産者物価、前月比0.1％下落　エネルギー安もサービスは上昇",
-          "summary": "米労働統計局が15日に発表した11月の生産者物価指数は、季節調整済みで前月比0.1％下落した。10月の伸びは速報の0.3％から0.1％に下方修正され、11月の前年同月比は5.7％上昇だった。\n\nエネルギー価格が6.8％下がって財全体を押し下げた一方、サービス価格は0.5％上昇した。食品・エネルギー・商業サービスを除いた指数は前月比0.4％上昇し、10月と同じ伸びだった。",
-          "publishedAt": "2026-12-15T22:30:00+09:00",
-          "topics": [
-            "rates_fx",
-            "us",
-            "energy"
-          ],
-          "sources": [
-            {
-              "name": "米労働統計局",
-              "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/markets/us/us-producer-prices-ease-november-amid-lower-energy-prices-2026-12-15/"
-            },
-            {
-              "name": "写真：米労働省本部（資料写真／パブリックドメイン）",
-              "url": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/US_Dept_of_Labor.jpg",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-15-2306-02",
-          "title": "BYD、英高等法院に提訴　ランドローバー「ディフェンダー」の意匠権無効を求める",
-          "summary": "中国自動車大手BYDが、ジャガー・ランドローバー（JLR）のSUV「ディフェンダー」を保護する意匠権の無効を求め、英高等法院の特許裁判所に提訴したとロイターが15日報じた。JLRはBYDのSUV「Ti7」の英国販売計画を巡り、同社に中止を求める書簡を送っていたという。BYDは「Ti7」がJLRの知的財産権を侵害しているとの主張を否定している。\n\n11月にはオランダの裁判所が意匠権侵害を暫定的に認め、EU域内で「Ti7」の販売などを差し止めた。同決定は英国には及ばず、英国での争いは別に進む。",
-          "publishedAt": "2026-12-15T19:59:00+09:00",
-          "topics": [
-            "mobility",
-            "china"
-          ],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/byd-challenges-design-rights-jlrs-defender-uk-court-2026-12-15/"
-            },
-            {
-              "name": "欧州委員会・知的財産ヘルプデスク",
-              "url": "https://intellectual-property-helpdesk.ec.europa.eu/news-events/news/dutch-court-grants-preliminary-eu-wide-injunction-against-byd-over-land-rover-defender-design-rights-2026-11-27_en"
-            },
-            {
-              "name": "写真：ディフェンダーの資料写真／Tokumeigakarinoaoshima（CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Land_Rover_DEFENDER_110_SE_EXPLORER_PACK_(L663)_front.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Land_Rover_DEFENDER_110_SE_EXPLORER_PACK_%28L663%29_front.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2241",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T22:41:00+09:00",
-      "markets": "北海ブレント原油（2月限）は日本時間20時半ごろ1バレル83.80ドル、一時83.26ドルと8月上旬以来の安値",
-      "highlight": "ロシアとウクライナ、侵攻後最大の捕虜交換を開始",
-      "articles": [
-        {
-          "title": "ロシアとウクライナ、侵攻後最大の捕虜交換を開始　双方1702人ずつ、ベラルーシ経由で",
-          "summary": "ロシアとウクライナは15日、侵攻開始以来最大となる捕虜交換を始めました。独DPA通信によると、双方が1702人ずつを解放する計画で、ベラルーシ南東部のゴメリ州で行われています。交換は米国が仲介したもので、トランプ米大統領は合わせて3404人がクリスマスまでに帰還すると発表していました。\n\nトルコのアナドル通信によると、交換は15日と16日の2日間に分けて、ベラルーシとウクライナの国境にあるノバヤ・グタの検問所を通じて行われます。ウクライナ人捕虜を乗せた航空機3機がゴメリの空港に到着し、ロシアのラントラトワ人権オンブズマンとウクライナのルビネツ人権オンブズマンが現地で会いました。交換を終えた人数はまだ発表されていません。",
-          "sources": [
-            {
-              "name": "DPA（Yahoo News）",
-              "url": "https://www.yahoo.com/news/world/articles/largest-prisoner-exchange-ukraine-war-131839112.html"
-            },
-            {
-              "name": "アナドル通信",
-              "url": "https://www.aa.com.tr/en/eurasia/russia-ukraine-launch-largest-ever-prisoner-exchange-involving-1-702-servicemen-from-each-side/4159811"
-            }
-          ],
-          "publishedAt": "2026-12-15T22:18:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "storyId": "ukraine-ceasefire-attacks",
-          "id": "2026-12-15-2241-01",
-          "importance": 3
-        },
-        {
-          "title": "北海ブレント原油、8月上旬以来の安値　供給過剰の見通しが重荷、ホルムズのタンカー被害でも上がらず",
-          "summary": "15日の原油先物市場で、北海ブレント（2月限）は英国時間午前11時29分（日本時間20時29分）時点で1バレル83.80ドルと前日比0.98ドル（1.2％）下がり、一時83.26ドルと8月上旬以来の安値をつけました。米国産WTI（1月限）も0.56ドル安の76.96ドルでした。英投資情報サイトのインベズによると、国際エネルギー機関（IEA）が2027年に日量250万バレルの供給過剰を見込んでいることや、年末で取引が薄いことが重荷になっています。\n\nホルムズ海峡周辺ではタンカーへの攻撃が続いていますが、価格を押し上げていません。ロイター通信によると、英海事貿易オペレーション（UKMTO）は14日、オマーンのハサブの西約11カイリでLNG船が正体不明の飛翔体を受け、機関室で火災が起きたと発表しました。けが人はいませんでした。ロイター通信は、サウジアラビアの11月の産油量が日量930万バレルと、1056万バレルから減ったとも伝えています。",
-          "sources": [
-            {
-              "name": "Invezz",
-              "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343351"
-            },
-            {
-              "name": "Global Banking & Finance Review（ロイター）",
-              "url": "https://www.globalbankingandfinance.com/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output/"
-            }
-          ],
-          "publishedAt": "2026-12-15T20:29:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://invezz-wp-media.lon1.digitaloceanspaces.com/2026/12/2026-12-15-oil-price-today-crude-oil-tanker-port-arthur-texas-featured.jpg",
-          "id": "2026-12-15-2241-02",
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-2225",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T22:25:00+09:00",
-      "markets": "",
-      "highlight": "OpenAI、AIを監督する米連邦機関と国際機関の新設を提案",
-      "articles": [
-        {
-          "title": "OpenAI、AIを監督する米連邦機関と国際機関の新設を提案　アルトマン氏がG20の場で各国首脳に説明",
-          "summary": "米OpenAIは、AIを監督する新たな米連邦機関と国際機関の設立を提案した。米アクシオスによると、サム・アルトマンCEOは14日、米フロリダ州ドラルで開かれたG20首脳会議に合わせて各国首脳に構想を説明し、15日にはグレッグ・ブロックマン社長とともに米議会と政権に働きかける。\n\nクリス・レヘイン氏によると、新機関は安全確認の節目を設けたうえでAIの能力に上限を定め、開発を直接または独立した専門家を通じて検査し、基準を満たせない企業にはリスクへの対処を先に求める。同氏は「AIは人間が制御できる速さでのみ進むべきだ」と述べた。OpenAIは同日公開したブログで、AIが自らを改良し続ける「完全な再帰的自己改善」は目指していないとした。",
-          "publishedAt": "2026-12-15T20:22:00+09:00",
-          "topics": [
-            "ai",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Axios",
-              "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
-            },
-            {
-              "name": "OpenAI",
-              "url": "https://openai.com/index/preserving-human-understanding"
-            }
-          ],
-          "imageUrl": "https://images.axios.com/gy0mwc-f-rKW46isFDYzRzB4RdM=/0x154:2672x1657/1366x768/2026/12/15/1797332759129.jpg",
-          "id": "2026-12-15-2225-01",
-          "importance": 2
-        },
-        {
-          "title": "アンソロピック、社内で同時稼働するAIエージェントが約4万3000に　社員数の約8倍、統合コードの9割超を作成",
-          "summary": "米アンソロピックの研究部門アンソロピック・インスティテュートは15日、社内でのAIエージェント活用の現状をまとめた報告を公開した。10月時点で同時に稼働するエージェントは約4万3000と、8月の約3万から増え、社員約5300人を大きく上回った。統合されたコード変更の90%超をエージェントが作成し、AI研究開発のうちClaudeが主導した割合は2月の1%未満から8月には26%に高まった。\n\nエージェントの72%は10体以上のチームで動いており、3月の1%から急増した。出力のうち1週間以上かかる作業に充てる割合は約4%から約70%に上がり、出力トークンの約3分の1は自らの作業の確認に使われている。一方、人間が書いたコードの方が長く残る傾向があり、残存率は人間が約85%、エージェントが約75%だった。同社は10月にも、エージェントの作業時間が社員の6倍に達したとする報告を出していた。",
-          "publishedAt": "2026-12-15T20:25:00+09:00",
-          "topics": [
-            "ai",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Anthropic",
-              "url": "https://www.anthropic.com/institute/scaling-agents"
-            },
-            {
-              "name": "Anthropic（10月の報告）",
-              "url": "https://www.anthropic.com/research/employment-at-anthropic"
-            }
-          ],
-          "id": "2026-12-15-2225-02",
-          "importance": 1
-        },
-        {
-          "title": "エヌビディア製半導体の密輸事件、米スーパーマイクロがロビー活動費を急増　起訴された中国人経営者は上場企業会長を辞任",
-          "summary": "エヌビディア製GPUを搭載したサーバーを中国に不正輸出した事件をめぐり、米サーバー大手スーパー・マイクロ・コンピューターが2026年1〜9月に約190万ドルのロビー活動費を支出していたことが分かった。米NPRによると、2025年通年の約1万ドルから大幅に増えた。米司法省の追起訴では同社の元取締役や元台湾事務所長らが起訴されたが、同社自体は起訴されておらず、同社は「両氏との関係はすでにない」としている。\n\nロイターによると、同じ事件で8日に起訴された邵叔維氏は、上海証券取引所上場の電子部品メーカー、江蘇雷特電子の会長と取締役を辞任した。15日の届け出で「個人的な理由」と説明した。米当局は同氏がシンガポールのクラウド企業メガスピード向けなどに規制対象のサーバーを調達し、中国へ送ったとしている。",
-          "publishedAt": "2026-12-15T20:11:00+09:00",
-          "topics": [
-            "semiconductors",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "NPR",
-              "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
-            },
-            {
-              "name": "ロイター（Investing.com掲載）",
-              "url": "https://www.investing.com/news/stock-market-news/chinese-executive-shao-resigns-from-lettall-days-after-us-nvidiachip-indictment-5086901"
-            }
-          ],
-          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE0YB_L.jpg",
-          "id": "2026-12-15-2225-03",
-          "importance": 1
-        },
-        {
-          "title": "アップル、米ヒューストンで組み立てたMac miniの出荷を開始　来週から米国の顧客に届く",
-          "summary": "米アップルは15日、テキサス州ヒューストンの工場で最終組み立てしたMac miniの出荷を始めたと発表した。来週から米国の顧客に届く。2月に計画を発表した工場で、ヒューストン拠点の面積は倍になった。同拠点ではすでに、同社のデータセンター向けAIサーバーも出荷している。\n\nアップルは米国で6000億ドルを投資する計画を掲げ、2025〜28年にテキサス州で600億ドル超を投じるとしている。ジョン・ターナスCEOは「ヒューストンが優れた製品が作られる場所として成長を続けることを楽しみにしている」と述べた。",
-          "publishedAt": "2026-12-15T21:00:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Apple",
-              "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/"
-            },
-            {
-              "name": "The Apple Post",
-              "url": "https://www.theapplepost.com/2026/12/15/74910/apple-begins-shipping-mac-mini-assembled-in-the-united-states/"
-            }
-          ],
-          "imageUrl": "https://www.apple.com/newsroom/images/2026/12/apple-begins-mac-mini-final-assembly-in-houston/article/Apple-Mac-mini-Houston-Advanced-Manufacturing-Center_big.jpg.large.jpg",
-          "id": "2026-12-15-2225-04",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -10301,7 +9970,7 @@
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は18日、安全保障関連3文書を閣議決定しました。2027年度からの5年間の防衛費は約66兆3000億円とし、原子力潜水艦の導入は検討の上、2027年度中をめどに結論を得るとしました。非核三原則は堅持すると記載し、「持ち込ませず」の例外の明文化は見送りました。",
       "updatedAt": "2026-12-18T16:27:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
@@ -10364,7 +10033,7 @@
       "title": "イラン情勢とホルムズ海峡・原油価格",
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は16日、海峡でタンカー4隻が爆発・炎上したと発表し、通航管理の「新たな段階」を主張しましたが、ロイターは確認できていないとしています。同じ日にはイラク・バスラ港の近くでもタンカーが無人機に攻撃されました。",
       "updatedAt": "2026-12-17T03:41:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
@@ -10380,7 +10049,7 @@
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日と16日、米国の仲介で侵攻後最大の捕虜交換を行い、ウクライナ側に計1002人が戻ったほか、年内に約700人の追加交換で暫定合意したとされています。一方、15日夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。",
       "updatedAt": "2026-12-16T22:35:00+09:00",
-      "articleCount": 5,
+      "articleCount": 4,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
