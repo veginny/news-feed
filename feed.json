@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T13:35:30+09:00",
+  "updatedAt": "2026-12-18T14:05:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-1405",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T14:05:45+09:00",
+      "markets": "",
+      "highlight": "韓国、米テキサスのAIデータセンター向け発電所に76億ドルの追加拠出を承認",
+      "articles": [
+        {
+          "id": "2026-12-18-1405-01",
+          "category": "tech",
+          "title": "韓国、米テキサスのAIデータセンター向け発電所に76億ドルの追加拠出を承認",
+          "summary": "韓国政府は18日、米テキサス州のAIデータセンターに電力を供給するガス火力発電所の建設事業に、76億ドルを追加で拠出することを承認しました。ロイターによると、韓国の産業通商部は、米商務省が10月に要請した第2回の送金を米韓の戦略投資を監督する委員会が承認したと説明しました。送金は22日までに完了する予定です。\n\nこの事業には韓国がすでに24億ドルを拠出しており、今回の送金が完了すれば累計100億ドルになります。聯合ニュースによると、発電所は出力約650万キロワットを計画しており、AIの計算基盤を支える電源の確保が目的です。\n\n写真：韓国・世宗の産業通商資源部庁舎（2019年の資料写真、*Youngjin、CC BY-SA 3.0、改変なし）。ライセンス：https://creativecommons.org/licenses/by-sa/3.0/",
+          "sources": [
+            {
+              "name": "ロイター（追加拠出の承認）",
+              "url": "https://www.reuters.com/business/energy/south-korea-approves-76-billion-us-investment-project-texas-2026-12-18/"
+            },
+            {
+              "name": "聯合ニュース（発電所計画の背景）",
+              "url": "https://en.yna.co.kr/view/AEN20261208007100320"
+            },
+            {
+              "name": "Wikimedia Commons（写真）",
+              "url": "https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong_20190611_01.jpg"
+            }
+          ],
+          "publishedAt": "2026-12-18T11:40:08+09:00",
+          "topics": [
+            "ai",
+            "tech",
+            "energy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Government_Complex_Sejong_20190611_01.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-1330",
       "edition": "update",
@@ -11235,148 +11273,6 @@
       ]
     },
     {
-      "id": "2026-12-15-1400",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T14:00:00+09:00",
-      "markets": "",
-      "highlight": "愛媛・佐田岬沖の小型機墜落、17日から機体引き揚げへ",
-      "articles": [
-        {
-          "title": "愛媛・佐田岬沖の小型機墜落、17日から機体引き揚げへ",
-          "summary": "愛媛県の佐田岬沖に墜落した訓練用小型機について、海上保安庁は15日、17日から機体の引き揚げ作業が行われると発表した。機体を運航していた本田航空が手配した民間の専門会社が作業を担う。\n\n小型機は11日に大分空港を離陸し、訓練中に墜落した。機体は水深約66メートルの海底で見つかり、本田航空は13日、水中カメラで機内に乗員3人を確認したと公表した。15日正午時点で、乗員の安否は確認されていない。",
-          "publishedAt": "2026-12-15T12:00:00+09:00",
-          "topics": [
-            "disaster",
-            "mobility"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-          "storyId": "sadamisaki-training-plane-crash",
-          "sources": [
-            {
-              "name": "テレビ大分（FNNプライムオンライン）",
-              "url": "https://www.fnn.jp/articles/-/1171670"
-            },
-            {
-              "name": "大分放送（TBS NEWS DIG）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3157699?display=1"
-            },
-            {
-              "name": "資料写真：佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）",
-              "url": "https://commons.wikimedia.org/wiki/File:Sadamisaki_peninsula.JPG"
-            }
-          ],
-          "id": "2026-12-15-1400-01",
-          "importance": 1
-        },
-        {
-          "title": "ANA、会員サービス再開後も国内貨物の受付停止続く　宅配に遅れ",
-          "summary": "全日本空輸（ANA）はマイレージクラブの会員サービスを14日夜に再開したが、国内貨物の新規予約・受け付けは15日も停止したままだ。不正アクセスの試みを検知したことを受けた予防措置で、旅客向けと貨物向けの復旧状況は異なる。\n\nANA Cargoは、受け付け済みの貨物の一部も予定の便に載せられず、空港にとどまっていると説明している。日本郵便やヤマト運輸、佐川急便などの荷物にも遅れが出るおそれがあり、貨物の再開時期は明らかにされていない。",
-          "publishedAt": "2026-12-15T11:22:00+09:00",
-          "topics": [
-            "mobility",
-            "security",
-            "tech"
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/%28JPN-Chiba%29_ANA_Cargo_Boeing_767-381ERBCF_JA8970_%40_RJAA_2026-06-13.jpg/960px-%28JPN-Chiba%29_ANA_Cargo_Boeing_767-381ERBCF_JA8970_%40_RJAA_2026-06-13.jpg",
-          "storyId": "ana-mileage-outage-dec-2026",
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/FNN/1171607"
-            },
-            {
-              "name": "ANA Cargo（国内貨物の受付状況）",
-              "url": "https://www.anacargo.jp/ja/news/ana_fly_cargo_227235.html"
-            },
-            {
-              "name": "資料写真：成田空港のANA Cargo機（2026年6月、S5A-0043、CC BY 4.0、改変なし）",
-              "url": "https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_ANA_Cargo_Boeing_767-381ERBCF_JA8970_@_RJAA_2026-06-13.jpg"
-            }
-          ],
-          "id": "2026-12-15-1400-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-1340",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T13:40:00+09:00",
-      "markets": "日経平均は後場寄り付きで前日比413円安の5万8269円、ドル円は1ドル＝161円70〜80銭（午後0時30分すぎ）",
-      "highlight": "多摩動物公園でオオカミ1頭が逃走　園内にとどまり職員が捕獲作業、けが人なし",
-      "articles": [
-        {
-          "title": "多摩動物公園でオオカミ1頭が一時逃走　約1時間後に園内で捕獲、けが人なし",
-          "summary": "東京・日野市の多摩動物公園で15日、タイリクオオカミ1頭が展示場所から逃げ出し、約1時間後に園内で捕獲されました。テレビ朝日によりますと、午前11時半ごろ飼育員がオオカミの逃走を確認し、警視庁によりますと午前11時55分ごろ、園の職員から「オオカミが逃げた」と110番通報がありました。オオカミは園の外には出ておらず、園が管理するエリアに一時とどまっていたということです。\n\n産経新聞によりますと、オオカミは午後0時55分ごろに捕獲されました。園は来園者を退避させて閉園し、けが人は確認されていません。この動物園では去年12月にもオオカミ1頭が一時逃げ出し、園内で捕獲されています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91758"
-            },
-            {
-              "name": "産経新聞（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/3c339067b761eb50390919a6011f685e9dc32351"
-            },
-            {
-              "name": "テレビ朝日（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/636923b2c2fc32f8aa5d08e65a5cf2d1608d2037"
-            }
-          ],
-          "publishedAt": "2026-12-15T12:44:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91758/20261215de91758_E0000276109_1_l.jpg",
-          "id": "2026-12-15-1340-01",
-          "importance": 1
-        },
-        {
-          "title": "中小企業向け「賃上げ促進税制」、廃止を見送り要件を厳格化へ　大綱に「廃止含め見直し」明記の方向",
-          "summary": "政府・与党は、賃上げした中小企業の法人税を減税する「賃上げ促進税制」について、2027年度税制改正での廃止を見送り、適用要件を厳しくして続ける方針です。毎日新聞によりますと、現在は雇用者全体の給与などの総額が1.5％以上増えた場合に減税されますが、これを従業員1人当たりの給与などを3％以上引き上げた場合に改めます。中小企業の法人税率の一部を引き下げる特例措置も、所得1億円超の企業を対象外とするなど要件を厳しくして2年延長する方針です。\n\nNHKによりますと、政府・与党は継続する一方で、税制改正大綱に「廃止を含めて見直す」と明記する方向で調整しています。2つの措置による減収額は年5430億円と年1885億円で、連立を組む日本維新の会の税制調査会は廃止を求めていましたが、自民党内では延長を求める声が多く出ていました。租税特別措置の見直しは、2027年4月から始まる飲食料品の消費税減税などの財源候補とされています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261215de91750"
-            },
-            {
-              "name": "毎日新聞（Yahoo!ニュース）",
-              "url": "https://news.yahoo.co.jp/articles/93f15e18996a9aa8e2b585e694893a573cf526ad"
-            }
-          ],
-          "publishedAt": "2026-12-15T13:24:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261215de91750/20261215de91750_E0000276073_1_l.jpg",
-          "id": "2026-12-15-1340-02",
-          "importance": 2
-        },
-        {
-          "title": "韓国の国民向け無料AI「AI for All」、開始直後にKTとカカオのサービスで応答エラー",
-          "summary": "韓国政府が全国民に無料で提供するAIサービス「AI for All（モドゥのAI）」が15日午前10時に始まりましたが、開始直後に一部のサービスで不具合が出ました。亜洲日報によりますと、KTの「イウムキューブ」は午前10時20分ごろ、一部の質問に「回答の生成中に問題が発生しました」と表示したり、利用集中で応答が遅れていると案内したりしました。カカオの「トクトク博士」は回答はできたものの、検索ツールが一時的な利用上限に達したとして、一部の質問で検索を行えませんでした。\n\n中央日報によりますと、KTは遅れの原因をアクセスの急増だと説明し、カカオは検索要求の急増によるシステム停止を防ぐため検索機能を一時的に止めたとしています。亜洲日報は、両社のサービスが午前10時30分ごろには正常に応答していたと伝えています。政府は来年、サービスの維持と高度化に2500億ウォンを投じる計画です。",
-          "sources": [
-            {
-              "name": "亜洲日報（Aju Press）",
-              "url": "https://www.ajupress.com/view/20261215105115463"
-            },
-            {
-              "name": "中央日報（Korea JoongAng Daily）",
-              "url": "https://www.koreajoongangdaily.com/business/governmentbacked-ai-agents-have-bumpy-first-day-as-users-experience-service-disruptions-errors/13023489"
-            }
-          ],
-          "publishedAt": "2026-12-15T10:52:00+09:00",
-          "topics": [
-            "ai",
-            "tech"
-          ],
-          "id": "2026-12-15-1340-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -11623,7 +11519,7 @@
       "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、いずれも心肺停止の状態だった。機体は18日にも引き揚げられる予定で、運輸安全委員会が原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 2,
+      "articleCount": 1,
       "updatedAt": "2026-12-17T15:53:00+09:00"
     },
     {
@@ -11704,14 +11600,6 @@
       "updatedAt": "2026-12-15T14:34:00+09:00",
       "articleCount": 1,
       "imageUrl": "https://fnn.ismcdn.jp/mwimgs/5/a/1200/img_5ab5678dadcd80daafeadcf12d404f87655235.jpg"
-    },
-    {
-      "id": "ana-mileage-outage-dec-2026",
-      "title": "ANA会員サービスの復旧と国内貨物の受付停止",
-      "summary": "ANAは不正アクセスの試みを受けて停止していたマイレージクラブの会員サービスを14日夜に再開した。一方、国内貨物の新規予約・受け付けは15日も止まっており、航空輸送を利用する荷物の配達に影響が出ている。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
-      "articleCount": 1,
-      "updatedAt": "2026-12-15T11:22:00+09:00"
     },
     {
       "id": "us-stopgap-budget",
