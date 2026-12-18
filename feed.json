@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T08:37:12+09:00",
+  "updatedAt": "2026-12-18T09:37:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,87 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-18-0930",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-18T09:30:00+09:00",
+      "markets": "17日のNY株はダウが2.21％高の4万8973ドル、ナスダックが4.14％高。日銀は18日、2日間の金融政策決定会合の結果を発表します。",
+      "highlight": "11月の全国消費者物価、生鮮食品除き2.6％上昇　3カ月連続で伸びが拡大",
+      "articles": [
+        {
+          "id": "2026-12-18-0930-01",
+          "category": "domestic",
+          "title": "11月の全国消費者物価、生鮮食品除き2.6％上昇　3カ月連続で伸びが拡大",
+          "summary": "総務省が18日発表した11月の全国消費者物価指数（2025年＝100）は、生鮮食品を除く総合が103.7となり、前年同月より2.6％上がりました。10月の2.2％から伸びが大きくなり、日銀が目標とする2％を上回るのは3カ月連続です。生鮮食品を除く食料は2.1％上昇したと、共同通信が報じました。ロイター通信によると、上昇率は市場予想の中央値と同じで、伸びが拡大するのは3カ月連続です。生鮮食品とエネルギーを除いた指数は2.2％上昇で、10月と同じでした。\n\nAFP通信は、電気・ガス代の補助が縮小されたことや円安による輸入コストの上昇が物価を押し上げたと伝えています。日銀は18日に金融政策決定会合を終え、結果を発表します。ロイター通信の調査では、政策金利を1.25％から1.5％へ引き上げるとの見方が多くなっています。",
+          "sources": [
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/society/economics/2026/12/18/0021148229.shtml"
+            },
+            {
+              "name": "ロイター（WTVB）",
+              "url": "https://wtvbam.com/2026/12/17/japans-core-consumer-inflation-jumps-in-november/"
+            },
+            {
+              "name": "フリー・マレーシア・トゥデー（AFP）",
+              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/18/japan-s-core-inflation-accelerated-to-2-6-in-november"
+            }
+          ],
+          "publishedAt": "2026-12-18T08:30:00+09:00",
+          "topics": [
+            "rates_fx",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "boj-hike-yen-weakness"
+        },
+        {
+          "id": "2026-12-18-0930-02",
+          "category": "world",
+          "title": "米国の機密取扱資格を「売買」、5人を訴追　1000人超に不正な推薦",
+          "summary": "米首都ワシントンの連邦検察は17日、政府の機密情報を扱う資格（セキュリティー・クリアランス）の手続きに入るための推薦を金銭で売っていたとして、米海軍の文民職員2人を含む5人を訴追したと発表しました。5人は同じ日に逮捕されました。CBSニュースによると、ピロ連邦検事は、この仕組みで1000人を超える人が不正に推薦を受け、うち約240人が国防総省や司法省、財務省、連邦準備制度理事会（FRB）などで職を得たと説明しました。\n\nCBSニュースによると、中心とされる海軍施設の保安担当者2人は推薦1件あたり1000〜3000ドルを受け取っていたとされ、うち1人は約67万5000ドルを得ていたとされます。フォックス・ニュースは、推薦を受けた人のうち数百人が機密または最高機密の資格を得たと報じました。ピロ氏は、関わった人が1月17日までに自ら申し出れば訴追を見送る合意の対象になりうると述べており、捜査は続いています。",
+          "sources": [
+            {
+              "name": "CBSニュース",
+              "url": "https://www.cbsnews.com/news/justice-department-security-clearance-charges/"
+            },
+            {
+              "name": "フォックス・ニュース",
+              "url": "https://www.foxnews.com/us/5-charged-massive-cash-clearance-scheme-granted-hundreds-access-classified-info"
+            }
+          ],
+          "publishedAt": "2026-12-18T04:27:00+09:00",
+          "topics": [
+            "us",
+            "security"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-18-0930-03",
+          "category": "world",
+          "title": "3度執行寸前だった米元死刑囚グロシップ氏、再収監されず　殺人ほう助で判決",
+          "summary": "米オクラホマ州の裁判所は17日、1997年にモーテル経営者が殺害された事件で、殺人の事後従犯の罪を認めたリチャード・グロシップ氏（63）に判決を言い渡し、同氏は刑務所に戻らないことになりました。AP通信によると、マイ判事は禁錮35年を言い渡したうえで、すでに服役した期間を算入しました。地元局のニュース9は、服役期間は約29年分にあたると伝えています。検察と被害者の遺族は最高の45年を求めていました。\n\nグロシップ氏は殺人罪で死刑判決を受け、3度にわたって執行の直前まで進みましたが、2025年に連邦最高裁が有罪判決を取り消しました。検察が改めて起訴し、同氏は11月により軽い罪を認めていました。AP通信によると、被害者の娘は長年の不確かさに家族が疲れ切っていると話しました。",
+          "sources": [
+            {
+              "name": "AP通信（KSWO）",
+              "url": "https://www.kswo.com/2026/12/17/judge-sentences-richard-glossip-time-served-probation-1997-motel-killing/"
+            },
+            {
+              "name": "ニュース9（KWTV）",
+              "url": "https://www.news9.com/crime/oklahoma-city-richard-glossip-sentencing"
+            }
+          ],
+          "publishedAt": "2026-12-18T08:43:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-18-0830",
       "edition": "update",
@@ -12051,135 +12132,6 @@
       ]
     },
     {
-      "id": "2026-12-15-0905",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T09:05:32+09:00",
-      "markets": "",
-      "highlight": "ANA、会員向け予約やオンラインチェックインを再開　アプリは再ログインを案内",
-      "articles": [
-        {
-          "category": "business",
-          "title": "ANA、会員向け予約やオンラインチェックインを再開　アプリは再ログインを案内",
-          "summary": "全日本空輸（ANA）は、不正アクセスの試みを受けて停止していたマイレージクラブ会員向けサービスを、14日午後9時ごろに再開した。会員としてログインした状態での航空券の予約やオンラインチェックイン、特典航空券の予約・変更が再びできる。ANAは監視体制を強化して再開し、個人情報の漏えいはないとしている。\n\n復旧後にWebで初めて航空券の手続きをする際はブラウザのキャッシュを消し、ANAアプリでは一度ログアウトしてから再度ログインするよう呼びかけている。12〜14日に搭乗してマイルが自動で付かなかった場合は、事後登録が必要になる。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2068716"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004028/"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:All_Nippon_Airways_Boeing_787-9_(JA888A)_at_Tokyo_Haneda_Airport.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T07:22:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
-          "storyId": "ana-mileage-outage-dec-2026",
-          "id": "2026-12-15-0905-01",
-          "importance": 2
-        },
-        {
-          "category": "domestic",
-          "title": "九州道の下り、横川ICから溝辺鹿児島空港ICの通行止め解除",
-          "summary": "鹿児島県内の九州自動車道で、トラックの横転事故に伴う通行止めが解除されたと、南日本放送が15日午前7時50分に報じた。解除されたのは下り線の横川インターチェンジ（IC）から溝辺鹿児島空港ICまでの区間。事故車両の撤去などのため、午前5時35分ごろから通行止めとなっていた。午前7時の時点では規制が続いていたが、鹿児島空港方面へ向かう車が再びこの区間を通行できるようになった。\n\n資料写真：溝辺鹿児島空港IC（2025年5月）。Sanjo／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/、加工なし）。",
-          "sources": [
-            {
-              "name": "南日本放送（解除）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3156737?display=1"
-            },
-            {
-              "name": "南日本放送（規制中）",
-              "url": "https://newsdig.tbs.co.jp/articles/mbc/3156727?display=1"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Muzobe-Kagoshima_Airport_IC_2025.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T07:50:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Muzobe-Kagoshima_Airport_IC_2025.jpg",
-          "id": "2026-12-15-0905-02",
-          "importance": 1
-        },
-        {
-          "category": "world",
-          "title": "ウクライナ終戦、トランプ氏は双方の関与が必要と発言　英仏はロシアに迫る",
-          "summary": "米マイアミで開かれたG20首脳会議の会場で、トランプ米大統領は14日、ロシアとウクライナの戦争を終わらせるには、両国の大統領が関与する必要があるとの考えを記者団に示した。ロシアのプーチン大統領に終戦を求めた英国のバーナム首相の発言について問われ、ウクライナのゼレンスキー大統領にも働きかける必要があると答えた。\n\nフランスのマクロン大統領は会議で、ロシアに戦争を終わらせるよう求め、年末年始の一時停戦を、より広い合意の交渉につなげるべきだと述べた。会議に招かれなかったゼレンスキー氏は、会議でウクライナを支持した各国の首脳に謝意を示し、ロシアに圧力をかけるよう求めた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/world/live/2026/dec/14/g20-donald-trump-putin-zelenskyy-ukraine-burnham-economy-ai-latest-news-updates"
-            },
-            {
-              "name": "米国務省（写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Attends_the_G20_Plenary_Session_-_55708623951.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-15T05:57:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-          "storyId": "g20-miami-2026",
-          "id": "2026-12-15-0905-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-15-0842",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-15T08:42:00+09:00",
-      "markets": "",
-      "highlight": "米NASAやエネルギー省など約80の政府機関に侵入、AIツールを使うハッカー　マイクロソフトのサーバーソフトの欠陥を悪用",
-      "articles": [
-        {
-          "category": "tech",
-          "title": "米NASAやエネルギー省など約80の政府機関に侵入、AIツールを使うハッカー　マイクロソフトのサーバーソフトの欠陥を悪用",
-          "summary": "ロイター通信は14日、AIツールを使うハッカーが、マイクロソフトのウェブサーバーソフト「IIS」で最近明らかになった脆弱性を悪用し、米航空宇宙局（NASA）、エネルギー省、特許商標庁など、連邦・州・地方の約80の政府機関に侵入したと報じました。セキュリティ企業のSOCRadar、Hudson Rock、Infrawatchが、2人のハッカーが誤ってネット上にさらしたデータから被害先の一覧やAIツールの使用記録を見つけ、ロイターがそのデータを確認しました。NASAでは認証情報やメールボックスのファイルが盗まれたとみられ、2社は潜在的な被害先が300を超える可能性があるとしています。\n\n特許商標庁は「意図的な侵入」を検知したものの影響は「ごく限定的」と説明し、エネルギー省はシステムの保護などの措置を講じたとしています。米保険業界誌インシュアランス・ビジネスによると、マイクロソフトは12月8日にこの欠陥を修正し、米サイバーセキュリティ・インフラ安全保障庁（CISA）は9日に「悪用が確認された脆弱性」の一覧に加えましたが、Infrawatchは9〜10日の13時間足らずの間に81台のサーバーに不正なプログラムが仕掛けられたのを確認しました。Infrawatchは攻撃者を中国語を使う人物とみています。",
-          "sources": [
-            {
-              "name": "ロイター（Yahoo News掲載）",
-              "url": "https://www.yahoo.com/news/us/articles/exclusive-us-space-energy-patent-110625895.html"
-            },
-            {
-              "name": "Insurance Business",
-              "url": "https://www.insurancebusinessmag.com/us/news/cyber/chinesespeaking-aiassisted-hackers-breach-nasa-energy-department-and-dozens-of-public-agencies-601047.aspx"
-            },
-            {
-              "name": "Security Affairs",
-              "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
-            }
-          ],
-          "publishedAt": "2026-12-15T01:07:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "tech"
-          ],
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/56f594d96fbfd31c5465fbaba8b7159fd13247ec5a9c9d7b9a12822f390878a0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Ffa4c188dd0260d71b9c68d95cf4147d6.jpg_up.jpg",
-          "id": "2026-12-15-0842-01",
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -12391,6 +12343,15 @@
   ],
   "stories": [
     {
+      "id": "boj-hike-yen-weakness",
+      "title": "日銀の利上げ観測と円安",
+      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
+      "category": "markets",
+      "updatedAt": "2026-12-18T08:30:00+09:00",
+      "articleCount": 2,
+      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の追加利上げへの警戒で、米国やアジアの株式市場が大きく揺れている。16日の米国株はダウ平均が202ドル高と6営業日ぶりに反発し、半導体株が急伸した。17日の日経平均は午前、1491円高の5万9525円まで値を戻した。",
@@ -12468,7 +12429,7 @@
       "category": "world",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 18
+      "articleCount": 17
     },
     {
       "id": "ukraine-ceasefire-attacks",
@@ -12516,15 +12477,6 @@
       "articleCount": 2
     },
     {
-      "id": "boj-hike-yen-weakness",
-      "title": "日銀の利上げ観測と円安",
-      "summary": "日銀は17〜18日の金融政策決定会合で、政策金利を1.5%へ引き上げる方向で調整していると報じられています。14日の短観では大企業製造業の景況感が7四半期連続で改善しました。一方で円安は続き、ドル円は15日夕方に一時162円台と7月30日以来の円安水準をつけ、市場では為替介入への警戒も出ています。",
-      "category": "markets",
-      "updatedAt": "2026-12-15T16:14:00+09:00",
-      "articleCount": 1,
-      "imageUrl": "https://www.jiji.com/news2/kiji_photos/202612/20261210at47S_o.jpg"
-    },
-    {
       "id": "defense-budget-66t",
       "title": "防衛費66.3兆円と財源議論",
       "summary": "高市首相は11日、2027〜31年度の防衛費を総額66.3兆円程度とし、関連経費を含めた安全保障関連費は90兆円程度になると表明しました。政府は15日、追加で必要な16兆円程度の財源のうち、予算編成改革で7.5兆円程度を確保し、防衛力強化資金の残高からも3兆〜4兆円程度を充てる内訳案を自民党税調に示しました。賄いきれない分は法人税増税を含む税制措置で対応する考えです。",
@@ -12539,7 +12491,7 @@
       "summary": "ANAは不正アクセスの試みを受けて停止していたマイレージクラブの会員サービスを14日夜に再開した。一方、国内貨物の新規予約・受け付けは15日も止まっており、航空輸送を利用する荷物の配達に影響が出ている。\n\n資料写真：羽田空港のANA機（2016年12月）。Masahiro TAKAGI／CC BY 2.0（https://creativecommons.org/licenses/by/2.0/、加工なし）。",
       "category": "business",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/All_Nippon_Airways_Boeing_787-9_%28JA888A%29_at_Tokyo_Haneda_Airport.jpg",
-      "articleCount": 2,
+      "articleCount": 1,
       "updatedAt": "2026-12-15T11:22:00+09:00"
     },
     {
