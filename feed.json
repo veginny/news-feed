@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T07:45:00+09:00",
+  "updatedAt": "2026-12-20T08:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,40 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0845",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T08:45:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
+      "highlight": "米国務省、日本の安保3文書改定を歓迎　「同盟強化へ前向きな一歩」",
+      "articles": [
+        {
+          "title": "米国務省、日本の安保3文書改定を歓迎　「同盟強化へ前向きな一歩」",
+          "summary": "米国務省のピゴット報道官は19日（日本時間20日）、日本政府が国家安全保障戦略、国家防衛戦略、防衛力整備計画の3文書を改定したことについて、歓迎する声明を出しました。声明は、防衛力の強化に取り組む日本の姿勢を「共通の安全保障を前進させ、インド太平洋の平和と安全の礎である日米同盟を強化する前向きな一歩だ」としています。\n\nまた、高市早苗首相が日本の防衛を強化し、地域の安全保障でより大きな責任を担おうとしていると評価し、日本防衛への米国の関与は「揺るぎない」と強調しました。政府は18日に3文書を閣議決定し、来年度からの5年間の防衛費を66兆3000億円程度としています。中国外務省は、改定が専守防衛から逸脱しているとして日本に抗議しています。",
+          "sources": [
+            {
+              "name": "米国務省",
+              "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/united-states-welcomes-japans-adoption-of-revised-three-strategic-documents"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94455"
+            }
+          ],
+          "publishedAt": "2026-12-20T07:57:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "security-docs-revision",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94455/20261220de94455_E0000293071_1_l.jpg",
+          "id": "2026-12-20-0845-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0745",
       "edition": "update",
@@ -5752,108 +5786,6 @@
       ]
     },
     {
-      "id": "2026-12-17-0745",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T07:45:00+09:00",
-      "markets": "16日のNY市場はダウが6営業日ぶりに反発し、ドルは21カ月ぶりの高値をつけました。日銀は17日から2日間の金融政策決定会合を開きます。",
-      "highlight": "陸自「私的訓練」死亡事件、元隊員と現役隊員の5人を傷害の疑いで逮捕",
-      "articles": [
-        {
-          "title": "陸自「私的訓練」死亡事件、5人を傷害の疑いで逮捕　主催の元隊員と現役隊員4人",
-          "summary": "陸上自衛隊の25歳の隊員が長野県で行われた「私的な訓練」と称する集まりに参加した後に死亡した事件で、NHKによると、警察は主催した元陸上自衛隊員の会社社長と、参加した現役の自衛隊員4人の合わせて5人を傷害の疑いで逮捕しました。\n\n共同通信によると、5人は訓練の指導役で、9月19日から22日にかけて長野県松本市の山中で行われた訓練で、3等陸尉に集団で暴行してけがをさせた疑いが持たれています。3尉は青森県の弘前駐屯地に所属し、訓練の後に青森県に戻り、9月24日に死亡が確認されました。県警は死亡に至った経緯も調べる方針です。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92764"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/main/2026/12/17/0021144560.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-17T06:31:00+09:00",
-          "topics": [
-            "society",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "gsdf-matsumoto-private-training",
-          "id": "2026-12-17-0745-01"
-        },
-        {
-          "title": "次期ECB総裁にスペインのデコス氏　EU首脳が任命、2027年2月に就任",
-          "summary": "欧州連合（EU）首脳は16日、欧州中央銀行（ECB）の次期総裁に、スペイン出身で国際決済銀行（BIS）総支配人のパブロ・エルナンデス・デコス氏を任命しました。EU理事会の発表によると、任期は2027年2月8日からの8年間で、再任はできません。欧州議会とECB政策理事会への諮問を経た決定です。\n\nロイターによると、ラガルド総裁が2027年2月7日に任期途中で退任するのに伴う人事で、デコス氏は3月18日の金融政策理事会で初めて議長を務めます。EU首脳はあわせて、シュナーベル専務理事の後任にフランス出身のローレンス・ブーン氏を、5月31日に退任するレーン・チーフエコノミストの後任にドイツ出身のマルクス・ブルネルマイヤー氏を任命しました。",
-          "sources": [
-            {
-              "name": "EU理事会",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343556"
-            },
-            {
-              "name": "Demócrata",
-              "url": "https://www.democrata.es/en/international/the-eu-confirms-hernandez-de-cos-as-the-next-president-of-the-ecb-from-february-2027/"
-            }
-          ],
-          "publishedAt": "2026-12-17T06:45:00+09:00",
-          "topics": [
-            "rates_fx",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.consilium.europa.eu/media/y0nepr5a/1126-ecb-election-square1-copy-7.jpg",
-          "id": "2026-12-17-0745-02"
-        },
-        {
-          "title": "アルトリアとJT、英インペリアルへの買収提示額を1株38ポンドに引き上げ　総額364億ドル",
-          "summary": "米アルトリア・グループと日本たばこ産業（JT）は16日、英たばこ大手インペリアル・ブランズに対し、1株38ポンドの現金による買収案を示しました。ロイターによると総額は364億2000万ドルで、配当を含めると1株あたり最大38.83ポンドになります。12日の36.40ポンド、15日の37.40ポンドの提案は、インペリアル側が協議に応じないまま拒否していました。\n\n両社の発表によると、買収後はJTがインペリアルの米国事業を取得する計画です。ロイターによると、40ポンド超を期待していた株主もいて、インペリアル株は16日に下落して取引を終えました。英国の買収規則により、両社は12月24日までに正式な買収提案をするかどうかを決める必要があります。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343559"
-            },
-            {
-              "name": "TipRanks",
-              "url": "https://www.tipranks.com/news/company-announcements/altria-and-jt-raise-possible-imperial-brands-cash-offer-to-38-a-share-after-two-rejections"
-            }
-          ],
-          "publishedAt": "2026-12-17T07:30:00+09:00",
-          "topics": [],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/4/1200x/img_640f86d14c24d8085470a26c2b0c81b033232.jpg",
-          "id": "2026-12-17-0745-03"
-        },
-        {
-          "title": "大韓航空がアシアナ航空を統合　アシアナは38年の運航に幕",
-          "summary": "韓国の大韓航空は17日、アシアナ航空との統合を完了しました。ソウル経済新聞によると、韓国国土交通部が16日に統合後の運航証明を最終承認し、アシアナの便名（OZ）はすべて大韓航空（KE）に切り替わりました。アシアナの最終便となった成田発仁川行きOZ1073便は16日午後10時30分に到着し、1988年から38年の歴史を終えました。\n\n統合後の大韓航空は約230機、従業員約2万8100人で、41カ国126都市に就航します。アシアナの尾翼デザインを大韓航空のものに塗り替え、カウンターやラウンジも一本化する計画です。聯合ニュースによると、統合は2020年に韓進グループがアシアナの買収で合意してから、各国の審査を経て実現しました。",
-          "sources": [
-            {
-              "name": "Seoul Economic Daily",
-              "url": "https://en.sedaily.com/business/2026/12/17/cho-won-tae-vows-korean-air-will-become-aviations-first"
-            },
-            {
-              "name": "K-VIBE（聯合ニュース）",
-              "url": "https://korean-vibe.com/article/179528841515059"
-            },
-            {
-              "name": "TRAICY",
-              "url": "https://www.traicy.com/posts/20261216396795/"
-            }
-          ],
-          "publishedAt": "2026-12-17T06:01:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "importance": 1,
-          "imageUrl": "https://www.traicy.com/wp-content/uploads/2026/12/DSC_6309.jpeg",
-          "id": "2026-12-17-0745-04"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6056,6 +5988,14 @@
   ],
   "stories": [
     {
+      "id": "security-docs-revision",
+      "title": "安保3文書の改定と非核三原則をめぐる議論",
+      "summary": "政府は18日、安全保障関連3文書を閣議決定し、2027年度からの5年間の防衛費を約66兆3000億円としました。非核三原則は堅持すると記載しました。中国外務省は改定が専守防衛から逸脱しているとして抗議し、米国務省は19日、日米同盟を強化する「前向きな一歩」だと歓迎する声明を出しました。",
+      "updatedAt": "2026-12-20T07:57:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
+    },
+    {
       "id": "hokkaido-east-quake-dec-2026",
       "title": "北海道東方沖の地震と後発地震注意情報",
       "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、7道県182市町村に25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。政府の地震調査委員会は19日に臨時会合を開き、小原一成委員長が「周辺は規模の近い地震が短期間で続発しやすい」として備えを求めました。",
@@ -6076,16 +6016,8 @@
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。19日には、逮捕された隊員らが3尉を松本駐屯地に運び込んだ際、衛生担当の隊員から病院搬送を助言されながら従わなかったことが、捜査関係者への取材で分かった。防衛省は隊員の私的活動を巡る特別防衛監察を指示している。",
       "updatedAt": "2026-12-19T21:26:00+09:00",
-      "articleCount": 3,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
-      "id": "security-docs-revision",
-      "title": "安保3文書の改定と非核三原則をめぐる議論",
-      "summary": "政府は18日、安全保障関連3文書を閣議決定し、2027年度からの5年間の防衛費を約66兆3000億円としました。非核三原則は堅持すると記載しました。中国外務省は同日、改定が専守防衛から逸脱しているとして日本に抗議し、日本大使館は中国の軍事動向に懸念を示して反論しました。",
-      "updatedAt": "2026-12-19T06:35:00+09:00",
       "articleCount": 2,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
