@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T05:40:00+09:00",
+  "updatedAt": "2026-12-20T06:15:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,36 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0615",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T06:15:03+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
+      "highlight": "ボクシング全日本新人王、輪島功一氏の孫・磯谷広太が5回TKO勝ち　祖父に続く新人王",
+      "articles": [
+        {
+          "id": "2026-12-20-0615-01",
+          "title": "ボクシング全日本新人王、輪島功一氏の孫・磯谷広太が5回TKO勝ち　祖父に続く新人王",
+          "summary": "ボクシングの第73回全日本新人王決定戦が19日、東京・後楽園ホールで行われ、スーパーライト級で元WBA、WBC世界スーパーウエルター級王者の輪島功一氏（83）の孫、磯谷広太（20＝三迫）が野上一馬（21＝本田フィットネス）に5回1分35秒TKOで勝ちました。最後は連打でレフェリーストップに追い込み、祖父に続いて全日本新人王になりました。\n\n磯谷はこれで通算7勝（2KO）1敗です。試合後は「ダメダメでした」と内容を反省しつつ、「おじいちゃん以来の全日本新人王はよかった」と話しました。父の和広トレーナーと兄の大心も取れなかった称号で、日本ランキング入りが確実になりました。所属ジムの三迫貴志会長は、次の目標に日本ユース王座を挙げています。",
+          "sources": [
+            {
+              "name": "Yahoo!ニュース（中日スポーツ）",
+              "url": "https://news.yahoo.co.jp/articles/15bcbdf8ea1403dff0908846ccf70acc3a93d1b2"
+            },
+            {
+              "name": "Yahoo!ニュース（日刊スポーツ）",
+              "url": "https://news.yahoo.co.jp/articles/54996b110b1ac965507dcc39eaa676d0c7f1f77d"
+            }
+          ],
+          "publishedAt": "2026-12-19T19:16:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0540",
       "edition": "update",
@@ -5881,151 +5911,6 @@
       ]
     },
     {
-      "id": "2026-12-17-0604",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T06:04:29+09:00",
-      "markets": "",
-      "highlight": "Google、話しながら映像と音声を理解する「Gemini Live Duplex 1」を公開",
-      "articles": [
-        {
-          "id": "2026-12-17-0604-01",
-          "importance": 1,
-          "title": "Google、話しながら映像と音声を理解する「Gemini Live Duplex 1」を公開",
-          "summary": "米Googleは米国時間16日、音声と映像を受け取りながら同時に話せるAIモデル「Gemini Live Duplex 1」を発表した。従来のように発言が終わるのを待つ必要がなく、AIが回答中でも、ユーザーが話しかけたりカメラに映すものを変えたりすると反応できる。\n\n同社は音声アシスタント向けの「Gemini Live 1」も発表し、会話を続けながら裏で作業を進められるようにした。両モデルはGoogle AI Studioと開発者向けAPIで利用でき、スマートフォンのGeminiアプリには後者を順次導入する。\n\n資料写真：英ロンドンのGoogle・DeepMindが入居していた建物（Gciriani／CC BY-SA 4.0、加工なし）。",
-          "publishedAt": "2026-12-17T05:00:00+09:00",
-          "topics": [
-            "tech",
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Google-Deep_Mind_headquarters_in_London%2C_6_Pancras_Square.jpg",
-          "sources": [
-            {
-              "name": "Google",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-            },
-            {
-              "name": "9to5Google",
-              "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/?extended-comments=1"
-            },
-            {
-              "name": "資料写真・ライセンス",
-              "url": "https://commons.wikimedia.org/wiki/File:Google-Deep_Mind_headquarters_in_London,_6_Pancras_Square.jpg"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-17-0604-02",
-          "importance": 1,
-          "title": "Google HomeのGemini、返答を短くできる設定を追加",
-          "summary": "米Googleは米国時間16日、家庭用音声アシスタント「Gemini for Home」の先行提供版に、返答を短くする設定を順次追加すると発表した。Google Homeアプリで短い返答を選ぶと、自宅に登録したスピーカーとスマートディスプレイにまとめて適用される。\n\n今後数週間で、スマートディスプレイ上の写真を全画面で表示したり、複数の画像から声で選んだりできるようにもする。スポーツの試合予定や途中経過、株価の時間外取引価格なども画面で確認しやすくなる。\n\n資料写真：Google Nest Hub Max（2023年撮影、KKPCW〈Kyu3〉／CC BY-SA 4.0、加工なし）。",
-          "publishedAt": "2026-12-17T05:10:50+09:00",
-          "topics": [
-            "tech",
-            "ai",
-            "software"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Google_Nest_Hub_MAX.jpg",
-          "sources": [
-            {
-              "name": "Google Homeヘルプ",
-              "url": "https://support.google.com/googlehome/answer/15962877"
-            },
-            {
-              "name": "Android Authority",
-              "url": "https://www.androidauthority.com/google-home-smart-display-dec-update-3747361/"
-            },
-            {
-              "name": "資料写真・ライセンス",
-              "url": "https://commons.wikimedia.org/wiki/File:Google_Nest_Hub_MAX.jpg"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-17-0604-03",
-          "importance": 1,
-          "title": "ロボット向けAIのPhysical Intelligence、約15億ドルを調達と米報道",
-          "summary": "ロボット向けAIを開発する米Physical Intelligenceが、約15億ドルを調達したと米フォーブスとロイターが米国時間16日、関係者の話として報じた。既存投資家のAvenirとLux Capitalが主導し、評価額は206億ドルになったという。フォーブスによると、同社の今年前半の評価額は115億ドルだった。\n\n同社は同日、調理や組み立てのような複数工程の作業をロボットに行わせる新モデル「π1」を別途発表した。ロイターによれば、今回の調達で同社の累計調達額は35億ドルを超えた。",
-          "publishedAt": "2026-12-17T04:04:00+09:00",
-          "topics": [
-            "tech",
-            "ai",
-            "startups"
-          ],
-          "storyId": "physical-intelligence-robotics-ai",
-          "sources": [
-            {
-              "name": "フォーブス",
-              "url": "https://tollbit.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0545",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T05:45:00+09:00",
-      "markets": "16日のニューヨーク市場ではドル指数が一時106.24と今回の上昇局面の高値をつけ、ビットコインは一時4万3000ドルを割り込みました。",
-      "highlight": "ベセント米財務長官、FRBは「バックミラーを見過ぎ」と過度な引き締めをけん制",
-      "articles": [
-        {
-          "title": "ベセント米財務長官、FRBは「バックミラーを見過ぎ」　過度な利上げをけん制",
-          "summary": "ベセント米財務長官は16日、フロリダ州のイベントで講演し、連邦準備理事会（FRB）は過去のインフレを重視し過ぎて足元の状況を見ていないと述べ、利上げで過度に引き締めないよう望むと語りました。米暗号資産メディアのCoinDeskによると、長官は「バックミラーを見過ぎている」と表現し、自動車や住宅など金利に敏感な分野はすでに減速していると指摘しました。\n\nロイターによると、長官はAIの急速な発展に伴う債務などの金融安定リスクは懸念していないとし、AIを使ったサイバー攻撃の大半は中国製のモデルによるものだとの認識も示しました。今年の米経済成長率は3％になるとの見通しも述べました。CoinDeskによると、同じ日にはドル指数が今回の上昇局面の高値をつけ、ビットコインは一時4万3000ドルを割り込みました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343546"
-            },
-            {
-              "name": "CoinDesk",
-              "url": "https://www.coindesk.com/tech/2026/12/16/live-updates-bitcoin-re-testing-lows-as-stocks-and-u-s-dollar-surge"
-            }
-          ],
-          "publishedAt": "2026-12-17T05:09:00+09:00",
-          "topics": [
-            "rates_fx",
-            "us",
-            "ai"
-          ],
-          "importance": 1,
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/0/1200x/img_f0b7bad7bf6b99663a7a9b32fce59b3249487.jpg",
-          "id": "2026-12-17-0545-01"
-        },
-        {
-          "title": "エルドアン大統領、S400の扱いでインドネシア・ロシアと協議と表明　F35復帰へ米国との対立解消狙う",
-          "summary": "トルコのエルドアン大統領は、ロシアから導入した地対空ミサイルシステム「S400」について、インドネシアと接触してきたことを明らかにしました。トルコのヒュリエト・デイリー・ニュースによると、マイアミでのG20首脳会議からの帰りの機内で記者団に語り、ロシアとも緊密に協議しており、関係するすべての当事者の理解のもとで解決したいと述べました。売却が決まったかどうかは明らかにしていません。\n\nロイターによると、インドネシア政府は取得の計画はないとしています。トルコはS400の購入で米国の制裁を受け、最新鋭戦闘機F35の計画から外されました。米国の法律は、トルコがS400を保有する間はF35の売却を禁じています。エルドアン氏は、トランプ米大統領が15日に対立は解決したと述べたことを歓迎し、F35計画への復帰に向けた政治的な意思が高まっているとの考えを示しました。当初の契約では、S400を第三国に移すにはロシアの同意が必要とされています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343545"
-            },
-            {
-              "name": "Hürriyet Daily News",
-              "url": "https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:28:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy",
-            "us"
-          ],
-          "importance": 1,
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/d/a/1200x/img_da173bd72dc8ae4f6979179126416ccf41550.jpg",
-          "id": "2026-12-17-0545-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6298,13 +6183,6 @@
       "updatedAt": "2026-12-17T16:10:00+09:00",
       "articleCount": 1,
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
-    },
-    {
-      "id": "physical-intelligence-robotics-ai",
-      "title": "Physical IntelligenceのロボットAI",
-      "summary": "米Physical Intelligenceは、家事や組み立てなど複数工程を扱うロボット向けAI「π1」を発表した。米フォーブスとロイターは、同社が約15億ドルを調達したと報じた。",
-      "updatedAt": "2026-12-17T04:04:00+09:00",
-      "articleCount": 1
     }
   ]
 }
