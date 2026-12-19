@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T21:40:00+09:00",
+  "updatedAt": "2026-12-19T22:01:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,47 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-2201",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T22:01:27+09:00",
+      "markets": "",
+      "highlight": "GMOのレンタルサーバー、Web表示の復旧が95％に　次回報告は20日午前2時",
+      "articles": [
+        {
+          "id": "2026-12-19-2201-01",
+          "title": "GMOのレンタルサーバー、Web表示の復旧が95％に　次回報告は20日午前2時",
+          "summary": "GMOインターネットは19日午後10時時点で、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が95％になったと発表しました。同日午後6時の90％から5ポイント上がりました。\n\n両サービスは不正アクセスを受けてWeb表示を停止し、17日午前8時から順次再開しています。再開したサーバーの利用者にはメールで通知しており、再開後も正常に表示されない一部のサイトには順次対応しています。次の進捗報告は20日午前2時の予定です。",
+          "sources": [
+            {
+              "name": "GMOインターネット（22時の公式報告）",
+              "url": "https://internet.gmo/info/news/6/"
+            },
+            {
+              "name": "お名前.com レンタルサーバー（利用者向け告知）",
+              "url": "https://www.onamae.com/news/article/11718"
+            },
+            {
+              "name": "ASCII.jp（復旧開始の報道）",
+              "url": "https://ascii.jp/elem/000/004/461/4461722/"
+            }
+          ],
+          "publishedAt": "2026-12-19T22:00:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1,
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "imageCredit": {
+            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-19-2140",
       "edition": "update",
@@ -6512,86 +6553,6 @@
       ]
     },
     {
-      "id": "2026-12-16-2140",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T21:40:00+09:00",
-      "markets": "日経平均は165円安の5万8033円で取引を終えました。米株価指数先物は日本時間16日夜の時点で上昇しています（ロイター）。",
-      "highlight": "りそな銀行、振込先の口座情報が最大約3万件漏えいの可能性　管理組合向けサービスに不正アクセス",
-      "articles": [
-        {
-          "title": "りそな銀行、振込先の口座情報が最大約3万件漏えいの可能性　管理組合向けサービスに不正アクセス",
-          "summary": "りそな銀行は16日、マンション管理会社や管理組合向けの支払いサービス「りそな振込承認サービス」が不正アクセスを受け、振込先の口座情報が最大で約3万件漏えいした可能性があると発表しました。共同通信によると、金融機関名や口座番号、支払金額などが流出したおそれがあります。NHKは、管理組合の担当者の氏名なども含まれる可能性があると伝えています。\n\n同行は、銀行本体のシステムへの影響はなく、不正送金などの二次被害は確認されていないとしています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92678"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/economics/2026/12/16/0021143118.shtml"
-            },
-            {
-              "name": "OANDA（共同）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121601001969/"
-            }
-          ],
-          "publishedAt": "2026-12-16T19:24:00+09:00",
-          "topics": [
-            "security",
-            "real_estate",
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92678/20261216de92678_E0000282708_1_l.jpg",
-          "id": "2026-12-16-2140-01"
-        },
-        {
-          "title": "首都直下地震の都内死者、最大約5100人に　東京都が再推計、2022年想定から17％減",
-          "summary": "東京都は16日、首都直下地震の被害想定について、防災対策の進み具合を反映して数値を計算し直した結果を公表しました。都心南部直下の地震で都内の死者が最も多くなるケースは約5100人で、2022年に公表した約6100人から17.2％減りました。建物の全壊・焼失棟数は約19万4000棟から約15万3000棟へ21.5％減り、負傷者は約8万8000人と約5400人減りました。共同通信によると、耐火性の高い住宅が増えたことなど火災対策の効果が大きいとしています。\n\n都は帰宅困難者数や避難者数、ライフラインの被害について来年3月に中間取りまとめを示し、被害想定全体は2029年度に見直す予定です。",
-          "sources": [
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17138741"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/national/2026/12/16/0021143028.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-16T20:04:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2,
-          "imageUrl": "https://i.daily.jp/society/national/2026/12/16/Images/f_21143052.jpg",
-          "id": "2026-12-16-2140-02"
-        },
-        {
-          "title": "能登半島地震の災害関連死、石川で新たに6人認定へ　死者は770人の見通し",
-          "summary": "石川県は16日、2024年の能登半島地震の災害関連死を審査する会合で、新たに6人を認定するよう答申が出たと発表しました。輪島市が3人、珠洲市が2人、能登町が1人で、各市町が近く正式に認定します。この日は5市町の14人を審査し、7人は認めず、1人は審査を続けます。\n\n共同通信によると、認定されると関連死は新潟・富山両県の14人を含め計542人となり、建物の倒壊などによる直接死228人と合わせた死者は770人になる見通しです。関連死が死者全体の7割以上を占めています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92702"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/national/2026/12/16/0021143122.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-16T19:34:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92702/20261216de92702_E0000282790_1_l.jpg",
-          "id": "2026-12-16-2140-03"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6796,10 +6757,10 @@
     {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午後2時時点の復旧進捗は90％で、一部サイトの表示不具合に対応しています。",
+      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午後10時時点の復旧進捗は95％で、再開後も一部のサイトで続く表示不具合に対応しています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-19T14:00:00+09:00",
-      "articleCount": 9
+      "updatedAt": "2026-12-19T22:00:00+09:00",
+      "articleCount": 10
     },
     {
       "id": "security-docs-revision",
