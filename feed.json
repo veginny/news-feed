@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T22:01:27+09:00",
+  "updatedAt": "2026-12-19T22:50:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,38 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-2250",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T22:50:00+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
+      "highlight": "ルーマニア大統領、黒海の商船3隻への無人機攻撃は「ロシアによるもの」　クリミアから発射と主張",
+      "articles": [
+        {
+          "title": "ルーマニア大統領、黒海の商船3隻への無人機攻撃は「ロシアによるもの」　クリミアから発射と主張",
+          "summary": "ルーマニアのダン大統領は19日、ブカレストの内務省で開かれた黒海情勢に関する安全保障会合の後、18日に同国東部スリナ付近で商船3隻が無人機の攻撃を受けた件について「疑いなくロシアの無人機だ」と述べ、クリミア半島から発射されたと主張しました。根拠として無人機の飛行経路を挙げ、こうした事案は今年の夏以降目立って増えていると説明しました。\n\nロイター通信によると、3隻のうち2隻はルーマニア領海内で被弾し、火災は消し止められ乗員にけがはありませんでした。領海の約1海里外で攻撃された1隻では船長が行方不明になり、乗組員1人がけがをしました。スリナ運河は黒海とドナウ川を結ぶウクライナの穀物などの主な輸出ルートで、10月以降ルーマニアとブルガリアの沖合で18隻が被弾しています。ロシアはNATO加盟国を狙ったことを否定し、18日には黒海の緊張を高めているのはウクライナだと非難しました。",
+          "sources": [
+            {
+              "name": "The Star（ロイター）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea"
+            },
+            {
+              "name": "Radio România Constanța（アジェルプレス）",
+              "url": "https://www.radioconstanta.ro/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-navele-comerciale-in-apropiere-de-sulina-sunt-rusesti-dovada-este-traiectoria-lor/"
+            }
+          ],
+          "publishedAt": "2026-12-19T19:51:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/19/4270558.jpg",
+          "id": "2026-12-19-2250-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-2201",
       "edition": "update",
@@ -6377,177 +6409,6 @@
             }
           ],
           "id": "2026-12-16-2300-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-2241",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T22:41:13+09:00",
-      "markets": "日経平均は16日、165円安の5万8033円で取引を終えました。",
-      "highlight": "パーク24に個人情報保護委が指導　タイムズカーなど約679万人分が漏えい",
-      "articles": [
-        {
-          "title": "パーク24に個人情報保護委が指導　タイムズカーなど約679万人分が漏えい",
-          "summary": "個人情報保護委員会は16日、駐車場大手のパーク24と子会社のタイムズモビリティに対し、個人情報保護法に基づく指導を行いました。2026年9月ごろ、カーシェア「タイムズカー」などのWebシステムがサポートの切れたフレームワークの脆弱性を突かれて不正アクセスを受け、約679万人分の個人情報が漏えいしました。このうち約236万件は運転免許証などの本人確認書類の画像でした。\n\n委員会は、パーク24が2022年ごろには脆弱性を把握しながら代わりの対策を取らず、経営層にも報告していなかったと指摘しました。タイムズモビリティが退会者の本人確認書類の画像を退会後も7年間保存していた点も問題視しています。パーク24の西川光一社長は同日初めて取材に応じて「責任を感じている」と謝罪し、画像はなりすまし防止のために保存していたが、今は確認後すぐに削除していると説明しました。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59059"
-            },
-            {
-              "name": "個人情報保護委員会",
-              "url": "https://www.ppc.go.jp/news/press/2026/261216_houdou"
-            }
-          ],
-          "publishedAt": "2026-12-16T19:50:00+09:00",
-          "topics": [
-            "security",
-            "mobility",
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/a/a/1200wm/img_aa377036b004f03ecc03478af760dfb131824.jpg",
-          "id": "2026-12-16-2241-01"
-        },
-        {
-          "title": "米CFO調査、2027年の値上げ見通しは平均4.4%　今年の6%から縮小",
-          "summary": "米デューク大学とアトランタ、リッチモンド両連銀が16日に公表した企業の最高財務責任者（CFO）調査で、2027年の自社製品の値上げ率の見通しは平均4.4%となり、2026年の6.0%から縮小しました。調査は11月2日から20日に約450人のCFOを対象に行われ、来年の単位コストの上昇見込みも平均4.4%でした。\n\n約85%がエネルギー費の上昇に直面し、約6割がその一部または全部を利益を削って吸収したと答えました。今後1年の米国の実質成長率の見通しは2.1%と前回の1.9%から上向きました。ロイターは、物価上昇率がFRBの目標を5年半以上上回り続けていると伝えており、調査を率いるデューク大のジョン・グラハム教授は、政策金利の引き上げが需要を冷やすおそれがあると指摘しました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343528"
-            },
-            {
-              "name": "リッチモンド連銀",
-              "url": "https://www.richmondfed.org/research/national_economy/cfo_survey/data_and_results/2026/20261216_data_and_results"
-            }
-          ],
-          "publishedAt": "2026-12-16T21:35:00+09:00",
-          "topics": [
-            "us",
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/a/1200x/img_0af0ba845ea70aa59df9d506d53362c880800.jpg",
-          "id": "2026-12-16-2241-02"
-        },
-        {
-          "title": "J1延期分、2位柏と3位町田がともに敗れる　首位FC東京との差は縮まらず",
-          "summary": "サッカーJ1は16日、延期されていた第16節の2試合が行われ、2位の柏レイソルと3位のFC町田ゼルビアがいずれも0対1で敗れました。両チームとも首位のFC東京との差を詰めることはできませんでした。\n\n町田は鹿島アントラーズと対戦し、後半22分に途中出場のレオ・セアラ選手に決勝点を許して、11試合ぶりに敗れました。鹿島は6試合ぶりの勝利です。柏はパナソニックスタジアム吹田でガンバ大阪と対戦し、後半28分にデニス・ヒュメット選手に決勝点を奪われました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92728"
-            },
-            {
-              "name": "サッカーキング（マイナビニュース）",
-              "url": "https://news.mynavi.jp/article/20261216-5556223/"
-            },
-            {
-              "name": "ガンバ大阪",
-              "url": "https://www.gamba-osaka.net/c/game/2627/1050.html"
-            }
-          ],
-          "publishedAt": "2026-12-16T22:08:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 1,
-          "imageUrl": "https://news.mynavi.jp/article/20261216-5556223/index_images/index.jpg",
-          "id": "2026-12-16-2241-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-2206",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T22:06:13+09:00",
-      "markets": "",
-      "highlight": "米5州、OpenAIなどAI大手8社を提訴　独立した安全審査を要求",
-      "articles": [
-        {
-          "title": "米5州、OpenAIなどAI大手8社を提訴　独立した安全審査を要求",
-          "summary": "米ロードアイランド州やケンタッキー州など5州の司法長官は16日、OpenAI、Anthropic、グーグル、DeepSeekなど米中のAI企業8社をロードアイランド州の連邦地裁に提訴した。州側は、先端AIの開発や公開の進め方が子どもや公共の安全を脅かしていると主張した。\n\n訴状によると、州側は損害賠償ではなく、独立した専門家による安全性の監督なしに高リスクなAIモデルを開発・公開することを差し止めるよう求めている。裁判所が差し止めを命じたわけではなく、今後は州側の請求に対する裁判所の判断が焦点となる。\n\nロードアイランド州プロビデンスの連邦地裁の資料写真（2017年2月）：Kenneth Zirkel／CC BY-SA 4.0（加工なし）",
-          "publishedAt": "2026-12-16T21:47:23+09:00",
-          "topics": [
-            "ai",
-            "politics",
-            "tech"
-          ],
-          "storyId": "us-states-frontier-ai-safety-suit",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Federal_Building_%28Providence%2C_Rhode_Island%29_2017.jpg",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/"
-            },
-            {
-              "name": "ワシントン・ポスト",
-              "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/"
-            },
-            {
-              "name": "写真：Kenneth Zirkel／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Federal_Building_(Providence,_Rhode_Island)_2017.jpg"
-            }
-          ],
-          "id": "2026-12-16-2206-01",
-          "importance": 1
-        },
-        {
-          "title": "Meta、米国の10代向け保護策を導入開始　2月にSNS利用を1日2時間へ",
-          "summary": "米Metaが、米国の10代の利用者向けにInstagramとFacebookの保護策を段階的に導入し始めたと、米メディアAxiosが16日に報じた。8月に米国の州・地域など52の司法長官と結んだ和解に基づく措置で、Metaは子どもの精神的な健康やプライバシーを害したとする主張を否定している。\n\n報道によると、2027年2月には両サービスを合計して1日2時間とする利用上限を標準設定にする。和解には深夜の利用を制限し、保護者が利用を管理する仕組みも強化する内容が含まれる。\n\nカリフォルニア州メンロパークのMeta本社キャンパスの資料写真（2019年9月）：Pi.1415926535／CC BY-SA 4.0（加工なし）",
-          "publishedAt": "2026-12-16T19:00:06+09:00",
-          "topics": [
-            "software",
-            "society",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Aerial_view_of_Facebook_campus_in_Menlo_Park%2C_September_2019.JPG",
-          "sources": [
-            {
-              "name": "Axios（Yahoo Finance掲載）",
-              "url": "https://finance.yahoo.com/media-advertising/articles/meta-just-launched-teen-safety-100006506.html"
-            },
-            {
-              "name": "和解文書（ペンシルベニア州司法長官）",
-              "url": "https://www.attorneygeneral.gov/wp-content/uploads/2026-08-26-META-23-05448-ECF-572-1-Exhibit-1-MDL-Consent-Judgment-FINAL-Settlment-Agreement-Fully-Executed.pdf"
-            },
-            {
-              "name": "写真：Pi.1415926535／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Facebook_campus_in_Menlo_Park,_September_2019.JPG"
-            }
-          ],
-          "id": "2026-12-16-2206-02",
-          "importance": 1
-        },
-        {
-          "title": "AI向けデータ保護のCyera、10億ドル調達　評価額200億ドル",
-          "summary": "企業向けセキュリティーを手がけるCyeraは16日、シリーズHの資金調達で10億ドルを集め、企業評価額が200億ドルになったと明らかにした。ロイターによると、投資会社Cyberstartsが主導し、BlackstoneやGoldman Sachs Alternativesなども参加した。\n\n同社は、企業の機密データの所在を把握し、従業員やAIエージェントがその情報にアクセスできる範囲を管理する製品を提供している。調達資金は製品開発や海外展開、買収に充てる方針だ。",
-          "publishedAt": "2026-12-16T20:30:00+09:00",
-          "topics": [
-            "security",
-            "ai",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/cybersecurity-company-cyera-valued-20-billion-latest-funding-round-2026-12-16/"
-            },
-            {
-              "name": "Forbes",
-              "url": "https://tollbit.forbes.com/sites/rashishrivastava/2026/12/16/meet-the-new-billionaires-guarding-corporate-secrets-from-ai/"
-            },
-            {
-              "name": "CTech",
-              "url": "https://www.calcalistech.com/ctechnews/article/r1uhtklzme"
-            }
-          ],
-          "id": "2026-12-16-2206-03",
           "importance": 1
         }
       ]
