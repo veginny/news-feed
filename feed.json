@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:40:00+09:00",
+  "updatedAt": "2026-12-19T16:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,81 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T16:40:00+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。",
+      "highlight": "トーハンの書籍通販サイト「e-hon」、会員約300万人の情報漏えいのおそれ",
+      "articles": [
+        {
+          "title": "トーハンの書籍通販サイト「e-hon」に不正アクセス　会員約300万人の情報漏えいのおそれ",
+          "summary": "出版取次大手のトーハンは、運営する書籍通販サイト「全国書店ネットワークe-hon」のサーバーが第三者の不正アクセスを受け、会員約300万人の個人情報が外部に漏えいした可能性があると発表しました。対象となる可能性がある情報は、氏名、住所、電話番号、生年月日、性別、メールアドレス、ログイン用パスワードで、クレジットカード番号は保持していないため含まれないとしています。\n\n同社によると、不正アクセスがあった、または影響が出た可能性がある期間は12月14日午前10時8分から午後0時16分までで、会員情報が書き出された痕跡が見つかりました。サイトは15日から停止しており、再開は安全性を確認してから案内するとしています。同社は個人情報保護委員会に報告して警察に相談しており、ほかのサービスで同じパスワードを使っている人に変更を、同社や配送業者を装った不審な連絡に注意するよう呼びかけています。",
+          "sources": [
+            {
+              "name": "トーハン（発表）",
+              "url": "https://www.tohan.jp/news/20261218_20093/"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94297"
+            }
+          ],
+          "publishedAt": "2026-12-19T16:23:00+09:00",
+          "topics": [
+            "security",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94297/20261219de94297_E0000147912_1_l.jpg",
+          "id": "2026-12-19-1640-01"
+        },
+        {
+          "title": "エクアドル西部で洪水、少なくとも11人死亡　エルニーニョに伴う大雨",
+          "summary": "南米エクアドル西部のマナビ県で18日、エルニーニョ現象に伴う大雨による洪水や土砂災害が起き、当局の暫定集計で少なくとも11人が死亡しました。国家リスク管理事務局のロサノ長官によると、死者はサンビセンテで9人、港湾都市マンタで2人です。行方不明者はAFP通信が12人、地元紙エル・ウニベルソが当局者の話として17人と伝えており、いずれもサンビセンテに集中しています。\n\nサンビセンテでは消防や警察、軍の約150人が捜索にあたっていますが、消防当局は天候のため捜索を19日に持ち越すとしました。エクアドルでは13日に全土に非常事態が宣言されており、当局によると8月29日以降、エルニーニョに関連した死者は74人に上ります。世界気象機関（WMO）は、今年のエルニーニョを1950年に近代的な観測が始まって以来最も強いとしています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668197"
+            },
+            {
+              "name": "El Universo",
+              "url": "https://www.eluniverso.com/comunidad/ecuador/manabi-suma-11-fallecidos-y-continua-la-busqueda-de-17-desaparecidos-en-san-vicente-nota/"
+            }
+          ],
+          "publishedAt": "2026-12-19T15:39:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/f/7/1620wm/img_f70f312972743d3825cb9217052c6c4f112743.jpg",
+          "id": "2026-12-19-1640-02"
+        },
+        {
+          "title": "中国で映画「デューン」最新作の先行上映が中止　ダライ・ラマに着想の衣装が影響か",
+          "summary": "中国の北京や深センなどの映画館で、ドゥニ・ビルヌーブ監督の映画「デューン 砂の惑星PART3」の今週末の先行上映が相次いで中止されました。北京の中国電影博物館は19〜20日の上映を取りやめてチケットを払い戻すと告知しましたが、理由は示していません。\n\n衣装デザイナーのジャクリーン・ウェスト氏は11日公開の米ファッション誌のインタビューで、主演のティモシー・シャラメさんが着るローブの一つがダライ・ラマの衣服に着想を得たと話していました。米ハリウッド・リポーター誌は匿名の関係者の話として、当局が国内の映画館に「越えてはならない一線」を越えたと伝えたと報じています。中国はダライ・ラマを「分離主義者」としています。中国での一般公開は12月31日の予定で、チケットの販売は続いていますが、予定どおり公開されるかは公式に示されていません。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668196"
+            },
+            {
+              "name": "SBS News",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008900782"
+            }
+          ],
+          "publishedAt": "2026-12-19T15:35:00+09:00",
+          "topics": [
+            "culture",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/b/5/1620wm/img_b582fe0c9c99f7553e9ac3909f979a2e123326.jpg",
+          "id": "2026-12-19-1640-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1540",
       "edition": "update",
@@ -7049,190 +7124,6 @@
       ]
     },
     {
-      "id": "2026-12-16-1600",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T16:00:00+09:00",
-      "markets": "",
-      "highlight": "日経平均は165円安の5万8033円　朝の1394円安から下げ幅縮小",
-      "articles": [
-        {
-          "title": "日経平均は165円安の5万8033円　朝の1394円安から下げ幅縮小",
-          "topics": [
-            "stocks"
-          ],
-          "storyId": "markets-ai-funding-fed-hikes",
-          "publishedAt": "2026-12-16T15:30:00+09:00",
-          "summary": "16日の東京株式市場で、日経平均株価の終値は前日比165円10銭安の5万8033円11銭だった。朝方には5万6803円63銭まで下げ、下げ幅が1394円を超えた。\n\n海外ではAI関連株の先行きや米国の追加利上げへの警戒から、アジア株にも売りが広がった。日経平均は午後に一時プラスに転じたものの、終値では前日を0.28％下回った。\n\n東京証券取引所の資料写真：Lombroso／CC BY-SA 4.0（加工なし）",
-          "id": "2026-12-16-1600-01",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tokyo_Stock_Exchange_Main_Building%2C_at_Nihonbashi-Kabutocho%2C_Chuo%2C_Tokyo_%282019-01-02%29_01.jpg",
-          "sources": [
-            {
-              "name": "日本経済新聞社（日経平均プロフィル）",
-              "url": "https://indexes.nikkei.co.jp/nkave/index/profile?idx=nk225"
-            },
-            {
-              "name": "ロイター（Euronext配信）",
-              "url": "https://live.euronext.com/en/financial-news/asian-stocks-struggle-worries-over-ai-trade-us-rate-hikes-weigh"
-            },
-            {
-              "name": "東京証券取引所の資料写真：Lombroso／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_Main_Building%2C_at_Nihonbashi-Kabutocho%2C_Chuo%2C_Tokyo_%282019-01-02%29_01.jpg"
-            }
-          ]
-        },
-        {
-          "title": "HSBC、中国・交通銀行株の会計処理変更で自己資本85億ドル減へ",
-          "topics": [
-            "stocks",
-            "china"
-          ],
-          "publishedAt": "2026-12-16T13:37:00+09:00",
-          "summary": "英金融大手HSBCは16日、中国の交通銀行への出資について、2027年1月1日から時価を反映する公正価値で評価すると発表した。同社の試算では、9月末時点の数値を基にした場合、連結ベースの株主資本は85億ドル減る。\n\n従来の減損とは異なり、減額は損益計算書を通さず、貸借対照表の資本に直接反映する。HSBCは、自己資本比率への影響は限定的で、2027年と2028年の配当や現在の財務目標は変更しないとしている。\n\nロンドンのHSBC拠点の資料写真：TraumaTractor／CC BY-SA 4.0（加工なし）",
-          "id": "2026-12-16-1600-02",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/8-Canada-Square.jpg",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/finance/hsbc-write-down-85-billion-equity-change-bocom-accounting-2026-12-16/"
-            },
-            {
-              "name": "経済通（ET Net）",
-              "url": "https://mpf.etnet.com.hk/www/eng/news/news-article.php?ad_step=2&category=push&newsid=20261216500&section=categorized"
-            },
-            {
-              "name": "ロンドンのHSBC拠点の資料写真：TraumaTractor／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:8-Canada-Square.jpg"
-            }
-          ]
-        },
-        {
-          "title": "週刊新潮のコラム巡る訴訟、筆者と書籍出版社に55万円の賠償命令",
-          "topics": [
-            "society",
-            "culture"
-          ],
-          "publishedAt": "2026-12-16T13:18:35+09:00",
-          "summary": "東京地裁は16日、週刊新潮に掲載されたコラムをめぐる訴訟で、執筆者の高山正之氏と、コラムを収録した書籍の出版社ワックに計55万円の賠償を命じた。作家の深沢潮氏は、2025年7月のコラムでペンネームの使用を否定する内容などを書かれ、名誉感情を侵害されたとして計660万円を求めていた。\n\n高山氏とワック側は、侮辱には当たらないと反論していた。週刊新潮の発行元の新潮社は掲載を謝罪して連載を終了しており、今回の訴訟の被告には含まれていない。\n\n東京地裁などが入る庁舎の資料写真：Kakidai／CC BY-SA 4.0（加工なし）",
-          "id": "2026-12-16-1600-03",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Tokyo_Court_Complex_Building.jpg",
-          "sources": [
-            {
-              "name": "毎日新聞",
-              "url": "https://home.kingsoft.jp/amp/news/news/mainichi/20261215k0000m040282000c"
-            },
-            {
-              "name": "共同通信（提訴時の報道）",
-              "url": "https://news.jp/i/1386984712230912573"
-            },
-            {
-              "name": "東京地裁などが入る庁舎の資料写真：Kakidai／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Court_Complex_Building.jpg"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1542",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T15:42:00+09:00",
-      "markets": "日経平均は165円安の5万8033円で取引を終え、TOPIXは0.99%安。ドル円は午後3時時点で162円付近。",
-      "highlight": "立憲民主党の小沢氏グループ5人が離党届提出へ、年内に新党目指す",
-      "articles": [
-        {
-          "title": "立憲民主党の小沢氏グループ5人、離党届提出へ　年内の新党結成目指す",
-          "summary": "立憲民主党の小沢一郎氏に近い議員グループ「一清会」の参院議員5人が、16日に離党届を出す方向になった。羽田次郎、森裕子、青木愛、木戸口英司、横沢高徳の各氏で、年内の新党結成を目指す。衆院会派「民主改革の会」の議員も加わる見通しで、党首には羽田氏を充てる案が出ている。\n\n国会議員5人以上がそろえば、政党としての法律上の要件を満たす。共同通信によると、グループの現職は6人で、羽田氏の父は元首相の羽田孜氏。離党届が受理されるかどうかや、立憲民主党執行部の対応が今後の焦点になる。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59013"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/politics/2026/12/16/0021141424.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-16T14:35:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 1,
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/f/8/1200wm/img_f8292451dd3ee0dc5d1034f535de366238179.jpg",
-          "id": "2026-12-16-1542-01"
-        },
-        {
-          "title": "三菱重工に公正取引委員会が勧告　航空機部品の下請け36社に型など5447点を無償で保管させる",
-          "summary": "公正取引委員会は16日、三菱重工業が下請け事業者に治具や金型などを無償で保管させていたのは下請法（当時）に違反するとして、再発防止を勧告した。公取委によると、三菱重工は航空機の胴体や主翼の部品の製造を委託していた36社に対し、長期間発注しないまま、治具、ブロック、金型、工具、補助材料の計5447点を保管させ、保管にかかる費用を払っていなかった。期間は遅くとも2025年3月1日から2026年9月28日まで。\n\n三菱重工はすでに36社に計1億8246万4630円を支払い、受けた不利益の全額を補ったという。公取委は、同じことを繰り返さないことを取締役会の決議で確認し、社員や取引先に周知するよう求めた。",
-          "sources": [
-            {
-              "name": "公正取引委員会",
-              "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261216_mhi.html"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92393"
-            }
-          ],
-          "publishedAt": "2026-12-16T15:30:00+09:00",
-          "topics": [],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92393/20261216de92393_E0000280543_1_l.jpg",
-          "id": "2026-12-16-1542-02"
-        },
-        {
-          "title": "火星探査機MMXの8K・4Kカメラ、初めて火星を撮影　JAXAとNHKが画像を公開",
-          "summary": "宇宙航空研究開発機構（JAXA）とNHKは16日、火星衛星探査機「MMX」に積んだ8Kと4Kのスーパーハイビジョンカメラが、初めて火星を撮影したと発表した。撮影は日本時間11月26日で、MMXは地球から約960万キロ、火星から約1億7000万キロの位置にいた。8Kカメラはプレアデス星団やヒアデス星団、アルデバラン、天王星を、4Kカメラは赤く光る火星と木星、レグルスをとらえた。\n\n公開された画像は迷光やゆがみの補正をしていない撮影したままのもの。MMXは10月20日にH3ロケット10号機で打ち上げられ、2027年度から2030年度にかけて火星の周りで観測し、衛星フォボスから10グラム以上の砂を採って2031年度に地球へ持ち帰る計画だ。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92232"
-            },
-            {
-              "name": "テクノエッジ",
-              "url": "https://www.techno-edge.net/article/2026/12/16/6036.html"
-            },
-            {
-              "name": "電波新聞",
-              "url": "https://www.dempa-times.co.jp/broadcast/63447/"
-            }
-          ],
-          "publishedAt": "2026-12-16T13:47:00+09:00",
-          "topics": [
-            "space",
-            "science",
-            "tech"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92232/20261216de92232_E0000280351_1_l.jpg",
-          "id": "2026-12-16-1542-03"
-        },
-        {
-          "title": "インドの12月総合PMI速報値は58.2、7カ月ぶり高水準　製造業は10カ月ぶりの高さ",
-          "summary": "S&Pグローバルが16日発表した12月のHSBCインド総合購買担当者景気指数（PMI）速報値は58.2と、11月の56.6から上昇し、7カ月ぶりの高水準になった。ロイターがまとめた市場予想の中央値56.5も上回った。サービス業は57.6（11月56.0）、製造業は56.5（同55.7）で、製造業は10カ月ぶりの高さとなった。\n\nHSBCのエコノミスト、プランジュル・バンダリ氏は、国内の需要が伸びをけん引したとしている。一方で、先行きについての企業の信頼感は5カ月ぶりの低さに下がった。PMIは50を上回ると景気の拡大を示す。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343470"
-            },
-            {
-              "name": "Free Press Journal",
-              "url": "https://www.freepressjournal.in/business/indias-flash-composite-pmi-rises-to-582-in-dec-as-manufacturing-services-activity-accelerate"
-            }
-          ],
-          "publishedAt": "2026-12-16T14:59:00+09:00",
-          "topics": [],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/5/1200x/img_7564a1e91078502eb06bc7c04165a041127545.jpg",
-          "id": "2026-12-16-1542-04"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7455,7 +7346,7 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
       "updatedAt": "2026-12-19T06:00:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
