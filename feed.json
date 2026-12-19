@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T03:15:53+09:00",
+  "updatedAt": "2026-12-20T03:37:46+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0337",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T03:37:46+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが600ドル高と3日続伸しました。",
+      "highlight": "フランスで物価高への抗議デモ、全国で7万3000人　370人拘束、パリなど中心部の行進禁止",
+      "articles": [
+        {
+          "title": "フランスで物価高への抗議デモ、全国で7万3000人　370人拘束、パリなど中心部の行進禁止",
+          "summary": "フランスで19日、物価高に抗議するデモが各地で行われ、内務省によると全国で約7万3000人、うちパリで5500人が参加しました。労働総同盟（CGT）や学生団体、「黄色いベスト」運動の活動家らが呼びかけ、賃金や年金の引き上げ、公共サービスへの予算、奨学金の増額などを求めました。政府は全国に警察官と憲兵あわせて7万人を配置し、パリなど複数の都市で中心部のデモ行進を禁止しました。\n\nAP通信によると、全国で370人が拘束され、うちパリは44人でした。パリやマルセイユ、リヨンなどで警察が催涙ガスを使い、マルセイユのパヤン市長は店舗への略奪の試みがあったとX（旧ツイッター）で明らかにしました。ヌニェス内相はデモを前に、混乱や略奪、警察への攻撃を呼びかける動きがあると警告しており、当局は参加者が10月のピーク時から大きく減ったとしています。",
+          "sources": [
+            {
+              "name": "Ouest-France",
+              "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-des-tensions-a-paris-73-000-manifestants-dans-toute-la-france-selon-l-interieur-90c87ac9-c15e-43d5-9335-ebc98875a123"
+            },
+            {
+              "name": "CP24（AP）",
+              "url": "https://www.cp24.com/news/world/2026/12/19/small-crowds-in-france-defy-bans-on-cost-of-living-protests-as-70000-police-are-deployed/"
+            },
+            {
+              "name": "Dawn（ロイター）",
+              "url": "https://www.dawn.com/news/2052379/police-arrest-hundreds-as-anti-government-protests-erupt-across-france-amid-christmas-rush"
+            }
+          ],
+          "publishedAt": "2026-12-20T02:46:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.cp24.com/resizer/v2/MW252CTPOEXMXWRWXGFMSL3HJM.jpg?smart=true&auth=bbe9517583f62f228d1e779e31b8e2fd3b2a3909a25b63f707b462228cf5f4e6&width=1200&height=630",
+          "id": "2026-12-20-0337-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0315",
       "edition": "update",
@@ -6333,6 +6369,14 @@
       "articleCount": 10
     },
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。19日には、逮捕された隊員らが3尉を松本駐屯地に運び込んだ際、衛生担当の隊員から病院搬送を助言されながら従わなかったことが、捜査関係者への取材で分かった。防衛省は隊員の私的活動を巡る特別防衛監察を指示している。",
+      "updatedAt": "2026-12-19T21:26:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は18日、安全保障関連3文書を閣議決定し、2027年度からの5年間の防衛費を約66兆3000億円としました。非核三原則は堅持すると記載しました。中国外務省は同日、改定が専守防衛から逸脱しているとして日本に抗議し、日本大使館は中国の軍事動向に懸念を示して反論しました。",
@@ -6381,19 +6425,11 @@
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     },
     {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。19日には、逮捕された隊員らが3尉を松本駐屯地に運び込んだ際、衛生担当の隊員から病院搬送を助言されながら従わなかったことが、捜査関係者への取材で分かった。防衛省は隊員の私的活動を巡る特別防衛監察を指示している。",
-      "updatedAt": "2026-12-19T21:26:00+09:00",
-      "articleCount": 3,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
       "id": "physical-intelligence-robotics-ai",
       "title": "Physical IntelligenceのロボットAI",
       "summary": "米Physical Intelligenceは、家事や組み立てなど複数工程を扱うロボット向けAI「π1」を発表した。米フォーブスとロイターは、同社が約15億ドルを調達したと報じた。",
       "updatedAt": "2026-12-17T04:04:00+09:00",
-      "articleCount": 2
+      "articleCount": 1
     },
     {
       "id": "iran-war-hormuz-oil",
