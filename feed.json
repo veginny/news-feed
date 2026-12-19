@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:40:00+09:00",
+  "updatedAt": "2026-12-19T19:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,58 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1940",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T19:40:00+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
+      "highlight": "首都高・中央道など10区間、20日朝から予防的通行止めの可能性",
+      "articles": [
+        {
+          "title": "首都高・中央道など10区間、20日朝から予防的通行止めの可能性　関東の大雪に備え国交省など発表",
+          "summary": "国土交通省関東地方整備局や中日本高速道路、首都高速道路などは19日、20日（日）から21日（月）にかけて本州の南岸を進む低気圧による大雪に備え、高速道路と国道の一部で予防的な通行止めを行う可能性があると発表しました。高速道路は首都高の4号新宿線と都心環状線、圏央道のあきる野IC〜相模原愛川IC、中央道の高井戸IC〜一宮御坂IC、長野道、中部横断道などの計10区間が対象で、いずれも20日午前6時から実施する可能性があります。\n\n国道も1号の箱根付近、20号の八王子・相模原付近や山梨県内のほか、19号、138号、139号の5路線8区間が対象で、東名高速など他の路線でも通行止めになる可能性があるとしています。関東の平地でも積雪が予想されており、同局などは大雪の際は外出を控え、やむを得ず車で出かける場合は冬用タイヤとチェーンを備え、最新の気象・道路情報を確かめるよう呼びかけています。",
+          "sources": [
+            {
+              "name": "国土交通省関東地方整備局",
+              "url": "https://www.ktr.mlit.go.jp/kisha/kyoku_s_kisha_00612.pdf"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94353"
+            }
+          ],
+          "publishedAt": "2026-12-19T19:19:00+09:00",
+          "topics": [
+            "disaster",
+            "mobility"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94353/20261219de94353_E0000292563_1_l.jpg",
+          "id": "2026-12-19-1940-01"
+        },
+        {
+          "title": "1Password、11月の不正アクセスの原因を公表　偽の採用面接がきっかけ、保管庫の流出はなし",
+          "summary": "パスワード管理サービス「1Password」を運営するカナダのAgileBitsは17日（日本時間18日）、11月に公表した不正アクセスの調査結果を発表しました。採用担当者を装った攻撃者が11月14日に開発者に接触し、私物のPCで「ライブコーディング課題」を実行させたことが発端で、攻撃者はそこから業務用のLinux端末に入り込み、盗んだ認証トークンで社内のGitHubリポジトリをダウンロードしたとしています。11月19日には不正なコードが本番のバックエンドに配備され、同社は約24分後に元に戻しました。\n\n流出したのは米国環境（1Password.com）の一部顧客の氏名やメールアドレス、アカウントの管理情報などで、暗号化された保管庫（ボールト）の流出は確認されていないと説明しています。同社は社用端末への外部からの遠隔接続の遮断やリリース承認の厳格化などの対策を取り、米CrowdStrikeによる検証が続いています。ITmedia NEWSによると、同社は流出した情報を悪用したフィッシングに注意するよう呼びかけています。",
+          "sources": [
+            {
+              "name": "1Password",
+              "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/"
+            }
+          ],
+          "publishedAt": "2026-12-19T18:56:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "id": "2026-12-19-1940-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1840",
       "edition": "update",
@@ -6682,255 +6734,6 @@
           "importance": 1,
           "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2026/12/f6fa3b535ff404bec05833a2b119b924.jpg",
           "id": "2026-12-16-1940-05"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1925",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T19:25:00+09:00",
-      "markets": "",
-      "highlight": "サムスン電子、スマホ・家電部門の役員約600人の来年の報酬を凍結　部門は2四半期連続の赤字",
-      "articles": [
-        {
-          "title": "サムスン電子、スマホ・家電部門の役員約600人の来年の報酬を凍結　部門は2四半期連続の赤字",
-          "summary": "韓国サムスン電子は16日、スマートフォンやテレビ、家電を手がけるDX（デバイス・エクスペリエンス）部門の役員約600人について、2027年の報酬を据え置くと明らかにした。個人の評価にかかわらず全員が対象で、成績上位の役員や海外から招いた役員も例外としない。\n\nDX部門は半導体部門の好調とは対照的に、2026年4〜6月期から営業赤字が続いている。韓国紙ソウル経済によると、赤字は4〜6月期が8188億ウォン、7〜9月期が8252億ウォンで、部門として初めての赤字だった。部門トップの盧泰文（ノ・テムン）社長は役員に向けたメッセージで、部品価格の上昇などがあっても「市場環境のせいにばかりはしていられない」と述べ、競争力の強化と早期の黒字化を最優先にするよう求めた。DX部門は11月の役員人事でも昇進者を前年の92人から61人に減らしている。",
-          "sources": [
-            {
-              "name": "ソウル経済（Seoul Economic Daily）",
-              "url": "https://en.sedaily.com/business/2026/12/16/samsung-freezes-pay-for-600-executives-after-first-ever-dx"
-            },
-            {
-              "name": "アジア経済",
-              "url": "https://view.asiae.co.kr/article/2026121614070061163"
-            },
-            {
-              "name": "ニュース1",
-              "url": "https://www.news1.kr/industry/general-industry/6388804"
-            }
-          ],
-          "publishedAt": "2026-12-16T14:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "imageUrl": "https://cphoto.asiae.co.kr/listimglink/1/2026070710133836699_1783386818.jpg",
-          "id": "2026-12-16-1925-01",
-          "importance": 1
-        },
-        {
-          "title": "JR東日本、AIポリシーを改定　AIエージェントの不正操作や誤作動への対策を新たに明記",
-          "summary": "JR東日本は16日、4月に定めた「JR東日本グループ AIポリシー」を改定したと発表した。自律的に判断して動くAIエージェントの広がりで、意図しない動作や誤った判断による情報漏えい、システムの不正な操作といった新たなリスクが出てきたことに対応する。\n\nこれまで一つだった「コンプライアンスとセキュリティ」の項目を「コンプライアンスの遵守」と「セキュリティの確保」の二つに分け、全体を7項目から8項目にした。新設の「セキュリティの確保」では、従来の情報セキュリティ対策に加え、AIエージェントの不正な操作や誤った動作によって安全とお客さまの信頼を損なわないよう「最大限の対策を実施する」としている。「コンプライアンスの遵守」では、法令に沿ったプライバシーの保護や機密情報・個人情報の扱い、知的財産権の尊重を定めた。",
-          "sources": [
-            {
-              "name": "JR東日本（PR TIMES）",
-              "url": "https://prtimes.jp/main/html/rd/p/000001598.000017557.html"
-            },
-            {
-              "name": "マイナビニュース TECH+",
-              "url": "https://news.mynavi.jp/techplus/article/20261216-5555759/"
-            },
-            {
-              "name": "EnterpriseZine",
-              "url": "https://enterprisezine.jp/news/detail/25765"
-            }
-          ],
-          "publishedAt": "2026-12-16T14:00:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/JR_East_main_office_cropped.jpg",
-          "id": "2026-12-16-1925-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1902",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T19:02:16+09:00",
-      "markets": "",
-      "highlight": "EU一般裁判所、エヌビディア買収の審査開始決定を取り消し",
-      "articles": [
-        {
-          "title": "EU一般裁判所、エヌビディア買収の審査開始決定を取り消し",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "tech"
-          ],
-          "publishedAt": "2026-12-16T17:41:00+09:00",
-          "summary": "欧州連合（EU）の一般裁判所は16日、米エヌビディアによるイスラエルのAIソフトウェア企業Run:aiの買収を巡り、欧州委員会が2024年に審査を引き受けた決定を取り消した。イタリアの競争当局が欧州委に審査を求めた際、必要な情報が伝わった日から15営業日の期限を過ぎていたと判断した。\n\n一方、売上高が通常の届出基準を下回る買収でも、国内法上の権限を持つ加盟国当局の要請があれば欧州委が審査できるとの見解を示した。欧州委は24年12月に取引を無条件で承認しており、判決は承認済みの買収自体には影響しない。\n\nEU司法裁判所の庁舎の資料写真（2026年9月）：FrDr／CC BY-SA 4.0（加工なし）",
-          "sources": [
-            {
-              "name": "EU司法裁判所",
-              "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/"
-            },
-            {
-              "name": "写真：FrDr／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Court_of_Justice_of_the_European_Union_Luxembourg_01.jpg",
-          "id": "2026-12-16-1902-01",
-          "importance": 1
-        },
-        {
-          "title": "浜岡原発の耐震データ不正、株主が中部電に元取締役3人の提訴を請求",
-          "topics": [
-            "energy"
-          ],
-          "publishedAt": "2026-12-16T17:51:00+09:00",
-          "summary": "中部電力は16日、浜岡原発の耐震データ不正を巡り、個人株主11人から元取締役3人を提訴するよう求める書面を受け取ったと発表した。株主は元取締役らに対して、同社に3160億円と遅延損害金を支払うよう求めている。\n\n株主側は、3、4号機の規制審査などで想定される地震の揺れを過小に抑えるための不正が行われ、取締役としての注意義務に違反したと主張した。中部電の監査等委員会は請求の内容を確認し、対応を検討するとしている。\n\n浜岡原発の資料写真（2010年5月）：E-190／CC BY-SA 3.0（加工なし）",
-          "sources": [
-            {
-              "name": "中部電力",
-              "url": "https://www.chuden.co.jp/publicity/press/1218852_3273.html"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://kumanichi.com/articles/2069431"
-            },
-            {
-              "name": "写真：E-190／CC BY-SA 3.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Hamaoka_NPP_201005.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hamaoka_NPP_201005.jpg",
-          "id": "2026-12-16-1902-02",
-          "importance": 1
-        },
-        {
-          "title": "立憲の羽田次郎氏ら参院議員5人が離党届、党は来週にも対応判断",
-          "topics": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-16T16:57:00+09:00",
-          "summary": "立憲民主党の羽田次郎参院議員ら5人は16日、党本部で田名部匡代幹事長に離党届を提出した。5人は小沢一郎元衆院議員のグループに所属し、羽田氏のほか青木愛、木戸口英司、森裕子、横沢高徳の各参院議員が名を連ねた。\n\nフジテレビによると、立憲は離党届を幹事長預かりとし、来週にも扱いを決める方針。年内の新党結成に向けた調整が報じられており、羽田氏は今後の行動について数日中に説明する考えを示した。\n\n国会議事堂の資料写真（2018年10月）：Kakidai／CC BY-SA 4.0（加工なし）",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://kumanichi.com/articles/2069403"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1172771"
-            },
-            {
-              "name": "写真：Kakidai／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:National_Diet_Building.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/National_Diet_Building.jpg",
-          "id": "2026-12-16-1902-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1855",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T18:55:00+09:00",
-      "markets": "日経平均は165円安の5万8033円で取引を終えました。円相場は1ドル＝162円台前半で、小幅な円安です。",
-      "highlight": "北朝鮮が黄海に向け弾道ミサイルなど複数発射　韓国軍が分析",
-      "articles": [
-        {
-          "title": "北朝鮮が黄海に向け飛翔体を発射　韓国軍「近距離弾道ミサイル含む」",
-          "summary": "韓国軍の合同参謀本部は16日、北朝鮮が黄海に向けて飛翔体を発射したと発表しました。韓国の亜州経済によると、合同参謀本部は北西部の平安北道・定州付近から午後4時20分ごろ発射された複数の飛翔体を探知し、少なくとも1発は近距離弾道ミサイルだとしています。飛行距離などの詳細は分析中で、韓国軍は監視を強め、米国や日本と情報を共有しているということです。\n\nAFP通信によると、北朝鮮は前日、米国や韓国、日本の脅威が高まっているとして核態勢を「再設定」すると表明していました。北朝鮮は10日にも平壌付近から日本海に向けて短距離弾道ミサイルを発射しており、韓国軍によると900キロ以上飛行しました。",
-          "sources": [
-            {
-              "name": "亜州経済（Aju Press）",
-              "url": "https://www.ajupress.com/view/20261216174848289"
-            },
-            {
-              "name": "Malay Mail（AFP）",
-              "url": "https://www.malaymail.com/news/world/2026/12/16/north-korea-fires-unidentified-projectile-after-vowing-to-bolster-nuclear-posture/247422"
-            },
-            {
-              "name": "KSB（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17138065"
-            }
-          ],
-          "publishedAt": "2026-12-16T17:56:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216175340851334.jpg",
-          "id": "2026-12-16-1855-01"
-        },
-        {
-          "title": "曙ブレーキ、インドのマザーサンによるTOBに賛同　300億円で筆頭株主から取得、上場は維持",
-          "summary": "ブレーキ大手の曙ブレーキ工業は16日、インドの自動車部品大手マザーサン・グループが予定する株式公開買い付け（TOB）に賛同を表明し、同社と資本業務提携契約を結んだと発表しました。マザーサンはオランダの子会社を通じ、曙ブレーキの支配株主であるJIS系ファンドから普通株式と優先株式を300億円で取得することで合意しました。\n\nロイターによると、TOBは2027年6月上旬の開始をめざし、普通株1株あたりの買付価格は64円で、16日の終値114円を約43％下回ります。優先株を普通株に換算したマザーサンの出資比率は77.83％になる見通しで、東京証券取引所プライム市場への上場は維持され、一般株主からの応募は基本的に想定していないということです。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343503"
-            },
-            {
-              "name": "日刊自動車新聞",
-              "url": "https://www.netdenjd.com/archives/718664"
-            }
-          ],
-          "publishedAt": "2026-12-16T17:55:00+09:00",
-          "topics": [
-            "mobility",
-            "stocks"
-          ],
-          "importance": 1,
-          "imageUrl": "https://www.netdenjd.com/wp-content/uploads/2026/12/20261216dc007.jpg",
-          "id": "2026-12-16-1855-02"
-        },
-        {
-          "title": "エーザイ、内藤景介COOが4月にCEO就任へ　39年ぶりのトップ交代",
-          "summary": "製薬大手のエーザイは16日、代表執行役専務COOの内藤景介氏（38）が2027年4月1日付で代表執行役CEOに昇格する人事を発表しました。内藤晴夫CEO（78）は代表権のない会長に就き、2027年6月の定時株主総会の終結をもって取締役も退任する予定です。景介氏は晴夫氏の長男で、トップの交代は晴夫氏が社長に就いた1988年以来、39年ぶりです。\n\nロイターによると、アルツハイマー病治療薬「レケンビ」の成長を加速させ、次世代の認知症治療薬の開発を担う体制を整えるためだということです。景介氏は2013年に入社し、アルツハイマー病部門のグローバルオフィサーなどを経て、2024年6月からCOOを務めています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343488"
-            },
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/society/economics/2026/12/16/0021142788.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:27:00+09:00",
-          "topics": [
-            "health"
-          ],
-          "importance": 1,
-          "imageUrl": "https://i.daily.jp/society/economics/2026/12/16/Images/f_21142800.jpg",
-          "id": "2026-12-16-1855-03"
-        },
-        {
-          "title": "ユーロ圏の12月総合PMI速報は51.3、6カ月ぶり低水準　ドイツは53.1に急低下",
-          "summary": "S&Pグローバルなどが16日発表した12月のユーロ圏総合購買担当者景気指数（PMI）速報値は51.3で、11月の51.9から下がり6カ月ぶりの低水準となりました。景気の拡大と縮小の境目の50は6カ月連続で上回っています。サービス業は50.9、製造業PMIは52.1でした。フランスの事業活動は3カ月連続で落ち込みました。\n\nロイターによると、ドイツの総合PMIは53.1と、63カ月ぶりの高水準だった11月の55.9から下がり、予想の55.4も下回りました。製造業では新規受注が7カ月ぶりに縮小しました。S&Pグローバルのクリス・ウィリアムソン氏は、成長の鈍化とインフレの落ち着きで、ユーロ圏の追加利上げ観測は和らぐはずだとの見方を示しています。",
-          "sources": [
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/economic-indicators/eurozone-pmi-slips-to-6month-low-of-513-in-december-93CH-5089277"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343507"
-            }
-          ],
-          "publishedAt": "2026-12-16T18:18:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/3/1200x/img_f3140732010033566e1172742d6e7b8174835.jpg",
-          "id": "2026-12-16-1855-04"
         }
       ]
     },
