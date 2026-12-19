@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T16:40:00+09:00",
+  "updatedAt": "2026-12-19T17:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,62 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1745",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T17:45:00+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
+      "highlight": "台湾外交部、トランプ氏の半導体「中国製」発言に反論",
+      "articles": [
+        {
+          "title": "台湾外交部、トランプ氏の半導体「中国製」発言に反論　「台湾製造は台湾製造」",
+          "summary": "台湾の外交部（外務省）は19日、トランプ米大統領が台湾で製造された先端半導体を「中国製」と表現したことについて、「誤った論述」だとして反論しました。トランプ氏は18日、米国の先端半導体の輸出規制を巡って記者団に話す中で、半導体は「台湾で作られている、正確には中国で作られている」と述べていました。\n\n外交部は「台湾製造」の表示は台湾が長年積み重ねてきた技術力や品質、信頼性と安全性への国際的な評価を表すものだと説明しました。聯合報系の経済日報によると、外交部は中華民国台湾と中華人民共和国は互いに隷属しないとも強調しました。外交部は今後も米国や考え方の近い国々と意思疎通を続け、台湾のハイテク産業のサプライチェーンでの役割について正確な理解を求めるとしています。同紙によると、米政府当局者は半導体の輸出政策や台湾政策に変更はないと説明しました。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668201"
+            },
+            {
+              "name": "聯合新聞網（経済日報）",
+              "url": "https://udn.com/news/story/7240/9950429"
+            }
+          ],
+          "publishedAt": "2026-12-19T17:25:00+09:00",
+          "topics": [
+            "diplomacy",
+            "semiconductors",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/5/6/1620wm/img_562bc64d0bad7048e03c9904b82ef54487650.jpg",
+          "id": "2026-12-19-1745-01"
+        },
+        {
+          "title": "米政権、イスラエルへの約60億ドルの武器売却を承認　民主党議員の保留を押し切る",
+          "summary": "米国のトランプ政権は18日、イスラエルへの約60億ドル（約9690億円）相当の武器売却を承認しました。民主党のシャヒーン上院議員が明らかにしたもので、国務省は4か国向け計13件、総額77億5000万ドルの売却を議会に通知したと説明しました。イスラエルのメディア「ynet」によると、イスラエル向けには約28億ドルの爆弾類や、ボーイングの戦闘機用誘導弾約32億ドルなどが含まれます。\n\nシャヒーン氏と下院外交委員会のミークス議員（民主党）は9月から爆弾類の売却を保留しており、シャヒーン氏は声明で、攻撃用の爆弾を大量に引き渡すのは時期尚早だと批判しました。国務省は議員と「十分に協議した」とし、イスラエルの安全保障への米国の関与は揺るぎなく、備蓄の補充に使われると説明しています。22日にはトランプ大統領とイスラエルのアイゼンコット首相の会談が予定されています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668198"
+            },
+            {
+              "name": "ynetnews",
+              "url": "https://www.ynetnews.com/article/hjz00wm11xx"
+            }
+          ],
+          "publishedAt": "2026-12-19T16:49:00+09:00",
+          "topics": [
+            "us",
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/2/0/1620wm/img_201354f61793a3810b28e1b695ec46d0197050.jpg",
+          "id": "2026-12-19-1745-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1640",
       "edition": "update",
@@ -6854,272 +6910,6 @@
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Soapworks_-_geograph.org.uk_-_8273457.jpg",
           "id": "2026-12-16-1800-03",
           "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1741",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T17:41:20+09:00",
-      "markets": "日経平均は165円安の5万8033円で続落。ドル円は午後3時時点で162円付近。",
-      "highlight": "ニデック、今期の純利益予想を1600億円に上方修正　監査法人は中間決算の結論表明せず",
-      "articles": [
-        {
-          "title": "ニデック、今期の純利益予想を1600億円に上方修正　監査法人は中間決算の結論表明せず",
-          "summary": "ニデックは16日、2027年3月期の業績予想を引き上げ、売上高を2兆9500億円、営業利益を2500億円、親会社株主に帰属する純利益を1600億円（従来予想1000億円）としました。4〜9月期の実績も売上高1兆5349億円、営業利益1620億円と従来予想を上回り、データセンター向けの発電機や蓄電システムの需要が伸びたとしています。\n\n一方、監査を担うPwC Japan有限責任監査法人は、第1四半期決算短信と半期報告書について、レビューの結論を表明しませんでした。第三者委員会が見つけた不適切な会計処理の影響が重要で広範に及ぶ可能性があり、関与した従業員の特定やデジタル調査も終わっていないことを理由に挙げています。ニデックは期限を延ばしていた半期報告書を同日提出しました。",
-          "sources": [
-            {
-              "name": "ニデック（業績予想の修正）",
-              "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-05/261216-05jp.pdf"
-            },
-            {
-              "name": "ニデック（レビュー結論の不表明）",
-              "url": "https://www.nidec.com/files/user/www-nidec-com/corporate/news/2026/1216-02/261216-02jp.pdf"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343499"
-            }
-          ],
-          "publishedAt": "2026-12-16T17:30:00+09:00",
-          "topics": [
-            "stocks",
-            "energy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/7/1200x/img_274b67d8078257a006334293b73c680164057.jpg",
-          "id": "2026-12-16-1741-01"
-        },
-        {
-          "title": "STマイクロ、AWSにAIデータセンター向けレーザーを大量供給　数十億ドル規模の複数年契約",
-          "summary": "欧州半導体大手STマイクロエレクトロニクスは16日、アマゾン・ウェブ・サービス（AWS）と、AIデータセンターの光通信に使うレーザーを大量に供給する複数年契約を結んだと発表しました。両社の数十億ドル規模の契約は2件目で、AWSはSTの株式を最大1360万株取得できる新株予約権を受け取ります。権利の確定はAWSの購入額に応じて決まる仕組みです。\n\nロイターによると、この新株予約権は発行済み株式の約1.5％、約5億5500万ドル相当で、2月に結んだ分と合わせると約4.3％になります。STは仏アルマエ・テクノロジーズからレーザーの技術と生産能力を買収し、仏トゥール工場に今後数年で2億5000万ドル超を投じて、数億個規模のレーザーを生産する計画です。",
-          "sources": [
-            {
-              "name": "STマイクロエレクトロニクス（GlobeNewswire）",
-              "url": "https://www.globenewswire.com/news-release/2026/12/16/3422337/0/en/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers.html"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343489"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:32:00+09:00",
-          "topics": [
-            "semiconductors",
-            "ai",
-            "tech"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/b/1200x/img_7b43fb87d6f746f70ea8aa74a23b702664920.jpg",
-          "id": "2026-12-16-1741-02"
-        },
-        {
-          "title": "イスラエルのアイゼンコット首相、アラブ系市民への「人種差別的」暴力を厳しく取り締まると表明",
-          "summary": "イスラエルのアイゼンコット首相は16日、新政権に反対する右派の抗議活動の中で起きたアラブ系市民への暴力を厳しく取り締まると表明しました。15日夜のエルサレムや12日のテルアビブでは、ネタニヤフ前首相の支持者らがアラブ系の運転手を取り囲み、「アラブ人に死を」と叫んで脅したと報じられています。首相は声明で、こうした行為は「イスラエル社会にあってはならない一線を越えた」とし、扇動と社会の分断を非難しました。\n\nゴラン公安相は警察に逮捕を指示し、厳しく対応するよう求めました。エルサレムでは封鎖された幹線道路を空けるため放水車が使われ、警官に暴行した1人が逮捕されています。ネタニヤフ氏の陣営は、人口の約5分の1を占めるアラブ系の票に頼った新政権の正統性を疑問視しています。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667664"
-            },
-            {
-              "name": "ユーロニュース（Yahoo!ニュース）",
-              "url": "https://au.news.yahoo.com/israels-pm-gadi-eisenkot-vows-080120621.html"
-            }
-          ],
-          "publishedAt": "2026-12-16T17:00:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 1,
-          "storyId": "israel-new-government",
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/0/d/1620wm/img_0daef440add4e6a745c14f0e285b07cd59978.jpg",
-          "id": "2026-12-16-1741-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1700",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T17:00:35+09:00",
-      "markets": "",
-      "highlight": "インドネシア中銀、2カ月連続で利上げ　政策金利を6.25％に",
-      "articles": [
-        {
-          "title": "インドネシア中銀、2カ月連続で利上げ　政策金利を6.25％に",
-          "topics": [
-            "rates_fx"
-          ],
-          "publishedAt": "2026-12-16T16:25:58+09:00",
-          "summary": "インドネシア中央銀行は16日、政策金利を0.25ポイント引き上げ、6.25％とした。利上げは2カ月連続で、ロイターの事前調査では6割超のエコノミストが据え置きを見込んでいた。\n\n通貨ルピアは前日に一時1ドル＝1万8440ルピアと対ドルで過去最安値を付けた。デストリ・ダマヤンティ総裁は、利上げの狙いはルピアの安定を図り、2027年に輸入物価の上昇が国内に波及するのを抑えることだと説明した。\n\nインドネシア中央銀行の資料写真：Medelam／CC BY-SA 4.0（加工なし）",
-          "id": "2026-12-16-1700-01",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Gedung_Bank_Indonesia_di_Jakarta_%282026%29_01.jpg",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728"
-            },
-            {
-              "name": "インドネシア中央銀行の資料写真：Medelam／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Gedung_Bank_Indonesia_di_Jakarta_%282026%29_01.jpg"
-            }
-          ]
-        },
-        {
-          "title": "豪ウールワース、ネット通販の再開は年明けに　店舗は営業を継続",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "publishedAt": "2026-12-16T15:26:59+09:00",
-          "summary": "オーストラリアのスーパー大手ウールワースは16日、サイバー攻撃の影響で止めているネット通販を年内には再開できないと発表した。12月上旬に約1400万人分の顧客情報に不正アクセスがあったと公表し、その後の追加の事案を受けてオンラインでの注文を停止していた。\n\nオーストラリアとニュージーランドのウールワース店舗は営業を続け、配送も行われているが、店舗や商品によっては品薄が残っている。オンラインサービスの具体的な再開日は示していない。\n\nウールワース店舗の資料写真（シドニー）：Nick-D／CC BY-SA 4.0（加工なし）",
-          "id": "2026-12-16-1700-02",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Woolworths_supermarket_in_the_Eastwood_Shopping_Centre_August_2026.jpg",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/australias-woolworths-delays-online-shopping-restart-until-2027-after-2026-12-16/"
-            },
-            {
-              "name": "ウールワース・グループ（取引所向け発表）",
-              "url": "https://www.woolworthsgroup.com.au/content/dam/wwg/investors/asx-announcements/2026/16-december-asx-announcement.pdf"
-            },
-            {
-              "name": "ウールワース店舗の資料写真（シドニー）：Nick-D／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Woolworths_supermarket_in_the_Eastwood_Shopping_Centre_August_2026.jpg"
-            }
-          ]
-        },
-        {
-          "title": "BBCの財源、全世帯に年150ポンド負担を求める方針　英首相が表明",
-          "topics": [
-            "politics",
-            "culture"
-          ],
-          "publishedAt": "2026-12-16T15:00:00+09:00",
-          "summary": "英国のアンディ・バーナム首相は、BBCの財源を確保するため、視聴の有無にかかわらず全世帯に年150ポンドの負担を求める方針を示した。英スカイニュースのインタビューで、現在の年180ポンドから引き下げる一方、対象を広げる考えを説明した。\n\n現在の受信料は、テレビの同時放送やBBCの配信サービス「iPlayer」を利用する世帯が主な対象だ。新制度では支払っている世帯の負担額は下がる一方、これまで対象外だった世帯には新たな負担が生じる。\n\nBBC放送センターの資料写真：Fred Romero／CC BY 2.0（加工なし）",
-          "id": "2026-12-16-1700-03",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/London_-_Broadcasting_House.jpg",
-          "sources": [
-            {
-              "name": "Sky News（首相インタビュー）",
-              "url": "https://news.sky.com/story/politics-latest-burnham-ai-warning-social-care-casey-12593360?postid=13052453"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham"
-            },
-            {
-              "name": "BBC放送センターの資料写真：Fred Romero／CC BY 2.0",
-              "url": "https://commons.wikimedia.org/wiki/File:London_-_Broadcasting_House.jpg"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T16:40:00+09:00",
-      "markets": "日経平均は165円安の5万8033円で続落。ドル円は午後3時時点で162円付近とやや円安に。",
-      "highlight": "南鳥島沖の海底レアアース、2031年から商用生産目指す　高市首相が表明",
-      "articles": [
-        {
-          "title": "南鳥島沖の海底レアアース、2031年から商用生産目指す　高市首相が表明",
-          "summary": "高市首相は16日、Xへの投稿で、小笠原諸島・南鳥島周辺の海底にあるレアアース（希土類）について、2031年から商用利用できる形での生産開始を目指すと表明しました。投資枠を活用して生産システムを構築し、事業化に向けてコストを大幅に下げる方針で、同志国との協力のあり方も検討するとしています。\n\n政府の有識者会議は同日、2030年代前半に産業規模での生産開始を目指し、採掘方法やコスト削減のあり方を検討していくことになりました。会議では経済安全保障の観点からの体制整備や採算性の向上が議論され、21日と22日にも開かれる予定です。海外企業との協力は、既存技術を取り込める利点と技術が途絶えるリスクの両面から、今後の検討課題とされています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92448"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343481"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:02:00+09:00",
-          "topics": [
-            "energy",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92448/20261216de92448_E0000280736_1_l.jpg",
-          "id": "2026-12-16-1640-01"
-        },
-        {
-          "title": "11月の訪日客362万人、11月として過去最高　韓国は年累計で初の1000万人超",
-          "summary": "日本政府観光局（JNTO）は16日、11月の訪日外国人客数が前年同月比3.0%増の362万3300人だったと発表しました。11月として過去最高で、紅葉シーズンの旅行や、東南アジアなどで祝日に合わせて来日する人が多かったとされます。\n\n国・地域別では韓国が96万7700人（17.4%増）、台湾が60万0700人（10.8%増）、米国が32万3000人（6.8%増）でした。韓国は11月までの累計が約1026万人となり、1つの国・地域から年間1000万人を超えるのは初めてです。一方、中国は34万0400人と39.5%減り、低迷が続いています。1〜11月の累計は前年同期比2.0%減の約3826万人です。",
-          "sources": [
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17137784"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343487"
-            },
-            {
-              "name": "旅行新聞",
-              "url": "https://www.ryoko-net.co.jp/?p=177140"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:15:00+09:00",
-          "topics": [],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/4/1200x/img_e492b21aa92be16d608d4ab9dcc1555888926.jpg",
-          "id": "2026-12-16-1640-02"
-        },
-        {
-          "title": "パキスタン南西部で武装勢力が襲撃、民間人10人と兵士1人死亡　分離主義勢力が犯行声明",
-          "summary": "パキスタン軍によると、南西部バロチスタン州グワダル地区のパスニで15日、武装勢力による襲撃があり、民間人10人と兵士1人が死亡しました。将校を含む治安要員4人と民間人3人がけがをし、銃撃戦と掃討作戦で襲撃者6人が死亡したとしています。\n\n分離主義武装勢力の「バロチ解放戦線（BLF）」が犯行声明を出し、パスニにある海軍・沿岸警備隊の本部を襲撃したと主張しています。同勢力は数日前、カナダの鉱山大手バリックのレコディク銅・金鉱山も襲撃していました。軍は「インドが支援する勢力」による攻撃だと主張し、掃討作戦を続けるとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343480"
-            },
-            {
-              "name": "Pakistan Today",
-              "url": "https://www.pakistantoday.com.pk/2026/12/16/11-killed-in-pasni-militant-attack-as-security-forces-eliminate-six-assailants"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:05:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/f/1200x/img_6fda60cb50f29b8c399ceb63c4e97319112047.jpg",
-          "id": "2026-12-16-1640-03"
-        },
-        {
-          "title": "英国の11月消費者物価は3.6%上昇で横ばい　予想下回る、ガソリン値下がり",
-          "summary": "英国家統計局（ONS）が16日発表した11月の消費者物価指数（CPI）は前年同月比3.6%の上昇で、10月から横ばいでした。市場予想の3.7%を下回りました。エネルギーや食品などを除くコア指数も2.8%で、前月と同じでした。\n\nガソリンなど自動車燃料が前月比3.7%下がり、2年余りで最大の下落となった一方、一部の小売店が値引きを控えたことで衣料品は上がりました。食品の前年比の伸びは3月以来初めて拡大しました。英中央銀行（イングランド銀行）は11月、物価上昇率が2027年4〜6月期に5%でピークを迎えるとの見通しを示しています。",
-          "sources": [
-            {
-              "name": "Yahoo News UK（PA）",
-              "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
-            },
-            {
-              "name": "MoneyWeek",
-              "url": "https://moneyweek.com/economy/news/live/inflation-cpi-november-2026-report"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:00:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/5ae5737bb9fc2c8218b7973f848339319d02bac75e7b362fb6bc8cf5f9729f32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpa_viral_news_uk_120%2F47cb050414f532536c552806ce977223.jpg",
-          "id": "2026-12-16-1640-04"
         }
       ]
     },
