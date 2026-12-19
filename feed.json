@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T03:37:46+09:00",
+  "updatedAt": "2026-12-20T04:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,63 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0440",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T04:40:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが600ドル高と3日続伸しました。",
+      "highlight": "バングラデシュでハシナ元首相の支持者と治安部隊が衝突　5〜6人死亡、帰国計画めぐり",
+      "articles": [
+        {
+          "title": "バングラデシュでハシナ元首相の支持者と治安部隊が衝突　5〜6人死亡、帰国計画めぐり",
+          "summary": "バングラデシュ中部のゴパルガンジと隣接するマダリプルで19日、ハシナ元首相の支持者と治安部隊が衝突しました。ロイター通信は医師や警察の話として6人が死亡、50人以上が負傷したと報じ、AP通信は地元紙プロトム・アロの集計として少なくとも5人が死亡、60人以上が負傷したと伝えています。負傷者の多くは銃で撃たれた傷を負い、一部は重体です。支持者らは幹線道路を封鎖し、同紙は治安部隊が群衆を解散させるため発砲したと報じました。\n\nハシナ氏（79）は2024年8月、学生主導の抗議行動で15年続いた政権を追われてインドに逃れ、抗議行動の弾圧を命じたとして昨年、欠席裁判で死刑判決を受けました。国連は弾圧で最大1400人が死亡したと推計していますが、ハシナ氏は命令を否定し、判決を下した特別法廷を批判しています。支持者らは、ハシナ氏が今月中に帰国するとした計画を支持して抗議していました。2月に発足したラーマン首相の政府はハシナ氏への旅券の発行を拒み、インドに身柄の引き渡しを求めていますが、APによるとインドは応じていません。",
+          "sources": [
+            {
+              "name": "The Star（ロイター）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/19/five-people-killed-scores-hurt-in-bangladesh-clashes-ap-reports"
+            },
+            {
+              "name": "KSAT（AP）",
+              "url": "https://www.ksat.com/news/world/2026/12/19/5-killed-scores-hurt-after-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina/"
+            }
+          ],
+          "publishedAt": "2026-12-20T00:59:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/K656Q2MKSFHUJKOWCDOXLQ2FSY.jpg?api_key=ksat_9a37fc89631abedf",
+          "id": "2026-12-20-0440-01"
+        },
+        {
+          "title": "ブンデスリーガ、レバークーゼンが首位に　ドルトムントは9人でライプツィヒに敗れる",
+          "summary": "サッカーのドイツ1部リーグ、ブンデスリーガで19日、レバークーゼンがホームでフランクフルトに4－1で勝ち、首位に立ちました。アフォンソ・モレイラが2得点を挙げ、シックがPKを決めました。フランクフルトは後半18分にバウムが退場し、10人での戦いとなりました。レバークーゼンはリーグ戦6連勝です。\n\n首位だったドルトムントは敵地でRBライプツィヒに0－2で敗れました。ンクンクが2得点を挙げ、ドルトムントは前半36分にアントンが一発退場、終盤にはリエルソンも警告2枚で退場し、9人で試合を終えました。勝ち点はレバークーゼンが31、ドルトムントが30、前日にブレーメンに2－0で勝ったバイエルンが29です。ブンデスリーガはこの週末の試合を最後に冬の中断に入り、1月上旬に再開します。",
+          "sources": [
+            {
+              "name": "The Star（ロイター）",
+              "url": "https://www.thestar.com.my/sport/football/2026/12/20/soccer-leverkusen-cruise-past-10-man-frankfurt-4-1-to-take-over-bundesliga-lead"
+            },
+            {
+              "name": "nau.ch",
+              "url": "https://nau.ch/sport/fussball-int/bundesliga-leipzig-schlagt-dortmund-leverkusen-ist-wintermeister-67217719"
+            },
+            {
+              "name": "Bulinews",
+              "url": "https://bulinews.com/nightmare-before-christmas-for-dortmund-nine-man-bvb-lose-top-spot-after-leipzig-defeat"
+            }
+          ],
+          "publishedAt": "2026-12-20T04:27:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 1,
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4270601.jpg",
+          "id": "2026-12-20-0440-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0337",
       "edition": "update",
@@ -6030,123 +6087,6 @@
           "importance": 1,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/9/1200x/img_89092689de0746a956c2e7cde875295782548.jpg",
           "id": "2026-12-17-0445-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0405",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T04:05:06+09:00",
-      "markets": "",
-      "highlight": "Apple Vision Pro、米国の大半の直営店で受け取り不可に　米報道",
-      "articles": [
-        {
-          "id": "2026-12-17-0405-01",
-          "title": "Apple Vision Pro、米国の大半の直営店で受け取り不可に　米報道",
-          "summary": "米アップルのヘッドセット「Apple Vision Pro」が、米国内の直営店の約99％で、オンライン注文後の店頭受け取りを選べない状態だと米ブルームバーグが16日に報じた。専門メディアのAppleInsiderも同日、受け取り可能な直営店は米国で3店舗に限られ、オンライン販売の在庫も少ないと伝えた。\n\nVision Proは2025年秋にM5搭載モデルへ更新された。ブルームバーグは社内事情に詳しい関係者の話として開発が縮小されたとも報じているが、米アップルのウェブサイトには現在も製品の購入ページと試用の案内がある。米国での店頭在庫の状況は、販売終了や日本での供給変更の発表とは異なる。\n\n米国のApple Storeに展示された初代Vision Proの資料写真（2024年）：Seasider53／CC BY 4.0（加工なし）。",
-          "sources": [
-            {
-              "name": "ブルームバーグ",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup"
-            },
-            {
-              "name": "AppleInsider",
-              "url": "https://appleinsider.com/articles/26/12/16/apple-vision-pro-in-very-short-supply-at-retail-and-online"
-            },
-            {
-              "name": "写真：Seasider53／CC BY 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Apple_Vision_Pro_on_display.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T03:17:00+09:00",
-          "topics": [
-            "tech",
-            "us"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Apple_Vision_Pro_on_display.jpg"
-        },
-        {
-          "id": "2026-12-17-0405-02",
-          "title": "Apple、スマートロックなどLG製の住宅機器7製品を米・カナダで発売",
-          "summary": "米アップルは16日、スマートホーム機器のシリーズ「Apple Home Collection」のうち、LG電子と共同設計した7製品が米国とカナダで購入できるようになったと発表した。屋内外のカメラ、ビデオドアベル、温度センサーなどに加え、スマートロックも販売を始めた。ロックの米国価格は349.95ドル。\n\n対応機器はiPhoneで設定し、「ホーム」アプリから操作できる。アップルによると、対応カメラの映像は家庭内の機器または同社のクラウドで処理され、iCloud＋利用者は暗号化した録画を10日間保存できる。英国では一部製品を取り扱うが、日本での発売時期は今回の発表には含まれていない。",
-          "sources": [
-            {
-              "name": "Apple",
-              "url": "https://www.apple.com/newsroom/2026/12/apple-home-collection-available-starting-today/"
-            },
-            {
-              "name": "MacRumors",
-              "url": "https://www.macrumors.com/2026/12/16/apple-home-collection-all-lg-products-available/"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:25:00+09:00",
-          "topics": [
-            "tech",
-            "software"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0340",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T03:40:00+09:00",
-      "markets": "",
-      "highlight": "Google、FTCと和解　学校がAI抜きの検索を選べるように",
-      "articles": [
-        {
-          "title": "Google、FTCと和解　学校や保護者がAI抜きの検索を選べるように　10億ドル支払いと報道",
-          "summary": "Googleは16日（日本時間17日未明）、米連邦取引委員会（FTC）との合意を受け、世界の小中高校（K-12）が「AIによる概要」や「AIモード」などのAI機能を含まない検索を選べるようにすると発表しました。生徒はウェブ・画像・動画などの検索は引き続き使え、保護者も自宅で子どものGoogleアカウントに同じ設定ができます。導入は今後数カ月かけて進めるとしています。\n\nロイターなどによると、Googleは13歳未満の利用者に保護者の同意なく生成AI「Gemini」を提供し、児童オンラインプライバシー保護法（COPPA）に違反したとする訴えを解決するため、10億ドルを支払います。同法に基づく和解としては過去最大とされます。Googleの教育部門責任者クリス・フィリップス氏は「学校や家庭がより多くの管理を望んでいるとの声をはっきり聞いた」と述べました。Googleは学校での検索にAI機能を組み込む方針を巡り、保護者による集団訴訟などの批判を受けていました。",
-          "sources": [
-            {
-              "name": "PBS NewsHour（AP）",
-              "url": "https://www.pbs.org/newshour/education/google-says-it-will-allow-schools-using-its-search-tool-to-opt-out-of-ai-in-an-ftc-settlement"
-            },
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
-            },
-            {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/"
-            }
-          ],
-          "publishedAt": "2026-12-17T02:39:00+09:00",
-          "topics": [
-            "ai",
-            "us",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/GettyImages-2213004230-1024x683.jpg",
-          "id": "2026-12-17-0340-01"
-        },
-        {
-          "title": "米最高裁、トランプ氏の上告審理へ　作家キャロル氏への名誉毀損8300万ドル賠償",
-          "summary": "米連邦最高裁は16日、作家E・ジーン・キャロル氏への名誉毀損でトランプ大統領に8300万ドルの賠償を命じた評決について、トランプ氏側の上告を審理すると決めました。司法省は、大統領が職務として行った発言については訴えられないと主張し、公務員を職務上の行為に関する訴訟から守る「ウェストフォール法」の適用を求めていました。一方、2024年の最高裁判決が認めた刑事訴追からの広い免責を根拠とする、トランプ氏の個人弁護士による別の上告は取り上げませんでした。\n\nマンハッタンの陪審は2024年1月、トランプ氏が1期目にキャロル氏の性的暴行の訴えを本を売るための作り話だなどと否定した発言を名誉毀損と認めました。下級審はトランプ氏の控訴を退け、支払いは最高裁の判断まで猶予されています。トランプ氏は不正を否定しています。審理は今後数カ月のうちに行われる見通しです。",
-          "sources": [
-            {
-              "name": "PBS NewsHour（AP）",
-              "url": "https://www.pbs.org/newshour/politics/supreme-court-will-hear-appeal-of-83-million-verdict-won-by-writer-e-jean-carroll-against-trump"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069"
-            }
-          ],
-          "publishedAt": "2026-12-17T00:00:00+09:00",
-          "topics": [
-            "us",
-            "politics",
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://i.abcnewsfe.com/a/ca6fb3e3-3a00-4015-8b90-36c98422313e/carroll-gty-jef-261216_1797432302768_hpMain_16x9.jpg?w=1600",
-          "id": "2026-12-17-0340-02"
         }
       ]
     },
