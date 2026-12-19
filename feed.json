@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T00:15:19+09:00",
+  "updatedAt": "2026-12-20T02:37:52+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,58 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0237",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T02:37:52+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが600ドル高と3日続伸しました。",
+      "highlight": "川崎Fの小林悠が現役最後の公式戦　クラブ一筋17年、今後は指導者に",
+      "articles": [
+        {
+          "title": "川崎Fの小林悠が現役最後の公式戦　クラブ一筋17年、今後は指導者に",
+          "summary": "サッカーJ1の川崎フロンターレ一筋で17年間プレーしたフォワードの小林悠選手（39）が19日、本拠地での柏レイソル戦で現役最後の公式戦に臨みました。小林選手は後半20分から途中出場し、得点はありませんでしたが、チームは4－0で勝ちました。試合後には引退セレモニーが行われ、小林選手は「悔いなく、ボロボロになるまでやり切った」と話しました。\n\n小林選手は拓殖大学から2010年に川崎に加入し、2017年には23得点で得点王と最優秀選手（MVP）に選ばれ、クラブ初のJ1優勝に貢献しました。その後も3度のリーグ優勝を経験し、39歳の誕生日の9月23日に今季限りでの引退を表明していました。今後は指導者として、クラブのタイトル獲得に貢献したいとしています。",
+          "publishedAt": "2026-12-20T01:39:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94409"
+            },
+            {
+              "name": "東スポWEB",
+              "url": "https://www.tokyo-sports.co.jp/articles/-/413797"
+            }
+          ],
+          "imageUrl": "https://tokyo-sports.ismcdn.jp/mwimgs/8/7/1200w/img_87c32098397b5b03bdd2cf2b727423e8265490.jpg",
+          "id": "2026-12-20-0237-01"
+        },
+        {
+          "title": "東京・杉並区のアパート火事、救助された男性が死亡　1階に住む80代男性か",
+          "summary": "19日午後8時45分ごろ、東京都杉並区阿佐谷北の2階建てのアパートで起きた火事で、病院に運ばれた男性1人がその後、死亡しました。NHKによりますと、警視庁は死亡したのは1階に住む80代の男性とみて、身元の確認を進めています。\n\nJNNによりますと、火は近くの建物にも燃え広がり、ポンプ車など39台が出動して、約1時間半後にほぼ消し止められました。警視庁と東京消防庁が、火が出た原因を調べています。",
+          "publishedAt": "2026-12-20T01:45:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94400"
+            },
+            {
+              "name": "Cubeニュース（TBS NEWS DIG／JNN）",
+              "url": "https://news.cube-soft.jp/article/4125234"
+            }
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94400/20261219de94400_E0000293042_1_l.jpg",
+          "id": "2026-12-20-0237-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0015",
       "edition": "update",
@@ -6149,197 +6201,6 @@
       ]
     },
     {
-      "id": "2026-12-17-0200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T02:00:01+09:00",
-      "markets": "",
-      "highlight": "Google、サイバー防御向けAI「Gemini Titanium」を発表",
-      "articles": [
-        {
-          "id": "2026-12-17-0200-01",
-          "title": "Google、サイバー防御向けAI「Gemini Titanium」を発表",
-          "summary": "米Googleは16日、サイバー防御に特化したAIモデル「Gemini Titanium」を発表した。一般には公開せず、既存の防御支援プログラムに設けた「Fairwind Beacon」を通じ、追加の審査と安全管理要件を満たす組織に提供する。\n\nモデルは、専門家によるソフトウェアの安全性評価や修正作業を支援する。Googleは外部研究者による短期間の評価で既存ソフトウェアの安全性上の問題が見つかったとしている。ただし、個別の発見内容は公表しておらず、すべての深刻度や影響範囲が独立に確認されたわけではない。\n\n米カリフォルニア州のGoogle本社の資料写真：David Nagle／CC BY-SA 4.0（加工なし）。",
-          "sources": [
-            {
-              "name": "Google",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-            },
-            {
-              "name": "9to5Google",
-              "url": "https://9to5google.com/2026/12/16/gemini-titanium/"
-            },
-            {
-              "name": "写真：David Nagle／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Outside_Googleplex_in_Mountain_View,_California.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T01:00:00+09:00",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Outside_Googleplex_in_Mountain_View%2C_California.jpg",
-          "topics": [
-            "tech",
-            "ai",
-            "security"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-17-0200-02",
-          "title": "AnthropicとArm、AIがロボットなどを扱う共通仕様の対応拡大へ",
-          "summary": "米Anthropicと英Armは16日、AIエージェントがセンサーやロボットなどの機器を扱うための共通仕様「Model Hardware Standard（MHS）」の対応拡大に向けた協業を発表した。MHSは研究プレビュー段階で、機器ごとに設定した安全上の制約の範囲で、異なる機器を共通の仕組みから操作できるようにする。\n\nArmは、複数の機器をまとめて扱う機能や、計算能力が限られたセンサーへの対応を共同開発している。Anthropicによると、Universal Robotsは協働ロボットで検証しており、AWSはAIエージェントの開発ツールに対応機能を追加する。両社と米研究機関HHMIジャネリアは、仕様のオープンソース化を準備している。\n\n米サンフランシスコのAnthropicオフィスを訪問したピーター・カイル英閣僚（右）の資料写真（2024年）：Alecsandra Dragoi／英科学・イノベーション・技術省、CC BY 2.0（加工なし）。",
-          "sources": [
-            {
-              "name": "Anthropic",
-              "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
-            },
-            {
-              "name": "Arm",
-              "url": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard"
-            },
-            {
-              "name": "写真：Alecsandra Dragoi／英科学・イノベーション・技術省、CC BY 2.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T00:50:43+09:00",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg",
-          "topics": [
-            "tech",
-            "ai",
-            "semiconductors"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0145",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T01:45:00+09:00",
-      "markets": "米国の12月の住宅建設業者指数は24に低下し、2012年4月以来の低水準となりました。",
-      "highlight": "ロシアとウクライナ、2日目の捕虜交換で502人ずつ解放",
-      "articles": [
-        {
-          "title": "ロシアとウクライナ、2日目の捕虜交換で502人ずつ解放　年内に約700人の追加交換で暫定合意",
-          "summary": "ロシアとウクライナは16日、ベラルーシとウクライナの国境地帯で2日目の捕虜交換を行い、双方が502人ずつを解放しました。ゼレンスキー大統領によると、15日の500人と合わせて2日間で1002人がウクライナに戻り、ロイターは侵攻後で最大規模の交換だと伝えています。米国のウィトコフ特使とクシュナー氏が交換に立ち会い、国境では米国、ロシア、ウクライナ、ベラルーシの当局者による協議も行われました。\n\nロイターによると、2日間の規模はトランプ大統領が以前示していた計3400人を下回りました。ウクライナ側のアラハミア議員は、年末までに約700人規模の交換を新たに行うことで暫定的に合意したと明らかにしました。ゼレンスキー大統領は「交換にはさらに続く段階がある」としています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343534"
-            },
-            {
-              "name": "The Kyiv Independent",
-              "url": "https://kyivindependent.com/ukraine-brings-home-502-pows-on-2nd-day-of-largest-prisoner-exchange-of-russias-war/"
-            },
-            {
-              "name": "The Kyiv Independent",
-              "url": "https://kyivindependent.com/ukrainian-russian-us-officials-hold-talks-on-belarusian-border-amid-pow-exchange/"
-            }
-          ],
-          "publishedAt": "2026-12-16T22:35:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "importance": 2,
-          "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/1/1200x/img_611522d6e7009edf1c452dc7ea58448a43726.jpg",
-          "id": "2026-12-17-0145-01"
-        },
-        {
-          "title": "米住宅建設業者の景況感、12月は24に低下　2012年4月以来の低水準",
-          "summary": "全米住宅建設業者協会（NAHB）が16日発表した12月の住宅市場指数は24で、前月から1ポイント下がり、2012年4月以来の低水準となりました。ロイターがまとめた市場予想は25でした。NAHBは、7％を超える住宅ローン金利や経済の先行き不透明感、物価上昇を上回る住宅費の伸びで、購入希望者が様子見を続けていると説明しています。\n\n項目別では、現在の販売状況が2ポイント低下の26となり、今後6カ月の販売見通しは30、購入希望者の来場は16でともに横ばいでした。来場の指数は、2020年のコロナ禍の初期を除くと15年ぶりの低さに並びました。値下げした業者の割合は42％と前月の46％から下がった一方、値下げ幅の平均は7％と2022年12月以来の大きさでした。NAHBのディーツ首席エコノミストは、2027年も一戸建て住宅の建設は減ると予測しています。",
-          "sources": [
-            {
-              "name": "NAHB（全米住宅建設業者協会）",
-              "url": "https://www.nahb.org/news-and-economics/press-releases/2026/12/housing-market-in-deep-freeze-as-2027-approaches"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343538"
-            }
-          ],
-          "publishedAt": "2026-12-17T00:00:00+09:00",
-          "topics": [
-            "real_estate",
-            "us"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/0/1200x/img_b0a1f58f7ea14c9750f238c7568182a191194.jpg",
-          "id": "2026-12-17-0145-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T01:05:25+09:00",
-      "markets": "",
-      "highlight": "サウジ政府系ファンド、ゲーム大手EAを新グループに組み入れへ",
-      "articles": [
-        {
-          "id": "2026-12-17-0105-01",
-          "title": "サウジ政府系ファンド、ゲーム大手EAを新グループに組み入れへ",
-          "summary": "サウジアラビアの政府系ファンドPIFは16日、ゲーム事業を「Savvy Entertainment」に再編し、米エレクトロニック・アーツ（EA）を傘下に加える計画を発表した。新グループの最高経営責任者（CEO）にはEAのアンドリュー・ウィルソンCEOが就き、EAのトップも兼ねる。\n\n再編では「EA SPORTS FC」や「バトルフィールド」を手がけるEAを、モバイルゲーム大手Scopelyやeスポーツ事業のESL FACEIT Groupと同じ傘下に置く。各社は作品づくりと運営の独立性を維持し、ゲームの知的財産や開発技術などで連携を図るとPIFは説明した。傘下企業の拡大は規制・法務などの手続きに合わせて段階的に進める。\n\n米カリフォルニア州にあるEAの本社の資料写真（2011年撮影）：King of Hearts／CC BY-SA 3.0（加工なし）。",
-          "sources": [
-            {
-              "name": "サウジ公共投資基金（PIF）",
-              "url": "https://annualreport.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-announces-savvy-entertainment-with-andrew-wilson-named-chief-executive-officer/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/middle-east/saudi-wealth-fund-pif-combines-ea-savvy-create-video-game-giant-2026-12-16/"
-            },
-            {
-              "name": "写真：King of Hearts／CC BY-SA 3.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Electronic_Arts_Redwood_City_May_2011.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:33:00+09:00",
-          "topics": [
-            "tech",
-            "games"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Electronic_Arts_Redwood_City_May_2011.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T00:45:00+09:00",
-      "markets": "",
-      "highlight": "ロシア、サハリン1のエクソン旧権益の売却期限を2028年に再延長",
-      "articles": [
-        {
-          "title": "ロシア、サハリン1のエクソン旧権益の売却期限を2028年まで延長　延長は3回目",
-          "summary": "ロシアのプーチン大統領は16日、極東の石油・天然ガス開発事業「サハリン1」で米エクソンモービルが持っていた権益の売却期限を1年延ばし、2028年1月1日とする大統領令に署名しました。大統領令はロシアの法令公開サイトで同日公表されました。ロイター通信とモスクワ・タイムズが報じています。\n\nエクソンは権益30%を持ち事業を運営していましたが、2022年のロシアによるウクライナ侵攻後に撤退を表明しました。ロシアは同年10月、国営ロスネフチの子会社が管理する新しい運営会社に事業を移し、エクソンの権益はロシア企業に売却するよう定めました。売却期限の延長は2026年、2027年に続いて3回目です。事業には日本のサハリン石油ガス開発（SODECO）とインドのONGCビデシュも参加しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343532"
-            },
-            {
-              "name": "The Moscow Times",
-              "url": "https://www.themoscowtimes.com/2026/12/16/russia-again-extends-deadline-to-sell-exxons-former-stake-in-sakhalin-1-a812542"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:44:00+09:00",
-          "topics": [
-            "energy",
-            "diplomacy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/8/1200x/img_88896cc54996962620d74b9a6edaf9a550785.jpg",
-          "id": "2026-12-17-0045-01"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6542,6 +6403,14 @@
   ],
   "stories": [
     {
+      "id": "hokkaido-east-quake-dec-2026",
+      "title": "北海道東方沖の地震と後発地震注意情報",
+      "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、7道県182市町村に25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。政府の地震調査委員会は19日に臨時会合を開き、小原一成委員長が「周辺は規模の近い地震が短期間で続発しやすい」として備えを求めました。",
+      "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
+      "updatedAt": "2026-12-19T22:03:00+09:00",
+      "articleCount": 2
+    },
+    {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
       "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午後10時時点の復旧進捗は95％で、再開後も一部のサイトで続く表示不具合に対応しています。",
@@ -6564,14 +6433,6 @@
       "updatedAt": "2026-12-19T06:00:00+09:00",
       "articleCount": 9,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
-    },
-    {
-      "id": "hokkaido-east-quake-dec-2026",
-      "title": "北海道東方沖の地震と後発地震注意情報",
-      "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、7道県182市町村に25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。政府の地震調査委員会は19日に臨時会合を開き、小原一成委員長が「周辺は規模の近い地震が短期間で続発しやすい」として備えを求めました。",
-      "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
-      "updatedAt": "2026-12-19T22:03:00+09:00",
-      "articleCount": 2
     },
     {
       "id": "boj-hike-yen-weakness",
