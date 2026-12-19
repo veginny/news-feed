@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T00:00:55+09:00",
+  "updatedAt": "2026-12-20T00:15:19+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,62 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0015",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T00:15:19+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが600ドル高と3日続伸しました。",
+      "highlight": "スキージャンプ女子W杯、丸山希が今季初優勝　スイス・エンゲルベルクで通算7勝目",
+      "articles": [
+        {
+          "id": "2026-12-20-0015-01",
+          "title": "スキージャンプ女子W杯、丸山希が今季初優勝　スイス・エンゲルベルクで通算7勝目",
+          "summary": "ノルディックスキーのワールドカップ（W杯）ジャンプ女子は19日、スイスのエンゲルベルクで個人第9戦（HS140メートル）が行われ、丸山希選手（北野建設）が今季初優勝しました。1回目に132メートル、2回目に133メートルを飛び、合計284.7点で2位のアグネス・ライシュ選手（ドイツ）に15.2点差をつけました。W杯通算7勝目です。\n\n国際スキー・スノーボード連盟（FIS）によると、3位はW杯総合首位のニカ・プレブツ選手（スロベニア）でした。日本勢は伊藤有希選手（土屋ホーム）が1回目2位から4位、勢藤優花選手が14位、高梨沙羅選手が18位、佐藤柚月選手が19位でした。エンゲルベルクでは20日にも個人戦が予定されています。",
+          "publishedAt": "2026-12-19T23:14:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?k=2026121900573&g=spo"
+            },
+            {
+              "name": "国際スキー・スノーボード連盟（FIS）",
+              "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/engelberg-enigma-maruyama-celebrates-swiss-success-again"
+            },
+            {
+              "name": "デイリースポーツ（共同）",
+              "url": "https://www.daily.co.jp/general/2026/12/19/0021154272.shtml"
+            }
+          ],
+          "imageUrl": "https://assets.fis-ski.com/f/252177/2976x1760/979c32c394/261219tmi00166-tadeusz-mieczynski-mmnt-fis-v2.jpg"
+        },
+        {
+          "id": "2026-12-20-0015-02",
+          "title": "政府の地震調査委、北海道東方沖地震で臨時会合　委員長「周辺は地震が続発しやすい、備えを」",
+          "summary": "政府の地震調査委員会は19日午後、18日夜に北海道東方沖（色丹島沖）で起きたマグニチュード7.4、最大震度5強の地震について臨時会合を開きました。小原一成委員長（東京大名誉教授）は会合後の記者会見で、余震活動はかなり低調だとしたうえで、「その周辺は規模の近い地震が短期間で続発しやすいことが知られているので、備えてほしい」と述べました。\n\n時事通信によると、この地震は千島海溝で陸側プレートの下に沈み込む海側プレートの内部で起きました。JNNによると、小原委員長は「より規模の大きな地震が発生する可能性は相対的に高まっている」とも話しました。気象庁は19日に北海道・三陸沖後発地震注意情報を出しており、7道県182市町村に25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。",
+          "publishedAt": "2026-12-19T22:03:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "storyId": "hokkaido-east-quake-dec-2026",
+          "sources": [
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?k=2026121900552&g=soc"
+            },
+            {
+              "name": "Yahoo!ニュース（TBS NEWS DIG／JNN）",
+              "url": "https://news.yahoo.co.jp/articles/e4568caad6ea6d19b4b2b9ef401b9e5d3a708227"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0000",
       "edition": "update",
@@ -6284,118 +6340,6 @@
       ]
     },
     {
-      "id": "2026-12-17-0003",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T00:03:03+09:00",
-      "markets": "",
-      "highlight": "Appleとマイクロン、5Gモデム用メモリーで85億ドル規模の契約",
-      "articles": [
-        {
-          "id": "2026-12-17-0003-01",
-          "title": "Appleとマイクロン、5Gモデム用メモリーで85億ドル規模の契約",
-          "summary": "米アップルと米マイクロン・テクノロジーは16日、アップルの自社設計5Gモデム向けメモリーを共同開発すると発表した。契約は約85億ドルの資金拠出を伴い、米バージニア州マナサス工場で作るメモリーの購入を含む。\n\n両社によると、同工場は2028年に低消費電力DRAM「LPDDR5X」の生産を始め、2030年以降も続ける見通し。マイクロンは同工場の能力増強に10億ドル超を追加投資する。アップルは半導体の米国内供給網を構築する取り組みの一環と位置付けている。\n\n自社設計5Gモデムを初搭載したiPhone 16eの資料写真（今回のメモリーを搭載した製品ではありません）：Kyu3a／CC BY-SA 4.0（加工なし）。",
-          "sources": [
-            {
-              "name": "Apple",
-              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
-            },
-            {
-              "name": "ロイター（The Star掲載）",
-              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/16/micron-apple-sign-85-billion-deal-for-us-made-memory-chips"
-            },
-            {
-              "name": "写真：Kyu3a／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:IPhone_16e_back_side.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:15:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/IPhone_16e_back_side.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-17-0003-02",
-          "title": "PhotoshopとLightroom、生成AI機能を一括でオフに",
-          "summary": "米アドビは16日、画像編集ソフト「Photoshop」と「Lightroom」の生成AI機能を設定で一括停止できるようにした。対象は両製品のデスクトップ版とウェブ版、写真管理・編集ソフト「Lightroom Classic」で、デスクトップ版は対応バージョンへの更新が必要になる。\n\nオフにすると、画像の生成塗りつぶしや生成拡張、生成AIを使う削除機能などが無効になる。被写体の選択やマスク作成など、生成AIを使わないAI支援機能は引き続き使える。アドビは2027年1月にIllustratorとInDesign、春にはPremiereとAfter Effectsにも同様の設定を広げる予定だ。\n\nアドビ本社の資料写真：Coolcaesar／CC BY-SA 3.0（加工なし）。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
-            },
-            {
-              "name": "Engadget（Yahoo掲載）",
-              "url": "https://tech.yahoo.com/ai/articles/adobe-let-turn-off-photoshop-140000542.html"
-            },
-            {
-              "name": "写真：Coolcaesar／CC BY-SA 3.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Adobe_HQ.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Adobe_HQ.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-17-0003-03",
-          "title": "米AppLovin、仏広告技術のCriteoに15億ドルの買収提案",
-          "summary": "スマートフォン向け広告技術を手がける米AppLovinは16日、フランスの広告技術企業Criteoに、1株27.50ドルの現金で買収する提案を出した。株式価値は約15億ドルで、Criteoの現金などを差し引くと約12億ドルになる。\n\nCriteoは小売事業者のサイトなどに広告を配信する事業を展開しており、AppLovinは買収で消費者向け広告事業を広げる狙いがある。最終契約はまだ結ばれておらず、Criteoはフランスの従業員代表組織との協議や、すでに発表した米国への法人籍移転を終えた後に買収提案を受諾できる。最終合意に至った場合、両社は株主の承認や当局の審査などを経て2027年半ばの完了を見込む。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/transactional/applovin-offers-about-15-billion-french-adtech-firm-criteo-2026-12-16/"
-            },
-            {
-              "name": "米SEC提出資料",
-              "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498554/d175026ddefa14a.htm"
-            }
-          ],
-          "publishedAt": "2026-12-16T22:05:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-17-0003-04",
-          "title": "ウェブページ取得の6割がボット、Cloudflareの2026年調査",
-          "summary": "米Cloudflareは16日、自社ネットワークが2026年に受けたウェブページ本文（HTML）の取得要求の60％がボットによるものだったと発表した。通信量が安定しているサイトでは、画像なども含めた取得要求が人間によるものは27％増えたのに対し、自動取得は94％増えた。\n\n運営元を確認できたボットでは、Googleの比率が1月の37％から11月には26％になった。11月の同じ集計では、検索用のデータ収集ボットが約19％、AIの学習用が約18％を占めた。利用者に代わってページを取得するAIエージェントに限ると、9月にClaudeがChatGPTを上回り、10〜12月の集計期間ではClaudeが約半数を占めた。\n\nサンフランシスコのCloudflareオフィスの資料写真：HaeB／CC BY-SA 4.0（加工なし）。",
-          "sources": [
-            {
-              "name": "Cloudflare Radar",
-              "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
-            },
-            {
-              "name": "Search Engine Journal",
-              "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/"
-            },
-            {
-              "name": "写真：HaeB／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Cloudflare_office_entrance_area.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Cloudflare_office_entrance_area.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6624,10 +6568,10 @@
     {
       "id": "hokkaido-east-quake-dec-2026",
       "title": "北海道東方沖の地震と後発地震注意情報",
-      "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、北海道から千葉県にかけての7道県182市町村に対し、25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。",
+      "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、7道県182市町村に25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。政府の地震調査委員会は19日に臨時会合を開き、小原一成委員長が「周辺は規模の近い地震が短期間で続発しやすい」として備えを求めました。",
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
-      "updatedAt": "2026-12-19T00:21:00+09:00",
-      "articleCount": 1
+      "updatedAt": "2026-12-19T22:03:00+09:00",
+      "articleCount": 2
     },
     {
       "id": "boj-hike-yen-weakness",
