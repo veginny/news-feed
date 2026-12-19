@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T23:05:44+09:00",
+  "updatedAt": "2026-12-19T23:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,37 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-2340",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T23:40:00+09:00",
+      "markets": "週末のため東京・ニューヨーク市場は取引がありません。日経平均とドル円は週明け21日の動きが焦点です。",
+      "highlight": "東京・杉並区阿佐谷北の住宅街で火事　建物5棟焼け、1人が意識不明",
+      "articles": [
+        {
+          "title": "東京・杉並区阿佐谷北の住宅街で火事　建物5棟焼け、男性1人が意識不明",
+          "summary": "19日午後9時前、東京都杉並区阿佐谷北の2階建ての集合住宅から火が出たと消防に通報がありました。警視庁と東京消防庁によりますと、火元とみられる集合住宅のほか付近の建物にも燃え広がりました。ANNによりますと、建物5棟、あわせて約110平方メートルが焼けました。\n\n集合住宅の1階から男性1人が救助されましたが、意識不明の状態で病院に運ばれました。現場はJR阿佐ケ谷駅から北に約250メートルの住宅街です。警視庁が男性の身元の確認を進めるとともに、火が出た原因を調べています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94400"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17147759"
+            }
+          ],
+          "publishedAt": "2026-12-19T22:52:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94400/20261219de94400_E0000293042_1_l.jpg",
+          "id": "2026-12-19-2340-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-2250",
       "edition": "update",
@@ -6351,65 +6382,6 @@
           "importance": 1,
           "imageUrl": "https://images.chinatimes.com/newsphoto/2026-12-16/1600/20261216001880.jpg",
           "id": "2026-12-16-2345-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-2300",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T23:00:53+09:00",
-      "markets": "",
-      "highlight": "Databricks、40億ドルを調達　企業評価額は2360億ドル",
-      "articles": [
-        {
-          "title": "Databricks、40億ドルを調達　企業評価額は2360億ドル",
-          "publishedAt": "2026-12-16T22:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "summary": "米データ分析企業Databricksは16日、企業評価額2360億ドルで40億ドルを調達したと明らかにした。投資会社TPGが主導し、Clearlake、J.P.モルガン・アセット・マネジメント、T.ロウ・プライスが共同で主導した。\n\n同社は、企業が自社データを分析し、そのデータを使うAIアプリを構築するための基盤を提供している。ロイターによると、同社のサービスは世界で2万を超える組織に使われており、米紙ウォール・ストリート・ジャーナルは7〜9月期に売上高の年換算ペースが80億ドルを超えたと報じた。\n\nDatabricksのアリ・ゴドシCEOの資料写真（2026年6月）：MockingBird45／CC BY-SA 4.0（加工なし）",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Databricks_CEO_and_co-founder_Ali_Ghodsi_presents_the_keynote_at_the_2026_Data_%2B_AI_Summit.jpg",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/databricks-valued-236-billion-strategic-funding-round-2026-12-16/"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1"
-            },
-            {
-              "name": "写真：MockingBird45／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Databricks_CEO_and_co-founder_Ali_Ghodsi_presents_the_keynote_at_the_2026_Data_%2B_AI_Summit.jpg"
-            }
-          ],
-          "id": "2026-12-16-2300-01",
-          "importance": 1
-        },
-        {
-          "title": "Metaのデータセンター増強、年内目標に届かない見通しと米誌報道",
-          "publishedAt": "2026-12-16T20:45:00+09:00",
-          "topics": [
-            "ai",
-            "us",
-            "tech"
-          ],
-          "summary": "米誌WIREDは16日、Metaが2026年末までに新たに稼働させる計算設備の規模について、社内目標の2.1ギガワットに達しない見通しだと報じた。同誌が入手した社内資料では、10月中旬時点で約847メガワット不足する可能性があったが、その後、不足の見込みは約300メガワットまで縮まったという。\n\n同誌によると、設計や機器仕様の変更、発注の遅れなどが計画に影響した。一方、Metaの設備部門幹部は同誌に対し、目標の大部分は達成し、自社の年内の計算需要は満たしていると説明した。同社は10月、米オハイオ州のAI計算拠点「Prometheus」の第1段階が完了したと公表している。",
-          "sources": [
-            {
-              "name": "WIRED",
-              "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"
-            },
-            {
-              "name": "Meta（米オハイオ拠点の発表）",
-              "url": "https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster/"
-            }
-          ],
-          "id": "2026-12-16-2300-02",
-          "importance": 1
         }
       ]
     },
