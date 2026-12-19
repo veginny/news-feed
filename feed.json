@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T02:37:52+09:00",
+  "updatedAt": "2026-12-20T03:15:53+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,38 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0315",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T03:15:53+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが600ドル高と3日続伸しました。",
+      "highlight": "陸自3尉死亡事件、衛生担当が病院搬送を助言　逮捕の隊員ら従わず青森へ連れ帰る",
+      "articles": [
+        {
+          "id": "2026-12-20-0315-01",
+          "title": "陸自3尉死亡事件、衛生担当が病院搬送を助言　逮捕の隊員ら従わず青森へ連れ帰る",
+          "summary": "長野県松本市の山中で私的な「訓練」に参加した陸上自衛隊弘前駐屯地（青森県）所属の3等陸尉が死亡した事件で、傷害の疑いで逮捕された隊員らが、全身にけがをした3尉を松本駐屯地（長野県）に運び込んだ際、容体を確認した衛生担当の隊員から病院に搬送するよう助言されていたことが分かりました。共同通信と毎日新聞が19日、捜査関係者への取材として報じました。容疑者らはこの助言に従わず、3尉を車で青森県まで連れ帰ったとみられています。\n\n共同通信によると、訓練は9月19～22日に行われ、3尉は22日に駐屯地に運び込まれ、23日に青森へ向かい、24日に青森県内の病院で死亡が確認されました。毎日新聞によると、衛生担当は脈を測ったうえで搬送を勧めましたが、容疑者らは他言しないよう求めたとされます。長野県警は、容疑者らが重いけがと認識しながら病院に連れて行かなかったとみて、経緯を調べています。",
+          "publishedAt": "2026-12-19T21:26:00+09:00",
+          "topics": [
+            "society",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "gsdf-matsumoto-private-training",
+          "sources": [
+            {
+              "name": "Yahoo!ニュース（共同通信）",
+              "url": "https://news.yahoo.co.jp/articles/9826fd5427c9f20ac0b24e91ff2b2a63ef532413"
+            },
+            {
+              "name": "Yahoo!ニュース（毎日新聞）",
+              "url": "https://news.yahoo.co.jp/articles/411ff5360c5005d9b47ce09674ee66958c401e5d"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0237",
       "edition": "update",
@@ -6083,124 +6115,6 @@
       ]
     },
     {
-      "id": "2026-12-17-0306",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T03:06:16+09:00",
-      "markets": "",
-      "highlight": "米下院民主党、AI規制の「権利章典」案　子どもの保護など10項目",
-      "articles": [
-        {
-          "id": "2026-12-17-0306-01",
-          "title": "米下院民主党、AI規制の「権利章典」案　子どもの保護など10項目",
-          "summary": "米下院民主党のAI政策委員会は16日、次期議会でのAI規制を巡る10項目の原則を公表した。次期下院議長に就任する見通しのハキーム・ジェフリーズ氏が支持し、次の議会に決議案として提出する方針だと米政治専門メディアのポリティコが報じた。\n\n原則案は、学校内外でAIを利用する子どもの保護策や、AI用データセンターの設置に際して地域社会の同意を求めることなどを盛り込んだ。AI処理の利用量に応じた課金を検討し、その収入を社会保障などに充てる案にも触れている。現段階では党内の立法方針を示す文書で、規制が成立したわけではない。\n\nハキーム・ジェフリーズ下院議員の公式資料写真：同議員事務所（米国パブリックドメイン）。",
-          "sources": [
-            {
-              "name": "Politico",
-              "url": "https://www.politico.com/news/2026/12/16/house-democrats-release-principles-for-regulating-ai-01214787"
-            },
-            {
-              "name": "CNBC",
-              "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
-            },
-            {
-              "name": "写真：ハキーム・ジェフリーズ議員事務所",
-              "url": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T02:36:04+09:00",
-          "topics": [
-            "tech",
-            "ai",
-            "politics"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rep-Hakeem-Jeffries-Official-Portrait.jpg"
-        },
-        {
-          "id": "2026-12-17-0306-02",
-          "title": "米Physical Intelligence、調理や組み立てをこなすロボット向けAI「π1」発表",
-          "summary": "米ロボットAI企業Physical Intelligenceは16日、汎用ロボット向けの基盤モデル「π1」を発表した。画像、映像、言語に加え、ロボットの動作も事前学習に組み込み、指示の理解と実際の操作をひとつのモデルで扱う。\n\n同社は、食材の調理、買い物品の整理、電気配線部品の組み立てなど、複数の手順を含む作業の実演を公開した。評価では学習時に見ていない環境で300種類以上の指示を試し、従来モデルより長い作業を遂行できたとしている。結果は同社による研究評価で、一般家庭や工場で同様の性能が得られると確認したものではない。",
-          "sources": [
-            {
-              "name": "Physical Intelligence（研究発表）",
-              "url": "https://www.pi.website/blog/pi1"
-            },
-            {
-              "name": "PANews",
-              "url": "https://www.panewslab.com/ja/articles/01a27f8a-c2b5-7679-b54f-a08a29521c0a"
-            }
-          ],
-          "topics": [
-            "tech",
-            "ai",
-            "science"
-          ],
-          "importance": 1,
-          "storyId": "physical-intelligence-robotics-ai"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0240",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T02:40:00+09:00",
-      "markets": "独VWの監査役会が、傘下アウディにとって初となる米国工場の建設計画を承認しました。",
-      "highlight": "マクロン仏大統領「平和を望む国があるならウクライナだ」",
-      "articles": [
-        {
-          "title": "マクロン仏大統領「平和を望む国があるならウクライナだ」　ゼレンスキー氏とパリで会談、トランプ氏の発言に反論",
-          "summary": "フランスのマクロン大統領は16日、パリのエリゼ宮でウクライナのゼレンスキー大統領と会談し、弾道ミサイルの迎撃をめざす国々の「対弾道ミサイル連合」の会合を共同で主宰しました。会談後の記者会見でマクロン氏は「平和を望む国があるとすれば、それはウクライナだ」と述べ、名指しは避けつつ、トランプ米大統領の「プーチン氏は合意を望んでいるが、ゼレンスキー氏は望んでいない」という発言に異を唱えました。マクロン氏は、ウクライナも欧州も降伏ではない公正で永続的な平和を望んでいると強調しました。\n\nマクロン氏によると、欧州とウクライナが共同で開発する防空システム「フレイヤ」は2027年初めに最初のミサイル試験を行い、同年末までの運用開始をめざします。調達が難しくなっている米国製の地対空ミサイル「パトリオット」に代わる選択肢と位置づけられ、ゼレンスキー氏は米国がパトリオットの引き渡しを止めていると述べました。マクロン氏は、日本や韓国、米国、欧州諸国などミサイル迎撃システムを持つ国々に納入を急ぐよう求めました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343539"
-            },
-            {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/2026/12/16/macron-hits-back-at-trump-ukraine-will-not-accept-capitulation-or-loss-of-sovereignty"
-            },
-            {
-              "name": "Ukrinform",
-              "url": "https://www.ukrinform.net/rubric-polytics/4195901-macron-meets-zelensky-at-elysee-palace.html"
-            }
-          ],
-          "publishedAt": "2026-12-17T00:52:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/a/1200x/img_ca4410aca26ecd05409678f6d41fbf0167991.jpg",
-          "id": "2026-12-17-0240-01"
-        },
-        {
-          "title": "VW監査役会、アウディ初の米国工場を承認　ジョージア州に約40億ドル",
-          "summary": "ドイツのフォルクスワーゲン（VW）は16日、臨時の監査役会で、傘下の高級車ブランド、アウディが米ジョージア州に新工場を建設する計画を全会一致で承認しました。アウディの監査役会は7日に承認しており、これでアウディとして初めての米国工場の建設が決まりました。ロイターによると投資額は約40億ドルで、2030年代初めに生産を始め、年間約20万台の生産能力と約4500人の雇用を見込みます。\n\nアウディは米国で売る車をすべて輸入しており、ロイターによると関税の負担は年間約10億ユーロに上ります。VWのブルーメ最高経営責任者（CEO）は北米を「収益性の高い成長に向けた重要な市場」と位置づけました。また、競争力のある条件を確保できればドイツ国内の4工場の操業を続けられるとの考えを示し、従来より柔軟な姿勢をとりました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343540"
-            },
-            {
-              "name": "The EV Report",
-              "url": "https://theevreport.com/audi-georgia-plant-volkswagen-board-approval"
-            }
-          ],
-          "publishedAt": "2026-12-17T00:51:00+09:00",
-          "topics": [
-            "mobility",
-            "us"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/2/1200x/img_f2a0eec6c766d2025addd3ac9ad9274f66134.jpg",
-          "id": "2026-12-17-0240-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6469,9 +6383,9 @@
     {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
-      "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 2,
+      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。19日には、逮捕された隊員らが3尉を松本駐屯地に運び込んだ際、衛生担当の隊員から病院搬送を助言されながら従わなかったことが、捜査関係者への取材で分かった。防衛省は隊員の私的活動を巡る特別防衛監察を指示している。",
+      "updatedAt": "2026-12-19T21:26:00+09:00",
+      "articleCount": 3,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
