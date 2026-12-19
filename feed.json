@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:03:28+09:00",
+  "updatedAt": "2026-12-19T09:04:50+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,71 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-0904",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T09:04:50+09:00",
+      "markets": "",
+      "highlight": "欧州の気象衛星Metop-SGB1、打ち上げを再設定　日本時間20日朝に",
+      "articles": [
+        {
+          "id": "2026-12-19-0904-01",
+          "title": "欧州の気象衛星Metop-SGB1、打ち上げを再設定　日本時間20日朝に",
+          "summary": "アリアンスペースは19日（日本時間）、延期していた欧州の気象衛星Metop-SGB1の打ち上げを、仏領ギアナのクールーで現地19日午後9時36分（日本時間20日午前9時36分）に再設定したと発表しました。前回の打ち上げ手順で技術的な問題が発生し、運用再開に必要な分析と確認を行ったとしています。衛星とアリアン6ロケットは安全な状態にあると説明しました。\n\nMetop-SGB1は、欧州の気象予報や気候監視に使う極軌道の観測衛星です。予定通りに進めば、離陸の約1時間5分後にロケットから分離する見通しです。",
+          "sources": [
+            {
+              "name": "アリアンスペース（再設定の発表）",
+              "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/?lang=eng"
+            },
+            {
+              "name": "Space Launch Hub（日付と時刻）",
+              "url": "https://spacelaunchhub.com/launches/ariane-62-metop-sg-b1-2026-12-20"
+            },
+            {
+              "name": "Spaceflight Now（前回の延期と衛星の概要）",
+              "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
+            }
+          ],
+          "publishedAt": "2026-12-19T06:23:01+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-19-0904-02",
+          "title": "米上院銀行委員長、エヌビディア関連記録の保全を要請　司法省など4機関に",
+          "summary": "米上院銀行委員会のティム・スコット委員長は18日、エヌビディアとシンガポールのクラウド事業者メガスピードに関する記録を保存するよう、司法省、財務省、国務省、中央情報局（CIA）に求めました。ロイターによると、要請は両社の子会社に関する記録も対象としています。同委員長は今月3日、エヌビディアにも輸出管理やメガスピードとの取引に関する記録を保存するよう求めていました。\n\n上院では、先端AI半導体が中国に流出した疑いをめぐり、輸出規制の運用を検証しています。今回の要請は政府機関にも記録の保全を求めるもので、新たな輸出規制や処分を決めたものではありません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/senate-banking-nvidia-megaspeed-records/"
+            },
+            {
+              "name": "米上院銀行委員会（3日の保全要請）",
+              "url": "https://www.banking.senate.gov/newsroom/majority/chairman-tim-scott-issues-record-preservation-letter-to-nvidia/"
+            }
+          ],
+          "publishedAt": "2026-12-19T06:47:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tim_Scott_official_portrait.jpg",
+          "imageCredit": {
+            "author": "米上院（資料写真：ティム・スコット上院議員、2018年、加工なし）",
+            "license": "Public Domain (PD-USGov-Congress)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Scott_official_portrait.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-19-0603",
       "edition": "update",
@@ -8069,633 +8134,6 @@
       ]
     },
     {
-      "id": "2026-12-16-0850",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T08:50:00+09:00",
-      "markets": "15日のNYダウは786ドル安の5日続落で取引を終えました。東京市場はこのあと9時に取引が始まります。",
-      "highlight": "高市首相、トランプ大統領と35分間会談　米中首脳会談を前に",
-      "articles": [
-        {
-          "title": "高市首相、トランプ大統領と35分間会談　米中首脳会談を前に",
-          "summary": "日本政府によると、G20首脳会議に出席した高市首相は日本時間16日、アメリカのトランプ大統領とおよそ35分間会談しました。テレビ朝日系（ANN）によると、会談は現地時間15日午後3時半ごろから行われ、両首脳は日米同盟の揺るぎなさを確認しました。\n\n同じくANNによると、高市首相は国家安全保障戦略を近く発表すると説明し、10月にロシアで拘束された北海道新聞の記者の件にも触れて、自国民の保護での協力を求めました。会談は、このあと予定されている米中首脳会談を前に行われました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92201"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17136055"
-            }
-          ],
-          "publishedAt": "2026-12-16T07:34:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "politics"
-          ],
-          "importance": 2,
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92201/20261216de92201_E0000279432_1_l.jpg",
-          "id": "2026-12-16-0850-01"
-        },
-        {
-          "title": "キーウにロシア軍のミサイル攻撃、7人死亡　捕虜交換のさなか",
-          "summary": "ウクライナの首都キーウのクリチコ市長によると、ロシア軍は15日夜（日本時間16日未明）、キーウをミサイルで攻撃し、少なくとも7人が死亡、10人以上がけがをしました。ロイター通信によると、けが人には子ども4人が含まれ、インフラへの攻撃で市内の暖房網の一部も損傷しました。南東部ドニプロでも1人が死亡しました。\n\n攻撃は、ロシアとウクライナが進めている侵攻後最大の捕虜交換のさなかに起きました。ゼレンスキー大統領は「和平実現に近づかないようロシアがあらゆる手を尽くしていることは明白だ」と非難しました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343396"
-            },
-            {
-              "name": "Free Malaysia Today（AFP）",
-              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/16/russian-missile-attack-on-kyiv-kills-7-says-mayor"
-            }
-          ],
-          "publishedAt": "2026-12-16T07:59:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/c/1200x/img_7c754e4c2f057a3686f04f49aa16234e76509.jpg",
-          "id": "2026-12-16-0850-02"
-        },
-        {
-          "title": "ブラジル、G20の「ドラル宣言」を承認せず　気候変動などの欠落を批判",
-          "summary": "ブラジル外務省は15日、G20議長国の米国が公表した文書を首脳宣言として承認しないと表明しました。ロイター通信などによると、ブラジルは気候変動やエネルギー転換など同国が重視する課題が文書に含まれていないと批判しました。\n\nブラジルの地元メディアによると、外務省は強制労働を一方的な貿易措置の理由にすることや、南アフリカが会議に招かれなかったことにも異を唱えました。参加した加盟国で宣言を承認しなかったのはブラジルだけだと伝えています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343394"
-            },
-            {
-              "name": "Mais Região",
-              "url": "https://www.maisregiao.com.br/noticia/96972/brasil-nao-assina-declaracao-do-g20-e-contesta-texto-divulgado-pelos-eua"
-            }
-          ],
-          "publishedAt": "2026-12-16T07:46:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 1,
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/1/1200x/img_e10209c7bc52e374b33d6aaa33b99ac349350.jpg",
-          "id": "2026-12-16-0850-03"
-        },
-        {
-          "title": "“りくりゅう”の三浦璃来さんと木原龍一さんが結婚を発表",
-          "summary": "ミラノ・コルティナオリンピックのフィギュアスケート・ペアで日本勢として初めて金メダルを獲得した“りくりゅう”ペアの三浦璃来さんと木原龍一さんが16日、それぞれのSNSで結婚したことを発表しました。\n\n三浦さんのインスタグラムには、指輪をはめた2人の手の写真などが投稿され、「お互いを支え合いながら、一歩ずつ歩んでいきたいと思います」とつづりました。2人は8月に婚約を発表していました。三浦さんはプロスケーターとしてペア競技の魅力を広めていく考えも示しています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92200"
-            },
-            {
-              "name": "All About ニュース",
-              "url": "https://news.allabout.co.jp/articles/o/135879/"
-            }
-          ],
-          "publishedAt": "2026-12-16T07:29:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92200/20261216de92200_E0000279431_1_l.jpg",
-          "id": "2026-12-16-0850-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0822",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T08:22:00+09:00",
-      "markets": "",
-      "highlight": "Anthropic、AI企業に外部の評価者を常駐させる法律の7原則を提案　2027年の立法を各国に促す",
-      "articles": [
-        {
-          "title": "Anthropic、AI企業に外部の評価者を常駐させる法律の7原則を提案　2027年の立法を各国に促す",
-          "summary": "米Anthropicは15日、最先端のAIを開発する企業の内部に独立した評価者を置くことを義務づける法律について、7つの原則を公表した。評価の対象は、AIが人の制御を外れる危険、AIによるAI研究の自動化、生物兵器や攻撃的なサイバー作戦への悪用、モデルの重みの流出などの重大なリスクに絞る。まずは制御の喪失とAI研究の自動化を優先し、最も進んだ開発企業から始めるべきだとした。\n\n評価者には社内の安全担当とほぼ同じ情報や内部モデルへの接触を認め、企業の編集を受けずに不利な内容も含めて報告書を公表させる。政府は評価結果をもとに、罰金や、深刻な場合は裁判所を通じたモデルの利用制限を求められるようにする一方、企業には反論の機会を与える。対象はAI関連の売上高や開発費が一定以上で、10の25乗回を超える計算量で学習したモデルを持つ企業とする案を示した。Anthropicはすでに評価団体METRのチームを社内に受け入れており、各国に2027年中の立法を求めている。",
-          "publishedAt": "2026-12-16T07:00:00+09:00",
-          "topics": [
-            "ai",
-            "politics",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Anthropic",
-              "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
-            },
-            {
-              "name": "Blockchain.News",
-              "url": "https://blockchain.news/news/anthropic-embedded-independent-ai-evaluators"
-            }
-          ],
-          "id": "2026-12-16-0822-01",
-          "importance": 1
-        },
-        {
-          "title": "グーグル、判断に特化したAIモデル「Gemini Decision 2」を公開　応答は0.12〜0.17秒、価格は据え置き",
-          "summary": "米グーグルは15日、文章を生成せずに判断だけを返すAIモデル「Gemini Decision 2」を公開した。文章や画像、音声、動画、PDFと、あらかじめ決めた質問を渡すと、選択肢ごとの確からしさを1回の処理で返す。はい・いいえや選択式、採点基準による評価などの質問を、同じ入力に対してまとめて投げられる。\n\nAPIの応答時間は0.12〜0.17秒と前のモデルより速く、一度に扱える量は25万6000トークンまで。複数の段階を踏む推論や多言語の理解などが大きく伸び、評価サイト「Artificial Analysis」の判断モデルの指標で79点と首位に並んだという。料金は入力100万トークンあたり0.10ドルで前のモデルと同じ、出力は無料。11月に始めた判断用のAPIでは、すでに300億件を超える判断が処理されたとしている。開発者向けの「Google AI Studio」で使え、企業向けにも試験提供を始めた。",
-          "publishedAt": "2026-12-16T06:52:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Google",
-              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-            },
-            {
-              "name": "StreetInsider",
-              "url": "https://www.streetinsider.com/Corporate+News/Google+releases+Gemini+Decision+2+model+at+same+$0.10+per+1M+token+price/27479845.html"
-            }
-          ],
-          "id": "2026-12-16-0822-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0805",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T08:05:27+09:00",
-      "markets": "",
-      "highlight": "コミー元FBI長官の機密漏えい疑惑、大陪審が起訴を認めず",
-      "articles": [
-        {
-          "id": "2026-12-16-0805-01",
-          "title": "コミー元FBI長官の機密漏えい疑惑、大陪審が起訴を認めず",
-          "summary": "米連邦検察は15日、コミー元連邦捜査局（FBI）長官の機密漏えい疑惑について、連邦大陪審が先週、起訴を認めなかったことを裁判所で明らかにした。司法省は、コミー氏が2016年に報道機関への機密情報の提供に関与したと主張している。\n\nワシントンの連邦地裁は14日、司法省が提出した別の訴追書面を、10年の時効を過ぎていたとして退けた。大陪審の判断はその地裁の判断とは別で、今回、検察側の説明によって明らかになった。",
-          "publishedAt": "2026-12-16T07:00:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/comey-classified-leak-grand-jury-4d77f2752e6671d060b981d46d3df118"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/grand-jury-rejected-trump-doj-bid-charge-comey-over-2016-leak-source-says-2026-12-15/"
-            },
-            {
-              "name": "写真：ジェームズ・コミー氏（資料写真／米司法省）",
-              "url": "https://commons.wikimedia.org/wiki/File:James_Comey_US_Attorney.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/James_Comey_US_Attorney.jpg",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-16-0805-02",
-          "title": "フランス議会、サイバー対策強化法案を可決　エネルギーや医療などに報告義務",
-          "summary": "フランス議会は15日、重要インフラや企業のサイバー対策を強化する法案を可決した。上下両院の協議でまとめた法案を14日に国民議会（下院）、15日に上院が承認した。\n\nエネルギー、医療、交通などを担う官民の組織に、サイバーリスクの管理や重大な事案を当局に報告する義務を課す。欧州連合（EU）が加盟国に求めるサイバー安全指令「NIS2」などを国内法に反映するもので、規制の対象が大幅に広がる。",
-          "publishedAt": "2026-12-16T07:18:00+09:00",
-          "topics": [
-            "security",
-            "politics",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "フランス上院",
-              "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite.html"
-            },
-            {
-              "name": "Banque des Territoires",
-              "url": "https://www.banquedesterritoires.fr/cybersecurite-le-parlement-enfin-adopte-le-projet-de-loi"
-            },
-            {
-              "name": "写真：フランス国民議会（資料写真／Ex13、CC BY-SA 3.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon_Assembl%C3%A9e_nationale.JPG"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Palais_Bourbon_Assembl%C3%A9e_nationale.JPG",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-0805-03",
-          "title": "米アカデミー賞の候補絞り込み、濱口監督作と「ゴジラ-0.0」が残る",
-          "summary": "米映画芸術科学アカデミーは15日、第99回アカデミー賞の12部門で、正式ノミネート前の候補リストを公表した。濱口竜介監督の「急に具合が悪くなる」は国際長編映画賞と撮影賞のリストに入った。\n\n「ゴジラ-0.0」は視覚効果賞の10作品に残った。正式な候補は2027年1月21日に発表され、授賞式は3月14日に行われる。",
-          "publishedAt": "2026-12-16T06:01:00+09:00",
-          "topics": [],
-          "sources": [
-            {
-              "name": "米映画芸術科学アカデミー",
-              "url": "https://press.oscars.org/news/99th-oscarsr-shortlists-12-award-categories-announced"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/oscar-shortlists-digger-dune-odyssey-42928bbb5d453887b76b9a4d6d578645"
-            },
-            {
-              "name": "写真：濱口竜介監督（左から2人目、2022年の資料写真／文部科学省、CC BY 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Ry%C5%ABsuke_Hamaguchi,_Shinsuke_Suematsu,_Hidetoshi_Nishijima,_Teruhisa_Yamamoto.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ry%C5%ABsuke_Hamaguchi%2C_Shinsuke_Suematsu%2C_Hidetoshi_Nishijima%2C_Teruhisa_Yamamoto.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0745",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T07:45:00+09:00",
-      "markets": "",
-      "highlight": "イラン安保高官「米の海上封鎖を破る作戦を始めた」　段階的に進めると表明",
-      "articles": [
-        {
-          "title": "イラン安保高官「米の海上封鎖を破る作戦を始めた」　段階的に進めると表明",
-          "summary": "イランの最高安全保障委員会のモフセン・レザイ事務局長は15日、米国による海上封鎖を破るための具体的な措置を取っているとXに投稿した。軍にはすでに必要な命令が出ており、作戦は予定どおり始まって段階的に進むとしている。\n\nレザイ氏は同じ日、タスニム通信のテレビのインタビューでも、封鎖を破る作戦が始まり部隊が最初の命令を受けたと述べた。米国やイスラエルの航空機が飛び立つ場所はどこでも攻撃すると警告し、米国がイスラマバードでの合意を守っていないとして、交渉への楽観は捨てるとも語った。14日には、一定の距離まで近づいた米艦船への攻撃を命じたと話していた。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343390"
-            },
-            {
-              "name": "Il Sole 24 Ore",
-              "url": "https://en.ilsole24ore.com/art/middle-east-latest-news-irans-rezaei-has-launched-the-operation-to-break-the-us-blockade-AJmJWjmC"
-            }
-          ],
-          "publishedAt": "2026-12-16T07:29:00+09:00",
-          "topics": [
-            "security",
-            "energy",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/d/1200x/img_7d07f762c1ece1514743267c077de65940146.jpg",
-          "id": "2026-12-16-0745-01"
-        },
-        {
-          "title": "2038年冬季五輪、スイスが優先候補に　IOCが集中協議へ、来年4月に決定の可能性",
-          "summary": "国際オリンピック委員会（IOC）の理事会は15日、2038年冬季五輪・パラリンピックの開催地として、スイスを「集中対話」の段階に進めると決めた。スイスとは2023年11月から優先的な協議を続けてきた。\n\nスイスは今後、IOCの質問票に答え、運営体制と資金の保証を示す必要がある。条件を満たせば、来年4月にドミニカ共和国で開くIOC総会で正式に決まる可能性がある。計画では既存か仮設の会場だけを使い、開会式はローザンヌ、閉会式はベルンを想定している。スイスでの冬季五輪は1948年のサンモリッツ大会以来となる。",
-          "sources": [
-            {
-              "name": "NBC Sports",
-              "url": "https://www.nbcsports.com/olympics/news/switzerland-2038-winter-olympics"
-            },
-            {
-              "name": "IANS",
-              "url": "https://ianslive.in/ioc-invites-switzerland-for-targeted-dialogue-to-host-2038-olympic-and-paralympic-winter-games--20261215235332"
-            }
-          ],
-          "publishedAt": "2026-12-16T01:38:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/202612154048873.jpg",
-          "id": "2026-12-16-0745-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0724",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T07:24:00+09:00",
-      "markets": "",
-      "highlight": "グーグル、Mac版「Gemini」のPC操作機能を無料に　日本も対象、「メール」「メモ」などアップル純正アプリとも連携",
-      "articles": [
-        {
-          "title": "グーグル、Mac版「Gemini」のPC操作機能を無料に　日本も対象、「メール」「メモ」などアップル純正アプリとも連携",
-          "summary": "米グーグルは15日、Mac向けのAIアプリ「Gemini」で、AIがパソコンを代わりに操作する「Computer Use」を無料で使えるようにした。これまでは11月に米国で始めた有料プランの利用者に限っていた。対象は米国、インド、日本、韓国の18歳以上の個人アカウントで、英語での利用に限られる。作業は専用の画面の裏側で進むため、利用者はその間もパソコンを使える。\n\nあわせて、アップルの「メール」「メモ」「リマインダー」「カレンダー」「メッセージ」の5つのアプリとつなげるようにした。メッセージやメモを読んで予定や下書きを作れるが、送信や保存の前には必ず利用者の確認を求める。こちらはまず米国で英語向けに始め、ほかの国にも広げる。フォルダーやPDF、表計算のデータから文書や表、Webアプリを作り、チャットの横にタブで並べて編集できる機能も加えた。",
-          "publishedAt": "2026-12-16T03:33:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "AppleInsider",
-              "url": "https://appleinsider.com/articles/26/12/15/google-gemini-for-mac-makes-computer-use-features-free-for-all"
-            },
-            {
-              "name": "Unite.AI",
-              "url": "https://www.unite.ai/google-rolls-out-free-gemini-computer-use-on-mac-in-four-countries/"
-            }
-          ],
-          "imageUrl": "https://media.appleinsider.com/gallery/70274-148123-67088-141003-IMG_4159-xl-xl.jpg",
-          "id": "2026-12-16-0724-01",
-          "importance": 1
-        },
-        {
-          "title": "エヌビディア、オラクルの157億ドルの設備購入資金を融資と米セマフォー報道　アマゾンには支払い猶予ほぼ1年",
-          "summary": "米オラクルが14日の決算説明会で明らかにした157億ドルの設備購入向けの融資枠について、資金の出し手は米エヌビディアだと、米ニュースサイトのセマフォーが15日に報じた。オラクルの財務責任者によると、金利は5.5％の固定で5年かけて返し、買った機器を担保にする。オラクルは融資枠を必ず使う必要はないという。ロイターは独自に確認できていないとしている。\n\nセマフォーによると、エヌビディアは米国の大口顧客向けに支払い条件や納入の条件を緩めており、米アマゾンには半導体代金の支払いにほぼ1年の猶予を与えた。米国の輸出規制の強化で海外向けの販売が減る恐れがあるなか、米国内の受注を固める狙いとみられる。エヌビディアはこれまでもOpenAIへの出資などで顧客を資金面で支えており、自社製品の購入資金を自ら出す「循環的な資金の流れ」への懸念が出ている。エヌビディアとオラクルはコメントしていない。",
-          "publishedAt": "2026-12-16T05:50:00+09:00",
-          "topics": [
-            "semiconductors",
-            "ai",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Semafor",
-              "url": "https://www.semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow"
-            },
-            {
-              "name": "ロイター（KWSN）",
-              "url": "https://kwsn.com/2026/12/15/nvidia-provided-oracles-15-7-billion-equipment-financing-semafor-reports/"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/stock-market-news/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-5088386"
-            }
-          ],
-          "imageUrl": "https://storage.googleapis.com/media.mwcradio.com/mimesis/2026-12/15/2026-12-15T213604Z_1_LYNXNPEMBE27O_RTROPTP_3_ORACLE-RESULTS.JPG",
-          "id": "2026-12-16-0724-02",
-          "importance": 2
-        },
-        {
-          "title": "カナダ銀行のマックレム総裁、AIは金融安定にとって「点滅する黄信号」　循環的な資金の流れやサイバー攻撃に警戒",
-          "summary": "カナダ銀行（中央銀行）のティフ・マックレム総裁は15日、西部バンクーバーで講演し、AIは金融の安定にとって「青信号でも赤信号でもなく、点滅する黄信号だ」と述べた。慎重に進むべきだという意味で、企業には危険を意識しながらAIの導入を進めるよう求めた。導入が遅れれば生産性を高める機会を失うとも指摘した。\n\nマックレム氏は、AIへの投資がデータセンターなどの大規模な建設を生み、金融システムとの結びつきを強めていると説明した。大手AI企業がほかの企業のAI投資に資金を出す「循環的な資金の流れ」や「借金の上に重ねた借金」への懸念を示し、カナダの大手銀行もこうした融資で役割を広げているため、大きな調整が起きれば影響はハイテク株にとどまらないと述べた。AIの危険の中で最も重く見るのはサイバー攻撃で、AIが攻撃を速く安く高度にし、日々の決済を止める恐れがあるとして、銀行や金融当局と対策を進めているという。",
-          "publishedAt": "2026-12-16T04:20:00+09:00",
-          "topics": [
-            "ai",
-            "rates_fx",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Global News（カナディアン・プレス）",
-              "url": "https://globalnews.ca/news/12193919/tiff-macklem-ai-financial-stability-bank-of-canada/"
-            },
-            {
-              "name": "カナダ銀行",
-              "url": "https://www.bankofcanada.ca/2026/12/2026-12-speech-tiff-macklem-governor-bank-canada-2026-12-15/"
-            }
-          ],
-          "imageUrl": "https://globalnews.ca/wp-content/uploads/2026/12/a704971541fda7d68ce3826b81ad6cc986fa9255c191286dca35cebceb833ecd.jpg",
-          "id": "2026-12-16-0724-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0700",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T07:00:49+09:00",
-      "markets": "",
-      "highlight": "米ミネソタ州、看護師プレッティさん死亡事件で国境警備隊員を起訴",
-      "articles": [
-        {
-          "id": "2026-12-16-0700-01",
-          "title": "米ミネソタ州、看護師プレッティさん死亡事件で国境警備隊員を起訴",
-          "summary": "米ミネソタ州の検察は15日、1月にミネアポリスで看護師アレックス・プレッティさんが死亡した事件で、連邦国境警備隊のヘスス・オチョア隊員を第2級殺人の罪で起訴した。地元裁判所は逮捕状を出した。\n\n事件は連邦政府が移民取り締まりを強化していた時期に起き、その後、現地で抗議が続いた。プレッティさんの遺族は今回の起訴を歓迎した。現場にいた別の連邦職員については、今回の起訴の対象にはなっていない。",
-          "publishedAt": "2026-12-16T04:36:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/immigration-shooting-charges-pretti-13f220fdaea462e9448726674133181d"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
-            },
-            {
-              "name": "写真：プレッティさんの追悼の場（資料写真／Chad Davis、CC BY 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Candles_at_Alex_Pretti_Memorial,_Minneapolis.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Candles_at_Alex_Pretti_Memorial%2C_Minneapolis.jpg",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-16-0700-02",
-          "title": "習近平氏、AIを巡る米中対話に言及　G20で各国との協力に意欲",
-          "summary": "中国の習近平国家主席は15日、米フロリダ州で開かれたG20首脳会議のAIに関する討議で、中国と米国はAIについて対話の枠組みを設けていると述べた。米国以外の国とも対話し、協力する意向を示した。\n\n習氏は、AIの普及には機会と課題の両方があり、人々の暮らしの向上に役立てるべきだと述べた。トランプ米大統領も中国とAIの安全策を協議する考えを示しているが、両首脳が新たな共通ルールに合意したとの発表はない。",
-          "publishedAt": "2026-12-16T04:28:00+09:00",
-          "topics": [
-            "ai",
-            "diplomacy",
-            "tech"
-          ],
-          "storyId": "g20-miami-2026",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3159734?display=1"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
-            },
-            {
-              "name": "写真：習近平氏（2025年の資料写真／エクアドル大統領府）",
-              "url": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_in_2025.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Xi_Jinping_in_2025.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-0700-03",
-          "title": "欧州宇宙機関、独自の有人宇宙船に向け準備へ　2.6億ユーロを振り替え",
-          "summary": "欧州宇宙機関（ESA）の加盟国は15日、ローマでの閣僚会合で、有人宇宙飛行や月探査などのために既存の予算から2億6000万ユーロを振り替える方針を承認した。このうち1億ユーロは、欧州が独自に宇宙飛行士を軌道へ運ぶ宇宙船の調査や技術開発に充てる。\n\n別の1億ユーロは日本との協力を含む無人の月探査に、残りの6000万ユーロは米国の月探査計画「アルテミス」向けの機器に充てる。ESAは2036年までの独自の有人飛行を視野に入れるが、今回承認されたのは準備段階の資金で、打ち上げ日程が決まったわけではない。",
-          "publishedAt": "2026-12-16T03:24:00+09:00",
-          "topics": [
-            "space",
-            "science",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "欧州宇宙機関（閣僚会合決議）",
-              "url": "https://media.esa.int/global/public/document/official-documents-pdf-/2026/12/imm26-resolution.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/aerospace-defense/esa-chief-seeks-backing-independent-human-spaceflight-2026-12-15/"
-            },
-            {
-              "name": "写真：パリのESA本部（資料写真／ESA/P. Sebirot、CC BY-SA 3.0 IGO）",
-              "url": "https://commons.wikimedia.org/wiki/File:ESA_Headquarters_in_Paris.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/ESA_Headquarters_in_Paris.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T06:40:00+09:00",
-      "markets": "15日のNYダウは786ドル安の4万7713ドルと5日続落し、S&P500は1.30％安の6893、ナスダックは0.87％安の2万3106で取引を終えました。",
-      "highlight": "NY株、ダウ786ドル安で5日続落　年初来でマイナスに",
-      "articles": [
-        {
-          "title": "NY株、ダウ786ドル安で5日続落　年初来でマイナスに転落、オラクルは急伸",
-          "summary": "15日の米国株式市場で、ダウ工業株30種平均は前日比786.04ドル（1.62％）安の4万7713.51ドルと5営業日続落しました。S&P総合500種指数は1.30％安の6893.46、ナスダック総合指数は0.87％安の2万3106.43で取引を終えました。ロイターによると、ダウの年初来の騰落率は11月20日以来初めてマイナスに転じ、AP通信の集計では年初来0.7％安です。\n\nオラクルは第3四半期の売上高見通しが市場予想を上回ったことや、グーグル、メタとの総額420億ドルの新規契約の発表を受けて急伸しましたが、ハイテク株全般には買いが広がりませんでした。ロイターは、AI投資の収益性や資金調達への懸念から関連銘柄の買いが限られ、エヌビディアは10月上旬の終値ベースの最高値から約50％下がったと伝えています。原油安を受けてS&Pエネルギー株指数は2.41％下落し、VIX指数は25.40に上がりました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343383"
-            },
-            {
-              "name": "Yahoo Finance（AP）",
-              "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
-            }
-          ],
-          "publishedAt": "2026-12-16T06:16:00+09:00",
-          "topics": [
-            "stocks",
-            "us",
-            "ai"
-          ],
-          "importance": 2,
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/3/1200x/img_43969f13b6d62cec4a2ba960771046fc67020.jpg",
-          "id": "2026-12-16-0640-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0626",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T06:26:00+09:00",
-      "markets": "",
-      "highlight": "マイクロソフトの「Copilot」、法人の週間利用者が8000万人超に　1年で2倍以上、ブルームバーグ報道",
-      "articles": [
-        {
-          "title": "マイクロソフトの「Copilot」、法人の週間利用者が8000万人超に　1年で2倍以上、ブルームバーグ報道",
-          "summary": "米マイクロソフトのAIアシスタント「Copilot」の法人向けの週間利用者が8000万人を超え、1年前の2倍以上になったと、米ブルームバーグが15日に報じた。同日の社内会議で、Copilotを統括するジェイコブ・アンドリュー上級副社長が社員に説明したという。この数字には有料と無料の利用者がともに含まれ、有料の利用者数とは別に数えている。同社は6月時点で、有料の利用者が3000万人を超えたとしていた。\n\nアンドリュー氏は、利用の継続率や回答の質が改善したと説明した。会議ではサティア・ナデラCEOも、ここ数カ月でCopilotへの見方が「大きく変わった」と述べたという。マイクロソフトはこれまでに、消費者向けのCopilotの利用者1億7000万人を、消費者向けと法人向けを統合した新しい仕組みに移している。",
-          "publishedAt": "2026-12-16T05:43:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Investing.com（ブルームバーグ報道）",
-              "url": "https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187"
-            },
-            {
-              "name": "Yahoo Finance（Investing.com）",
-              "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-copilot-hits-80m-weekly-211322614.html"
-            }
-          ],
-          "id": "2026-12-16-0626-01",
-          "importance": 2
-        },
-        {
-          "title": "アップル、iOS 27.4のベータ版でSafariに画像検索　「Apple Music」と「App Store」に対話型のAI検索も準備",
-          "summary": "米アップルは15日、開発者向けに「iOS 27.4」と「iPadOS 27.4」の最初のベータ版を配布した。ブラウザー「Safari」に画像検索の機能が加わり、アドレスバーのカメラのアイコンから撮影した写真や、手持ちの写真・ファイルを添えて、グーグルなど設定した検索エンジンで調べられる。初めて起動したときに使うかどうかを選べ、添付した画像をすぐに送るかは設定で切り替えられる。\n\n米アップル情報サイトのマックルーマーズは、同じベータ版のプログラムの中に、音楽配信「Apple Music」とアプリストア「App Store」向けの対話型のAI検索「Ask Music」「Ask the App Store」の記述を見つけたと伝えた。聴いた曲の履歴などをもとに曲探しやプレイリスト作り、アプリの比較などを手伝う機能とみられ、通常の検索も残る。設定でオフにでき、会話の記録は一定期間後に消すと説明されている。まだ使える状態にはなっていない。",
-          "publishedAt": "2026-12-16T04:13:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "MacRumors",
-              "url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/"
-            },
-            {
-              "name": "MacRumors",
-              "url": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/"
-            },
-            {
-              "name": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/15/ios-27-4-adds-new-image-search-feature-to-safari/"
-            }
-          ],
-          "imageUrl": "https://images.macrumors.com/t/XkN66qDJJhEUuqSNZ_sI8CTg_IY=/2000x/article-new/2026/12/safari-image-search.jpg",
-          "id": "2026-12-16-0626-02",
-          "importance": 1
-        },
-        {
-          "title": "マイクロソフトのWebサーバーの欠陥を自動で突くワーム「NemesIIS Autohunt」が出現　ESETが確認、暗号資産の採掘ソフトも",
-          "summary": "スロバキアのセキュリティー会社ESETは、マイクロソフトのWebサーバーソフト「IIS」とASP.NETを使うサーバーを自動で探して侵入する、自己増殖型のマルウエア「NemesIIS Autohunt」を確認したと明らかにした。英IT専門メディアのレジスターが15日に報じた。12月の定例更新で修正された.NET Frameworkの重大な欠陥（通称NemesIIS）を突くもので、更新していないサーバーが狙われている。\n\nワームは国をランダムに選んでネット上のサーバーを調べ、欠陥のあるサーバーに別のマルウエアを取り込む仕組みを入れる。暗号資産モネロの採掘ソフトが入れられた例もあった。ESETが確認したワームは数十件だが、自社製品から見える範囲に限られるため、実際の被害はさらに広いとみている。表示される文言は簡体字中国語だった。ESETは管理者向けに感染を調べるための情報を公開した。",
-          "publishedAt": "2026-12-16T04:44:00+09:00",
-          "topics": [
-            "security",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "The Register",
-              "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807"
-            },
-            {
-              "name": "ESET（欠陥の解説）",
-              "url": "https://eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/"
-            }
-          ],
-          "id": "2026-12-16-0626-03",
-          "importance": 1
-        },
-        {
-          "title": "SNSのBluesky、投稿の編集機能を試験導入　公開から5分以内、編集履歴は誰でも見られる",
-          "summary": "米SNS「Bluesky（ブルースカイ）」は15日、投稿を後から直せる編集機能をベータ版として公開した。投稿してから5分以内なら本文と画像の代替テキストを書き換えられ、画面に残り時間が表示される。画像や動画は差し替えられない。\n\n編集した投稿には「編集済み」の表示が付き、タップすると編集の履歴を誰でも確認できる。編集前に投稿を引用していた人には、引用後に内容が変わったことが知らされる。使うには設定の「ベータ機能」でオンにする。",
-          "publishedAt": "2026-12-16T02:01:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "Bluesky公式",
-              "url": "https://bsky.app/profile/bsky.app/post/3n4pwhcnzok2b"
-            },
-            {
-              "name": "NewsBytes",
-              "url": "https://www.newsbytesapp.com/news/science/bluesky-rolls-out-5-minute-post-editing-feature-in-beta/tldr"
-            }
-          ],
-          "id": "2026-12-16-0626-04",
-          "importance": 1
-        },
-        {
-          "title": "マイクロソフトの新組織「Xbox Labs」、作り直したPC向けXboxアプリを試験公開　起動が最大6割速く、メモリーは7割減",
-          "summary": "米マイクロソフトのゲーム事業Xboxで新しい技術を試す組織「Xbox Labs」は、初めての取り組みとして、PC向けの「Xbox」アプリを作り直した試験版を公開した。米ゲーム誌PCゲーマーが15日に報じた。プログラミング言語Rustで書き直し、11月に刷新したアプリと比べて最初の読み込みが最大60％速く、最短1.7秒で起動するという。使うメモリーも約70％減ったとしている。\n\n試験版はXboxの先行テストプログラム「Xbox Insiders」の参加者向けで、同社はまだテスト中だとしている。Xbox Labsは10月にXboxのアシャ・シャルマCEOが新設を発表した組織で、新しいアイデアをプレーヤーや開発者が試せる形にすることを目的にしている。",
-          "publishedAt": "2026-12-16T02:38:00+09:00",
-          "topics": [
-            "games",
-            "software",
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "PC Gamer",
-              "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/"
-            },
-            {
-              "name": "Xbox Wire（Xbox Labsの発表）",
-              "url": "https://news.xbox.com/en-us/2026/10/13/introducing-xbox-labs/"
-            }
-          ],
-          "imageUrl": "https://cdn.mos.cms.futurecdn.net/WC6bGUCypPXHqMYFTQMMSk.jpg",
-          "id": "2026-12-16-0626-05",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8934,7 +8372,7 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。17日の米国株はNYダウが前日比1057ドル高と大幅続伸した。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
       "updatedAt": "2026-12-18T15:44:00+09:00",
-      "articleCount": 11,
+      "articleCount": 10,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -8981,7 +8419,7 @@
       "title": "イラン情勢とホルムズ海峡・原油価格",
       "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は16日、海峡でタンカー4隻が爆発・炎上したと発表し、通航管理の「新たな段階」を主張しましたが、ロイターは確認できていないとしています。同じ日にはイラク・バスラ港の近くでもタンカーが無人機に攻撃されました。",
       "updatedAt": "2026-12-17T03:41:00+09:00",
-      "articleCount": 2,
+      "articleCount": 1,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     },
     {
@@ -8990,14 +8428,14 @@
       "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 8
+      "articleCount": 5
     },
     {
       "id": "ukraine-ceasefire-attacks",
       "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
       "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日と16日、米国の仲介で侵攻後最大の捕虜交換を行い、ウクライナ側に計1002人が戻ったほか、年内に約700人の追加交換で暫定合意したとされています。一方、15日夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。",
       "updatedAt": "2026-12-16T22:35:00+09:00",
-      "articleCount": 4,
+      "articleCount": 3,
       "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
     },
     {
