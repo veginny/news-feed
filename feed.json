@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T09:04:50+09:00",
+  "updatedAt": "2026-12-19T10:01:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1001",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T10:01:42+09:00",
+      "markets": "",
+      "highlight": "GMOのレンタルサーバー、Web表示の復旧進捗が80％に　次回報告は14時",
+      "articles": [
+        {
+          "id": "2026-12-19-1001-01",
+          "title": "GMOのレンタルサーバー、Web表示の復旧進捗が80％に　次回報告は14時",
+          "summary": "GMOインターネットは19日午前10時、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が80％に達したと発表しました。同日午前6時の70％から10ポイント上がりました。不正アクセスを受けて停止した両サービスでは、17日午前8時からWeb表示を順次再開しています。\n\n同社は復旧したサーバーの利用者にメールで通知しており、再開後も正常に表示されない一部のサイトには順次対応しています。午前10時の報告では全体の復旧完了時期を示しておらず、次回の進捗報告は19日午後2時の予定です。",
+          "sources": [
+            {
+              "name": "GMOインターネット（19日10時の定期報告）",
+              "url": "https://internet.gmo/info/news/6"
+            },
+            {
+              "name": "ASCII.jp（復旧開始の報道）",
+              "url": "https://ascii.jp/elem/000/004/461/4461722/"
+            }
+          ],
+          "publishedAt": "2026-12-19T10:00:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1,
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "imageCredit": {
+            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-19-0904",
       "edition": "update",
@@ -7801,339 +7838,6 @@
       ]
     },
     {
-      "id": "2026-12-16-1000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T10:00:54+09:00",
-      "markets": "",
-      "highlight": "10月の機械受注、前月比0.5％増　2カ月ぶりに増加",
-      "articles": [
-        {
-          "id": "2026-12-16-1000-01",
-          "title": "10月の機械受注、前月比0.5％増　2カ月ぶりに増加",
-          "summary": "内閣府が16日発表した10月の機械受注統計によると、民間設備投資の先行指標となる船舶・電力を除く民需は、季節調整済みで前月比0.5％増の1兆717億円だった。9月は0.3％減で、増加は2カ月ぶり。3カ月移動平均は前月比1.7％増と、3カ月連続で伸びた。\n\n官公需や外需を含む受注総額は8.2％増えた。内閣府は、機械受注に持ち直しの動きがみられるとの基調判断を据え置いた。",
-          "publishedAt": "2026-12-16T08:50:00+09:00",
-          "topics": [],
-          "sources": [
-            {
-              "name": "内閣府・機械受注統計",
-              "url": "https://www.esri.cao.go.jp/jp/stat/juchu/2026/2610juchu.html"
-            },
-            {
-              "name": "Investing.com・経済指標",
-              "url": "https://jp.investing.com/economic-calendar/pemesanan-mesin-inti-60"
-            },
-            {
-              "name": "写真：内閣府庁舎（資料写真／Yuukokusya、CC BY-SA 3.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Cabinet_Office_Government_Buildings.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cabinet_Office_Government_Buildings.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-1000-02",
-          "title": "12月の国内製造業PMI、54.8に上昇　4カ月ぶりの高水準",
-          "summary": "S&Pグローバルが16日に公表した12月の日本の製造業購買担当者景気指数（PMI）速報値は54.8となり、11月の53.6から上がった。生産と新規受注が伸び、拡大と縮小の境目となる50を上回って、8月以来の高水準となった。同社のエコノミストは、AI関連や電子機器の需要が製造業を支えたと指摘した。\n\nサービス業の速報値も50.9から52.7へ上昇し、製造業とサービス業を合わせた総合指数は51.7から53.0になった。一方、先行きへの企業の信頼感は、物価上昇や人手不足などへの懸念から2020年8月以来の水準に落ち込んだとロイターは伝えた。",
-          "publishedAt": "2026-12-16T09:30:00+09:00",
-          "topics": [
-            "ai"
-          ],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/japan-dec-manufacturing-activity-hits-four-month-high-pmi-shows-2026-12-16/"
-            },
-            {
-              "name": "S&Pグローバル・12月速報の公表案内",
-              "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/resilient-growth-and-stubborn-inflation-five-things-to-watch-in-the-december-pmis"
-            },
-            {
-              "name": "写真：トヨタ自動車本社工場（資料写真／Oka21000、CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:TOYOTA_MOTOR_HOMSHA_PLANT_JD19j13a.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/TOYOTA_MOTOR_HOMSHA_PLANT_JD19j13a.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-1000-03",
-          "title": "英国の賃上げ合意、中央値3.3％　3月以来の高水準",
-          "summary": "英調査会社ブライトマインによると、11月までの3カ月間に英国の企業が合意した年間賃上げ率の中央値は3.3％だった。ロイターが16日に報じたもので、10月までの3カ月間の3.1％から上がり、今年1〜3月以来の高水準となった。今回の集計は従業員約52万人を対象とする28件の合意に基づく。\n\n一方、英統計局によると、8〜10月の賞与を除く平均賃金は前年同期比3.4％増と、前の3カ月間の3.6％増から鈍化した。英イングランド銀行は17日の政策金利発表を前に、賃上げが物価に与える影響を注視している。",
-          "publishedAt": "2026-12-16T09:04:17+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/world-at-work/uk-employers-offer-biggest-pay-settlements-since-march-brightmine-says-2026-12-16/"
-            },
-            {
-              "name": "英国統計局・雇用統計",
-              "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026"
-            },
-            {
-              "name": "写真：ロンドンのリバプール・ストリート駅（資料写真／Nic McPhee、CC BY-SA 2.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Liverpool_Street_Station.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Liverpool_Street_Station.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0940",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T09:40:00+09:00",
-      "markets": "日経平均は711円安の5万7486円で寄り付き、その後下げ幅は一時1100円を超えています。",
-      "highlight": "米下院、国防権限法案の審議入りを再び否決　65年続いた毎年の成立が途切れるおそれ",
-      "articles": [
-        {
-          "title": "高市首相、G20で重要鉱物の輸出規制などを問題提起したと会見　首脳宣言に日本提案を反映",
-          "summary": "高市首相は16日（日本時間）、G20首脳会議が開かれた米国で記者会見し、会議では重要鉱物をめぐる恣意的な輸出規制や過剰生産の問題を取り上げ、各国に協調した対応を呼びかけたと述べました。エネルギーの安定供給を確保するための原則づくりも訴え、こうした点は首脳宣言に反映されたと説明しました（ロイター）。\n\nNHKによると、ドラル宣言には日本側の提案を踏まえ、重要鉱物などの不要な輸出規制を避けるよう各国に強く求める内容が盛り込まれました。高市首相は15日の会議でも、重要鉱物の恣意的な輸出規制に懸念を示していました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343401"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92176"
-            }
-          ],
-          "publishedAt": "2026-12-16T08:38:00+09:00",
-          "topics": [
-            "diplomacy",
-            "energy",
-            "china"
-          ],
-          "importance": 1,
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/8/1200x/img_683770c9f22603764dd8f1e07b1d555c52351.jpg",
-          "id": "2026-12-16-0940-01"
-        },
-        {
-          "title": "日経平均、711円安で取引開始　米株安を受け続落、下げ幅は一時1100円超",
-          "summary": "16日の東京株式市場で、日経平均株価は前日比711円54銭（1.22％）安の5万7486円67銭で取引を始め、続落しました。前日の米国株安の流れを引き継いで売りが先行し、その後、下げ幅は一時1100円を超えました。業種別では鉱業や石油・石炭製品、銀行などが下げ、空運は底堅い動きです。個別ではトヨタ自動車やソニーグループ、東京エレクトロンが下落し、キオクシアは3％超下げました（ロイター）。\n\nフィスコ配信の財経新聞によると、AI投資の先行きや信用リスクへの警戒感に加え、今週の日銀金融政策決定会合の結果と植田総裁の会見を前に、積極的な買いは控えられています。一方、原油先物の下落や米長期金利の低下は相場の支えになっているといいます。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343407"
-            },
-            {
-              "name": "財経新聞（フィスコ）",
-              "url": "https://www.zaikei.co.jp/article/20261216/882546.html"
-            }
-          ],
-          "publishedAt": "2026-12-16T09:05:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 1,
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/4/1200x/img_84c26790928d59b869dae87967c93408119450.jpg",
-          "id": "2026-12-16-0940-02"
-        },
-        {
-          "title": "米下院、国防権限法案の審議入りを再び否決　65年続いた毎年の成立が途切れるおそれ",
-          "summary": "米下院は15日（日本時間16日未明）、国防政策の大枠を定める国防権限法案（NDAA）の審議入りに必要な議事規則の決議案を212対216の反対多数で否決しました。否決は1週間足らずで2度目です。民主党議員に加え、共和党のマッシー、デビッドソン、バーチェット、スパーツの4議員が反対しました。ABCニュースによると、民主党の多くは、イランでの攻撃的な軍事作戦に資金を使うことを制限するよう求めています。\n\nロールコールによると、上下両院の調整版はまだまとまっておらず、両院は1週間足らずで年内の日程を終える予定です。年内に成立しなければ65年続いてきた毎年の成立が途切れ、1月からは民主党が上下両院で多数派となるため、内容の見直しを求めるとみられます。国防総省の予算は、先週成立したつなぎ予算で確保されています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343408"
-            },
-            {
-              "name": "Roll Call",
-              "url": "https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/Politics/house-fails-advance-crucial-defense-spending-bill/story?id=138957136"
-            }
-          ],
-          "publishedAt": "2026-12-16T04:12:00+09:00",
-          "topics": [
-            "us",
-            "security",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/e/1200x/img_1ed804cdd5f31cc9e467283a649b0973100342.jpg",
-          "id": "2026-12-16-0940-03"
-        },
-        {
-          "title": "独VW、コスト削減を巡る労使交渉が物別れ　1月にストの可能性",
-          "summary": "独フォルクスワーゲン（VW）の経営陣と労働組合IGメタルは15日、ドイツ東部ツウィッカウの工場で大規模なコスト削減策を巡る2回目の交渉を約3時間行いましたが、合意に至りませんでした。ストライキをしない取り決めは年末で切れるため、1月からストが可能になります。次回の交渉は1月7日にハノーバーで開かれる予定で、ロイターによると、IGメタルの交渉委員会は21日にストを提案するかどうかを決めます。\n\nVWは2027年と28年の賃上げ凍結や、需要に応じた労働時間の調整などを求めており、中国メーカーとの競争激化や関税負担を理由に挙げています。ブルームバーグによると、IGメタルは5％の賃上げと12万人超の雇用の保障を求め、エムデン、ツウィッカウ、ハノーバーの工場の将来について確約がなければ譲歩しない姿勢です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343392"
-            },
-            {
-              "name": "Transport Topics（ブルームバーグ）",
-              "url": "https://www.ttnews.com/articles/vw-pay-talks-fail-risk-strike"
-            }
-          ],
-          "publishedAt": "2026-12-16T03:12:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/a/1200x/img_fa753b094e1227a44cd76fed3a3291c045774.jpg",
-          "id": "2026-12-16-0940-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0924",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T09:24:00+09:00",
-      "markets": "",
-      "highlight": "米保険大手オールステート、11月からのシステム障害は「AIを使ったサイバー攻撃」と開示　顧客対応や新規販売が一時停止",
-      "articles": [
-        {
-          "title": "米保険大手オールステート、11月からのシステム障害は「AIを使ったサイバー攻撃」と開示　顧客対応や新規販売が一時停止",
-          "summary": "米保険大手オールステートは15日（米国時間）、米証券取引委員会（SEC）に提出した書類で、社内のシステムがAIを使ったサイバー攻撃を受けたとみていると明らかにした。11月18日から不審な動きを確認し、被害を抑えるためにアプリを停止したり一部システムへの接続を止めたりした結果、顧客対応や代理店の支援、新規の契約販売が一時的に止まったという。同社が今回の件をSECに開示するのは初めて。\n\n同社は攻撃の全容や影響をなお調べており、外部の調査会社や捜査当局と協力している。財務への重大な影響はないとしつつ、障害で生じた顧客の損失は補うとしている。保険金の請求やロードサービスは代替手段で続けた。テッククランチによると、障害は米感謝祭の直前に表面化し、ウェブサイトなどが使えない状態が続いていた。開示を受けて、同社株は15日の時間外取引で約2％下落した。",
-          "sources": [
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
-            },
-            {
-              "name": "Insurance Journal",
-              "url": "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/stock-market-news/allstate-shares-slip-2-after-insurer-discloses-aidriven-cyberattacks-5088487"
-            }
-          ],
-          "publishedAt": "2026-12-16T07:29:00+09:00",
-          "topics": [
-            "security",
-            "ai",
-            "tech"
-          ],
-          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?w=1024",
-          "id": "2026-12-16-0924-01",
-          "importance": 2
-        },
-        {
-          "title": "OpenAI、米議会に中国のAI企業への学習データ販売を調べるよう書簡　Mercorなどは販売を縮小へ",
-          "summary": "米OpenAIが、米国の企業が中国のAI企業に学習用のデータを売っている問題を調べるよう、米議会に非公開の書簡で求めていたことがわかった。米ビジネス・インサイダーが15日（米国時間）に報じた。書簡は12月上旬に下院外交委員会や上院銀行委員会などに送られ、こうしたデータが簡単に手に入ることを国家安全保障とAIの安全性の両面から問題視しているという。\n\n報道によると、AIの学習データを手がける米Mercorと米Surge AIは、中国企業への販売を縮小する方針を示した。Mercorは中国向けの販売は売上高の1％未満だとしている。米下院の委員会は11月の報告書で、米国のデータが中国のAIモデルの開発を加速させたと指摘しており、超党派の議員もデータ企業に中国向け販売の説明を求めている。",
-          "sources": [
-            {
-              "name": "Business Insider",
-              "url": "https://www.businessinsider.com/openai-urged-congress-review-ai-data-sales-china-companies-2026-12"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/openai-congress-ai-data-sales-china/"
-            }
-          ],
-          "publishedAt": "2026-12-16T08:49:00+09:00",
-          "topics": [
-            "ai",
-            "politics",
-            "tech"
-          ],
-          "id": "2026-12-16-0924-02",
-          "importance": 1
-        },
-        {
-          "title": "米ロケット・ラボによる衛星通信イリジウムの買収、FCCが承認　約80億ドル規模、17日にも完了へ",
-          "summary": "米宇宙企業ロケット・ラボは15日（米国時間）、衛星通信の米イリジウム・コミュニケーションズの買収について、米連邦通信委員会（FCC）の承認を得たと発表した。必要な規制当局の承認はすべてそろい、買収は17日ごろに完了する見通し。買収は6月に合意したもので、1株54ドルの現金と株式の組み合わせ、企業価値は約80億ドル規模。\n\nロケット・ラボは買収後、イリジウムの衛星網を自社の宇宙サービス事業として運用する。ピーター・ベックCEOは、スマートフォンと衛星の直接通信や測位、IoT（モノのインターネット）の新たなサービスを世界に広げられるとしている。発表を受けて、イリジウム株は15日の通常取引で4.82％上昇した。",
-          "sources": [
-            {
-              "name": "Rocket Lab（GlobeNewswire）",
-              "url": "https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html"
-            },
-            {
-              "name": "Benzinga",
-              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64189549/iridium-stock-jumps-after-fcc-approves-rocket-labs-planned-acquisition"
-            },
-            {
-              "name": "Light Reading",
-              "url": "https://www.lightreading.com/regulatory-politics/fcc-approves-rocket-lab-iridium-deal"
-            }
-          ],
-          "publishedAt": "2026-12-16T06:10:00+09:00",
-          "topics": [
-            "space",
-            "stocks",
-            "tech"
-          ],
-          "id": "2026-12-16-0924-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-0907",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T09:07:35+09:00",
-      "markets": "",
-      "highlight": "11月の貿易赤字は1兆2166億円、7カ月連続　原油・LNGの輸入額膨らむ",
-      "articles": [
-        {
-          "id": "2026-12-16-0907-01",
-          "title": "11月の貿易赤字は1兆2166億円、7カ月連続　原油・LNGの輸入額膨らむ",
-          "summary": "財務省が16日に発表した11月の貿易統計速報によると、輸出額から輸入額を差し引いた貿易収支は1兆2166億円の赤字だった。赤字は7カ月連続で、輸出・輸入とも11月としては過去最大だった。\n\n輸出額は前年同月比11.5％増の10兆8296億円で、半導体などの電子部品が伸びた一方、輸出数量指数は1.3％下がった。輸入額は27.5％増の12兆462億円で、原油と液化天然ガス（LNG）の輸入額の増加が押し上げた。",
-          "publishedAt": "2026-12-16T08:50:00+09:00",
-          "topics": [
-            "energy",
-            "semiconductors"
-          ],
-          "sources": [
-            {
-              "name": "財務省（11月貿易統計速報）",
-              "url": "https://www.customs.go.jp/toukei/shinbun/trade-st/gaiyo2026_11.pdf"
-            },
-            {
-              "name": "税関（貿易統計の公表日程）",
-              "url": "https://www.customs.go.jp/toukei/calendar/calend.htm"
-            },
-            {
-              "name": "写真：東京港の大井コンテナターミナル（資料写真／Christophe95、CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Oi_Container_Terminal.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Oi_Container_Terminal.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-0907-02",
-          "title": "英政府、BBC財源として全世帯に年150ポンドの負担案　英紙報道",
-          "summary": "英紙タイムズは15日、英政府が公共放送BBCの受信許可料を廃止し、全世帯から年150ポンドを徴収する案を公表する見通しだと報じた。同紙によると、2028年からの導入を想定している。\n\n現行の受信許可料は年180ポンドで、生放送を視聴したりBBCの配信サービス「iPlayer」を使ったりする世帯が対象となる。新制度は対象を広げる案で、英フィナンシャル・タイムズによると、スコットランド自治政府はBBCを利用しない人にも負担を求めることに反対している。導入はまだ決まっていない。",
-          "publishedAt": "2026-12-16T05:40:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "sources": [
-            {
-              "name": "The Times",
-              "url": "https://www.thetimes.com/uk/politics/article/bbc-tv-licence-fee-all-households-levy-hsft8pk6m"
-            },
-            {
-              "name": "Financial Times",
-              "url": "https://www.ft.com/content/f9a3b43d-1c54-4f65-985f-c29d946cca8e"
-            },
-            {
-              "name": "写真：ロンドンのBBC本部（資料写真／Fred Romero、CC BY 2.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:London_-_Broadcasting_House.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/London_-_Broadcasting_House.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8338,10 +8042,10 @@
     {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午前6時時点の復旧進捗は70％で、全サーバーの復旧完了時期は未定です。",
+      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午前10時時点の復旧進捗は80％で、一部サイトの表示不具合に対応しています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-19T06:00:00+09:00",
-      "articleCount": 7
+      "updatedAt": "2026-12-19T10:00:00+09:00",
+      "articleCount": 8
     },
     {
       "id": "hokkaido-east-quake-dec-2026",
@@ -8372,7 +8076,7 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。17日の米国株はNYダウが前日比1057ドル高と大幅続伸した。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
       "updatedAt": "2026-12-18T15:44:00+09:00",
-      "articleCount": 10,
+      "articleCount": 9,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
@@ -8428,7 +8132,7 @@
       "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 5
+      "articleCount": 4
     },
     {
       "id": "ukraine-ceasefire-attacks",
