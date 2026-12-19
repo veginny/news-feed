@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T23:40:00+09:00",
+  "updatedAt": "2026-12-20T00:00:55+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,74 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T00:00:55+09:00",
+      "markets": "",
+      "highlight": "中国EVの蔚来、新型ET5Tの予約開始　900V基盤に刷新、27万8800元から",
+      "articles": [
+        {
+          "id": "2026-12-20-0000-01",
+          "title": "中国EVの蔚来、新型ET5Tの予約開始　900V基盤に刷新、27万8800元から",
+          "summary": "中国の電気自動車メーカー、蔚来（NIO）は19日、武漢で開いた発表会で新型ワゴン「ET5T」の価格を公表し、予約受け付けを始めました。3仕様を用意し、電池を含む車両価格は27万8800元から、電池を別途借りる方式では車両価格が17万800元からです。\n\n新型は900Vの電気系統を備え、全仕様に102kWhの電池を搭載します。中国の試験基準（CLTC）での航続距離は最長805キロで、充電に加えて電池交換にも対応します。中国では2027年3月に試乗を始め、4月上旬から納車する予定です。",
+          "publishedAt": "2026-12-19T21:55:14+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/044/602.htm"
+            },
+            {
+              "name": "汽車之家",
+              "url": "https://www.autohome.com.cn/article?id=adpIE-_rhMs%3D"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nio_ET5T_facelift_001.jpg",
+          "imageCredit": {
+            "author": "KitsuneDP（資料写真：2025年撮影の従来型ET5T、加工なし）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nio_ET5T_facelift_001.jpg"
+          }
+        },
+        {
+          "id": "2026-12-20-0000-02",
+          "title": "世界人工知能協力機構が本格始動　上海で初代事務総長を任命",
+          "summary": "中国が設立を提唱した世界人工知能協力機構（WAICO）は19日、上海で理事会の全体会議を開き、初代事務総長を任命しました。理事会の議事規則と事務局の運営規則を採択し、2027年の重点課題を協議しました。\n\n機構はAIを巡る国際協力を目的とする政府間組織で、7月に中国やインドネシアなど29カ国が設立協定に署名しました。本部は上海に置かれます。中国の王毅外相は会議で、国連でのAIルール作りを補完しつつ、加盟国間で技術支援や人材育成を進めるよう提案しました。",
+          "publishedAt": "2026-12-19T18:12:01+09:00",
+          "topics": [
+            "ai",
+            "diplomacy",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "新華社",
+              "url": "https://www3.xinhuanet.com/world/20261219/2f77a3c287e04ed49888ef3092fe44a5/c.html"
+            },
+            {
+              "name": "中国外務省",
+              "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082981.shtml"
+            },
+            {
+              "name": "中国政府網（新華社、設立協定）",
+              "url": "https://english.www.gov.cn/news/202607/17/content_WS6a59a226c6d00ca5f9a0c432.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wang_Yi_%282023%29_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "米国家安全保障担当大統領補佐官室（資料写真：王毅外相、2023年、トリミング済み）",
+            "license": "Public domain (U.S. government work)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wang_Yi_(2023)_(cropped).jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-19-2340",
       "edition": "update",
@@ -6324,64 +6392,6 @@
           ],
           "importance": 1,
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Cloudflare_office_entrance_area.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-2345",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T23:45:00+09:00",
-      "markets": "日経平均は16日、165円安の5万8033円で取引を終えました。米国の11月の小売売上高は前月比横ばいでした。",
-      "highlight": "米小売売上高、11月は前月比横ばい　ガソリン安が響く",
-      "articles": [
-        {
-          "title": "米小売売上高、11月は前月比横ばい　ガソリン安が響き、市場予想と一致",
-          "summary": "米商務省が16日発表した11月の小売売上高（季節調整済み）は7487億ドルで、前月からほぼ横ばいでした。ロイターがまとめたエコノミスト予想と一致しました。前年同月比では6.2%増えました。10月は0.3%増に上方修正されました。\n\nロイターによると、ガソリン価格の下落でガソリンスタンドの売り上げが減り、ほかの分野の伸びを打ち消しました。自動車、ガソリン、建設資材、外食を除くコア小売売上高は0.7%増で、予想の0.4%増を上回りました。インフレの高止まりで家計の購買力が削られており、10〜12月期の個人消費の伸びは鈍るとの見方も出ています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343530"
-            },
-            {
-              "name": "米商務省センサス局",
-              "url": "https://www.census.gov/retail/marts/www/marts_current.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-16T22:30:00+09:00",
-          "topics": [
-            "us",
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/a/1200x/img_1a2eaf340c48922bf6a6df7fcfc652fc97645.jpg",
-          "id": "2026-12-16-2345-01"
-        },
-        {
-          "title": "上海と台北が都市フォーラム　中台の公式対話が滞る中、ファッションと交通で覚書",
-          "summary": "台北市と上海市の「上海台北城市論壇（双城フォーラム）」が16日、台北で開かれ、台北市の蒋万安市長と上海市の盧山副市長が出席しました。両市はファッション産業と交通の分野で交流・協力する2つの覚書に署名しました。NHKは、中国と台湾の頼清徳政権との公式の対話が滞る中で、主要都市どうしが協力を確認したと伝えています。\n\n中国時報によると、蒋市長は「対話でこそ共に良くなり、平和でこそ美しいものを追求できる」と述べました。香港の東網によると、盧副市長はフォーラムが17年続き、これまでに49件の覚書を結んだと述べました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92730"
-            },
-            {
-              "name": "中時新聞網",
-              "url": "https://www.chinatimes.com/realtimenews/20261216001879-260407"
-            },
-            {
-              "name": "東網（on.cc）",
-              "url": "https://hk.on.cc/hk/bkn/cnt/news/20261216/bkn-20261216081028331-1216_00822_001.html"
-            }
-          ],
-          "publishedAt": "2026-12-16T22:54:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://images.chinatimes.com/newsphoto/2026-12-16/1600/20261216001880.jpg",
-          "id": "2026-12-16-2345-02"
         }
       ]
     },
