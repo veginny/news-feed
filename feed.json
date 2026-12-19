@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:39:24+09:00",
+  "updatedAt": "2026-12-19T13:40:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1340",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T13:40:00+09:00",
+      "markets": "18日の米国株はダウ平均が前日比600.84ドル高の4万9574.63ドルで3日続伸しました。日経平均の18日の終値は6万0482円35銭でした。ドル円は18日のニューヨーク市場午後5時時点で1ドル＝161円76〜86銭でした。",
+      "highlight": "ウクライナのザルジニー駐英大使が辞表を提出　ゼレンスキー大統領の対抗馬との見方も",
+      "articles": [
+        {
+          "title": "ウクライナのザルジニー駐英大使が辞表を提出　ゼレンスキー大統領の対抗馬との見方も",
+          "summary": "ウクライナの駐英大使で、ロシアの全面侵攻が始まった当時に軍総司令官を務めたワレリー・ザルジニー氏が18日、大統領に辞表を出しました。ザルジニー氏の報道担当顧問オクサナ・トロプ氏がラジオ・フリー・ヨーロッパ（RFE/RL）などに明らかにしたもので、辞表は手続きに従って外務省に送ったとしています。トロプ氏は、ゼレンスキー大統領が辞任を承認した場合に限ってザルジニー氏がコメントするとしています。一方、大統領府は18日、辞表は受け取っていないと説明し、大統領顧問のドミトロ・リトビン氏は2人がここ数日話していないと述べました。\n\nザルジニー氏は2024年2月に総司令官を解任され、同年5月に駐英大使に任命されました。AFP通信によると、同氏はゼレンスキー氏の有力な政治的ライバルと広く見られています。キーウ・ポストによると、調査会社レーティング・グループが11月30日に公表した世論調査では、仮の大統領選の第1回投票でゼレンスキー氏が31％、ザルジニー氏が18.6％でした。ウクライナでは戒厳令の下で選挙が禁じられており、ゼレンスキー氏は停戦と和平合意の後に選挙を行うとしています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668182"
+            },
+            {
+              "name": "RFE/RL",
+              "url": "https://www.rferl.org/a/ukraine-zaluzhniy-britain-ambassador-war-russia/33923749.html"
+            },
+            {
+              "name": "Kyiv Post",
+              "url": "https://www.kyivpost.com/post/93398"
+            }
+          ],
+          "publishedAt": "2026-12-19T11:07:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/4/1/1620wm/img_41505eabc6b0e99512d5894188cf7667217120.jpg",
+          "id": "2026-12-19-1340-01"
+        },
+        {
+          "title": "米国務省、永住権のないソマリア難民の国外退去に道　国土安全保障省が手続き開始へ",
+          "summary": "米国務省は18日、永住権（グリーンカード）を取得していないソマリア難民について、国外退去の対象になりうるとの判断を示しました。ロイター通信によると、ルビオ国務長官が移民国籍法に基づき「外交政策上の重大な悪影響」があると判断したもので、国務省のディラン・ジョンソン報道担当は、米国社会に溶け込んでいない数千人のソマリア国籍者に対し、国土安全保障省が退去の手続きを始められるようになると説明しました。ホワイトハウスは、対象は難民の地位を持つ4400人余りのソマリア国籍者だとしています。\n\n国務省は理由として、ソマリアが持続的なテロの脅威となっていることや、公的給付の不正受給の取り締まりを挙げました。これに対し、難民の再定住を支援する団体グローバル・レフュージは、対象者は連邦政府の厳格な審査を経ているとして判断を「残酷だ」と批判し、移民当局が最近到着した難民のグリーンカード審査をほぼ止めていると指摘しました。トランプ政権は、ソマリア系住民が多く暮らすミネソタ州で、給付金の不正受給事件を理由に移民当局の取り締まりを強めてきました。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668190"
+            },
+            {
+              "name": "The Spokesman-Review（ロイター）",
+              "url": "https://www.spokesman.com/stories/2026/dec/18/rubio-lays-groundwork-to-deport-somali-refugees-fr/"
+            }
+          ],
+          "publishedAt": "2026-12-19T12:04:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/5/7/1620wm/img_5726a583061ca4386fa2a9b198f3fe8171870.jpg",
+          "id": "2026-12-19-1340-02"
+        },
+        {
+          "title": "米オクラホマ州、エプスタイン関連記録の開示求め司法省を提訴　州による提訴は初",
+          "summary": "米オクラホマ州のゲントナー・ドラモンド司法長官（共和党）は18日、富豪の故ジェフリー・エプスタイン氏に関する記録をめぐり、司法省とブランチ司法長官を相手取って同州北部地区連邦地裁に提訴しました。司法省が非公開や黒塗りにした記録を14日以内に特定し、法律上の例外に当たらない記録を30日以内に開示するよう命じることを求めています。米議会は17日、記録の追加開示を義務づける法律についてトランプ大統領の拒否権を覆しており、ロイター通信によると、この問題で政権を提訴した州は判明している限りオクラホマ州が初めてです。\n\n州司法長官室によると、司法省は600万ページを超える関連文書を特定し、約350万ページを公開した一方、約20万ページを非公開または黒塗りにしています。ドラモンド氏は、2020年にFBIに寄せられた通報で、エプスタイン氏から性的暴行を受けたと話していた女性が約2週間後に同州キーファーで死亡し、自殺と判断されたとされる件について、通報者や証人の名前が伏せられていると主張しています。州は通報内容が事実かどうかは主張しておらず、同州の女性に対する犯罪の捜査も始めました。CBSニュースによると、ブランチ司法長官は法律の一部を法廷で争う考えを示し、政権は同法を違憲としています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343874"
+            },
+            {
+              "name": "オクラホマ州司法長官室",
+              "url": "https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
+            }
+          ],
+          "publishedAt": "2026-12-19T12:50:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/d/e/1200x/img_de45df383a4c10a0df75678c2677c12085853.jpg",
+          "id": "2026-12-19-1340-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1239",
       "edition": "update",
@@ -7285,207 +7369,6 @@
       ]
     },
     {
-      "id": "2026-12-16-1325",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T13:25:00+09:00",
-      "markets": "",
-      "highlight": "TSMC、米テキサス州に226億ドルの新工場　州知事が発表、雇用は第1期で2099人",
-      "articles": [
-        {
-          "title": "TSMC、米テキサス州に226億ドルの新工場　州知事が発表、雇用は第1期で2099人",
-          "summary": "米テキサス州のアボット知事は15日（日本時間16日）、台湾積体電路製造（TSMC）が同州ブラゾス郡に226億ドル（約3兆6000億円）を投じて半導体の製造拠点を建設すると発表した。テキサスA&M大学のあるカレッジステーション周辺で、第1期で2099人の雇用を見込む。州は半導体基金から2億3000万ドル、企業誘致基金から約3150万ドルを助成する。TSMCの魏哲家会長は「責任を持って持続可能な形で拡張していく」とコメントした。\n\nTSMCはアリゾナ州に続く米国の拠点を探していた。ブラゾス郡は15日、TSMCと直接交渉することを全会一致で承認したが、固定資産税の減免はまだ採決していない。住民集会には約900人が集まり、水や交通、環境への影響を心配する声が出た。台湾の中央通訊社などによると、TSMCは近くのグライムス郡でSpaceXのマスク氏が計画する半導体工場「テラファブ」を巡っても協議しているという。",
-          "sources": [
-            {
-              "name": "テキサス州知事室",
-              "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county"
-            },
-            {
-              "name": "ロイター（Yahoo Finance）",
-              "url": "https://finance.yahoo.com/technology/articles/tsmc-picks-texas-22-6-032253288.html"
-            },
-            {
-              "name": "風傳媒（日本語版）",
-              "url": "https://japan.storm.mg/articles/1191394"
-            }
-          ],
-          "publishedAt": "2026-12-16T11:29:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/TSMC_Fab_18_May_2025.jpg/1280px-TSMC_Fab_18_May_2025.jpg",
-          "id": "2026-12-16-1325-01",
-          "importance": 2
-        },
-        {
-          "title": "韓国企業の7〜9月の営業利益率、18.2%で過去最高　半導体が押し上げ、除くと5%台",
-          "summary": "韓国銀行（中央銀行）は16日、外部監査対象の企業（約2万6500社から4260社を抽出）の7〜9月期の経営分析を発表した。売上高に占める営業利益の割合は18.2%と、前年同期の6.1%から大きく上がり、比べられる2015年以降で最高になった。売上高は前年同期比30.5%増えた。\n\n押し上げたのはメモリー半導体の好況だ。電子・映像・通信機器の営業利益率は53.8%に達した。製造業の売上高は44.3%増えたが、半導体を除くと12.8%増にとどまる。製造業の営業利益率は25.9%だったが、サムスン電子とSKハイニックスを除くと5.4%だった。上場企業でも平均の営業利益率29.1%に対し中央値は2.7%で、4分の1超が赤字だった。一部の半導体大手が全体の数字を大きく見せている形だ。",
-          "sources": [
-            {
-              "name": "Korea Times（聯合ニュース）",
-              "url": "https://www.koreatimes.co.kr/economy/20261216/corporate-sales-profit-growth-improve-in-q3"
-            },
-            {
-              "name": "AJU Press",
-              "url": "https://www.ajupress.com/view/20261216103738541"
-            }
-          ],
-          "publishedAt": "2026-12-16T12:00:00+09:00",
-          "topics": [
-            "semiconductors",
-            "tech"
-          ],
-          "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216105214382427.png",
-          "id": "2026-12-16-1325-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1300",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T13:00:00+09:00",
-      "markets": "",
-      "highlight": "企業・団体献金の規制強化案、参院特別委で審議入り",
-      "articles": [
-        {
-          "id": "2026-12-16-1300-01",
-          "title": "企業・団体献金の規制強化案、参院特別委で審議入り",
-          "topics": [
-            "politics"
-          ],
-          "publishedAt": "2026-12-16T12:11:00+09:00",
-          "summary": "企業・団体献金の規制を強化する政治資金規正法改正案が16日、参議院の政治改革特別委員会で審議に入った。立憲民主党と公明党が共同提出した案で、献金を受け取れる先を政党支部と都道府県単位の組織に絞ることが柱だ。\n\n同じ委員会では、自民党、日本維新の会、国民民主党が提出した衆院比例代表の定数を31議席減らす法案も扱う予定だ。与党は定数削減法案を23日の会期末までに成立させたい考えだ。\n\n国会議事堂の資料写真：Kakidai／CC BY-SA 4.0（加工なし）",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/National_Diet_Building.jpg",
-          "sources": [
-            {
-              "name": "共同通信（大分合同新聞）",
-              "url": "https://www.oita-press.co.jp/1002000000/2026/12/16/NP2026121601000765"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3160562?display=1"
-            },
-            {
-              "name": "国会議事堂の資料写真：Kakidai／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:National_Diet_Building.jpg"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-16-1300-02",
-          "title": "東京・豊島区、民泊の営業上限を年120日に　区内約7割で新規開業を制限",
-          "topics": [
-            "real_estate"
-          ],
-          "publishedAt": "2026-12-16T12:18:24+09:00",
-          "summary": "東京都豊島区は16日、住宅宿泊事業法に基づく民泊の営業区域と期間の規制を強化した。営業できる日数の上限は年間180日から120日になり、営業期間の制限は既存の施設にも適用される。住宅地や学校周辺など、区内の約7割の区域では新たな開業が制限される。\n\nTBSによると、区内の民泊は1769件あり、騒音やごみをめぐる苦情が11月までに178件寄せられた。区は、民泊の増加による周辺住民の生活環境の悪化を防ぐことを規制強化の目的としている。\n\n豊島区役所の資料写真：Asanagi／CC0 1.0（加工なし）",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Toshima_Ecomusee_Town_east_side_2026-04-19.jpg",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3160556?display=1"
-            },
-            {
-              "name": "豊島区（規制の概要）",
-              "url": "https://www.city.toshima.lg.jp/010/2512051748.html"
-            },
-            {
-              "name": "豊島区役所の資料写真：Asanagi／CC0 1.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Toshima_Ecomusee_Town_east_side_2026-04-19.jpg"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-16-1300-03",
-          "title": "FAでロッテ移籍の坂倉将吾が入団会見　背番号は「9」",
-          "topics": [
-            "baseball"
-          ],
-          "publishedAt": "2026-12-16T12:18:00+09:00",
-          "summary": "広島から国内フリーエージェント（FA）で千葉ロッテに移籍した坂倉将吾捕手が16日、ZOZOマリンスタジアムで入団会見を開いた。背番号は、通算2000安打を記録した福浦和也が現役時代につけた「9」に決まった。\n\n千葉県出身の坂倉は、子どもの頃に球場でサブロー監督らのプレーを見て、プロ野球選手を目指したことが入団を決めた理由の一つだったと明かした。福浦がつけた背番号の重みを感じているとしたうえで、その番号にふさわしいプレーをしたいと語った。\n\n坂倉将吾の資料写真（広島時代）：Nesnad／CC BY 4.0（加工なし）",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Shogo_Sakakura_2024_Apr_23_07PM.jpeg",
-          "sources": [
-            {
-              "name": "日刊スポーツ",
-              "url": "https://smart.asahi.com/v/article/Cfbbtp0261216202612160000468.php"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3160483?display=1"
-            },
-            {
-              "name": "坂倉将吾の資料写真（広島時代）：Nesnad／CC BY 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Shogo_Sakakura_2024_Apr_23_07PM.jpeg"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1245",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T12:45:00+09:00",
-      "markets": "日経平均は午前の取引を713円安の5万7484円で終え、一時5万7000円を割り込みました。ドル円は1ドル＝161円台後半でもみ合っています。",
-      "highlight": "高市首相、陸自3尉死亡で「事実解明し厳正に対処」　報告遅れは「防衛省で反省を」",
-      "articles": [
-        {
-          "title": "高市首相、陸自3尉死亡で「事実解明し厳正に対処」　報告遅れは「防衛省で反省を」",
-          "summary": "高市早苗首相は15日（日本時間16日）、G20首脳会議を終えた米マイアミで記者会見し、陸上自衛隊の3等陸尉が私的な訓練に参加した後に死亡した事件について「事実関係を一刻も早く解明して厳正に対処する」と述べました。首相は死亡を「重く受け止めている」とし、遺族にお悔やみを伝えました。\n\n首相への報告が遅れたことについては「私への報告の在り方を含めて防衛省でしっかり反省し、改善すべきものと考えている」と語りました。そのうえで、特別防衛監察を通じて実態の把握と課題の解決策の検討を急ぐよう防衛省に求めました。",
-          "sources": [
-            {
-              "name": "Web東奥（共同）",
-              "url": "https://www.toonippo.co.jp/articles/-/2425373"
-            },
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59005"
-            }
-          ],
-          "publishedAt": "2026-12-16T09:39:00+09:00",
-          "topics": [
-            "politics",
-            "security",
-            "society"
-          ],
-          "importance": 1,
-          "storyId": "gsdf-matsumoto-private-training",
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/8/e/1200wm/img_8e7592fb3fee5b93b44966e57fadcca248972.jpg",
-          "id": "2026-12-16-1245-01"
-        },
-        {
-          "title": "英首相、G20閉幕でロシア外相の発言を「侮辱的なプロパガンダ」と非難　来年は英国が議長国",
-          "summary": "英国のバーナム首相は15日（日本時間16日）、米マイアミ近郊で開かれたG20首脳会議の閉幕にあたり、ロシアのラブロフ外相がウクライナ政府を「ナチス政権」と呼んだことについて「ロシア代表による、まったく不正確で非常に侮辱的なプロパガンダだ」と非難しました。一方で、会議での議論は生産的だったとも述べました。\n\n会議ではロシアと欧州の首脳が互いを非難し合い、ドイツのメルツ首相もラブロフ氏の主張に反論しました。ラブロフ氏はプーチン大統領の代わりに出席していました。英国は来年のG20議長国を米国から引き継ぎ、バーナム氏は英国が「新たな自信と新たな方向性」を示すと述べました。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667604"
-            },
-            {
-              "name": "Stratford Herald（PA）",
-              "url": "https://www.stratford-herald.com/national/andy-burnham-slaps-down-russian-envoy-at-g20-over-highly-insulting-propaganda-175595/"
-            }
-          ],
-          "publishedAt": "2026-12-16T06:36:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "importance": 1,
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/a/8/1620wm/img_a85b7848a3c5bd9c6811d36be8f82efc57884.jpg",
-          "id": "2026-12-16-1245-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7756,7 +7639,7 @@
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は隊員の私的活動を巡る特別防衛監察を指示しており、首相への報告が約2か月半なかったことなど、省内の情報共有のあり方も国会で問われる見通しだ。",
       "updatedAt": "2026-12-17T06:31:00+09:00",
-      "articleCount": 4,
+      "articleCount": 3,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
@@ -7780,7 +7663,7 @@
       "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
       "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 3
+      "articleCount": 2
     },
     {
       "id": "ukraine-ceasefire-attacks",
