@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T04:40:00+09:00",
+  "updatedAt": "2026-12-20T05:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,58 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0540",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T05:40:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが600ドル高と3日続伸しました。",
+      "highlight": "イエメンのフーシ派、サウジの紅海沿岸の港を攻撃すると警告　連合軍はラスイサ港で船3隻に措置",
+      "articles": [
+        {
+          "title": "イエメンのフーシ派、サウジの紅海沿岸の港を攻撃すると警告　連合軍はラスイサ港で船3隻に措置",
+          "summary": "イエメンの親イラン武装組織フーシ派は19日、サウジアラビアの紅海沿岸の港を攻撃すると警告しました。ロイター通信によると、フーシ派の軍事報道官ヤヒヤ・サリー氏は、港の職員や周辺にいる人に「直ちに退避し、近づかないよう」求め、海運会社にも船を港から退避させるよう呼びかけました。トルコのアナドル通信は、警告の対象にジッダ港が含まれると伝えています。\n\n警告に先立ち、サウジ主導の連合軍は、フーシ派が支配するイエメン西部のラスイサ港で同派の「重要な資源」を標的にし、密輸に関わったとする船3隻に措置を取ったと発表しました。連合軍のマリキ報道官は、3隻が国連の検証・査察の仕組み（UNVIM）を経ずに許可なくイエメン領海に入ったとしていますが、船名や措置の内容、被害は明らかにしていません。アナドル通信によると、連合軍は同じ日、フーシ派がリヤド地方に向けて発射した巡航ミサイル1発と無人機1機を迎撃したとも発表しました。ロイターによると、フーシ派が9月に紅海沿岸の戦略的な地域を掌握して以降、サウジとの戦闘は激しさを増しています。",
+          "sources": [
+            {
+              "name": "The Star（ロイター）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/20/yemen039s-houthis-threaten-saudi-ports-after-ras-isa-operation"
+            },
+            {
+              "name": "アナドル通信",
+              "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821"
+            }
+          ],
+          "publishedAt": "2026-12-20T04:47:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4270847.jpg",
+          "id": "2026-12-20-0540-01"
+        },
+        {
+          "title": "プレミアリーグ、リバプールがトットナムに2－1　ガクポが2得点、3位に浮上",
+          "summary": "サッカーのイングランド・プレミアリーグで19日、イラオラ監督のリバプールがホームのアンフィールドでトットナムに2－1で勝ちました。前半37分にガクポがウィルツのパスから先制し、後半10分にマディソンが角度のない位置から同点としましたが、後半38分にガクポがバルコラのクロスを頭で決めて勝ち越しました。\n\nESPNによると、リバプールは3位に浮上し、2位マンチェスター・シティとの勝ち点差は2、首位アーセナルとは5です。アーセナルは20日に未消化分のマンチェスター・ユナイテッド戦を控えています。トットナムは今週2敗目で12位です。リバプールは26日にアウェーでハル・シティと対戦します。",
+          "sources": [
+            {
+              "name": "The Star（ロイター）",
+              "url": "https://www.thestar.com.my/sport/football/2026/12/20/soccer-liverpool-edge-tottenham-thanks-to-gakpo-double"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham"
+            }
+          ],
+          "publishedAt": "2026-12-20T04:24:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 1,
+          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4270845.jpg",
+          "id": "2026-12-20-0540-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0440",
       "edition": "update",
@@ -5974,123 +6026,6 @@
       ]
     },
     {
-      "id": "2026-12-17-0500",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T05:00:00+09:00",
-      "markets": "",
-      "highlight": "Claudeのアカウントで外部サービスにログイン　22の連携機能でベータ開始",
-      "articles": [
-        {
-          "id": "2026-12-17-0500-01",
-          "title": "Claudeのアカウントで外部サービスにログイン　22の連携機能でベータ開始",
-          "summary": "米Anthropicは16日、チャットAI「Claude」のアカウントで、対応する外部サービスに登録・ログインできる機能をベータ公開した。作業自動化のZapierやデータ管理のAirtable、ウェブ開発のVercelなどが提供する22のプラグインが対象で、サービスごとに別のログイン情報を用意する手間を減らせる。\n\n外部サービスの既存アカウントをClaudeに紐づけることもでき、開発者は自社アプリやウェブサイトのログイン画面にもこの選択肢を追加できる。Claudeの無料プランを含む対象プランで利用できるが、ログイン連携を通じてClaudeの利用枠やクレジットを外部サービスへ持ち込むことはできない。\n\nAnthropicのダリオ・アモデイCEO（右）の資料写真（2023年）：TechCrunch／CC BY 2.0（加工なし）。",
-          "sources": [
-            {
-              "name": "Anthropic",
-              "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
-            },
-            {
-              "name": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/"
-            },
-            {
-              "name": "写真：TechCrunch／CC BY 2.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_05.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T01:59:00+09:00",
-          "topics": [
-            "tech",
-            "ai",
-            "software"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Dario_Amodei_at_TechCrunch_Disrupt_2023_05.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0445",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T04:45:00+09:00",
-      "markets": "FRBが発表した米国の11月の鉱工業生産は前月比0.1％低下し、製造業は0.2％低下しました。",
-      "highlight": "イラン革命防衛隊、ホルムズ海峡でタンカー4隻が爆発・炎上と発表",
-      "articles": [
-        {
-          "title": "イラン革命防衛隊、ホルムズ海峡でタンカー4隻が爆発・炎上と発表　通航管理の「新たな段階」を主張",
-          "summary": "イラン革命防衛隊（IRGC）は16日、ホルムズ海峡で石油タンカー4隻が爆発し炎上していると国営メディアを通じて発表しました。ロイター通信によると、IRGCは海峡東部で2隻が船舶間の原油積み替え（STS）中に爆発し、西部では別の2隻が機雷に接触して大規模な爆発と火災が起きたとしています。ロイターはこの発表を独自に確認できていないとしています。\n\nレバノンのニュースサイト「ディス・イズ・ベイルート」によると、IRGC海軍は4隻のうち2隻が米国の保護の下で海峡を通ろうとしていたと主張し、通航管理の「新たな章」が始まったとして、海峡を通過する船舶には海峡を出た後も法的な追及などの措置をとると警告しました。イランは14日にもタンカーが機雷に触れたと主張し、米中央軍が否定していました。同じ16日には、イラク南部バスラ港の近くで無人機がタンカー2隻を攻撃したとイラク治安当局が明らかにしており、湾岸でのタンカーへの攻撃が相次いでいます。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343541"
-            },
-            {
-              "name": "This is Beirut",
-              "url": "https://thisisbeirut.com.lb/news/politics/irans-irgc-navy-claims-4-tankers-struck-in-strait-of-hormuz"
-            },
-            {
-              "name": "The Defense Post",
-              "url": "https://thedefensepost.com/2026/12/16/drones-hit-tankers-basra/"
-            }
-          ],
-          "publishedAt": "2026-12-17T03:41:00+09:00",
-          "topics": [
-            "energy",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "iran-war-hormuz-oil",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/c/1200x/img_9c6f2ee6356b856129ee3a768bbeebdb40023.jpg",
-          "id": "2026-12-17-0445-01"
-        },
-        {
-          "title": "イスラエル軍の砲弾、シリア南部の国連施設に着弾　ネパール人の平和維持要員が死亡",
-          "summary": "国連は16日、ゴラン高原の国連兵力引き離し監視隊（UNDOF）の施設に砲弾が着弾し、ネパール人の平和維持要員2人が死亡、12人が負傷したと発表しました。イスラエル軍は、シリア南部の安全保障地帯での作戦中に発射した砲弾が「意図せず」国連施設に着弾したと認め、遺憾の意を示しました。イスラエル紙タイムズ・オブ・イスラエルは、負傷者のうち1人が搬送中に、1人が搬送先のイスラエルの病院で死亡し、イスラエル軍の説明では死者は4人になったと伝えています。\n\nグテレス国連事務総長は深い悲しみと遺族への哀悼の意を表明しました。イスラエルのアイゼンコット首相は徹底した調査を指示し、ラピド外相はネパールの外相に電話で弔意を伝えました。シリア外務省は「国際法への重大な違反」だと強く非難し、イスラエル軍の撤退を求めました。イスラエルは2024年12月のアサド政権崩壊以降、シリア南部に事実上の安全保障地帯を設けて巡回や検問を続けています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343542"
-            },
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/errant-israeli-shell-hits-un-site-in-syria-idf-says-killing-4-nepalese-peacekeepers"
-            }
-          ],
-          "publishedAt": "2026-12-17T02:57:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/5/1200x/img_558745d132b5410eba38b1941155d33557550.jpg",
-          "id": "2026-12-17-0445-02"
-        },
-        {
-          "title": "米鉱工業生産、11月は0.1％低下　製造業は予想外のマイナス、自動車などの耐久財が落ち込む",
-          "summary": "米連邦準備制度理事会（FRB）が16日に発表した11月の鉱工業生産指数は前月比0.1％低下しました。10月の0.4％低下に続くマイナスです。製造業の生産は0.2％低下し、ロイター通信がまとめたエコノミスト予想の0.2％上昇に反しました。耐久財が0.6％低下し、自動車・同部品は1.6％、コンピューター・電子製品は1.1％それぞれ低下しました。非耐久財は0.2％上昇しました。\n\n鉱業は2.1％上昇した一方、公益事業は2.2％低下しました。鉱工業全体の設備稼働率は76.7％に下がり、1972〜2025年の長期平均を2.7ポイント下回りました。前年同月比では鉱工業生産が1.8％、製造業が2.0％の上昇でした。",
-          "sources": [
-            {
-              "name": "米連邦準備制度理事会（FRB）",
-              "url": "https://www.federalreserve.gov/RELEASES/G17/Current/g17.txt"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343543"
-            }
-          ],
-          "publishedAt": "2026-12-16T23:15:00+09:00",
-          "topics": [
-            "us"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/9/1200x/img_89092689de0746a956c2e7cde875295782548.jpg",
-          "id": "2026-12-17-0445-03"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6370,14 +6305,6 @@
       "summary": "米Physical Intelligenceは、家事や組み立てなど複数工程を扱うロボット向けAI「π1」を発表した。米フォーブスとロイターは、同社が約15億ドルを調達したと報じた。",
       "updatedAt": "2026-12-17T04:04:00+09:00",
       "articleCount": 1
-    },
-    {
-      "id": "iran-war-hormuz-oil",
-      "title": "イラン情勢とホルムズ海峡・原油価格",
-      "summary": "米中央軍によるイランへの海上封鎖が続き、ホルムズ海峡の通航は開戦前より大きく減っています。イラン革命防衛隊は16日、海峡でタンカー4隻が爆発・炎上したと発表し、通航管理の「新たな段階」を主張しましたが、ロイターは確認できていないとしています。同じ日にはイラク・バスラ港の近くでもタンカーが無人機に攻撃されました。",
-      "updatedAt": "2026-12-17T03:41:00+09:00",
-      "articleCount": 1,
-      "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
     }
   ]
 }
