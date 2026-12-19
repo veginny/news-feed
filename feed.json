@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:00:00+09:00",
+  "updatedAt": "2026-12-19T15:17:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1517",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T15:17:00+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。",
+      "highlight": "吉田麻也がJ1長崎に加入　元日本代表主将、2009年以来のJリーグ復帰",
+      "articles": [
+        {
+          "id": "2026-12-19-1517-01",
+          "title": "吉田麻也がJ1長崎に加入　元日本代表主将、2009年以来のJリーグ復帰",
+          "summary": "サッカーJ1のV・ファーレン長崎は19日、元日本代表主将のDF吉田麻也選手（38）が完全移籍で加入することに合意したと発表しました。吉田選手は11月、契約満了に伴い米メジャーリーグ・サッカー（MLS）のロサンゼルス・ギャラクシーを退団していました。長崎県長崎市の出身で、Jリーグでのプレーは名古屋に所属した2009年以来となります。\n\n吉田選手はオランダのVVVフェンロ、イングランドのサウサンプトン、イタリアのサンプドリア、ドイツのシャルケなどでプレーし、日本代表では歴代3位の通算127試合に出場しました。19日に長崎市のピーススタジアムで記者会見し、「ここでプレーしたいと思い、帰ってきた。今まで培ったものをチームに浸透させたい」と話しました。サッカーキングによると、年明けからチームの練習に合流し、ウインターブレイク明けの2027年2月1日以降にJリーグへ登録される予定です。",
+          "sources": [
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?k=2026121900407&g=spo"
+            },
+            {
+              "name": "サッカーキング",
+              "url": "https://www.soccer-king.jp/news/japan/jl/20261219/2239771.html"
+            },
+            {
+              "name": "サッカーキング（合流時期）",
+              "url": "https://www.soccer-king.jp/news/japan/jl/20261219/2239797.html"
+            }
+          ],
+          "publishedAt": "2026-12-19T14:49:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.soccer-king.jp/wp-content/uploads/2026/12/261219_mayayoshida.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1500",
       "edition": "update",
@@ -7153,99 +7188,6 @@
       "publishedAt": "2026-12-16T15:21:00+09:00"
     },
     {
-      "id": "2026-12-16-1502",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T15:02:21+09:00",
-      "markets": "",
-      "highlight": "レギュラーガソリン全国平均173円50銭、3週連続で上昇",
-      "articles": [
-        {
-          "title": "レギュラーガソリン全国平均173円50銭、3週連続で上昇",
-          "topics": [
-            "energy",
-            "mobility"
-          ],
-          "publishedAt": "2026-12-16T14:08:00+09:00",
-          "summary": "資源エネルギー庁が16日に公表した調査によると、14日時点のレギュラーガソリンの全国平均小売価格は1リットル173円50銭だった。前週より1円70銭高く、3週連続で上昇した。\n\n政府は、ガソリンの店頭価格を抑えるために支給してきた補助金を12月から段階的に縮小している。17日からは補助額を決める目安となる基準価格を1リットル175円に引き上げるため、店頭価格はさらに上がると見込まれる。\n\n給油所の資料写真（宮崎県川南町）：Sanjo／CC BY-SA 4.0（加工なし）",
-          "id": "2026-12-16-1502-01",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Kawaminami_PA_Gas_Station_2026.jpg",
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2069302"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3161360?display=1"
-            },
-            {
-              "name": "資源エネルギー庁（石油製品価格調査）",
-              "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html"
-            },
-            {
-              "name": "給油所の資料写真（宮崎県川南町）：Sanjo／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Kawaminami_PA_Gas_Station_2026.jpg"
-            }
-          ]
-        },
-        {
-          "title": "新しい防災気象情報「対応しやすくなった」49％、気象庁が自治体調査",
-          "topics": [
-            "disaster"
-          ],
-          "publishedAt": "2026-12-16T14:00:00+09:00",
-          "summary": "気象庁は16日、5月に運用を始めた新しい防災気象情報に関するアンケート結果を公表した。警報の名称に警戒レベルを明記するなどの見直しについて、対応しやすくなったと答えた自治体は49％、対応しにくくなったと答えた自治体は17％だった。\n\n大雨と河川氾濫に関する情報の区分変更に限ると、対応しやすくなったとする回答は26％だった。自治体からは、氾濫警報の対象が広く、実際に危険な地域が分かりにくいとの指摘があり、気象庁は対応を検討している。\n\n気象庁の資料写真：Europeans1145／CC BY-SA 4.0（加工なし）",
-          "id": "2026-12-16-1502-02",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/JMA_Toranomon_office_2020-11-24.jpg",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3161180?display=1"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://news.livedoor.com/article/detail/33071887/"
-            },
-            {
-              "name": "気象庁（新しい防災気象情報の制度）",
-              "url": "https://www.jma.go.jp/jma/kishou/know/bosai/keiho-update2026/"
-            },
-            {
-              "name": "気象庁の資料写真：Europeans1145／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg"
-            }
-          ]
-        },
-        {
-          "title": "宝HD、臨時株主総会で社外取締役1人の解任可決　米ファンド提案",
-          "topics": [
-            "stocks"
-          ],
-          "publishedAt": "2026-12-16T12:49:00+09:00",
-          "summary": "宝ホールディングスが16日に開いた臨時株主総会で、社外取締役の友常理子氏を解任する議案が可決された。筆頭株主の米投資ファンド、バリューアクト・キャピタルは社外取締役3人の解任と後任3人の選任を提案していたが、残る5議案は否決された。\n\n友常氏は弁護士で、2018年に社外取締役に就任した。会社側の取締役会は、現体制で進める企業価値向上の取り組みが停滞するなどとして、株主提案の全議案に反対していた。",
-          "id": "2026-12-16-1502-03",
-          "importance": 1,
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2069285"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://news.livedoor.com/article/detail/33071505/"
-            },
-            {
-              "name": "宝ホールディングス（株主提案への意見）",
-              "url": "https://ir.takara.co.jp/ja/IRInformation/Filing/Filing-2026111004.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7533,38 +7475,6 @@
       "updatedAt": "2026-12-17T03:41:00+09:00",
       "articleCount": 1,
       "imageUrl": "https://www.sankei.com/resizer/v2/P5AKOE4PQVPS3P4BHTXUHJHUHY.jpg?auth=730957602ab22a8297a89c112c2f7261bcd72c91317556ab86412af6dd233ad3&quality=50&focal=1996%2C1427&width=1200&height=675"
-    },
-    {
-      "id": "g20-miami-2026",
-      "title": "マイアミG20首脳会議と各国の個別会談",
-      "summary": "米フロリダ州で閉幕したG20首脳会議は、エネルギー輸送路の安全や重要鉱物の不要な輸出規制の回避を盛り込んだ「ドラル宣言」を発表した。ブラジルは気候変動などへの言及がないとして宣言を承認しないと表明した。閉幕後の米中首脳会談では台湾や日本をめぐる問題を協議し、半導体分野の協力で一致したと中国国営メディアが伝えた。\n\n写真：G20の全体会合（2026年12月14日、米マイアミ）。米国務省／Freddie Everett。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Secretary_Rubio_Attends_the_G20_Plenary_Session_%2855708623951%29.jpg",
-      "updatedAt": "2026-12-16T23:28:00+09:00",
-      "articleCount": 1
-    },
-    {
-      "id": "ukraine-ceasefire-attacks",
-      "title": "ウクライナ：年末年始の一時停戦と各地への攻撃",
-      "summary": "トランプ米大統領はプーチン大統領との電話協議を受け、年末年始とロシア正教会のクリスマスにあたる期間の一時停戦で合意したと発表し、ロシア側も確認しました。ロシアとウクライナは15日と16日、米国の仲介で侵攻後最大の捕虜交換を行い、ウクライナ側に計1002人が戻ったほか、年内に約700人の追加交換で暫定合意したとされています。一方、15日夜にはロシア軍のミサイル攻撃でキーウの少なくとも7人が死亡しました。",
-      "updatedAt": "2026-12-16T22:35:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://assets.kyivindependent.com/content/images/2026/12/photo_2026-12-11_15-46-33_20261211-144851.jpg"
-    },
-    {
-      "id": "us-states-frontier-ai-safety-suit",
-      "title": "米5州による先端AIの安全性をめぐる訴訟",
-      "summary": "米5州がOpenAIなど米中のAI企業8社を提訴した。独立した安全監督なしでの高リスクなAI開発・公開の差し止めを求めている。\n\nカバー資料写真：ロードアイランド州プロビデンスの連邦地裁（2017年2月）、Kenneth Zirkel／CC BY-SA 4.0（加工なし）。写真出典は関連記事に掲載。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Federal_Building_%28Providence%2C_Rhode_Island%29_2017.jpg",
-      "articleCount": 1,
-      "updatedAt": "2026-12-16T21:47:23+09:00"
-    },
-    {
-      "id": "israel-new-government",
-      "title": "イスラエル新政権の発足と連立課題",
-      "summary": "イスラエル国会は、アイゼンコット元参謀総長を首相とする新政権を信任し、ネタニヤフ氏の長期政権が幕を閉じました。新政権は2023年10月のハマスによる奇襲を防げなかった原因を調べる国家調査委員会の設置を決め、EUとの関係修復も進めています。一方、新政権に反対する右派の抗議ではアラブ系市民への暴力が起き、アイゼンコット首相は16日、厳しく取り締まると表明しました。",
-      "updatedAt": "2026-12-16T17:00:00+09:00",
-      "articleCount": 1,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261211de89921/20261211de89921_E0000264292_1_l.jpg"
     }
   ]
 }
