@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T10:01:42+09:00",
+  "updatedAt": "2026-12-19T12:16:35+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,80 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1216",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T12:16:35+09:00",
+      "markets": "18日の米国株はダウ平均が前日比600.84ドル高の4万9574.63ドルで3日続伸しました。日経平均の18日の終値は6万0482円35銭でした。ドル円は18日のニューヨーク市場午後5時時点で1ドル＝161円76〜86銭でした。",
+      "highlight": "トランプ米大統領、在韓米軍の撤収に言及　韓国に貿易赤字の解消を要求",
+      "articles": [
+        {
+          "id": "2026-12-19-1216-01",
+          "title": "トランプ米大統領、在韓米軍の撤収に言及　韓国に貿易赤字の解消を要求",
+          "summary": "トランプ米大統領は日本時間19日、米フロリダ州パームビーチの私邸マーアラーゴで韓国の李在明大統領と会談するのに合わせて記者団に話し、韓国との貿易赤字を問題視して在韓米軍の撤収に言及しました。AP通信によると、トランプ氏は「赤字を抱える国と商売をしながら、その国の軍の面倒を見ることはできない」と述べ、「うまく折り合えればいいが、できなければ撤収しなければならない」と語りました。\n\nロイター通信によると、トランプ氏は韓国との貿易赤字を900億ドルとして解消を求め、駐留兵力を「4万5000人」と述べましたが、在韓米軍の実際の規模は約2万8500人です。李大統領は、韓国が国防費を長期的に国内総生産（GDP）比3.5％へ引き上げる方向だと説明し、この問題を同日の会談でさらに話し合うと述べました。トランプ氏は北朝鮮の金正恩総書記と来年中に会う考えも示しました。",
+          "sources": [
+            {
+              "name": "Investing.com（ロイター）",
+              "url": "https://www.investing.com/news/economic-indicators/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more-5095733"
+            },
+            {
+              "name": "PBS NewsHour（AP）",
+              "url": "https://www.pbs.org/newshour/politics/trump-threatens-to-pull-u-s-troops-from-south-korea-unless-deal-on-trade-is-reached"
+            }
+          ],
+          "publishedAt": "2026-12-19T06:52:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-18T215255Z_91434908_RC2LAPANDK58_RTRMADP_3_USA-TRUMP-SOUTH-KOREA-1024x683.jpg"
+        },
+        {
+          "id": "2026-12-19-1216-02",
+          "title": "国連安保理、レバノン暫定軍の段階的撤収を決議　年末で任務終了、2027年末までに撤収",
+          "summary": "国連安全保障理事会は米東部時間18日（日本時間19日未明）、レバノン南部に展開する国連レバノン暫定軍（UNIFIL）について、今月末の任務終了後に段階的に撤収することを定めたフランス提出の決議を賛成13で採択しました。中国とロシアは棄権しました。UNIFILは1978年に設立され、50年近くにわたりイスラエルとレバノンのシーア派組織ヒズボラの停戦監視などを担ってきましたが、安保理は昨年、2026年末で活動を終えることを決めていました。\n\n時事通信によると、決議は2027年末までの撤収期間中、レバノン軍による地雷除去や不発弾処理の支援、密輸対策を含む海上での支援など一部の活動を認めています。安保理は、今後の多国間支援の枠組みを2027年3月末までに決める方針も示しました。AP通信によると、レバノン政府は自国軍が南部での展開を広げるまでUNIFILの駐留継続を求めていましたが、イスラエルはヒズボラの軍備増強を防げなかったとしてUNIFILを失敗とみなしてきました。",
+          "sources": [
+            {
+              "name": "時事ドットコム",
+              "url": "https://www.jiji.com/jc/article?k=2026121900338&g=int"
+            },
+            {
+              "name": "CP24（AP）",
+              "url": "https://www.cp24.com/news/world/2026/12/18/un-approves-conditions-for-the-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon/"
+            }
+          ],
+          "publishedAt": "2026-12-19T02:43:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-19-1216-03",
+          "title": "NY株、ダウ600ドル高で3日続伸　マイクロン株は6％安",
+          "summary": "18日の米国株式市場で、ダウ工業株30種平均は3日続伸し、終値は前日比600.84ドル高の4万9574.63ドルでした。S&P500種株価指数は1.46％高の7301.33、ナスダック総合指数は1.92％高の2万4888.18で取引を終えました。ロイター通信によると、S&P500の11業種すべてが上昇し、S&P500とナスダックの3営業日の上昇率はいずれも2025年4月下旬以来の大きさとなりました。\n\n一方、前日に決算を発表した半導体メモリー大手マイクロン・テクノロジーの株価は6.2％下がりました。ヤフー・ファイナンスによると、同社が示した12〜2月期の売上高見通しは680億ドルで、700億ドル超を見込んでいた一部アナリストの予想に届きませんでした。ロイター通信は、市場では来年もFRBの利上げが続くとの見方が残っていると伝えています。",
+          "sources": [
+            {
+              "name": "Investing.com（ロイター）",
+              "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis-5095535"
+            },
+            {
+              "name": "ヤフー・ファイナンス",
+              "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+            }
+          ],
+          "publishedAt": "2026-12-19T06:00:00+09:00",
+          "topics": [
+            "stocks",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1001",
       "edition": "update",
@@ -7428,416 +7502,6 @@
       ]
     },
     {
-      "id": "2026-12-16-1205",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T12:05:35+09:00",
-      "markets": "",
-      "highlight": "東京・埼玉、20日は「雨か雪」に　気象庁が週間予報を変更",
-      "articles": [
-        {
-          "id": "2026-12-16-1205-01",
-          "title": "東京・埼玉、20日は「雨か雪」に　気象庁が週間予報を変更",
-          "summary": "気象庁が16日午前11時に発表した週間予報で、20日の東京地方と埼玉県は「曇り時々雨」から「曇り時々雨か雪」に変わった。降水確率はともに60％で、この数字は雪だけの確率ではない。南日本放送によると、気象庁のシミュレーションの一つでは、20日夜から21日未明にかけて東京都心やさいたま市付近で雨が雪に変わる可能性がある。\n\nまた19日は、西日本で警報級の大雨となるおそれがある。週末に移動を予定している場合は、直前の気象情報を確認したい。",
-          "publishedAt": "2026-12-16T11:00:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "sources": [
-            {
-              "name": "気象庁・天気予報",
-              "url": "https://www.jma.go.jp/bosai/map.html?contents=forecast"
-            },
-            {
-              "name": "南日本放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3160088?display=1"
-            },
-            {
-              "name": "写真：2024年の渋谷区の雪（資料写真／Syced、CC0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Snow_in_Shibuya-ku.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Snow_in_Shibuya-ku.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-1205-02",
-          "title": "ドル指数、約21カ月ぶりの高水準　円は161円台後半",
-          "summary": "16日午前のアジア外国為替市場で、主要6通貨に対する米ドルの強さを示すドル指数は105.80前後と、約21カ月ぶりの高水準で推移した。ロイターによると、円は1ドル＝161円78銭付近で小動きだった。\n\n米国の11月の卸売物価は前月より伸びが鈍ったが、サービス価格の反発を受け、米連邦準備制度理事会（FRB）が1月に追加利上げするとの見方は根強い。米小売売上高に加え、今週後半の欧州や日本の金融政策決定が次の材料になる。",
-          "publishedAt": "2026-12-16T11:11:23+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/africa/dollar-holds-ground-as-traders-brace-more-rate-rises-2026-12-16/"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-may-be-weighed-by-fed-rate-hike-expectations-7276e2d8"
-            },
-            {
-              "name": "写真：FRB本部（資料写真／AgnosticPreachersKid、Jbartaが調整、CC BY-SA 3.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1145",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T11:45:00+09:00",
-      "markets": "",
-      "highlight": "ラブロフ外相、G20閉幕で「米国はロシアの立場を理解」　欧州の姿勢を批判",
-      "articles": [
-        {
-          "title": "ラブロフ外相、G20閉幕で「米国はロシアの立場を理解」　欧州の姿勢を批判",
-          "summary": "ロシアのラブロフ外相は15日、米フロリダ州で開かれたG20首脳会議の閉幕にあわせて記者会見し、ウクライナ問題で米国とは一定の共通点を見いだしたと述べました。ロイターによると、ラブロフ氏は米国が和平に真剣に取り組んでいるとし、ウィトコフ特使とクシュナー氏が引き続き交渉を主導していると説明しました。AFPによると、首脳宣言のウクライナに関する欧州側の文言には米国も反対したと話しました。\n\nラブロフ氏はウクライナの指導部を「ナチス政権」と呼び、欧州が今の立場に固執すれば交渉は停滞すると批判しました。これに対しドイツのメルツ首相は、ロシアはナチスと戦っているわけではなく、圧力は今後強まると反論しました。プーチン大統領はビデオで演説しましたが、欧州との関係正常化にはつながりませんでした。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667535"
-            },
-            {
-              "name": "ロイター（ニューズウィーク日本版）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343420"
-            }
-          ],
-          "publishedAt": "2026-12-16T08:43:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "importance": 1,
-          "storyId": "g20-miami-2026",
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/9/0/1620wm/img_90a5d84c4ca4c23fa548b1fd82b0e16a82207.jpg",
-          "id": "2026-12-16-1145-01"
-        },
-        {
-          "title": "DCM、停止中の通販サイト「DCMオンライン」を閉店　システム老朽化で全面刷新へ",
-          "summary": "ホームセンター大手のDCMは15日、11月5日から止めていた通販サイト「DCMオンライン」を閉店し、新しい通販サイトに切り替えると発表しました。他社で個人情報の流出が相次いだことを受けて予防的に止めていたもので、現行システムが古く、今後さらに厳しくなるセキュリティ基準に対応するため、一時的な復旧ではなく全面刷新を選んだと説明しています。\n\nDCMによると、これまでに顧客の個人情報の流出は確認されていません。クレジットカード情報は自社で保存していませんが、決済の連携をリセットするため、新サイトでは登録し直す必要があります。店舗や会員制度、アプリはこれまで通り使え、DCMポイントも店舗で利用できます。新サイトの開設時期はまだ示されていません。",
-          "sources": [
-            {
-              "name": "DCM（お知らせ）",
-              "url": "https://www.dcm-ekurashi.com/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004071/"
-            }
-          ],
-          "publishedAt": "2026-12-16T11:27:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "importance": 1,
-          "id": "2026-12-16-1145-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1123",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T11:23:00+09:00",
-      "markets": "",
-      "highlight": "トランプ氏、エヌビディアのフアンCEOを巡る疑惑を習主席と話したと明かす　「不況を招きたくない」",
-      "articles": [
-        {
-          "title": "トランプ氏、エヌビディアのフアンCEOを巡る疑惑を習主席と話したと明かす　「不況を招きたくない」",
-          "summary": "トランプ米大統領は15日、米フロリダ州ドラルで開いたG20首脳会議後の記者会見で、米エヌビディアのジェンスン・フアンCEOを巡る疑惑について、中国の習近平国家主席と話したと明らかにした。ロイターによると、トランプ氏はこの騒動が米経済に打撃を与えたとし、「不況を招く大統領にはなりたくない」と述べた。\n\nフアン氏は、シンガポールのクラウド企業Megaspeedの元幹部との不倫関係を認めている。米当局はこの元幹部について中国の情報機関とのつながりを指摘しているが、中国側は否定している。フアン氏は報道を受けて11月12日にCEOを退き、エヌビディア株は下落した。その後、トランプ氏が取締役会に復帰を促し、フアン氏は11月23日に職に戻っていた。エヌビディアのコメントは記事に含まれていない。",
-          "sources": [
-            {
-              "name": "ロイター（Investing.com）",
-              "url": "https://www.investing.com/news/stock-market-news/trump-says-he-spoke-to-chinas-xi-about-nvidias-huang-5088573"
-            },
-            {
-              "name": "ロイター（AsiaOne）",
-              "url": "https://www.asiaone.com/world/trump-says-he-spoke-chinas-xi-about-nvidias-huang"
-            }
-          ],
-          "publishedAt": "2026-12-16T08:16:00+09:00",
-          "topics": [
-            "semiconductors",
-            "ai",
-            "china"
-          ],
-          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBE2DD_L.jpg",
-          "id": "2026-12-16-1123-01",
-          "importance": 1
-        },
-        {
-          "title": "米トリンブル、物流ソフト事業を22億ドルで売却　Transporeonなどは英米ファンドに、建設とAIに集中",
-          "summary": "測位・建設向けソフトウェアの米トリンブルは15日、輸送・物流事業の全体を計22億ドルの現金で売却すると発表した。物流の取引調達や配送管理を手がける独Transporeonと、運送会社向けソフト、林業向け事業は、米投資会社アドベント・インターナショナルと英ジェネレーション・インベストメント・マネジメントが買い取る。商用車の経路案内や地図の事業は、米投資会社ウェルシュ・カーソン・アンダーソン・アンド・ストウが取得する。\n\n売却額は、この事業の直近12カ月の利払い・税引き・償却前利益（約1億3900万ドル）の15.8倍にあたる。税引き後の手取りは約21億ドルの見込み。完了は2027年前半を予定し、規制当局の承認などが条件となる。FreightWavesによると、トリンブルは建設やAIへの投資を強める方針で、ロブ・ペインターCEOは「またとない好機をつかめる位置にいる」と述べた。",
-          "sources": [
-            {
-              "name": "トリンブル（米証券取引委員会への提出資料）",
-              "url": "https://www.sec.gov/Archives/edgar/data/0000864749/000086474926000125/trimbletodivesttlpressrele.htm"
-            },
-            {
-              "name": "FreightWaves",
-              "url": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b"
-            }
-          ],
-          "publishedAt": "2026-12-16T06:05:00+09:00",
-          "topics": [
-            "software",
-            "us",
-            "tech"
-          ],
-          "imageUrl": "https://www.freightwaves.com/wp-content/uploads/2026/12/15/20266_DEC_sale_Trimble1.jpg",
-          "id": "2026-12-16-1123-02",
-          "importance": 1
-        },
-        {
-          "title": "豪衣料品店ユニバーサル・ストア、顧客と従業員の情報を持つデータベースに不正アクセス　豪企業でサイバー攻撃続く",
-          "summary": "オーストラリアの衣料品チェーン、ユニバーサル・ストアは16日、外部の第三者が顧客と従業員の個人情報を含むデータベースに不正にアクセスしたと、オーストラリア証券取引所を通じて発表した。11日に把握したという。どの情報が含まれていたかや影響を受けた人数はまだ調べており、念のため対象の顧客と従業員に連絡している。\n\n同社は豪州に134店を展開し、「Thrills」などのブランドも持つ。店舗とネット通販は通常通り営業しており、現時点で業績への大きな影響は見込んでいないとしている。情報保護当局と豪サイバーセキュリティーセンターにも届け出た。豪州では最近、大手企業へのサイバー攻撃が相次いでおり、スマートカンパニーは、外部の通販サービスを経由した他社の流出との関連は分かっていないと伝えている。",
-          "sources": [
-            {
-              "name": "ロイター（Yahoo News）",
-              "url": "https://www.yahoo.com/news/articles/australias-universal-store-reports-cyber-005350687.html"
-            },
-            {
-              "name": "SmartCompany",
-              "url": "https://www.smartcompany.com.au/retail/universal-store-confirms-data-breach-involving-customers-and-employees/"
-            }
-          ],
-          "publishedAt": "2026-12-16T09:53:00+09:00",
-          "topics": [
-            "security",
-            "software",
-            "tech"
-          ],
-          "imageUrl": "https://assets.smartcompany.com.au/wp-content/uploads/sites/4/2026/08/Universal_Store_Perth-1.jpg",
-          "id": "2026-12-16-1123-03",
-          "importance": 1
-        },
-        {
-          "title": "軍用機向けOSの米Lynx Software、ゴールドマンを起用し売却を検討　評価額7.5億ドルの可能性とロイター報道",
-          "summary": "軍用機などの防衛装備向けにリアルタイムOSや仮想化ソフトを手がける米Lynx Softwareが、売却を検討するため米ゴールドマン・サックスを起用したと、ロイターが15日、関係者2人の話として報じた。売却が実現すれば、評価額は約7億5000万ドルになる可能性があるという。\n\n同社は米投資会社オーシャンサウンド・パートナーズが2022年5月に買収した。売上高は約1億2500万ドルで黒字を確保し、4年前の約5倍に伸びた。軍用装備でAIの処理を行う需要の高まりや、約2年前に買収したGPU向けソフト事業が成長を支えているという。顧客は航空機やヘリコプター、衛星、高性能ドローンを手がける大手防衛メーカーが中心。最近は事業会社や投資家から複数の打診があったが、取引に至らない可能性もある。Lynx、オーシャンサウンド、ゴールドマンはいずれもコメントを控えた。",
-          "sources": [
-            {
-              "name": "ロイター（Investing.com）",
-              "url": "https://www.investing.com/news/stock-market-news/lynx-software-hires-goldman-to-explore-sale-sources-say-5088638"
-            },
-            {
-              "name": "ニュー・ストレーツ・タイムズ",
-              "url": "https://www.nst.com.my/business/corporate/2026/12/1600159/lynx-software-hires-goldman-explore-sale-sources-say"
-            }
-          ],
-          "publishedAt": "2026-12-16T09:18:00+09:00",
-          "topics": [
-            "software",
-            "security",
-            "tech"
-          ],
-          "imageUrl": "https://content-media.investing.com/trkd-images/LYNXNPEMBF00Z_L.jpg",
-          "id": "2026-12-16-1123-04",
-          "importance": 1
-        },
-        {
-          "title": "サムスン電子、米住宅大手メリテージの新築住宅に家電を独占供給　2029年まで、冷蔵庫や洗濯機など",
-          "summary": "韓国サムスン電子は16日、米国の住宅大手メリテージ・ホームズと、同社が建てる新築住宅に家電を独占的に供給する契約を結んだと発表した。期間は2029年までで、冷蔵庫、洗濯機、乾燥機、レンジ、電子レンジ、コンロ、ビルトインオーブン、食器洗い機が対象となる。メリテージは全米で5番目に大きい住宅会社で、アリゾナ州に本社を置き、12州で昨年約1万5000戸を引き渡した。\n\nソウル経済新聞によると、サムスンは長年取引のあった既存の供給元に代わって選ばれた。家電を遠隔で操作できる「SmartThings」や、AIで電力を抑える機能、事故を防ぐ機能を使うと住宅保険料が割り引かれる仕組みが評価されたという。サムスンは来年1月のCES 2027で、この協業と住宅会社向けの事業戦略を紹介する予定。",
-          "sources": [
-            {
-              "name": "ソウル経済新聞",
-              "url": "https://en.sedaily.com/business/2026/12/16/samsung-becomes-exclusive-appliance-supplier-to-no-5-us"
-            },
-            {
-              "name": "亜洲経済",
-              "url": "https://www.ajupress.com/view/20261216084247994"
-            }
-          ],
-          "publishedAt": "2026-12-16T08:44:00+09:00",
-          "topics": [
-            "software",
-            "real_estate",
-            "tech"
-          ],
-          "id": "2026-12-16-1123-05",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1104",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T11:04:36+09:00",
-      "markets": "",
-      "highlight": "三幸製菓の工場火災、元CEOら4人が起訴内容認める",
-      "articles": [
-        {
-          "id": "2026-12-16-1104-01",
-          "title": "三幸製菓の工場火災、元CEOら4人が起訴内容認める",
-          "summary": "新潟県村上市の三幸製菓荒川工場で従業員6人が死亡した火災を巡り、16日に新潟地裁で初公判が開かれた。業務上過失致死の罪に問われている元最高経営責任者の佐藤元保被告ら当時の幹部4人は、いずれも起訴内容を認めた。\n\n火災は2022年2月に発生し、新潟地検は今年10月に4人を在宅起訴した。起訴状では、出火の危険を予見できたのに、清掃や避難訓練などの安全対策を怠ったとしている。新潟放送は、今後の審理では量刑が焦点になると伝えた。",
-          "publishedAt": "2026-12-16T10:20:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "sources": [
-            {
-              "name": "新潟放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3159840?display=1"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2044171"
-            },
-            {
-              "name": "写真：新潟地裁（資料写真／Ebiebi2、CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Niigata_District_Court_1.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Niigata_District_Court_1.jpg",
-          "importance": 1
-        },
-        {
-          "id": "2026-12-16-1104-02",
-          "title": "伊通信塔大手INWIT、主要株主が非上場化へ　買い付けは最大18億ユーロ",
-          "summary": "イタリアの携帯電話用通信塔大手INWITの主要株主2社が、同社の非上場化を目指すことで合意したとロイターが報じた。バンテージ・タワーズ傘下のセントラル・タワー・ホールディングとダフネ3が、合わせて72.09％の保有株を新会社に移す。新会社は残りの株式に対し、1株7.30ユーロで公開買い付けを行う。\n\nロイターによると、買い付けの規模は最大18億3000万ユーロで、提示価格は直前の終値7.69ユーロを約5％下回る。新会社は保有比率が90％以上になれば残りの株式も取得し、上場廃止を目指す。",
-          "publishedAt": "2026-12-16T08:30:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/transactional/inwits-top-shareholders-launch-197-billion-buyout-offer-take-firm-private-2026-12-16/"
-            },
-            {
-              "name": "Zonebourse",
-              "url": "https://www.zonebourse.com/actualite-bourse/inwit-daphne-3-et-central-tower-controleront-conjointement-72-09-du-groupe-bidco-lancera-une-of-ce7850dfdd81f225"
-            },
-            {
-              "name": "写真：INWITのブルゲーリオ通信塔（資料写真／INWIT、CC BY-SA 4.0）",
-              "url": "https://commons.wikimedia.org/wiki/File:Inwit-torre-legno-brugherio-4-2.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Inwit-torre-legno-brugherio-4-2.jpg",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T10:40:00+09:00",
-      "markets": "東京市場は米国株安を受けて日経平均が続落して始まり、下げ幅は一時1100円を超えました。",
-      "highlight": "トランプ氏「プーチン氏は和平合意を望む」、ゼレンスキー氏には選挙実施を要求",
-      "articles": [
-        {
-          "title": "トランプ氏「プーチン氏は和平合意を望んでいる」　ゼレンスキー氏には疑念示し選挙実施を要求",
-          "summary": "トランプ米大統領は15日（日本時間16日）、米フロリダ州ドラルで開かれた20カ国・地域（G20）首脳会議の閉幕後の記者会見で、ウクライナ戦争の終結に向けた合意について「プーチン氏は合意を望んでいると思う。ゼレンスキー氏は合意を望んでいないと思う」と述べました。ロイター通信によると、トランプ氏は自身の見方が誤っている可能性にも触れました。\n\nAFP通信によると、トランプ氏は「ゼレンスキー氏は選挙を経るべきだと思う」とも述べ、「われわれは数々の戦争を経験してきたが、その最中にも選挙を実施し、延期はしなかった」と主張しました。キーウ・インディペンデントによると、ウクライナが失った領土や死傷者を巡ってもゼレンスキー氏を批判しました。会見は、米国の仲介による侵攻後最大の捕虜交換が進み、キーウがロシア軍のミサイル攻撃を受けたさなかに行われました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343415"
-            },
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667538"
-            },
-            {
-              "name": "The Kyiv Independent",
-              "url": "https://kyivindependent.com/trump-claims-putin-wants-a-peace-deal-zelensky-doesnt-as-g20-summit-concludes/"
-            }
-          ],
-          "publishedAt": "2026-12-16T09:38:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "ukraine-ceasefire-attacks",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/8/1200x/img_08a5928689e19cd53e2c019fae38280d43179.jpg",
-          "id": "2026-12-16-1040-01"
-        },
-        {
-          "title": "チリ中央銀行、予想に反して利上げ　政策金利4.75％、4年ぶりの引き上げ",
-          "summary": "チリ中央銀行は15日（日本時間16日朝）、政策金利を0.25％引き上げて4.75％にすると決めました。ロイター通信によると市場は据え置きを予想しており、チリのビオビオ・チレによると利上げは4年ぶりです。中銀は短期的な期待インフレの高まりを理由に挙げました。\n\n中銀は、インフレ率が目標の3％に戻る時期の見通しを2027年4〜6月期から2028年半ばに先送りし、今後数カ月は5％前後で推移すると警告しました。11月の消費者物価は前年同月比4.8％上昇と、目標レンジの2〜4％を上回っています。国内経済については、燃料価格の高騰や雇用の低迷、企業と消費者の信頼感の悪化で弱まったとの見方を示しました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343416"
-            },
-            {
-              "name": "BioBioChile",
-              "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/15/banco-central-sube-la-tasa-de-interes-en-25-puntos-base-y-llega-a-475.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-16T06:07:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/b/1200x/img_cb217fd32bb3df0129e03f7f4f945fbf91662.jpg",
-          "id": "2026-12-16-1040-02"
-        },
-        {
-          "title": "コーセー、肌診断サービスに不正アクセス　氏名や住所、肌の画像など約5700人分が流出",
-          "summary": "コーセーは15日、コスメデコルテのオンラインカウンセリングサービス「パーソナル ビューティ コンシェルジュ」が外部から不正アクセスを受け、利用者の個人情報が漏えいしたと発表しました。8日に不正アクセスがあり、9日に確認したといいます。漏えいしたのはメールアドレス5752件、氏名・住所・生年月日・性別・電話番号5727件、肌解析に使った画像3644件（2958人分）、肌年齢などの解析結果3662件で、パスワードとクレジットカード情報は含まれていないとしています。\n\n10日深夜から11日未明には、一部の利用者に本人が操作していないパスワード再設定の案内メールが届きました。同社はサービスを9日から止めており、再開時期は未定です。個人情報保護委員会と警察に報告し、外部の専門機関に原因の調査を依頼する予定で、同社を装うメールやSMSへの注意を呼びかけています。",
-          "sources": [
-            {
-              "name": "コーセー",
-              "url": "https://koseholdings.co.jp/ja/kose/news/10379/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004063/"
-            }
-          ],
-          "publishedAt": "2026-12-16T07:47:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "importance": 1,
-          "id": "2026-12-16-1040-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1025",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T10:25:00+09:00",
-      "markets": "",
-      "highlight": "韓国の大手企業が1〜9月に納めた法人税、前年の2.3倍の71兆ウォン　サムスンとSKハイニックスで58％",
-      "articles": [
-        {
-          "title": "韓国の大手企業が1〜9月に納めた法人税、前年の2.3倍の71兆ウォン　サムスンとSKハイニックスで58％",
-          "summary": "韓国の企業調査会社CEOスコアが16日発表した集計によると、売上高上位500社のうち比較できる347社が今年1〜9月に納めた法人税は71兆744億ウォン（約495億ドル）だった。前年同期の31兆2953億ウォンから127.1％増え、約2.3倍になった。AI向けのメモリー需要で業績を伸ばした半導体大手2社が全体を押し上げた。\n\nSKハイニックスは23兆3526億ウォン（前年同期は4兆3444億ウォン）で2年連続の首位、サムスン電子は17兆6294億ウォン（同1兆8864億ウォン）で2位だった。2社の合計は約41兆ウォンで全体の58％を占め、前年同期の20％から大きく上がった。全体の増加分約40兆ウォンのうち、約35兆ウォンをこの2社が占める。\n\n3位は起亜の1兆7179億ウォン。現代自動車は前年同期より1兆1222億ウォン少なく、減少額が最も大きかった。今年度から全ての課税区間で法人税率が1ポイント上がったことも増加につながった。集計は12月決算企業の個別キャッシュフロー計算書をもとに、還付を差し引いた実際の納付額で比べた。",
-          "sources": [
-            {
-              "name": "京郷新聞（英語版）",
-              "url": "https://www.khan.co.kr/en/article/202612160901087/"
-            },
-            {
-              "name": "Aju Press",
-              "url": "https://www.ajupress.com/view/20261216083329967"
-            }
-          ],
-          "publishedAt": "2026-12-16T08:34:00+09:00",
-          "topics": [
-            "semiconductors",
-            "tech"
-          ],
-          "imageUrl": "https://img.khan.co.kr/news/2026/12/16/news-p.v1.20261011.f833a43f9d3747c1bedc685c9d9aed9d_P1.jpg",
-          "id": "2026-12-16-1025-01",
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8050,9 +7714,9 @@
     {
       "id": "hokkaido-east-quake-dec-2026",
       "title": "北海道東方沖の地震と後発地震注意情報",
-      "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、防災庁は北海道から千葉県にかけての182市町村の住民に、すぐ避難できる準備を呼びかけています。",
+      "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、北海道から千葉県にかけての7道県182市町村に対し、25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。",
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
-      "updatedAt": "2026-12-19T00:21:00+09:00",
+      "updatedAt": "2026-12-19T05:06:00+09:00",
       "articleCount": 1
     },
     {
@@ -8074,9 +7738,9 @@
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。17日の米国株はNYダウが前日比1057ドル高と大幅続伸した。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
-      "updatedAt": "2026-12-18T15:44:00+09:00",
-      "articleCount": 9,
+      "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
+      "updatedAt": "2026-12-19T06:00:00+09:00",
+      "articleCount": 10,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
