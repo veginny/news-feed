@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:17:00+09:00",
+  "updatedAt": "2026-12-19T15:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,88 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1540",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T15:40:00+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク株式市場ではダウ平均が3日続伸しました。",
+      "highlight": "中国、安保3文書の改定で日本に抗議　「専守防衛から逸脱」と主張",
+      "articles": [
+        {
+          "title": "中国、安保3文書の改定で日本に抗議　「専守防衛から逸脱」と主張",
+          "summary": "中国外務省は18日、日本政府が同日閣議決定した安全保障関連3文書の改定について、日本側に厳正な申し入れ（抗議）を行ったと明らかにしました。報道官は、改定は日本の専守防衛の方針から大きく逸脱し、地域の平和と安定を深刻に脅かすと主張しました。時事通信によると、報道官は日本が「中国の脅威」を誇張し、台湾問題に干渉していると批判し、ポツダム宣言を順守するよう求めました。\n\nこれに対し、北京の日本大使館は、中国の対外姿勢や軍事動向に深刻な懸念を持っていると反論しました。新たな国家安全保障戦略は中国を「これまでにない最大の戦略的な挑戦」と位置づけ、5年間の防衛費を約66兆3000億円としています。高市首相の台湾をめぐる11月の発言以降、日中関係は冷え込んでおり、今回の改定でさらに対立が深まるかが焦点です。",
+          "sources": [
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/59235"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668172"
+            }
+          ],
+          "publishedAt": "2026-12-19T06:35:00+09:00",
+          "topics": [
+            "diplomacy",
+            "china",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "security-docs-revision",
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/7/4/1200wm/img_742a41deb219ebf112c2fd74800bbc5f60547.jpg",
+          "id": "2026-12-19-1540-01"
+        },
+        {
+          "title": "米国務省、ネオナチ組織「マニアック・マーダー・カルト」を外国テロ組織に指定",
+          "summary": "米国務省は18日（日本時間19日）、ネオナチ組織「マニアック・マーダー・カルト」を外国テロ組織（FTO）と特別指定国際テロリスト（SDGT）に指定しました。ルビオ国務長官は、同組織を主にオンラインで活動しながら現実社会でも深刻な暴力に及ぶ国境を越えた「ニヒリスト的な暴力的過激派」だと説明し、米国にとって増大する脅威だとしました。\n\nAFP通信とロイター通信によると、同組織の指導者の1人は、2023年の大みそかにニューヨークで計画された襲撃に関わったとして、今年5月に禁錮15年の判決を受けています。国務省は、同組織が2025年1月にテネシー州ナッシュビルの学校で起きた銃撃事件で、少年をそそのかしていたとも説明しました。ニューヨーク東部地区の連邦検察局は、同組織がネオナチ思想に基づき、少数派やユダヤ人などへの暴力をあおっていると説明しています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668180"
+            },
+            {
+              "name": "CP24（ロイター）",
+              "url": "https://www.cp24.com/news/world/2026/12/18/us-designates-maniac-murder-cult-a-terrorist-group/"
+            }
+          ],
+          "publishedAt": "2026-12-19T10:34:00+09:00",
+          "topics": [
+            "us",
+            "security"
+          ],
+          "importance": 1,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/e/9/1620wm/img_e9cce29c6b831e4f77855303d6ca48dd43667.jpg",
+          "id": "2026-12-19-1540-02"
+        },
+        {
+          "title": "福島の除染土、秋田市の合同庁舎で再生利用の工事　国の出先機関で3例目",
+          "summary": "東京電力福島第一原子力発電所の事故後に除染で取り除かれた土を再生利用する工事が19日、国の出先機関が入る秋田市の秋田合同庁舎で行われました。福島中央テレビによると、除染土1立方メートルを庁舎の敷地内の花壇に使います。環境省が18日に発表したもので、時事通信によると、地方の国の出先機関での利用は仙台市とさいたま市に続き3例目です。\n\n除染土は法律で2045年3月までに福島県外で最終処分することが定められています。政府は、中間貯蔵施設に保管されている除染土のうち放射能濃度の低い約4分の3（1キログラムあたり8000ベクレル以下）を「復興再生土」として公共事業などで再生利用する方針で、理解を広げるため首相官邸や中央省庁でも利用を進めています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94281"
+            },
+            {
+              "name": "リスク対策.com（時事）",
+              "url": "https://www.risktaisaku.com/articles/369557397182"
+            },
+            {
+              "name": "福島中央テレビ（ぐるっといわき）",
+              "url": "https://www.gurutto-iwaki.com/detail/763/news/chunews-961756.html"
+            }
+          ],
+          "publishedAt": "2026-12-19T15:16:00+09:00",
+          "topics": [
+            "energy",
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94281/20261219de94281_E0000292186_1_l.jpg",
+          "id": "2026-12-19-1540-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1517",
       "edition": "update",
@@ -7151,43 +7233,6 @@
       ]
     },
     {
-      "id": "2026-12-16-1521",
-      "edition": "update",
-      "title": "ニュース更新",
-      "markets": "",
-      "highlight": "豪NSW州警察、委託先への不正アクセスでオンライン窓口を一時停止",
-      "articles": [
-        {
-          "title": "豪NSW州警察、委託先への不正アクセスでオンライン窓口を一時停止　警察幹部「AIで攻撃が容易に、被害報告は最大5割増」",
-          "summary": "オーストラリア・ニューサウスウェールズ（NSW）州警察は16日、ウェブサイトにつながる外部の委託先で不正アクセスがあった疑いを受け、市民向けのオンラインサービスを一時停止したと発表した。豪通信電子局（ASD）と州のサイバー対策当局の助言に従った予防措置で、軽微な犯罪の届け出、犯罪経歴の証明の申請、保険関連の届け出、銃の許可や免許の申請、性被害のオンライン相談などが使えなくなっている。再開の時期は示していない。\n\n警察によると、見られた情報は保険に関する案件のもので、警察の基幹データベースへの侵入や追加の持ち出しを示す証拠はないという。州ではこのほか、法律扶助機関のリーガル・エイドNSWで職員がIT窓口を装った電話にだまされ、外部から遠隔操作されて書類を見られる「重大なサイバー事案」が起きている。州警察のサイバー犯罪対策トップは、AIを使えば専門知識のない人でも素早く攻撃できるようになったとして、国内の被害報告が最大5割増えたと述べた。",
-          "sources": [
-            {
-              "name": "ABC News（オーストラリア）",
-              "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
-            },
-            {
-              "name": "Australian Cyber Security Magazine",
-              "url": "https://australiancybersecuritymagazine.com.au/nsw-police-takes-online-services-offline-following-suspected-third-party-data-breach/"
-            },
-            {
-              "name": "Inside State Government",
-              "url": "https://www.insidestategovernment.com.au/nswpf-services-go-offline-after-alleged-data-breach/"
-            }
-          ],
-          "publishedAt": "2026-12-16T09:57:00+09:00",
-          "topics": [
-            "security",
-            "ai",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg/1280px-NSW_Police_car_driving_on_light_rail_tracks_outside_Town_Hall%2C_Sydney.jpg",
-          "id": "2026-12-16-1521-01",
-          "importance": 1
-        }
-      ],
-      "publishedAt": "2026-12-16T15:21:00+09:00"
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7398,6 +7443,14 @@
       "articleCount": 9
     },
     {
+      "id": "security-docs-revision",
+      "title": "安保3文書の改定と非核三原則をめぐる議論",
+      "summary": "政府は18日、安全保障関連3文書を閣議決定し、2027年度からの5年間の防衛費を約66兆3000億円としました。非核三原則は堅持すると記載しました。中国外務省は同日、改定が専守防衛から逸脱しているとして日本に抗議し、日本大使館は中国の軍事動向に懸念を示して反論しました。",
+      "updatedAt": "2026-12-19T06:35:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
@@ -7412,14 +7465,6 @@
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
       "updatedAt": "2026-12-19T00:21:00+09:00",
       "articleCount": 1
-    },
-    {
-      "id": "security-docs-revision",
-      "title": "安保3文書の改定と非核三原則をめぐる議論",
-      "summary": "政府は18日、安全保障関連3文書を閣議決定しました。2027年度からの5年間の防衛費は約66兆3000億円とし、原子力潜水艦の導入は検討の上、2027年度中をめどに結論を得るとしました。非核三原則は堅持すると記載し、「持ち込ませず」の例外の明文化は見送りました。",
-      "updatedAt": "2026-12-18T16:27:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
       "id": "boj-hike-yen-weakness",
