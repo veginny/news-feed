@@ -1,7 +1,597 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T01:25:06+09:00",
+  "updatedAt": "2026-12-20T01:27:54+09:00",
   "explainers": [
+    {
+      "id": "2026-12-20-oil-middle-east",
+      "title": "解説：石油と中東 産油国の動きがガソリン代に届くまで",
+      "lead": "ホルムズ海峡でタンカーへの攻撃が続き、原油の値段は再び1バレル90ドル台に乗りました。中東の原油はどう運ばれ、値段はどう決まり、日本のガソリン代にどう届くのか。産油国、海峡、備蓄の動きを図で読み解きます。",
+      "category": "world",
+      "topics": [
+        "energy",
+        "diplomacy",
+        "security"
+      ],
+      "storyId": "iran-war-hormuz-oil",
+      "publishedAt": "2026-12-20T01:27:00+09:00",
+      "readingMinutes": 14,
+      "coverImage": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b266467-1797678183.jpg?resize=1920%2C1440",
+        "credit": "REUTERS/Stringer",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "要点"
+        },
+        {
+          "type": "keyPoints",
+          "items": [
+            "通り道: 中東の原油の多くは、ペルシャ湾の出口のホルムズ海峡を通ります。国際エネルギー機関（IEA）によると、2025年は日量平均約2000万バレルが通り、海上で運ばれる石油の約4分の1にあたりました。",
+            "値段の決まり方: 原油の値段はドル建ての国際市場で毎日決まります。産油国の生産の方針、海峡やパイプラインの安全、運賃や保険料が、どれも値段を動かします。",
+            "2026年の危機: 2月28日に米国とイスラエルがイランを攻撃してから、海峡の通航は大きく減りました。北海ブレント原油は開戦前の72ドル台から、4月には一時126ドルまで上がりました。",
+            "日本への影響: 日本は原油の9割以上を中東から買ってきました。政府は3月から備蓄を放出し、ホルムズを通らない道や米国などからの調達を増やしています。10月の中東依存度は79.1%まで下がりました。",
+            "ガソリン代: 原油の値上がりは、円への換算、製油所、スタンドを経て店頭に届きます。政府の補助金がその上げ幅を抑えていて、11月24日の全国平均は1リットル169.90円でした。"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "背景：原油はどこから来るのか"
+        },
+        {
+          "type": "paragraph",
+          "text": "ガソリンの元になる原油は、日本ではほとんど採れません。日本は使う原油のほぼすべてを海外から買っていて、その大半はサウジアラビアやアラブ首長国連邦（UAE）など、ペルシャ湾に面した国々から来ています。資源エネルギー庁の統計では、2026年3月の原油輸入のうち中東からの割合は95.9%でした。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ペルシャ湾は、出口の狭い袋のような形をした海です。湾の奥のイラク、クウェート、サウジアラビアの東岸、カタール、UAEの多くの港から出たタンカーは、外の海に出るのに必ずイランとオマーンの間のホルムズ海峡を通ります。ここが止まると、湾の中の産油国の石油は、パイプラインで別の港へ回すしか外に出せません。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-20-oil-middle-east-map.png?v=45887a7d0d",
+          "caption": "ペルシャ湾と紅海のおもな出口（位置は概略）"
+        },
+        {
+          "type": "paragraph",
+          "text": "海峡を通らずに済む道は限られています。サウジアラビアには、東部の油田から紅海側のヤンブーまで国を横切る東西パイプラインがあり、最大で日量約700万バレルを送れます。UAEには、内陸のハブシャンからオマーン湾側のフジャイラまで延びる約380キロのパイプラインがあり、能力は日量約150万バレルです。どちらも、海峡を通っていた量のすべてを代わりに運べるわけではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "日本が中東にこれほど頼るようになったのには理由があります。1970年代の2度の石油危機のあと、日本は調達先を広げようとし、中東からの割合は1987年度に67.9%まで下がりました。しかし、その後は再び中東からの割合が上がり、ここ数年は9割を超えていました。"
+        },
+        {
+          "type": "heading",
+          "text": "仕組み：産油国の動きが値段になるまで"
+        },
+        {
+          "type": "paragraph",
+          "text": "原油の値段は、一つの国が決めるものではありません。世界の取引の目安になるのは、ロンドンで取引される北海ブレント原油や、米国のWTI、アジア向けの中東産原油の指標となるドバイ原油などの価格です。どれもドル建てで、1バレル（約159リットル）あたりの値段で表されます。売りたい人と買いたい人の注文で、毎日、時には分単位で動きます。"
+        },
+        {
+          "type": "paragraph",
+          "text": "値段を大きく左右するのが産油国の生産の方針です。石油輸出国機構（OPEC）は1960年9月、バグダッドでの会議で、サウジアラビア、ベネズエラ、イラン、イラク、クウェートの5か国が作りました。2016年末には、ロシアなどOPECに入っていない産油国も加わって生産を話し合う枠組みができ、OPECプラスと呼ばれています。産油国がそろって生産を減らせば値段は上がりやすく、増やせば下がりやすくなります。"
+        },
+        {
+          "type": "paragraph",
+          "text": "産油国の動きが世界を揺らした最初の大きな例が、1973年の石油危機です。内閣府の当時の白書によると、10月6日に第4次中東戦争が始まると、16日にOPECのペルシャ湾岸6か国が原油の公示価格を一方的に70%引き上げ、翌日にはアラブの産油国が生産の削減と一部の国への輸出の禁止を決めました。日本はこのあと石油の備蓄を国として進めるようになり、1975年に石油備蓄法ができ、1978年に国家備蓄が始まりました。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-20-oil-middle-east-chain.png?v=dd0e73eb82",
+          "caption": "産油国の動きがガソリン代に届くまで（流れの概略）"
+        },
+        {
+          "type": "paragraph",
+          "text": "掘り出された原油は、港でタンカーに積まれて海を渡ります。中東から日本までは約20日の航海です。日本の石油元売り会社は原油を製油所でガソリンや軽油、灯油などに分け、スタンドへの卸値を決めます。スタンドの店頭価格には、ガソリン税などの税金と、いまは政府の補助金も加わります。国内の価格の内訳は、別の解説「ガソリン価格が決まるまで」で詳しく扱っています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "この流れの中で、ドルで決まった値段は円に換えられます。1ドル約161円で計算すると、ブレントが1バレルあたり1ドル上がると、原油の代金は1リットルあたり約1円上がります。原油の値段が同じでも、円安になればその分だけ高くなります。"
+        },
+        {
+          "type": "paragraph",
+          "text": "値段を動かすのは産油国の生産量だけではありません。海峡やパイプラインが攻撃されれば、運べる量が減るおそれから値段が上がります。危険な海域を通る船は保険料が上がり、遠回りをすれば運賃もかさみます。財務省の貿易統計では、2026年9月に中東から買った原油の量は前の年より30.0%減ったのに、払った金額は1.5%増えました。"
+        },
+        {
+          "type": "heading",
+          "text": "経緯：2026年のホルムズ危機"
+        },
+        {
+          "type": "paragraph",
+          "text": "今回の混乱は、2026年2月28日に米国とイスラエルがイランを攻撃したことから始まりました。ロイター通信によると、3月2日にはイラン革命防衛隊の幹部が、ホルムズ海峡は閉鎖されたと述べ、通ろうとする船を攻撃すると警告しました。タンカーへの攻撃が相次ぎ、海峡を通る船は大きく減りました。"
+        },
+        {
+          "type": "image",
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b266467-1797678183.jpg?resize=1920%2C1440",
+          "caption": "オマーンのムサンダム半島から見たホルムズ海峡の船（2026年12月18日）",
+          "credit": "REUTERS/Stringer",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        },
+        {
+          "type": "paragraph",
+          "text": "IEAの加盟32か国は3月11日、全会一致で合計4億バレルの石油備蓄を協調して放出することを決めました。1974年のIEA設立以来6回目の協調行動で、IEAは史上最大の放出だとしています。それでも値段は上がり続け、北海ブレント原油は3月27日に112.57ドルで取引を終えました。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-20-oil-middle-east-timeline.png?v=53b69d79ea",
+          "caption": "OPECの誕生から2026年の危機まで（主な出来事）"
+        },
+        {
+          "type": "paragraph",
+          "text": "4月には米国とイランが一時的な停戦に入りましたが、パキスタンでの協議は合意に至りませんでした。米国は4月13日、イランの港に出入りする船を止める海上封鎖を始めました。ブレントは4月29日に118.03ドルで引け、翌30日には取引時間中に一時126ドルをつけました。その後、和平に向けた動きが伝わった6月には値を下げ、6月24日には73.74ドルまで戻りました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "しかし、海峡をめぐる争いは終わっていません。AFP通信が12月19日に伝えた集計では、開戦以来、海峡とその周辺で少なくとも200件の商船への攻撃が確認され、国際海事機関（IMO）によると船員27人が亡くなりました。攻撃の3分の2は石油タンカーを狙ったものでした。12月17日から18日にかけては、24時間で少なくとも8隻のタンカーが攻撃され、開戦以来で最も多い日になったとロイター通信が伝えています。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-20-oil-middle-east-brent.png?v=e927c1d37d",
+          "caption": "北海ブレント原油の値動き（1バレルあたり。12月15日は安値、ほかは終値）"
+        },
+        {
+          "type": "paragraph",
+          "text": "ブレントは12月15日に82.61ドルとこの4か月の安値をつけたあと、タンカーへの攻撃が相次いだため上がり、18日は90.02ドルで終わりました。この1週間で6.2%の上昇です。海峡を通る石油の量の推計には幅があります。データ会社ケプラーは12月10日から16日の平均を日量990万バレル、開戦前の約58%としています。一方で、ほぼ元の水準に戻ったとする報道もあり、情報源によって見方が分かれています。"
+        },
+        {
+          "type": "heading",
+          "text": "日本への届き方：輸入先と備蓄"
+        },
+        {
+          "type": "paragraph",
+          "text": "日本では、政府が早い段階から備蓄を使いました。経済産業省は3月16日、石油会社に義務づけている民間備蓄を70日分から55日分に引き下げ、国の備蓄も当面1か月分を放出すると発表しました。4月24日には、約580万キロリットル、約20日分の国家備蓄を5月から追加で放出すると決めています。資源エネルギー庁の日ごとの集計では、備蓄の合計は3月18日時点の244日分から、5月15日時点では206日分に減りました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "その一方で、ホルムズ海峡を通らない原油を集める「代替調達」を進めました。内閣官房の会議資料によると、前の年の同じ月（2025年は日量236万バレル）と比べた調達量は、4月が約25%にとどまったものの、5月は62%、6月は82%と回復し、7月と8月はほぼ10割に戻りました。調達先は、中東と米国に加えて、アジア太平洋、中南米、中央アジア、アフリカ、カナダに広がっています。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-20-oil-middle-east-imports.png?v=6a6c9dd3ee",
+          "caption": "2026年10月の原油輸入量（国別、上位5か国）"
+        },
+        {
+          "type": "paragraph",
+          "text": "資源エネルギー庁が11月30日に発表した10月の石油統計速報では、原油の輸入量は1224万キロリットルで、前の年の同じ月より4.4%増えました。国別ではUAEが581万キロリットルで最も多く、サウジアラビアが320万キロリットル、米国が215万キロリットルでした。米国からの量は前の年の4倍を超えています。中東からの割合は79.1%で、前の年より14.6ポイント下がりました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ただ、遠くから運ぶほど時間と運賃がかかります。サウジアラビアが紅海側から送る原油も、紅海の南の出口バブ・エル・マンデブ海峡の周りでは、イエメンの親イラン武装組織フーシ派が沿岸を押さえ、危険が増しています。アフリカ南端の喜望峰を回れば、アジアまでの航海は1か月近く長くなります。日本が高い値段を払ってでも量を確保している、というのが今の姿です。"
+        },
+        {
+          "type": "heading",
+          "text": "各当事者の立場"
+        },
+        {
+          "type": "image",
+          "url": "https://www.aljazeera.com/wp-content/uploads/2022/10/2022-09-16T131037Z_267528484_RC2CIW9BLDA4_RTRMADP_3_SAUDI-RUSSIA-OIL.jpg?resize=1920%2C1440",
+          "caption": "OPECのロゴ（資料写真）",
+          "credit": "Ramzi Boudina/Reuters",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec"
+        },
+        {
+          "type": "paragraph",
+          "text": "イラン: 米国の海上封鎖に対抗して海峡の通航を制限し、船を攻撃しています。12月19日には、オマーン湾などで行われているタンカーどうしの原油の積み替えも、監視を強めると表明しました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "米国: イランの港への海上封鎖を続けています。一方で、世界最大級の産油国として輸出を増やし、日本への原油の輸出も大きく伸びました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "サウジアラビア: 東西パイプラインで紅海側のヤンブーから輸出を続けてきました。9月にはパイプラインの一部が無人機の攻撃で止まったと報じられています。OPECプラスの中心として、生産の方針を主導する立場です。"
+        },
+        {
+          "type": "paragraph",
+          "text": "UAE: 4月28日、OPECとOPECプラスから抜けると発表し、5月1日に脱退しました。自国の利益に沿って生産を増やしたいとしています。フジャイラへの新しいパイプラインを急ぎ、2027年の稼働を目指しています。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-20-oil-middle-east-players.png?v=4a696126c8",
+          "caption": "原油の値段をめぐる主な当事者の立場"
+        },
+        {
+          "type": "paragraph",
+          "text": "OPECプラス: 11月1日の会合で、サウジアラビア、ロシア、イラク、クウェート、カザフスタン、アルジェリア、オマーンの7か国が、12月の生産目標を据え置くと決めました。ただ、湾岸の多くの国は輸出の道がふさがれ、目標まで生産できていないとされています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "日本: 備蓄の放出と代替調達で量を確保し、補助金でガソリン代の上がり方を抑えています。共同通信によると、11月26日から12月2日の補助は1リットルあたり27.30円でした。高市首相は12月18日、補助の目安とする価格を春先まで175円に据え置くと明らかにしました。"
+        },
+        {
+          "type": "heading",
+          "text": "今後の見通し"
+        },
+        {
+          "type": "paragraph",
+          "text": "原油の値段の行方は、まず海峡の安全にかかっています。攻撃が海峡の外の積み替えの拠点にまで広がれば、運べる量はさらに減りかねません。米国とイランの協議がまとまり、封鎖が解けるかどうかが最大の分かれ目です。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-20-oil-middle-east-outlook.png?v=ede84b1d87",
+          "caption": "これから注目する点"
+        },
+        {
+          "type": "paragraph",
+          "text": "産油国の側では、OPECプラスの方針と、湾岸の国々が生産を戻せるかが焦点です。UAEが抜けたことで、サウジアラビアが値段を支える役割はより重くなりました。ロイター通信によると、市場では2027年に世界の石油が余るとの見方も出ていて、危機が収まれば値段が下がる力も働きます。"
+        },
+        {
+          "type": "paragraph",
+          "text": "日本にとっては、減った備蓄をどう積み直すか、中東以外からの調達をどこまで続けるかが課題です。ガソリンの補助金は国の予算でまかなわれていて、いつまで続けるかも議論になっています。遠い海峡の出来事は、こうして毎週のガソリン代につながっています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "この記事は、IEA、経済産業省、資源エネルギー庁、内閣官房の発表と、ロイター、AFP、共同通信などの報道をもとに、2026年12月20日時点の情報でまとめました。海峡の通航量やタンカーへの攻撃の件数は、情報源によって数え方が異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "IEA：IEA Member countries to carry out largest ever oil stock release（2026年3月11日）",
+          "url": "https://iea.org/news/iea-member-countries-to-carry-out-largest-ever-oil-stock-release-amid-market-disruptions-from-middle-east-conflict"
+        },
+        {
+          "name": "経済産業省：民間備蓄義務量の引き下げ及び国家備蓄石油の放出を行います（3月16日）",
+          "url": "https://www.meti.go.jp/press/2025/03/20260316005/20260316005.html"
+        },
+        {
+          "name": "経済産業省：第2弾の国家備蓄原油の放出を行います（4月24日）",
+          "url": "https://www.meti.go.jp/press/2026/04/20260424009/20260424009.html"
+        },
+        {
+          "name": "資源エネルギー庁：石油備蓄の現況（日次の速報）",
+          "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl001/pdf-oil-res/oil_daily.pdf"
+        },
+        {
+          "name": "内閣官房：我が国の原油調達の動向（中東情勢に関する会議資料）",
+          "url": "https://www.cas.go.jp/jp/seisaku/chyutoujyousei/tf_dai6/siryou1.pdf"
+        },
+        {
+          "name": "LNEWS：石油統計速報／10月の原油輸入量4.4％増、中東依存度は79.1％",
+          "url": "https://www.lnews.jp/2026/11/s1130603.html"
+        },
+        {
+          "name": "ジェトロ：石油統計速報では3月の原油輸入は前年同月比16.5％減少（4月30日）",
+          "url": "https://www.jetro.go.jp/biznews/2026/04/1f9ea8f540c633a0.html"
+        },
+        {
+          "name": "ジェトロ：日本の9月の対中東貿易は低迷、米国からのエネルギー調達拡大（10月22日）",
+          "url": "https://www.jetro.go.jp/biznews/2026/10/46be5fd4e57d4b20.html"
+        },
+        {
+          "name": "Enerdata：OPEC+ maintains crude oil production targets for December 2026",
+          "url": "https://www.enerdata.net/publications/daily-energy-news/opec-maintains-crude-oil-production-targets-december-2026.html"
+        },
+        {
+          "name": "OPEC：OPEC at 65（事務局長の寄稿、2025年9月）",
+          "url": "https://www.opec.org/sgcorner-detail/157719-12-september-2025.html"
+        },
+        {
+          "name": "内閣府：世界経済白書（1973年度）石油危機",
+          "url": "https://www5.cao.go.jp/keizai3/sekaikeizaiwp/wp-we73/wp-we73-00303.html"
+        },
+        {
+          "name": "資源エネルギー庁：今こそ知りたい、日本の「石油備蓄」のしくみとは？",
+          "url": "https://www.enecho.meti.go.jp/about/special/johoteikyo/government_stockpiled_oil.html"
+        },
+        {
+          "name": "nippon.com：原油の中東依存度87％",
+          "url": "https://www.nippon.com/ja/japan-data/h00482/"
+        },
+        {
+          "name": "The Nation（ロイター）：Brent rises 6.2% in week to Dec 18 after tanker attacks",
+          "url": "https://www.nationthailand.com/news/world/40074805"
+        },
+        {
+          "name": "Free Malaysia Today（AFP）：At least 200 ships attacked in Hormuz since start of war",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/19/at-least-200-ships-attacked-in-hormuz-since-start-of-war"
+        },
+        {
+          "name": "アルジャジーラ：Iran targets ship-to-ship transfers（12月19日）",
+          "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        },
+        {
+          "name": "アルジャジーラ：UAE leaves OPEC and OPEC+（4月28日）",
+          "url": "https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec"
+        },
+        {
+          "name": "アルジャジーラ：UAE to accelerate oil pipeline project to bypass Hormuz（5月15日）",
+          "url": "https://www.aljazeera.com/news/2026/5/15/uae-to-accelerate-oil-pipeline-project-to-bypass-hormuz"
+        },
+        {
+          "name": "アルジャジーラ：From Yanbu to Sohar: Tracking Saudi Arabia's alternative oil routes（9月17日）",
+          "url": "https://www.aljazeera.com/news/2026/9/17/from-yanbu-to-sohar-tracking-saudi-arabias-alternative-oil-routes"
+        },
+        {
+          "name": "Fortune：Saudi Arabia's East-West pipeline hits 7 million barrels（3月28日）",
+          "url": "https://fortune.com/2026/03/28/saudi-arabia-east-west-oil-pipeline-strait-hormuz-bypass-7-million-barrels-yanbu-red-sea/"
+        },
+        {
+          "name": "コリア・タイムズ（ロイター）：Iran vows to attack any ship trying to pass through Strait of Hormuz（3月3日）",
+          "url": "https://www.koreatimes.co.kr/world/20260303/iran-vows-to-attack-any-ship-trying-to-pass-through-strait-of-hormuz"
+        },
+        {
+          "name": "PBS（AP）：Trump says U.S. Navy will blockade Strait of Hormuz after ceasefire talks end（4月12日）",
+          "url": "https://www.pbs.org/newshour/world/trump-says-u-s-navy-will-blockade-strait-of-hormuz-after-ceasefire-talks-end-without-agreement"
+        },
+        {
+          "name": "Wikipedia：2026–2028 world oil market chronology（ブレントの終値）",
+          "url": "https://en.wikipedia.org/wiki/2026%E2%80%932028_world_oil_market_chronology"
+        },
+        {
+          "name": "共同通信（熊本日日新聞）：ガソリン169円90銭、2週ぶり値下がり（11月26日）",
+          "url": "https://kumanichi.com/articles/2062109"
+        },
+        {
+          "name": "共同通信（熊本日日新聞）：政府、ガソリン補助金の縮小開始（12月3日）",
+          "url": "https://kumanichi.com/articles/2064606"
+        },
+        {
+          "name": "時事通信：電気・ガス料金支援を来年3月も実施へ、ガソリン補助の基準価格は175円に据え置き（12月18日）",
+          "url": "https://www.jiji.com/jc/article?g=pol&k=2026121801164"
+        }
+      ],
+      "pages": [
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/01.png?v=ac46db7ca6",
+          "width": 1080,
+          "height": 2340,
+          "alt": "石油と中東 産油国の動きが ガソリン代に届くまで。ホルムズ海峡でタンカーへの攻撃が続き、原油の値段は再び1バレル90ドル台に乗りました。中東の原油はどう運ばれ、値段はどう決まり、日本のガソリン代にどう届くのか。産油国、海峡、備蓄の動きを図で読み解きます。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/02.png?v=a31c33a709",
+          "width": 1080,
+          "height": 1806,
+          "alt": "目次。01 要点 02 背景：原油はどこから来るのか 03 仕組み：産油国の動きが値段になるまで 04 経緯：2026年のホルムズ危機 05 日本への届き方：輸入先と備蓄 06 各当事者の立場 07 今後の見通し 08 出典",
+          "role": "toc",
+          "links": [
+            {
+              "title": "要点",
+              "rect": [
+                60,
+                446,
+                960,
+                134
+              ],
+              "target": 2,
+              "targetY": 0
+            },
+            {
+              "title": "背景：原油はどこから来るのか",
+              "rect": [
+                60,
+                580,
+                960,
+                180
+              ],
+              "target": 3,
+              "targetY": 72
+            },
+            {
+              "title": "仕組み：産油国の動きが値段になるまで",
+              "rect": [
+                60,
+                760,
+                960,
+                180
+              ],
+              "target": 5,
+              "targetY": 696
+            },
+            {
+              "title": "経緯：2026年のホルムズ危機",
+              "rect": [
+                60,
+                940,
+                960,
+                180
+              ],
+              "target": 9,
+              "targetY": 72
+            },
+            {
+              "title": "日本への届き方：輸入先と備蓄",
+              "rect": [
+                60,
+                1120,
+                960,
+                134
+              ],
+              "target": 12,
+              "targetY": 530
+            },
+            {
+              "title": "各当事者の立場",
+              "rect": [
+                60,
+                1254,
+                960,
+                134
+              ],
+              "target": 15,
+              "targetY": 72
+            },
+            {
+              "title": "今後の見通し",
+              "rect": [
+                60,
+                1388,
+                960,
+                134
+              ],
+              "target": 17,
+              "targetY": 780
+            },
+            {
+              "title": "出典",
+              "rect": [
+                60,
+                1522,
+                960,
+                134
+              ],
+              "target": 20,
+              "targetY": 0
+            }
+          ]
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/03.png?v=ab82ac8b85",
+          "width": 1080,
+          "height": 2902,
+          "alt": "要点。1. 通り道: 中東の原油の多くは、ペルシャ湾の出口のホルムズ海峡を通ります。国際エネルギー機関（IEA）によると、2025年は日量平均約2000万バレルが通り、海上で運ばれる石油の約4分の1にあたりました。 2. 値段の決まり方: 原油の値段はドル建ての国際市場で毎日決まります。産油国の生産の方針、海峡やパイプラインの安全、運賃や保険料が、どれも値段を動かします。 3. 2026年の危機: 2月28日に米国とイスラエルがイランを攻撃してから、海峡の通航は大きく減りました。北海ブレント原油は開戦前の72ドル台から、4月には一時126ドルまで上がりました。 4. 日本への影響: 日本は原油の9割以上を中東から買ってきました。政府は3月から備蓄を放出し、ホルムズを通らない道や米国などからの調達を増やしています。10月の中東依存度は79.1%まで下がりました。 5. ガソリン代: 原油の値上がりは、円への換算、製油所、スタンドを経て店頭に届きます。政府の補助金がその上げ幅を抑えていて、11月24日の全国平均は1リットル169.90円でした。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/04.png?v=fc00dea549",
+          "width": 1080,
+          "height": 1705,
+          "alt": "背景：原油はどこから来るのか\nガソリンの元になる原油は、日本ではほとんど採れません。日本は使う原油のほぼすべてを海外から買っていて、その大半はサウジアラビアやアラブ首長国連邦（UAE）など、ペルシャ湾に面した国々から来ています。資源エネルギー庁の統計では、2026年3月の原油輸入のうち中東からの割合は95.9%でした。\nペルシャ湾は、出口の狭い袋のような形をした海です。湾の奥のイラク、クウェート、サウジアラビアの東岸、カタール、UAEの多くの港から出たタンカーは、外の海に出るのに必ずイランとオマーンの間のホルムズ海峡を通ります。ここが止まると、湾の中の産油国の石油は、パイプラインで別の港へ回すしか外に出せません。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/05.png?v=8e9f05c2d5",
+          "width": 1080,
+          "height": 2384,
+          "alt": "地図。ホルムズ海峡：日量約2000万バレル（2025年） フジャイラ：UAEのパイプラインの港 ヤンブー：東西パイプラインの終点 バスラ：イラクの積み出し港 バブ・エル・マンデブ海峡：紅海の南の出口 主な港と海峡だけを示した。位置は概略。地図データ：Natural Earth。国境は概略で、前線や係争地の境界線は描いていない　ペルシャ湾と紅海のおもな出口（位置は概略）\n海峡を通らずに済む道は限られています。サウジアラビアには、東部の油田から紅海側のヤンブーまで国を横切る東西パイプラインがあり、最大で日量約700万バレルを送れます。UAEには、内陸のハブシャンからオマーン湾側のフジャイラまで延びる約380キロのパイプラインがあり、能力は日量約150万バレルです。どちらも、海峡を通っていた量のすべてを代わりに運べるわけではありません。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/06.png?v=52980145ff",
+          "width": 1080,
+          "height": 2578,
+          "alt": "日本が中東にこれほど頼るようになったのには理由があります。1970年代の2度の石油危機のあと、日本は調達先を広げようとし、中東からの割合は1987年度に67.9%まで下がりました。しかし、その後は再び中東からの割合が上がり、ここ数年は9割を超えていました。\n仕組み：産油国の動きが値段になるまで\n原油の値段は、一つの国が決めるものではありません。世界の取引の目安になるのは、ロンドンで取引される北海ブレント原油や、米国のWTI、アジア向けの中東産原油の指標となるドバイ原油などの価格です。どれもドル建てで、1バレル（約159リットル）あたりの値段で表されます。売りたい人と買いたい人の注文で、毎日、時には分単位で動きます。\n値段を大きく左右するのが産油国の生産の方針です。石油輸出国機構（OPEC）は1960年9月、バグダッドでの会議で、サウジアラビア、ベネズエラ、イラン、イラク、クウェートの5か国が作りました。2016年末には、ロシアなどOPECに入っていない産油国も加わって生産を話し合う枠組みができ、OPECプラスと呼ばれています。産油国がそろって生産を減らせば値段は上がりやすく、増やせば下がりやすくなります。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/07.png?v=a2b025036c",
+          "width": 1080,
+          "height": 2441,
+          "alt": "産油国の動きが世界を揺らした最初の大きな例が、1973年の石油危機です。内閣府の当時の白書によると、10月6日に第4次中東戦争が始まると、16日にOPECのペルシャ湾岸6か国が原油の公示価格を一方的に70%引き上げ、翌日にはアラブの産油国が生産の削減と一部の国への輸出の禁止を決めました。日本はこのあと石油の備蓄を国として進めるようになり、1975年に石油備蓄法ができ、1978年に国家備蓄が始まりました。\n1. 産油国 油田から掘り出す。OPECプラスが生産の目標を話し合う 2. 積み出しと航海 港やパイプラインからタンカーへ。中東から日本へは約20日 3. 国際市場 ブレントやドバイなどの指標で、ドル建ての値段が毎日決まる 4. 円への換算 1バレルは約159リットル。円安だと同じドルでも高くなる 5. 製油所（元売り） ガソリンや軽油に分け、スタンドへの卸値を決める 6. ガソリンスタンド 税金と、いまは補助金が加わって店頭の値段になる　産油国の動きがガソリン代に届くまで（流れの概略）"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/08.png?v=03acdf1b9d",
+          "width": 1080,
+          "height": 2218,
+          "alt": "掘り出された原油は、港でタンカーに積まれて海を渡ります。中東から日本までは約20日の航海です。日本の石油元売り会社は原油を製油所でガソリンや軽油、灯油などに分け、スタンドへの卸値を決めます。スタンドの店頭価格には、ガソリン税などの税金と、いまは政府の補助金も加わります。国内の価格の内訳は、別の解説「ガソリン価格が決まるまで」で詳しく扱っています。\nこの流れの中で、ドルで決まった値段は円に換えられます。1ドル約161円で計算すると、ブレントが1バレルあたり1ドル上がると、原油の代金は1リットルあたり約1円上がります。原油の値段が同じでも、円安になればその分だけ高くなります。\n値段を動かすのは産油国の生産量だけではありません。海峡やパイプラインが攻撃されれば、運べる量が減るおそれから値段が上がります。危険な海域を通る船は保険料が上がり、遠回りをすれば運賃もかさみます。財務省の貿易統計では、2026年9月に中東から買った原油の量は前の年より30.0%減ったのに、払った金額は1.5%増えました。"
+        },
+        {
+          "type": "photo",
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b266467-1797678183.jpg?resize=1920%2C1440",
+          "caption": "オマーンのムサンダム半島から見たホルムズ海峡の船（2026年12月18日）",
+          "credit": "REUTERS/Stringer",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/09.png?v=53875a4e18",
+          "width": 1080,
+          "height": 1622,
+          "alt": "経緯：2026年のホルムズ危機\n今回の混乱は、2026年2月28日に米国とイスラエルがイランを攻撃したことから始まりました。ロイター通信によると、3月2日にはイラン革命防衛隊の幹部が、ホルムズ海峡は閉鎖されたと述べ、通ろうとする船を攻撃すると警告しました。タンカーへの攻撃が相次ぎ、海峡を通る船は大きく減りました。\nIEAの加盟32か国は3月11日、全会一致で合計4億バレルの石油備蓄を協調して放出することを決めました。1974年のIEA設立以来6回目の協調行動で、IEAは史上最大の放出だとしています。それでも値段は上がり続け、北海ブレント原油は3月27日に112.57ドルで取引を終えました。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/10.png?v=e6adc6dbac",
+          "width": 1080,
+          "height": 2490,
+          "alt": "1960年9月 5か国がバグダッドでOPECを作る 1973年10月 第4次中東戦争。湾岸6か国が公示価格を70%引き上げ 2016年末 ロシアなども加わり、OPECプラスの枠組みができる 2026年2月28日 米国とイスラエルがイランを攻撃 3月2日 イラン革命防衛隊の幹部が海峡の「閉鎖」を表明 3月11日 IEAが4億バレルの備蓄の協調放出を決める 4月13日 米国がイランの港の海上封鎖を始める 5月1日 UAEがOPECとOPECプラスから抜ける 12月17〜18日 24時間で少なくとも8隻のタンカーが攻撃される　OPECの誕生から2026年の危機まで（主な出来事）\n4月には米国とイランが一時的な停戦に入りましたが、パキスタンでの協議は合意に至りませんでした。米国は4月13日、イランの港に出入りする船を止める海上封鎖を始めました。ブレントは4月29日に118.03ドルで引け、翌30日には取引時間中に一時126ドルをつけました。その後、和平に向けた動きが伝わった6月には値を下げ、6月24日には73.74ドルまで戻りました。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/11.png?v=627d9ab57e",
+          "width": 1080,
+          "height": 2505,
+          "alt": "しかし、海峡をめぐる争いは終わっていません。AFP通信が12月19日に伝えた集計では、開戦以来、海峡とその周辺で少なくとも200件の商船への攻撃が確認され、国際海事機関（IMO）によると船員27人が亡くなりました。攻撃の3分の2は石油タンカーを狙ったものでした。12月17日から18日にかけては、24時間で少なくとも8隻のタンカーが攻撃され、開戦以来で最も多い日になったとロイター通信が伝えています。\n2月27日（開戦前） 72.48ドル（1バレルあたり） 3月27日 112.57ドル（1バレルあたり） 4月29日 118.03ドル（1バレルあたり） 6月24日 73.74ドル（1バレルあたり） 12月15日（安値） 82.61ドル（1バレルあたり） 12月18日 90.02ドル（1バレルあたり）　北海ブレント原油の値動き（1バレルあたり。12月15日は安値、ほかは終値）\nブレントは12月15日に82.61ドルとこの4か月の安値をつけたあと、タンカーへの攻撃が相次いだため上がり、18日は90.02ドルで終わりました。この1週間で6.2%の上昇です。海峡を通る石油の量の推計には幅があります。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/12.png?v=ddc7d18cb4",
+          "width": 1080,
+          "height": 2431,
+          "alt": "データ会社ケプラーは12月10日から16日の平均を日量990万バレル、開戦前の約58%としています。一方で、ほぼ元の水準に戻ったとする報道もあり、情報源によって見方が分かれています。\n日本への届き方：輸入先と備蓄\n日本では、政府が早い段階から備蓄を使いました。経済産業省は3月16日、石油会社に義務づけている民間備蓄を70日分から55日分に引き下げ、国の備蓄も当面1か月分を放出すると発表しました。4月24日には、約580万キロリットル、約20日分の国家備蓄を5月から追加で放出すると決めています。資源エネルギー庁の日ごとの集計では、備蓄の合計は3月18日時点の244日分から、5月15日時点では206日分に減りました。\nその一方で、ホルムズ海峡を通らない原油を集める「代替調達」を進めました。内閣官房の会議資料によると、前の年の同じ月（2025年は日量236万バレル）と比べた調達量は、4月が約25%にとどまったものの、5月は62%、6月は82%と回復し、7月と8月はほぼ10割に戻りました。調達先は、中東と米国に加えて、アジア太平洋、中南米、中央アジア、アフリカ、カナダに広がっています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/13.png?v=c9ddbecd26",
+          "width": 1080,
+          "height": 2568,
+          "alt": "UAE 581万キロリットル（2026年10月） サウジアラビア 320万キロリットル（2026年10月） 米国 215（前年の4倍超）万キロリットル（2026年10月） オマーン 35万キロリットル（2026年10月） クウェート 33万キロリットル（2026年10月）　2026年10月の原油輸入量（国別、上位5か国）\n資源エネルギー庁が11月30日に発表した10月の石油統計速報では、原油の輸入量は1224万キロリットルで、前の年の同じ月より4.4%増えました。国別ではUAEが581万キロリットルで最も多く、サウジアラビアが320万キロリットル、米国が215万キロリットルでした。米国からの量は前の年の4倍を超えています。中東からの割合は79.1%で、前の年より14.6ポイント下がりました。\nただ、遠くから運ぶほど時間と運賃がかかります。サウジアラビアが紅海側から送る原油も、紅海の南の出口バブ・エル・マンデブ海峡の周りでは、イエメンの親イラン武装組織フーシ派が沿岸を押さえ、危険が増しています。アフリカ南端の喜望峰を回れば、アジアまでの航海は1か月近く長くなります。日本が高い値段を払ってでも量を確保している、というのが今の姿です。"
+        },
+        {
+          "type": "photo",
+          "url": "https://www.aljazeera.com/wp-content/uploads/2022/10/2022-09-16T131037Z_267528484_RC2CIW9BLDA4_RTRMADP_3_SAUDI-RUSSIA-OIL.jpg?resize=1920%2C1440",
+          "caption": "OPECのロゴ（資料写真）",
+          "credit": "Ramzi Boudina/Reuters",
+          "sourceUrl": "https://www.aljazeera.com/news/2026/4/28/uae-leaves-opec-and-opec"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/14.png?v=c2196ec23b",
+          "width": 1080,
+          "height": 2312,
+          "alt": "各当事者の立場\nイラン：米国の海上封鎖に対抗して海峡の通航を制限し、船を攻撃しています。12月19日には、オマーン湾などで行われているタンカーどうしの原油の積み替えも、監視を強めると表明しました。\n米国：イランの港への海上封鎖を続けています。一方で、世界最大級の産油国として輸出を増やし、日本への原油の輸出も大きく伸びました。\nサウジアラビア：東西パイプラインで紅海側のヤンブーから輸出を続けてきました。9月にはパイプラインの一部が無人機の攻撃で止まったと報じられています。OPECプラスの中心として、生産の方針を主導する立場です。\nUAE：4月28日、OPECとOPECプラスから抜けると発表し、5月1日に脱退しました。自国の利益に沿って生産を増やしたいとしています。フジャイラへの新しいパイプラインを急ぎ、2027年の稼働を目指しています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/15.png?v=f9a457fd94",
+          "width": 1080,
+          "height": 2259,
+          "alt": "原油の値段。イラン：海上封鎖に対抗し、海峡の通航を制限。船を攻撃 米国：イランの港を海上封鎖。日本などへの原油の輸出が増えた サウジアラビア：東西パイプラインで紅海側から輸出。OPECプラスの中心 UAE：5月にOPECを脱退。フジャイラへの新しいパイプラインを急ぐ OPECプラス：7か国が12月の生産目標を据え置き。湾岸の多くは目標に届かず 日本：備蓄の放出と代替調達。補助金でガソリン代を抑える 9月は中東から買った原油の量が30.0%減っても、払った金額は1.5%増えた（財務省の貿易統計）　原油の値段をめぐる主な当事者の立場\nOPECプラス：11月1日の会合で、サウジアラビア、ロシア、イラク、クウェート、カザフスタン、アルジェリア、オマーンの7か国が、12月の生産目標を据え置くと決めました。ただ、湾岸の多くの国は輸出の道がふさがれ、目標まで生産できていないとされています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/16.png?v=6466b7f3f1",
+          "width": 1080,
+          "height": 1476,
+          "alt": "日本：備蓄の放出と代替調達で量を確保し、補助金でガソリン代の上がり方を抑えています。共同通信によると、11月26日から12月2日の補助は1リットルあたり27.30円でした。高市首相は12月18日、補助の目安とする価格を春先まで175円に据え置くと明らかにしました。\n今後の見通し\n原油の値段の行方は、まず海峡の安全にかかっています。攻撃が海峡の外の積み替えの拠点にまで広がれば、運べる量はさらに減りかねません。米国とイランの協議がまとまり、封鎖が解けるかどうかが最大の分かれ目です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/17.png?v=478292f7cd",
+          "width": 1080,
+          "height": 2597,
+          "alt": "海峡の安全：攻撃が積み替えの拠点まで広がるか、通航量の推計には情報源で幅がある 米国とイランの協議：協議がまとまり、海上封鎖が解けるか 産油国の供給：OPECプラスの方針と、湾岸の国々の生産の戻り、UAEの新しいパイプラインは2027年の稼働を目指す、市場には2027年に石油が余るとの見方も 日本の備え：減った備蓄をどう積み直すか、補助の目安の175円は春先まで据え置き　これから注目する点\n産油国の側では、OPECプラスの方針と、湾岸の国々が生産を戻せるかが焦点です。UAEが抜けたことで、サウジアラビアが値段を支える役割はより重くなりました。ロイター通信によると、市場では2027年に世界の石油が余るとの見方も出ていて、危機が収まれば値段が下がる力も働きます。\n日本にとっては、減った備蓄をどう積み直すか、中東以外からの調達をどこまで続けるかが課題です。ガソリンの補助金は国の予算でまかなわれていて、いつまで続けるかも議論になっています。遠い海峡の出来事は、こうして毎週のガソリン代につながっています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/18.png?v=635fd9e79c",
+          "width": 1080,
+          "height": 1400,
+          "alt": "この記事は、IEA、経済産業省、資源エネルギー庁、内閣官房の発表と、ロイター、AFP、共同通信などの報道をもとに、2026年12月20日時点の情報でまとめました。海峡の通航量やタンカーへの攻撃の件数は、情報源によって数え方が異なります。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/19.png?v=e75b8abf16",
+          "width": 1080,
+          "height": 2348,
+          "alt": "出典。IEA：IEA Member countries to carry out largest ever oil stock release（2026年3月11日）、経済産業省：民間備蓄義務量の引き下げ及び国家備蓄石油の放出を行います（3月16日）、経済産業省：第2弾の国家備蓄原油の放出を行います（4月24日）、資源エネルギー庁：石油備蓄の現況（日次の速報）、内閣官房：我が国の原油調達の動向（中東情勢に関する会議資料）、LNEWS：石油統計速報／10月の原油輸入量4.4％増、中東依存度は79.1％、ジェトロ：石油統計速報では3月の原油輸入は前年同月比16.5％減少（4月30日）、ジェトロ：日本の9月の対中東貿易は低迷、米国からのエネルギー調達拡大（10月22日）、Enerdata：OPEC+ maintains crude oil production targets for December 2026、OPEC：OPEC at 65（事務局長の寄稿、2025年9月）、内閣府：世界経済白書（1973年度）石油危機、資源エネルギー庁：今こそ知りたい、日本の「石油備蓄」のしくみとは？、nippon.com：原油の中東依存度87％"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/20.png?v=a26bfbf90c",
+          "width": 1080,
+          "height": 1966,
+          "alt": "The Nation（ロイター）：Brent rises 6.2% in week to Dec 18 after tanker attacks、Free Malaysia Today（AFP）：At least 200 ships attacked in Hormuz since start of war、アルジャジーラ：Iran targets ship-to-ship transfers（12月19日）、アルジャジーラ：UAE leaves OPEC and OPEC+（4月28日）、アルジャジーラ：UAE to accelerate oil pipeline project to bypass Hormuz（5月15日）、アルジャジーラ：From Yanbu to Sohar: Tracking Saudi Arabia's alternative oil routes（9月17日）、Fortune：Saudi Arabia's East-West pipeline hits 7 million barrels（3月28日）、コリア・タイムズ（ロイター）：Iran vows to attack any ship trying to pass through Strait of Hormuz（3月3日）、PBS（AP）：Trump says U.S. Navy will blockade Strait of Hormuz after ceasefire talks end（4月12日）、Wikipedia：2026–2028 world oil market chronology（ブレントの終値）、共同通信（熊本日日新聞）：ガソリン169円90銭、2週ぶり値下がり（11月26日）"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-20-oil-middle-east/21.png?v=357a8982ef",
+          "width": 1080,
+          "height": 1400,
+          "alt": "共同通信（熊本日日新聞）：政府、ガソリン補助金の縮小開始（12月3日）、時事通信：電気・ガス料金支援を来年3月も実施へ、ガソリン補助の基準価格は175円に据え置き（12月18日）"
+        }
+      ],
+      "cardImage": {
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2026-12-20-oil-middle-east.jpg?v=6d902abca0",
+        "width": 1080,
+        "height": 1440,
+        "alt": "ホルムズ海峡から。石油と中東。産油国の動きがガソリン代に届くまで。夕暮れの油田に並ぶ汲み上げ機とパイプラインの絵（イメージ）"
+      }
+    },
     {
       "id": "2026-12-20-diet-year-explained",
       "title": "解説：日本の国会の一年 法律が作られるまでの流れ",
