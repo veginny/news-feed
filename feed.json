@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:45:00+09:00",
+  "updatedAt": "2026-12-19T15:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,47 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1500",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T15:00:00+09:00",
+      "markets": "",
+      "highlight": "GMOのレンタルサーバー、Web表示の復旧が90％に　次回報告は18時",
+      "articles": [
+        {
+          "id": "2026-12-19-1500-01",
+          "title": "GMOのレンタルサーバー、Web表示の復旧が90％に　次回報告は18時",
+          "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は19日午後2時時点で、Web表示の復旧進捗が90％になりました。両サービスの利用者向け告知によると、同日午前10時の85％から5ポイント上がりました。不正アクセスを受けて停止したWeb表示は、17日午前8時から順次再開しています。\n\n復旧したサーバーの利用者にはメールで通知しており、再開後も正常に表示されない一部のサイトには順次対応しています。午後2時の告知では全体の復旧完了時期を示しておらず、次回報告は19日午後6時ごろの予定です。",
+          "sources": [
+            {
+              "name": "お名前.com レンタルサーバー（14時の公式報告）",
+              "url": "https://www.onamae.com/news/article/11718"
+            },
+            {
+              "name": "ConoHa WING（14時の公式報告）",
+              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
+            },
+            {
+              "name": "ASCII.jp（復旧開始の報道）",
+              "url": "https://ascii.jp/elem/000/004/461/4461722/"
+            }
+          ],
+          "publishedAt": "2026-12-19T14:00:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1,
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "imageCredit": {
+            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1445",
       "edition": "update",
@@ -7409,10 +7450,10 @@
     {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午前10時時点の復旧進捗は85％で、一部サイトの表示不具合に対応しています。",
+      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午後2時時点の復旧進捗は90％で、一部サイトの表示不具合に対応しています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-19T10:00:00+09:00",
-      "articleCount": 8
+      "updatedAt": "2026-12-19T14:00:00+09:00",
+      "articleCount": 9
     },
     {
       "id": "markets-ai-funding-fed-hikes",
@@ -7427,7 +7468,7 @@
       "title": "北海道東方沖の地震と後発地震注意情報",
       "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、北海道から千葉県にかけての7道県182市町村に対し、25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。",
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
-      "updatedAt": "2026-12-19T05:06:00+09:00",
+      "updatedAt": "2026-12-19T00:21:00+09:00",
       "articleCount": 1
     },
     {
