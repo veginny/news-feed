@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T06:15:03+09:00",
+  "updatedAt": "2026-12-20T07:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,38 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-0745",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T07:45:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
+      "highlight": "セルビアの爆薬工場爆発、米情報機関はロシア軍の情報機関の関与と判断　米紙報道",
+      "articles": [
+        {
+          "title": "セルビアの爆薬工場爆発、米情報機関はロシア軍の情報機関の関与と判断　米紙報道",
+          "summary": "米紙ニューヨーク・タイムズは日本時間20日未明、セルビアの首都ベオグラード近郊バリチにある国営の爆薬工場「プルバ・イスクラ」で12日に起きた爆発について、米情報機関がロシア軍の情報機関（GRU）の関与と判断していると報じました。匿名の米当局者と同盟国の情報当局者の話としており、AFP通信によると、米中央情報局（CIA）と国家情報長官室はコメントの求めに応じていません。\n\nこの爆発では16人が死亡し、1700人以上が負傷しました。セルビア当局は原因を公表しておらず、検察は軍や警察と捜査を始めています。AFP通信によると、チュピッチ大統領代行は国家安全保障会議の後、海外の専門家の協力を得て捜査を国際化すべきだと述べました。ロシア外務省のザハロワ報道官は、報道の前の段階で、ロシア関与の臆測を「受け入れられない」と批判していました。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668216"
+            },
+            {
+              "name": "Ynetnews",
+              "url": "https://www.ynetnews.com/article/hk4ntsv11xe"
+            }
+          ],
+          "publishedAt": "2026-12-20T07:16:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/b/3/1620wm/img_b318970444b186f75e8461ae969845d578153.jpg",
+          "id": "2026-12-20-0745-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0615",
       "edition": "update",
@@ -5822,95 +5854,6 @@
       ]
     },
     {
-      "id": "2026-12-17-0705",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T07:05:02+09:00",
-      "markets": "",
-      "highlight": "電子書籍などの検索サイト「Anna’s Archive」、運営停止を発表",
-      "articles": [
-        {
-          "id": "2026-12-17-0705-01",
-          "importance": 1,
-          "title": "電子書籍などの検索サイト「Anna’s Archive」、運営停止を発表",
-          "summary": "電子書籍や論文などのファイルを探せるサイト「Anna’s Archive」の運営チームは16日、サーバーとデータへのアクセスを失い、運営を続けられなくなったと明らかにした。運営側は当局などによる措置の可能性があるとみているが、停止の直接の原因は確認されていない。\n\n同サイトを巡っては、米国で出版社や音楽関連企業が著作権などを巡って提訴し、運営側が出廷しないまま賠償や差し止めを命じる判決が出ていた。運営側はデータの大半にバックアップがあるとしているが、サービス再開のめどは示していない。",
-          "publishedAt": "2026-12-17T05:25:14+09:00",
-          "topics": [
-            "tech"
-          ],
-          "sources": [
-            {
-              "name": "CyberInsider",
-              "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
-            },
-            {
-              "name": "TorrentFreak",
-              "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T06:40:00+09:00",
-      "markets": "16日のニューヨーク市場ではダウ平均が202ドル高の4万7916ドル、WTI原油先物は2.97％高の1バレル78.34ドル、円相場は1ドル＝162円台前半でした。",
-      "highlight": "NY株、ダウ202ドル高で6営業日ぶり反発　半導体株が急伸",
-      "articles": [
-        {
-          "title": "NY株、ダウ202ドル高で6営業日ぶり反発　半導体株が急伸、フィラデルフィア半導体指数は約6％高",
-          "summary": "16日のニューヨーク株式市場で、ダウ工業株30種平均は前日比202.91ドル（0.43％）高の4万7916.42ドルと、6営業日ぶりに反発しました。S&P総合500種は1.17％高の6974.08、ナスダック総合指数は1.48％高の2万3448.50で取引を終えました。ロイターによると、マイクロン・テクノロジーがアップルと米国製メモリーで85億ドル規模の契約を結んだことや、トランプ大統領が中国への半導体輸出の拡大に前向きだと伝わったことが材料となり、フィラデルフィア半導体指数は5.99％上昇しました。\n\n米投資情報サイトのTipRanksによると、マイクロンは8％、AMDは9％、クアルコムは8％上昇しました。ロイターによると、CMEのフェドウォッチでは、1月の連邦公開市場委員会（FOMC）で利上げが決まる確率が82.7％と、1週間前の74.1％から高まっています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343553"
-            },
-            {
-              "name": "TipRanks",
-              "url": "https://www.tipranks.com/news/u-s-stock-market-closes-higher-for-the-first-time-in-nearly-two-weeks"
-            }
-          ],
-          "publishedAt": "2026-12-17T06:28:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors",
-            "us"
-          ],
-          "importance": 2,
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/f/1200x/img_8f776f72f719eb13d0aba75f761d3c5587405.jpg",
-          "id": "2026-12-17-0640-01"
-        },
-        {
-          "title": "2030年サッカーW杯、出場は48チームに据え置き　64チームへの拡大案は退ける",
-          "summary": "国際サッカー連盟（FIFA）の理事会は、2030年ワールドカップ（W杯）の出場チーム数を2026年大会と同じ48とし、大陸連盟ごとの出場枠を決めました。南米サッカー連盟（CONMEBOL）が提案していた64チームへの拡大案は採用されませんでした。AP通信によると、欧州サッカー連盟（UEFA）のチェフェリン会長は拡大案を「悪い考え」と批判していました。\n\nUSAトゥデーによると、直接の出場枠はアジア8、アフリカ9、北中米カリブ海6、南米6、オセアニア1、欧州16で、開催国のスペイン、ポルトガル、モロッコと、1試合ずつを開催するアルゼンチン、パラグアイ、ウルグアイを含みます。残る2枠は8チームによる大陸間プレーオフで争い、アジアからは1チームが出場します。AP通信によると、プレーオフは2030年3月に行われる予定です。",
-          "sources": [
-            {
-              "name": "WFTV（AP）",
-              "url": "https://www.wftv.com/sports/fifa-shuts-down-plan/ZH7IDWXINA6QXE2YS5ICFZMFUU/"
-            },
-            {
-              "name": "Yahoo Sports（USA TODAY）",
-              "url": "https://sports.yahoo.com/soccer/articles/fifa-confirms-continental-quotas-48-165605731.html"
-            },
-            {
-              "name": "GOAL",
-              "url": "https://www.goal.com/en/news/-infantino-expansion-dream-is-over-fifa-48-team-format-2030-world-cup-controversial-proposal-/blta852dc1abff4c96a"
-            }
-          ],
-          "publishedAt": "2026-12-17T01:17:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 1,
-          "imageUrl": "https://assets.goal.com/images/v3/getty-2308802944/crop/MM5DIMJRGI5DEMZRGM5G433XMU5DAORRGEZA====/GettyImages-2308802944.jpg",
-          "id": "2026-12-17-0640-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6149,7 +6092,7 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
       "updatedAt": "2026-12-19T06:00:00+09:00",
-      "articleCount": 9,
+      "articleCount": 7,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     },
     {
