@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:40:00+09:00",
+  "updatedAt": "2026-12-19T20:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,83 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-2040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T20:40:00+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
+      "highlight": "国連安保理、暫定事務総長を置く方針　次期総長で合意できず",
+      "articles": [
+        {
+          "title": "国連安保理、暫定事務総長を置く方針　次期総長で合意できず、ポラード事務次長が有力",
+          "summary": "国連安全保障理事会は12月18日（日本時間19日）、グテレス事務総長の後任を決められないまま、暫定の事務総長を置く方針を決めました。ロイター通信によると、有力候補はガイアナ出身のキャサリン・ポラード事務次長（管理戦略・政策・コンプライアンス担当）です。AP通信は、理事国の外交官2人の話として、安保理がポラード氏を短期の暫定指導者とすることで合意したと伝えています。安保理は7月から11回の非公式投票を行いましたが、7人の候補のうち常任理事国5カ国すべての支持を得た人はいませんでした。\n\nパナマのアルファロ・デアルバ国連大使によると、理事国は週末に本国と協議し、21日に再び会合を開いて正式に決める予定です。暫定の任期は約2カ月で延長もあり得るとされ、最終的には193カ国が加盟する国連総会が決めます。グテレス氏の任期は12月31日で終わります。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343876"
+            },
+            {
+              "name": "Yahoo News Canada（AP）",
+              "url": "https://ca.news.yahoo.com/un-security-council-agrees-senior-231234457.html"
+            }
+          ],
+          "publishedAt": "2026-12-19T15:42:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/d/1200x/img_1d395916425ed8c7b6c9c56bc1fc8ae859055.jpg",
+          "id": "2026-12-19-2040-01"
+        },
+        {
+          "title": "JR東日本「えきねっと」に不正アクセス　JRE ID 1万3336人分が漏えい",
+          "summary": "JR東日本は12月18日、きっぷ予約サイト「えきねっと」への不正アクセスにより、利用者1万3336人分のJRE IDが第三者に漏えいしたと発表しました。不正アクセスは17日午後3時55分に検知しました。漏えいしたのはメールアドレスか利用者が設定した任意の文字列からなるJRE IDだけで、氏名や住所、電話番号、クレジットカード情報、パスワードなどの漏えいは確認されていないとしています。ITmediaによると、ロッカー予約サイト「マルチエキューブWEBサイト」でも1694人分のJRE IDが漏えいしました。\n\nJR東日本はJRE IDでのログインを一時停止し、18日午前3時30分からは登録情報と「合言葉」を使う方式に切り替えています。漏えいの経路は調査中で、対象者には順次メールで連絡するとしています。",
+          "sources": [
+            {
+              "name": "JR東日本",
+              "url": "https://www.jreast.co.jp/press/2026/20261218_ho01.pdf"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/"
+            }
+          ],
+          "publishedAt": "2026-12-19T15:58:00+09:00",
+          "topics": [
+            "security",
+            "mobility"
+          ],
+          "importance": 2,
+          "id": "2026-12-19-2040-02"
+        },
+        {
+          "title": "ラグビー・リーグワン、埼玉ワイルドナイツが開幕2連勝　東芝ブレイブルーパス武蔵に31－19",
+          "summary": "ラグビーのリーグワン1部（ディビジョン1）は12月19日、第2節の2試合が行われ、昨シーズン3位の埼玉パナソニックワイルドナイツが東京・秩父宮ラグビー場で東芝ブレイブルーパス武蔵に31－19で勝ち、開幕2連勝としました。ラグビーリパブリックによると、ワイルドナイツは前半にリードを許しましたが、後半13分のトライで逆転し、その後も2トライを加えて突き放しました。\n\nこの勝利でワイルドナイツは勝ち点9となり、暫定で首位に立ちました。敗れたブレイブルーパスは勝ち点2で8位です。",
+          "sources": [
+            {
+              "name": "ラグビーリパブリック",
+              "url": "https://rugby-rp.com/2026/12/19/domestic/149693"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94381"
+            },
+            {
+              "name": "SPORTS COMMUNICATIONS",
+              "url": "https://www.ninomiyasports.com/archives/142350"
+            }
+          ],
+          "publishedAt": "2026-12-19T18:14:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "imageUrl": "https://rugby-rp.com/wp-content/uploads/2026/12/261219_LM-SW_014_YT.jpg",
+          "id": "2026-12-19-2040-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1940",
       "edition": "update",
@@ -6466,278 +6543,6 @@
       ]
     },
     {
-      "id": "2026-12-16-2024",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T20:24:00+09:00",
-      "markets": "",
-      "highlight": "AIエージェント「Pickle」、韓国で1日の利用者が150万人超　2週間で約3倍に",
-      "articles": [
-        {
-          "title": "AIエージェント「Pickle」、韓国で1日の利用者が150万人超　2週間で約3倍に",
-          "summary": "代わりに飲食店の予約や列車の切符購入、電話までこなすAIエージェント「Pickle（ピクル）」の韓国での1日あたり利用者数が、15日時点で150万人を超えた。アプリ分析会社のデータを韓国の聯合ニュースやソウル経済などが16日に伝えた。12月1日の約50万8000人から2週間で約3倍に増えた。Pickleは韓国出身の創業者による米シリコンバレーのスタートアップが開発している。\n\n同じ15日時点で、メタのAIエージェント「Muse」は約57万7000人（10日の韓国での正式公開時は約27万人）、Anthropicの「Claude Duet」は約13万5000人だった。15日に始まった韓国政府の無料AIサービス「みんなのAI」のうち、SKテレコムのアプリは初日に約41万人が使った。韓国科学技術情報通信省の裴慶勲（ペ・ギョンフン）長官は15日のラジオで、このサービスとPickleの連携を検討しており、開発会社に面談を申し入れたと明らかにした。一方、ネイバーとクーパンはPickle経由のログインを遮断している。",
-          "sources": [
-            {
-              "name": "コリア・タイムズ（聯合ニュース）",
-              "url": "https://www.koreatimes.co.kr/business/tech-science/20261216/daily-active-users-of-ai-agent-pickle-surpasses-15-mil-in-korea-data"
-            },
-            {
-              "name": "ソウル経済（Seoul Economic Daily）",
-              "url": "https://en.sedaily.com/business/2026/12/16/pickle-tops-15-million-daily-users-ax-all-draws-410000-on"
-            },
-            {
-              "name": "亜洲経済（Aju Press）",
-              "url": "https://www.ajupress.com/view/20261216144740412"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:34:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "tech"
-          ],
-          "imageUrl": "https://image.ajunews.com/content/image/2026/12/16/20261216144918684232.jpeg",
-          "id": "2026-12-16-2024-01",
-          "importance": 1
-        },
-        {
-          "title": "英下院委員会、Anthropicに来年2月の公聴会での証言を要求　安全性報告書の全文提出に応じず",
-          "summary": "英下院のビジネス・イノベーション・科学・貿易委員会のリアム・バーン委員長は、米AI企業Anthropicに対し、2027年2月2日の公聴会で証言するよう求めた。英シティAMなどが16日に報じた。委員会は、第三者の評価機関METRがまとめたAnthropicの安全性報告書について黒塗りのない全文の提出を求めてきたが、同社は2度の期限までに応じなかった。委員会は12月22日までの回答を求めている。\n\n公開された黒塗り版の報告書では、Anthropicのモデル改良のペースが前年同期の約2倍になったとされ、METR側は最も重要な分析結果が黒塗りで削られたとしている。Anthropicの英国責任者ピップ・ホワイト氏は委員会への書簡で、黒塗り部分は「他のAI開発企業の開発を加速させかねない」と説明し、安全面と商業面の両方の懸念だとした。そのうえで、委員長らに非公開で説明する場を設けると提案していた。",
-          "sources": [
-            {
-              "name": "シティAM（City AM）",
-              "url": "https://www.cityam.com/anthropic-faces-mp-grilling-over-missing-safety-report/"
-            },
-            {
-              "name": "UK Pulse",
-              "url": "https://ukpulse.co.uk/news/anthropic-faces-parliamentary-grilling-over-unredacted-safety-report"
-            },
-            {
-              "name": "写真：バーン委員長（2017年の英議会公式肖像）：Chris McAndrew、CC BY 3.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Liam_Byrne_crop_1.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-16T18:51:00+09:00",
-          "topics": [
-            "ai",
-            "politics",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Official_portrait_of_Liam_Byrne_crop_1.jpg",
-          "id": "2026-12-16-2024-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-2000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T20:00:00+09:00",
-      "markets": "",
-      "highlight": "スイスの重要インフラ、サイバー被害の報告が12月前半で101件",
-      "articles": [
-        {
-          "title": "スイスの重要インフラ、サイバー被害の報告が12月前半で101件",
-          "publishedAt": "2026-12-16T19:08:22+09:00",
-          "topics": [
-            "security",
-            "ai",
-            "tech"
-          ],
-          "summary": "スイス連邦サイバーセキュリティ局は16日、重要インフラの運営事業者から寄せられたサイバー攻撃の報告が、12月の最初の2週間で101件に達したと発表した。従来は月約40件で、11月は82件だった。報告の一部ではAIエージェントが使われたことを確認したという。\n\n同局によると、攻撃による重要インフラの停止は確認されていないが、一部で個人情報を含むデータの流出があった。同局は企業や運営事業者に、対応体制の見直しなど防御対策を急ぐよう求めた。\n\nスイス連邦議会議事堂の資料写真（ベルン、2019年）：Vitold Muratov／CC BY-SA 4.0（加工なし）",
-          "sources": [
-            {
-              "name": "スイス連邦政府",
-              "url": "https://www.admin.ch/de/newnsb/e49tO-t4z6Nk"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/government/swiss-cybersecurity-incidents-key-infrastructure-hit-record-second-month-running-2026-12-16/"
-            },
-            {
-              "name": "写真：Vitold Muratov／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Bundeshaus_in_Bern.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Bundeshaus_in_Bern.jpg",
-          "id": "2026-12-16-2000-01",
-          "importance": 1
-        },
-        {
-          "title": "英国の12月総合PMI速報値は50.5、半年ぶり低水準",
-          "publishedAt": "2026-12-16T18:30:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "summary": "S&Pグローバルが16日に発表した英国の12月の総合購買担当者景気指数（PMI）速報値は50.5と、11月の53.4から低下した。好不況の境目となる50を上回ったものの、6月以来の低い水準となった。\n\nサービス業と製造業の双方で伸びが鈍り、新規受注は6月以来初めて減少した。調査会社は、物価やコストの上昇に加え、金利負担が顧客の支出を抑えているとの企業の声を紹介した。\n\nロンドンの金融街の資料写真（2026年6月）：Oleg Yunakov／CC BY-SA 4.0（加工なし）",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/"
-            },
-            {
-              "name": "ガーディアン",
-              "url": "https://www.theguardian.com/business/live/2026/dec/16/uk-inflation-interest-rate-economy-energy-prices-business-live-news-latest-updates"
-            },
-            {
-              "name": "写真：Oleg Yunakov／CC BY-SA 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:City_of_London_Skyline_from_London_Bridge.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/City_of_London_Skyline_from_London_Bridge.jpg",
-          "id": "2026-12-16-2000-02",
-          "importance": 1
-        },
-        {
-          "title": "2025年の水害被害、全国で3114億円　熊本県が最多",
-          "publishedAt": "2026-12-16T17:31:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "summary": "国土交通省は16日、2025年の水害による全国の被害額が暫定値で3114億円だったと発表した。住宅や農作物などの一般資産は約950億円、道路や河川などの土木施設は約1860億円だった。\n\n都道府県別では、8月の豪雨で浸水が相次いだ熊本県が620億円で最も多く、石川県が445億円、鹿児島県が374億円で続いた。国交省は都道府県からの報告や算出に用いる単価を精査し、確定値を公表する。",
-          "sources": [
-            {
-              "name": "国土交通省",
-              "url": "https://www.mlit.go.jp/report/press/mizukokudo03_hh_001376.html"
-            },
-            {
-              "name": "共同通信（埼玉新聞）",
-              "url": "https://www.saitama-np.co.jp/articles/228064"
-            }
-          ],
-          "id": "2026-12-16-2000-03",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1940",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T19:40:00+09:00",
-      "markets": "日経平均は165円安の5万8033円で取引を終えました。スウェーデン中銀は政策金利を2％で据え置き、クローナは対ユーロで約22カ月ぶりの安値を付けました。",
-      "highlight": "安保3文書、18日に閣議決定の見通し　原潜と非核三原則で自維が歩み寄り",
-      "articles": [
-        {
-          "title": "安保3文書、18日に閣議決定の見通し　原潜と非核三原則で自維が歩み寄り",
-          "summary": "政府が改定を進める安全保障関連3文書について、自民党と日本維新の会は16日の実務者協議で、原子力潜水艦と非核三原則の記述をめぐって歩み寄りました。両党は17日にも大筋で合意する見通しで、政府は18日の閣議決定を目指しています。維新は前原誠司安保調査会長に対応を一任しました。\n\nロイターによると、文書では潜水艦を原子力潜水艦と明記し、導入するかどうかを判断する期限を設ける方向です。非核三原則については、与党が見直しの是非を議論する新たな場を設ける方針です。自民党内には表現への懸念も残っており、政府は案を修正して17日に改めて示す予定です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343517"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/main/2026/12/16/0021142711.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-16T19:24:00+09:00",
-          "topics": [
-            "politics",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "security-docs-revision",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/0/1200x/img_c08fd76750fd84ca41b677480438db8461393.jpg",
-          "id": "2026-12-16-1940-01"
-        },
-        {
-          "title": "エヌビディアのフアンCEO、非公開の公聴会で別の外国人女性との関係も認めたと米紙報道",
-          "summary": "米紙ニューヨーク・タイムズは、半導体大手エヌビディアのジェンスン・フアンCEOが先週、下院情報特別委員会の非公開の公聴会で、これまで明らかにしていた女性のほかに、台湾の女性を含む少なくとも2人の外国人女性と関係があったと認めたと報じました。ロイターも関係者2人の話として同様に伝えています。女性の身元や関係の時期は明らかになっていません。\n\nフアン氏は12月1日の下院の聴取で、2023年以降にアリス・ホアン氏以外の外国人と関係を持ったかを問われ、否定していました。同紙は、関係が2023年より前であれば、この答えと直接は矛盾しないとしています。下院情報特別委の民主党トップ、ハイムズ議員は「最初から最後まで防諜上の大惨事だ」と述べました。エヌビディアの広報担当者は、フアン氏の議会での証言に矛盾はないとしています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261216de92657"
-            },
-            {
-              "name": "The Irish Times（ニューヨーク・タイムズ）",
-              "url": "https://www.irishtimes.com/world/us/2026/12/16/nvidias-jensen-huang-admitted-sex-with-more-foreign-women-during-closed-door-hearings/"
-            },
-            {
-              "name": "Forbes",
-              "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:21:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261216de92657/20261216de92657_E0000281869_1_l.jpg",
-          "id": "2026-12-16-1940-02"
-        },
-        {
-          "title": "スウェーデン中銀、政策金利を2％で据え置き　来年の利上げ見通しは維持",
-          "summary": "スウェーデン中央銀行（リクスバンク）は16日、政策金利を2.00％に据え置きました。市場の予想どおりで、11月には2023年以来となる0.25ポイントの利上げをしていました。中銀は、経済の見通しが変わらなければ2027年に再び利上げするとの見方を示しましたが、年初に利上げする可能性は以前より「やや低い」としました。\n\n中銀は、世界の商品価格の下落や基調的なインフレ率が予想を下回ったことなどから、インフレ率が高くなりすぎるリスクはやや低下したと判断しました。ロイターによると、11月のインフレ率は1.9％と目標の2％に近いものの、9月の選挙前に導入された食料品と燃料の一時的な減税が押し下げています。決定を受けて、クローナは対ユーロで約22カ月ぶりの安値を付けました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343510"
-            },
-            {
-              "name": "The Local Sweden",
-              "url": "https://www.thelocal.se/20261216/swedens-riksbank-leaves-interest-rate-unchanged-at-2-percent"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/economic-indicators/swedish-central-bank-holds-rate-at-2-eyes-2027-hike-93CH-5089204"
-            }
-          ],
-          "publishedAt": "2026-12-16T17:38:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/8/1200x/img_380333c50199579448da1c641765203d116644.jpg",
-          "id": "2026-12-16-1940-03"
-        },
-        {
-          "title": "韓国中銀総裁、本店の地方移転に反対　「独立性と国の信用を損なう」",
-          "summary": "韓国銀行（中央銀行）の申鉉松総裁は16日、職員向けのメッセージで、本店をソウルから移せば中銀の独立性が損なわれ、韓国の中央銀行制度への国際的な信頼も揺らぐと警告しました。政府が中銀を移転対象の公的機関に含める案を検討していると報じられたことを受けたものです。総裁は、本店は金融決済の基盤がある経済・金融の中心地に置くべきだとし、フランクフルトやシドニーの例を挙げました。\n\n李在明政権は、世宗市への政府機関の移転など首都機能の分散を進めています。ロイターによると、韓国紙は2029年までに本店を世宗市へ移す案が検討されていると報じました。中銀の労働組合も移転に反対する声明を出しました。国土交通省の報道官は、個別機関の移転計画についてのコメントを控えました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343516"
-            },
-            {
-              "name": "Korea JoongAng Daily",
-              "url": "https://www.koreajoongangdaily.com/business/bok-governor-speaks-out-against-relocating-central-bank-to-sejong/13026654"
-            }
-          ],
-          "publishedAt": "2026-12-16T17:05:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/c/1200x/img_acebe44fe2116a897870d74148c31bb384272.jpg",
-          "id": "2026-12-16-1940-04"
-        },
-        {
-          "title": "陸上の年間最優秀選手に競歩の勝木隼人　36歳で初受賞",
-          "summary": "日本陸上競技連盟は16日、東京都内で年間表彰「日本陸連アスレティックス・アワード2026」を開き、最優秀選手にあたる「アスリート・オブ・ザ・イヤー」に男子マラソン競歩の勝木隼人選手（自衛隊体育学校）を選びました。勝木選手は4月の世界競歩チーム選手権を3時間04分58秒で制して日本の団体優勝にも貢献し、秋の愛知・名古屋アジア大会でも金メダルを獲得しました。月刊陸上競技によると、競歩の選手の受賞は7人目で、36歳での受賞は2012年の室伏広治氏と並んで最年長です。\n\n優秀選手賞には北口榛花選手、三浦龍司選手、村竹ラシッド選手が選ばれました。特別賞は、能登半島地震からの復興支援の活動が評価された「出張輪島朝市」に贈られました。勝木選手は壇上で、これまでの競技人生は順風満帆ではなかったと振り返り、競技を続ける考えを示しました。",
-          "sources": [
-            {
-              "name": "PR TIMES（日本陸上競技連盟）",
-              "url": "https://prtimes.jp/main/html/rd/p/000000816.000025141.html"
-            },
-            {
-              "name": "月刊陸上競技",
-              "url": "https://www.rikujyokyogi.co.jp/archives/225493"
-            }
-          ],
-          "publishedAt": "2026-12-16T16:22:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2026/12/f6fa3b535ff404bec05833a2b119b924.jpg",
-          "id": "2026-12-16-1940-05"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6952,7 +6757,7 @@
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は18日、安全保障関連3文書を閣議決定し、2027年度からの5年間の防衛費を約66兆3000億円としました。非核三原則は堅持すると記載しました。中国外務省は同日、改定が専守防衛から逸脱しているとして日本に抗議し、日本大使館は中国の軍事動向に懸念を示して反論しました。",
       "updatedAt": "2026-12-19T06:35:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261214de91516/20261214de91516_E0000274880_1_l.jpg"
     },
     {
