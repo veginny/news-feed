@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T17:45:00+09:00",
+  "updatedAt": "2026-12-19T18:17:50+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,78 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-19-1817",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-19T18:17:50+09:00",
+      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
+      "highlight": "ドン・キホーテ運営のPPIH、電子マネー「majica」に不正アクセス",
+      "articles": [
+        {
+          "title": "ドン・キホーテ運営のPPIH、電子マネー「majica」に不正アクセス　顧客情報約75万件が漏えい",
+          "summary": "「ドン・キホーテ」などを展開するパン・パシフィック・インターナショナルホールディングス（PPIH）と、電子マネー「majica」を運営するグループ会社は、majicaのサーバーが不正アクセスを受け、顧客情報74万8515件が漏えいしたと発表しました。12月16日に不正アクセスを検知し、同日にサーバーを止めて不正な通信を遮断したとしています。漏えいしたのは店舗やコールセンターへの問い合わせ記録で、項目別（重複あり）では電話番号56万6967件、氏名26万1457件、majica番号25万6815件のほか、クレジットカード番号547件、銀行口座番号582件、パスポート番号169件も含まれます。\n\nカードのセキュリティコードと有効期限は含まれていないとしています。キャンペーン管理システムのmajica番号36件と、取引先645社の担当者の氏名や連絡先も漏えいしました。会社は脆弱性を突かれて侵入されたとみて原因と範囲を調べており、18日午後3時時点で二次被害の報告は確認されていないと説明しています。対象の顧客には個別に連絡し、不審な電話やメールに注意するよう呼びかけています。",
+          "sources": [
+            {
+              "name": "majica（PPIHの発表）",
+              "url": "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/"
+            }
+          ],
+          "publishedAt": "2026-12-19T16:35:00+09:00",
+          "topics": [
+            "security",
+            "society"
+          ],
+          "importance": 2,
+          "id": "2026-12-19-1817-01"
+        },
+        {
+          "title": "ラグビー大学選手権、明大と帝京大が4強　準決勝は来年1月2日に国立競技場",
+          "summary": "ラグビーの全国大学選手権は19日、埼玉・熊谷ラグビー場で準々決勝2試合が行われ、2連覇を目指す明大と、帝京大が準決勝に進みました。明大は4大会ぶりに出場した同志社大を50－17で破りました。2大会ぶりの優勝を狙う帝京大は筑波大に61－0で大勝しました。\n\nラグビーリパブリックによると、帝京大はFB本橋尭也選手のトライなどで前半を33－0で折り返し、後半も無失点に抑えました。準決勝は来年1月2日に東京・国立競技場（MUFGスタジアム）で行われ、明大は東海大と京産大の勝者と、帝京大は天理大と早大の勝者と対戦します。準々決勝の残り2試合は20日に大阪・ヤンマースタジアム長居で行われます。",
+          "sources": [
+            {
+              "name": "東京新聞（共同）",
+              "url": "https://www.tokyo-np.co.jp/article/536012"
+            },
+            {
+              "name": "ラグビーリパブリック",
+              "url": "https://rugby-rp.com/2026/12/19/domestic/149675"
+            }
+          ],
+          "publishedAt": "2026-12-19T17:39:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://rugby-rp.com/wp-content/uploads/2026/12/174EB96D8C3C640C84FB261D07B515D67B301B21.jpg",
+          "id": "2026-12-19-1817-02"
+        },
+        {
+          "title": "J1第20節、首位FC東京は水戸と引き分け　広島は名古屋に4－0",
+          "summary": "サッカーの明治安田J1リーグは19日、第20節の10試合が行われ、首位のFC東京は水戸と0－0で引き分けて勝ち点を45としました。Jリーグ公式サイトによると、水戸信用金庫スタジアムでの試合で、FC東京はシュート15本を放ちましたが得点できませんでした。共同通信によると、広島は鈴木選手が今季12点目を決めるなどして名古屋に4－0で勝ち、勝ち点を38に伸ばしました。\n\n千葉はC大阪に1－0で勝って3連勝、京都は岡山に5－1で勝ちました。福岡－清水、長崎－浦和はともに1－1の引き分けでした。8月開幕にシーズンを移した今季のJ1は今節で年内の試合を終え、冬の中断を挟んで来年2月13日に再開します。",
+          "sources": [
+            {
+              "name": "東京新聞（共同）",
+              "url": "https://www.tokyo-np.co.jp/article/536018"
+            },
+            {
+              "name": "Jリーグ公式サイト",
+              "url": "https://www.jleague.jp/match/j1/2026/121903/live-commentary/"
+            }
+          ],
+          "publishedAt": "2026-12-19T17:16:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 1,
+          "id": "2026-12-19-1817-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-1745",
       "edition": "update",
@@ -6827,88 +6899,6 @@
           ],
           "imageUrl": "https://businessnetwork.jp/wp-content/uploads/2026/12/1-12.jpg",
           "id": "2026-12-16-1825-02",
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-16-1800",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-16T18:00:00+09:00",
-      "markets": "",
-      "highlight": "兵庫・明石で歩道の屋根が崩落、女性3人を搬送",
-      "articles": [
-        {
-          "title": "兵庫・明石で歩道の屋根が崩落、女性3人を搬送",
-          "summary": "16日午後2時ごろ、兵庫県明石市樽屋町の衣料品店前で、歩道を覆っていたアーケードの屋根が崩れた。70代から90代とみられる女性3人が巻き込まれ、病院に搬送された。共同通信によると、3人とも命に別条はない。\n\n明石市消防局は、うち1人が腰付近を骨折した可能性があると説明した。",
-          "publishedAt": "2026-12-16T16:07:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "sources": [
-            {
-              "name": "MBSニュース",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3161800?display=1"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.kumanichi.com/articles/2069393"
-            },
-            {
-              "name": "朝日新聞",
-              "url": "https://smart.asahi.com/v/article/ASVDJ2G28VDJPTIL010M.php"
-            }
-          ],
-          "id": "2026-12-16-1800-01",
-          "importance": 1
-        },
-        {
-          "title": "ヒースロー空港の利用料、1人平均29.32ポンドに　英当局が上限案",
-          "summary": "英民間航空局は16日、ヒースロー空港が航空会社から徴収する利用料について、2027年から5年間の上限を旅客1人あたり平均29.32ポンドとする案を公表した。26年末までの期間の平均28.40ポンドを上回る一方、空港側が求めた水準より約14％低い。\n\n提案では、空港が期間中に手荷物輸送設備や保安設備、飛行場のインフラなどに約66億ポンドを投資できるようにする。手荷物の扱いや移動に支援を要する旅客へのサービスを改善するための評価制度も強化する。\n\nヒースロー空港第5ターミナルの資料写真（2026年5月）：APK／CC BY 4.0（加工なし）",
-          "publishedAt": "2026-12-16T16:57:15+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "sources": [
-            {
-              "name": "英民間航空局",
-              "url": "https://www.caa.co.uk/newsroom/news/aviation-regulator-consults-on-heathrow-h8-final-proposals/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/uk/uk-aviation-regulator-proposes-heathrow-charge-cap-below-airports-demand-2026-12-16/"
-            },
-            {
-              "name": "写真：APK／CC BY 4.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Heathrow_Terminal_5_from_air.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Heathrow_Terminal_5_from_air.jpg",
-          "id": "2026-12-16-1800-02",
-          "importance": 1
-        },
-        {
-          "title": "英政府、BTのトークトーク買収を承認　通信サービスの維持を優先",
-          "summary": "英政府は16日、通信大手BTグループによる同業トークトークの救済買収を承認した。トークトークは資金繰りが悪化し、BTは10月に経営破綻手続きから小売・卸売事業を引き受けることで合意していた。\n\n英競争・市場庁は競争が損なわれるおそれを指摘したが、ナンディ文化相は、医療や緊急通報などにも使われる通信網の途絶を防ぐ公益が上回ると判断した。政府によると、トークトークのネットワークは英国で250万を超える顧客を支え、利用者は今回の承認に伴う手続きをする必要はない。\n\nトークトークの拠点が入るサルフォードのソープワークスの資料写真（2026年3月）：Peter McDermott／CC BY-SA 2.0（加工なし）",
-          "publishedAt": "2026-12-16T16:00:00+09:00",
-          "topics": [],
-          "sources": [
-            {
-              "name": "英国政府",
-              "url": "https://www.gov.uk/government/news/dcms-secretary-of-state-clears-bt-talktalk-deal-to-protect-lives-and-vital-services"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/uk/bt-wins-uk-approval-talktalk-rescue-deal-2026-12-16/"
-            },
-            {
-              "name": "写真：Peter McDermott／CC BY-SA 2.0",
-              "url": "https://commons.wikimedia.org/wiki/File:Soapworks_-_geograph.org.uk_-_8273457.jpg"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Soapworks_-_geograph.org.uk_-_8273457.jpg",
-          "id": "2026-12-16-1800-03",
           "importance": 1
         }
       ]
