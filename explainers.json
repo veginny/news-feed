@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T10:22:29+09:00",
+  "updatedAt": "2026-12-19T10:23:35+09:00",
   "explainers": [
     {
       "id": "2026-12-19-insurance-explained",
@@ -583,10 +583,10 @@
         }
       ],
       "cardImage": {
-        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2026-12-19-insurance-explained.jpg?v=45026eec0c",
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2026-12-19-insurance-explained.jpg?v=2eb1741119",
         "width": 1080,
         "height": 1440,
-        "alt": "暮らしの仕組みを読む。保険の仕組み。大勢で出し合い、困った人に払う。イメージ：小さな布をつないだ1本の傘が、大勢を雨から守る"
+        "alt": "備えの仕組みを読む。保険の仕組み。大勢で出し合い、困った人に払う。イメージ：小さな布をつないだ1本の傘が、大勢を雨から守る"
       }
     },
     {
