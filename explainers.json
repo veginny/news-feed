@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T10:22:03+09:00",
+  "updatedAt": "2026-12-19T10:22:29+09:00",
   "explainers": [
     {
       "id": "2026-12-19-insurance-explained",
@@ -12,7 +12,7 @@
         "disaster",
         "health"
       ],
-      "publishedAt": "2026-12-19T11:00:00+09:00",
+      "publishedAt": "2026-12-19T10:22:00+09:00",
       "readingMinutes": 12,
       "blocks": [
         {
@@ -334,7 +334,7 @@
       "pages": [
         {
           "type": "page",
-          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-19-insurance-explained/01.png?v=cb7f3cff3c",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-19-insurance-explained/01.png?v=6f04ce3153",
           "width": 1080,
           "height": 2340,
           "alt": "保険の仕組み 掛け金がどう集まり、 どう払われるか。保険は、大勢が少しずつお金を出し合い、困った人に払う仕組みです。保険料はどう決まり、集まったお金はどこへ行くのか。大きな災害のときは誰が払うのか。生命保険と損害保険のお金の流れを、図で読み解きます。"
