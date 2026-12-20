@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T07:40:21+09:00",
+  "updatedAt": "2026-12-21T08:00:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -247,24 +247,24 @@
       "title": "ニュース更新",
       "publishedAt": "2026-12-21T06:06:12+09:00",
       "markets": "",
-      "highlight": "スペースX、スターシップの第16回飛行を延期　地上設備で推進剤漏れの疑い",
+      "highlight": "スペースX、スターシップ第16回飛行を延期　地上設備の漏れで22日朝に再挑戦へ",
       "articles": [
         {
           "id": "2026-12-21-0606-01",
-          "title": "スペースX、スターシップの第16回飛行を延期　地上設備で推進剤漏れの疑い",
-          "summary": "米スペースXは日本時間21日朝、テキサス州の拠点スターベースで予定していた大型ロケット「スターシップ」の第16回飛行試験を、打ち上げ前に取りやめました。同社の広報担当者は中継で、発射場の地上設備で推進剤が漏れたとみられると説明しました。次の打ち上げ機会は早ければ日本時間22日午前6時です。\n\n今回の飛行では、衛星インターネット「スターリンク」の新型衛星24基を軌道に投入し、ロケットの第1段と上段を同じ飛行で回収する初の試みを予定しています。写真は2023年に撮影されたスターシップの資料写真です。",
+          "title": "スペースX、スターシップ第16回飛行を延期　地上設備の漏れで22日朝に再挑戦へ",
+          "summary": "米スペースXは日本時間21日朝、テキサス州の拠点スターベースで予定していた大型ロケット「スターシップ」の第16回飛行試験を、打ち上げ前に取りやめました。同社はその後、地上設備から推進剤が漏れたことを確認し、修理を進めたうえで日本時間22日午前6時からの打ち上げ枠で再挑戦を目指すと発表しました。\n\n今回の飛行では、衛星インターネット「スターリンク」の新型衛星24基を軌道に投入し、ロケットの第1段と上段を同じ飛行で回収する初の試みを予定しています。写真は2023年に撮影されたスターシップの資料写真です。",
           "sources": [
             {
               "name": "Space.com",
               "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
             },
             {
-              "name": "SpaceX",
-              "url": "https://www.spacex.com/launches/starship-flight-16/"
+              "name": "AP通信",
+              "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985"
             },
             {
-              "name": "Spaceflight Now",
-              "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+              "name": "SpaceX",
+              "url": "https://www.spacex.com/launches/starship-flight-16/"
             }
           ],
           "publishedAt": "2026-12-21T05:57:09+09:00",
