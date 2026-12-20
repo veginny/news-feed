@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:45:00+09:00",
+  "updatedAt": "2026-12-20T10:40:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-1040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T10:40:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
+      "highlight": "中央道・首都高・圏央道で予防的通行止め始まる　関東の大雪に備え20日午前9時から",
+      "articles": [
+        {
+          "title": "中央道・首都高・圏央道で予防的通行止め始まる　関東の大雪に備え20日午前9時から",
+          "summary": "関東甲信で大雪が予想されることから、首都圏の一部の高速道路などで20日午前9時から予防的通行止めが始まりました。日本道路交通情報センターによると、対象は中央道の高井戸IC～一宮御坂IC間と大月JCT～都留IC間、圏央道のあきる野IC～相模原愛川IC間（両方向）、首都高4号新宿線の下り三宅坂JCT～高井戸IC間、首都高中央環状線の一部区間などで、一般道では東京都と神奈川県の境にある国道20号の大垂水峠も通行止めになっています。\n\nNEXCO中日本は20日10時現在の発表で、大雪のため管内の区間で通行止めを実施しているとして、外出を控えるよう呼びかけています。国土交通省などは19日、20日朝から首都高や中央道などで予防的通行止めを行う可能性があると発表していました。JR東日本は特急「あずさ」「かいじ」を20日午後4時以降、順次運休するとしており、雪は21日にかけて続く見込みで、交通への影響に注意が必要です。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17148043"
+            },
+            {
+              "name": "NEXCO中日本",
+              "url": "https://www.c-nexco.co.jp/"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94449"
+            }
+          ],
+          "publishedAt": "2026-12-20T09:36:00+09:00",
+          "topics": [
+            "disaster",
+            "mobility"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94449/20261220de94449_E0000292563_1_l.jpg",
+          "id": "2026-12-20-1040-01"
+        },
+        {
+          "title": "北朝鮮の金正恩氏、党総会で2027年の方針を演説　核戦力への言及はまだ伝えられず",
+          "summary": "北朝鮮の国営メディアは20日、平壌で開かれている朝鮮労働党中央委員会第9期第3回総会拡大会議で、金正恩総書記が2027年の活動方針について「重要な演説」を行ったと伝えました。朝鮮中央通信によると、金氏は実行力の確保に重点を置き、党がより速く着実に前進する能力を備えるよう求めました。\n\n会議は18日に始まり、今年の党と国家の政策の総括と2027年の方針のほか、党の規律体系の強化、障害者の保護、法執行機関の強化、2027年の国家予算などを議題としています。北朝鮮は先週、核戦力を強化する措置を会議の主要議題にすると表明していましたが、国営メディアは金氏が軍事や核、対外政策に触れたかどうかをまだ伝えていません。会議の日程は明らかにされておらず、昨年の同じ会議は3日間でした。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668227"
+            },
+            {
+              "name": "The Korea Times（聯合ニュース）",
+              "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261220/n-koreas-key-party-meeting-enters-2nd-day-no-mention-yet-of-military-foreign-policy"
+            }
+          ],
+          "publishedAt": "2026-12-20T10:25:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 1,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/3/e/1620wm/img_3e124685bea4724e0fca31f30603f117132518.jpg",
+          "id": "2026-12-20-1040-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-0945",
       "edition": "update",
@@ -5650,119 +5708,6 @@
           "importance": 1,
           "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/4/2/1620wm/img_42ea084b2092fed0807214d2a942cc292004368.jpg",
           "id": "2026-12-17-1045-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-1002",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T10:02:53+09:00",
-      "markets": "",
-      "highlight": "米裁判所、Character.AIのチャットボット事業売却を承認",
-      "articles": [
-        {
-          "id": "2026-12-17-1002-01",
-          "importance": 1,
-          "title": "米裁判所、Character.AIのチャットボット事業売却を承認",
-          "summary": "米デラウェア州の連邦破産裁判所は米国時間16日、対話型AIサービス「Character.AI」のアプリとチャットボット事業を2470万ドルで売却する取引を承認した。買い手はベンチャー投資会社Octaveが支援する新会社Smirks and Pangsで、12月2日の競売で選ばれた。裁判所は、より高額を提示した別の入札者を除外した判断について、米国利用者のデータ移転を巡る規制上のリスクを踏まえて妥当とした。\n\n複数の州当局などが利用者の個人データの扱いに懸念を示しており、裁判所は売却完了前に対応を続けられるとした。Disneyへの技術ライセンス供与は別の取引で、裁判所はこの日は判断を示さなかった。",
-          "publishedAt": "2026-12-17T08:28:07+09:00",
-          "topics": [
-            "tech",
-            "ai",
-            "startups"
-          ],
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/government/characterai-gets-court-approval-sell-its-business-25-million-2026-12-16/"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/pro/bankruptcy/character-ai-chatbot-platform-cleared-for-bankruptcy-sale-34193bd6"
-            },
-            {
-              "name": "Character.AI（競売結果の発表）",
-              "url": "https://blog.character.ai/character-ai-announces-successful-completion-of-section-363-sales-auction/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-0945",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T09:45:00+09:00",
-      "markets": "日経平均は寄り付き492円高の5万8525円と反発し、米国のAI・半導体株高を受けてハイテク株に買いが先行しています。前日のNY市場ではドルが21カ月ぶりの高値を付けました。",
-      "highlight": "サムスン電子、米テキサスの半導体投資を最大1330億ドルに拡大",
-      "articles": [
-        {
-          "title": "サムスン電子、米テキサスの半導体投資を最大1330億ドルに拡大　テイラーに2ナノ工場を3棟新設",
-          "summary": "韓国のサムスン電子は16日（米国時間）、米テキサス州での先端半導体の製造投資を最大1330億ドルに拡大すると発表しました。これまでの計画は370億ドル超で、このうち約750億ドルをテイラーに新設する3つの工場に充て、残りを米国で進めている事業の基盤整備に使います。\n\n新工場では2ナノメートル以下の工程でロジック半導体を生産し、HBM（広帯域メモリー）の土台となるベースダイや先端パッケージングにも対応する計画です。テイラーの第1工場はすでに稼働しており2027年に量産を始める予定で、第2工場は建設中で2030年の生産開始を目指しています。同社によると、オースティンとテイラーの従業員は現在4900人で、今回の投資で約1万人の雇用を支えるとしています。発表資料には、ラトニック長官の「何千もの米国の雇用を生む」とのコメントも盛り込まれました。",
-          "sources": [
-            {
-              "name": "Samsung Semiconductor",
-              "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343571"
-            },
-            {
-              "name": "Yahoo Finance（Investing.com）",
-              "url": "https://finance.yahoo.com/technology/articles/samsung-lifts-texas-chip-investment-170015296.html"
-            }
-          ],
-          "publishedAt": "2026-12-17T02:00:00+09:00",
-          "topics": [
-            "semiconductors"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/3/1200x/img_e3aaa30953740e089ca063aa04838f5f106596.jpg",
-          "id": "2026-12-17-0945-01"
-        },
-        {
-          "title": "家計の金融資産、9月末は2522兆円で過去最大　株高で株式等が37％増、日銀の資金循環統計",
-          "summary": "日本銀行が17日発表した2026年7〜9月期の資金循環統計（速報）によると、9月末時点の家計の金融資産は2522兆円で、前年同期比8.8％増え過去最大を更新しました。ロイター通信によると、大幅な株高が押し上げました。\n\n内訳は、株式等が37.4％増の493兆円、投資信託が26.5％増の194兆円と大きく伸びました。一方、現金・預金は1122兆円で前年並みにとどまり、金融資産全体に占める割合は44.5％でした。保険・年金・定型保証は2.2％増の587兆円でした。日銀は17日から金融政策決定会合を開いています。",
-          "sources": [
-            {
-              "name": "日本銀行",
-              "url": "https://www.boj.or.jp/statistics/sj/sjexp.pdf"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343569"
-            }
-          ],
-          "publishedAt": "2026-12-17T08:50:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/3/1200x/img_935ee489cc31e72adbac17a110babf5d77839.jpg",
-          "id": "2026-12-17-0945-02"
-        },
-        {
-          "title": "国連安保理、事務総長の後任選び11回目も合意ならず　グテレス氏の任期は年末まで",
-          "summary": "国連安全保障理事会は16日（日本時間17日）、年末で任期を終えるグテレス事務総長の後任を選ぶ11回目の非公式投票を行いましたが、合意に至りませんでした。AP通信によると、残る7人の候補のうち、拒否権を持つ常任理事国5カ国すべての支持を得た人はいませんでした。\n\nAPが外交官の話として伝えたところでは、最有力とされるコスタリカのグリンスパン国連貿易開発会議（UNCTAD）事務局長は「奨励」10票で、常任理事国から「非奨励」2票でした。アラブ首長国連邦（UAE）のヌセイベ氏は奨励8票・常任理事国の非奨励1票、アルゼンチンのグロッシ国際原子力機関（IAEA）事務局長は奨励8票・常任理事国の非奨励3票でした。ロイター通信によると、英国はUAEがスーダン内戦の当事者を支援している疑いを理由にヌセイベ氏への支持を控えており、UAEは否定しています。\n\n安保理は年末休暇前の最後の業務日となる18日までに再び投票する可能性があります。グテレス氏は、合意できなければ安保理と総会が1月1日から代行者を選ぶことになるとの見通しを示しました。",
-          "sources": [
-            {
-              "name": "WSLS（AP）",
-              "url": "https://www.wsls.com/news/world/2026/12/16/with-time-running-out-un-fails-to-agree-on-a-successor-to-guterres-for-the-11th-time/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343555"
-            }
-          ],
-          "publishedAt": "2026-12-17T06:26:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/f/1200x/img_6fe4601afdbca7b3bbe172ffdc56847559067.jpg",
-          "id": "2026-12-17-0945-03"
         }
       ]
     },
