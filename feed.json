@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T19:39:28+09:00",
+  "updatedAt": "2026-12-20T20:38:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-2038",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T20:38:00+09:00",
+      "markets": "日曜日のため国内市場は休場です。",
+      "highlight": "佐賀県知事選、現職の山口祥義氏が4選確実　保守分裂の一騎打ちを制す",
+      "articles": [
+        {
+          "title": "佐賀県知事選、現職の山口祥義氏が4選確実　保守分裂の一騎打ちを制す",
+          "summary": "任期満了に伴う佐賀県知事選挙は12月20日に投票が行われ、無所属で現職の山口祥義氏（61）が、無所属で新人の元航空自衛隊幹部、吉田ゆかり氏（52）を破り、4回目の当選を確実にしました。サガテレビは午後8時に、NHKは午後8時8分に当選確実を伝えました。\n\n選挙は自民党県連が両氏を支持する保守分裂の構図となり、山口氏は立憲民主党県連や連合本部、県農政協議会などの推薦を受けました。主な争点は、九州新幹線西九州ルートの未整備区間（新鳥栖―武雄温泉）への対応、2029年4月の開学を目指す県立大学構想、3期12年の県政への評価でした。吉田氏は佐賀駅を通るフル規格での早期整備と県立大学計画の見直しを求め、山口氏は国土交通省との合意に基づく協議の継続と県立大学の必要性を訴えていました。今後は新幹線ルートをめぐる協議の行方と、県立大学の開学準備が注目されます。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94719"
+            },
+            {
+              "name": "サガテレビ",
+              "url": "https://www.sagatv.co.jp/news/archives/2026122025299"
+            },
+            {
+              "name": "NetIB-News",
+              "url": "https://www.data-max.co.jp/article/88703"
+            }
+          ],
+          "publishedAt": "2026-12-20T20:00:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.data-max.co.jp/image/article/large/7/8/2/6/78265080a81a4ddcd07d7d11f161c764_1.jpg",
+          "id": "2026-12-20-2038-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-1939",
       "edition": "update",
@@ -5305,90 +5340,6 @@
               "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-2030",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T20:30:00+09:00",
-      "highlight": "ストーカー加害者にGPS装着へ　警察庁有識者会議が報告書",
-      "articles": [
-        {
-          "id": "2026-12-17-2030-01",
-          "title": "ストーカー加害者にGPS装着へ　警察庁の有識者会議が報告書",
-          "summary": "警察庁の有識者会議は17日、ストーカー対策の報告書をまとめました。禁止命令を受け、重大な危害を加えるおそれがある加害者に最長6カ月、GPS端末を装着させる仕組みを盛り込みました。加害者が被害者の自宅や勤務先など登録した場所の約1キロ以内に近づくと、被害者のスマートフォンや警察に通知が届きます。\n\n端末を外したり壊したりした場合の罰則や、再発防止プログラムの受講義務化も提言しました。禁止命令は昨年3037件と過去最多で、警察庁は来年の通常国会にストーカー規制法の改正案を提出する方針です。",
-          "sources": [
-            {
-              "name": "時事通信（nippon.com）",
-              "url": "https://www.nippon.com/ja/articles/-/59083"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92837"
-            }
-          ],
-          "publishedAt": "2026-12-17T10:11:00+09:00",
-          "topics": [],
-          "importance": 2,
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/5/1/1200wm/img_51713eff86c5de49f3f7e1dd2aa0c8fa18638.jpg"
-        },
-        {
-          "id": "2026-12-17-2030-02",
-          "title": "プルデンシャル生命の不正、補償対象718人・48億9000万円に",
-          "summary": "社員らによる顧客からの金銭の不正受領問題で、プルデンシャル生命保険は17日、補償の対象が12月11日時点で718人、総額48億9000万円になったと発表しました。内訳はプルデンシャル生命が583人・41億4000万円、ジブラルタ生命が135人・7億5000万円です。（共同通信）\n\nNHKによると、不正に受け取った金額は前回の公表から約10億円増え、62億円余りに膨らみました。",
-          "sources": [
-            {
-              "name": "共同通信（OANDA）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701001833/"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93316"
-            }
-          ],
-          "publishedAt": "2026-12-17T18:21:00+09:00",
-          "topics": [],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-17-2030-03",
-          "title": "三菱UFJ銀行、中小企業向けデジタル口座「BizMO」を1月26日開始",
-          "summary": "三菱UFJ銀行は、中小企業向けの新サービス「BizMO」を2027年1月26日に始めると発表しました。最短で申し込み当日に口座を開設でき、複数の口座やカードの状況を一つの画面で確認できます。法人カードの利用枠は1000万円から最大10億円で、0.5〜2％のキャッシュバックが付きます。\n\n3年間で新規10万口座、預金1兆円超の獲得を目標にしています。テレビ朝日系（ANN）は、三井住友銀行やみずほ銀行もすでに同様のサービスを提供していると伝えています。",
-          "sources": [
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2165729.html"
-            },
-            {
-              "name": "ANN（KSB瀬戸内海放送）",
-              "url": "https://news.ksb.co.jp/ann/article/17142213"
-            }
-          ],
-          "publishedAt": "2026-12-17T16:43:00+09:00",
-          "topics": [],
-          "importance": 1,
-          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/list/2165/729/mufg-025.jpg"
-        },
-        {
-          "id": "2026-12-17-2030-04",
-          "title": "中国、韓国人の半導体技術者にスパイ罪で懲役8年",
-          "summary": "中国安徽省合肥市の中級人民法院は16日、スパイ罪に問われた韓国人の半導体技術者に懲役8年を言い渡しました。韓国の中央日報によると、男性はサムスン電子の元技術者で、2016年に中国の半導体メーカーCXMTに移り、2023年12月に拘束されていました。中央日報は検察の求刑を13年と伝えています。\n\nロイター通信によると、判決には10万元の罰金も含まれます。男性の娘は、父が韓国の情報機関の職員に組織図や社員の名前を伝えたとされていると話しており、控訴するかはまだ決めていません。韓国外務省は人道的な配慮を求めています。",
-          "sources": [
-            {
-              "name": "Korea JoongAng Daily",
-              "url": "https://www.koreajoongangdaily.com/korea/chinese-court-sentences-korean-chip-engineer-to-8-years-for-espionage/13027697"
-            },
-            {
-              "name": "Reuters（Daily Maverick）",
-              "url": "https://www.dailymaverick.co.za/article/2026-12-17-china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says/"
-            }
-          ],
-          "publishedAt": "2026-12-17T17:00:00+09:00",
-          "topics": [],
-          "importance": 1,
-          "imageUrl": "https://image.koreajoongangdaily.com/12873127.jpg?imageId=12873127&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
         }
       ]
     },
