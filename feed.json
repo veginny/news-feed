@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T17:05:49+09:00",
+  "updatedAt": "2026-12-20T17:42:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,61 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-1742",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T17:42:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
+      "highlight": "陸自隊員死亡事件、主催者が口外禁止の誓約書も出させたか　制裁で暴行集中の疑いも",
+      "articles": [
+        {
+          "title": "陸自隊員死亡事件、主催者が口外禁止の誓約書も出させたか　制裁で暴行集中の疑いも",
+          "summary": "長野県松本市の山中で「私的な訓練」に参加した陸上自衛隊弘前駐屯地（青森県）所属の25歳の3等陸尉が死亡した事件で、主催者として逮捕された元自衛隊員が、訓練の内容を外部に話さないことを約束する誓約書も参加者に出させていたことが、捜査関係者への取材で分かりました。NHKが20日に報じました。NHKによると、元隊員は、訓練中のけがについて主催者側は責任を負わないとする同意書も出させていたとされます。\n\n時事通信は20日、傷害の疑いで逮捕された元陸自隊員の阿部亮容疑者（35）が、同意書の秘密保持の決まりに反して3尉が活動内容を口外したことを知り、制裁を加えた疑いがあると報じました。時事通信によると、9月19～22日の訓練では、むちや竹刀で背中などを何度も殴打され、スタンガンを押し当てられるなどの暴行が3尉に集中していたとされます。長野・青森両県警は、複数の人物が代わる代わる暴行を加えたとみて、傷害致死の疑いも視野に暴行と死亡との因果関係を調べています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94391"
+            },
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/59268"
+            }
+          ],
+          "publishedAt": "2026-12-20T15:07:00+09:00",
+          "topics": [
+            "society",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "gsdf-matsumoto-private-training",
+          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/d/b/1200wm/img_db0cef9ebfd341f2dba7f507e39889ac55936.jpg",
+          "id": "2026-12-20-1742-01"
+        },
+        {
+          "title": "バンス米副大統領、保守派集会で野次浴びる　「戦争を終わらせろ」の声も",
+          "summary": "バンス米副大統領は19日（日本時間20日）、アリゾナ州フェニックスで開かれた保守系団体「ターニング・ポイントUSA」の集会「アメリカフェスト」で演説し、会場の若者の一団から野次やブーイングを浴びました。ロイター通信によると、一団は「バンスはもうこりごりだ」「戦争を終わらせろ」と叫び、警備員が数人を退場させました。バンス氏は「演説を妨害するくらいなら、ここへ上がってきて自分の意見を言ったらどうだ」と応じました。\n\nCNNは、野次の多くはネット配信者ニック・フエンテス氏の支持者らが組織的に行ったもので、フエンテス氏が自身の番組で会場でのブーイングを呼びかけていたと伝えました。フエンテス氏はバンス氏と長く対立しているとされます。ロイター通信によると、バンス氏は約40分の演説で家族の大切さや大企業への批判を語り、イラン戦争には触れませんでした。バンス氏は2028年大統領選の共和党候補指名争いで有力視されています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343883"
+            },
+            {
+              "name": "CNN.co.jp",
+              "url": "https://www.cnn.co.jp/usa/35256663.html"
+            }
+          ],
+          "publishedAt": "2026-12-20T15:03:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/20/7320369e73a86fd01ee00c967669948d/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh1eW43NG0wMDAxM2I2dDJoZXYzd3p1-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHV5N2c2ZDAwM3YyN204Ync2cmM3enk_.jpg",
+          "id": "2026-12-20-1742-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-1705",
       "edition": "update",
@@ -5404,84 +5459,6 @@
       ]
     },
     {
-      "id": "2026-12-17-1730",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T17:30:00+09:00",
-      "highlight": "羽田の衝突事故、日航機から海保機の視認は「困難」　運輸安全委が報告書案",
-      "articles": [
-        {
-          "id": "2026-12-17-1730-01",
-          "title": "羽田の衝突事故、日航機から海保機の視認は「困難」　運輸安全委が報告書案",
-          "summary": "2024年1月に羽田空港で日本航空機と海上保安庁機が衝突した事故について、国の運輸安全委員会は17日、事実調査に関する報告書案を公表しました。当時の状況を再現した検証で、旅客機は滑走路上に止まっていた海保機を目で確認できなかったことが分かったと、NHKと時事通信が報じました。\n\n時事通信によると、再現映像を見た第三者の機長4人は全員、操縦しながら見つけるのは難しいと評価しました。海保機の衝突防止灯は、事故時と同じ角度から測ると新品の約2％の明るさしかなかったということです。運輸安全委は2027年1月20日に関係者や有識者から意見を聞く会を開き、事故原因の分析と再発防止策を盛り込んだ最終報告書をまとめる予定です。",
-          "sources": [
-            {
-              "name": "リスク対策.com（時事）",
-              "url": "https://www.risktaisaku.com/articles/369212317372"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261217de92772"
-            }
-          ],
-          "publishedAt": "2026-12-17T10:30:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261217de92772/20261217de92772_E0000283520_1_l.jpg"
-        },
-        {
-          "id": "2026-12-17-1730-02",
-          "title": "佐田岬沖の小型機墜落、機内から乗員3人を引き揚げ　いずれも心肺停止",
-          "summary": "愛媛県の佐田岬沖で訓練用の小型機が墜落した事故で、第6管区海上保安本部は17日、海中の機体から乗員3人が引き揚げられたと発表しました。3人はいずれも心肺停止の状態だと、時事通信とNHKが報じました。\n\n時事通信によると、機体を所有する本田航空の委託を受けたサルベージ会社が17日から作業を始め、午前10時50分ごろ機内で3人を見つけました。小型機には同社の教官2人と訓練生1人が乗っており、11日に大分空港を離陸した後に消息を絶っていました。機体は18日にも引き揚げる予定で、運輸安全委員会が事故の原因を調べています。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59106"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261217de93001"
-            }
-          ],
-          "publishedAt": "2026-12-17T15:53:00+09:00",
-          "topics": [
-            "disaster",
-            "mobility"
-          ],
-          "importance": 1,
-          "storyId": "sadamisaki-training-plane-crash"
-        },
-        {
-          "id": "2026-12-17-1730-03",
-          "title": "世界の石炭需要、2026年は過去最高の89億トンへ　中東紛争でガス高騰とIEA",
-          "summary": "国際エネルギー機関（IEA）は17日、石炭市場の年次報告書「Coal 2026」を公表し、2026年の世界の石炭需要がわずかに増える見通しを示しました。ロイターとAFPは、需要が過去最高の89億トンに達すると伝えています。中東紛争で天然ガスの価格が上がり、ドイツや日本、韓国などが液化天然ガス（LNG）の代わりに石炭火力を増やしたことが背景です。\n\nIEAによると、インドの消費は7％増え、国別で最も大きな伸びとなります。中国は2年続けてほぼ横ばいの見通しです。IEAは、今後5年で石炭需要はゆっくり減り始める可能性があるとしつつ、見通しの不確実性は高いとしています。",
-          "sources": [
-            {
-              "name": "IEA（発表）",
-              "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343641"
-            },
-            {
-              "name": "Free Malaysia Today（AFP）",
-              "url": "https://www.freemalaysiatoday.com/category/business/2026/12/17/mideast-war-driving-coal-consumption-to-new-high-in-2026-says-iea"
-            }
-          ],
-          "publishedAt": "2026-12-17T16:00:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/d/1200x/img_7d92b3dc909f70c189b0639ff4ac1a3b192651.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5692,6 +5669,14 @@
       "articleCount": 9
     },
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。主催者が参加者に口外禁止の誓約書や、けがの責任を負わないとする同意書を出させていたことが捜査関係者への取材で分かり、警察は傷害致死の疑いも視野に調べている。防衛省は隊員の私的活動を巡る特別防衛監察を指示している。",
+      "updatedAt": "2026-12-20T15:07:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は18日、安全保障関連3文書を閣議決定し、2027年度からの5年間の防衛費を約66兆3000億円としました。非核三原則は堅持すると記載しました。中国外務省は改定が専守防衛から逸脱しているとして抗議し、米国務省は19日、日米同盟を強化する「前向きな一歩」だと歓迎する声明を出しました。",
@@ -5706,14 +5691,6 @@
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
       "updatedAt": "2026-12-19T22:03:00+09:00",
       "articleCount": 2
-    },
-    {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は17日までに主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。19日には、逮捕された隊員らが3尉を松本駐屯地に運び込んだ際、衛生担当の隊員から病院搬送を助言されながら従わなかったことが、捜査関係者への取材で分かった。防衛省は隊員の私的活動を巡る特別防衛監察を指示している。",
-      "updatedAt": "2026-12-19T21:26:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
@@ -5736,7 +5713,7 @@
       "title": "愛媛・佐田岬沖の訓練用小型機墜落と救助活動",
       "summary": "大分空港を離陸した訓練用小型機が愛媛県の佐田岬沖に墜落した。17日に海中の機体から乗員3人が引き揚げられ、その後死亡が確認された。18日朝から機体の引き揚げ作業が始まり、運輸安全委員会などが原因を調べている。\n\n資料写真：海から見た佐田岬半島（2008年、FlyMeToFullmoon、パブリックドメイン）。",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
-      "articleCount": 2,
+      "articleCount": 1,
       "updatedAt": "2026-12-18T12:19:00+09:00"
     },
     {
