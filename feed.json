@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T16:38:36+09:00",
+  "updatedAt": "2026-12-20T17:05:49+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,47 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-1705",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T17:05:49+09:00",
+      "markets": "",
+      "highlight": "GMOのレンタルサーバー、全Webサーバーを再開　一部サイトの表示不具合は継続",
+      "articles": [
+        {
+          "id": "2026-12-20-1705-01",
+          "title": "GMOのレンタルサーバー、全Webサーバーを再開　一部サイトの表示不具合は継続",
+          "summary": "GMOインターネットは20日、不正アクセスを受けて止めていた「お名前.com レンタルサーバー」と「ConoHa WING」で、同日午後3時半ごろにすべてのWebサーバーの再開が完了したと発表しました。13日に停止し、17日朝から順次再開していました。再開にあたりサーバー環境を作り直し、12日午前6時より前に取得したバックアップからデータを復旧しました。\n\n一部のサイトでは設定などによって正常に表示・動作しない状態が続き、同社が個別に対応しています。同社はバックアップ後の更新が反映されていない場合があるとして、利用者に確認を呼びかけています。定期的な進捗報告は今回で終了します。",
+          "publishedAt": "2026-12-20T16:00:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "storyId": "gmo-hosting-outage-dec-2026",
+          "sources": [
+            {
+              "name": "GMOインターネット",
+              "url": "https://internet.gmo/info/news/6/"
+            },
+            {
+              "name": "お名前.com レンタルサーバー",
+              "url": "https://www.onamae.com/news/article/11718"
+            },
+            {
+              "name": "ConoHa WING",
+              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+          "imageCredit": {
+            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-20-1638",
       "edition": "update",
@@ -5643,6 +5684,14 @@
   ],
   "stories": [
     {
+      "id": "gmo-hosting-outage-dec-2026",
+      "title": "GMOのレンタルサーバー停止と復旧状況",
+      "summary": "GMOインターネットは、不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」の全Webサーバーを12月20日午後3時半ごろに再開しました。一部サイトでは表示や動作の不具合が残り、同社が個別に対応しています。復旧したデータにバックアップ後の更新が反映されていない場合があります。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
+      "updatedAt": "2026-12-20T16:00:00+09:00",
+      "articleCount": 9
+    },
+    {
       "id": "security-docs-revision",
       "title": "安保3文書の改定と非核三原則をめぐる議論",
       "summary": "政府は18日、安全保障関連3文書を閣議決定し、2027年度からの5年間の防衛費を約66兆3000億円としました。非核三原則は堅持すると記載しました。中国外務省は改定が専守防衛から逸脱しているとして抗議し、米国務省は19日、日米同盟を強化する「前向きな一歩」だと歓迎する声明を出しました。",
@@ -5657,14 +5706,6 @@
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
       "updatedAt": "2026-12-19T22:03:00+09:00",
       "articleCount": 2
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午後10時時点の復旧進捗は95％で、再開後も一部のサイトで続く表示不具合に対応しています。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-19T22:00:00+09:00",
-      "articleCount": 8
     },
     {
       "id": "gsdf-matsumoto-private-training",
