@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T23:45:00+09:00",
+  "updatedAt": "2026-12-21T00:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-0040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T00:40:00+09:00",
+      "markets": "日曜日のため国内市場は休場です。週明け21日に取引が始まります。",
+      "highlight": "イラク南部バスラ港でタンカー2隻に無人機攻撃",
+      "articles": [
+        {
+          "title": "イラク南部バスラ港でタンカー2隻に無人機攻撃　イラク当局「死傷者なし」",
+          "summary": "イラク南部バスラの港で20日、船から船へ原油を積み替える海域にいた石油タンカー2隻が無人機による攻撃を受けました。イラク軍最高司令官の事務所に属する治安メディアセルによると、日本時間20日午後7時55分ごろ、所属不明の無人機がマーシャル諸島船籍のタンカー「SHT2」の煙突に当たって海に落ち、近くに停泊していたパナマ船籍の「OPHELIA1」にも破片が落ちました。同セルは、死傷者や物的な損害は報告されていないとしています。\n\n英国海事貿易オペレーション（UKMTO）は、バスラ県ファオの南22.5海里でタンカーが正体不明の飛翔体に当たり損傷したと発表しましたが、同じ事案かどうかは分かっていません。バスラ沖では15日と16日にも無人機がタンカーを狙う攻撃があり、バスラ石油ターミナルはイラク産原油の輸出の大半を担っています。当局が調べており、付近を通る船舶には注意して航行するよう呼びかけています。",
+          "sources": [
+            {
+              "name": "The Star（ロイター）",
+              "url": "https://www.thestar.com.my/news/world/2026/12/20/two-oil-tankers-struck-by-drone-at-iraq039s-basra-ports-say-sources"
+            },
+            {
+              "name": "アナドル通信",
+              "url": "https://www.aa.com.tr/en/middle-east/oil-tanker-targeted-by-unidentified-drone-in-iraqi-territorial-waters/4165242"
+            },
+            {
+              "name": "Shafaq News",
+              "url": "https://shafaq.com/en/Security/Two-foreign-tankers-attacked-by-drones-off-Iraq-s-Basra"
+            }
+          ],
+          "publishedAt": "2026-12-20T22:14:00+09:00",
+          "topics": [
+            "energy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_7b3f2ff97d0c8ea50f8414587a7be335.jpg",
+          "id": "2026-12-21-0040-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-2345",
       "edition": "update",
@@ -5052,100 +5088,6 @@
           ],
           "importance": 1,
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/20231022_Rockstar_North.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-0030",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-18T00:30:00+09:00",
-      "markets": "NYダウは17日、続伸して始まり、午前9時45分時点で前日比約395ドル高の4万8311ドル台（共同）。",
-      "highlight": "モデルナとメルクのmRNAがんワクチン、膀胱がんの中間解析で再発抑制の兆し",
-      "articles": [
-        {
-          "id": "2026-12-18-0030-01",
-          "title": "モデルナとメルクのmRNAがんワクチン、膀胱がんの中間解析で再発抑制の兆し",
-          "summary": "米製薬大手メルクと米モデルナは17日、患者ごとに作る個別化mRNAがんワクチン「インティスメラン・オートジーン」を免疫治療薬キイトルーダと併用する膀胱がんの臨床試験（第2相、INTerpath-005）で、事前に計画した中間解析の結果が良好だったと発表しました。手術を受けた再発リスクの高い筋層浸潤性尿路上皮がんの患者210人を対象に、キイトルーダ単独と比べたもので、両社は無病生存期間が改善し、臨床開発を広げる基準を満たしたと説明しました。安全性はこれまでの試験と同様だったとしています。ロイター通信とSTATが報じました。\n\n具体的な有効性のデータは公表されていません。このワクチンは今年、皮膚がんの一種のメラノーマを対象にした大規模な試験で、キイトルーダとの併用により死亡や再発のリスクを42％下げる結果が出ています。発表を受け、17日の米株式市場の取引開始前にモデルナ株は22％、メルク株は4％上昇しました。両社はほかのがんへの開発拡大を進める方針です。",
-          "sources": [
-            {
-              "name": "ロイター（CP24）",
-              "url": "https://www.cp24.com/news/money/2026/12/17/moderna-and-merck-say-mid-stage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump/"
-            },
-            {
-              "name": "STAT",
-              "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
-            },
-            {
-              "name": "Fierce Biotech",
-              "url": "https://www.fiercebiotech.com/biotech/merck-moderna-hail-encouraging-step-mrna-vaccines-expansion-bladder-cancer"
-            }
-          ],
-          "publishedAt": "2026-12-17T22:40:00+09:00",
-          "topics": [
-            "health",
-            "stocks",
-            "us"
-          ],
-          "importance": 1,
-          "imageUrl": "https://www.cp24.com/resizer/v2/GARWW6UZX5GLQ2P2R7DDFTCBVE.jpg?smart=true&auth=34cda83cf8d1c0b75bd961f819d15394a6322b188ac4e58d9b379f77be309c99&width=1200&height=630"
-        },
-        {
-          "id": "2026-12-18-0030-02",
-          "title": "米新規失業保険申請、18万1000件に減少　1969年以来の低水準",
-          "summary": "米労働省が17日発表した12日までの1週間の新規失業保険申請件数（季節調整済み）は、前の週から1万4000件減って18万1000件でした。ロイター通信がまとめた市場予想（19万5000件）を下回り、1969年以来、57年余りぶりの低い水準です。4週間の平均は18万7000件でした。失業保険を受け取り続けている人の数は、5日までの1週間で3万件増えて168万3000件でした。\n\nロイター通信によると、少なくとも17州で失業保険のシステムがサイバー攻撃を受け、一部の州が申請窓口のサイトを一時止めたため、申請件数の減少が大きく出た可能性があります。労働省は監察官室とともに攻撃について刑事捜査を始めています。11月の雇用統計では非農業部門の就業者数が6000人減っていました。",
-          "sources": [
-            {
-              "name": "ロイター（WHTC）",
-              "url": "https://whtc.com/2026/12/17/us-weekly-jobless-claims-lowest-in-more-than-57-years/"
-            },
-            {
-              "name": "ANI（The Tribune）",
-              "url": "https://www.tribuneindia.com/news/business/us-initial-jobless-claims-fall-by-14000-to-181000-in-week-ended-december-12"
-            }
-          ],
-          "publishedAt": "2026-12-17T22:30:00+09:00",
-          "topics": [
-            "us"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-0000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "markets": "",
-      "highlight": "米上院、AI半導体の対中輸出管理を検証　ラトニック商務長官が公聴会で証言",
-      "articles": [
-        {
-          "id": "2026-12-18-0000-01",
-          "title": "米上院、AI半導体の対中輸出管理を検証　ラトニック商務長官が公聴会で証言",
-          "summary": "米上院銀行委員会は17日、先端AI半導体の対中輸出を巡り、商務省が規制をどう運用してきたかを検証する公聴会を開いた。共和党のティム・スコット委員長は、規制対象のエヌビディア製半導体が中国側に渡った疑いについて、商務省がいつ把握したのかをラトニック商務長官にただした。民主党のエリザベス・ウォーレン議員は、輸出許可の判断や違反への対応を批判した。\n\nラトニック氏は、現政権は前政権より厳しく規制を執行してきたと反論し、輸出許可は関係省庁で審査したと説明した。公聴会で問われたのは既存規制の執行で、委員会が新たな輸出規制を決めたわけではない。\n\n資料写真：米商務長官の公式肖像（2025年、米商務省、パブリックドメイン、加工なし）",
-          "sources": [
-            {
-              "name": "米上院銀行委員会（公聴会）",
-              "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
-            },
-            {
-              "name": "TIME",
-              "url": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真）",
-              "url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T14:42:51Z",
-          "topics": [
-            "ai",
-            "tech",
-            "semiconductors"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Howard_Lutnick_2025.jpg"
         }
       ]
     },
