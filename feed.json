@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T06:06:12+09:00",
+  "updatedAt": "2026-12-21T06:37:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-0637",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T06:37:00+09:00",
+      "markets": "週明けの東京市場はこのあと午前9時に取引が始まります。",
+      "highlight": "大相撲初場所の番付発表、旭富士が年6場所制以降で最速の新入幕",
+      "articles": [
+        {
+          "title": "大相撲初場所の番付発表　旭富士が年6場所制以降で最速の新入幕、朝乃山は関脇に復帰",
+          "summary": "日本相撲協会は21日、来年1月10日に東京・両国国技館で初日を迎える大相撲初場所の番付を発表しました。モンゴル出身で24歳の旭富士が初土俵から所要7場所で新入幕を果たしました。年6場所制になった1958年以降、幕下付け出しを除いて最速の昇進です。愛媛県出身の風賢央も新入幕で、同県出身の新入幕は1996年初場所の玉春日以来です。\n\n元大関の朝乃山は32場所ぶりに関脇に復帰し、若元春は小結に戻りました。北の若は、第52代横綱の名を受け継ぐ「北の富士」に改名しました。初場所では横綱の大の里が3場所連続の優勝を目指し、大関の安青錦は2度目のかど番で臨みます。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94437"
+            },
+            {
+              "name": "東スポWEB",
+              "url": "https://www.tokyo-sports.co.jp/articles/-/413909"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://www.daily.co.jp/general/2026/12/21/0021157525.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-21T06:00:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94437/20261220de94437_E0000293231_1_l.jpg",
+          "id": "2026-12-21-0637-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-0606",
       "edition": "update",
@@ -4727,41 +4762,6 @@
           ],
           "importance": 2,
           "storyId": "markets-ai-funding-fed-hikes"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-0630",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-18T06:30:00+09:00",
-      "highlight": "米マイクロン、9〜11月期の売上高は前年の約4.7倍の636億ドル　自社株買い枠を360億ドル追加",
-      "articles": [
-        {
-          "id": "2026-12-18-0630-01",
-          "title": "米マイクロン、9〜11月期の売上高は前年の約4.7倍の636億ドル　自社株買い枠を360億ドル追加",
-          "summary": "米半導体メモリー大手のマイクロン・テクノロジーは17日（日本時間18日朝）、2027年度第1四半期（9〜11月）の決算を発表しました。売上高は636億1000万ドルで、前年同期の136億4000万ドルから大きく伸び、純利益は472億1000万ドル、調整後の1株利益は39.93ドルでした。AP通信によると、売上高・1株利益ともに市場予想（売上高623億9000万ドル、1株利益38.47ドル）を上回りました。\n\n会社は12〜2月期の売上高を680億ドル前後（上下15億ドル）、粗利益率を約87％と見込み、自社株買いの枠を360億ドル追加すると発表しました。サンジェイ・メロトラCEOは「第2四半期も過去最高を見込む」としています。株価は17日の通常取引で7.5％上がった後、時間外取引では4％近く下がったと、TipRanksが報じました。",
-          "sources": [
-            {
-              "name": "マイクロン（決算発表、GlobeNewswire配信）",
-              "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
-            },
-            {
-              "name": "AP（ヤフー・ファイナンス）",
-              "url": "https://finance.yahoo.com/markets/stocks/articles/micron-fiscal-q1-earnings-snapshot-211549568.html"
-            },
-            {
-              "name": "TipRanks",
-              "url": "https://www.tipranks.com/news/why-micron-stock-suddenly-tumbled-after-hours-and-what-wall-street-sees-next"
-            }
-          ],
-          "publishedAt": "2026-12-18T06:01:00+09:00",
-          "topics": [
-            "semiconductors",
-            "stocks",
-            "ai"
-          ],
-          "importance": 2
         }
       ]
     },
