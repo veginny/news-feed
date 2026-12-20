@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T02:38:00+09:00",
+  "updatedAt": "2026-12-21T03:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,37 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-0340",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T03:40:00+09:00",
+      "markets": "週末のため国内市場は休場です。東京市場は21日朝から週明けの取引が始まります。",
+      "highlight": "プレミアリーグ、アーセナルがマンチェスター・ユナイテッドに3－2　マンUは最下位でクリスマスへ",
+      "articles": [
+        {
+          "title": "プレミアリーグ、アーセナルがマンチェスター・ユナイテッドに3－2　マンUは最下位でクリスマスへ",
+          "summary": "サッカーのイングランド・プレミアリーグは20日（日本時間21日未明）、第16節の試合があり、首位のアーセナルが本拠地でマンチェスター・ユナイテッドを3－2で破りました。アーセナルは前半7分にツォリス選手の公式戦初ゴールで先制し、32分にインカピエ選手が加点、後半4分にはハヴァーツ選手が3点目を決めました。マンチェスター・ユナイテッドは前半追加時間にブルーノ・フェルナンデス選手がPKを決め、後半にも同選手がこの日2点目を挙げましたが、及びませんでした。\n\nESPNによると、アーセナルはこの勝利で2位との勝ち点差を6に戻しました。敗れたマンチェスター・ユナイテッドは単独最下位となり、クリスマスをリーグ最下位で迎えるのは1936－37年シーズン以来です。",
+          "sources": [
+            {
+              "name": "サッカーキング",
+              "url": "https://www.soccer-king.jp/news/world/eng/20261221/2240355.html"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united"
+            }
+          ],
+          "publishedAt": "2026-12-21T03:24:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.soccer-king.jp/wp-content/uploads/2026/12/GettyImages-2310876490.jpg",
+          "id": "2026-12-21-0340-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-0238",
       "edition": "update",
@@ -4846,96 +4877,6 @@
           ],
           "importance": 1,
           "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/ART002-E-9018.JPG"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-0330",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-18T03:30:00+09:00",
-      "highlight": "アクセンチュア、9〜11月期は4％増収の194億ドル　通期の売上高見通しは据え置き",
-      "articles": [
-        {
-          "id": "2026-12-18-0330-01",
-          "title": "アクセンチュア、9〜11月期は4％増収の194億ドル　通期の売上高見通しは据え置き",
-          "summary": "米コンサルティング大手アクセンチュアは17日、2026年9〜11月期（2027年8月期の第1四半期）の決算を発表しました。売上高は前年同期比4％増（現地通貨ベースでは5％増）の194億4000万ドル、新規受注額は2％増の215億ドルでした。1株利益は4.06ドルで、15％増えました。\n\n通期の売上高見通しは、現地通貨ベースで3〜6％増のまま据え置きました。1株利益の見通しは為替の影響を織り込んで14.11〜14.53ドルとし、為替の影響を除いた範囲は変えていません。ジュリー・スウィート最高経営責任者（CEO）は「AIが生み出す新たな機会を取り込んでいる」と述べました。米メディアのQuartzは、市場予想を上回る決算だったと報じています。",
-          "sources": [
-            {
-              "name": "アクセンチュア（決算発表）",
-              "url": "https://investor.accenture.com/~/media/Files/A/accenture-v4/investors/earnings-reports/2027/q1-fy27-accenture-earnings-news-release.pdf"
-            },
-            {
-              "name": "Quartz",
-              "url": "https://qz.com/accenture-earnings-beat-revenue-bookings-climb-121726"
-            }
-          ],
-          "publishedAt": "2026-12-17T21:33:16+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 1,
-          "imageUrl": "https://qz.com/cdn-cgi/image/width=1200,height=630,fit=cover,quality=85,format=auto/https://assets.qz.com/media/Accenture-logo-121726-1200x630.jpg"
-        },
-        {
-          "id": "2026-12-18-0330-02",
-          "title": "ドイツ、トラック搭載型のパトリオット射撃ユニットを発注　レイセオンが19億ドルで受注",
-          "summary": "米防衛大手RTX傘下のレイセオンは17日、ドイツ向けにトラックに載せたパトリオット防空システムの射撃ユニットを製造する19億ドルの契約を受注したと発表しました。ドイツの現在の構成をもとに、ウクライナでの教訓を反映して展開や配置換えを速くするほか、発射機やレーダー、交戦管制装置の電源も新しくします。設計や主要部品、最終組み立てには欧州の企業が加わります。ユニットの数や納入時期は明らかにしていません。\n\nロイター通信によると、北大西洋条約機構（NATO）の調達機関は今週、レイセオンとMBDAドイツの合弁会社に、ドイツ、オランダ、スペイン、スウェーデン向けのパトリオット迎撃ミサイルを24億2000万ユーロで発注しています。防衛専門メディアのディフェンス・ポストは、ドイツ連邦議会の予算委員会が、総額207億ユーロの装備調達の一部としてパトリオットの新しい運搬車両を承認していたと伝えました。",
-          "sources": [
-            {
-              "name": "レイセオン（公式発表）",
-              "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html"
-            },
-            {
-              "name": "ロイター（KELO）",
-              "url": "https://kelo.com/2026/12/17/rtxs-raytheon-to-make-patriot-fire-units-for-germany-in-1-9-billion-deal/"
-            },
-            {
-              "name": "ディフェンス・ポスト",
-              "url": "https://thedefensepost.com/2026/12/17/raytheon-patriot-fire-units-germany/"
-            }
-          ],
-          "publishedAt": "2026-12-17T23:00:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-0304",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-18T03:04:40+09:00",
-      "markets": "",
-      "highlight": "米控訴裁、AWSの特許訴訟で5億2500万ドルの賠償を取り消し　地裁に差し戻し",
-      "articles": [
-        {
-          "id": "2026-12-18-0304-01",
-          "title": "米控訴裁、AWSの特許訴訟で5億2500万ドルの賠償を取り消し　地裁に差し戻し",
-          "summary": "米連邦巡回区控訴裁判所は17日、クラウドのデータ保存技術を巡る特許訴訟で、アマゾン・ウェブ・サービス（AWS）に対する5億2500万ドルの賠償を取り消した。イリノイ州の連邦地裁では2024年、陪審がAWSによるKoveの特許侵害を認定していた。Koveは、AWSのストレージ「Amazon S3」やデータベース「DynamoDB」などが自社の特許を侵害したと主張していた。\n\n控訴裁は争点となった特許の請求項が抽象的な考え方に向けられていると判断したが、特許による保護が認められるかの最終判断は地裁に委ねた。控訴裁は、特許が有効と判断されて賠償が争点として残る場合、賠償額を審理し直すよう命じた。\n\n資料写真：シアトルのアマゾン本社施設（2018年、Andy Li／CC0、加工なし）",
-          "sources": [
-            {
-              "name": "米連邦巡回区控訴裁判所（判決文）",
-              "url": "https://www.cafc.uscourts.gov/opinions-orders/24-2350.OPINION.12-17-2026_2802051.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-2026-12-17/"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真・ライセンス）",
-              "url": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_2018.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T15:29:11Z",
-          "topics": [
-            "tech",
-            "software"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Amazon_Spheres_2018.jpg"
         }
       ]
     },
