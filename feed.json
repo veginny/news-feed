@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T17:42:00+09:00",
+  "updatedAt": "2026-12-20T18:20:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,76 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-1820",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T18:20:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
+      "highlight": "東京の都心で初雪、平年より14日早く　21日朝にかけ関東で大雪のおそれ",
+      "articles": [
+        {
+          "id": "2026-12-20-1820-01",
+          "title": "東京の都心で初雪、平年より14日早く　21日朝にかけ関東で大雪のおそれ",
+          "summary": "東京管区気象台は20日午後5時32分、東京の都心で初雪を観測したと発表しました。平年より14日、昨シーズンより13日早い初雪です。テレビ朝日によると、都心は日中は雨でしたが、夕方に気温が2℃台まで下がって雪に変わりました。\n\n南岸低気圧と上空の強い寒気の影響で、関東甲信では21日朝にかけて広い範囲で警報級の大雪となるおそれがあります。テレビ朝日によると、21日夕方までの降雪量は多い所で東京23区5センチ、箱根や東京多摩地方、秩父で20センチと予想され、都心で12月に1センチ以上積もれば22年ぶりになります。大雪や路面の凍結による事故、21日朝の交通への影響に注意が必要です。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94647"
+            },
+            {
+              "name": "Yahoo!ニュース（ANN）",
+              "url": "https://news.yahoo.co.jp/articles/e819f4544c2b8f06dcb073d31ca4a1d0969071cb"
+            }
+          ],
+          "publishedAt": "2026-12-20T17:54:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-20-1820-02",
+          "title": "島根・浜田市沖で釣り中の父子が海に転落　救助された子どもは心肺停止",
+          "summary": "20日午後、島根県浜田市の沖合で、釣りをしていた父親と子どもが海に転落しました。共同通信によると、午後2時半ごろに「夫と息子が海で釣りをしていて、息子が海に落ちた」と女性から110番があり、2人は約2時間後に海中から救助されて県内の病院に運ばれました。地元消防によると、子どもは心肺停止の状態だということです。\n\nBSS山陰放送によると、父親は54歳、子どもは11歳で、2人とも救命胴衣を着けて浜田市沖の日本海を漂流していたところを、島根県の防災ヘリと海上保安部のヘリが救助しました。浜田海上保安部などが当時の状況を調べています。",
+          "sources": [
+            {
+              "name": "Yahoo!ニュース（共同）",
+              "url": "https://news.yahoo.co.jp/articles/65aa772bddf4af4ebd90b447364f376de8963b46"
+            },
+            {
+              "name": "Yahoo!ニュース（BSS山陰放送）",
+              "url": "https://news.yahoo.co.jp/articles/d614f4dffab59541a2cc3c3bb1dd011ab45c0d93"
+            }
+          ],
+          "publishedAt": "2026-12-20T17:33:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-20-1820-03",
+          "title": "カブス移籍の伊藤大海投手、エスコンで公開記者会見　「自分の夢にうそをつきたくなかった」",
+          "summary": "プロ野球・日本ハムから米大リーグ・カブスに移籍する伊藤大海投手（29）が20日、北海道北広島市のエスコンフィールド北海道で公開記者会見を開きました。無料で開放されたスタンドには多くのファンが集まりました。伊藤投手は「自分の夢にうそをつきたくなかった」と話し、優勝せずに夢に向かってよいのか葛藤があったとしたうえで、「挑戦し続けることをやめない姿を息子に見せ続けていきたい」と涙ながらに語りました。\n\n伊藤投手は北海道鹿部町出身で、1年目の2021年に10勝を挙げ、24年と25年には最多勝を獲得しました。会見では新庄剛志監督から「3、4年楽しんでファイターズに帰ってこい」とのビデオメッセージが流れ、伊藤投手は最後にマウンドから1球を投じました。日本ハムでは過去にダルビッシュ投手と大谷選手も大リーグ挑戦の際に同様の会見を開いています。",
+          "sources": [
+            {
+              "name": "Yahoo!ニュース（スポーツ報知）",
+              "url": "https://news.yahoo.co.jp/articles/47e98ee0c81fe5dc1888654660c2981956798e78"
+            },
+            {
+              "name": "Yahoo!ニュース（毎日新聞）",
+              "url": "https://news.yahoo.co.jp/articles/e8d65864265def19bc47a4a330144e5b1fc05dcc"
+            }
+          ],
+          "publishedAt": "2026-12-20T12:26:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-20-1742",
       "edition": "update",
@@ -5422,43 +5492,6 @@
       ]
     },
     {
-      "id": "2026-12-17-1804",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T18:04:33+09:00",
-      "markets": "",
-      "highlight": "お名前.comとConoHa WING、Web表示の復旧は18時時点で20％",
-      "articles": [
-        {
-          "id": "2026-12-17-1804-01",
-          "importance": 1,
-          "title": "お名前.comとConoHa WING、Web表示の復旧は18時時点で20％",
-          "summary": "GMOインターネットは17日18時時点で、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が20％に達したと発表した。14時時点の10％から10ポイント進んだが、両サービスの全サーバーが再開する時期はまだ示していない。\n\n不正アクセスを受けて停止していたWeb表示は17日8時から順次再開している。再開後も正常に表示されないサイトが一部あり、同社は対応を続けている。サーバーが再開した利用者には個別にメールで知らせ、次の進捗は同日22時に報告する予定だ。\n\n資料写真：GMOインターネットグループ本社が入るセルリアンタワー（2023年撮影、Syced／CC0 1.0、加工なし）。",
-          "publishedAt": "2026-12-17T18:00:00+09:00",
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "sources": [
-            {
-              "name": "GMOインターネット（18時の定期報告）",
-              "url": "https://internet.gmo/info/news/6"
-            },
-            {
-              "name": "ConoHa WING（サービス再開案内）",
-              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
-            },
-            {
-              "name": "資料写真・ライセンス",
-              "url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5723,14 +5756,6 @@
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Berlaymont-Building-1.Jpg",
       "articleCount": 1,
       "updatedAt": "2026-12-17T20:13:22+09:00"
-    },
-    {
-      "id": "consumption-tax-cut",
-      "title": "消費税減税法と国会会期延長",
-      "summary": "飲食料品の消費税率を8％から1％に下げる法律が14日に成立し、2027年4月から2年間実施されます。片山財務相は同日、補助金や基金などの見直しで1兆円を超える財源を確保できるとの見通しを示しました。\n\nカバー：国会議事堂の資料写真（Daderot、CC0）。",
-      "updatedAt": "2026-12-17T16:10:00+09:00",
-      "articleCount": 1,
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG/960px-National_Diet_Building_-_Tokyo%2C_Japan_-_DSC06736.JPG"
     }
   ]
 }
