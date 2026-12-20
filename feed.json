@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T04:38:00+09:00",
+  "updatedAt": "2026-12-21T06:06:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,46 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-0606",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T06:06:12+09:00",
+      "markets": "",
+      "highlight": "スペースX、スターシップの第16回飛行を延期　地上設備で推進剤漏れの疑い",
+      "articles": [
+        {
+          "id": "2026-12-21-0606-01",
+          "title": "スペースX、スターシップの第16回飛行を延期　地上設備で推進剤漏れの疑い",
+          "summary": "米スペースXは日本時間21日朝、テキサス州の拠点スターベースで予定していた大型ロケット「スターシップ」の第16回飛行試験を、打ち上げ前に取りやめました。同社の広報担当者は中継で、発射場の地上設備で推進剤が漏れたとみられると説明しました。次の打ち上げ機会は早ければ日本時間22日午前6時です。\n\n今回の飛行では、衛星インターネット「スターリンク」の新型衛星24基を軌道に投入し、ロケットの第1段と上段を同じ飛行で回収する初の試みを予定しています。写真は2023年に撮影されたスターシップの資料写真です。",
+          "sources": [
+            {
+              "name": "Space.com",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt"
+            },
+            {
+              "name": "SpaceX",
+              "url": "https://www.spacex.com/launches/starship-flight-16/"
+            },
+            {
+              "name": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
+            }
+          ],
+          "publishedAt": "2026-12-21T05:57:09+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
+          "imageCredit": {
+            "author": "SpaceX",
+            "license": "Public domain",
+            "sourceUrl": "https://www.planetary.org/space-images/starship-prior-to-first-integrated-test-flight"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-21-0438",
       "edition": "update",
@@ -4722,105 +4762,6 @@
             "ai"
           ],
           "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-0530",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-18T05:30:00+09:00",
-      "highlight": "米上院も拒否権を覆し、エプスタイン文書法が成立",
-      "articles": [
-        {
-          "id": "2026-12-18-0530-01",
-          "title": "米上院も拒否権を覆し、エプスタイン文書法が成立　トランプ氏2期目で初",
-          "summary": "米上院は17日（日本時間18日未明）、トランプ大統領が拒否権を行使したエプスタイン関連文書の追加公開を求める法案について、98対1で拒否権を覆しました。下院も同じ日に415対5で覆しており、法案は成立しました。トランプ氏の2期目で議会が拒否権を覆したのは初めてだと、AP通信が報じました。反対したのはタバービル上院議員（共和党）だけでした。\n\n法律は、州の司法長官や被害者、議員が司法省を相手に文書の公開を求めて提訴できるようにし、黒塗りの理由を一つずつ示すよう求めます。記録を隠したり壊したりした当局者には刑事罰の可能性もあります。トランプ氏は拒否権を行使した際、「昔のニュース」だとしていました。ブランシュ司法長官は、法律の一部は憲法に反すると考えており、その部分は法廷で争い、従わない考えを示したと、AP通信が伝えています。",
-          "sources": [
-            {
-              "name": "PBSニュースアワー（AP）",
-              "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto"
-            },
-            {
-              "name": "フォックス・ニュース",
-              "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote"
-            },
-            {
-              "name": "ABCニュース",
-              "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
-            }
-          ],
-          "publishedAt": "2026-12-18T04:03:00+09:00",
-          "topics": [
-            "politics",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-17T125811Z_2038321029_RC2O9PAUZ89X_RTRMADP_3_USA-TRUMP-EPSTEIN-1024x681.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-18-0502",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-18T05:02:48+09:00",
-      "markets": "",
-      "highlight": "Claude、他アプリへの音声入力をベータ提供　スマホではリアルタイム通訳も",
-      "articles": [
-        {
-          "id": "2026-12-18-0502-01",
-          "title": "Claude、他アプリへの音声入力をベータ提供　スマホではリアルタイム通訳も",
-          "summary": "米アンソロピックは17日、デスクトップ版Claudeで、メールやブラウザーなど他のアプリに話した内容を直接入力できる「quick write」のベータ提供を始めた。Mac、Windows、Linuxで、入力欄を選んでショートカットを押しながら話すと文字が入る。無料プランでも使えるが、Team・Enterpriseプランやパスワード欄、ターミナルには対応しない。\n\niPhoneとAndroidのClaudeアプリでは、1台のスマートフォンを使って異なる言語を話す2人の会話を音声で通訳する機能もベータで提供する。通訳は音声モードが対応する50言語で使え、対象はPro、Max、Ultraの利用者に限られる。\n\n資料写真：アンソロピックのダリオ・アモデイCEO（2023年、Kimberly White/Getty Images for TechCrunch／CC BY 2.0、加工なし）",
-          "sources": [
-            {
-              "name": "Claude by Anthropic（公式発表）",
-              "url": "https://claude.com/resources/articles/talk-instead-of-type"
-            },
-            {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真・ライセンス）",
-              "url": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T18:12:25Z",
-          "topics": [
-            "ai",
-            "tech",
-            "software"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Dario_Amodei_at_TechCrunch_Disrupt_2023_02.jpg"
-        },
-        {
-          "id": "2026-12-18-0502-02",
-          "title": "Meta、音声対話AI「Muse Realtime Voice」を開発者に公開　日本語など11言語",
-          "summary": "米メタは17日、自社のAIサービス「Muse」で使う音声対話モデル「Muse Realtime Voice」を、開発者向けのMeta Model APIで提供し始めた。音声を受け取って音声で応答するモデルで、日本語を含む11言語と200種類を超える声に対応する。利用者は会話の途中で言語を切り替えられる。\n\n開発者は自社アプリに音声対話を組み込み、情報検索などの処理を既存のAIエージェントに任せられる。料金は接続時間1分あたり0.02ドルで、別のモデルに推論を任せた場合は、その利用分が加算される。\n\n資料写真：米カリフォルニア州メンローパークのメタ本社（2022年、LPS.1／CC0、加工なし）",
-          "sources": [
-            {
-              "name": "Meta for Developers（公式発表）",
-              "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice?project_id=1775916636764246"
-            },
-            {
-              "name": "The New Stack",
-              "url": "https://thenewstack.io/meta-muse-realtime-voice/"
-            },
-            {
-              "name": "Wikimedia Commons（資料写真・ライセンス）",
-              "url": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
-            }
-          ],
-          "publishedAt": "2026-12-17T18:00:00Z",
-          "topics": [
-            "ai",
-            "tech",
-            "software"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
         }
       ]
     },
