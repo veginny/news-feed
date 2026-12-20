@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T20:38:00+09:00",
+  "updatedAt": "2026-12-20T21:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,37 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-2145",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T21:45:00+09:00",
+      "markets": "日曜日のため国内市場は休場です。",
+      "highlight": "甲子園ボウル、立命館大が関西学院大を17－10で破り3連覇　22年ぶり2度目",
+      "articles": [
+        {
+          "title": "甲子園ボウル、立命館大が関西学院大を17－10で破り3連覇　22年ぶり2度目",
+          "summary": "アメリカンフットボールの全日本大学選手権決勝「甲子園ボウル」が20日、兵庫県西宮市の甲子園球場で行われ、立命館大が関西学院大を17対10で破って3年連続11回目の優勝を果たしました。立命館大の3連覇は2002年から2004年にかけて以来、22年ぶり2度目です。\n\n試合は第1クオーターに、立命館大のQB安藤謙太選手がWR林俊成選手への50ヤード、WR大槻真聖選手への28ヤードのタッチダウンパスを決めて14対0とリードしました。第3クオーターは両チームがフィールドゴールを決め、第4クオーターに7点差まで追い上げられましたが、DB山本依武希選手のインターセプトで関西学院大の反撃をしのぎました。両校は昨年に続いて関西勢どうしの対戦で、今季の関西学生リーグ戦では関西学院大が24対3で勝っていました。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94697"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://www.daily.co.jp/general/2026/12/20/0021155734.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-20T20:45:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94697/20261220de94697_E0000294186_1_l.jpg",
+          "id": "2026-12-20-2145-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-2038",
       "edition": "update",
@@ -5228,122 +5259,6 @@
       ]
     },
     {
-      "id": "2026-12-17-2130",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T21:30:00+09:00",
-      "markets": "英中銀（イングランド銀行）は政策金利を4.0％に据え置きました。",
-      "highlight": "英中銀、政策金利を4％に据え置き　5対4の僅差、2月の利上げに含み",
-      "articles": [
-        {
-          "id": "2026-12-17-2130-01",
-          "title": "英中銀、政策金利を4％に据え置き　5対4の僅差、2月の利上げに含み",
-          "summary": "英国の中央銀行イングランド銀行は17日（日本時間同日夜）、政策金利を4.0％に据え置くと発表しました。金融政策委員会の採決は5対4で、4人は0.25％の利上げを主張しました。ベイリー総裁は「僅差の判断だった」と述べ、中東情勢を受けた物価上昇の見通しについて、来年半ばに約4％まで上がる可能性があるとの見方を示しました。11月の見通しでは約5％としていました。\n\n英国の11月の消費者物価上昇率は前年比3.6％で、目標の2％を大きく上回っています。英中銀は11月に3年3カ月ぶりの利上げに踏み切っており、議事要旨では、賃金や価格設定の動向しだいで早ければ2月にも追加利上げがありうるとしました。市場では連続利上げを予想する見方もありました（共同、PA通信）。",
-          "sources": [
-            {
-              "name": "共同通信（OANDA）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026121701002176/"
-            },
-            {
-              "name": "PA通信（Rutland Times）",
-              "url": "https://www.rutland-times.co.uk/national/bank-of-england-holds-interest-rates-at-4-but-warns-another-hike-possible-175677/"
-            }
-          ],
-          "publishedAt": "2026-12-17T21:00:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://www.rutland-times.co.uk/_media/img/SPA1IT8UKX09XKQZDSFC.jpg"
-        },
-        {
-          "id": "2026-12-17-2130-02",
-          "title": "インド東部の炭鉱爆発、死者33人に　坑内で新たに15人の遺体を確認",
-          "summary": "インド東部西ベンガル州クルティのチナクリ第3炭鉱で13日夜に起きた爆発で、救助隊が坑内で新たに15人の遺体を確認し、死者は33人になりました。救助活動は5日目に入り、なお数十人が地下に取り残されているとみられると、デカン・ヘラルド紙とPTI通信が17日に報じました。\n\n警察は、鉱山を運営する民間会社の関係者2人に続き、17日に3人目を逮捕しました。警察への告発状には会社の所有者を含む7人の名前があり、ほかの人の行方を捜しています。",
-          "sources": [
-            {
-              "name": "Deccan Herald",
-              "url": "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-15-more-bodies-found-death-toll-rises-to-33-as-rescue-ops-enter-fifth-day-4257588"
-            },
-            {
-              "name": "Deccan Chronicle（PTI）",
-              "url": "https://www.deccanchronicle.com/nation/current-affairs/bengal-coal-mine-blast-death-toll-rises-to-33-third-accused-arrested-2014756"
-            }
-          ],
-          "publishedAt": "2026-12-17T14:53:00+09:00",
-          "topics": [
-            "disaster",
-            "energy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://media.assettype.com/deccanherald%2F2026-12-17%2F3uwrb6ng%2Ffile88xhdji712qjx58zssf.jpg?rect=0%2C45%2C1200%2C630&w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-2104",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T21:04:55+09:00",
-      "markets": "",
-      "highlight": "EU、TikTokに過去最大の19億1000万ユーロ制裁金　依存を招く設計の変更命じる",
-      "articles": [
-        {
-          "id": "2026-12-17-2104-01",
-          "importance": 1,
-          "title": "EU、TikTokに過去最大の19億1000万ユーロ制裁金　依存を招く設計の変更命じる",
-          "summary": "欧州委員会は17日、動画投稿アプリ「TikTok」の設計がデジタルサービス法（DSA）に違反するとして、19億1000万ユーロの制裁金を科した。DSAに基づく制裁金としてはこれまでで最大で、欧州委は無限スクロールや自動再生などが利用をやめにくくし、特に未成年者らへのリスクを抑える対策が不十分だったと判断した。\n\n欧州委は無限スクロールの無効化や、利用中に休憩を促す実効性のある仕組みなどを求め、TikTokに2027年5月までの対応計画提出を命じた。TikTokは懸念に対処する提案をしたのに欧州委が受け入れなかったと反論し、EUの裁判所で争う方針を示した。\n\n資料写真：欧州委員会本部ベルレモンの入口（2011年撮影、Matthias v.d. Elbe／CC BY-SA 3.0、加工なし）。",
-          "publishedAt": "2026-12-17T20:13:22+09:00",
-          "topics": [
-            "tech",
-            "software"
-          ],
-          "storyId": "eu-tiktok-dsa-design-dec-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Berlaymont-Building-1.Jpg",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/"
-            },
-            {
-              "name": "資料写真・ライセンス",
-              "url": "https://commons.wikimedia.org/wiki/File:Berlaymont-Building-1.Jpg"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-17-2104-02",
-          "importance": 1,
-          "title": "ソニーなど音楽4社、インドでOpenAIの学習を巡る暫定判断の取り消し求める",
-          "summary": "ソニー、ワーナー、ユニバーサルの音楽各社とインドのT-Seriesが、OpenAIによる著作物のAI学習を巡る暫定判断について、取り消しを求める書面を裁判所に提出したとロイターが17日に報じた。デリー高裁は7月、通信社ANIの記事を学習に使うことは暫定段階では著作権法上の例外に当たり得ると判断し、ANIの差し止め申請を退けた。ANIは判断を不服として上訴している。\n\n音楽各社は、営利企業の学習にも例外を認めれば、楽曲の利用許諾事業や音楽家の収入に影響すると主張した。OpenAIはこれまで裁判所に、学習のための利用は私的なもので、公衆への配布を意図していないと説明している。ロイターによると、上訴審では2027年3月に審理が予定されている。\n\n資料写真：撮影当時にOpenAIの本社が入っていた米サンフランシスコの建物（2025年撮影、Coolcaesar／CC BY 4.0、加工なし）。",
-          "publishedAt": "2026-12-17T18:13:20+09:00",
-          "topics": [
-            "ai",
-            "tech"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
-          "sources": [
-            {
-              "name": "ロイター（音楽各社の提出書面を報道）",
-              "url": "https://www.reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17/"
-            },
-            {
-              "name": "デリー高裁（7月の暫定判断）",
-              "url": "https://delhihighcourt.nic.in/app/showFileJudgment/ABL24072026SC10282024_171649.pdf"
-            },
-            {
-              "name": "資料写真・ライセンス",
-              "url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5600,14 +5515,6 @@
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Sadamisaki_peninsula.JPG/960px-Sadamisaki_peninsula.JPG",
       "articleCount": 1,
       "updatedAt": "2026-12-18T12:19:00+09:00"
-    },
-    {
-      "id": "eu-tiktok-dsa-design-dec-2026",
-      "title": "TikTokへのEU制裁とアプリ設計見直し",
-      "summary": "欧州委員会はTikTokに、依存を招くと判断した設計を理由に19億1000万ユーロの制裁金を科し、2027年5月までに対応計画を提出するよう命じた。TikTokは判断を不服としてEUの裁判所で争う方針を示した。\n\n資料写真：ベルレモン（Matthias v.d. Elbe／CC BY-SA 3.0、加工なし）。出典・ライセンス：https://commons.wikimedia.org/wiki/File:Berlaymont-Building-1.Jpg",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Berlaymont-Building-1.Jpg",
-      "articleCount": 1,
-      "updatedAt": "2026-12-17T20:13:22+09:00"
     }
   ]
 }
