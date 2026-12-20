@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T15:16:00+09:00",
+  "updatedAt": "2026-12-20T16:03:08+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,38 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-1603",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T16:03:00+09:00",
+      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
+      "highlight": "関西財界の訪中団が北京へ出発　日中関係が冷え込む中、政府幹部との会談を調整",
+      "articles": [
+        {
+          "title": "関西財界の訪中団が北京へ出発　日中関係が冷え込む中、政府幹部との会談を調整",
+          "summary": "関西経済連合会など関西の経済界でつくる代表団が20日、中国・北京に向けて出発しました。NHKによると、一行は中国政府の幹部などと会談する方向で調整しており、悪化した状態が続く日中関係の改善への糸口を探れるかが焦点です。\n\n台湾の中央通信社が今月8日に伝えたところでは、関経連の松本正義会長が大阪での記者会見で、約80人の代表団が20日から22日まで北京を訪れると発表しました。関経連、関西経済同友会、大阪商工会議所のほか、京都・神戸の商工会議所の幹部も加わる予定で、規模は2024年の訪中団と同程度です。松本会長は「政経分離」の考えのもとで経済関係の発展に貢献したいとしていました。会談相手や訪問先は、発表の時点では決まっていませんでした。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94532"
+            },
+            {
+              "name": "華視新聞網（中央通信社）",
+              "url": "https://news.cts.com.tw/cna/international/202612/202612083109641.html"
+            }
+          ],
+          "publishedAt": "2026-12-20T11:08:00+09:00",
+          "topics": [
+            "china",
+            "diplomacy"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94532/20261220de94532_E0000293401_1_l.jpg",
+          "id": "2026-12-20-1603-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-1516",
       "edition": "update",
@@ -5476,88 +5508,6 @@
       ]
     },
     {
-      "id": "2026-12-17-1530",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T15:30:00+09:00",
-      "markets": "ドル／円は午後3時時点で1ドル＝162円台前半でもみ合い（ロイター）。",
-      "highlight": "トランプ米大統領、エプスタイン関連文書の追加公開を義務付ける法案に拒否権",
-      "articles": [
-        {
-          "id": "2026-12-17-1530-01",
-          "title": "トランプ米大統領、エプスタイン関連文書の追加公開を義務付ける法案に拒否権",
-          "summary": "トランプ米大統領は16日（米国時間）、少女買春などの罪で起訴され自殺した富豪ジェフリー・エプスタイン氏に関する司法省の資料の追加公開を義務付ける法案に拒否権を行使したと、ロイター通信とAP通信が報じました。法案は今月、上院が反対なしで、下院もほぼ全会一致で可決しており、日本時間17日午後2時の期限までに拒否権が行使されなければ自動的に成立する予定でした。トランプ氏は期限の数分前に拒否権を行使しました。\n\nトランプ氏は議会への声明で、法案は「明白に違憲」で、被害者に関する機微な情報を本人の同意なしに開示させるものだと説明しました。民主党のシューマー上院院内総務は拒否権を覆すと表明し、AP通信によると、下院は米東部時間17日朝に再可決の採決を予定しています。拒否権を覆すには上下両院でそれぞれ3分の2以上の賛成が必要です。AP通信によると、トランプ氏の拒否権行使は2025年1月の政権復帰後3回目です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343629"
-            },
-            {
-              "name": "KSAT（AP）",
-              "url": "https://www.ksat.com/news/politics/2026/12/17/trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
-            }
-          ],
-          "publishedAt": "2026-12-17T15:01:00+09:00",
-          "topics": [
-            "politics",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/3/1200x/img_43f99f6c35cc8bc7984317e9f69f060637609.jpg"
-        },
-        {
-          "id": "2026-12-17-1530-02",
-          "title": "米上院、中国車の販売を少なくとも2042年まで禁じる法案を全会一致で可決　下院で再採決へ",
-          "summary": "米上院は16日（米国時間）、中国の自動車メーカーの車を米国で輸入・販売・製造することを禁じる「コネクテッド車両安全法案」を全会一致で可決したと、ロイター通信とフォーブスが報じました。ロイターによると、禁止は少なくとも2042年まで続き、商務省は国家安全保障を理由に期間を延ばせます。\n\n上院は、中国の投資家の出資比率が一定以上の企業を対象とする基準を、2029年までは25％、その後は20％とする修正を加えました。ロイターによると、修正した法案は下院で改めて採決され、可決されればトランプ大統領に送られます。ホワイトハウスはコメントしておらず、トランプ氏は中国メーカーが米国内で車を生産することには反対しないとの考えを示してきました。中国はこの法案に強く反対しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343605"
-            },
-            {
-              "name": "Forbes",
-              "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/16/senate-passes-sweeping-ban-on-chinese-cars-ahead-of-house-vote/"
-            }
-          ],
-          "publishedAt": "2026-12-17T13:19:00+09:00",
-          "topics": [
-            "mobility",
-            "china",
-            "us",
-            "politics"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/4/1200x/img_34fa70162f65d89f649b2f37b4615f81152916.jpg"
-        },
-        {
-          "id": "2026-12-17-1530-03",
-          "title": "サウジ南部ジザンの発電所に攻撃、一部で停電　連合軍はフーシ派の発射と発表",
-          "summary": "サウジアラビア南部ジザンの発電所が16日（現地時間）に攻撃を受け、周辺の一部で電力の供給が止まったと、ロイター通信とアラブ・ニュースが報じました。サウジ主導の連合軍は、イエメンの親イラン武装組織フーシ派が発射体を撃ち込んだと発表しました。サウジのエネルギー省は、けが人はいないと説明しています。\n\nエネルギー省によると、影響を受けた利用者の大半は復旧し、残りも作業を続けています。連合軍の報道官は、攻撃には「対応する」とXに投稿しました。ロイターによると、フーシ派はサウジのエネルギー施設や空港などへの無人機・ミサイル攻撃を続けており、サウジ側もイエメン国内のフーシ派の拠点を攻撃しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343611"
-            },
-            {
-              "name": "Arab News（SPA）",
-              "url": "https://www.arabnews.com/saudi-arabia/no-injuries-after-houthis-fire-projectile-at-jazan-power-plant-3016765"
-            }
-          ],
-          "publishedAt": "2026-12-17T14:05:00+09:00",
-          "topics": [
-            "energy",
-            "security"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/8/1200x/img_088b407ff8a3d48ded74608990d63e3e50390.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5781,7 +5731,7 @@
       "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午後10時時点の復旧進捗は95％で、再開後も一部のサイトで続く表示不具合に対応しています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-19T22:00:00+09:00",
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "gsdf-matsumoto-private-training",
