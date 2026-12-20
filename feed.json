@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T10:40:30+09:00",
+  "updatedAt": "2026-12-20T11:01:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-20-1101",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-20T11:01:21+09:00",
+      "markets": "",
+      "highlight": "豪内務省、サイバー攻撃で一部のオンライン窓口を停止",
+      "articles": [
+        {
+          "id": "2026-12-20-1101-01",
+          "title": "豪内務省、サイバー攻撃で一部のオンライン窓口を停止",
+          "summary": "オーストラリア内務省は20日、サイバー攻撃の影響で、一部のオンライン申請フォームやポータルを停止したと明らかにしました。同省によると、影響は基幹業務に当たらない一部のサービスに限られ、停止は調査中の予防措置です。利用者が手続きを続けられるよう、可能な場合は代替手段を用意したとしています。\n\n同国ではこの数週間、政府機関や企業を狙ったサイバー攻撃が相次いでいます。小売大手のKmartとAldiも別々の被害を公表しましたが、内務省の事案との関連は明らかになっていません。",
+          "publishedAt": "2026-12-20T09:29:45+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ガーディアン",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Canberra_from_Mount_Ainslie_Lookout.jpg",
+          "imageCredit": {
+            "author": "Orion Kahza（資料写真：オーストラリアの首都キャンベラ、2020年撮影）",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canberra_from_Mount_Ainslie_Lookout.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-20-1040",
       "edition": "update",
@@ -5592,126 +5628,6 @@
       ]
     },
     {
-      "id": "2026-12-17-1100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T11:00:00+09:00",
-      "markets": "",
-      "highlight": "お名前.comとConoHa WING、停止していたWeb表示を順次再開",
-      "articles": [
-        {
-          "id": "2026-12-17-1100-01",
-          "importance": 1,
-          "title": "お名前.comとConoHa WING、停止していたWeb表示を順次再開",
-          "summary": "GMOインターネットは17日午前8時から、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示を順次再開した。第三者による不正アクセスを受け、両サービスは13日から停止していた。10時時点で全サーバーの復旧時刻は未定で、利用者にはサーバーごとに再開をメールで知らせる。\n\nメールの送受信は14日夜に再開済みで、利用者がサーバーに保存していた情報へのアクセスの有無は引き続き調査中という。次の進捗報告は17日14時を予定している。\n\n資料写真：GMOインターネットのグループ本社が入るセルリアンタワー（2023年撮影、Syced／CC0 1.0、加工なし）。",
-          "publishedAt": "2026-12-17T08:00:00+09:00",
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "sources": [
-            {
-              "name": "GMOインターネット（定期報告）",
-              "url": "https://internet.gmo/info/news/6"
-            },
-            {
-              "name": "ASCII.jp",
-              "url": "https://ascii.jp/elem/000/004/461/4461722/"
-            },
-            {
-              "name": "資料写真・ライセンス",
-              "url": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-            }
-          ],
-          "storyId": "gmo-hosting-outage-dec-2026"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-17-1045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-17T10:45:00+09:00",
-      "markets": "",
-      "highlight": "EUとインドがFTAに署名　約20年の交渉経て、2027年半ばの発効めざす",
-      "articles": [
-        {
-          "title": "EUとインドがFTAに署名　約20年の交渉経て、2027年半ばの発効めざす",
-          "summary": "欧州連合（EU）とインドは16日、ブリュッセルで開いた首脳会合で自由貿易協定（FTA）に署名しました。EU側はシェフチョビッチ欧州委員（通商担当）、インド側はゴヤル商工相が署名し、インドのモディ首相、フォンデアライエン欧州委員長、コスタ欧州理事会議長が立ち会いました。交渉は約20年にわたり断続的に続き、今年1月に妥結していました。協定は人口約20億人、世界のGDPの約25％を占める市場を対象とします。\n\n欧州委員会によると、インドは自動車、機械、化学品、医薬品、農産物などの輸入関税を引き下げます。EUとインドの財・サービスの貿易額はすでに年1800億ユーロを超えており、欧州委はEUの対インド輸出が2037年までに54％増えると見込んでいます。インドのアグラワル商務次官は、批准に3〜4カ月、実施にさらに1カ月かかるとの見通しを示しており、発効は2027年半ばごろになる見込みです。ロイターは、インドが今週、米国やカナダとの貿易協定交渉もまとめたと伝えています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343576"
-            },
-            {
-              "name": "Yahoo Finance（dpa）",
-              "url": "https://finance.yahoo.com/economy/policy/articles/eu-india-sign-free-trade-151832083.html"
-            },
-            {
-              "name": "欧州委員会",
-              "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838"
-            }
-          ],
-          "publishedAt": "2026-12-17T00:18:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/9/1200x/img_c9336b68897f9f6abed75d4da137d04157952.jpg",
-          "id": "2026-12-17-1045-01"
-        },
-        {
-          "title": "米国とコロンビア、相互貿易協定の交渉が実質合意　花や衣料品などの関税撤廃へ",
-          "summary": "米国とコロンビアは16日、相互貿易協定の枠組みで合意し、交渉が実質的にまとまったと発表しました。ホワイトハウスと米通商代表部（USTR）によると、コロンビアは米国産農産物に残る関税と輸入割当を撤廃し、エタノールや乳製品の輸入障壁の撤廃、医薬品・医療機器の承認手続きの簡素化、米国の自動車基準の受け入れなどに取り組みます。米国は一部のコロンビア産品に特恵または最恵国待遇を適用します。\n\nコロンビア政府の発表として伝えたロイターによると、花、衣料品、パーム油、エメラルド、手工芸品にかかる相互関税は撤廃され、約21億ドル相当の輸出品が12.5％の関税の対象から外れます。その他の製品の関税は10％に下がり、相互関税が免除される対米輸出の割合は69％から81％に上がる見込みです。両国は今後数週間、協定をまとめて署名できるよう交渉を続けるとしています。",
-          "sources": [
-            {
-              "name": "ホワイトハウス",
-              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/"
-            },
-            {
-              "name": "米通商代表部（USTR）",
-              "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343584"
-            }
-          ],
-          "publishedAt": "2026-12-17T08:48:00+09:00",
-          "topics": [
-            "us",
-            "diplomacy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/7/1200x/img_9702db7e6dab935d57f5abbed881d934100634.jpg",
-          "id": "2026-12-17-1045-02"
-        },
-        {
-          "title": "FIFA、「平和賞」を見直しへ　昨年トランプ米大統領に授与し批判",
-          "summary": "国際サッカー連盟（FIFA）は16日、「FIFA平和賞」を刷新して出直すと明らかにしました。カタールで開いた理事会で、社会的責任委員会から同賞の「刷新と再始動」を求める提言が報告されました。FIFAは、サッカーへの貢献を評価する明確な受賞資格の基準を盛り込んだ案をまとめるとし、複数の賞を設ける可能性にも触れました。\n\n平和賞は2025年11月に創設が発表され、同年12月5日にワシントンで開かれたW杯北中米大会の組み合わせ抽選会で、インファンティーノ会長がトランプ大統領に授与しました。選考過程は明らかにされておらず、米国・メキシコ・カナダの共催大会を前にトランプ氏の歓心を買う狙いがあったとの批判が出ていました。2026年は授与されていません。インファンティーノ氏は2027年3月の会長選で4選を目指しており、フランスサッカー連盟のディアロ会長と日本サッカー協会の田嶋幸三名誉会長が対抗馬となっています。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3667755"
-            },
-            {
-              "name": "Yahoo News Australia（Euronews）",
-              "url": "https://au.news.yahoo.com/fifa-revamp-peace-prize-backlash-212430617.html"
-            }
-          ],
-          "publishedAt": "2026-12-17T06:24:00+09:00",
-          "topics": [
-            "soccer",
-            "us"
-          ],
-          "importance": 1,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/4/2/1620wm/img_42ea084b2092fed0807214d2a942cc292004368.jpg",
-          "id": "2026-12-17-1045-03"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5935,7 +5851,7 @@
       "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は、不正アクセスを受けて停止したWeb表示を12月17日から順次再開しています。19日午後10時時点の復旧進捗は95％で、再開後も一部のサイトで続く表示不具合に対応しています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-19T22:00:00+09:00",
-      "articleCount": 10
+      "articleCount": 9
     },
     {
       "id": "gsdf-matsumoto-private-training",
