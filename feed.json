@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T02:39:00+09:00",
+  "updatedAt": "2026-12-22T03:04:04+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,74 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0304",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T03:04:04+09:00",
+      "markets": "",
+      "highlight": "イタリア当局、グーグルとマイクロソフトを調査　AIとゲームの利用制限を巡り",
+      "articles": [
+        {
+          "id": "2026-12-22-0304-01",
+          "title": "イタリア当局、グーグルとマイクロソフトを調査　AIとゲームの利用制限を巡り",
+          "summary": "イタリア競争・市場庁は21日、グーグルとマイクロソフトのデジタルサービスの契約変更を巡り、別々の調査を始めたと発表しました。グーグルについては、AIサービスの利用上限やプランごとの違いが十分に説明されていたかを調べます。利用上限の計算方法を、リクエストの処理に使った計算資源に応じる方式に変更した際、利用者への事前通知や解約の機会が十分だったかも焦点です。\n\nマイクロソフトについては、「Xbox Game Pass」でクラウドゲームの利用時間に上限を設けた変更が、消費者保護法に適合するかを調べます。ロイターによると、両社のイタリア法人は取材にすぐには回答しませんでした。\n\n資料写真：ローマのイタリア競争・市場庁が入る建物（Sergio D’Afflitto、CC BY-SA 4.0、改変なし）。",
+          "sources": [
+            {
+              "name": "イタリア競争・市場庁",
+              "url": "https://www.agcm.it/media/comunicati-stampa/2026/12/PS13224-PS13238"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/"
+            }
+          ],
+          "publishedAt": "2026-12-22T02:21:22+09:00",
+          "topics": [
+            "ai",
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Piazza_Verdi_Consob.jpg",
+          "imageCredit": {
+            "author": "Sergio D’Afflitto",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Verdi_Consob.jpg",
+            "caption": "資料写真：ローマのイタリア競争・市場庁が入る建物（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-22-0304-02",
+          "title": "EUと英国、EVの原産地規則に2年の経過措置　10％関税の適用を回避へ",
+          "summary": "欧州連合（EU）と英国は21日、両地域の間で取引される電気自動車（EV）と電池の原産地規則について、2028年末までの経過措置で合意しました。自動車メーカーはその間、2026年に作成したサプライヤーの申告書を使って取引できます。対策がなければ、2027年1月から厳しくなる原産地要件を満たさない車両に10％の関税がかかる見通しでした。\n\nEUと英国は2023年にも厳格化を延期しています。欧州自動車工業会は今回の措置を歓迎する一方、2029年には加盟メーカーの一部が関税の対象になる可能性が残るとしています。\n\n資料写真：英国で充電中の電気自動車（日産リーフ、Vauxford、CC BY-SA 4.0、改変なし）。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/retail-consumer/eu-britain-delay-ev-trade-rules-avoid-10-tariffs-2026-12-21/"
+            },
+            {
+              "name": "ガーディアン",
+              "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+            }
+          ],
+          "publishedAt": "2026-12-21T23:27:05+09:00",
+          "topics": [
+            "mobility",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2018_Nissan_Leaf_Tekna_%28Chraging%29.jpg",
+          "imageCredit": {
+            "author": "Vauxford",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Leaf_Tekna_(Chraging).jpg",
+            "caption": "資料写真：英国で充電中の日産リーフ（改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0239",
       "edition": "update",
