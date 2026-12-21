@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:00:53+09:00",
+  "updatedAt": "2026-12-22T00:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,62 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0045",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T00:45:00+09:00",
+      "markets": "21日の東京市場で日経平均の終値は61,438円76銭（前週末比956円41銭高）。NYダウは続伸して始まり、日本時間21日23時45分時点で前週末比171ドル高の49,745ドル。ニューヨーク外国為替市場の円相場は1ドル＝161円60銭台（21日朝）。",
+      "highlight": "英インペリアル・ブランズ、アルトリアとJTの4度目の買収提案も拒否",
+      "articles": [
+        {
+          "title": "英インペリアル・ブランズ、アルトリアとJTの4度目の買収提案も拒否　総額約298億ポンド",
+          "summary": "英たばこ大手インペリアル・ブランズは21日、米アルトリアと日本たばこ産業（JT）による4度目の共同買収提案を拒否したと明らかにしました。提案は1株当たり現金38.50ポンドに配当を加えた39.77ポンドで、同社の価値を298億7000万ポンド（約381億ドル）と評価する内容でした。シティAMによると、インペリアルの取締役会は全会一致で拒否し、提案は引き続き同社の価値を大きく過小評価していると説明しました。\n\nアルトリアとJTは21日に4度目の提案を公表しており、ロイターによると、アルトリアが買収の検討を認める前日の11月25日の株価終値に約31.3％上乗せした水準です。インペリアルは17日に3度目の提案（1株当たり現金38ポンド）を拒否していました。両社は取締役会との面会を求めており、さらに条件を引き上げるかが焦点です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344031"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/343984"
+            },
+            {
+              "name": "City AM",
+              "url": "https://cityam.com/imperial-brands-suitors-sweeten-offer-for-ftse-tobacco-giant"
+            }
+          ],
+          "publishedAt": "2026-12-22T00:01:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/5/1200x/img_15aa1d360a2d3f07ed582526f05432aa43735.jpg",
+          "id": "2026-12-22-0045-01"
+        },
+        {
+          "title": "福岡地検、起訴・不起訴の処分結果をホームページで公表　全国の地検で初",
+          "summary": "福岡地検は21日、報道機関に公表した事件の処分結果をホームページに掲載する運用を始めたと明らかにしました。共同通信によると、不起訴処分については理由も掲載し、全国の地検で初めての運用としています。\n\n最高検が昨年12月に示した、個別の事案ごとに検討し相当と認められる範囲で不起訴の理由を説明するよう求める指針を踏まえたものです。NHKが伝えた地検のホームページの画面では、12月14日から18日に公表した事件の処分として、起訴33件、不起訴14件が掲載されています。ほかの地検に同様の運用が広がるかが注目されます。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2071260"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95392"
+            }
+          ],
+          "publishedAt": "2026-12-21T23:10:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95392/20261221de95392_E0000298892_1_l.jpg",
+          "id": "2026-12-22-0045-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0000",
       "edition": "update",
@@ -4649,46 +4705,6 @@
           "breaking": true,
           "storyId": "hokkaido-east-quake-dec-2026",
           "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-0002",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T00:02:52+09:00",
-      "markets": "",
-      "highlight": "英高等法院、メタの異議申し立てを棄却　SNS規制の手数料・制裁金の算定ルールを維持",
-      "articles": [
-        {
-          "id": "2026-12-19-0002-01",
-          "title": "英高等法院、メタの異議申し立てを棄却　SNS規制の手数料・制裁金の算定ルールを維持",
-          "summary": "ロンドンの高等法院は18日、英国のオンライン安全法に基づく手数料と制裁金の上限の算定方法を巡り、米メタの異議申し立てを棄却しました。メタは、英情報通信庁（Ofcom）が算定対象となる世界売上高の範囲を広く取りすぎ、法で認められた権限を超えたと主張していました。裁判所は、争われた規定は議会がOfcomに与えた権限の範囲内だと判断しました。\n\n同法違反に対する制裁金の上限は、1800万ポンドと算定対象となる世界売上高の10％のうち、高い方です。今回の判決は算定ルールについてのもので、メタに新たな制裁金を科したものではありません。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/"
-            },
-            {
-              "name": "インディペンデント（PA）",
-              "url": "https://www.independent.co.uk/tech/facebook-instagram-meta-ofcom-fine-b3105193.html"
-            },
-            {
-              "name": "Ofcom（制度説明）",
-              "url": "https://www.ofcom.org.uk/online-safety/illegal-and-harmful-content/online-safety-fees-and-penalties"
-            }
-          ],
-          "publishedAt": "2026-12-18T19:28:09+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
-          "imageCredit": {
-            "author": "LPS.1（資料写真：米メタ本社の入口、2022年撮影、改変なし）",
-            "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg"
-          }
         }
       ]
     },
