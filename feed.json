@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T05:04:13+09:00",
+  "updatedAt": "2026-12-22T06:03:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,46 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0603",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T06:03:00+09:00",
+      "markets": "",
+      "highlight": "Earendil、AIエージェントの共同作業ツール「Pi Roam」を公開　2500万ドルを調達",
+      "articles": [
+        {
+          "id": "2026-12-22-0603-01",
+          "title": "Earendil、AIエージェントの共同作業ツール「Pi Roam」を公開　2500万ドルを調達",
+          "summary": "オーストリア・ウィーンに拠点を置くEarendilは21日、複数の利用者がAIエージェントを作成・共有・実行できる「Pi Roam」の公開アルファ版を提供し始めました。オープンソースで、利用者が管理する機器で動かしながら、インターネット経由で共同作業ができます。\n\n同社は、Union Square Ventures、Accel、Baldertonが主導するシードラウンドで2500万ドルを調達したと発表しました。TechCrunchによると、調達資金はチームの拡大と、オープンソースのソフトウェアを軸にした事業づくりに充てます。\n\n資料写真：共同創業者のアルミン・ロナッハー氏（撮影：Tim Lossen、CC BY 2.0、改変なし）",
+          "publishedAt": "2026-12-22T02:00:00+09:00",
+          "topics": [
+            "ai",
+            "software",
+            "startups"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Earendil",
+              "url": "https://earendil.com/posts/announcing-roam-and-seed/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Armin_Ronacher.jpg",
+          "imageCredit": {
+            "author": "Tim Lossen",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armin_Ronacher.jpg",
+            "caption": "資料写真：アルミン・ロナッハー氏（2010年、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0504",
       "edition": "update",
