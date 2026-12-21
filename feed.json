@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:03:00+09:00",
+  "updatedAt": "2026-12-22T06:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,59 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T06:40:00+09:00",
+      "markets": "NYダウは21日、4営業日続伸し、前週末比225.20ドル高の4万9799.83ドルで取引を終えました（共同）。ドル円は22日午前6時時点で1ドル＝161円72〜73銭です（共同）。",
+      "highlight": "国連安保理、ポラード事務次長を暫定事務総長に推薦　1月から2カ月",
+      "articles": [
+        {
+          "title": "国連安保理、ポラード事務次長を暫定事務総長に推薦　1月から2カ月、全会一致",
+          "summary": "国連安全保障理事会は12月21日（日本時間22日）、グテレス事務総長の後任を選べなかったため、キャサリン・ポラード事務次長（管理戦略・政策・コンプライアンス担当）を暫定の事務総長として国連総会に推薦する決議を全会一致で採択しました。任期は2027年1月1日から2月28日までの2カ月です。AP通信によると、安保理が任期内に次の事務総長を選べなかったのは1961年以来です。\n\nポラード氏はガイアナ出身の66歳で、1989年から国連で財務や人事、組織運営に携わり、現在は国連の予算を担当しています。総会で任命されれば、暫定とはいえ国連の81年の歴史で初めての女性トップになります。決議は、ポラード氏を正式な次期事務総長の候補としては扱わないと定めています。グテレス氏は12月31日に10年の任期を終え、今後は193カ国が加盟する総会での承認が焦点です。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2071373"
+            },
+            {
+              "name": "Arab News（AP）",
+              "url": "https://www.arabnews.com/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general-3017332"
+            }
+          ],
+          "publishedAt": "2026-12-22T06:18:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797887846678-13ce9f107e8edf0d.jpg",
+          "id": "2026-12-22-0640-01"
+        },
+        {
+          "title": "ベイルート港爆発の捜査、元軍司令官ら9人逮捕　ディアブ元首相に逮捕状",
+          "summary": "レバノンの首都ベイルートの港で2020年8月に起きた大規模爆発を巡り、司法当局は12月21日、元軍司令官のジャン・カフワジ氏や、元総合治安総局長のアッバス・イブラヒム氏ら元軍・情報機関幹部9人を逮捕しました。共同通信（AP通信の報道を引用）とアラブ・ニュースが伝えました。イブラヒム氏は健康上の理由で聴取に応じず、治療を受けていた病院で拘束されました。\n\n捜査を担うビタル判事は、米国に滞在中とされるディアブ元首相にも欠席のまま逮捕状を出しました。アラブ・ニュースによると、判事は同日、被告を起訴して司法評議会での審理に付すことも決め、遺族の弁護士は「歴史的な日だ」と述べました。サラーム首相はXで捜査の進展を歓迎し、「正義を犠牲にする妥協はしない」と表明しました。爆発は港の倉庫に長年保管されていた大量の硝酸アンモニウムが原因で、200人以上が死亡しました。捜査は政治的な圧力で長く停滞していました。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2071370"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/middle-east/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast-3017251"
+            }
+          ],
+          "publishedAt": "2026-12-22T05:47:00+09:00",
+          "topics": [
+            "society",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797866076180-990152b5df50dd9a.JPG",
+          "id": "2026-12-22-0640-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0603",
       "edition": "update",
@@ -5001,43 +5054,6 @@
       ]
     },
     {
-      "id": "2026-12-19-0603",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T06:03:28+09:00",
-      "markets": "",
-      "highlight": "GMOのレンタルサーバー、Web表示の復旧進捗が70％に　次回報告は午前10時",
-      "articles": [
-        {
-          "id": "2026-12-19-0603-01",
-          "title": "GMOのレンタルサーバー、Web表示の復旧進捗が70％に　次回報告は午前10時",
-          "summary": "GMOインターネットは19日午前6時、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が70％に達したと発表しました。同日午前2時の55％から15ポイント上がりました。不正アクセスを受けて停止した両サービスでは、17日午前8時からWeb表示を順次再開しています。\n\n一部のサイトは再開後も正常に表示されないことがあり、同社は順次対応しています。全サーバーの復旧完了時期は未定で、次回の進捗報告は19日午前10時の予定です。",
-          "sources": [
-            {
-              "name": "GMOインターネット（19日6時の定期報告）",
-              "url": "https://internet.gmo/info/news/6"
-            },
-            {
-              "name": "ASCII.jp（復旧開始の報道）",
-              "url": "https://ascii.jp/elem/000/004/461/4461722/"
-            }
-          ],
-          "publishedAt": "2026-12-19T06:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 1,
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "imageCredit": {
-            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5245,7 +5261,7 @@
       "summary": "GMOインターネットは、不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」の全Webサーバーを12月20日午後3時半ごろに再開しました。一部サイトでは表示や動作の不具合が残り、同社が個別に対応しています。復旧したデータにバックアップ後の更新が反映されていない場合があります。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-20T16:00:00+09:00",
-      "articleCount": 5
+      "articleCount": 4
     },
     {
       "id": "gsdf-matsumoto-private-training",
