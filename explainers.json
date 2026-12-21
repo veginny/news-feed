@@ -1,7 +1,505 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T01:27:54+09:00",
+  "updatedAt": "2026-12-21T17:14:45+09:00",
   "explainers": [
+    {
+      "id": "2026-12-21-frenzy-friends-app",
+      "title": "解説：番外編 急伸するSNS「Frenzy」 友だちだけの場はなぜ受けたのか",
+      "lead": "米国のApp Storeで12月、無料アプリの首位に立ったSNSアプリ「Frenzy（フレンジー）」。フォロワーも広告もなく、友だちだけでつながるというこのアプリは何なのか。作り手の前作、急伸の仕組み、心配される点、定着の見通しを図で整理した番外編です。",
+      "category": "tech",
+      "topics": [
+        "tech",
+        "software",
+        "startups",
+        "us"
+      ],
+      "publishedAt": "2026-12-21T18:30:00+09:00",
+      "readingMinutes": 10,
+      "coverImage": {
+        "url": "https://media.loom-app.com/loom/2026/12/08/59149c53-a92c-4e10-87b6-ff3c86093470/original.jpg?w=1200&h=630",
+        "credit": "Frenzy（ビジネスインサイダー ジャパン）",
+        "sourceUrl": "https://www.businessinsider.jp/article/2612-meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends/"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "要点"
+        },
+        {
+          "type": "keyPoints",
+          "items": [
+            "何のアプリか: 友だちだけで写真や近況を見せ合い、「Packs」と呼ばれるミニゲームやクイズで遊ぶ招待制のSNSです。フォロワー、広告、おすすめのアルゴリズムはないとうたっています。iPhone向けで、日本ではまだ配信されていません。",
+            "どれほど伸びたか: 調査会社Sensor Towerによると、12月第1週は米App Storeの無料アプリ上位25位にも入っていませんでしたが、翌週に首位に立ちました。2025年12月以降のダウンロードは約120万回と推計されています。",
+            "作ったのは: 写真アプリ「Lapse」を手がけた英国のベンとダンのシルバータウン兄弟です。Lapseも2023年に米国で首位になりましたが、その後失速し、2025年末にSNSの機能をやめました。",
+            "広がった仕組み: 友だちの招待がないと始められず、使い始めるには自分も友だちを招く必要があります。広告を出さず、招待の連鎖で広がりました。",
+            "心配な点と見通し: 招待を強く求める作りや、連絡先などのデータの扱いに不安の声があります。話題になったSNSはすぐに失速した例が多く、定着するかはまだわかりません。"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "背景：Frenzyとはどんなアプリか"
+        },
+        {
+          "type": "paragraph",
+          "text": "「Frenzy（フレンジー）」は、親しい友だちとだけつながることを掲げたスマートフォン用のSNSアプリです。英語で「熱狂」を意味する名前のとおり、12月に入って米国の若い世代のあいだで急に広まり、米経済誌フォーブスやビジネスインサイダーなどが相次いで取り上げました。App Storeでの名前は「frenzy - friends only」で、「友だちだけ」という副題がついています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "できることは大きく分けて二つあります。一つは、友だち同士で写真や動画、近況を見せ合うことです。もう一つは「Packs（パックス）」と呼ばれる遊びの詰め合わせで、性格診断のクイズ、言葉当てのハングマン、友だちと一緒に育てる仮想のペット、デジタルのスクラップブック（思い出帳）などが並びます。ビジネスインサイダーによると、毎日の排便の回数を数える「Poop Counter」、聖書の言葉を毎日届ける機能（使うかは選べる）、自分や友だちの写真を犬やおもちゃなどの姿に変える生成AIの道具まであります。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-21-frenzy-friends-app-features.png?v=902e7ae670",
+          "caption": "図1　Frenzyでできること（フォーブス、ビジネスインサイダー、App Storeの説明をもとに作成）"
+        },
+        {
+          "type": "image",
+          "url": "https://media.loom-app.com/loom/2026/12/08/59149c53-a92c-4e10-87b6-ff3c86093470/original.jpg?w=1200&h=630",
+          "caption": "Frenzyの紹介画面。友だちからの招待、友だち同士の共有、仮想のペットを一緒に育てる機能が並ぶ",
+          "credit": "Frenzy（ビジネスインサイダー ジャパン）",
+          "sourceUrl": "https://www.businessinsider.jp/article/2612-meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends/"
+        },
+        {
+          "type": "paragraph",
+          "text": "共同創業者のダン・シルバータウン氏は、このアプリを「SnapchatとRobloxを合わせたもの」「友だちのためのデジタルな居間」と表現しています（フォーブス）。写真をやりとりするSnapchatのような機能と、オンラインで一緒に遊ぶRobloxのようなゲームを、一つのアプリにまとめたという意味です。"
+        },
+        {
+          "type": "quote",
+          "text": "SnapchatとRobloxを合わせたもの。友だちのためのデジタルな居間",
+          "cite": "ダン・シルバータウン氏（フォーブスより）"
+        },
+        {
+          "type": "paragraph",
+          "text": "Frenzyが強く打ち出しているのは、いまの大手SNSとの違いです。公式サイトは、ほかのSNSが「見知らぬ人、広告、インフルエンサー、そしてスクロールを続けさせるためのフィード」であふれていると批判しています。よくある質問のページでは「ほかのプラットフォームと違い、広告を出したりデータを売ったりしない」と説明しています（フォーブス）。InstagramやTikTokが、知らない人の投稿もおすすめのアルゴリズムで次々に見せる作りなのに対し、Frenzyは見る相手を友だちに限るという立場です。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-21-frenzy-friends-app-compare.png?v=a3cd8146c0",
+          "caption": "図2　一般的な大手SNSとFrenzyの違い（Frenzyの説明。運営側の主張を含む）"
+        },
+        {
+          "type": "paragraph",
+          "text": "対象は若い世代です。App Storeの年齢区分は13歳以上で、いまはiPhone向けだけです。Android版は準備中とされています（フォーブス）。フォーブス ジャパンによると、12月17日の時点で日本では配信されていません。"
+        },
+        {
+          "type": "heading",
+          "text": "前史：作ったのは「Lapse」の兄弟"
+        },
+        {
+          "type": "paragraph",
+          "text": "Frenzyを作ったのは、英国の起業家、ベン・シルバータウン氏とダン・シルバータウン氏の兄弟です。二人は2022年に、フォーブスが選ぶ欧州の30歳未満の注目人物「30 Under 30 Europe」のテクノロジー部門に選ばれています。兄弟がまず知られるようになったのは、写真アプリ「Lapse（ラプス）」でした。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lapseは2021年に始まったアプリで、撮った写真がすぐには見られず、時間がたってから「現像」される使い捨てカメラのような仕組みが特徴でした。新しく入る人に友だちの招待を求める作りで、2023年秋に米国で一気に広がります。アプリの調査会社Appfiguresの推計では、9月上旬に1日平均約8000回だったダウンロードが、9月下旬には1日約21万回に達し、米App Storeで最もダウンロードされたアプリになり、10月には1日21.8万回を記録しました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ところが勢いは長く続きませんでした。同じAppfiguresの推計で、11月中旬には1日約6.3万回と、ピークから約7割減っています。Lapseは2024年2月に米国の投資会社Greylockなどから3000万ドルを集め、それまでと合わせた調達額は4200万ドルを超えました（テッククランチ）。ただ、広告に頼らない方針のまま収益の柱は見えませんでした。2025年11月3日には、利用者の規模を支えきれなくなったとして、投稿の一覧やチャットなどSNSの機能をやめ、12月から使い捨てカメラのアプリに戻ると発表しました。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-21-frenzy-friends-app-lapse.png?v=1acf82b3c3",
+          "caption": "図3　前作Lapseの1日のダウンロード数（2023年、Appfiguresの推計）"
+        },
+        {
+          "type": "paragraph",
+          "text": "ビジネスインサイダーによると、Frenzyは兄弟のチームが新会社「Science Fiction」で、表に出さずに開発を進めていたアプリです。ベン・シルバータウン氏は、Lapseを通じて、人々が求めているのはフォロワーを増やす場ではなく友だちと交流する場だとわかったと話しています。前作の経験が、Frenzyの「友だちだけ」という考え方につながったといえます。"
+        },
+        {
+          "type": "paragraph",
+          "text": "なお、App Storeに表示される開発元の名前は「Fire Apps Ltd」です。テック系ニュースサイトのTechCityは、アプリのプライバシーポリシーには「Lapse Ltd」と書かれていると伝えています。報道に出てくる「Science Fiction」と合わせて三つの名前があり、会社どうしの関係は説明されていません。"
+        },
+        {
+          "type": "heading",
+          "text": "経緯：ランキングを駆け上がった1か月"
+        },
+        {
+          "type": "paragraph",
+          "text": "Frenzyが配信を始めたのは約1年前の2025年です（ビジネスインサイダー）。しばらくは目立たない存在でしたが、2026年11月から米App Storeの無料アプリのランキングで順位を上げ始めました。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-21-frenzy-friends-app-timeline.png?v=1639135b04",
+          "caption": "図4　Frenzyが米App Storeの首位に立つまで（Sensor Tower、ビジネスインサイダー、36Kr、フォーブス ジャパンの報道から）"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sensor Towerによると、12月1日の週には無料アプリの上位25位にも入っていませんでした（フォーブス）。ビジネスインサイダーは12月7日の時点で総合3位と報じ、中国のテックメディア36Krは、12月4日に総合5位以内、12月8日に総合1位になったと伝えています。わずか1週間ほどで、圏外から首位まで駆け上がったことになります。"
+        },
+        {
+          "type": "paragraph",
+          "text": "規模の面では、Sensor Towerの推計で、2025年12月以降の累計ダウンロードは約120万回です。会社側はさらに大きな数字を挙げています。ダン・シルバータウン氏はLinkedInで、1日の利用者が数週間で約2万人から30万人を超えるまで増えたと書きました（フォーブス）。ベン・シルバータウン氏は、月に1億5000万件を超えるメッセージや投稿がやりとりされ、利用者の約半数が毎日使っていると話しています（ビジネスインサイダー）。ただし、これらは会社の主張で、外部の調査で確かめられた数字ではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "急伸を支えたのは、広告ではなく招待の仕組みです。ダン・シルバータウン氏は、宣伝に1ドルも使わずに首位になったとしています（フォーブス）。Frenzyを始めるには友だちからの招待か、別のアクセスコードが必要です。36Krによると、招待コードを入れたあと、連絡先から5人を選んで招待しないと使い始められません。招かれた5人がまたそれぞれ5人を招けば、招待は2段で25人、3段で125人に届く計算です。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-21-frenzy-friends-app-invite.png?v=a5136df0a1",
+          "caption": "図5　招待で広がる流れ（36Kr、フォーブス、App Storeのレビューから。人数は仕組みを示す計算）"
+        },
+        {
+          "type": "image",
+          "url": "https://media.loom-app.com/loom/2026/12/08/25cacd07-9abf-4a40-93ea-327dbdf7d1bd/original.jpg?w=800",
+          "caption": "Frenzyの画面。左はミニゲームやクイズを集めた「Packs」の一覧、右は写真を犬の姿に変える機能を使った投稿",
+          "credit": "Screenshots/Frenzy（ビジネスインサイダー ジャパン）",
+          "sourceUrl": "https://www.businessinsider.jp/article/2612-meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends/"
+        },
+        {
+          "type": "paragraph",
+          "text": "創業者はこのやり方について、すでに友だちのつながりを持った人を迎え入れることを重視したと説明しています（フォーブス）。友だちが先にいるアプリなら、入ってすぐに話し相手が見つかり、使い続けてもらいやすいという考えです。若い利用者にとっては、新しいアプリを最初に見つけて友だちに広めること自体が「かっこいい」とも述べています。米国のTikTokには、Frenzyを紹介する動画も多く投稿されました（36Kr）。"
+        },
+        {
+          "type": "heading",
+          "text": "立場：運営、利用者、保護者、競合"
+        },
+        {
+          "type": "paragraph",
+          "text": "運営: シルバータウン兄弟は、Frenzyを若い世代のための「スーパーアプリ」に育てたいと話しています。AIの速さを生かして新しい遊びを次々に加え、友だちと過ごす時間の中心になることを目指しています（ビジネスインサイダー）。広告は出さないとしていますが、どうやって収益を上げるのかは明らかにしていません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "利用者: App Storeの米国版では、評価は5点満点の4.8で、2.5万件の評価が集まっています（12月17日時点）。レビューには、知らない人の投稿やアルゴリズムに追われない「友だちだけの場所」を評価する声がある一方、5人の招待を求める作りが「マルチ商法のよう」だという不満や、ゲームや絵が生成AIで作られていることへの不満も見られます。"
+        },
+        {
+          "type": "paragraph",
+          "text": "保護者: 年齢区分は13歳以上で、10代の利用が多いとみられます。TechCityは、プライバシーポリシーによると、名前や生年月日、電話番号に加えて、友だちを探したり招いたりするために連絡先に保存された電話番号を集めると伝えています。App Storeのレビューには、友だちの友だちを通じて知らない人から連絡が来ることや、年齢を偽る人がいることを心配する声もあります。会社は、個人情報を商売のために第三者に売ることはないとしています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "競合: ビジネスインサイダーによると、ゲーム、AI、SNSを組み合わせた新しいアプリはほかにも出ています。MetaもPocket、Instants、Museなど複数のアプリを試しており、大手も若い世代に向けた新しい形を探っています。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-21-frenzy-friends-app-actors.png?v=c91b807ab9",
+          "caption": "図6　Frenzyをめぐる立場（各社の報道とApp Storeの表示から）"
+        },
+        {
+          "type": "heading",
+          "text": "見通し：定着するか、一時の流行か"
+        },
+        {
+          "type": "paragraph",
+          "text": "話題のSNSが一気に首位に立ち、その後すぐに失速する例は少なくありません。ビジネスインサイダーによると、写真アプリのPoparazziは2023年にサービスを終えました。本当の自分を見せるSNSとして2022年に流行したBeRealは、伸びが止まったあと、2024年6月にフランスのゲーム会社Voodooに5億ユーロで買収されました（テッククランチ）。兄弟の前作Lapseも、首位から2か月ほどでダウンロードが約7割減りました。ClubhouseやBeRealのように熱狂のあとも続いているサービスもありますが、勢いを保つのは簡単ではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "36Krによると、TikTokには「人気はもって2週間」と予想する投稿もありました。招待で広がる仕組みは、身近な友だちに行き渡ると伸びが鈍りやすいとみられます。友だちのつながりの中で、毎日開く理由を作り続けられるかが最初の分かれ目になりそうです。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2026-12-21-frenzy-friends-app-outlook.png?v=bc0108601c",
+          "caption": "図7　これからの注目点"
+        },
+        {
+          "type": "paragraph",
+          "text": "次の注目点は、Android版と米国以外への広がりです。Android版は準備中とされていますが、時期は示されていません。日本での配信も発表されていません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "もう一つはお金の問題です。Lapseは利用者が増えるにつれて運営の費用がかさみ、SNSの機能をやめる理由になりました。広告を出さないと約束したFrenzyが、どうやって費用をまかなうのかはまだ見えていません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "そして、10代が多く使うとみられるアプリとして、連絡先などのデータの扱いや、知らない人との接触を防ぐ仕組みがどこまで整うかも問われます。友だちだけの場所という約束を、規模が大きくなっても守れるかが、Frenzyの行方を左右しそうです。"
+        },
+        {
+          "type": "paragraph",
+          "text": "この記事は、ニュースの特集とは別に、いま話題のアプリを取り上げる番外編です。ランキングとダウンロード数は調査会社の推計、利用者数やメッセージの数は会社の説明で、編集部では確かめていません。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "フォーブス（Forbes）：What To Know About Frenzy—Social Media's Newest Viral App That Promises No Algorithm（2026年12月16日）",
+          "url": "https://www.forbes.com/sites/conormurray/2026/12/16/social-media-platform-frenzy-which-promises-no-ads-or-algorithm-tops-app-store/"
+        },
+        {
+          "name": "フォーブス ジャパン：広告もアルゴリズムもなし、新興SNS「Frenzy」がApp Storeで首位獲得（2026年12月17日）",
+          "url": "https://forbesjapan.com/articles/detail/109819"
+        },
+        {
+          "name": "ビジネスインサイダー ジャパン：フォロワー数より親しい友人との交流…新SNSアプリ「Frenzy」が急浮上（2026年12月）",
+          "url": "https://www.businessinsider.jp/article/2612-meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends/"
+        },
+        {
+          "name": "Digital Today：Follower-free social app Frenzy gains traction in U.S.（2026年12月8日）",
+          "url": "https://www.digitaltoday.co.kr/en/view/136430/follower-free-social-app-frenzy-gains-traction-in-us"
+        },
+        {
+          "name": "36Kr：After Years, New Acquaintance Social App Tops Overall US App Store Chart",
+          "url": "https://eu.36kr.com/en/p/4103617486685699"
+        },
+        {
+          "name": "App Store（米国）：frenzy - friends only",
+          "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741"
+        },
+        {
+          "name": "App Store（米国）：frenzy - friends only の評価とレビュー",
+          "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741?see-all=reviews"
+        },
+        {
+          "name": "App Store（カナダ）：frenzy - friends only（プライバシーの表示）",
+          "url": "https://apps.apple.com/ca/app/frenzy-friends-only/id6753807741"
+        },
+        {
+          "name": "TechCity：Frenzy app: what it collects and what parents should check（2026年12月14日）",
+          "url": "https://www.techcityng.com/frenzy-app-what-parents-should-know/"
+        },
+        {
+          "name": "Appfigures：Lapse Loses Momentum as Downloads Drop 70%（2023年11月17日）",
+          "url": "https://appfigures.com/resources/insights/20231117/5-lapse-loses-momentum-as-downloads-drop-70-percent"
+        },
+        {
+          "name": "テッククランチ（TechCrunch）：Lapse, the app turning your phone into an old-school camera, snaps up $30M（2024年2月27日）",
+          "url": "https://techcrunch.com/2024/02/27/lapse-the-app-turning-your-phone-into-an-old-school-camera-snaps-up-30m"
+        },
+        {
+          "name": "Product Hunt：Lapseのお知らせ（SNS機能の終了、2025年11月3日）",
+          "url": "https://www.producthunt.com/p/lapse-3/lapse-a-cautionary-tale-for-social-products-that-prioritize-disposable-sharing"
+        },
+        {
+          "name": "テッククランチ（TechCrunch）：Deal Dive: BeReal got its best-case-scenario exit（2024年6月15日）",
+          "url": "https://techcrunch.com/2024/06/15/deal-dive-bereal-got-its-best-case-scenario-exit"
+        }
+      ],
+      "pages": [
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/01.png?v=ddb668a9ec",
+          "width": 1080,
+          "height": 2340,
+          "alt": "急伸するSNS「Frenzy」 友だちだけの場は なぜ受けたのか。米国のApp Storeで12月、無料アプリの首位に立ったSNSアプリ「Frenzy（フレンジー）」。フォロワーも広告もなく、友だちだけでつながるというこのアプリは何なのか。作り手の前作、急伸の仕組み、心配される点、定着の見通しを図で整理した番外編です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/02.png?v=18a7d48882",
+          "width": 1080,
+          "height": 1764,
+          "alt": "目次。01 要点 02 背景：Frenzyとはどんなアプリか 03 前史：作ったのは「Lapse」の兄弟 04 経緯：ランキングを駆け上がった1か月 05 立場：運営、利用者、保護者、競合 06 見通し：定着するか、一時の流行か 07 出典",
+          "role": "toc",
+          "links": [
+            {
+              "title": "要点",
+              "rect": [
+                60,
+                446,
+                960,
+                134
+              ],
+              "target": 2,
+              "targetY": 0
+            },
+            {
+              "title": "背景：Frenzyとはどんなアプリか",
+              "rect": [
+                60,
+                580,
+                960,
+                180
+              ],
+              "target": 3,
+              "targetY": 72
+            },
+            {
+              "title": "前史：作ったのは「Lapse」の兄弟",
+              "rect": [
+                60,
+                760,
+                960,
+                180
+              ],
+              "target": 7,
+              "targetY": 1491
+            },
+            {
+              "title": "経緯：ランキングを駆け上がった1か月",
+              "rect": [
+                60,
+                940,
+                960,
+                180
+              ],
+              "target": 10,
+              "targetY": 72
+            },
+            {
+              "title": "立場：運営、利用者、保護者、競合",
+              "rect": [
+                60,
+                1120,
+                960,
+                180
+              ],
+              "target": 13,
+              "targetY": 1839
+            },
+            {
+              "title": "見通し：定着するか、一時の流行か",
+              "rect": [
+                60,
+                1300,
+                960,
+                180
+              ],
+              "target": 16,
+              "targetY": 1828
+            },
+            {
+              "title": "出典",
+              "rect": [
+                60,
+                1480,
+                960,
+                134
+              ],
+              "target": 19,
+              "targetY": 0
+            }
+          ]
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/03.png?v=4d528990b5",
+          "width": 1080,
+          "height": 2902,
+          "alt": "要点。1. 何のアプリか: 友だちだけで写真や近況を見せ合い、「Packs」と呼ばれるミニゲームやクイズで遊ぶ招待制のSNSです。フォロワー、広告、おすすめのアルゴリズムはないとうたっています。iPhone向けで、日本ではまだ配信されていません。 2. どれほど伸びたか: 調査会社Sensor Towerによると、12月第1週は米App Storeの無料アプリ上位25位にも入っていませんでしたが、翌週に首位に立ちました。2025年12月以降のダウンロードは約120万回と推計されています。 3. 作ったのは: 写真アプリ「Lapse」を手がけた英国のベンとダンのシルバータウン兄弟です。Lapseも2023年に米国で首位になりましたが、その後失速し、2025年末にSNSの機能をやめました。 4. 広がった仕組み: 友だちの招待がないと始められず、使い始めるには自分も友だちを招く必要があります。広告を出さず、招待の連鎖で広がりました。 5. 心配な点と見通し: 招待を強く求める作りや、連絡先などのデータの扱いに不安の声があります。話題になったSNSはすぐに失速した例が多く、定着するかはまだわかりません。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/04.png?v=590a2838d6",
+          "width": 1080,
+          "height": 2203,
+          "alt": "背景：Frenzyとはどんなアプリか\n「Frenzy（フレンジー）」は、親しい友だちとだけつながることを掲げたスマートフォン用のSNSアプリです。英語で「熱狂」を意味する名前のとおり、12月に入って米国の若い世代のあいだで急に広まり、米経済誌フォーブスやビジネスインサイダーなどが相次いで取り上げました。App Storeでの名前は「frenzy - friends only」で、「友だちだけ」という副題がついています。\nできることは大きく分けて二つあります。一つは、友だち同士で写真や動画、近況を見せ合うことです。もう一つは「Packs（パックス）」と呼ばれる遊びの詰め合わせで、性格診断のクイズ、言葉当てのハングマン、友だちと一緒に育てる仮想のペット、デジタルのスクラップブック（思い出帳）などが並びます。ビジネスインサイダーによると、毎日の排便の回数を数える「Poop Counter」、聖書の言葉を毎日届ける機能（使うかは選べる）、自分や友だちの写真を犬やおもちゃなどの姿に変える生成AIの道具まであります。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/05.png?v=730e4e8a58",
+          "width": 1080,
+          "height": 2158,
+          "alt": "Frenzy。友だちと共有：写真や動画、近況を友だち同士で見せ合う Packs：性格診断のクイズ、ハングマンなどのミニゲーム 一緒に育てる：友だちと仮想のペットを育てる。スクラップブックも 毎日の記録：排便の回数を数えるPoop Counter、聖書の言葉（任意） 生成AI：写真を犬やおもちゃなどの姿に変える 招待制：友だちの招待かアクセスコードが必要 iPhone向け。13歳以上。日本では未配信（12月17日時点）　図1　Frenzyでできること（フォーブス、ビジネスインサイダー、App Storeの説明をもとに作成）\n共同創業者のダン・シルバータウン氏は、このアプリを「SnapchatとRobloxを合わせたもの」「友だちのためのデジタルな居間」と表現しています（フォーブス）。写真をやりとりするSnapchatのような機能と、オンラインで一緒に遊ぶRobloxのようなゲームを、一つのアプリにまとめたという意味です。"
+        },
+        {
+          "type": "photo",
+          "url": "https://media.loom-app.com/loom/2026/12/08/59149c53-a92c-4e10-87b6-ff3c86093470/original.jpg?w=1200&h=630",
+          "caption": "Frenzyの紹介画面。友だちからの招待、友だち同士の共有、仮想のペットを一緒に育てる機能が並ぶ",
+          "credit": "Frenzy（ビジネスインサイダー ジャパン）",
+          "sourceUrl": "https://www.businessinsider.jp/article/2612-meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends/"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/06.png?v=3cfbb5dd2b",
+          "width": 1080,
+          "height": 2021,
+          "alt": "SnapchatとRobloxを合わせたもの。友だちのためのデジタルな居間　ダン・シルバータウン氏（フォーブスより）\nFrenzyが強く打ち出しているのは、いまの大手SNSとの違いです。公式サイトは、ほかのSNSが「見知らぬ人、広告、インフルエンサー、そしてスクロールを続けさせるためのフィード」であふれていると批判しています。よくある質問のページでは「ほかのプラットフォームと違い、広告を出したりデータを売ったりしない」と説明しています（フォーブス）。InstagramやTikTokが、知らない人の投稿もおすすめのアルゴリズムで次々に見せる作りなのに対し、Frenzyは見る相手を友だちに限るという立場です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/07.png?v=56158edd4f",
+          "width": 1080,
+          "height": 2500,
+          "alt": "一般的な大手SNS：フォロワーを増やし、知らない人にも見てもらう、おすすめのアルゴリズムが次の投稿を選ぶ、広告で稼ぐ Frenzy（運営の説明）：フォロワーはなく、見る相手は友だちだけ、アルゴリズムのフィードや終わりのないスクロールはない、広告を出さず、データを売らない　図2　一般的な大手SNSとFrenzyの違い（Frenzyの説明。運営側の主張を含む）\n対象は若い世代です。App Storeの年齢区分は13歳以上で、いまはiPhone向けだけです。Android版は準備中とされています（フォーブス）。フォーブス ジャパンによると、12月17日の時点で日本では配信されていません。\n前史：作ったのは「Lapse」の兄弟\nFrenzyを作ったのは、英国の起業家、ベン・シルバータウン氏とダン・シルバータウン氏の兄弟です。二人は2022年に、フォーブスが選ぶ欧州の30歳未満の注目人物「30 Under 30 Europe」のテクノロジー部門に選ばれています。兄弟がまず知られるようになったのは、写真アプリ「Lapse（ラプス）」でした。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/08.png?v=c55eba792e",
+          "width": 1080,
+          "height": 2258,
+          "alt": "Lapseは2021年に始まったアプリで、撮った写真がすぐには見られず、時間がたってから「現像」される使い捨てカメラのような仕組みが特徴でした。新しく入る人に友だちの招待を求める作りで、2023年秋に米国で一気に広がります。アプリの調査会社Appfiguresの推計では、9月上旬に1日平均約8000回だったダウンロードが、9月下旬には1日約21万回に達し、米App Storeで最もダウンロードされたアプリになり、10月には1日21.8万回を記録しました。\nところが勢いは長く続きませんでした。同じAppfiguresの推計で、11月中旬には1日約6.3万回と、ピークから約7割減っています。Lapseは2024年2月に米国の投資会社Greylockなどから3000万ドルを集め、それまでと合わせた調達額は4200万ドルを超えました（テッククランチ）。ただ、広告に頼らない方針のまま収益の柱は見えませんでした。2025年11月3日には、利用者の規模を支えきれなくなったとして、投稿の一覧やチャットなどSNSの機能をやめ、12月から使い捨てカメラのアプリに戻ると発表しました。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/09.png?v=53bfbb0357",
+          "width": 1080,
+          "height": 2316,
+          "alt": "2023年9月上旬（平均） 約0.8万回万回/日 9月下旬（米国で首位） 約21万回万回/日 10月（最多の日） 21.8万回万回/日 11月中旬 約6.3万回万回/日　図3　前作Lapseの1日のダウンロード数（2023年、Appfiguresの推計）\nビジネスインサイダーによると、Frenzyは兄弟のチームが新会社「Science Fiction」で、表に出さずに開発を進めていたアプリです。ベン・シルバータウン氏は、Lapseを通じて、人々が求めているのはフォロワーを増やす場ではなく友だちと交流する場だとわかったと話しています。前作の経験が、Frenzyの「友だちだけ」という考え方につながったといえます。\nなお、App Storeに表示される開発元の名前は「Fire Apps Ltd」です。テック系ニュースサイトのTechCityは、アプリのプライバシーポリシーには「Lapse Ltd」と書かれていると伝えています。報道に出てくる「Science Fiction」と合わせて三つの名前があり、会社どうしの関係は説明されていません。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/10.png?v=d722b1f013",
+          "width": 1080,
+          "height": 1400,
+          "alt": "経緯：ランキングを駆け上がった1か月\nFrenzyが配信を始めたのは約1年前の2025年です（ビジネスインサイダー）。しばらくは目立たない存在でしたが、2026年11月から米App Storeの無料アプリのランキングで順位を上げ始めました。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/11.png?v=e900cb3f4f",
+          "width": 1080,
+          "height": 2759,
+          "alt": "2021年 兄弟が写真アプリLapseを始める 2023年9〜10月 Lapseが米App Storeで首位に。その後ダウンロードは約7割減 2025年 Frenzyの配信が始まる（約1年前） 2025年11月3日 LapseがSNSの機能をやめると発表 2026年11月 Frenzyが米App Storeの無料ランキングで順位を上げ始める 12月1日の週 無料アプリの上位25位に入っていない（Sensor Tower） 12月4日 総合5位以内に（36Kr） 12月7日 総合3位に（ビジネスインサイダー） 12月8日 総合1位に（36Kr） 12月17日 日本ではまだ配信されていない（フォーブス ジャパン）　図4　Frenzyが米App Storeの首位に立つまで（Sensor Tower、ビジネスインサイダー、36Kr、フォーブス ジャパンの報道から）\nSensor Towerによると、12月1日の週には無料アプリの上位25位にも入っていませんでした（フォーブス）。ビジネスインサイダーは12月7日の時点で総合3位と報じ、中国のテックメディア36Krは、12月4日に総合5位以内、12月8日に総合1位になったと伝えています。わずか1週間ほどで、圏外から首位まで駆け上がったことになります。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/12.png?v=937375cb4b",
+          "width": 1080,
+          "height": 2175,
+          "alt": "規模の面では、Sensor Towerの推計で、2025年12月以降の累計ダウンロードは約120万回です。会社側はさらに大きな数字を挙げています。ダン・シルバータウン氏はLinkedInで、1日の利用者が数週間で約2万人から30万人を超えるまで増えたと書きました（フォーブス）。ベン・シルバータウン氏は、月に1億5000万件を超えるメッセージや投稿がやりとりされ、利用者の約半数が毎日使っていると話しています（ビジネスインサイダー）。ただし、これらは会社の主張で、外部の調査で確かめられた数字ではありません。\n急伸を支えたのは、広告ではなく招待の仕組みです。ダン・シルバータウン氏は、宣伝に1ドルも使わずに首位になったとしています（フォーブス）。Frenzyを始めるには友だちからの招待か、別のアクセスコードが必要です。36Krによると、招待コードを入れたあと、連絡先から5人を選んで招待しないと使い始められません。招かれた5人がまたそれぞれ5人を招けば、招待は2段で25人、3段で125人に届く計算です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/13.png?v=f9cd511381",
+          "width": 1080,
+          "height": 2600,
+          "alt": "1. 招待を受け取る 友だちから招待コードをもらう（別のアクセスコードでも入れる） 2. 連絡先から5人を選ぶ 5人を選んで招待しないと使い始められない 3. 友だちだけの場で遊ぶ 写真を共有し、Packsで一緒に遊ぶ 4. 招かれた5人も同じ流れに 1人が5人ずつ招くと、2段で25人、3段で125人に届く計算　図5　招待で広がる流れ（36Kr、フォーブス、App Storeのレビューから。人数は仕組みを示す計算）\n創業者はこのやり方について、すでに友だちのつながりを持った人を迎え入れることを重視したと説明しています（フォーブス）。友だちが先にいるアプリなら、入ってすぐに話し相手が見つかり、使い続けてもらいやすいという考えです。若い利用者にとっては、新しいアプリを最初に見つけて友だちに広めること自体が「かっこいい」とも述べています。米国のTikTokには、Frenzyを紹介する動画も多く投稿されました（36Kr）。\n立場：運営、利用者、保護者、競合\n運営：シルバータウン兄弟は、Frenzyを若い世代のための「スーパーアプリ」に育てたいと話しています。AIの速さを生かして新しい遊びを次々に加え、友だちと過ごす時間の中心に"
+        },
+        {
+          "type": "photo",
+          "url": "https://media.loom-app.com/loom/2026/12/08/25cacd07-9abf-4a40-93ea-327dbdf7d1bd/original.jpg?w=800",
+          "caption": "Frenzyの画面。左はミニゲームやクイズを集めた「Packs」の一覧、右は写真を犬の姿に変える機能を使った投稿",
+          "credit": "Screenshots/Frenzy（ビジネスインサイダー ジャパン）",
+          "sourceUrl": "https://www.businessinsider.jp/article/2612-meet-frenzy-buzzy-social-app-lapse-mini-games-close-friends/"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/14.png?v=222ae24ed5",
+          "width": 1080,
+          "height": 2386,
+          "alt": "なることを目指しています（ビジネスインサイダー）。広告は出さないとしていますが、どうやって収益を上げるのかは明らかにしていません。\n利用者：App Storeの米国版では、評価は5点満点の4.8で、2.5万件の評価が集まっています（12月17日時点）。レビューには、知らない人の投稿やアルゴリズムに追われない「友だちだけの場所」を評価する声がある一方、5人の招待を求める作りが「マルチ商法のよう」だという不満や、ゲームや絵が生成AIで作られていることへの不満も見られます。\n保護者：年齢区分は13歳以上で、10代の利用が多いとみられます。TechCityは、プライバシーポリシーによると、名前や生年月日、電話番号に加えて、友だちを探したり招いたりするために連絡先に保存された電話番号を集めると伝えています。App Storeのレビューには、友だちの友だちを通じて知らない人から連絡が来ることや、年齢を偽る人がいることを心配する声もあります。会社は、個人情報を商売のために第三者に売ることはないとしています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/15.png?v=7e9618f3db",
+          "width": 1080,
+          "height": 2505,
+          "alt": "競合：ビジネスインサイダーによると、ゲーム、AI、SNSを組み合わせた新しいアプリはほかにも出ています。MetaもPocket、Instants、Museなど複数のアプリを試しており、大手も若い世代に向けた新しい形を探っています。\nFrenzy。運営：シルバータウン兄弟。若い世代のスーパーアプリを目指す。収益の方法は未公表 利用者：米国の評価は4.8（2.5万件）。招待の強制やAI生成への不満も 保護者：13歳以上。連絡先の電話番号の収集や、知らない人との接触を心配する声 競合：MetaもPocket、Instants、Museなどを試す 利用者数などは会社の説明で、外部では確かめられていない　図6　Frenzyをめぐる立場（各社の報道とApp Storeの表示から）\n見通し：定着するか、一時の流行か\n話題のSNSが一気に首位に立ち、その後すぐに失速する例は少なくありません。ビジネスインサイダーによると、写真アプリのPoparazziは2023年にサービスを終えました。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/16.png?v=fad90b8477",
+          "width": 1080,
+          "height": 2846,
+          "alt": "本当の自分を見せるSNSとして2022年に流行したBeRealは、伸びが止まったあと、2024年6月にフランスのゲーム会社Voodooに5億ユーロで買収されました（テッククランチ）。兄弟の前作Lapseも、首位から2か月ほどでダウンロードが約7割減りました。ClubhouseやBeRealのように熱狂のあとも続いているサービスもありますが、勢いを保つのは簡単ではありません。\n36Krによると、TikTokには「人気はもって2週間」と予想する投稿もありました。招待で広がる仕組みは、身近な友だちに行き渡ると伸びが鈍りやすいとみられます。友だちのつながりの中で、毎日開く理由を作り続けられるかが最初の分かれ目になりそうです。\n1. 毎日使われ続けるか 招待が身近な友だちに行き渡ったあとも、開く理由を作れるか 2. Android版と海外 Android版は準備中とされるが、時期は未定。日本での配信も未発表 3. どう稼ぐか 広告を出さないと約束。前作Lapseは費用がかさみSNS機能をやめた 4. データと安全 10代が多いとみられる。連絡先の扱いや知らない人との接触への備え　図7　これからの注目点\n次の注目点は、Android版と米国以外への広がりです。Android版は準備中とされていますが、時期は示されていません。日本での配信も発表されていません。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/17.png?v=975084abe2",
+          "width": 1080,
+          "height": 1503,
+          "alt": "もう一つはお金の問題です。Lapseは利用者が増えるにつれて運営の費用がかさみ、SNSの機能をやめる理由になりました。広告を出さないと約束したFrenzyが、どうやって費用をまかなうのかはまだ見えていません。\nそして、10代が多く使うとみられるアプリとして、連絡先などのデータの扱いや、知らない人との接触を防ぐ仕組みがどこまで整うかも問われます。友だちだけの場所という約束を、規模が大きくなっても守れるかが、Frenzyの行方を左右しそうです。\nこの記事は、ニュースの特集とは別に、いま話題のアプリを取り上げる番外編です。ランキングとダウンロード数は調査会社の推計、利用者数やメッセージの数は会社の説明で、編集部では確かめていません。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/18.png?v=d7b478f5bc",
+          "width": 1080,
+          "height": 2364,
+          "alt": "出典。フォーブス（Forbes）：What To Know About Frenzy—Social Media's Newest Viral App That Promises No Algorithm（2026年12月16日）、フォーブス ジャパン：広告もアルゴリズムもなし、新興SNS「Frenzy」がApp Storeで首位獲得（2026年12月17日）、ビジネスインサイダー ジャパン：フォロワー数より親しい友人との交流…新SNSアプリ「Frenzy」が急浮上（2026年12月）、Digital Today：Follower-free social app Frenzy gains traction in U.S.（2026年12月8日）、36Kr：After Years, New Acquaintance Social App Tops Overall US App Store Chart、App Store（米国）：frenzy - friends only、App Store（米国）：frenzy - friends only の評価とレビュー、App Store（カナダ）：frenzy - friends only（プライバシーの表示）、TechCity：Frenzy app: what it collects and what parents should check（2026年12月14日）、Appfigures：Lapse Loses Momentum as Downloads Drop 70%（2023年11月17日）、テッククランチ（TechCrunch）：Lapse, the app turning your phone into an old-school camera, snaps up $30M（2024年2月27日）"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/19.png?v=a1d91ac188",
+          "width": 1080,
+          "height": 1400,
+          "alt": "Product Hunt：Lapseのお知らせ（SNS機能の終了、2025年11月3日）、テッククランチ（TechCrunch）：Deal Dive: BeReal got its best-case-scenario exit（2024年6月15日）"
+        }
+      ],
+      "cardImage": {
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2026-12-21-frenzy-friends-app.jpg?v=247c80f448",
+        "width": 1080,
+        "height": 1440,
+        "alt": "番外編。急伸するSNSFrenzy友だちだけの場。米App Storeの無料アプリで首位に。イメージ：友だちだけのグループの会話"
+      }
+    },
     {
       "id": "2026-12-20-oil-middle-east",
       "title": "解説：石油と中東 産油国の動きがガソリン代に届くまで",
