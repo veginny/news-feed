@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T07:01:15+09:00",
+  "updatedAt": "2026-12-22T08:00:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,48 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0800",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T08:00:13+09:00",
+      "markets": "",
+      "highlight": "スターシップ、スターリンク衛星24基の軌道投入を完了　第16回飛行試験",
+      "articles": [
+        {
+          "id": "2026-12-22-0800-01",
+          "title": "スターシップ、スターリンク衛星24基の軌道投入を完了　第16回飛行試験",
+          "summary": "米スペースXは日本時間22日朝、大型ロケット「スターシップ」の第16回飛行試験で、新型の通信衛星「スターリンクV3」全24基の放出を終えたと発表しました。衛星は軌道に入った上段から放出されました。\n\nロケットの第1段はすでにテキサス州の打ち上げ施設で回収されています。上段は衛星投入後も飛行を続けており、スペースXは現地時間22日に同じ施設での回収を目指します。\n\n資料写真：2023年のスターシップ（SpaceX、パブリックドメイン）",
+          "publishedAt": "2026-12-22T07:37:43+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "storyId": "starship-flight-16",
+          "sources": [
+            {
+              "name": "Space.com",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
+            },
+            {
+              "name": "SpaceX・公式中継",
+              "url": "https://www.spacex.com/launches/starship-flight-16/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/spacex-starship-elon-musk-rocket-74ddebe477905fd61b3e78effe7e0a41"
+            }
+          ],
+          "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
+          "imageCredit": {
+            "author": "SpaceX",
+            "license": "Public domain",
+            "sourceUrl": "https://www.planetary.org/space-images/starship-prior-to-first-integrated-test-flight",
+            "caption": "資料写真：2023年1月、初の飛行試験前のスターシップ"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0701",
       "edition": "update",
@@ -5391,6 +5433,14 @@
     }
   ],
   "stories": [
+    {
+      "id": "starship-flight-16",
+      "title": "スターシップ第16回飛行試験と機体回収",
+      "summary": "スペースXは大型ロケット「スターシップ」の第16回飛行試験で第1段を回収し、通信衛星24基を軌道に投入しました。飛行を続ける上段もテキサス州の打ち上げ施設で回収する計画です。",
+      "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
+      "updatedAt": "2026-12-22T07:37:43+09:00",
+      "articleCount": 1
+    },
     {
       "id": "gmo-hosting-outage-dec-2026",
       "title": "GMOのレンタルサーバー停止と復旧状況",
