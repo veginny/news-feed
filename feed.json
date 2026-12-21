@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:00:01+09:00",
+  "updatedAt": "2026-12-22T02:06:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,72 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0206",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T02:06:13+09:00",
+      "markets": "",
+      "highlight": "OpenAI、未公開のAIモデルを一部の企業・研究機関に提供　第一弾は「GPT-Ada」",
+      "articles": [
+        {
+          "id": "2026-12-22-0206-01",
+          "title": "OpenAI、未公開のAIモデルを一部の企業・研究機関に提供　第一弾は「GPT-Ada」",
+          "summary": "OpenAIは21日、一般公開していないAIモデルを一部の企業や研究機関に提供する「OpenAI Voyager」を発表しました。第一弾のモデルは「GPT-Ada」で、参加先には半導体大手AMDやゲーム会社のEpic Gamesが含まれます。\n\n同社は半導体設計やソフトウェアの最適化、ゲーム制作などでの試験例を公表しました。参加先がモデルを直接使う場合と、開発中のモデルを用いてOpenAIの研究者が実験を代行する場合があり、一般向けの提供時期は示していません。\n\n資料写真：サンフランシスコのOpenAIオフィス（Coolcaesar／CC BY 4.0、無加工）",
+          "publishedAt": "2026-12-21T22:54:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/voyager/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+          "imageCredit": {
+            "author": "Coolcaesar",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+            "caption": "サンフランシスコのOpenAIオフィス（資料写真、無加工）"
+          }
+        },
+        {
+          "id": "2026-12-22-0206-02",
+          "title": "アマゾン、外部AIアシスタント「Instinct」と提携　米国で商品候補を表示",
+          "summary": "米アマゾンは21日、個人向けAIアシスタント「Instinct」と提携し、米国でアマゾンの商品を候補として表示する機能を提供し始めました。利用者はiMessageやRCSでInstinctに相談すると、アマゾンの買い物支援機能「Alexa for Shopping」を通じて商品候補を受け取れます。\n\n候補を見るだけなら、アマゾンのアカウントをInstinctに連携する必要はありません。詳しい商品情報の確認や購入は、会話内のリンクからアマゾンのサイトやアプリに移って行います。",
+          "publishedAt": "2026-12-21T22:30:16+09:00",
+          "topics": [
+            "ai",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "アマゾン",
+              "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Amazon_Spheres_2018.jpg",
+          "imageCredit": {
+            "author": "Andy Li",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_2018.jpg",
+            "caption": "シアトルのアマゾン本社敷地内にあるAmazon Spheres（2018年の資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0100",
       "edition": "update",
@@ -4675,47 +4741,6 @@
       ]
     },
     {
-      "id": "2026-12-19-0205",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T02:05:26+09:00",
-      "markets": "",
-      "highlight": "GMOのレンタルサーバー、Web表示の復旧進捗が55％に　全体の完了時期は未定",
-      "articles": [
-        {
-          "id": "2026-12-19-0205-01",
-          "title": "GMOのレンタルサーバー、Web表示の復旧進捗が55％に　全体の完了時期は未定",
-          "summary": "GMOインターネットは19日午前2時、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が55％になったと発表しました。18日午後6時の40％、同日午後10時の50％から進みました。両サービスは不正アクセスを受けて停止し、17日午前8時からWeb表示を順次再開しています。\n\n再開後も一部のサイトが正常に表示されない問題があり、同社は順次対応しています。全サーバーの復旧完了時期は未定で、次回の進捗報告は19日午前6時の予定です。",
-          "sources": [
-            {
-              "name": "GMOインターネット（19日2時の定期報告）",
-              "url": "https://internet.gmo/info/news/6"
-            },
-            {
-              "name": "ConoHa WING（利用者向け案内）",
-              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
-            },
-            {
-              "name": "ASCII.jp（復旧開始の報道）",
-              "url": "https://ascii.jp/elem/000/004/461/4461722/"
-            }
-          ],
-          "publishedAt": "2026-12-19T02:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 1,
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "imageCredit": {
-            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -4923,7 +4948,7 @@
       "summary": "GMOインターネットは、不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」の全Webサーバーを12月20日午後3時半ごろに再開しました。一部サイトでは表示や動作の不具合が残り、同社が個別に対応しています。復旧したデータにバックアップ後の更新が反映されていない場合があります。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-20T16:00:00+09:00",
-      "articleCount": 6
+      "articleCount": 5
     },
     {
       "id": "gsdf-matsumoto-private-training",
