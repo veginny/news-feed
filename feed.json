@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T03:04:04+09:00",
+  "updatedAt": "2026-12-22T04:04:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,77 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0404",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T04:04:38+09:00",
+      "markets": "",
+      "highlight": "Anthropic、Claudeの行動指針を改定　他のAIと協働する際のルールを追加",
+      "articles": [
+        {
+          "id": "2026-12-22-0404-01",
+          "title": "Anthropic、Claudeの行動指針を改定　他のAIと協働する際のルールを追加",
+          "summary": "米Anthropicは21日、AI「Claude」の行動指針「Claude’s constitution」の第2版を公開しました。Claudeが高い自律性を持って他のAIと作業する場面を想定し、判断や報告のルールをまとめた節を新設しました。自分や他のAIが許可の範囲を逸脱したと認識した場合は、求められていなくても関係する人間の監督者に報告するよう定めています。\n\n危険性の高い操作を許可なく進めず、必要な承認を求める一方、無断で社外に告発することは原則として認めません。同社はこの文書を一般提供する主要モデルの訓練に用いており、特定用途向けの一部モデルは適用対象外としています。\n\n資料写真：Anthropicが入居するサンフランシスコの建物、2020年撮影（HaeB、CC BY-SA 4.0、改変なし）。",
+          "sources": [
+            {
+              "name": "Anthropic（改定履歴）",
+              "url": "https://github.com/anthropics/claude-constitution/commit/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6"
+            },
+            {
+              "name": "Anthropic（行動指針）",
+              "url": "https://www.anthropic.com/constitution"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/"
+            }
+          ],
+          "publishedAt": "2026-12-22T03:14:55+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+          "imageCredit": {
+            "author": "HaeB",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+            "caption": "資料写真：サンフランシスコのAnthropic入居ビル、2020年撮影（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-22-0404-02",
+          "title": "スペイン交通総局、サイバー攻撃で一部サービスを制限　アプリとオンライン手続きに影響",
+          "summary": "スペインの交通総局（DGT）は21日、サイバー攻撃を受け、一部のサービスが数日間制限される可能性があると明らかにしました。スペインの通信社エウロパ・プレスによると、交通総局はスマートフォン向けアプリ「miDGT」とオンライン窓口での手続きに影響が出ていると説明しました。総局はシステムと市民の情報を守るための措置を取り、政府のサイバーセキュリティ機関と連携しています。\n\nクリスマスの移動が増える時期に重なりますが、総局は安全性を確認できたサービスから順次再開する方針です。具体的な復旧時刻は示していません。",
+          "sources": [
+            {
+              "name": "エウロパ・プレス",
+              "url": "https://www.europapress.es/motor/sector-00644/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-algunos-servicios-proximos-dias-20261221174315.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/spains-traffic-authority-says-services-affected-cybersecurity-incident-2026-12-21/"
+            }
+          ],
+          "publishedAt": "2026-12-22T00:47:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_4.JPG",
+          "imageCredit": {
+            "author": "Zarateman",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_4.JPG",
+            "caption": "資料写真：マドリードのスペイン交通総局"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0304",
       "edition": "update",
