@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T17:14:45+09:00",
+  "updatedAt": "2026-12-21T17:15:11+09:00",
   "explainers": [
     {
       "id": "2026-12-21-frenzy-friends-app",
@@ -13,7 +13,7 @@
         "startups",
         "us"
       ],
-      "publishedAt": "2026-12-21T18:30:00+09:00",
+      "publishedAt": "2026-12-21T17:10:00+09:00",
       "readingMinutes": 10,
       "coverImage": {
         "url": "https://media.loom-app.com/loom/2026/12/08/59149c53-a92c-4e10-87b6-ff3c86093470/original.jpg?w=1200&h=630",
@@ -267,7 +267,7 @@
       "pages": [
         {
           "type": "page",
-          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/01.png?v=ddb668a9ec",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2026-12-21-frenzy-friends-app/01.png?v=1fb7570bb7",
           "width": 1080,
           "height": 2340,
           "alt": "急伸するSNS「Frenzy」 友だちだけの場は なぜ受けたのか。米国のApp Storeで12月、無料アプリの首位に立ったSNSアプリ「Frenzy（フレンジー）」。フォロワーも広告もなく、友だちだけでつながるというこのアプリは何なのか。作り手の前作、急伸の仕組み、心配される点、定着の見通しを図で整理した番外編です。"
