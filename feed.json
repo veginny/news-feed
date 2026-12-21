@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T21:08:00+09:00",
+  "updatedAt": "2026-12-21T22:02:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,79 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-2202",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T22:02:09+09:00",
+      "markets": "",
+      "highlight": "欧州委、NVIDIAのHugging Face買収案を審査へ　承認前の買収完了は不可",
+      "articles": [
+        {
+          "title": "欧州委、NVIDIAのHugging Face買収案を審査へ　承認前の買収完了は不可",
+          "summary": "欧州委員会は12月21日、米半導体大手NVIDIAによる米Hugging Faceの買収案を、EUの企業結合規則に基づいて審査すると発表しました。Hugging Faceは、開発者らがAIモデルやデータセットを共有する場を運営しています。NVIDIAは9月に買収で合意し、株主への支払い約119億ドルに加え、従業員向けの株式報酬を最大約10億ドルとしています。\n\nこの取引は通常のEUへの届け出基準に達していませんが、NVIDIAが欧州委に審査を要請し、国内で審査できるドイツ、アイルランド、イタリアは期限内に異議を出しませんでした。欧州委は正式な届け出を待っており、NVIDIAは承認を得るまで取引を完了できません。",
+          "topics": [
+            "ai",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "publishedAt": "2026-12-21T19:53:00+09:00",
+          "sources": [
+            {
+              "name": "欧州委員会",
+              "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/mex_26_2893/MEX_26_2893_EN.pdf"
+            },
+            {
+              "name": "NVIDIA（米SEC提出資料）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
+            },
+            {
+              "name": "PolicyQuant",
+              "url": "https://policyquant.com/news/eu-commission-to-review-nvidia-12-9-billion-hugging-face-deal-2026/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Brussels-Berlaymont_building_%281%29.jpg",
+          "imageCredit": {
+            "author": "Romaine",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brussels-Berlaymont_building_(1).jpg",
+            "caption": "資料写真：ブリュッセルの欧州委員会本部"
+          },
+          "id": "2026-12-21-2202-01"
+        },
+        {
+          "title": "クルードラゴン、ISSの別の接続口に再ドッキング　スターライナー試験へ準備",
+          "summary": "米航空宇宙局（NASA）は、宇宙飛行士4人を乗せたスペースXのクルードラゴンが、12月21日21時08分（日本時間）に国際宇宙ステーション（ISS）の別の接続口に再ドッキングしたと発表しました。宇宙船は同日20時20分に「ハーモニー」区画の前方の接続口を離れ、宇宙側を向く接続口に移動しました。有人のドラゴンがISSで接続口を移したのは6回目です。\n\n空いた前方の接続口は、ボーイングの宇宙船「スターライナー」の次回試験飛行に使う予定です。NASAはこの飛行で宇宙船の性能と、将来の有人飛行に向けた設計変更を確認する方針です。",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "publishedAt": "2026-12-21T21:11:53+09:00",
+          "sources": [
+            {
+              "name": "NASA（再ドッキング報告）",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/"
+            },
+            {
+              "name": "NASA（離脱報告）",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/"
+            },
+            {
+              "name": "SpacePolicyOnline",
+              "url": "https://spacepolicyonline.com/events/crew-13-port-relocation-dec-21-2026-earth-orbit-coverage-begins-600-am-et/"
+            }
+          ],
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2024/05/iss071e052067.jpg",
+          "imageCredit": {
+            "author": "NASA",
+            "license": "Public domain (NASA)",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
+            "caption": "資料写真：2024年5月のドラゴン宇宙船の移動"
+          },
+          "id": "2026-12-21-2202-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-2108",
       "edition": "update",
