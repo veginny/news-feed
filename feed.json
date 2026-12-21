@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:45:00+09:00",
+  "updatedAt": "2026-12-22T01:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,77 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T01:00:01+09:00",
+      "markets": "",
+      "highlight": "ポーランド、政府系企業にサイバー対策強化を要請　エネルギー大手への攻撃受け",
+      "articles": [
+        {
+          "id": "2026-12-22-0100-01",
+          "title": "ポーランド、政府系企業にサイバー対策強化を要請　エネルギー大手への攻撃受け",
+          "summary": "ポーランド政府は21日、国が経営を支配する企業にサイバー対策への支出を増やすよう求めました。国家資産省は政府系企業の経営陣と会合を開き、サイバー攻撃に備えるための勧告19項目をまとめました。\n\n会合のきっかけは、前週にエネルギー大手オルレンと電力大手タウロンが相次いでサイバー攻撃を受けたことです。オルレンでは業務に支障が出ており、タウロンは電力販売部門で顧客データが流出した可能性を調べています。\n\n資料写真：ワルシャワの国家資産省（Wistula／CC BY-SA 4.0、無加工）",
+          "publishedAt": "2026-12-21T20:26:00+09:00",
+          "topics": [
+            "tech",
+            "energy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/poland-tells-state-firms-boost-cybersecurity-spending-amid-growing-threats-2026-12-21/"
+            },
+            {
+              "name": "CyberDefence24",
+              "url": "https://cyberdefence24.pl/polityka-i-prawo/polska/rzad-reaguje-na-cyberataki-19-rekomendacji-dla-panstwowych-spolek"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ministerstwo_Aktyw%C3%B3w_Pa%C5%84stwowych%2C_Wsp%C3%B3lna_6%2C_Warsaw%2C_206.jpg",
+          "imageCredit": {
+            "author": "Wistula",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministerstwo_Aktyw%C3%B3w_Pa%C5%84stwowych,_Wsp%C3%B3lna_6,_Warsaw,_206.jpg",
+            "caption": "ワルシャワの国家資産省（資料写真、無加工）"
+          }
+        },
+        {
+          "id": "2026-12-22-0100-02",
+          "title": "イスラエル、初の駐モロッコ大使にコーヘン元福祉相　双方が大使を任命",
+          "summary": "イスラエルのラピド外相は21日、初の駐モロッコ大使にメイール・コーヘン元福祉相を任命したと発表しました。モロッコは14日に初の駐イスラエル大使を任命しており、今回で双方が大使を指名しました。\n\n両国は2020年に関係を正常化し、今年9月に連絡事務所を大使館に格上げすることで合意していました。モロッコ出身のコーヘン氏は、2027年夏に首都ラバトで着任する見通しです。\n\n資料写真：メイール・コーヘン氏（Shlomi Amsalem／Knesset Archives／CC BY-SA 4.0、無加工）",
+          "publishedAt": "2026-12-21T20:29:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "エルサレム・ポスト",
+              "url": "https://fr.jpost.com/israel-news/article-918857"
+            },
+            {
+              "name": "アナドル通信",
+              "url": "https://haberintelifi.aa.com.tr/en/middle-east/israel-names-1st-ambassador-to-morocco-in-reciprocal-appointments/4166019"
+            },
+            {
+              "name": "アラブニュース（AFP）",
+              "url": "https://www.arabnews.com/middle-east/israel-names-first-ambassador-to-morocco-reciprocating-kingdoms-move-3017275"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Meir_Cohen_%28SHL_8579%29.jpg",
+          "imageCredit": {
+            "author": "Shlomi Amsalem / Knesset Archives",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meir_Cohen_(SHL_8579).jpg",
+            "caption": "メイール・コーヘン氏（資料写真、無加工）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0045",
       "edition": "update",
@@ -4645,70 +4716,6 @@
       ]
     },
     {
-      "id": "2026-12-19-0100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T01:00:00+09:00",
-      "markets": "",
-      "highlight": "ウォルターズ・クルワー、法律AIのZenoを買収　最大3000万ユーロ",
-      "articles": [
-        {
-          "id": "2026-12-19-0100-01",
-          "title": "ウォルターズ・クルワー、法律AIのZenoを買収　最大3000万ユーロ",
-          "summary": "オランダの情報サービス大手ウォルターズ・クルワーは18日、法律分野のAIを開発するオランダの新興企業Zenoの買収を完了したと発表しました。買収額は最大3000万ユーロで、2000万ユーロを先に支払い、残りは業績目標の達成に応じて支払います。Zenoはオランダで200を超える法律事務所にサービスを提供しています。\n\nウォルターズ・クルワーは、法令や判例などの自社資料とZenoの調査技術を、法律実務向けのAIサービス「Libra」と組み合わせる方針です。Zenoの従業員34人は同社の法務・規制部門に移り、Libraの開発チームと連携します。",
-          "sources": [
-            {
-              "name": "ウォルターズ・クルワー（発表）",
-              "url": "https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno"
-            },
-            {
-              "name": "Unite.AI",
-              "url": "https://www.unite.ai/wolters-kluwer-completes-acquisition-of-legal-ai-startup-zeno/"
-            }
-          ],
-          "publishedAt": "2026-12-18T22:07:00+09:00",
-          "topics": [
-            "ai",
-            "startups"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-0052",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T00:52:47+09:00",
-      "markets": "18日の日経平均の終値は前日比716円39銭高の6万0482円35銭でした。ドル円は19日0時50分ごろ、1ドル＝161円70銭前後で推移しています。",
-      "highlight": "気象庁、北海道・三陸沖後発地震注意情報を発表　北海道から千葉の182市町村に備え呼びかけ",
-      "articles": [
-        {
-          "id": "2026-12-19-0052-01",
-          "title": "気象庁、北海道・三陸沖後発地震注意情報を発表　北海道から千葉の182市町村に備え呼びかけ",
-          "summary": "気象庁は19日、18日午後9時54分ごろに北海道東方沖で起きた地震を受けて「北海道・三陸沖後発地震注意情報」を発表しました。気象庁によると、この地震の規模はマグニチュード7.4（当初の発表は7.2）、精査したモーメントマグニチュード（Mw）は7.1で、千島海溝・日本海溝沿いの巨大地震の想定震源域に影響を与える場所で起きたため、発表の基準を満たしました。北海道の根室沖から東北地方の三陸沖にかけての想定震源域では、Mw8クラス以上の新たな大規模地震が起きる可能性が平常時と比べて相対的に高まっているとしています。\n\n防災庁は、北海道から千葉県にかけての182市町村を強い揺れや津波への防災対応をとるべき地域とし、住民に地震や津波が起きたときにすぐ避難できるよう準備しておくよう呼びかけています。気象庁は、世界の約100年間の事例ではMw7.0以上の地震の後7日以内にMw7.8以上の地震が起きる確率はおおむね1％程度だとしたうえで、この情報は特定の期間中に大規模地震が必ず起きると知らせるものではないと説明しています。",
-          "sources": [
-            {
-              "name": "気象庁",
-              "url": "https://www.data.jma.go.jp/eew/data/nceq/list/202612190015_list.html"
-            },
-            {
-              "name": "ABEMA TIMES（ANN）",
-              "url": "https://times.abema.tv/articles/-/10298842"
-            }
-          ],
-          "publishedAt": "2026-12-19T00:21:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "storyId": "hokkaido-east-quake-dec-2026",
-          "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -4940,7 +4947,7 @@
       "summary": "18日午後9時54分ごろ、北海道東方沖を震源とするマグニチュード7.4の地震があり、北海道別海町で震度5強を観測しました。気象庁は19日、北海道・三陸沖後発地震注意情報を発表し、7道県182市町村に25日午後10時までの1週間、すぐ避難できる態勢を取るよう呼びかけています。政府の地震調査委員会は19日に臨時会合を開き、小原一成委員長が「周辺は規模の近い地震が短期間で続発しやすい」として備えを求めました。",
       "imageUrl": "https://times-abema.ismcdn.jp/mwimgs/4/2/1200w/img_429c5cb94c37700f4e4b2e4c49f65d36246124.jpg",
       "updatedAt": "2026-12-19T22:03:00+09:00",
-      "articleCount": 2
+      "articleCount": 1
     },
     {
       "id": "markets-ai-funding-fed-hikes",
