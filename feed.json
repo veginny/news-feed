@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:45:00+09:00",
+  "updatedAt": "2026-12-21T17:03:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,98 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-1703",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T17:03:18+09:00",
+      "markets": "日経平均の終値は前営業日比956円41銭高（1.58％）の6万1438円76銭でした（共同通信）。",
+      "highlight": "三井住友銀行、iOS 18未満でアプリのサポート終了へ　23日から順次",
+      "articles": [
+        {
+          "title": "三井住友銀行、iOS 18未満でアプリのサポート終了へ　23日から順次",
+          "summary": "三井住友銀行は、iOS 18未満のiPhoneで銀行アプリのサポートを12月23日から順次終了します。同行は公式サイトで対象となるOSと開始日を案内しています。共同通信によると、対象端末では順次アプリが使えなくなります。\n\n同行は不正送金などの被害を防ぐため、利用者に端末のOSと公式アプリを最新版に更新するよう呼びかけています。古いOSを使っている利用者は、端末の設定で更新できるか確認できます。",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "publishedAt": "2026-12-21T15:56:00+09:00",
+          "sources": [
+            {
+              "name": "三井住友銀行",
+              "url": "https://www.smbc.co.jp/kojin/spaplli/directapp/"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2071180"
+            },
+            {
+              "name": "神戸新聞",
+              "url": "https://www.kobe-np.co.jp/news/economy/202612/0021156916.shtml"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sumitomo_Bank_Building.jpg",
+          "imageCredit": {
+            "author": "Sakai Yayoi",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sumitomo_Bank_Building.jpg",
+            "caption": "資料写真：三井住友銀行大阪本店ビル"
+          },
+          "id": "2026-12-21-1703-01"
+        },
+        {
+          "title": "公取委、クリエイトエス・ディーに警告　納入業者の従業員派遣で費用負担せず",
+          "summary": "公正取引委員会は12月21日、ドラッグストアを運営するクリエイトエス・ディーに独占禁止法違反のおそれがあるとして警告しました。公取委によると、同社は遅くとも2024年9月から2026年6月にかけて、新規開店や改装などの際に、納入業者の従業員らに商品の陳列や撤去をさせていました。共同通信によると、派遣された従業員は延べ約2万人です。\n\n公取委は、同社が派遣に通常必要な費用の全部または一部を負担していなかったと指摘しました。取引上の優位な立場を利用して同様の行為をしないよう求めています。",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "publishedAt": "2026-12-21T15:40:00+09:00",
+          "sources": [
+            {
+              "name": "公正取引委員会",
+              "url": "https://www.jftc.go.jp/houdou/pressrelease/2026/dec/261221_yuuetsuTF.html"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2071140"
+            }
+          ],
+          "id": "2026-12-21-1703-02"
+        },
+        {
+          "title": "北陸新幹線の敦賀・新大阪間、大阪府市などが決議　早期着工へ財源確保を要望",
+          "summary": "大阪府や大阪市などでつくる協議会は12月21日、大阪市で会合を開き、北陸新幹線の敦賀・新大阪間の早期着工に向けて国に財源確保などを求める決議を採択しました。吉村洋文・大阪府知事は、大規模災害時に東海道新幹線の代替になると述べました。\n\n決議では、沿線住民への丁寧な説明や環境影響評価を進めるよう求めています。国土交通省では、着工の条件となる投資効果や収支採算性などの検討が続いています。",
+          "topics": [
+            "mobility"
+          ],
+          "importance": 2,
+          "publishedAt": "2026-12-21T15:49:00+09:00",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2071139"
+            },
+            {
+              "name": "大阪府",
+              "url": "https://www.pref.osaka.lg.jp/hodo/fumin/o130090/prs_51113.html"
+            },
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/tetsudo01_hh_000272.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Platform_No.13_%26_40_of_Kanazawa_station.jpg",
+          "imageCredit": {
+            "author": "Sid0327",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platform_No.13_%26_40_of_Kanazawa_station.jpg",
+            "caption": "資料写真：北陸新幹線・金沢駅のホーム"
+          },
+          "id": "2026-12-21-1703-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-1645",
       "edition": "update",
