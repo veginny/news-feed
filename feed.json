@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T14:40:00+09:00",
+  "updatedAt": "2026-12-21T15:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,117 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-1500",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T15:00:01+09:00",
+      "markets": "21日の東京市場では、日経平均が取引時間中に前週末比1.5％上昇しました（ロイター）。",
+      "highlight": "フランキー・ヴァリさん死去、92歳　「シェリー」で知られる米フォー・シーズンズの歌手",
+      "articles": [
+        {
+          "id": "2026-12-21-1500-01",
+          "title": "フランキー・ヴァリさん死去、92歳　「シェリー」で知られる米フォー・シーズンズの歌手",
+          "summary": "米ボーカルグループ「フォー・シーズンズ」のリード歌手、フランキー・ヴァリさんが現地時間20日、92歳で亡くなりました。遺族とグループの運営団体が米誌ピープルに声明を出して明らかにしました。ヴァリさんは高音のファルセットを持ち味とし、1962年に全米1位となった「シェリー」や「ビッグ・ガールズ・ドント・クライ」などを歌いました。\n\nソロでも「君の瞳に恋してる」がヒットし、フォー・シーズンズとして1990年にロックの殿堂入りを果たしました。グループの歩みを題材としたブロードウェーのミュージカル「ジャージー・ボーイズ」は2005年に初演され、トニー賞を受賞しました。写真は2022年の公演です。",
+          "publishedAt": "2026-12-21T12:55:14+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "People",
+              "url": "https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/frankie-valli-four-seasons-obit-244894932d3d7a257e99e58f7b7415e8"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Frankie_Valli_Liverpool_03.jpg",
+          "imageCredit": {
+            "author": "NewShirtAgency",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_Liverpool_03.jpg"
+          }
+        },
+        {
+          "id": "2026-12-21-1500-02",
+          "title": "『グランブルーファンタジー』の緊急メンテナンス終了　ログイン情報は漏えいの対象外",
+          "summary": "Cygamesは21日、ゲーム『グランブルーファンタジー』の緊急メンテナンス終了を発表し、同日14時からサービスを再開すると案内しました。サーバーへの不正アクセスが判明し、今月7日からサービスを停止して、運用環境を移す作業を進めていました。今回の調査で、一部のゲーム内データやプロフィールに表示されるIDが漏えいした可能性があると説明しました。\n\nログインに使う外部サービスのIDやパスワードは対象に含まれず、従来の方法でログインできるとしています。長期停止のおわびとして全プレイヤーにゲーム内アイテムを配り、停止中に参加できなかったイベントなどについても別途補てんします。",
+          "publishedAt": "2026-12-21T13:08:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437018"
+            },
+            {
+              "name": "Cygames",
+              "url": "https://www.cygames.co.jp/news/id-25214"
+            },
+            {
+              "name": "グランブルーファンタジー公式",
+              "url": "https://granbluefantasy.com/ja/news/9816/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-1500-03",
+          "title": "インド東部の炭鉱爆発、坑内の浸水で捜索難航　救助隊が水中カメラで確認",
+          "summary": "インド東部の西ベンガル州で13日に起きたチナクリ第3炭鉱の爆発事故で、21日も坑内の浸水が行方不明者の捜索を妨げています。救助隊は水中カメラを使って坑道の奥を確認しており、潜水隊員が入れるか判断するために採取した水の分析を進めています。炭鉱を所有するイースタン・コールフィールズの幹部によると、換気や電力の復旧作業も並行して進めています。\n\n地元警察は、事故の証拠を損なった疑いで2人を逮捕し、事故に関連する逮捕者は計8人になったと現地紙が報じました。爆発の原因については調査が続いています。",
+          "publishedAt": "2026-12-21T13:11:43+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/flooding-stalls-recovery-missing-miners-after-india-coal-mine-blast-2026-12-21/"
+            },
+            {
+              "name": "インディアン・エクスプレス",
+              "url": "https://indianexpress.com/article/cities/kolkata/asansol-chinakuri-mine-blast-two-held-cctv-evidence-35-bodies-recovered-11014514/"
+            },
+            {
+              "name": "タイムズ・オブ・インディア",
+              "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-rescuers-use-underwater-cameras-drones-kin-claim-safety-lapses-top-developments/articleshow/136910296.cms"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-21-1500-04",
+          "title": "アーチ、アニメ制作向け絵コンテツールを無料公開　ブラウザーで尺やカット番号を自動集計",
+          "summary": "アニメ制作会社のアーチは21日、ブラウザーで絵コンテを作れる「Griffith（グリフィス）」の無料ベータ版を公開しました。産業技術総合研究所と共同で開発し、日本のアニメ制作で一般的なA4縦・5コマの書式に対応しています。脚本のテキストを取り込んでカットごとに分けられ、途中でカットを挿入・削除しても番号や合計尺が自動で更新されます。\n\nPCやiPadなどのブラウザー上で使え、監督や演出家だけでなく、学生も参加できます。同社は試験公開中も機能を追加し、今後は複数人での同時編集にも対応する予定です。",
+          "publishedAt": "2026-12-21T13:49:00+09:00",
+          "topics": [
+            "software",
+            "culture"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "ARCH",
+              "url": "https://archinc.jp/ja/news/3924"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437022"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-21-1440",
       "edition": "update",
