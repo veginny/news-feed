@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T11:40:00+09:00",
+  "updatedAt": "2026-12-21T12:00:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-1200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T12:00:06+09:00",
+      "markets": "",
+      "highlight": "米アドバンストMD、医療ソフトの段階的な復旧へ　日本時間22日未明をめど",
+      "articles": [
+        {
+          "id": "2026-12-21-1200-01",
+          "title": "米アドバンストMD、医療ソフトの段階的な復旧へ　日本時間22日未明をめど",
+          "summary": "米医療ソフト会社アドバンストMDは21日、停止中のサービスを米山岳部時間の21日正午ごろ（日本時間22日午前4時ごろ）から段階的に復旧する方針を明らかにしました。同社はシステム内で不正な活動を確認し、患者や顧客の情報を保護するため、17日にサービスを予防的に停止しました。米テッククランチによると、同社の電子カルテは全米の1万4000超の医療機関で約6万5000人の医療従事者に使われています。\n\n最初の段階では電子カルテの閲覧や診療予約、オンライン診療などを再開する一方、カード決済や外部システムとの連携などは引き続き利用できない見通しです。再開後は全利用者がパスワードを再設定する必要があります。同社は、現時点では患者の医療情報や顧客の個人情報が事案に関与したとはみていないとし、調査を続けています。",
+          "publishedAt": "2026-12-21T11:08:00+09:00",
+          "importance": 2,
+          "topics": [
+            "tech",
+            "health"
+          ],
+          "sources": [
+            {
+              "name": "AdvancedMD（稼働状況）",
+              "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+            },
+            {
+              "name": "AdvancedMD（利用者向け発表）",
+              "url": "https://info.advancedmd.com/security-update-resource-center.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-21-1140",
       "edition": "update",
