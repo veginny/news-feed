@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T04:04:38+09:00",
+  "updatedAt": "2026-12-22T05:04:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0504",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T05:04:13+09:00",
+      "markets": "",
+      "highlight": "米アドバンストMD、医療ソフトの復旧開始を延期　電子カルテや患者窓口の停止続く",
+      "articles": [
+        {
+          "id": "2026-12-22-0504-01",
+          "title": "米アドバンストMD、医療ソフトの復旧開始を延期　電子カルテや患者窓口の停止続く",
+          "summary": "米医療ソフト会社アドバンストMDは21日、停止中のサービスを同日正午ごろ（日本時間22日午前4時ごろ）から段階的に再開する計画を延期しました。安全に復旧させるための作業が想定より長引いているとし、新たな再開時刻は示していません。同社は今回の延期について、新たな侵入ではなく予防的な安全対策によるものだと説明しています。\n\n同社は17日から電子カルテ、患者向けポータル、診療予約などのサービスを停止しています。最初の段階ではこれらの機能の一部を再開する計画で、同社は復旧時期や利用できる機能が分かり次第、改めて知らせるとしています。",
+          "sources": [
+            {
+              "name": "AdvancedMD（稼働状況）",
+              "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
+            },
+            {
+              "name": "Gridinsoft",
+              "url": "https://blog.gridinsoft.com/advancedmd-outage-security-incident/"
+            }
+          ],
+          "publishedAt": "2026-12-22T02:43:03+09:00",
+          "topics": [
+            "tech",
+            "health"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-22-0504-02",
+          "title": "米国の転職希望年収、平均9万ドルで調査開始以来最高　NY連銀11月調査",
+          "summary": "米ニューヨーク連邦準備銀行が21日に公表した11月の労働市場調査では、転職を受け入れる最低年収の回答が平均9万16ドルでした。前回7月の8万8387ドルから増え、2014年の調査開始以来で最も高くなりました。一方、回答者が実際に提示されると見込む平均年収は、7万4133ドルから7万3385ドルに下がりました。\n\n過去4週間に仕事を探した人の割合は、24.9％から27.1％に上昇しました。賃金以外の福利厚生と昇進機会に対する満足度は、いずれも調査開始以来の最低水準でした。\n\n資料写真：ニューヨーク連邦準備銀行の建物（Beyond My Ken、CC BY-SA 4.0、改変なし）。",
+          "sources": [
+            {
+              "name": "ニューヨーク連邦準備銀行",
+              "url": "https://www.newyorkfed.org/microeconomics/sce/labor"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/markets/wealth/ny-fed-survey-finds-wage-needed-accept-new-job-record-high-2026-12-21/"
+            }
+          ],
+          "publishedAt": "2026-12-22T01:00:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/2013_Federal_Reserve_Bank_of_New_York_from_William_Street_top.jpg",
+          "imageCredit": {
+            "author": "Beyond My Ken",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Federal_Reserve_Bank_of_New_York_from_William_Street_top.jpg",
+            "caption": "資料写真：ニューヨーク連邦準備銀行（改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0404",
       "edition": "update",
