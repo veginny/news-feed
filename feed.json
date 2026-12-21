@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T22:45:00+09:00",
+  "updatedAt": "2026-12-21T23:03:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,103 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-2303",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-21T23:03:01+09:00",
+      "markets": "",
+      "highlight": "EU、自動車の域内生産優遇と排出規制で合意できず　協議は来年に持ち越し",
+      "articles": [
+        {
+          "id": "2026-12-21-2303-01",
+          "title": "EU、自動車の域内生産優遇と排出規制で合意できず　協議は来年に持ち越し",
+          "summary": "欧州連合（EU）の加盟国は21日、域内で生産した製品を優遇する制度案と、乗用車・小型商用車の二酸化炭素（CO₂）排出基準の見直し案で合意に至りませんでした。生産地の基準をめぐっては、優遇対象となる電気自動車の判定で、日本や韓国の部品を認めるかが争点となっています。\n\n排出規制案では、特定の燃料だけで走る車を基準達成に向けてどの程度認めるかでも意見が割れました。協議は2027年1月にEU理事会の議長国を引き継ぐリトアニアの下で続きます。\n\n資料写真：ブリュッセルのエウロパ・ビル（FrDr／CC BY-SA 4.0、無加工）",
+          "publishedAt": "2026-12-21T20:20:25+09:00",
+          "topics": [
+            "mobility",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/eu-talks-made-europe-rules-car-co2-targets-collapse-2026-12-21/"
+            },
+            {
+              "name": "アナドル通信",
+              "url": "https://www.aa.com.tr/en/europe/eu-auto-industry-deals-stall-as-irish-presidency-ends/4165968"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Europa_building_01.jpg",
+          "imageCredit": {
+            "author": "FrDr",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa_building_01.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "ブリュッセルのエウロパ・ビル（資料写真、無加工）"
+          }
+        },
+        {
+          "id": "2026-12-21-2303-02",
+          "title": "米キャピタル・ワン、自動車売買サイトCars.comを買収へ　株式取得額は約9億9300万ドル",
+          "summary": "米金融大手キャピタル・ワンは21日、自動車売買サイトを運営する米Cars.comを現金で買収する契約を結んだと発表しました。買付価格は1株17ドルで、前営業日の終値を32.5％上回ります。\n\nキャピタル・ワンは、自動車ローンの比較などができる自社サービスと、Cars.comの車両検索・販売店向けソフトウェアを組み合わせる方針です。買収の完了は米国とカナダでの競争法上の手続きなどを条件とし、両社は2027年1〜3月を見込んでいます。",
+          "publishedAt": "2026-12-21T22:00:00+09:00",
+          "topics": [
+            "mobility",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "キャピタル・ワン／Cars.com（米SEC提出資料）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020dex991.htm"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/transactional/us-lender-capital-one-buy-carscom-993-million-auto-finance-push-2026-12-21/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/CapitalOne-6454-032122.jpg",
+          "imageCredit": {
+            "author": "Duane Lempke",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:CapitalOne-6454-032122.jpg",
+            "caption": "米バージニア州のキャピタル・ワン・センター（資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-21-2303-03",
+          "title": "米アッヴィ、中国企業と肥満症治療薬候補で提携　契約一時金と条件付き支払いは最大22億ドル",
+          "summary": "米製薬大手アッヴィは21日、中国の広東レイノベント・バイオテックが開発する肥満症などの治療薬候補について、独占ライセンス契約を結んだと発表しました。アッヴィは中国本土、香港、マカオ、台湾を除く地域で、対象薬の開発・製造・販売の権利を取得します。\n\n契約一時金は1億5000万ドルで、開発や承認、販売で条件を達成した場合の追加払いは最大20億5000万ドルです。対象に含まれる「RAY1225」は承認前の薬で、中国で肥満症を対象とする第3相試験が終了し、2型糖尿病を対象とする第3相試験も進められています。\n\n資料写真：アッヴィ本社（LittleT889／CC BY 4.0、無加工）",
+          "publishedAt": "2026-12-21T21:47:10+09:00",
+          "topics": [
+            "health",
+            "us",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "アッヴィ",
+              "url": "https://news.abbvie.com/2026-12-21-AbbVie-Enters-into-Exclusive-Licensing-Agreement-with-Raynovent,-Expanding-Obesity-Pipeline"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/transactional/abbvie-signs-up-22-billion-deal-with-chinas-raynovent-obesity-drug-2026-12-21/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/AbbVie.jpg",
+          "imageCredit": {
+            "author": "LittleT889",
+            "license": "CC BY 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AbbVie.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "caption": "アッヴィ本社（資料写真、無加工）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-21-2245",
       "edition": "update",
