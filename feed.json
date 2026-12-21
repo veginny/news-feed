@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T18:40:00+09:00",
+  "updatedAt": "2026-12-21T19:03:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-21-1903",
+      "edition": "update",
+      "title": "速報",
+      "publishedAt": "2026-12-21T19:03:06+09:00",
+      "markets": "",
+      "highlight": "三井住友信託銀行、年金などの情報流出の可能性　850件でカード暗証番号も",
+      "articles": [
+        {
+          "title": "三井住友信託銀行、年金などの情報流出の可能性　850件でカード暗証番号も",
+          "summary": "三井住友信託銀行は12月21日、確定拠出年金の残高確認などに使う「三井住友信託ライフガイド」と関連システムが不正アクセスを受け、顧客情報の一部が外部に漏れた可能性があると発表しました。調査対象は確定拠出年金関連で約360万件、積立貯蓄関連で約17万件です。積立貯蓄関連のうち850件は、キャッシュカードの暗証番号も第三者に閲覧されたおそれがあります。\n\n同行によると、公表時点で資産への被害や情報の不正利用は確認されていません。ライフガイドは停止しており、復旧時期は未定です。同行は該当する口座に不正利用対策を講じ、対象者に個別に連絡します。",
+          "topics": [
+            "tech",
+            "society"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "publishedAt": "2026-12-21T18:25:00+09:00",
+          "sources": [
+            {
+              "name": "三井住友信託銀行",
+              "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2071246"
+            }
+          ],
+          "id": "2026-12-21-1903-01"
+        },
+        {
+          "title": "農水省、荒廃農地を減らす新制度へ　管理が不十分なら固定資産税の引き上げ案",
+          "summary": "農林水産省は、農地の荒廃を防ぐため、管理が不十分な所有者に勧告や増税を行う制度を設ける方針です。共同通信によると、市区町村の農業委員会が不適切な管理だと勧告した場合、固定資産税が約1.8倍になる案で、農水省は2027年の通常国会に関連法の改正案を提出する考えです。\n\n武部新農相は18日の会見で、税制措置のほか、相続前から管理を任せられる民事信託の活用も検討していると説明しました。相続をきっかけに使われなくなる農地を減らし、担い手への集約を進める狙いです。",
+          "topics": [
+            "politics",
+            "real_estate"
+          ],
+          "importance": 2,
+          "publishedAt": "2026-12-21T17:39:00+09:00",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2071210"
+            },
+            {
+              "name": "農林水産省",
+              "url": "https://www.maff.go.jp/j/press-conf/261218.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rice_sakura.jpg",
+          "imageCredit": {
+            "author": "Annabartnik",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_sakura.jpg",
+            "caption": "資料写真：栃木県さくら市の水田"
+          },
+          "id": "2026-12-21-1903-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-1840",
       "edition": "update",
