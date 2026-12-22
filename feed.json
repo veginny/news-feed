@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T04:42:00+09:00",
+  "updatedAt": "2026-12-23T05:01:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,120 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-0501",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T05:01:00+09:00",
+      "markets": "23日午前4時のニューヨーク外国為替市場は1ドル＝161円69～70銭、前日比17銭の円高（共同通信）。",
+      "highlight": "スターシップ、上段の回収にも成功　軌道飛行で世界初の両段回収",
+      "articles": [
+        {
+          "id": "2026-12-23-0501-01",
+          "title": "スターシップ、上段の回収にも成功　軌道飛行で世界初の両段回収",
+          "summary": "米スペースXは日本時間23日早朝、大型ロケット「スターシップ」の第16回飛行試験で、地球を周回した上段の宇宙船を米テキサス州の打ち上げ施設に回収しました。先に第1段も回収しており、軌道飛行を行ったロケットの両段を同一の飛行で回収したのは世界初です。\n\n今回の試験では22日に通信衛星「スターリンク」24基を軌道に投入しています。スペースXは、両段の再利用によって宇宙輸送の費用を引き下げ、打ち上げ頻度を高めることを目指しています。今回の回収はその実現に向けた節目ですが、回収した機体を繰り返し使用できることの実証は今後の課題です。\n\n（資料写真：2023年1月のスターシップ、SpaceX／パブリックドメイン）",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
+            },
+            {
+              "name": "Space.com",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+            }
+          ],
+          "publishedAt": "2026-12-23T04:46:29+09:00",
+          "topics": [
+            "space"
+          ],
+          "storyId": "starship-flight-16",
+          "importance": 3,
+          "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
+          "imageCredit": {
+            "author": "SpaceX",
+            "license": "Public domain",
+            "sourceUrl": "https://www.planetary.org/space-images/starship-prior-to-first-integrated-test-flight",
+            "caption": "2023年1月撮影、資料写真"
+          }
+        },
+        {
+          "id": "2026-12-23-0501-02",
+          "title": "Anthropicの社内AI監視に課題　外部評価機関METRが調査結果を公表",
+          "summary": "米AI評価機関METRは22日、Anthropicの社内AIエージェントに対する監視・制御システムを調査した結果を発表しました。10月から12月上旬まで同社内部の記録やシステムを調べ、監視が不正な行動を十分に検出できない可能性を指摘しています。\n\n調査チームが行った861件の模擬テストでは、人間の確認に回ったものは約2％で、重大な疑いがあるとして報告された例はありませんでした。ただし、今回の結果は主に模擬試験に基づくもので、AIが実際に意図的な妨害を行ったと断定するものではありません。Anthropicの担当者はロイターの取材に、監視上の問題が従来把握していたより広範だったと認める一方、現時点でのリスクは低いとの見方を示しました。",
+          "sources": [
+            {
+              "name": "METR",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+            }
+          ],
+          "publishedAt": "2026-12-23T04:00:15+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-23-0501-03",
+          "title": "トランプ氏、米赤十字本部売却を正式に表明　ホワイトハウス拡張目的と説明",
+          "summary": "トランプ米大統領は22日、ワシントンにある米赤十字本部の建物を自身の大統領図書館財団へ売却する合意を認め、主な目的は隣接するホワイトハウスの拡張だと説明しました。売却額は2500万ドルで、これまで報道で伝えられていた計画を大統領自身が確認した形です。\n\n米一般調達局は売却手続きが法令に従っているとする一方、赤十字側は法的根拠がないとの見解を維持しています。民主党幹部も売却阻止の意向を示しました。赤十字はホワイトハウスと一般調達局との協議に向け、日程を調整しています。\n\n（資料写真：米赤十字本部、2006年撮影、D Monack／パブリックドメイン）",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/ck5yy3p0py7qo"
+            }
+          ],
+          "publishedAt": "2026-12-23T03:51:45+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/AmRedCross.jpg",
+          "imageCredit": {
+            "author": "D Monack",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AmRedCross.jpg",
+            "caption": "2006年撮影、米赤十字本部"
+          }
+        },
+        {
+          "id": "2026-12-23-0501-04",
+          "title": "女子サッカーのサム・カー、チェルシー復帰へ　米ゴッサムから半年で移籍",
+          "summary": "イングランド女子サッカーのチェルシーは22日、オーストラリア代表FWサム・カー選手（33）が来年1月に米ゴッサムFCから復帰すると発表しました。契約期間は3年半で、移籍金は公表されていません。\n\nカー選手は以前のチェルシー在籍中に116得点を挙げ、クラブ最多得点記録を保持する1人となっています。米ゴッサムでは19試合に出場し、4得点4アシストを記録しました。チェルシーは冬季中断後の1月10日にマンチェスター・シティと対戦する予定です。\n\n（資料写真：ゴッサムFC時代、2026年7月撮影、Bryan Berlin／CC BY-SA 4.0）",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/sam-kerr-chelsea-gotham-nwsl-2c47f67bf06f40dfea6265446de9dc7d"
+            },
+            {
+              "name": "Yahoo Sports（BBC）",
+              "url": "https://ca.sports.yahoo.com/news/kerr-rejoin-chelsea-just-six-163007685.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T01:30:07+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sam_Kerr_Gotham_v_Seattle_18_July_2026-378_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "Bryan Berlin",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sam_Kerr_Gotham_v_Seattle_18_July_2026-378_(cropped).jpg",
+            "caption": "ゴッサムFC時代のカー選手、2026年7月18日撮影"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-23-0440",
       "edition": "update",
@@ -5784,20 +5898,20 @@
   ],
   "stories": [
     {
+      "id": "starship-flight-16",
+      "title": "スターシップ第16回飛行試験と機体回収",
+      "summary": "スペースXは大型ロケット「スターシップ」の第16回飛行試験で、通信衛星24基を軌道に投入しました。第1段に続き日本時間23日早朝には上段の宇宙船もテキサス州で回収し、軌道飛行を行ったロケットの両段を同じ飛行で回収する世界初の試験を達成しました。",
+      "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
+      "updatedAt": "2026-12-23T04:46:29+09:00",
+      "articleCount": 2
+    },
+    {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は特別防衛監察を指示し、メールで報告を受けていた小泉防衛相は22日の国会で、辞めるべきだとの声も含めて受け止めると述べた。",
       "updatedAt": "2026-12-22T11:06:00+09:00",
       "articleCount": 3,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
-      "id": "starship-flight-16",
-      "title": "スターシップ第16回飛行試験と機体回収",
-      "summary": "スペースXは大型ロケット「スターシップ」の第16回飛行試験で第1段を回収し、通信衛星24基を軌道に投入しました。飛行を続ける上段もテキサス州の打ち上げ施設で回収する計画です。",
-      "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
-      "updatedAt": "2026-12-22T07:37:43+09:00",
-      "articleCount": 1
     },
     {
       "id": "gmo-hosting-outage-dec-2026",
