@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:07:34+09:00",
+  "updatedAt": "2026-12-23T00:06:14+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-0006",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T00:06:14+09:00",
+      "markets": "",
+      "highlight": "実写映画「ゼルダの伝説」の初予告映像を公開　日本で2027年4月29日公開へ",
+      "articles": [
+        {
+          "title": "実写映画「ゼルダの伝説」の初予告映像を公開　日本で2027年4月29日公開へ",
+          "summary": "任天堂は22日夜の公式配信で、ゲームシリーズ「ゼルダの伝説」を題材とした実写映画の初の予告映像を公開しました。映像にはリンクやゼルダ姫、ガノンドロフ、コログなどが登場し、日本での劇場公開日は従来予定より1日早い2027年4月29日と発表されました。\n\n新たに4人の配役も発表され、ガノンドロフをウリ・ラトゥケフさん、インパをディーチェン・ラックマンさん、商人のテリーをサイモン・ヘルバーグさん、ローム王を故サム・ニールさんが演じます。原作のシリーズは今年40周年を迎え、映画にはシリーズを生み出した宮本茂氏もプロデューサーとして参加しています。",
+          "publishedAt": "2026-12-22T23:05:48+09:00",
+          "topics": [
+            "games",
+            "culture"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "任天堂",
+              "url": "https://www.nintendo.com/zelda-movie/ja/index.html"
+            },
+            {
+              "name": "GAME Watch",
+              "url": "https://game.watch.impress.co.jp/docs/news/2167115.html"
+            },
+            {
+              "name": "4Gamer",
+              "url": "https://www.4gamer.net/games/015/G101542/20261222058/"
+            }
+          ],
+          "id": "2026-12-23-0006-01"
+        },
+        {
+          "title": "Xbox Liveで大規模障害　ログインやゲーム利用に影響、段階的に復旧",
+          "summary": "米マイクロソフトのオンラインサービス「Xbox Live」で22日、利用者がアカウントにログインできなくなる大規模な障害が発生しました。公式ステータスページによると、障害は日本時間の22日午後7時半ごろに確認され、ログインが必要な多くのゲームやアプリ、交流機能が利用できない状態になりました。\n\nXboxは同日午後11時25分ごろ、影響を受けたシステムが順次復旧していると説明しましたが、完全復旧まで一部の利用者には問題が残る可能性があるとしています。原因や復旧完了の見通しは明らかにされていません。",
+          "publishedAt": "2026-12-22T19:30:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+            },
+            {
+              "name": "VG",
+              "url": "https://www.vg.no/nyheter/i/2v3w7q/store-problemer-med-xbox-live"
+            }
+          ],
+          "id": "2026-12-23-0006-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-2307",
       "edition": "update",
@@ -5339,105 +5398,6 @@
               "url": "https://news.yahoo.co.jp/articles/e4568caad6ea6d19b4b2b9ef401b9e5d3a708227"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-0000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T00:00:55+09:00",
-      "markets": "",
-      "highlight": "中国EVの蔚来、新型ET5Tの予約開始　900V基盤に刷新、27万8800元から",
-      "articles": [
-        {
-          "id": "2026-12-20-0000-01",
-          "title": "中国EVの蔚来、新型ET5Tの予約開始　900V基盤に刷新、27万8800元から",
-          "summary": "中国の電気自動車メーカー、蔚来（NIO）は19日、武漢で開いた発表会で新型ワゴン「ET5T」の価格を公表し、予約受け付けを始めました。3仕様を用意し、電池を含む車両価格は27万8800元から、電池を別途借りる方式では車両価格が17万800元からです。\n\n新型は900Vの電気系統を備え、全仕様に102kWhの電池を搭載します。中国の試験基準（CLTC）での航続距離は最長805キロで、充電に加えて電池交換にも対応します。中国では2027年3月に試乗を始め、4月上旬から納車する予定です。",
-          "publishedAt": "2026-12-19T21:55:14+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/044/602.htm"
-            },
-            {
-              "name": "汽車之家",
-              "url": "https://www.autohome.com.cn/article?id=adpIE-_rhMs%3D"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Nio_ET5T_facelift_001.jpg",
-          "imageCredit": {
-            "author": "KitsuneDP（資料写真：2025年撮影の従来型ET5T、加工なし）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nio_ET5T_facelift_001.jpg"
-          }
-        },
-        {
-          "id": "2026-12-20-0000-02",
-          "title": "世界人工知能協力機構が本格始動　上海で初代事務総長を任命",
-          "summary": "中国が設立を提唱した世界人工知能協力機構（WAICO）は19日、上海で理事会の全体会議を開き、初代事務総長を任命しました。理事会の議事規則と事務局の運営規則を採択し、2027年の重点課題を協議しました。\n\n機構はAIを巡る国際協力を目的とする政府間組織で、7月に中国やインドネシアなど29カ国が設立協定に署名しました。本部は上海に置かれます。中国の王毅外相は会議で、国連でのAIルール作りを補完しつつ、加盟国間で技術支援や人材育成を進めるよう提案しました。",
-          "publishedAt": "2026-12-19T18:12:01+09:00",
-          "topics": [
-            "ai",
-            "diplomacy",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "新華社",
-              "url": "https://www3.xinhuanet.com/world/20261219/2f77a3c287e04ed49888ef3092fe44a5/c.html"
-            },
-            {
-              "name": "中国外務省",
-              "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082981.shtml"
-            },
-            {
-              "name": "中国政府網（新華社、設立協定）",
-              "url": "https://english.www.gov.cn/news/202607/17/content_WS6a59a226c6d00ca5f9a0c432.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wang_Yi_%282023%29_%28cropped%29.jpg",
-          "imageCredit": {
-            "author": "米国家安全保障担当大統領補佐官室（資料写真：王毅外相、2023年、トリミング済み）",
-            "license": "Public domain (U.S. government work)",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wang_Yi_(2023)_(cropped).jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-2340",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T23:40:00+09:00",
-      "markets": "週末のため東京・ニューヨーク市場は取引がありません。日経平均とドル円は週明け21日の動きが焦点です。",
-      "highlight": "東京・杉並区阿佐谷北の住宅街で火事　建物5棟焼け、1人が意識不明",
-      "articles": [
-        {
-          "title": "東京・杉並区阿佐谷北の住宅街で火事　建物5棟焼け、男性1人が意識不明",
-          "summary": "19日午後9時前、東京都杉並区阿佐谷北の2階建ての集合住宅から火が出たと消防に通報がありました。警視庁と東京消防庁によりますと、火元とみられる集合住宅のほか付近の建物にも燃え広がりました。ANNによりますと、建物5棟、あわせて約110平方メートルが焼けました。\n\n集合住宅の1階から男性1人が救助されましたが、意識不明の状態で病院に運ばれました。現場はJR阿佐ケ谷駅から北に約250メートルの住宅街です。警視庁が男性の身元の確認を進めるとともに、火が出た原因を調べています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94400"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17147759"
-            }
-          ],
-          "publishedAt": "2026-12-19T22:52:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94400/20261219de94400_E0000293042_1_l.jpg",
-          "id": "2026-12-19-2340-01"
         }
       ]
     },
