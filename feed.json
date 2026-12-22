@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T12:41:16+09:00",
+  "updatedAt": "2026-12-22T13:04:23+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,76 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-1304",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T13:04:23+09:00",
+      "markets": "日経平均は午前の取引を50円56銭高の6万1489円32銭で終了し、12時36分には40円03銭安の6万1398円73銭。",
+      "highlight": "『モンハンアウトランダーズ』の初月課金収益は推計4,500万ドル超　日本が6割",
+      "articles": [
+        {
+          "title": "『モンハンアウトランダーズ』の初月課金収益は推計4,500万ドル超　日本が6割",
+          "summary": "調査会社Sensor Towerは22日、スマートフォン向けゲーム『モンスターハンターアウトランダーズ』の配信初月の世界ダウンロード数が460万件を超え、アプリ内課金の推計収益が4,500万ドルを超えたとする分析を公表しました。集計期間は10月29日から11月28日で、日本市場が収益全体の約61％を占め、香港の10％、台湾の7％が続きました。\n\n日本はダウンロード数でも首位で、世界全体の約2割を占めています。同作はカプコンのライセンスを受け、TiMi Studio Groupが開発したシリーズのモバイル作品です。推計収益はApp StoreとGoogle Playの手数料控除前のアプリ内課金を対象とし、広告や公式サイトなどでの決済収入は含まれていません。",
+          "publishedAt": "2026-12-22T12:34:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Sensor Tower",
+              "url": "https://sensortower.com/ja/blog/monster-hunter-outlanders-JP"
+            },
+            {
+              "name": "4Gamer.net",
+              "url": "https://www.4gamer.net/games/667/G066758/20261222009/"
+            }
+          ],
+          "id": "2026-12-22-1304-01"
+        },
+        {
+          "title": "怪獣対戦ゲーム『GigaBash』のiOS版が配信開始　最大4人で対戦",
+          "summary": "マレーシアのゲーム開発会社Passion Republic Gamesの怪獣対戦アクション『GigaBash Mobile』が22日、iPhoneとiPad向けのApp Storeで配信されました。家庭用ゲーム機とPC向けに展開されてきた作品のモバイル版で、オンラインやローカルで最大4人の対戦が可能です。\n\nストーリーモードなどの一人用モードにも対応し、追加コンテンツではゴジラ、ウルトラマン、ガメラなどのキャラクターが登場します。ダウンロードは無料ですが、基本ゲームの全内容を解放するには日本のApp Storeで1,500円のアプリ内購入が必要です。動作環境はiOS・iPadOS 26.0以降です。",
+          "publishedAt": "2026-12-22T13:04:23+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "Passion Republic Games",
+              "url": "https://passionrepublicgames.com/gigabash-mobile/"
+            },
+            {
+              "name": "Apple App Store",
+              "url": "https://apps.apple.com/jp/app/gigabash-mobile/id6755032915"
+            }
+          ],
+          "id": "2026-12-22-1304-02"
+        },
+        {
+          "title": "名古屋市中心部で男性2人が負傷　警察が強盗容疑で捜査",
+          "summary": "22日午前、名古屋市中区丸の内の路上で男性2人が襲われ、病院に搬送されました。警察と消防によると、男性は30代と40代で、いずれも意識があるということです。\n\n搬送された男性の一人は物を奪われたと話しており、警察は強盗事件とみて捜査しています。現場は地下鉄久屋大通駅近くのオフィス街で、警察は事件に関与したとみられる人物の行方を追っています。",
+          "publishedAt": "2026-12-22T11:58:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "Yahoo!ニュース（中京テレビ）",
+              "url": "https://news.yahoo.co.jp/articles/8a24487caa0a027128e5d77e9830850f4984a4f5"
+            },
+            {
+              "name": "Yahoo!ニュース（毎日新聞）",
+              "url": "https://news.yahoo.co.jp/articles/78f20b318421bc1f445a4ce3dc8f3424ce5ce013"
+            }
+          ],
+          "id": "2026-12-22-1304-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-1241",
       "edition": "update",
@@ -5682,7 +5752,7 @@
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
-      "updatedAt": "2026-12-19T06:00:00+09:00",
+      "updatedAt": "2026-12-10T07:00:00+09:00",
       "articleCount": 1,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
     }
