@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T09:04:36+09:00",
+  "updatedAt": "2026-12-22T10:05:41+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,47 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-1005",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T10:05:41+09:00",
+      "markets": "",
+      "highlight": "アリアン6、欧州気象衛星の打ち上げを再延期　悪天候で日本時間23日朝に",
+      "articles": [
+        {
+          "id": "2026-12-22-1005-01",
+          "title": "アリアン6、欧州気象衛星の打ち上げを再延期　悪天候で日本時間23日朝に",
+          "summary": "欧州宇宙機関（ESA）は、気象衛星MetOp-SG-B1を載せたアリアン6の打ち上げを悪天候のため再延期したと発表しました。仏領ギアナのクールーで現地21日夜に予定していた打ち上げは、現地22日午後9時36分（日本時間23日午前9時36分）に変更されました。当初の打ち上げは地上設備の不具合で見送られ、その後も天候の影響で日程がずれています。\n\nMetOp-SG-B1は、2025年8月に打ち上げられた同シリーズの衛星を補完し、降水や海氷などを観測します。観測データは、気象予報の精度向上や気候変動の監視に使われます。\n\n資料写真：2023年、仏領ギアナの宇宙基地で撮影されたアリアン6（ESA / M. Pedoussaut、CC BY-SA 3.0 IGO）。",
+          "publishedAt": "2026-12-22T09:00:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "欧州宇宙機関（ESA）",
+              "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+            },
+            {
+              "name": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+            },
+            {
+              "name": "Space.com",
+              "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ariane_6_ESA-CC.jpg",
+          "imageCredit": {
+            "author": "ESA / M. Pedoussaut",
+            "license": "CC BY-SA 3.0 IGO",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ariane_6_ESA-CC.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0904",
       "edition": "update",
@@ -5247,108 +5288,6 @@
       ]
     },
     {
-      "id": "2026-12-19-1001",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T10:01:42+09:00",
-      "markets": "",
-      "highlight": "GMOのレンタルサーバー、Web表示の復旧進捗が85％に　次回報告は14時",
-      "articles": [
-        {
-          "id": "2026-12-19-1001-01",
-          "title": "GMOのレンタルサーバー、Web表示の復旧進捗が85％に　次回報告は14時",
-          "summary": "GMOインターネットは19日午前10時、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が85％に達したと発表しました。同日午前6時の70％から15ポイント上がりました。不正アクセスを受けて停止した両サービスでは、17日午前8時からWeb表示を順次再開しています。\n\n同社は復旧したサーバーの利用者にメールで通知しており、再開後も正常に表示されない一部のサイトには順次対応しています。午前10時の報告では全体の復旧完了時期を示しておらず、次回の進捗報告は19日午後2時の予定です。",
-          "sources": [
-            {
-              "name": "GMOインターネット（19日10時の定期報告）",
-              "url": "https://internet.gmo/info/news/6"
-            },
-            {
-              "name": "ASCII.jp（復旧開始の報道）",
-              "url": "https://ascii.jp/elem/000/004/461/4461722/"
-            }
-          ],
-          "publishedAt": "2026-12-19T10:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 1,
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "imageCredit": {
-            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-0904",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T09:04:50+09:00",
-      "markets": "",
-      "highlight": "欧州の気象衛星Metop-SGB1、打ち上げを再設定　日本時間20日朝に",
-      "articles": [
-        {
-          "id": "2026-12-19-0904-01",
-          "title": "欧州の気象衛星Metop-SGB1、打ち上げを再設定　日本時間20日朝に",
-          "summary": "アリアンスペースは19日（日本時間）、延期していた欧州の気象衛星Metop-SGB1の打ち上げを、仏領ギアナのクールーで現地19日午後9時36分（日本時間20日午前9時36分）に再設定したと発表しました。前回の打ち上げ手順で技術的な問題が発生し、運用再開に必要な分析と確認を行ったとしています。衛星とアリアン6ロケットは安全な状態にあると説明しました。\n\nMetop-SGB1は、欧州の気象予報や気候監視に使う極軌道の観測衛星です。予定通りに進めば、離陸の約1時間5分後にロケットから分離する見通しです。",
-          "sources": [
-            {
-              "name": "アリアンスペース（再設定の発表）",
-              "url": "https://newsroom.arianespace.com/mission-va272-ariane-6-launch-rescheduled-for-december-19-2026/?lang=eng"
-            },
-            {
-              "name": "Space Launch Hub（日付と時刻）",
-              "url": "https://spacelaunchhub.com/launches/ariane-62-metop-sg-b1-2026-12-20"
-            },
-            {
-              "name": "Spaceflight Now（前回の延期と衛星の概要）",
-              "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
-            }
-          ],
-          "publishedAt": "2026-12-19T06:23:01+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-19-0904-02",
-          "title": "米上院銀行委員長、エヌビディア関連記録の保全を要請　司法省など4機関に",
-          "summary": "米上院銀行委員会のティム・スコット委員長は18日、エヌビディアとシンガポールのクラウド事業者メガスピードに関する記録を保存するよう、司法省、財務省、国務省、中央情報局（CIA）に求めました。ロイターによると、要請は両社の子会社に関する記録も対象としています。同委員長は今月3日、エヌビディアにも輸出管理やメガスピードとの取引に関する記録を保存するよう求めていました。\n\n上院では、先端AI半導体が中国に流出した疑いをめぐり、輸出規制の運用を検証しています。今回の要請は政府機関にも記録の保全を求めるもので、新たな輸出規制や処分を決めたものではありません。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/china/nvidia-board-consulted-us-national-security-officials-before-huangs-return-2026-12-18/"
-            },
-            {
-              "name": "Crypto Briefing",
-              "url": "https://cryptobriefing.com/senate-banking-nvidia-megaspeed-records/"
-            },
-            {
-              "name": "米上院銀行委員会（3日の保全要請）",
-              "url": "https://www.banking.senate.gov/newsroom/majority/chairman-tim-scott-issues-record-preservation-letter-to-nvidia/"
-            }
-          ],
-          "publishedAt": "2026-12-19T06:47:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Tim_Scott_official_portrait.jpg",
-          "imageCredit": {
-            "author": "米上院（資料写真：ティム・スコット上院議員、2018年、加工なし）",
-            "license": "Public Domain (PD-USGov-Congress)",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tim_Scott_official_portrait.jpg"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5564,7 +5503,7 @@
       "summary": "GMOインターネットは、不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」の全Webサーバーを12月20日午後3時半ごろに再開しました。一部サイトでは表示や動作の不具合が残り、同社が個別に対応しています。復旧したデータにバックアップ後の更新が反映されていない場合があります。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-20T16:00:00+09:00",
-      "articleCount": 4
+      "articleCount": 3
     },
     {
       "id": "gsdf-matsumoto-private-training",
