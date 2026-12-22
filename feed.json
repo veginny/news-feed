@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T08:07:18+09:00",
+  "updatedAt": "2026-12-23T08:40:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,109 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-0840",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T08:40:00+09:00",
+      "markets": "22日のNY市場は、ダウが18.60ドル安の4万9781.23ドル、ナスダックが1.08％安で、ドル円はNY終盤に1ドル＝161円66〜68銭、米10年債利回りは5.01％でした（ロイター）。",
+      "highlight": "トランプ氏とイスラエルのアイゼンコット首相が初の対面会談　イラン情勢など協議",
+      "articles": [
+        {
+          "title": "トランプ氏とイスラエルのアイゼンコット首相が初の対面会談　イラン情勢など協議",
+          "summary": "トランプ米大統領は米東部時間22日（日本時間23日）、フロリダ州パームビーチの私邸「マール・ア・ラーゴ」で、イスラエルのアイゼンコット新首相と対面では初めてとなる首脳会談を行いました。AP通信によると、トランプ氏は「うまくやっていけると思う」と述べ、イランをめぐってはアイゼンコット氏と考えが一致しているとの認識を示しました。\n\nアイゼンコット氏は、イランの核兵器保有を阻止するため「あらゆる手を尽くす」と述べましたが、米国との共同作戦を再び求めるかどうかには触れませんでした。APは、トランプ氏がガザの和平計画への新政権の姿勢やシリアでの軍事行動の縮小などについても話し合う見通しだと伝えています。トランプ氏は10月のイスラエル総選挙でネタニヤフ前首相を支持していました。",
+          "sources": [
+            {
+              "name": "KIVI（AP）",
+              "url": "https://www.kivitv.com/us-news/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
+            }
+          ],
+          "publishedAt": "2026-12-23T07:42:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96019/20261223de96019_E0000303639_1_l.jpg",
+          "id": "2026-12-23-0840-01"
+        },
+        {
+          "title": "トランプ氏、AI半導体の輸出規制強化法案に署名するか明言せず　「様子を見る」",
+          "summary": "トランプ米大統領は22日、議会が可決したAI向け先端半導体の輸出規制強化法案に署名するかどうかを記者団に問われ、「様子を見る。いま見ているところだ。受け取ったばかりだ」と述べ、態度を明らかにしませんでした。\n\n法案は、先端半導体の輸出許可に議会の監督権限を与え、密輸を防ぐため企業に半導体の追跡を求めるほか、同盟国にも同様の規制を求める内容です。上院が全会一致で、下院が21日に賛成331、反対ゼロで可決し、大統領に送られていました。CBCによると、大統領が拒否権を使った場合、覆すには上下両院で3分の2の賛成が必要です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344209"
+            },
+            {
+              "name": "Yahoo News Canada（CBC）",
+              "url": "https://ca.news.yahoo.com/trump-caught-between-china-congress-231240026.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T08:12:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/2/1200x/img_f2df669798d822c2d09ea19cb68323f292493.jpg",
+          "id": "2026-12-23-0840-02"
+        },
+        {
+          "title": "ロシア軍、クリスマス停戦を前にキーウを弾道ミサイル攻撃　ザポリージャでも6人死亡",
+          "summary": "ウクライナの首都キーウで現地時間22日夜、ロシア軍による弾道ミサイル攻撃があり、ロイター通信によると少なくとも1人が死亡し、6人がけがをしました。インフラ施設や住宅、学校が被害を受け、電気や水道の供給が止まりました（負傷者数は、ウクライナのLBが14人、ABCニュースが少なくとも5人と伝えるなど、報道で異なります）。\n\n南東部ザポリージャでは約3時間にわたる攻撃で6人が死亡し、ドニプロペトロウシク州でも3人が死亡しました。ロシア国防省は、モスクワ時間24日午前0時1分から26日午前0時1分までのクリスマス停戦を発表しており、ロイターは双方が停戦を守ると表明していると伝えています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344208"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
+            },
+            {
+              "name": "LB.ua",
+              "url": "https://en.lb.ua/news/2026/12/23/55800_russian_ballistic_missile_attack.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T07:39:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/c/1200x/img_cc942c32e0b8ba1ced5e22fa6ca3052169405.jpg",
+          "id": "2026-12-23-0840-03"
+        },
+        {
+          "title": "ペルー南部で土砂崩れ、少なくとも23人死亡　バスなどが巻き込まれる",
+          "summary": "ペルー南部プーノ州サンガバン地区で現地時間21日夜に土砂崩れが起き、当局によると少なくとも23人が死亡しました。幹線道路の大洋間横断道路が約200メートルにわたって被害を受け、バスなどの車両が土砂に埋まったり川に流されたりしました。負傷者はロイターが保健当局の話として47人、アルジャジーラが約100人と伝えています。\n\n農業開発相は「まだ捜索を続けている」と述べ、行方不明者の捜索が続いています。ペルーでは先週もワンカベリカ州の土砂崩れで少なくとも25人が死亡しており、エルニーニョ現象の影響で大規模な災害が2週続けて起きています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344206"
+            },
+            {
+              "name": "Al Jazeera（AFP・ロイター）",
+              "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
+            }
+          ],
+          "publishedAt": "2026-12-23T07:42:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2acf18b729-1797967640.jpg?resize=1200%2C675",
+          "id": "2026-12-23-0840-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-0807",
       "edition": "update",
