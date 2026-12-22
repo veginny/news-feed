@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T06:03:58+09:00",
+  "updatedAt": "2026-12-23T06:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,119 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-0645",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T06:45:00+09:00",
+      "markets": "22日のNY市場はダウが18.60ドル安の4万9781.23ドル、ナスダックが1.08%安と5営業日ぶりに反落（ロイター）。北海ブレント原油は3.6%高の1バレル93.90ドルと約3週間ぶりの高値。円相場は23日6時現在1ドル＝161円67〜68銭（共同）。",
+      "highlight": "米国株、5営業日ぶりに反落　半導体株が大幅安",
+      "articles": [
+        {
+          "title": "米国株、5営業日ぶりに反落　半導体株が大幅安、ナスダック1.08％下落",
+          "summary": "22日のニューヨーク株式市場（日本時間23日早朝に取引終了）で、ダウ工業株30種平均は前日比18.60ドル安の4万9781.23ドル、ナスダック総合指数は271.30ポイント（1.08%）安の2万4745.98、S&P500種株価指数は0.42%安の7318.07で取引を終えました。AP通信によると、S&P500は5営業日ぶりの下落で、10月以来の長い連騰が止まりました。\n\n米議会で先端半導体の対中輸出を制限する法案が可決されたことを受けて半導体株が売られ、フィラデルフィア半導体指数は4.57%下落しました。ロイターによると、S&Pグローバル・レーティングがエヌビディアの格付けを引き下げたことも重荷となり、AMDやブロードコムも大きく下げました。一方、中東での攻撃の激化で原油先物が3%超上昇し、S&Pのエネルギー株指数は1.51%上がりました。法案はトランプ大統領が署名すれば成立する見通しです。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344200"
+            },
+            {
+              "name": "BNN Bloomberg（AP）",
+              "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344199"
+            }
+          ],
+          "publishedAt": "2026-12-23T06:08:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/a/1200x/img_4a939d387b669086e8c730417e3b9b1088728.jpg",
+          "id": "2026-12-23-0645-01"
+        },
+        {
+          "title": "米FTC、ロブロックスとCEOを提訴　子どもの安全対策で保護者を欺いたと主張",
+          "summary": "米連邦取引委員会（FTC）は22日、オンラインゲーム基盤「ロブロックス」と、共同創業者のデービッド・バズーキ最高経営責任者（CEO）を、ペンシルベニア州、ユタ州と共同でユタ州の連邦地裁に提訴したと発表しました。共同通信によると、違法行為の差し止めと制裁金の支払いを求めています。\n\nFTCは、ロブロックスが子どもや10代の利用者を性的な目的で近づく大人から守らず、文字チャットの不適切な内容を遮る機能や保護者向けの管理機能について利用者を欺いたと主張しています。2024年11月までは初期設定で年齢を問わず大人を含む誰とでも会話でき、音声チャットには内容を遮る機能がなかったとしています。13歳未満の子どもの個人情報を保護者の同意なく集めたことは、児童オンラインプライバシー保護法（COPPA）に違反するとしています。ロブロックスの広報担当者はABCニュースに対し、提訴には同意できず主張には「欠陥がある」と述べ、チャットの前に年齢確認を求める措置を業界で早くに導入したと説明しました。",
+          "sources": [
+            {
+              "name": "OANDA（共同）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000073/"
+            },
+            {
+              "name": "米連邦取引委員会（FTC）",
+              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
+            }
+          ],
+          "publishedAt": "2026-12-23T06:00:00+09:00",
+          "topics": [
+            "games",
+            "society",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://i.abcnewsfe.com/a/c4aff07a-d6d3-49f6-9a29-bfe10247dec7/roblox-2-as-gmh-261222_1797947495754_hpMain_16x9.jpg?w=1600",
+          "id": "2026-12-23-0645-02"
+        },
+        {
+          "title": "アップル、iOS 27.3.1を配信　特定個人を狙う攻撃に悪用の恐れがある脆弱性を修正",
+          "summary": "米アップルは、iPhone向けの「iOS 27.3.1」とiPad向けの「iPadOS 27.3.1」を配信し、特定の個人を狙った「極めて高度な攻撃」に悪用された恐れがある脆弱性を修正しました。対象はiOS 27.3以前で、細工したデータベースを処理させると任意のコードを実行される恐れがあるものです（CVE-2026-145459）。\n\nロイターによると、脆弱性を報告したのはOpenAIのマディー・ストーン氏と、トロント大学シチズンラボのビル・マーザック氏です。アップルは攻撃した者や標的の詳細について、ロイターのコメント要請にすぐには応じませんでした。AppleInsiderによると、今回の更新ではプライベートリレーを使っていてもウェブサイトに利用者のIPアドレスを知られる恐れがある問題なども修正され、macOSなどほかのOSや古い端末向けの更新も配信されています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344195"
+            },
+            {
+              "name": "AppleInsider",
+              "url": "https://appleinsider.com/articles/26/12/22/latest-apple-os-patches-fixes-flaw-actively-being-exploited-by-hackers"
+            }
+          ],
+          "publishedAt": "2026-12-23T06:12:00+09:00",
+          "topics": [
+            "security",
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/4/1200x/img_4405aabee43bc1d8373072b13923b2bb73787.jpg",
+          "id": "2026-12-23-0645-03"
+        },
+        {
+          "title": "米軍、キューバ近くのカリブ海で演習　南方軍が発表、政権は圧力強める",
+          "summary": "米南方軍は22日、キューバに近いカリブ海で、グアンタナモ米海軍基地の周辺を含む海上・上陸訓練を行っていると明らかにしました。海上での船舶の阻止、人員の救出、負傷者の搬送などの訓練で、「麻薬テロリストを含む西半球のあらゆる脅威」への対応力を高めるためと説明しています。\n\nAP通信によると、トランプ政権は演習に合わせてグアンタナモ基地に人員や装備を追加で送る計画で、当局者は、増強はキューバ政府への作戦と必ずしも結び付くものではなく、中南米の麻薬組織への対策の一環だとしています。トランプ大統領はキューバの社会主義政権に変化を迫り、今後2年以内にキューバで何かが起きるとの見方を示しており、ルビオ国務長官はキューバを「破綻国家」と呼んでいます。ユーロニュースによると、キューバのディアスカネル大統領は侵攻する勢力にとってキューバは「地獄」になると警告し、民主党のマクガバン下院議員はキューバ侵攻は「愚かな過ち」だと批判しています。",
+          "sources": [
+            {
+              "name": "ClickOnDetroit（AP）",
+              "url": "https://www.clickondetroit.com/news/politics/2026/12/22/us-military-is-carrying-out-exercises-in-the-caribbean-sea-near-cuba/"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96024"
+            }
+          ],
+          "publishedAt": "2026-12-23T01:26:00+09:00",
+          "topics": [
+            "security",
+            "us",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/ABZWLQG62RHPHCR5I623DXH36M.jpg?api_key=clickondetroit_06f87fefb2123598",
+          "id": "2026-12-23-0645-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-0603",
       "edition": "update",
@@ -5648,36 +5761,6 @@
           "importance": 2,
           "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/b/3/1620wm/img_b318970444b186f75e8461ae969845d578153.jpg",
           "id": "2026-12-20-0745-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-0615",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T06:15:03+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "ボクシング全日本新人王、輪島功一氏の孫・磯谷広太が5回TKO勝ち　祖父に続く新人王",
-      "articles": [
-        {
-          "id": "2026-12-20-0615-01",
-          "title": "ボクシング全日本新人王、輪島功一氏の孫・磯谷広太が5回TKO勝ち　祖父に続く新人王",
-          "summary": "ボクシングの第73回全日本新人王決定戦が19日、東京・後楽園ホールで行われ、スーパーライト級で元WBA、WBC世界スーパーウエルター級王者の輪島功一氏（83）の孫、磯谷広太（20＝三迫）が野上一馬（21＝本田フィットネス）に5回1分35秒TKOで勝ちました。最後は連打でレフェリーストップに追い込み、祖父に続いて全日本新人王になりました。\n\n磯谷はこれで通算7勝（2KO）1敗です。試合後は「ダメダメでした」と内容を反省しつつ、「おじいちゃん以来の全日本新人王はよかった」と話しました。父の和広トレーナーと兄の大心も取れなかった称号で、日本ランキング入りが確実になりました。所属ジムの三迫貴志会長は、次の目標に日本ユース王座を挙げています。",
-          "sources": [
-            {
-              "name": "Yahoo!ニュース（中日スポーツ）",
-              "url": "https://news.yahoo.co.jp/articles/15bcbdf8ea1403dff0908846ccf70acc3a93d1b2"
-            },
-            {
-              "name": "Yahoo!ニュース（日刊スポーツ）",
-              "url": "https://news.yahoo.co.jp/articles/54996b110b1ac965507dcc39eaa676d0c7f1f77d"
-            }
-          ],
-          "publishedAt": "2026-12-19T19:16:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1
         }
       ]
     },
