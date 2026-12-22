@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T20:06:35+09:00",
+  "updatedAt": "2026-12-22T21:02:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,102 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-2102",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T21:02:25+09:00",
+      "markets": "20時時点のドル円は161円56～57銭。",
+      "highlight": "経産省、重要技術の国外移転に事前届け出制を検討　AI向けクラウドも規制へ",
+      "articles": [
+        {
+          "id": "2026-12-22-2102-01",
+          "title": "経産省、重要技術の国外移転に事前届け出制を検討　AI向けクラウドも規制へ",
+          "summary": "経済産業省は22日、経済安全保障上の重要技術の国外移転を管理するため、外国為替及び外国貿易法（外為法）の改正を検討する方針を示しました。技術指導やデータ提供などの前に届け出を求め、懸念を解消できない場合に変更や中止を求める仕組みを想定しています。規制の対象となる技術の具体例は、まだ示されていません。\n\n国内のデータセンターで高度な計算能力を提供するクラウドサービスについても、規制対象とする方向です。経産省は2027年の通常国会への改正案提出を目指します。\n\n資料写真：経済産業省本館（BlackRiver／CC BY 3.0、Wikimedia Commons）。",
+          "publishedAt": "2026-12-22T19:17:00+09:00",
+          "topics": [
+            "ai",
+            "semiconductors",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15418243.html"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOUA228MY0S6A221C2000000/"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122201162&g=eco"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/METI_Japan1.jpg",
+          "imageCredit": {
+            "author": "BlackRiver",
+            "license": "CC BY 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:METI_Japan1.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "caption": "経済産業省本館（2007年撮影・資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-22-2102-02",
+          "title": "火星衛星探査機MMXの小型ローバーが正常起動　宇宙空間で初画像を撮影",
+          "summary": "宇宙航空研究開発機構（JAXA）は22日、火星衛星探査機MMXに搭載した小型ローバー「IDEFIX」と近赤外線分光装置「MIRS」の初期動作が正常だったと発表しました。ローバーは飛行中のMMX本体を撮影し、公開画像には着陸脚などが写っています。IDEFIXはフランス国立宇宙研究センターとドイツ航空宇宙センターが共同開発しました。\n\nMMXは10月20日に打ち上げられ、2027年8月の火星圏到着を予定しています。火星の衛星フォボスから試料を持ち帰り、2031年度に地球へ帰還する計画です。",
+          "publishedAt": "2026-12-22T20:56:00+09:00",
+          "topics": [
+            "space",
+            "science"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "JAXA",
+              "url": "https://mmx-news.isas.jaxa.jp/?p=3207&lang=ja"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15418523.html"
+            },
+            {
+              "name": "フランス国立宇宙研究センター（CNES）",
+              "url": "https://www.cnes.fr/en/news/mmxs-french-instruments-successfully-complete-health-testing"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-22-2102-03",
+          "title": "ウリ信用組合の預金着服、約14億7300万円と認定　北海道財務局が刑事告発",
+          "summary": "札幌市のウリ信用組合の第三者委員会は22日、元副理事長による顧客預金の着服額が約14億7300万円に上るとする調査結果を公表しました。着服は2002年から2013年にかけて行われ、長期間にわたり組織的に隠されていたと認定しました。北海道財務局は同日、立ち入り検査での資料隠しなどを巡り、信用組合と元役員らを北海道警に刑事告発しました。\n\n第三者委員会は、歴代経営陣の法令順守への姿勢に問題があったと指摘しました。金和彦理事長は、旧経営陣の責任追及を検討し、再発防止策を実施する考えを示しました。\n\n資料写真：ウリ信用組合（Ozizo／パブリックドメイン、Wikimedia Commons）。",
+          "publishedAt": "2026-12-22T20:04:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15418149.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122201135&g=eco"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Uri_Credit_Union.jpg",
+          "imageCredit": {
+            "author": "Ozizo",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uri_Credit_Union.jpg",
+            "caption": "ウリ信用組合（2010年撮影・資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-2006",
       "edition": "update",
@@ -5366,83 +5462,6 @@
             "license": "Public Domain",
             "sourceUrl": "https://www.dvidshub.net/image/9250314/kuiper-kf-02-launches-cape-canaveral-space-force-station"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-2040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T20:40:00+09:00",
-      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
-      "highlight": "国連安保理、暫定事務総長を置く方針　次期総長で合意できず",
-      "articles": [
-        {
-          "title": "国連安保理、暫定事務総長を置く方針　次期総長で合意できず、ポラード事務次長が有力",
-          "summary": "国連安全保障理事会は12月18日（日本時間19日）、グテレス事務総長の後任を決められないまま、暫定の事務総長を置く方針を決めました。ロイター通信によると、有力候補はガイアナ出身のキャサリン・ポラード事務次長（管理戦略・政策・コンプライアンス担当）です。AP通信は、理事国の外交官2人の話として、安保理がポラード氏を短期の暫定指導者とすることで合意したと伝えています。安保理は7月から11回の非公式投票を行いましたが、7人の候補のうち常任理事国5カ国すべての支持を得た人はいませんでした。\n\nパナマのアルファロ・デアルバ国連大使によると、理事国は週末に本国と協議し、21日に再び会合を開いて正式に決める予定です。暫定の任期は約2カ月で延長もあり得るとされ、最終的には193カ国が加盟する国連総会が決めます。グテレス氏の任期は12月31日で終わります。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343876"
-            },
-            {
-              "name": "Yahoo News Canada（AP）",
-              "url": "https://ca.news.yahoo.com/un-security-council-agrees-senior-231234457.html"
-            }
-          ],
-          "publishedAt": "2026-12-19T15:42:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/d/1200x/img_1d395916425ed8c7b6c9c56bc1fc8ae859055.jpg",
-          "id": "2026-12-19-2040-01"
-        },
-        {
-          "title": "JR東日本「えきねっと」に不正アクセス　JRE ID 1万3336人分が漏えい",
-          "summary": "JR東日本は12月18日、きっぷ予約サイト「えきねっと」への不正アクセスにより、利用者1万3336人分のJRE IDが第三者に漏えいしたと発表しました。不正アクセスは17日午後3時55分に検知しました。漏えいしたのはメールアドレスか利用者が設定した任意の文字列からなるJRE IDだけで、氏名や住所、電話番号、クレジットカード情報、パスワードなどの漏えいは確認されていないとしています。ITmediaによると、ロッカー予約サイト「マルチエキューブWEBサイト」でも1694人分のJRE IDが漏えいしました。\n\nJR東日本はJRE IDでのログインを一時停止し、18日午前3時30分からは登録情報と「合言葉」を使う方式に切り替えています。漏えいの経路は調査中で、対象者には順次メールで連絡するとしています。",
-          "sources": [
-            {
-              "name": "JR東日本",
-              "url": "https://www.jreast.co.jp/press/2026/20261218_ho01.pdf"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/"
-            }
-          ],
-          "publishedAt": "2026-12-19T15:58:00+09:00",
-          "topics": [
-            "security",
-            "mobility"
-          ],
-          "importance": 2,
-          "id": "2026-12-19-2040-02"
-        },
-        {
-          "title": "ラグビー・リーグワン、埼玉ワイルドナイツが開幕2連勝　東芝ブレイブルーパス武蔵に31－19",
-          "summary": "ラグビーのリーグワン1部（ディビジョン1）は12月19日、第2節の2試合が行われ、昨シーズン3位の埼玉パナソニックワイルドナイツが東京・秩父宮ラグビー場で東芝ブレイブルーパス武蔵に31－19で勝ち、開幕2連勝としました。ラグビーリパブリックによると、ワイルドナイツは前半にリードを許しましたが、後半13分のトライで逆転し、その後も2トライを加えて突き放しました。\n\nこの勝利でワイルドナイツは勝ち点9となり、暫定で首位に立ちました。敗れたブレイブルーパスは勝ち点2で8位です。",
-          "sources": [
-            {
-              "name": "ラグビーリパブリック",
-              "url": "https://rugby-rp.com/2026/12/19/domestic/149693"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94381"
-            },
-            {
-              "name": "SPORTS COMMUNICATIONS",
-              "url": "https://www.ninomiyasports.com/archives/142350"
-            }
-          ],
-          "publishedAt": "2026-12-19T18:14:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://rugby-rp.com/wp-content/uploads/2026/12/261219_LM-SW_014_YT.jpg",
-          "id": "2026-12-19-2040-03"
         }
       ]
     },
