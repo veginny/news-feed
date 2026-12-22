@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T21:02:25+09:00",
+  "updatedAt": "2026-12-22T22:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,112 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-2245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T22:45:00+09:00",
+      "markets": "日経平均の終値は425円16銭安の6万1013円60銭、TOPIXは11.82ポイント高の3921.51（共同）。北海ブレント先物は1バレル91.63ドルと2週間ぶりの高値（日本時間18時46分、ロイター）。",
+      "highlight": "中国商務省、米議会の半導体輸出規制強化法案を「極めて悪質」と非難",
+      "articles": [
+        {
+          "title": "中国商務省、米議会の半導体輸出規制強化法案を「極めて悪質」と非難　赤沢経産相も懸念",
+          "summary": "中国商務省の報道官は22日、米議会が米東部時間21日に可決した「2026年輸出管理近代化法案」について、国家安全保障の概念を過度に広げ、国際的な経済・貿易秩序を大きく損なうとする談話を出しました。AFP通信によると、報道官は米国の行為を「極めて悪質だ」と非難し、米国が一方的な行動を続けるなら断固として対抗措置を取ると警告しました。法案は先端半導体や関連品目の輸出規制を強め、同盟国にも中国向けの製造装置の販売を絞るよう促す内容です。\n\n日本の赤沢亮正経済産業相も22日の閣議後の記者会見で、米国の規制を域外に適用する仕組みについて「各国が自らの主権の下に連携して輸出管理を行うという前提を毀損する恐れがある」と述べました。ロイター通信によると、赤沢氏は法律として成立するかを注視するとし、日本の装置メーカーへの影響は、成立前で運用も分からないとしてコメントを控えました。法案はトランプ大統領の署名を待つ段階で、ホワイトハウスは署名するかどうかを明らかにしていません。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668619"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344131"
+            },
+            {
+              "name": "証券時報（中国商務省の談話）",
+              "url": "https://www.stcn.com/article/detail/4390842.html"
+            }
+          ],
+          "publishedAt": "2026-12-22T16:52:00+09:00",
+          "topics": [
+            "semiconductors",
+            "china",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/c/a/1620wm/img_ca141be05952a5e007f3a268a864fbd11658305.jpg",
+          "id": "2026-12-22-2245-01"
+        },
+        {
+          "title": "イラン、イラク南部の無人機攻撃で自国民3人死亡　米国を非難し「痛みを伴う報復」を警告",
+          "summary": "イラク南部ジーカール県で21日、バスラとバグダッドを結ぶ幹線道路を走っていた車が無人機による攻撃を受け、イラン人3人とイラク人1人の計4人が死亡しました。AP通信によると、イラクの武装組織関係者は、死亡したのは親イラン組織カタイブ・ヒズボラの司令官と、イラン革命防衛隊に関係する顧問3人だと説明しています。イラン外務省は22日、攻撃を「米国の犯罪者によるテロ攻撃」と非難し、自国民と権益を守るためあらゆる手段を使うと表明しました。\n\nロイター通信によると、イラン最高安全保障委員会のモフセン・レザイ事務局長も22日、Xに敵は「性急な暗殺」に訴えたと投稿し、「痛みを伴う報復」が待っていると警告しました。米中央軍はコメントを控えており、米国は関与を認めていません。イラク政府は攻撃を主権を侵害する「犯罪的な攻撃」と非難しましたが、誰の仕業かには触れていません。テヘラン西方では20日にも車の爆発で2人が死亡しており、イラン側は暗殺だとしています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344163"
+            },
+            {
+              "name": "WSET（TNND・AP）",
+              "url": "https://wset.com/news/nation-world/iran-blames-united-states-for-iraq-drone-strike-that-killed-4-including-3-iranians-us-central-command-dhi-qar-province-foreign-ministry-kataib-hezbollah-militia-prime-minister-ali-al-zaidi"
+            }
+          ],
+          "publishedAt": "2026-12-22T21:44:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/9/1200x/img_49f59bd8422790f31230b5d9083a44d055332.jpg",
+          "id": "2026-12-22-2245-02"
+        },
+        {
+          "title": "知床観光船の運航会社社長、押収された船体の受け取りを拒否　「処分して差し支えない」と回答",
+          "summary": "2022年に北海道・知床半島沖で観光船「KAZU 1（カズワン）」が沈没し、乗客乗員26人が死亡・行方不明となった事故で、釧路地検は22日、証拠品として押収していた船体の受け取りを、運航会社「知床遊覧船」社長の桂田精一被告（63）が拒否したと明らかにしました。UHB北海道文化放送によると、桂田被告と同社は14日、それぞれの名義で返還を拒む回答書を検察に送り、理由の説明はなく「検察が法令に従い処分して差し支えない」との趣旨だったということです。\n\n桂田被告は今年6月、年度内に船体を受け取るとの誓約書を地検に出していましたが、10月の現況確認に姿を見せず、手続きが滞っていました。STV札幌テレビは、被告側が引き取った場合にかかる費用を乗客家族らへの賠償に充てたい考えだと伝えています。船体は網走市で保管されており、一部の遺族は事故を風化させないため保管を求めています。地検は「誠に遺憾」とコメントし、今後は法令に従って扱いを判断します。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2071659"
+            },
+            {
+              "name": "UHB北海道文化放送",
+              "url": "https://www.uhb.jp/news/single.html?id=64412"
+            },
+            {
+              "name": "STV札幌テレビ",
+              "url": "https://www.stv.jp/news/stvnews/kiji/st72810bcd24a140a2a9956e896a82ceb5.html"
+            }
+          ],
+          "publishedAt": "2026-12-22T15:14:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201001576.-.-.CI0003.jpg?itok=JoqD7PcR",
+          "id": "2026-12-22-2245-03"
+        },
+        {
+          "title": "高齢者医療費の3割負担拡大、結論先送りへ　自民・維新が調整",
+          "summary": "自民党と日本維新の会は、70歳以上の医療費の窓口負担を3割とする対象の拡大について、実施時期や範囲の結論を先送りする方向で調整に入りました。共同通信が22日伝えました。年内に一定の結論を出す予定でしたが、高齢者の負担増が2027年の統一地方選や28年の参院選に響くとの懸念が自民党内で強まったためで、少数与党の参院では関連法改正案の可決も見通しにくいとしています。両党は来年以降も検討を続けます。\n\n政府側は15日、70～74歳の窓口負担を原則2割から3割に上げ、3割となる「現役並み所得」の基準を383万円以上から280万円以上に下げる案を示していました。テレビ朝日系（ANN）は17日、政府・与党が年内の結論を先送りする方向で調整していると報じていました。現役世代の社会保険料負担の軽減は維新が重視する政策で、連立合意にも盛り込まれています。現在の窓口負担は原則、70～74歳が2割、75歳以上が1割です。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2071850"
+            },
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17141642"
+            }
+          ],
+          "publishedAt": "2026-12-22T21:49:00+09:00",
+          "topics": [
+            "health",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201001889.-.-.CI0003.jpg?itok=mEQR9cQ1",
+          "id": "2026-12-22-2245-04"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-2102",
       "edition": "update",
@@ -5280,192 +5386,6 @@
       ]
     },
     {
-      "id": "2026-12-19-2201",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T22:01:27+09:00",
-      "markets": "",
-      "highlight": "GMOのレンタルサーバー、Web表示の復旧が95％に　次回報告は20日午前2時",
-      "articles": [
-        {
-          "id": "2026-12-19-2201-01",
-          "title": "GMOのレンタルサーバー、Web表示の復旧が95％に　次回報告は20日午前2時",
-          "summary": "GMOインターネットは19日午後10時時点で、「お名前.com レンタルサーバー」と「ConoHa WING」のWeb表示の復旧進捗が95％になったと発表しました。同日午後6時の90％から5ポイント上がりました。\n\n両サービスは不正アクセスを受けてWeb表示を停止し、17日午前8時から順次再開しています。再開したサーバーの利用者にはメールで通知しており、再開後も正常に表示されない一部のサイトには順次対応しています。次の進捗報告は20日午前2時の予定です。",
-          "sources": [
-            {
-              "name": "GMOインターネット（22時の公式報告）",
-              "url": "https://internet.gmo/info/news/6/"
-            },
-            {
-              "name": "お名前.com レンタルサーバー（利用者向け告知）",
-              "url": "https://www.onamae.com/news/article/11718"
-            },
-            {
-              "name": "ASCII.jp（復旧開始の報道）",
-              "url": "https://ascii.jp/elem/000/004/461/4461722/"
-            }
-          ],
-          "publishedAt": "2026-12-19T22:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 1,
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "imageCredit": {
-            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-2140",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T21:40:00+09:00",
-      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
-      "highlight": "伊ランペドゥーザ島沖の移民ボート事故、死者17人に",
-      "articles": [
-        {
-          "title": "伊ランペドゥーザ島沖の移民ボート事故、死者17人に　リビアから出航、子ども8人が犠牲",
-          "summary": "イタリア南部ランペドゥーザ島沖で12月18日、移民を乗せたゴムボートが島の南東部の岩場に衝突した事故で、19日にさらに2人の遺体が収容され、死者は17人になりました。ロイター通信によると、当局は先に女性8人と子ども7人の計15人の遺体を収容しており、19日に見つかった2人のうち1人は子どもでした。生存者は32人です。\n\nCNNによると、生存者は16日午前7時ごろにリビアを出航したと話しており、密航業者に700〜6000ユーロを支払っていました。国際移住機関（IOM）は、今年4月に島の南の沖で19人の遺体が見つかって以来の最悪の惨事だとしています。イタリアのANSA通信は生存者の話として、ほかにも行方不明者がいて、ボートには50人を超える人が乗っていた可能性があると伝えています。",
-          "sources": [
-            {
-              "name": "The Star（ロイター）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/19/two-more-migrant-bodies-recovered-off-italy039s-lampedusa-island"
-            },
-            {
-              "name": "CNN.co.jp",
-              "url": "https://www.cnn.co.jp/world/35256647.html"
-            }
-          ],
-          "publishedAt": "2026-12-19T20:11:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/19/3c280e42b8ab6ef2aa573b264ded8cca/shutterstock-editorial-17537439a.jpg",
-          "id": "2026-12-19-2140-01"
-        },
-        {
-          "title": "リトアニアのカウナス空港、密輸たばこを積んだ気球が駐機中の旅客機に衝突　運航に影響なし",
-          "summary": "リトアニアの公共治安局によると、カウナス空港で12月19日午前2時10分（日本時間同日午前9時10分）ごろ、密輸たばこ約3000箱を積んだ気球が、駐機中のライアンエアの旅客機の尾翼に当たりました。ロイター通信によると、便の運航に影響はなく、機体の損傷も報告されていません。公共治安局のグラバウスカス司令官はリトアニア公共放送LRTに対し、2つの気球につり下げられた2つの箱が機体に当たるのを職員が目撃したと述べ、気球による脅威について事前の警告はなかったと話しました。\n\n警察は気球がどこから飛んできたかを明らかにしていませんが、押収したたばこはベラルーシ製だとしています。首都ビリニュスの空港は2025年10月以降、ベラルーシから密輸たばこを運ぶ気球のために数十回閉鎖され、カウナス空港も影響を受けたことがあります。公共治安局によると、カウナス空港にはドローンの探知装置はあるものの、気球を探知する装置はありません。ベラルーシは自国の当局者の関与を否定しています。",
-          "sources": [
-            {
-              "name": "The Star（ロイター）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/19/cigarette-smuggling-balloons-strike-parked-ryanair-jet-in-lithuania"
-            },
-            {
-              "name": "TVP World",
-              "url": "https://tvpworld.com/97124193/ryanair-aircraft-at-kaunas-airport-hit-by-cigarette-smuggling-balloon"
-            }
-          ],
-          "publishedAt": "2026-12-19T18:42:00+09:00",
-          "topics": [
-            "mobility",
-            "security"
-          ],
-          "importance": 1,
-          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/19/4270487.jpg",
-          "id": "2026-12-19-2140-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-2117",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T21:17:11+09:00",
-      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
-      "highlight": "大阪・岸和田の公園で車の事故、39歳女性が死亡　女児がマンホールに転落、運転の男を逮捕",
-      "articles": [
-        {
-          "id": "2026-12-19-2117-01",
-          "title": "大阪・岸和田の公園で車の事故、39歳女性が死亡　女児がマンホールに転落、運転の男を逮捕",
-          "summary": "19日午後1時25分ごろ、大阪府岸和田市地蔵浜町の浜工業公園で「車の事故で1人が後輪の下敷きになっている」と通行人の男性から119番通報がありました。岸和田署によると、車の下敷きになった同市の女性（39）が病院に運ばれましたが、死亡が確認されました。一緒に歩いていためいの女児が近くのマンホールに転落し、救出されて病院に運ばれました。\n\n女児の容体について、共同通信は意識不明と伝え、ABCテレビは意識があり命に別状はないと伝えており、報道が分かれています。大阪府警は車を運転していた30代の男を自動車運転処罰法違反（過失傷害）の疑いで現行犯逮捕しました。警察はワゴン車が公園の入り口から突っ込んだとみて、詳しい状況を調べています。",
-          "publishedAt": "2026-12-19T17:20:00+09:00",
-          "importance": 2,
-          "topics": [
-            "society"
-          ],
-          "sources": [
-            {
-              "name": "Yahoo!ニュース（共同通信）",
-              "url": "https://news.yahoo.co.jp/articles/f0722cf07daad9216ba9884d8ad1ae88922f5f38"
-            },
-            {
-              "name": "Yahoo!ニュース（ABCテレビ）",
-              "url": "https://news.yahoo.co.jp/articles/ed7a8faf14b5beba452b9688d6780a44022ece9f"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-19-2117-02",
-          "title": "中国の江淮汽車、高級車「尊界」2万5321台をリコール　ファーウェイと共同展開、ブレーキ部品に設計の問題",
-          "summary": "中国当局は19日、自動車メーカーの安徽江淮汽車集団（JAC）が、通信機器大手の華為技術（ファーウェイ）と共同で展開する高級車ブランド「尊界」の3車種、計2万5321台のリコールを届け出たと発表しました。内訳はセダン「S800」が2万1161台、多目的車（MPV）「V800」が3667台、「V680」が493台です。\n\n10月にネット上の動画で、高速からの急停止試験でブレーキペダル周りの部品が壊れる様子が指摘され、工業情報化省や国家市場監督管理総局などが合同で調べていました。調査結果は、ほかの車種の部品の設計を変えて使った際に影響の評価が不十分で、ペダル支持部品の強度設計に問題があったと認定しました。江淮汽車はペダル部品を設計を改めたものに無償で交換するとし、SNSで謝罪しました。V800は76万元（約1800万円）台からの高級車です。",
-          "publishedAt": "2026-12-19T16:17:00+09:00",
-          "importance": 2,
-          "topics": [
-            "mobility",
-            "china"
-          ],
-          "sources": [
-            {
-              "name": "Yahoo!ニュース（共同通信）",
-              "url": "https://news.yahoo.co.jp/articles/df5cf2fa695db1d60b35cd99f9ba21c2ac5e6c48"
-            },
-            {
-              "name": "CnEVPost",
-              "url": "https://cnevpost.com/2026/12/19/jac-recalls-maextro-vehicles-probe-brake-pedal-design-flaw/"
-            }
-          ],
-          "imageUrl": "https://cnevpost.com/wp-content/uploads/2026/12/2026121907114619.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-2105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T21:05:43+09:00",
-      "markets": "",
-      "highlight": "アマゾンの通信衛星24基、低軌道に投入　展開は450基超に",
-      "articles": [
-        {
-          "id": "2026-12-19-2105-01",
-          "title": "アマゾンの通信衛星24基、低軌道に投入　展開は450基超に",
-          "summary": "アマゾンは19日、衛星通信事業「Amazon Leo」の通信衛星24基を地上約465キロの軌道で分離し、運用チームが衛星の制御を引き継いだと発表しました。衛星を載せたスペースXのファルコン9は日本時間19日20時18分に米フロリダ州から打ち上げられ、同計画で軌道に投入した衛星は累計450基を超えました。\n\nアマゾンは既存の通信網が届きにくい地域にもインターネット接続を提供する計画です。24基は機器の点検後、運用高度の約630キロまで引き上げる予定です。掲載写真は、2025年8月に同じ発射場から行われた同計画の別の打ち上げです。この写真の掲載は、米国防当局による推奨を意味するものではありません。",
-          "publishedAt": "2026-12-19T20:18:00+09:00",
-          "importance": 2,
-          "topics": [
-            "space"
-          ],
-          "sources": [
-            {
-              "name": "Next Spaceflight",
-              "url": "https://www.nextspaceflight.com/launches/details/8149/"
-            },
-            {
-              "name": "Next Liftoff（打ち上げ記録）",
-              "url": "https://nextliftoff.com/launch/amazon-leo-lf-04-9b9db235"
-            },
-            {
-              "name": "Amazon",
-              "url": "https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates"
-            }
-          ],
-          "imageUrl": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2508/9250314/1000w_q95.jpg",
-          "imageCredit": {
-            "author": "Robert Mason／米宇宙軍 Space Launch Delta 45（資料写真：2025年8月のKF-02）",
-            "license": "Public Domain",
-            "sourceUrl": "https://www.dvidshub.net/image/9250314/kuiper-kf-02-launches-cape-canaveral-space-force-station"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5689,7 +5609,7 @@
       "summary": "GMOインターネットは、不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」の全Webサーバーを12月20日午後3時半ごろに再開しました。一部サイトでは表示や動作の不具合が残り、同社が個別に対応しています。復旧したデータにバックアップ後の更新が反映されていない場合があります。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-20T16:00:00+09:00",
-      "articleCount": 2
+      "articleCount": 1
     },
     {
       "id": "security-docs-revision",
