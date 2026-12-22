@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T05:01:00+09:00",
+  "updatedAt": "2026-12-23T06:03:58+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,44 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-0603",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T06:03:58+09:00",
+      "markets": "",
+      "highlight": "OpenAI、推論を伴う研究に事前の安全審査を義務化　運用実績も公開",
+      "articles": [
+        {
+          "id": "2026-12-23-0603-01",
+          "title": "OpenAI、推論を伴う研究に事前の安全審査を義務化　運用実績も公開",
+          "summary": "米OpenAIは22日、AIモデルの推論を伴うすべての社内研究について、実行前に承認済みの安全性評価を求める運用を導入したと発表しました。研究システム「Control Room」を通じ、承認のない研究を実行できないようにしているといいます。\n\n同社によると、9月から11月の先端モデルの訓練では、少なくとも41回にわたってモデルの出力を一時停止し、このうち33回は監視や制御システムの不具合、8回はモデルの行動を調査するためでした。9月10日から10月20日まで、一部モデルを複数のエージェントで利用する研究も停止していたことを明らかにしました。同社は未公開モデルの訓練に関する安全性評価書の一部を公開し、業界共通の評価基準の整備を呼び掛けています。\n\n（資料写真：2025年6月撮影のOpenAIオフィス、Coolcaesar／CC BY 4.0）",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/openai-safety-cases-update/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/"
+            }
+          ],
+          "publishedAt": "2026-12-23T05:05:31+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+          "imageCredit": {
+            "author": "Coolcaesar",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+            "caption": "2025年6月のOpenAIオフィス（資料写真、無加工）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-23-0501",
       "edition": "update",
@@ -5640,58 +5678,6 @@
             "sports"
           ],
           "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-0540",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T05:40:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが600ドル高と3日続伸しました。",
-      "highlight": "イエメンのフーシ派、サウジの紅海沿岸の港を攻撃すると警告　連合軍はラスイサ港で船3隻に措置",
-      "articles": [
-        {
-          "title": "イエメンのフーシ派、サウジの紅海沿岸の港を攻撃すると警告　連合軍はラスイサ港で船3隻に措置",
-          "summary": "イエメンの親イラン武装組織フーシ派は19日、サウジアラビアの紅海沿岸の港を攻撃すると警告しました。ロイター通信によると、フーシ派の軍事報道官ヤヒヤ・サリー氏は、港の職員や周辺にいる人に「直ちに退避し、近づかないよう」求め、海運会社にも船を港から退避させるよう呼びかけました。トルコのアナドル通信は、警告の対象にジッダ港が含まれると伝えています。\n\n警告に先立ち、サウジ主導の連合軍は、フーシ派が支配するイエメン西部のラスイサ港で同派の「重要な資源」を標的にし、密輸に関わったとする船3隻に措置を取ったと発表しました。連合軍のマリキ報道官は、3隻が国連の検証・査察の仕組み（UNVIM）を経ずに許可なくイエメン領海に入ったとしていますが、船名や措置の内容、被害は明らかにしていません。アナドル通信によると、連合軍は同じ日、フーシ派がリヤド地方に向けて発射した巡航ミサイル1発と無人機1機を迎撃したとも発表しました。ロイターによると、フーシ派が9月に紅海沿岸の戦略的な地域を掌握して以降、サウジとの戦闘は激しさを増しています。",
-          "sources": [
-            {
-              "name": "The Star（ロイター）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/20/yemen039s-houthis-threaten-saudi-ports-after-ras-isa-operation"
-            },
-            {
-              "name": "アナドル通信",
-              "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region/4164821"
-            }
-          ],
-          "publishedAt": "2026-12-20T04:47:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4270847.jpg",
-          "id": "2026-12-20-0540-01"
-        },
-        {
-          "title": "プレミアリーグ、リバプールがトットナムに2－1　ガクポが2得点、3位に浮上",
-          "summary": "サッカーのイングランド・プレミアリーグで19日、イラオラ監督のリバプールがホームのアンフィールドでトットナムに2－1で勝ちました。前半37分にガクポがウィルツのパスから先制し、後半10分にマディソンが角度のない位置から同点としましたが、後半38分にガクポがバルコラのクロスを頭で決めて勝ち越しました。\n\nESPNによると、リバプールは3位に浮上し、2位マンチェスター・シティとの勝ち点差は2、首位アーセナルとは5です。アーセナルは20日に未消化分のマンチェスター・ユナイテッド戦を控えています。トットナムは今週2敗目で12位です。リバプールは26日にアウェーでハル・シティと対戦します。",
-          "sources": [
-            {
-              "name": "The Star（ロイター）",
-              "url": "https://www.thestar.com.my/sport/football/2026/12/20/soccer-liverpool-edge-tottenham-thanks-to-gakpo-double"
-            },
-            {
-              "name": "ESPN",
-              "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham"
-            }
-          ],
-          "publishedAt": "2026-12-20T04:24:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 1,
-          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4270845.jpg",
-          "id": "2026-12-20-0540-02"
         }
       ]
     },
