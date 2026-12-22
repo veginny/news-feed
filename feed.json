@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T11:00:56+09:00",
+  "updatedAt": "2026-12-22T12:00:46+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,71 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-1200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T12:00:46+09:00",
+      "markets": "",
+      "highlight": "ISSの外部冷却システムの一つが停止　NASA、乗員の安全を確認",
+      "articles": [
+        {
+          "title": "ISSの外部冷却システムの一つが停止　NASA、乗員の安全を確認",
+          "summary": "米航空宇宙局（NASA）は22日、国際宇宙ステーション（ISS）で外部冷却システムの一つが停止したと発表しました。もう一方の冷却システムは正常に動作しており、乗員は安全で、ISSの運用状態も安定しています。\n\n地上の管制チームは冷却負荷を抑えるため、日本の実験棟「きぼう」などで一部の機器を停止し、生命維持や研究試料の保存を優先しています。故障した設備の再起動は成功しておらず、NASAは船外活動による交換も含め、対応方法を検討しています。\n\n資料写真：NASA（2021年11月8日撮影）。",
+          "publishedAt": "2026-12-22T09:40:13+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
+            },
+            {
+              "name": "Space.com",
+              "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
+            }
+          ],
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
+          "imageCredit": {
+            "author": "NASA",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
+          },
+          "id": "2026-12-22-1200-01"
+        },
+        {
+          "title": "豪州政府、相次ぐサイバー攻撃で州政府と連携継続　供給網の維持へ",
+          "summary": "オーストラリアのアルバニージー首相は22日、連邦政府と州・準州の首脳会合を開き、相次ぐサイバー攻撃への対応を協議しました。会合の共同声明によると、豪通信情報局が7月1日から12月21日までに受けたサイバー事案の報告は1,089件で、前年同期の639件から増えました。\n\n小売業や医療、金融などに影響が及んでおり、大手スーパーのウールワースではオンライン販売が停止し、一部店舗で商品が不足しています。首相は年末年始の供給網を維持するために対応を続け、消費者には買いだめを避けるよう呼びかけました。各政府は対応の連携を継続し、個人や企業に多要素認証やソフトウェアの更新などを促す方針を確認しました。\n\n資料写真：Elizabeth Fraser / U.S. Army（2023年10月、公開資料、PD、トリミング済み）。",
+          "publishedAt": "2026-12-22T10:53:01+09:00",
+          "topics": [
+            "software",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "豪首相府",
+              "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Anthony_Albanese_Oct_2023.jpg",
+          "imageCredit": {
+            "author": "Elizabeth Fraser / U.S. Army / Arlington National Cemetery",
+            "license": "Public Domain (U.S. Government work; cropped)",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Army",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_Oct_2023.jpg"
+          },
+          "id": "2026-12-22-1200-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-1100",
       "edition": "update",
