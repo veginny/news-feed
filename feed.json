@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T14:45:00+09:00",
+  "updatedAt": "2026-12-22T15:01:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,101 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-1501",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T15:01:51+09:00",
+      "markets": "日経平均は14時58分時点で前日比358円59銭安の6万1080円17銭（0.58％安）、ドル円は14時53分時点で161円54～56銭。",
+      "highlight": "JR九州、加盟店向け精算システムに不正アクセス　明細約1万1000件が流出",
+      "articles": [
+        {
+          "title": "JR九州、加盟店向け精算システムに不正アクセス　明細約1万1000件が流出",
+          "summary": "JR九州は22日、ポイントサービス「JRキューポアプリ」の加盟店との精算に使うシステムが不正アクセスを受け、約1万1000件の明細データが流出したと発表しました。対象は取引日時、店舗名、支払金額、決済手段と内部の会員識別番号で、氏名や住所、電話番号、メールアドレス、クレジットカード番号は含まれていません。\n\n同社によると、利用者向けアプリとポイントの付与・利用システムへの影響はなく、通常どおり利用できます。不正利用や外部への公開は確認されておらず、被害を受けた精算システムは外部アクセスを遮断しています。同社は安全対策と調査を進め、対象となる可能性のある利用者への通知について改めて案内する方針です。\n\n資料写真：JR九州本社が入る博多駅前ビジネスセンター（2024年、Hirho / Wikimedia Commons、CC BY-SA 4.0）",
+          "publishedAt": "2026-12-22T14:50:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "JR九州",
+              "url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/22/20261222_jr_kyupo.pdf"
+            },
+            {
+              "name": "日本経済新聞",
+              "url": "https://www.nikkei.com/article/DGXZQOJC223BW0S6A221C2000000/"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hakata_Ekimae_Business_Center_the_SE_side_25-21_Hakata-eki-mae_3-ch%C5%8Dme_Hakata-ku_Fukuoka_20240430.jpg/1280px-Hakata_Ekimae_Business_Center_the_SE_side_25-21_Hakata-eki-mae_3-ch%C5%8Dme_Hakata-ku_Fukuoka_20240430.jpg",
+          "imageCredit": {
+            "author": "Hirho",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakata_Ekimae_Business_Center_the_SE_side_25-21_Hakata-eki-mae_3-ch%C5%8Dme_Hakata-ku_Fukuoka_20240430.jpg",
+            "caption": "JR九州本社が入るビル（2024年の資料写真）"
+          },
+          "id": "2026-12-22-1501-01"
+        },
+        {
+          "title": "福岡県議2人が辞職　海外視察中のゴルフ問題で本会議が許可",
+          "summary": "福岡県議会は22日の本会議で、松尾統章議員と秋田章二議員の辞職願を許可しました。両氏は2024年1月のハワイ視察中、公務の時間帯に蔵内勇夫前議長らとゴルフをしたことなどが問題となり、自民党県議団を離脱していました。\n\n前日に両氏への議員辞職勧告決議案が提出されていましたが、22日午前に辞職願が出されたため、決議案は取り下げられました。松尾氏と秋田氏は記者団に反省と謝罪を表明しました。県議会の百条委員会や第三者委員会は、海外視察を巡る問題の調査を続けています。\n\n資料写真：福岡県議会棟（2022年、Hirho / Wikimedia Commons、CC BY-SA 4.0）",
+          "publishedAt": "2026-12-22T14:18:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "RKB毎日放送",
+              "url": "https://newsdig.tbs.co.jp/articles/rkb/3174940?display=1"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15415583.html"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fukuoka_Prefectural_Assembly_7-7_Higashik%C5%8Den_Hakata-ku_Fukuoka_City_20221103.jpg/1280px-Fukuoka_Prefectural_Assembly_7-7_Higashik%C5%8Den_Hakata-ku_Fukuoka_City_20221103.jpg",
+          "imageCredit": {
+            "author": "Hirho",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuoka_Prefectural_Assembly_7-7_Higashik%C5%8Den_Hakata-ku_Fukuoka_City_20221103.jpg",
+            "caption": "福岡県議会棟（2022年の資料写真）"
+          },
+          "id": "2026-12-22-1501-02"
+        },
+        {
+          "title": "彦根城の世界文化遺産推薦を閣議了解　2028年夏の登録審議目指す",
+          "summary": "政府は22日、滋賀県彦根市の彦根城を世界文化遺産に推薦するため、正式な推薦書をユネスコ世界遺産センターに提出することを閣議で了解しました。江戸時代の大名による地方統治の仕組みを示す遺産として推薦します。\n\n文化庁によると、推薦書は2027年2月1日までに提出する予定です。同年春以降に諮問機関のイコモスが現地調査を行い、2028年春ごろの勧告を経て、同年夏ごろの世界遺産委員会で登録の可否が審議される見通しです。\n\n資料写真：彦根城天守（2022年、先従隗始 / Wikimedia Commons、CC0 1.0）",
+          "publishedAt": "2026-12-22T13:39:43+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "文化庁",
+              "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94480201_01.pdf"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15416314.html"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hikone_Castle_20221113_04.jpg/1280px-Hikone_Castle_20221113_04.jpg",
+          "imageCredit": {
+            "author": "先従隗始",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hikone_Castle_20221113_04.jpg",
+            "caption": "彦根城天守（2022年の資料写真）"
+          },
+          "id": "2026-12-22-1501-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-1445",
       "edition": "update",
@@ -5483,99 +5578,6 @@
       ]
     },
     {
-      "id": "2026-12-19-1500",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T15:00:00+09:00",
-      "markets": "",
-      "highlight": "GMOのレンタルサーバー、Web表示の復旧が90％に　次回報告は18時",
-      "articles": [
-        {
-          "id": "2026-12-19-1500-01",
-          "title": "GMOのレンタルサーバー、Web表示の復旧が90％に　次回報告は18時",
-          "summary": "GMOインターネットの「お名前.com レンタルサーバー」と「ConoHa WING」は19日午後2時時点で、Web表示の復旧進捗が90％になりました。両サービスの利用者向け告知によると、同日午前10時の85％から5ポイント上がりました。不正アクセスを受けて停止したWeb表示は、17日午前8時から順次再開しています。\n\n復旧したサーバーの利用者にはメールで通知しており、再開後も正常に表示されない一部のサイトには順次対応しています。午後2時の告知では全体の復旧完了時期を示しておらず、次回報告は19日午後6時ごろの予定です。",
-          "sources": [
-            {
-              "name": "お名前.com レンタルサーバー（14時の公式報告）",
-              "url": "https://www.onamae.com/news/article/11718"
-            },
-            {
-              "name": "ConoHa WING（14時の公式報告）",
-              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
-            },
-            {
-              "name": "ASCII.jp（復旧開始の報道）",
-              "url": "https://ascii.jp/elem/000/004/461/4461722/"
-            }
-          ],
-          "publishedAt": "2026-12-19T14:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 1,
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "imageCredit": {
-            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-1445",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T14:45:00+09:00",
-      "markets": "18日の米国株はダウ平均が前日比600.84ドル高の4万9574.63ドルで3日続伸しました。日経平均の18日の終値は6万0482円35銭でした。ドル円は18日のニューヨーク市場午後5時時点で1ドル＝161円76〜86銭でした。",
-      "highlight": "英首相、貴族院議員を半数未満に削減へ　総選挙の得票率で議席を配分する案",
-      "articles": [
-        {
-          "title": "英首相、貴族院議員を半数未満に削減へ　総選挙の得票率で議席を配分する案",
-          "summary": "英国のバーナム首相は18日、BBCのインタビューで貴族院改革の詳しい中身を説明しました。AFP通信によると、首相は約800人いる貴族院議員を半数未満に減らすと述べ、議席は次の総選挙で各党が得た得票率に応じて配分し、各党が候補者の名簿を示す方式を想定していると明らかにしました。首相はこの仕組みを現在の任命制と完全な公選制の「中間」と位置づけ、将来の完全公選制に向けた「第一歩」だと説明したうえで、英国は「博物館国家」であってはならないと語りました。\n\n首相は17日に発表した10年計画で、貴族院を廃止して各地域の代表による上院に置き換える方針を示していました。BBCによると、バッキンガム宮殿は移行の実務や、法案を精査する上院の機能をどう守るかについて政府と協議しているとしています。フォーサイス貴族院議長は「憲法に破壊用の鉄球を打ち込む」ものだと反発し、保守党の幹部も「破壊行為」だと批判しました。次の総選挙は2029年8月までに行われる予定で、首相は前倒しの実施を改めて否定しました。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668194"
-            },
-            {
-              "name": "BBC（Yahoo News）",
-              "url": "https://www.yahoo.com/news/politics/articles/burnham-seems-determined-scrap-lords-163702759.html"
-            }
-          ],
-          "publishedAt": "2026-12-19T13:38:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 1,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/8/a/1620wm/img_8a909e964614a5a3a91f03ea9948651392759.jpg",
-          "id": "2026-12-19-1445-01"
-        },
-        {
-          "title": "カナダ最高裁、理由のない車両停止を違憲と判断　人種プロファイリングにつながると指摘",
-          "summary": "カナダの最高裁判所は現地時間18日、ケベック州の道路交通安全法のうち、警察が理由を示さずに走行中の車両を止めることを認める規定を違憲と判断しました。判決は、この規定が人種プロファイリングを可能にし、黒人に「重大な害」を及ぼしているとして、恣意的に拘束されない権利と平等の権利を定めた権利自由憲章に反すると結論づけました。原告はモントリオールに住む黒人男性のジョゼフ・クリストファー・ルアンバさんで、2019年4月から2020年5月までに4回、違反切符を切られることなく車を止められていました。\n\n判決は二つの下級審の判断を支持し、無作為の車両停止を認めた1990年の判例を覆しました。カナディアン・プレスによると、ケベック州のラポワント公安相は望んだ結果ではないとしつつ、警察には交通安全のためのほかの手段があると述べました。カナダ警察署長協会は他州への影響を検討するとしており、同じような規定を持つほかの州も見直しを迫られる可能性があります。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668185"
-            },
-            {
-              "name": "CP24（カナディアン・プレス）",
-              "url": "https://www.cp24.com/news/canada/2026/12/18/supreme-court-says-traffic-stops-unconstitutional-and-lead-to-racial-profiling/"
-            }
-          ],
-          "publishedAt": "2026-12-19T11:39:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/9/8/1620wm/img_98e3fc673bed34f60afebb97c6cd2fb52267864.jpg",
-          "id": "2026-12-19-1445-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5799,7 +5801,7 @@
       "summary": "GMOインターネットは、不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」の全Webサーバーを12月20日午後3時半ごろに再開しました。一部サイトでは表示や動作の不具合が残り、同社が個別に対応しています。復旧したデータにバックアップ後の更新が反映されていない場合があります。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
       "updatedAt": "2026-12-20T16:00:00+09:00",
-      "articleCount": 3
+      "articleCount": 2
     },
     {
       "id": "security-docs-revision",
