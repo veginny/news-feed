@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T06:45:00+09:00",
+  "updatedAt": "2026-12-23T07:08:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,86 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-0708",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T07:08:28+09:00",
+      "markets": "23日午前7時のドル円は161円66～69銭、22日のNY原油は84.34ドル（前日比3.3％高）。",
+      "highlight": "IMF、ウクライナへの16億ドルの融資を承認　経済成長はマイナスを予測",
+      "articles": [
+        {
+          "id": "2026-12-23-0708-01",
+          "title": "IMF、ウクライナへの16億ドルの融資を承認　経済成長はマイナスを予測",
+          "summary": "国際通貨基金（IMF）は22日、ウクライナに対する4年間・総額約81億ドルの拡大信用供与措置の第2回、第3回審査を終え、約16億ドルの融資を承認しました。今回の承認により、同措置に基づく累計融資額は約39億ドルとなります。IMFが示した見通しでは、実質国内総生産（GDP）は2026年に0.8％、2027年に1.0％減少する一方、2028年には4.3％増加すると予測しています。\n\nウクライナのコレツキー首相は、エネルギー・輸送インフラへの攻撃が経済に影響しているとし、今回の資金が経済の安定を支えると述べました。IMFによると、9月時点の定量的な審査基準はすべて達成され、構造改革の6項目のうち4項目が達成されました。\n\n（資料写真：IMF本部、国際通貨基金／パブリックドメイン）",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/"
+            },
+            {
+              "name": "ウクルインフォルム",
+              "url": "https://www.ukrinform.net/rubric-economy/4198030-ukraine-to-receive-nearly-16-bn-from-imf-koretskyi.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T04:30:14+09:00",
+          "topics": [
+            "diplomacy",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/IMF_building_HR.jpg",
+          "imageCredit": {
+            "author": "International Monetary Fund",
+            "license": "Public domain",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
+            "caption": "IMF本部（資料写真、無加工）"
+          }
+        },
+        {
+          "id": "2026-12-23-0708-02",
+          "title": "NY原油、3.3％高の84.34ドル　中東情勢で供給懸念",
+          "summary": "22日のニューヨーク原油先物市場で、米国産標準油種（WTI）の2月渡しは前日比2.67ドル（3.3％）高の1バレル84.34ドルで取引を終えました。北海ブレント原油も3.29ドル（3.6％）高の93.90ドルとなり、両指標とも約3週間ぶりの高値を付けました。\n\nロイターによると、中東での緊張激化や原油輸送への影響が供給懸念を強めました。イエメンのフーシ派はサウジアラビアのエネルギー関連施設を攻撃したと主張しており、サウジ政府はロイターの報道時点で直ちにはコメントしていません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15419421.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T06:56:26+09:00",
+          "topics": [
+            "energy"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-23-0708-03",
+          "title": "名古屋駅近くの飲食店で火災　ホテル客が避難、けが人の情報なし",
+          "summary": "23日未明、名古屋駅西口近くの飲食店で火災が発生しました。消防車両など26台が出動し、火の勢いは約2時間後に弱まりました。東海テレビの23日朝の報道によると、近くのホテルでは宿泊客ら数十人が避難し、けが人の情報は入っていないということです。\n\n出火した飲食店は当時営業していなかったとみられ、警察と消防が出火原因などを調べています。",
+          "sources": [
+            {
+              "name": "Yahoo!ニュース（FNN・東海テレビ）",
+              "url": "https://news.yahoo.co.jp/articles/481b4305fb22ff26f3cc3071791007b66a15186b"
+            },
+            {
+              "name": "NewsDigest",
+              "url": "https://newsdigest.jp/news/343a11d9-4bd4-4db6-b15d-09df5bb1c424"
+            }
+          ],
+          "publishedAt": "2026-12-23T06:08:00+09:00",
+          "topics": [
+            "society",
+            "disaster"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-23-0645",
       "edition": "update",
@@ -6003,7 +6083,8 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
       "articleCount": 1,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2026-12-10T07:00:00+09:00"
     }
   ]
 }
