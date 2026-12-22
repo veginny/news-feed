@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T08:40:37+09:00",
+  "updatedAt": "2026-12-22T09:04:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-0904",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T09:04:36+09:00",
+      "markets": "",
+      "highlight": "鈴木彩艶が完封、アストンビラがチェルシーに2―0　プレミアリーグ12戦無敗",
+      "articles": [
+        {
+          "id": "2026-12-22-0904-01",
+          "title": "鈴木彩艶が完封、アストンビラがチェルシーに2―0　プレミアリーグ12戦無敗",
+          "summary": "サッカーのイングランド・プレミアリーグで21日、アストンビラが敵地でチェルシーを2―0で破りました。GK鈴木彩艶はフル出場し、後半の追加時間にも相手のシュートを防いで無失点に抑えました。\n\nアストンビラは前半にアリソンが2得点し、いずれもヨハン・マンザンビがアシストしました。後半にジョアン・ゴメスが退場して10人になりましたが、リードを守り、リーグ戦の無敗を12試合に伸ばしました。\n\n資料写真：試合会場のスタンフォード・ブリッジ（撮影：Razzairpina、2007年、パブリックドメイン）",
+          "publishedAt": "2026-12-22T07:59:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-2026-12-21/"
+            },
+            {
+              "name": "The Guardian・試合速報",
+              "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chelsea_Stamford_Bridge.jpg",
+          "imageCredit": {
+            "author": "Razzairpina",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelsea_Stamford_Bridge.jpg",
+            "caption": "資料写真：試合会場のスタンフォード・ブリッジ（2007年、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-0840",
       "edition": "update",
