@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T22:45:00+09:00",
+  "updatedAt": "2026-12-22T23:07:34+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,94 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-2307",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T23:07:34+09:00",
+      "markets": "23時時点のドル円は1ドル＝161円66〜68銭（日経）。",
+      "highlight": "介護報酬、2027年度に3.71％引き上げへ　公費上乗せで実質6.08％",
+      "articles": [
+        {
+          "title": "介護報酬、2027年度に3.71％引き上げへ　公費上乗せで実質6.08％",
+          "summary": "政府は22日、介護サービス事業者に支払われる介護報酬を2027年度の改定で3.71％引き上げる方向で最終調整に入りました。職員の処遇改善に充てる補助金などを加えると、実質の引き上げ幅は6.08％になります。通常改定の引き上げ率としては、2009年度の3.0％を超えて過去最大となる見通しです。\n\n物価高で介護事業者の経営が圧迫されており、公費の活用には介護保険料の負担増を抑える狙いもあります。23日に厚生労働相と財務相が協議し、正式に決定する予定です。（資料写真：厚生労働省が入る合同庁舎、Lombroso・パブリックドメイン）",
+          "publishedAt": "2026-12-22T21:05:50+09:00",
+          "topics": [
+            "health",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3176511?display=1"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122201201&g=eco"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Central_Gov%27t_Bldg._No.5.jpg",
+          "imageCredit": {
+            "author": "Lombroso",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Gov%27t_Bldg._No.5.jpg",
+            "caption": "中央合同庁舎第5号館（資料写真、2007年）"
+          },
+          "id": "2026-12-22-2307-01"
+        },
+        {
+          "title": "2027年度予算案の閣僚折衝始まる　一般会計150兆円超、新規国債40兆円程度で調整",
+          "summary": "2027年度予算案の編成に向け、片山さつき財務相と各省庁の大臣による閣僚折衝が22日に始まりました。政府は一般会計の総額を過去最大の150兆円超とする方向で調整しており、2026年度当初予算の122兆3092億円を大きく上回る見通しです。成長投資の拡大や、これまで補正予算で措置してきた事業費を当初予算に組み込むことなどが増額の背景にあります。\n\n新規国債の発行額は40兆円程度を軸に調整しています。閣僚折衝は23日も行われ、政府は25日にも予算案の閣議決定を目指しています。（資料写真：財務省、Kakidai・CC BY-SA 4.0、変更なし）",
+          "publishedAt": "2026-12-22T20:37:00+09:00",
+          "topics": [
+            "politics",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122201134&g=eco"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3176507?display=1"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ministry_of_Finance_Building_%28Japan%29.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Finance_Building_(Japan).jpg",
+            "caption": "財務省庁舎（資料写真、2024年）"
+          },
+          "id": "2026-12-22-2307-02"
+        },
+        {
+          "title": "茨城県の養豚場で豚熱を再確認　選択的殺処分の導入後で初",
+          "summary": "農林水産省は22日、茨城県かすみがうら市の約820頭を飼育する養豚場で、国内111例目となる豚熱の感染を確認したと発表しました。同じ農場では10月にも感染が確認され、ワクチン接種済みの豚などを残す選択的殺処分が行われていました。農水省によると、5月の制度導入後に同じ農場で再び感染が確認されたのは初めてです。\n\n農水省は防疫措置を進め、疫学調査チームを派遣して感染経路の究明に当たります。豚熱は豚やイノシシの病気で、人に感染することはありません。",
+          "publishedAt": "2026-12-22T22:42:00+09:00",
+          "topics": [
+            "society",
+            "health"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "農林水産省",
+              "url": "https://www.maff.go.jp/j/press/syouan/douei/261222.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122201224&g=eco"
+            }
+          ],
+          "id": "2026-12-22-2307-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-2245",
       "edition": "update",
@@ -5350,38 +5438,6 @@
           "importance": 1,
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261219de94400/20261219de94400_E0000293042_1_l.jpg",
           "id": "2026-12-19-2340-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-19-2250",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-19T22:50:00+09:00",
-      "markets": "19日は土曜日のため東京市場は休場です。18日のニューヨーク市場ではダウ平均が3日続伸しました。",
-      "highlight": "ルーマニア大統領、黒海の商船3隻への無人機攻撃は「ロシアによるもの」　クリミアから発射と主張",
-      "articles": [
-        {
-          "title": "ルーマニア大統領、黒海の商船3隻への無人機攻撃は「ロシアによるもの」　クリミアから発射と主張",
-          "summary": "ルーマニアのダン大統領は19日、ブカレストの内務省で開かれた黒海情勢に関する安全保障会合の後、18日に同国東部スリナ付近で商船3隻が無人機の攻撃を受けた件について「疑いなくロシアの無人機だ」と述べ、クリミア半島から発射されたと主張しました。根拠として無人機の飛行経路を挙げ、こうした事案は今年の夏以降目立って増えていると説明しました。\n\nロイター通信によると、3隻のうち2隻はルーマニア領海内で被弾し、火災は消し止められ乗員にけがはありませんでした。領海の約1海里外で攻撃された1隻では船長が行方不明になり、乗組員1人がけがをしました。スリナ運河は黒海とドナウ川を結ぶウクライナの穀物などの主な輸出ルートで、10月以降ルーマニアとブルガリアの沖合で18隻が被弾しています。ロシアはNATO加盟国を狙ったことを否定し、18日には黒海の緊張を高めているのはウクライナだと非難しました。",
-          "sources": [
-            {
-              "name": "The Star（ロイター）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/19/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea"
-            },
-            {
-              "name": "Radio România Constanța（アジェルプレス）",
-              "url": "https://www.radioconstanta.ro/2026/12/19/video-nicusor-dan-dronele-care-au-lovit-navele-comerciale-in-apropiere-de-sulina-sunt-rusesti-dovada-este-traiectoria-lor/"
-            }
-          ],
-          "publishedAt": "2026-12-19T19:51:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/19/4270558.jpg",
-          "id": "2026-12-19-2250-01"
         }
       ]
     },
