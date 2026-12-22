@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T10:42:33+09:00",
+  "updatedAt": "2026-12-22T11:00:56+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,75 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-22-1100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-22T11:00:56+09:00",
+      "markets": "日経平均は0.4％安、韓国KOSPIは2％安、ドル円は161円台後半（午前10時30分ごろの報道）。",
+      "highlight": "日韓株式市場が下落　米半導体規制法案の可決で韓国KOSPIは2％安",
+      "articles": [
+        {
+          "id": "2026-12-22-1100-01",
+          "title": "日韓株式市場が下落　米半導体規制法案の可決で韓国KOSPIは2％安",
+          "summary": "22日午前のアジア株式市場は、米国のAI関連半導体の輸出規制強化法案を受け、日韓の半導体株を中心に売りが出ました。韓国総合株価指数（KOSPI）は午前10時20分の現地報道で前日比1.80％安、SKハイニックスは4.01％安、サムスン電子は3.02％安でした。\n\nロイターが午前10時30分ごろに伝えた市況では日経平均株価も0.4％下落し、KOSPIは2％安となりました。米議会で可決された法案は大統領の署名を待つ段階で、米国の規制強化が半導体各社の事業に与える影響が注目されています。米国では23日の個人消費支出（PCE）物価指数の発表も控えています。\n\n資料写真：東京証券取引所（撮影：Fg2、パブリックドメイン）。",
+          "publishedAt": "2026-12-22T10:20:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
+            },
+            {
+              "name": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261222101708360"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261222001851320?section=economy-finance/economy"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tokyo_Stock_Exchange_1146.jpg",
+          "imageCredit": {
+            "author": "Fg2",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_1146.jpg"
+          }
+        },
+        {
+          "id": "2026-12-22-1100-02",
+          "title": "韓国、7カ国から犯罪容疑者146人を移送　カンボジアからは46人",
+          "summary": "韓国外務省などによる政府の対策チームは22日、約1カ月間の国際協力で、薬物取引やオンライン詐欺などの容疑者146人を7カ国から韓国に移送したと明らかにしました。これにはカンボジアから集団移送された46人も含まれます。46人のうち38人は正式な犯罪人引き渡しの手続きによるもので、残り8人は国外退去処分を受けました。\n\n移送は外務省や法務省、警察などが各国の当局と協力して進めました。韓国政府は今後、国内外の犯罪組織の捜査や犯罪収益の追跡を行い、被害者への資産返還につなげる方針です。\n\n資料写真：韓国外務省の庁舎（2024年撮影、Leslieyun、CC BY 4.0）。",
+          "publishedAt": "2026-12-22T08:05:00+09:00",
+          "topics": [
+            "society",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261218009500315?section=national/diplomacy"
+            },
+            {
+              "name": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261222083115775"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%99%B8%EA%B5%90%EB%B6%80_%EC%B2%AD%EC%82%AC.jpg",
+          "imageCredit": {
+            "author": "Leslieyun",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:대한민국_외교부_청사.jpg"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-22-1042",
       "edition": "update",
