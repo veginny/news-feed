@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T02:45:00+09:00",
+  "updatedAt": "2026-12-23T03:05:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,104 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-0305",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T03:05:20+09:00",
+      "markets": "23日2時15分（日本時間）の米株式市場はS&P500が0.8％安、NASDAQが1.6％安、NYダウが178ドル安（AP通信）。",
+      "highlight": "マラドーナ氏の死亡巡る裁判、医療関係者6人に有罪判決　主治医に禁錮10年",
+      "articles": [
+        {
+          "id": "2026-12-23-0305-01",
+          "title": "マラドーナ氏の死亡巡る裁判、医療関係者6人に有罪判決　主治医に禁錮10年",
+          "summary": "アルゼンチンの裁判所は12月22日、2020年に死亡したサッカー元同国代表のディエゴ・マラドーナ氏の治療を巡り、医療関係者6人に有罪判決を言い渡しました。主治医の脳神経外科医レオポルド・ルケ氏は禁錮10年、精神科医は9年、自宅療養の調整担当者は8年とされ、他の3人には3〜4年の刑が言い渡されました。\n\nマラドーナ氏は脳の手術を受けた後、自宅で療養中に心不全で60歳で亡くなりました。2025年の最初の裁判は担当判事が無許可で関連ドキュメンタリー制作に関与した問題で無効となり、今年4月から審理がやり直されていました。ルケ氏側の弁護人は控訴する方針です。\n\n資料写真：2017年のマラドーナ氏（Dmitry Sadovnikov、CC BY-SA 3.0、改変なし）。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/diego-maradona-trial-healthcare-workers-sentence-prison-36aa61797e8e021e82eb826890570b71"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/argentine-court-deliver-verdict-maradona-homicide-trial-2026-12-22/"
+            }
+          ],
+          "publishedAt": "2026-12-23T00:44:40+09:00",
+          "topics": [
+            "soccer",
+            "society"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Diego_Maradona_2017.jpg",
+          "imageCredit": {
+            "author": "Dmitry Sadovnikov (Дмитрий Садовников)",
+            "license": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_Maradona_2017.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "2017年12月のディエゴ・マラドーナ氏（資料写真・改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-23-0305-02",
+          "title": "米CDC、はしか排除状態の回復に向け対策公表　今年の感染者9200人超",
+          "summary": "米疾病対策センター（CDC）は12月22日、はしかの国内での継続的な感染を止め、排除状態を回復するための方針を公表しました。予防と流行時の対応強化、地域との連携、ワクチン接種機会の拡大、感染状況の把握、国外の流行対策の5分野を柱としています。米国は昨年約2300人、今年はこれまでに9200人を超える感染者を報告し、11月に汎米保健機構から排除状態の認定を取り消されました。\n\nCDCのエリカ・シュワルツ所長は、認定回復まで3〜7年かかる可能性があるとの見通しを示しました。実施体制や予算などを含む具体策は2027年1〜3月に策定し、2月に詳細を示す方針です。\n\n資料写真：CDC本部（Brett Weinstein、CC BY-SA 2.5、改変なし）。",
+          "sources": [
+            {
+              "name": "米CDC",
+              "url": "https://www.cdc.gov/measles-elimination/index.html"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/measles-cdc-elimination-plan-45df626f75d23093c2ed501348f924fe"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-releases-plan-regain-measles-elimination-status-2026-12-22/"
+            }
+          ],
+          "publishedAt": "2026-12-23T01:18:30+09:00",
+          "topics": [
+            "health",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/CDC_HDR_I.jpg",
+          "imageCredit": {
+            "author": "Brett Weinstein (Nrbelex)",
+            "license": "CC BY-SA 2.5",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:CDC_HDR_I.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+            "caption": "ジョージア州のCDC本部（2006年の資料写真・改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-23-0305-03",
+          "title": "米ワシントン州、大雪後も約15万件の停電　クリスマス前の移動に影響",
+          "summary": "米国北西部の大雪によりワシントン州では12月22日になっても約15万の電力契約先で停電が続いています。地元電力会社ピュージェット・サウンド・エナジーは22日朝、109班を投入し、荒天の発生以来22万件の電力供給を復旧させたと発表しました。シアトル周辺では21日までに航空便数百便が欠航し、多くの利用者が空港に足止めされました。\n\n米国立気象局は今後、中西部で大雪や強風によりクリスマス前の移動が難しくなると予想しています。米運輸省のダフィー長官は、23日に国内で約5万便が離陸する見込みを示し、空港に向かう前に運航状況を確認するよう呼びかけました。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-7e24e5f5c2de77f16d7f3a91ca08c9a8"
+            },
+            {
+              "name": "Puget Sound Energy",
+              "url": "https://www.pse.com/outage"
+            },
+            {
+              "name": "米国立気象局",
+              "url": "https://origin-east-www-wpc.woc.noaa.gov/discussions/hpcdiscussions.php?disc=qpfhsd&fmt=reg&version=0"
+            }
+          ],
+          "publishedAt": "2026-12-23T02:05:41+09:00",
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-23-0245",
       "edition": "update",
