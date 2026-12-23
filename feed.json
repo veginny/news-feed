@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T02:45:00+09:00",
+  "updatedAt": "2026-12-24T03:03:32+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0303",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T03:03:32+09:00",
+      "markets": "23日の欧州株はSTOXX600が前日比1%高の657.07と、12月9日以来の高水準を付けました（ロイター）。",
+      "highlight": "パラグアイ、洪水で全国に気候災害宣言　20万人超に被害、軍が避難支援",
+      "articles": [
+        {
+          "id": "2026-12-24-0303-01",
+          "title": "パラグアイ、洪水で全国に気候災害宣言　20万人超に被害、軍が避難支援",
+          "summary": "パラグアイのペドロ・アリアナ大統領は23日、豪雨と河川の増水を受け、全国を対象とする120日間の気候災害宣言を出しました。大統領府によると、軍は住民の救助・避難、救援物資の輸送、避難所の整備、医療支援などに投入されます。\n\n政府は4万2000世帯以上、20万人超が被害を受けたと推計しています。ロイターによると、8日の暴風雨以降、少なくとも24人が死亡したと政府はみています。エルニーニョ現象の影響で南米各地で豪雨が続いており、パラグアイ政府は26日から来年1月5日にかけての降雨と河川のさらなる増水を警戒しています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23/"
+            },
+            {
+              "name": "パラグアイ大統領府",
+              "url": "https://www.presidencia.gov.py/noticias/gobierno-declara-catastrofe-climatica-en-todo-el-pais-y-activa-coordinacion-de-las-fuerzas-armadas-para-enfrentar-la-emergencia/"
+            },
+            {
+              "name": "Europa Press（notimérica）",
+              "url": "https://www.notimerica.com/sociedad/noticia-paraguay-paraguay-decreta-estado-catastrofe-climatica-120-dias-todo-pais-inundaciones-20261223161914.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T23:57:51+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 3,
+          "breaking": true
+        },
+        {
+          "id": "2026-12-24-0303-02",
+          "title": "ボリビアの金鉱山で34人が閉じ込められる　救助隊が排水機材を空輸",
+          "summary": "ボリビア西部ラパス県ソラタの金鉱山で、豪雨による洪水で閉じ込められた作業員の救助が23日に本格化しました。地元市長によると、作業員2人が死亡し、34人が坑内に残されています。フスティニアノ国防相は、30時間以上閉じ込められている作業員と連絡が取れたと明らかにしました。\n\n道路や鉱山の入り口が土砂などで塞がれており、軍のヘリコプターが排水ポンプなどの機材を運び込んでいます。政府は被災地域に兵士や救助要員180人以上を投入しており、作業員の救出を急いでいます。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/deadly-bolivian-floods-trap-34-gold-miners-2026-12-23/"
+            },
+            {
+              "name": "El Día（ボリビア国営通信ABI）",
+              "url": "https://eldia.com.bo/2026-12-23/pais/confirman-contacto-con-mineros-atrapados-en-sorata-y-la-fab-lleva-equipos-de-bombeo-para-evacuar-el-agua.html"
+            },
+            {
+              "name": "Vision360",
+              "url": "https://www.vision360.bo/noticias/2026/12/23/82963-los-34-mineros-llevan-mas-de-30-horas-atrapados-bajo-tierra-dieron-nuevas-senales-de-vida-y-activan-operativo-de-rescate"
+            }
+          ],
+          "publishedAt": "2026-12-23T23:20:36+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0240",
       "edition": "update",
