@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T03:03:32+09:00",
+  "updatedAt": "2026-12-24T04:02:35+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,48 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0402",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T04:02:35+09:00",
+      "markets": "",
+      "highlight": "NASA、月の南極を探る「MoonFall」の開発状況を公開　飛行探査機3機を2028年に投入へ",
+      "articles": [
+        {
+          "id": "2026-12-24-0402-01",
+          "title": "NASA、月の南極を探る「MoonFall」の開発状況を公開　飛行探査機3機を2028年に投入へ",
+          "summary": "米航空宇宙局（NASA）のジェット推進研究所（JPL）は23日、月面を飛行する無人探査機を開発する「MoonFall」計画の進捗を公開しました。約140人の開発チームが試作機の製作やソフトウェアの実地試験を進めており、約1年後に最初の機体を完成させ、環境試験に入る予定です。5月の発表では4機を月へ送る計画でしたが、最新の計画では3機を2028年末までに送り、1機は地上に予備として残します。\n\n月の南極付近で、探査機は高解像度の写真や地形データを取得し、地下の水氷の探査や放射線の観測を行う計画です。得られたデータは、アルテミス計画の有人探査や将来の月面基地の候補地選定に役立てられます。",
+          "sources": [
+            {
+              "name": "NASA/JPL",
+              "url": "https://www.jpl.nasa.gov/news/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+            },
+            {
+              "name": "NASA（5月の計画発表）",
+              "url": "https://www.nasa.gov/news-release/NASA-provides-update-on-moon-base-rovers-landers-missions/"
+            },
+            {
+              "name": "NASA/JPL（ミッション概要）",
+              "url": "https://www.jpl.nasa.gov/missions/moonfall/"
+            }
+          ],
+          "publishedAt": "2026-12-24T02:00:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/e2-pia26784-moonfall-drone-mockup.jpg?resize=1200,675",
+          "imageCredit": {
+            "author": "NASA/JPL-Caltech",
+            "license": "JPL Image Use Policy（ニュース報道利用可）",
+            "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+            "sourceUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+            "caption": "2026年12月、JPLで実物大の3Dプリント模型を囲むMoonFallの開発チーム。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0303",
       "edition": "update",
@@ -7017,37 +7059,6 @@
           "importance": 2,
           "imageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-20T091012Z_1376703617_MT1USATODAY30630393_RTRMADP_3_FOOTBALL-NCAA-1024x708.jpg",
           "id": "2026-12-21-0438-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-0340",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T03:40:00+09:00",
-      "markets": "週末のため国内市場は休場です。東京市場は21日朝から週明けの取引が始まります。",
-      "highlight": "プレミアリーグ、アーセナルがマンチェスター・ユナイテッドに3－2　マンUは最下位でクリスマスへ",
-      "articles": [
-        {
-          "title": "プレミアリーグ、アーセナルがマンチェスター・ユナイテッドに3－2　マンUは最下位でクリスマスへ",
-          "summary": "サッカーのイングランド・プレミアリーグは20日（日本時間21日未明）、第16節の試合があり、首位のアーセナルが本拠地でマンチェスター・ユナイテッドを3－2で破りました。アーセナルは前半7分にツォリス選手の公式戦初ゴールで先制し、32分にインカピエ選手が加点、後半4分にはハヴァーツ選手が3点目を決めました。マンチェスター・ユナイテッドは前半追加時間にブルーノ・フェルナンデス選手がPKを決め、後半にも同選手がこの日2点目を挙げましたが、及びませんでした。\n\nESPNによると、アーセナルはこの勝利で2位との勝ち点差を6に戻しました。敗れたマンチェスター・ユナイテッドは単独最下位となり、クリスマスをリーグ最下位で迎えるのは1936－37年シーズン以来です。",
-          "sources": [
-            {
-              "name": "サッカーキング",
-              "url": "https://www.soccer-king.jp/news/world/eng/20261221/2240355.html"
-            },
-            {
-              "name": "ESPN",
-              "url": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united"
-            }
-          ],
-          "publishedAt": "2026-12-21T03:24:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.soccer-king.jp/wp-content/uploads/2026/12/GettyImages-2310876490.jpg",
-          "id": "2026-12-21-0340-01"
         }
       ]
     },
