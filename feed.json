@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T06:38:38+09:00",
+  "updatedAt": "2026-12-24T07:02:02+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,125 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0702",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T07:02:02+09:00",
+      "markets": "23日の米国株はダウ平均0.65％高、S&P500は0.82％高、ナスダックは1.14％高でした。",
+      "highlight": "ロシア・ウクライナ、クリスマス停戦が発効　48時間の攻撃停止へ",
+      "articles": [
+        {
+          "id": "2026-12-24-0702-01",
+          "title": "ロシア・ウクライナ、クリスマス停戦が発効　48時間の攻撃停止へ",
+          "summary": "米国の仲介でロシアとウクライナが合意したクリスマスに合わせた48時間の停戦期間が、24日朝（日本時間）に始まりました。今回の停戦は、年末年始と正教会のクリスマスも含む3回の一時停戦のうち最初のものです。両国は攻撃を全面的に停止する取り決めですが、相手側の違反には対抗すると表明しています。\n\n停戦前まで攻撃が続き、ウクライナでは停電などの被害も出ています。今回の停戦が実際に維持されるかが焦点です。",
+          "publishedAt": "2026-12-24T06:04:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15424828.html"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3179732?display=1"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122400177&g=int"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-0702-02",
+          "title": "米国株が反発、ダウ5万ドルを回復　エヌビディアは4.4％高",
+          "summary": "23日の米株式市場は主要3指数が反発し、ダウ工業株30種平均は前日比325.23ドル（0.65％）高の5万106.46ドルで取引を終えました。S&P500種指数は0.82％、ナスダック総合指数は1.14％上昇しました。前日に売られた半導体関連株が買い戻され、エヌビディアは4.4％高、ブロードコムは2.8％高でした。\n\n米中は同日、貿易休戦を半年延長することで合意しました。一方、11月の米物価指標を受け、市場では来年の追加利上げが意識されています。",
+          "publishedAt": "2026-12-24T06:00:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122400198&g=int"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
+          "imageCredit": {
+            "author": "Ryan Schwark",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
+            "caption": "ニューヨーク証券取引所（資料写真、2024年）"
+          }
+        },
+        {
+          "id": "2026-12-24-0702-03",
+          "title": "アップル、米カリフォルニア州の年齢確認に対応へ　アラバマ州は導入保留",
+          "summary": "アップルは日本時間24日、2027年1月1日から米カリフォルニア州で18歳未満の利用者が新規Apple Accountを作る際、保護者による年齢確認を求めると発表しました。アプリ開発者は専用APIを通じて、新規アカウントの利用者の年齢区分を取得できるようになります。生年月日そのものは共有されず、iOS、iPadOS、macOSの27.3以降が対応します。\n\n一方、同日に年齢確認関連法が発効するアラバマ州では、詳細な規則の策定が済んでいないため、アップルは対応機能の導入を保留します。同社はインドネシアとアラブ首長国連邦でも年齢確認要件への対応を予定しています。",
+          "publishedAt": "2026-12-24T06:11:01+09:00",
+          "topics": [
+            "software",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Apple Developer",
+              "url": "https://developer.apple.com/support/age-assurance/"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Apple_Park_aerial_view%2C_June_2024.jpg/1280px-Apple_Park_aerial_view%2C_June_2024.jpg",
+          "imageCredit": {
+            "author": "Nils Huenerfuerst",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view,_June_2024.jpg",
+            "caption": "米カリフォルニア州のアップル本社（資料写真、2024年）"
+          }
+        },
+        {
+          "id": "2026-12-24-0702-04",
+          "title": "米ペンシルベニア州のはしか感染、2000人超に　州が対策を継続",
+          "summary": "米ペンシルベニア州保健局は23日、2026年の州内のはしか感染者が2018人に達したと発表しました。21日時点から34人増え、感染が確認されたのは46郡です。州内ではこれまでに456人が入院し、はしかに関連する死亡例は11件となっています。\n\n州保健局によると、4月下旬の流行開始以来、臨時の接種会場324カ所で延べ7900回以上の麻疹・おたふくかぜ・風疹（MMR）ワクチン接種を行いました。保健局は追加の接種会場を設ける方針で、米疾病対策センター（CDC）との連携も続けています。",
+          "publishedAt": "2026-12-24T04:31:00+09:00",
+          "topics": [
+            "health",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ペンシルベニア州保健局",
+              "url": "https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out26"
+            },
+            {
+              "name": "Daily Voice",
+              "url": "https://dailyvoice.com/article/pennsylvania-measles-cases-top-2000-just-before-christmas/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0638",
       "edition": "update",
