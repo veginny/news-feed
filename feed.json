@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T23:06:47+09:00",
+  "updatedAt": "2026-12-24T00:01:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,45 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0001",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T00:01:30+09:00",
+      "markets": "",
+      "highlight": "カナダのMDAスペース、買収防衛策を導入　株式20％以上の取得が発動条件",
+      "articles": [
+        {
+          "id": "2026-12-24-0001-01",
+          "title": "カナダのMDAスペース、買収防衛策を導入　株式20％以上の取得が発動条件",
+          "summary": "カナダの宇宙技術企業MDAスペースは23日、株主の権利計画を導入したと発表しました。投資家が共同保有者と合わせて発行済み株式の20％以上を取得する場合などに、所定の条件を満たさなければ他の株主が割安で株式を購入できる仕組みです。同社によると、取締役会は具体的な買収提案を把握しておらず、今回の措置は特定の提案への対応ではありません。\n\nロイターによると、チェコのCSGは10月、MDAスペースの株式約9.5％を取得し、筆頭株主になりました。権利計画は2027年4～6月期に予定する株主総会での承認が必要で、承認されれば当初3年間有効となる見通しです。",
+          "publishedAt": "2026-12-23T21:30:00+09:00",
+          "topics": [
+            "space",
+            "stocks"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "MDAスペース（公式発表）",
+              "url": "https://mda-en.investorroom.com/2026-12-23-MDA-SPACE-ANNOUNCES-ADOPTION-OF-SHAREHOLDER-RIGHTS-PLAN"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/canadas-mda-space-adopts-poison-pill-after-czech-defense-group-becomes-top-2026-12-23/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Canadarm2_%28iss066e136625%29.jpg",
+          "imageCredit": {
+            "author": "NASA / Thomas Marshburn",
+            "license": "Public domain",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canadarm2_(iss066e136625).jpg",
+            "caption": "資料写真：MDAが開発した国際宇宙ステーションのロボットアーム、カナダアーム2（2022年撮影、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-23-2306",
       "edition": "update",
@@ -6752,57 +6791,6 @@
           "importance": 2,
           "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_7b3f2ff97d0c8ea50f8414587a7be335.jpg",
           "id": "2026-12-21-0040-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-2345",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T23:45:00+09:00",
-      "markets": "日曜日のため国内市場は休場です。",
-      "highlight": "クリミア橋に再び攻撃、鉄道の運行を停止　ロシア側「無人機とミサイル200以上」",
-      "articles": [
-        {
-          "title": "クリミア橋に再び攻撃、鉄道の運行を停止　ロシア側「無人機とミサイル200以上」",
-          "summary": "ロシアが一方的に併合したウクライナ南部のクリミア半島とロシア本土を結ぶクリミア橋が20日、無人機とミサイルによる攻撃を受け、鉄道の運行が止まりました。ロシアが任命したクリミアの首長アクショーノフ氏は、ウクライナが200を超える無人機とミサイルを発射したと述べ、「運行は現在停止している」と説明しました。キーウ・ポストによると、ロシア運輸省は構造の点検のため列車の運行を一時停止したとしており、旅客列車4本に遅れが出ました。\n\nAFP通信によると、橋では18日にも攻撃で鉄道の通行が数時間止まっており、2日間で2度目の運行停止です。11月の攻撃で道路部分が崩れて以降、橋を通れるのは列車だけになっています。運行再開の時期と被害の程度が今後の焦点です。",
-          "sources": [
-            {
-              "name": "アル・アラビーヤ（AFP）",
-              "url": "https://english.alarabiya.net/News/world/2026/12/20/ukraine-stages-new-attack-on-crimea-bridge-russian-official-says"
-            },
-            {
-              "name": "Kyiv Post",
-              "url": "https://www.kyivpost.com/post/93474"
-            }
-          ],
-          "publishedAt": "2026-12-20T18:08:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://vid.alarabiya.net/images/2026/12/20/e14c28e5-88df-4d25-b4a6-eca111c4273e/e14c28e5-88df-4d25-b4a6-eca111c4273e_16x9_600x338.JPG",
-          "id": "2026-12-20-2345-01"
-        },
-        {
-          "title": "アイスホッケー全日本選手権、栃木日光が2年ぶり優勝　決勝でRE北海道に4－2",
-          "summary": "アイスホッケーの日本一を決める全日本選手権は20日、長野市のビッグハットで最終日を迎え、決勝が行われました。栃木日光アイスバックスがレッドイーグルス北海道に4対2で勝ち、2年ぶりの優勝を果たしました。NHKによると栃木日光の優勝は5回目で、共同通信によると前身の古河電工時代を含めると9度目の制覇です。\n\n3位決定戦では神戸が東洋大を5対1で下しました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94749"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/general/2026/12/20/0021156418.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-20T23:19:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "id": "2026-12-20-2345-02"
         }
       ]
     },
