@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T16:00:31+09:00",
+  "updatedAt": "2026-12-23T17:06:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,175 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-1706",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T17:06:33+09:00",
+      "markets": "日経平均は6万0196円63銭（前日比816円97銭安）、TOPIXは3899.59（21.92ポイント安）。",
+      "highlight": "政府、2027年度の実質成長率を1.4％と予測　食料品減税や設備投資で上方修正",
+      "articles": [
+        {
+          "title": "政府、2027年度の実質成長率を1.4％と予測　食料品減税や設備投資で上方修正",
+          "summary": "政府は23日、2027年度の実質GDP成長率を前年度比1.4％とする経済見通しを閣議了解しました。7月時点の1.1％から引き上げ、2026年度の見通しも0.9％から1.0％に修正しました。\n\n来年4月から食料品の消費税率を8％から1％に引き下げることなどを前提に、個人消費は1.5％増、企業の設備投資は3.5％増を見込んでいます。2027年度の消費者物価上昇率は1.2％、名目GDPは3.9％増の731兆1000億円になるとの予測です。民間エコノミストの成長率予測の平均を上回る見通しで、来年度予算の税収見積もりの前提にもなります。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-2026-12-23/"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122300929&g=eco"
+            }
+          ],
+          "publishedAt": "2026-12-23T15:20:34+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 3,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cabinet_Office_Government_Buildings.jpg",
+          "imageCredit": {
+            "author": "Yuukokusya",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabinet_Office_Government_Buildings.jpg",
+            "caption": "資料写真：内閣府庁舎（2014年、改変なし）"
+          },
+          "id": "2026-12-23-1706-01"
+        },
+        {
+          "title": "日本の労働生産性、OECD加盟38カ国中31位　比較可能な1970年以降で最低",
+          "summary": "日本生産性本部は23日、2025年の日本の就業1時間当たりの労働生産性が購買力平価換算で62.5ドル（6072円）だったと公表しました。OECD加盟38カ国で31位となり、ポーランドと韓国に抜かれ、比較可能な1970年以降で最も低い順位になりました。\n\n一方、物価変動を調整した実質の労働生産性は前年比2.6％上昇し、G7では最も高い伸びでした。就業者1人当たりの生産性は購買力平価換算で10万1385ドル（984万円）で38カ国中32位でした。同本部は人手不足などを背景に、デジタル技術を活用した生産性向上の必要性を指摘しています。",
+          "sources": [
+            {
+              "name": "日本生産性本部",
+              "url": "https://www.jpc-net.jp/research/detail/008309.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122300967&g=eco"
+            }
+          ],
+          "publishedAt": "2026-12-23T16:16:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "id": "2026-12-23-1706-02"
+        },
+        {
+          "title": "フィリピン議会、ソット上院議員の副大統領就任を承認　罷免されたドゥテルテ氏の後任",
+          "summary": "フィリピンの上下両院は23日、マルコス大統領が副大統領に指名したビセンテ・ソット上院議員（78）の就任をそれぞれ承認しました。ソット氏は24日に宣誓する予定で、前副大統領の残りの任期である2028年6月まで務めます。\n\nソット氏は元テレビ司会者で、上院議員を5期務め、上院議長も経験しました。サラ・ドゥテルテ氏は17日、説明のつかない資産を蓄積したとして上院の弾劾裁判で有罪となり、罷免されたうえ公職への就任を永久に禁じられました。同氏は判決に従う意向を示す一方、弾劾は政治的な権力争いによるものだと主張しています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/philippines-confirms-vice-president-vicente-sotto-duterte-da28c4cb3c5ddf58817cbd51cd6d2111"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15422101.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T15:23:15+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "id": "2026-12-23-1706-03"
+        },
+        {
+          "title": "東京ガス、顧客情報約4万5000件の流出を確認　外部サービスへの不正アクセスで",
+          "summary": "東京ガスと東京ガスネットワークは23日、請求・入金情報の管理に利用する外部サービスへの不正アクセスにより、顧客情報約4万5000件が流出したと発表しました。対象は2024年3月から2026年9月までにガス工事や各種サービスで取引のあった法人・個人の一部で、通常のガス・電気料金の取引は対象外です。\n\n流出した情報には氏名・住所・電話番号・取引日時や金額などが含まれますが、銀行口座やクレジットカード情報は含まれていません。現時点で不正利用や二次被害は確認されておらず、両社は対象者に順次個別連絡するとしています。両社をかたる不審な電話やメール、振込先変更の連絡に注意するよう呼びかけています。",
+          "sources": [
+            {
+              "name": "東京ガス",
+              "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00287/"
+            }
+          ],
+          "publishedAt": "2026-12-23T16:20:00+09:00",
+          "topics": [
+            "security",
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tokyo_gas_company.JPG",
+          "imageCredit": {
+            "author": "TokyoMontana",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_gas_company.JPG",
+            "caption": "資料写真：東京ガス本社（2009年撮影、改変なし）"
+          },
+          "id": "2026-12-23-1706-04"
+        },
+        {
+          "title": "会社法見直しの要綱案を取りまとめ　株主提案権の要件厳格化、オンライン総会は緩和",
+          "summary": "法務省の法制審議会部会は23日、会社法の見直しに向けた要綱案を取りまとめました。株主提案権の行使要件のうち、議決権を300個以上保有していれば提案できる規定を廃止し、議決権の割合が1％以上という要件に一本化します。\n\n企業が株主名簿上の株主に対して、実際に議決権などを保有する実質株主の情報を求められる制度も設ける方針です。オンラインのみで開く株主総会の要件を緩和し、自社株式を対価として企業買収を行う株式交付制度の対象も拡大します。法務省は2027年の国会に改正案を提出する方針です。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15421862.html"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1177229"
+            }
+          ],
+          "publishedAt": "2026-12-23T14:55:01+09:00",
+          "topics": [
+            "politics",
+            "stocks"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ministry_of_Justice_Building_02.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Justice_Building_02.jpg",
+            "caption": "資料写真：法務省旧本館（2018年、改変なし）"
+          },
+          "id": "2026-12-23-1706-05"
+        },
+        {
+          "title": "公取委、トヨタ・マツダ系販売店5社に勧告　整備業者に車両を無償で運搬させる",
+          "summary": "公正取引委員会は23日、トヨタ系の自動車販売店4社とマツダ系の1社について、下請法違反を認定し勧告しました。5社は板金塗装などを委託した整備業者に対し、車両の引き渡しや受け取りの際に、運送費を負担せず無償で運搬させていました。\n\n違反が認定された取引は141業者、8933台分に上ります。一部の販売店では、代車の提供や修理で取り外した部品の廃棄費用の負担も要請していました。公取委は各社に対し、整備業者が負担した費用の支払いと再発防止を求めています。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122300893&g=eco"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15422409.html"
+            }
+          ],
+          "publishedAt": "2026-12-23T15:35:00+09:00",
+          "topics": [
+            "mobility",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Central_Government_Building_No.6_B_and_C_2013-04-29.JPG",
+          "imageCredit": {
+            "author": "Asanagi",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Government_Building_No.6_B_and_C_2013-04-29.JPG",
+            "caption": "資料写真：公正取引委員会が入居する中央合同庁舎第6号館B棟（右、2013年、改変なし）"
+          },
+          "id": "2026-12-23-1706-06"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-1600",
       "edition": "update",
@@ -6051,110 +6220,6 @@
       ]
     },
     {
-      "id": "2026-12-20-1705",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T17:05:49+09:00",
-      "markets": "",
-      "highlight": "GMOのレンタルサーバー、全Webサーバーを再開　一部サイトの表示不具合は継続",
-      "articles": [
-        {
-          "id": "2026-12-20-1705-01",
-          "title": "GMOのレンタルサーバー、全Webサーバーを再開　一部サイトの表示不具合は継続",
-          "summary": "GMOインターネットは20日、不正アクセスを受けて止めていた「お名前.com レンタルサーバー」と「ConoHa WING」で、同日午後3時半ごろにすべてのWebサーバーの再開が完了したと発表しました。13日に停止し、17日朝から順次再開していました。再開にあたりサーバー環境を作り直し、12日午前6時より前に取得したバックアップからデータを復旧しました。\n\n一部のサイトでは設定などによって正常に表示・動作しない状態が続き、同社が個別に対応しています。同社はバックアップ後の更新が反映されていない場合があるとして、利用者に確認を呼びかけています。定期的な進捗報告は今回で終了します。",
-          "publishedAt": "2026-12-20T16:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "storyId": "gmo-hosting-outage-dec-2026",
-          "sources": [
-            {
-              "name": "GMOインターネット",
-              "url": "https://internet.gmo/info/news/6/"
-            },
-            {
-              "name": "お名前.com レンタルサーバー",
-              "url": "https://www.onamae.com/news/article/11718"
-            },
-            {
-              "name": "ConoHa WING",
-              "url": "https://www.conoha.jp/wing/news/?ap=2015055114"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-          "imageCredit": {
-            "author": "Syced（資料写真：東京・渋谷のセルリアンタワー、2023年撮影、加工なし）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerulean_Tower.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-1638",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T16:38:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "朝日杯FS、2番人気シェフザーデがG1初制覇　岩田望来騎手で2馬身差の快勝",
-      "articles": [
-        {
-          "title": "朝日杯FS、2番人気シェフザーデがG1初制覇　岩田望来騎手で2馬身差の快勝",
-          "summary": "2歳馬の競馬G1、第78回朝日杯フューチュリティステークスが20日、阪神競馬場の芝1600メートル（稍重）で18頭が出走して行われ、岩田望来騎手が乗った2番人気のシェフザーデ（牡2歳、栗東・野中賢二厩舎）が勝ちました。勝ち時計は1分33秒7で、2着の13番人気ディープリメンバーに2馬身差をつけ、キャリア3戦目でG1初制覇を果たしました。3着は7番人気のカレンハウで、1番人気のブラッドバローズは13着でした。\n\nスポーツ報知によると、シェフザーデは父がシルバーステートで、10月の新馬戦を勝ち、前走のデイリー杯2歳ステークスは2着でした。野中調教師にとっては2019年のフェブラリーステークス（インティ）以来、7年ぶりのJRA・G1勝利です。岩田騎手は「外差しが決まっていた馬場」で枠にも恵まれ、理想どおりの競馬だったと振り返り、「エンジンがかかってからすごかった」と話しました。",
-          "sources": [
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/umaya/news/2026/12/20/0021155565.shtml"
-            },
-            {
-              "name": "netkeiba（スポーツ報知）",
-              "url": "https://news.netkeiba.com/?no=352776&pid=news_view"
-            }
-          ],
-          "publishedAt": "2026-12-20T15:58:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://i.daily.jp/umaya/news/2026/12/20/Images/f_21155566.jpg",
-          "id": "2026-12-20-1638-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-1603",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T16:03:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "関西財界の訪中団が北京へ出発　日中関係が冷え込む中、政府幹部との会談を調整",
-      "articles": [
-        {
-          "title": "関西財界の訪中団が北京へ出発　日中関係が冷え込む中、政府幹部との会談を調整",
-          "summary": "関西経済連合会など関西の経済界でつくる代表団が20日、中国・北京に向けて出発しました。NHKによると、一行は中国政府の幹部などと会談する方向で調整しており、悪化した状態が続く日中関係の改善への糸口を探れるかが焦点です。\n\n台湾の中央通信社が今月8日に伝えたところでは、関経連の松本正義会長が大阪での記者会見で、約80人の代表団が20日から22日まで北京を訪れると発表しました。関経連、関西経済同友会、大阪商工会議所のほか、京都・神戸の商工会議所の幹部も加わる予定で、規模は2024年の訪中団と同程度です。松本会長は「政経分離」の考えのもとで経済関係の発展に貢献したいとしていました。会談相手や訪問先は、発表の時点では決まっていませんでした。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94532"
-            },
-            {
-              "name": "華視新聞網（中央通信社）",
-              "url": "https://news.cts.com.tw/cna/international/202612/202612083109641.html"
-            }
-          ],
-          "publishedAt": "2026-12-20T11:08:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94532/20261220de94532_E0000293401_1_l.jpg",
-          "id": "2026-12-20-1603-01"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6371,14 +6436,6 @@
       "updatedAt": "2026-12-22T11:06:00+09:00",
       "articleCount": 3,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
-      "id": "gmo-hosting-outage-dec-2026",
-      "title": "GMOのレンタルサーバー停止と復旧状況",
-      "summary": "GMOインターネットは、不正アクセスを受けて停止した「お名前.com レンタルサーバー」と「ConoHa WING」の全Webサーバーを12月20日午後3時半ごろに再開しました。一部サイトでは表示や動作の不具合が残り、同社が個別に対応しています。復旧したデータにバックアップ後の更新が反映されていない場合があります。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Cerulean_Tower.jpg",
-      "updatedAt": "2026-12-20T16:00:00+09:00",
-      "articleCount": 1
     },
     {
       "id": "markets-ai-funding-fed-hikes",
