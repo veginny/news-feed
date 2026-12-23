@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T14:02:32+09:00",
+  "updatedAt": "2026-12-23T15:02:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,132 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-1502",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T15:02:54+09:00",
+      "markets": "日経平均は14時時点で6万0290円18銭（723円42銭安）、ドル円は15時時点で161円71～72銭、台湾加権指数は3.61％安で取引を終了。",
+      "highlight": "2027年度予算案、過去最大の151.7兆円に　高市首相が新規国債39.5兆円と表明",
+      "articles": [
+        {
+          "id": "2026-12-23-1502-01",
+          "title": "2027年度予算案、過去最大の151.7兆円に　高市首相が新規国債39.5兆円と表明",
+          "summary": "高市早苗首相は23日、2027年度当初予算案の一般会計総額が151兆7000億円となる見通しを明らかにしました。2026年度の122兆3000億円から約30兆円増え、3年連続で過去最大となります。成長投資や防衛力強化のほか、これまで補正予算で対応していた支出の当初予算への組み入れが予算規模を押し上げます。\n\n税収は100兆円に迫ると見込み、新規国債発行額は39兆5000億円に抑える方針です。政府は25日に予算案を閣議決定する予定です。",
+          "publishedAt": "2026-12-23T13:17:00+09:00",
+          "topics": [
+            "politics",
+            "rates_fx"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15421790.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122300677&g=pol"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/markets/asia/japans-new-government-debt-next-fiscal-year-will-total-244-billion-2026-12-23/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Takaichi_general_election_announcement_press_conference_09.jpg",
+          "imageCredit": {
+            "author": "内閣広報室",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaichi_general_election_announcement_press_conference_09.jpg",
+            "caption": "高市早苗首相（2026年1月の記者会見、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-23-1502-02",
+          "title": "台湾株、3.61％安で取引終了　半導体株指数は4.15％下落",
+          "summary": "23日の台湾株式市場で、主要な株価指数の加権指数は前日比1396.36ポイント（3.61％）安の3万7271.13で取引を終えました。売買代金は7081億1000万台湾ドルでした。\n\n台湾証券取引所の業種別指数では半導体が4.15％、電子部品が6.96％下落しました。米議会が先端半導体の対中輸出規制強化法案を可決したことを受け、前日の米国市場でも半導体関連株が売られていました。",
+          "publishedAt": "2026-12-23T14:45:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "中央通信社（Focus Taiwan）",
+              "url": "https://focustaiwan.tw/business/202612230009"
+            },
+            {
+              "name": "台湾証券取引所",
+              "url": "https://www.twse.com.tw/rwd/en/afterTrading/MI_INDEX?date=20261223&type=IND&response=json"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg",
+          "imageCredit": {
+            "author": "玄史生",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg",
+            "caption": "台湾証券取引所の投資家閲覧室（2016年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-23-1502-03",
+          "title": "中国、日系企業2社に計5億1855万元の罰金　ガリウムの無許可輸出が理由",
+          "summary": "中国商務省は23日、輸出管理法違反を理由として日系企業2社を行政処分すると発表しました。商務省によると、当局の許可を得ずに輸出規制対象の希少金属ガリウムを大量に輸出したとされています。\n\n処分対象のうち1社は信越化学工業の中国法人です。2社に科す罰金の総額は5億1855万元で、日本円に換算すると約120億円に上ります。",
+          "publishedAt": "2026-12-23T14:42:00+09:00",
+          "topics": [
+            "china",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15421815.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122300761&g=eco"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ministry_of_Commerce_of_the_People%27s_Republic_of_China.jpg",
+          "imageCredit": {
+            "author": "EditQ",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Commerce_of_the_People%27s_Republic_of_China.jpg",
+            "caption": "北京の中国商務省（2023年5月の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-23-1502-04",
+          "title": "レギュラーガソリン、全国平均175円に　4週連続の値上がり",
+          "summary": "資源エネルギー庁が23日公表した21日時点のレギュラーガソリンの全国平均価格は、1リットル175円となりました。前週から1円50銭上昇し、4週連続の値上がりです。軽油も1円40銭高い164円60銭、灯油は18リットル当たり17円高い2671円となりました。\n\n政府は燃料価格を抑える補助金を12月に段階的に縮小してきました。24日から1月6日までのレギュラーガソリンの補助額は1リットル当たり17円20銭で、来年春先までは価格抑制の目安を175円に据え置く方針です。",
+          "publishedAt": "2026-12-23T14:04:00+09:00",
+          "topics": [
+            "energy",
+            "mobility"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00199/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15421809.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-23-1402",
       "edition": "update",
@@ -6064,37 +6190,6 @@
           ],
           "importance": 1,
           "id": "2026-12-20-1516-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-1450",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T14:50:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "全国高校駅伝男子、埼玉栄が39年ぶり2度目の優勝",
-      "articles": [
-        {
-          "title": "全国高校駅伝男子、埼玉栄が39年ぶり2度目の優勝　佐久長聖とのトラック勝負を3秒差で制す",
-          "summary": "京都市で20日に行われた全国高校駅伝の男子（7区間42.195キロ）で、埼玉栄（埼玉）が2時間1分27秒で優勝しました。1987年大会以来、39年ぶり2度目の優勝です。2位は佐久長聖（長野）で、差は3秒でした。\n\n埼玉栄は2区の利根川悠樹選手（3年）でトップに立ち、4区で洛南に逆転されましたが、6区の柳本直輝選手（3年）が首位を取り戻しました。最終7区ではアンカーの福山拓己選手（2年）が残り約1.9キロで佐久長聖の赤坂直人選手（3年）に追いつかれ、競技場でのトラック勝負をラストスパートで制しました。女子は同じ日に長野東が大会新記録で3連覇しています。",
-          "sources": [
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/general/2026/12/20/0021155252.shtml"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94495"
-            }
-          ],
-          "publishedAt": "2026-12-20T14:36:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://i.daily.jp/general/2026/12/20/Images/f_21155253.jpg",
-          "id": "2026-12-20-1450-01"
         }
       ]
     },
