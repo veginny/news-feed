@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:04:37+09:00",
+  "updatedAt": "2026-12-23T22:01:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,97 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-2201",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T22:01:03+09:00",
+      "markets": "",
+      "highlight": "固定電話の国際電話、希望者だけに提供へ　総務省、2028年以降の導入を想定",
+      "articles": [
+        {
+          "title": "固定電話の国際電話、希望者だけに提供へ　総務省、2028年以降の導入を想定",
+          "summary": "総務省は23日、国際電話を悪用した特殊詐欺を防ぐため、個人の固定電話で国際電話を利用できるのを希望者に限る方針を示しました。同日の有識者会議では、利用継続の申し出がない場合に国際電話サービスを休止する案を大筋で了承しました。総務省の資料では、特殊詐欺に使われた電話番号の約7割が国際電話です。\n\n制度の変更に当たっては、1年程度の周知期間と事業者のシステム改修を見込み、2028年以降の導入を想定しています。国際電話が必要になった利用者が後から再開できる仕組みも設ける方向で、今後は意見公募を行います。",
+          "publishedAt": "2026-12-23T19:16:00+09:00",
+          "topics": [
+            "tech",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "総務省",
+              "url": "https://www.soumu.go.jp/main_content/001108538.pdf"
+            },
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/national/20261223-GYT1T00329/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Government_Office_Complex_2_of_Japan_2009.jpg",
+          "imageCredit": {
+            "author": "Wiiii",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Office_Complex_2_of_Japan_2009.jpg",
+            "caption": "資料写真：総務省が入る中央合同庁舎第2号館（2009年、改変なし）"
+          },
+          "id": "2026-12-23-2201-01"
+        },
+        {
+          "title": "JAXA、新型補給機「HTV-X」の愛称投票を開始　5候補から来年2月に決定へ",
+          "summary": "宇宙航空研究開発機構（JAXA）は23日、国際宇宙ステーション（ISS）に物資を届ける新型補給機「HTV-X」の愛称を選ぶ一般投票を始めました。候補は「おおわし」「こうのとりX」「ふたば」「みつばち」「むさし」の5つです。投票はJAXAの特設サイトで2027年1月22日まで受け付け、2月中に愛称を発表する予定です。\n\nHTV-Xは9回の補給任務を成功させた「こうのとり」の後継機で、物資輸送のほか宇宙空間での技術実証にも使われます。2025年10月に1号機が打ち上げられ、2号機は2027年度の打ち上げが見込まれています。",
+          "publishedAt": "2026-12-23T21:11:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "JAXA",
+              "url": "https://humans-in-space.jaxa.jp/htv-x/nickname/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15423905.html"
+            }
+          ],
+          "imageUrl": "https://images-assets.nasa.gov/image/iss073e1045697/iss073e1045697~medium.jpg",
+          "imageCredit": {
+            "author": "NASA / Jonny Kim",
+            "license": "Public domain (NASA)",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://images.nasa.gov/details/iss073e1045697",
+            "caption": "資料写真：ISSに接近するHTV-X1号機（2025年10月29日）"
+          },
+          "id": "2026-12-23-2201-02"
+        },
+        {
+          "title": "「イナズマイレブン RE」の発売を延期　2026年内から未定に",
+          "summary": "レベルファイブは23日、2026年内を予定していた「イナズマイレブン RE」の発売を延期すると発表しました。新たな発売時期は未定です。同社は、より満足してもらえる作品にするため、仕様の変更を含めて検討していると説明しました。\n\n本作は2008年にニンテンドーDS向けに発売されたシリーズ初代のリメイク作品で、2024年9月に制作が発表されていました。グラフィックスの刷新や新要素の追加が予定されており、発売日は決まり次第改めて案内するということです。",
+          "publishedAt": "2026-12-23T19:26:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "レベルファイブ",
+              "url": "https://www.level5.co.jp/news/20261223_02/"
+            },
+            {
+              "name": "電ファミニコゲーマー",
+              "url": "https://news.denfaminicogamer.jp/news/2612232w"
+            },
+            {
+              "name": "4Gamer.net",
+              "url": "https://www.4gamer.net/games/840/G084034/20261223041/"
+            }
+          ],
+          "id": "2026-12-23-2201-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-2104",
       "edition": "update",
@@ -6536,37 +6627,6 @@
           "importance": 2,
           "imageUrl": "https://contents.oricon.co.jp/upimg/news/2502000/2501168/20261220_214703_p_o_92407962.jpg",
           "id": "2026-12-20-2250-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-2145",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T21:45:00+09:00",
-      "markets": "日曜日のため国内市場は休場です。",
-      "highlight": "甲子園ボウル、立命館大が関西学院大を17－10で破り3連覇　22年ぶり2度目",
-      "articles": [
-        {
-          "title": "甲子園ボウル、立命館大が関西学院大を17－10で破り3連覇　22年ぶり2度目",
-          "summary": "アメリカンフットボールの全日本大学選手権決勝「甲子園ボウル」が20日、兵庫県西宮市の甲子園球場で行われ、立命館大が関西学院大を17対10で破って3年連続11回目の優勝を果たしました。立命館大の3連覇は2002年から2004年にかけて以来、22年ぶり2度目です。\n\n試合は第1クオーターに、立命館大のQB安藤謙太選手がWR林俊成選手への50ヤード、WR大槻真聖選手への28ヤードのタッチダウンパスを決めて14対0とリードしました。第3クオーターは両チームがフィールドゴールを決め、第4クオーターに7点差まで追い上げられましたが、DB山本依武希選手のインターセプトで関西学院大の反撃をしのぎました。両校は昨年に続いて関西勢どうしの対戦で、今季の関西学生リーグ戦では関西学院大が24対3で勝っていました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94697"
-            },
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/general/2026/12/20/0021155734.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-20T20:45:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94697/20261220de94697_E0000294186_1_l.jpg",
-          "id": "2026-12-20-2145-01"
         }
       ]
     },
