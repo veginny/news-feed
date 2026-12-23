@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T18:07:38+09:00",
+  "updatedAt": "2026-12-23T19:06:58+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,246 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-1906",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T19:06:58+09:00",
+      "markets": "ドル円は19時現在1ドル161円78～79銭。",
+      "highlight": "JR西日本、運賃を平均10.4％値上げへ　2028年3月、民営化後初の全般的改定",
+      "articles": [
+        {
+          "title": "JR西日本、運賃を平均10.4％値上げへ　2028年3月、民営化後初の全般的改定",
+          "summary": "JR西日本は23日、2028年3月の鉄道運賃引き上げに向け、国土交通省に認可を申請したと発表しました。普通運賃などの改定率は全エリアで平均10.4％となります。消費税増税に伴う改定などを除けば、全般的な値上げは1987年の国鉄民営化以来初めてです。\n\n同社は物価上昇や人手不足で経営環境が厳しくなる中、安全対策への投資を続けるために値上げが必要だと説明しています。値上げによる増収は年間722億円を見込んでいます。",
+          "publishedAt": "2026-12-23T18:21:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15423072.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122301103&g=eco"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15423226.html"
+            }
+          ],
+          "topics": [
+            "mobility",
+            "society"
+          ],
+          "importance": 3,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Headquarters_of_West_Japan_Railway_Company.jpg",
+          "imageCredit": {
+            "author": "そらみみ (Soramimi)",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Headquarters_of_West_Japan_Railway_Company.jpg",
+            "caption": "資料写真：JR西日本本社（2015年）（改変なし）"
+          },
+          "id": "2026-12-23-1906-01"
+        },
+        {
+          "title": "トヨタと日産、エンジン分野の提携交渉へ　資本関係も検討と報道",
+          "summary": "トヨタ自動車と日産自動車がエンジン分野の提携交渉を開始することが23日、共同通信などの報道で明らかになりました。トヨタが日産にハイブリッド車向けシステムを供給する案が検討され、資本提携も視野に入っているといいます。日産はホンダとも次世代車の開発で協力しています。\n\n日産の広報担当者はロイターの取材に対し、報道内容へのコメントは控えつつ、競争力を高めるために様々な選択肢を検討していると述べました。報道時点で提携に関する正式合意は確認されていません。",
+          "publishedAt": "2026-12-23T18:35:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15423322.html"
+            },
+            {
+              "name": "ロイター（日経報道）",
+              "url": "https://www.reuters.com/business/toyota-nissan-talks-engine-supply-capital-tie-up-nikkei-says-2026-12-23/"
+            }
+          ],
+          "topics": [
+            "mobility"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/TMC_Headquarters_Building%2C_Toyota-cho_Toyota_2019.jpg",
+          "imageCredit": {
+            "author": "Tomio344456",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TMC_Headquarters_Building,_Toyota-cho_Toyota_2019.jpg",
+            "caption": "資料写真：愛知県豊田市のトヨタ自動車本社（2019年、改変なし）"
+          },
+          "id": "2026-12-23-1906-02"
+        },
+        {
+          "title": "阪急阪神、梅田駅周辺再開発に8200億円　2029年着工、39年完成へ",
+          "summary": "阪急阪神ホールディングスは23日、阪急大阪梅田駅周辺の約3万3420平方メートルを再開発する計画を正式決定しました。鉄道と不動産事業を合わせた投資額は約8200億円を見込んでいます。大阪新阪急ホテルの跡地と阪急ターミナルビルの跡地に、オフィスや商業施設、高級ホテルなどが入る2棟の複合ビルを整備します。\n\n駅には吹き抜けの広場や屋上広場を設け、JR大阪駅などとの歩行者動線も改善します。2029年に新築工事を始め、2039年の全体完成を予定しています。",
+          "publishedAt": "2026-12-23T17:22:00+09:00",
+          "sources": [
+            {
+              "name": "阪急阪神ホールディングス",
+              "url": "https://www.hankyu-hanshin.co.jp/release/2026/12/28495c40f9b8d1d7a18f37f33504f6bdb0a142d5.pdf"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15422883.html"
+            }
+          ],
+          "topics": [
+            "real_estate",
+            "mobility"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Hankyu_Osaka-umeda_Station%2C_Sanbangai_and_17bangai.jpg",
+          "imageCredit": {
+            "author": "トレインファン",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hankyu_Osaka-umeda_Station,_Sanbangai_and_17bangai.jpg",
+            "caption": "資料写真：阪急大阪梅田駅（2022年）（改変なし）"
+          },
+          "id": "2026-12-23-1906-03"
+        },
+        {
+          "title": "幼稚園から高校までの学習費、全て公立で634万円　私立は2249万円に",
+          "summary": "文部科学省は23日、2025年度の子供の学習費調査結果を公表しました。幼稚園から高校までの15年間の学習費は、全て公立なら約634万円、全て私立なら約2249万円になると試算しました。前回の2023年度調査からそれぞれ約20万円と約281万円増え、いずれも過去最高となりました。\n\n学習費には授業料だけでなく、給食費や学習塾、部活動などに支払った費用も含まれます。文科省は物価上昇や修学旅行などの活動の再活発化が増加の背景にあると分析し、調査結果を教育施策の検討に活用する方針です。",
+          "publishedAt": "2026-12-23T17:46:00+09:00",
+          "sources": [
+            {
+              "name": "文部科学省",
+              "url": "https://www.mext.go.jp/content/20261223-mxt_chousa01-000054245_1.pdf"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15422793.html"
+            }
+          ],
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Central_Government_Building_No.7.jpg",
+          "imageCredit": {
+            "author": "そらみみ (Soramimi)",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Government_Building_No.7.jpg",
+            "caption": "資料写真：文部科学省などが入る中央合同庁舎第7号館（2015年）（改変なし）"
+          },
+          "id": "2026-12-23-1906-04"
+        },
+        {
+          "title": "みずほFG、M&A向け融資ファンド設立へ　3兆円規模を目指す",
+          "summary": "みずほフィナンシャルグループが、企業の合併や買収（M&A）の資金供給を目的としたファンドを2027年にも設立する方針を固めたことが23日、分かりました。運用規模は3兆円を目指しており、同種のファンドとして国内最大級となります。みずほ銀行に加え、生命保険会社など国内の機関投資家から資金を集める計画です。\n\n借入金を活用して企業を買収する取引向けに、1件数千億円規模の融資を想定しています。増加するM&A資金需要への対応が狙いです。",
+          "publishedAt": "2026-12-23T17:50:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15422859.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122301086&g=eco"
+            }
+          ],
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%C5%8Ctemachi_Tower.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%8Ctemachi_Tower.jpg",
+            "caption": "資料写真：みずほFG本店の入る大手町タワー（2024年）（改変なし）"
+          },
+          "id": "2026-12-23-1906-05"
+        },
+        {
+          "title": "韓国の憲法裁判所、最高裁の確定判決を初めて取り消し　3月導入の新制度で",
+          "summary": "韓国の憲法裁判所は23日、製薬会社GC Biopharmaが申し立てた憲法訴願を裁判官9人全員一致で認め、最高裁に再審理を命じました。同社はワクチンの入札を巡り公正取引委員会から課徴金を科され、最高裁は今年2月に実質的な審理を行わず上告を退けていました。憲法裁判所はこの判断が同社の裁判を受ける権利を侵害したとしました。\n\n韓国では3月12日に、確定判決が基本的人権を侵害しているなどの場合に憲法訴願を行える制度が導入されました。新制度に基づく確定判決の取り消しは今回が初めてとなります。",
+          "publishedAt": "2026-12-23T16:47:00+09:00",
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261223008100315?section=national/national"
+            },
+            {
+              "name": "SBS",
+              "url": "https://news.sbs.co.kr/english/article.do?cooper=SBSNEWSMAIN&news_id=N1008907020&plink=TOPHEAD"
+            },
+            {
+              "name": "Aju Press",
+              "url": "https://www.ajupress.com/view/20261223163914251"
+            }
+          ],
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg",
+          "imageCredit": {
+            "author": "Pauloleong2002",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg",
+            "caption": "資料写真：韓国憲法裁判所（2014年）（改変なし）"
+          },
+          "id": "2026-12-23-1906-06"
+        },
+        {
+          "title": "テレビ岩手と岩手めんこいテレビ、経営統合で基本合意　2027年4月に持ち株会社",
+          "summary": "日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビは23日、経営統合に向けた基本合意を正式発表しました。来年2月の臨時株主総会を経て、4月1日に共同持ち株会社を設立する予定です。異なる系列の民放テレビ局同士が同一地域で経営統合するのは全国初となります。\n\n人口減少などにより地方の放送局の経営環境が厳しくなる中、総務省は9月に1局が2つのチャンネルを運営できるように省令を改正しました。両局は統合後も別々のチャンネルで放送を続け、番組編成や報道の独立性も維持すると説明しています。",
+          "publishedAt": "2026-12-23T17:13:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15422975.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122301116&g=eco"
+            }
+          ],
+          "topics": [
+            "society",
+            "culture"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Iwate_Menkoi_Television.jpg",
+          "imageCredit": {
+            "author": "掬茶",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwate_Menkoi_Television.jpg",
+            "caption": "資料写真：岩手めんこいテレビ本社（2026年12月）（改変なし）"
+          },
+          "id": "2026-12-23-1906-07"
+        },
+        {
+          "title": "カバー、Notion AIの委託先への不正アクセスで784件の情報流出の恐れ",
+          "summary": "VTuber事業を手掛けるカバーは23日、業務で利用していたNotion AIの委託先が不正アクセスを受け、延べ784件の個人情報が流出した可能性があると公表しました。対象は10月5日から24日までに取り扱った情報で、取引先や関係者772件、顧客12件です。氏名やメールアドレス、業務上入力した文章などが含まれます。\n\nNotionは委託先のFireworks AIとの接続を停止し、該当データを削除したと説明しています。カバーは個人情報保護委員会に報告し、対象者への連絡を開始しました。現時点でカバーの関連サービスへの不正アクセスや二次被害は確認されていません。",
+          "publishedAt": "2026-12-23T18:59:00+09:00",
+          "sources": [
+            {
+              "name": "カバー",
+              "url": "https://cover-corp.com/news/detail/c2026122301"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437146"
+            }
+          ],
+          "topics": [
+            "ai",
+            "security"
+          ],
+          "importance": 1,
+          "id": "2026-12-23-1906-08"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-1807",
       "edition": "update",
@@ -6119,108 +6359,6 @@
           "importance": 1,
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94674/20261220de94674_E0000293937_1_l.jpg",
           "id": "2026-12-20-1939-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-1837",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T18:37:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "日中韓環境相会合、プラスチック汚染対策などで共同声明　中国は閣僚級の参加見送り",
-      "articles": [
-        {
-          "title": "日中韓環境相会合、プラスチック汚染対策などで共同声明　中国は閣僚級の参加見送り",
-          "summary": "横浜市で19日から開かれていた第27回日中韓3カ国環境相会合は20日、気候変動の被害を軽減する適応策や、プラスチック汚染に関する協力強化を盛り込んだ共同声明を採択して閉幕しました。NHKによると、共同声明には、プラスチックによる環境汚染の防止に向けた初めての国際条約のとりまとめに向けて、3カ国で協力を進めることが盛り込まれました。\n\n会合には笹川博義環境相、韓国の金星煥・気候エネルギー環境相、中国の李永紅・生態環境部国際協力局長が参加しました。時事通信によると、中国が副大臣を含む閣僚級の参加を見送り、局長が代理出席したのは、1999年の初会合以来初めてです。笹川環境相は会合後、「共同コミュニケを採択することができ、方向性として確認できたことは評価している」と述べました。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59270"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94618"
-            }
-          ],
-          "publishedAt": "2026-12-20T16:10:00+09:00",
-          "topics": [
-            "diplomacy",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94618/20261220de94618_E0000293511_1_l.jpg",
-          "id": "2026-12-20-1837-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-1820",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T18:20:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "東京の都心で初雪、平年より14日早く　21日朝にかけ関東で大雪のおそれ",
-      "articles": [
-        {
-          "id": "2026-12-20-1820-01",
-          "title": "東京の都心で初雪、平年より14日早く　21日朝にかけ関東で大雪のおそれ",
-          "summary": "東京管区気象台は20日午後5時32分、東京の都心で初雪を観測したと発表しました。平年より14日、昨シーズンより13日早い初雪です。テレビ朝日によると、都心は日中は雨でしたが、夕方に気温が2℃台まで下がって雪に変わりました。\n\n南岸低気圧と上空の強い寒気の影響で、関東甲信では21日朝にかけて広い範囲で警報級の大雪となるおそれがあります。テレビ朝日によると、21日夕方までの降雪量は多い所で東京23区5センチ、箱根や東京多摩地方、秩父で20センチと予想され、都心で12月に1センチ以上積もれば22年ぶりになります。大雪や路面の凍結による事故、21日朝の交通への影響に注意が必要です。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94647"
-            },
-            {
-              "name": "Yahoo!ニュース（ANN）",
-              "url": "https://news.yahoo.co.jp/articles/e819f4544c2b8f06dcb073d31ca4a1d0969071cb"
-            }
-          ],
-          "publishedAt": "2026-12-20T17:54:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-20-1820-02",
-          "title": "島根・浜田市沖で釣り中の父子が海に転落　救助された子どもは心肺停止",
-          "summary": "20日午後、島根県浜田市の沖合で、釣りをしていた父親と子どもが海に転落しました。共同通信によると、午後2時半ごろに「夫と息子が海で釣りをしていて、息子が海に落ちた」と女性から110番があり、2人は約2時間後に海中から救助されて県内の病院に運ばれました。地元消防によると、子どもは心肺停止の状態だということです。\n\nBSS山陰放送によると、父親は54歳、子どもは11歳で、2人とも救命胴衣を着けて浜田市沖の日本海を漂流していたところを、島根県の防災ヘリと海上保安部のヘリが救助しました。浜田海上保安部などが当時の状況を調べています。",
-          "sources": [
-            {
-              "name": "Yahoo!ニュース（共同）",
-              "url": "https://news.yahoo.co.jp/articles/65aa772bddf4af4ebd90b447364f376de8963b46"
-            },
-            {
-              "name": "Yahoo!ニュース（BSS山陰放送）",
-              "url": "https://news.yahoo.co.jp/articles/d614f4dffab59541a2cc3c3bb1dd011ab45c0d93"
-            }
-          ],
-          "publishedAt": "2026-12-20T17:33:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-20-1820-03",
-          "title": "カブス移籍の伊藤大海投手、エスコンで公開記者会見　「自分の夢にうそをつきたくなかった」",
-          "summary": "プロ野球・日本ハムから米大リーグ・カブスに移籍する伊藤大海投手（29）が20日、北海道北広島市のエスコンフィールド北海道で公開記者会見を開きました。無料で開放されたスタンドには多くのファンが集まりました。伊藤投手は「自分の夢にうそをつきたくなかった」と話し、優勝せずに夢に向かってよいのか葛藤があったとしたうえで、「挑戦し続けることをやめない姿を息子に見せ続けていきたい」と涙ながらに語りました。\n\n伊藤投手は北海道鹿部町出身で、1年目の2021年に10勝を挙げ、24年と25年には最多勝を獲得しました。会見では新庄剛志監督から「3、4年楽しんでファイターズに帰ってこい」とのビデオメッセージが流れ、伊藤投手は最後にマウンドから1球を投じました。日本ハムでは過去にダルビッシュ投手と大谷選手も大リーグ挑戦の際に同様の会見を開いています。",
-          "sources": [
-            {
-              "name": "Yahoo!ニュース（スポーツ報知）",
-              "url": "https://news.yahoo.co.jp/articles/47e98ee0c81fe5dc1888654660c2981956798e78"
-            },
-            {
-              "name": "Yahoo!ニュース（毎日新聞）",
-              "url": "https://news.yahoo.co.jp/articles/e8d65864265def19bc47a4a330144e5b1fc05dcc"
-            }
-          ],
-          "publishedAt": "2026-12-20T12:26:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "importance": 1
         }
       ]
     },
