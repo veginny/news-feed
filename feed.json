@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:03:59+09:00",
+  "updatedAt": "2026-12-24T02:00:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,73 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T02:00:27+09:00",
+      "markets": "",
+      "highlight": "火星探査車キュリオシティ、最長稼働記録を更新　火星時間で5112日",
+      "articles": [
+        {
+          "id": "2026-12-24-0200-01",
+          "title": "火星探査車キュリオシティ、最長稼働記録を更新　火星時間で5112日",
+          "summary": "NASAは23日、火星探査車キュリオシティが火星時間で5112日目に達し、オポチュニティが持っていた他の惑星の地表での最長稼働記録を更新したと発表しました。地球時間では5253日で、2012年に火星のゲール・クレーターに着陸して以来、14年以上にわたって探査を続けています。今回の記録を記念し、12月11日と17日に撮影した画像を合成した約5年ぶりの自画像も公開しました。\n\nキュリオシティはシャープ山の地層を調査しており、8月には着陸したクレーターの底から1キロメートル高い地点に到達しました。探査チームは、かつての火星に生命が存在できる環境があったかを調べるため、岩石や堆積物の分析を続けています。",
+          "publishedAt": "2026-12-23T21:16:05+09:00",
+          "topics": [
+            "space",
+            "science"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+            },
+            {
+              "name": "Space.com",
+              "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
+            },
+            {
+              "name": "AOL（Newsweek）",
+              "url": "https://www.aol.com/articles/nasas-curiosity-rover-breaks-record-121605000.html"
+            }
+          ],
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?resize=819,1024",
+          "imageCredit": {
+            "author": "NASA/JPL-Caltech/MSSS",
+            "license": "NASA Media Usage Guidelines（報道利用可）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+            "caption": "NASAが23日に公開したキュリオシティの自画像（2026年12月11日・17日撮影、NASAによる合成・色調調整）"
+          }
+        },
+        {
+          "id": "2026-12-24-0200-02",
+          "title": "ホラーゲーム「例外配達」、SwitchとSwitch 2版が発売　新エンディングも追加",
+          "summary": "レジスタは24日、チラズアートが開発したホラーアドベンチャー「例外配達」のNintendo Switch版とNintendo Switch 2版の配信を開始しました。2021年にSteamで発売された作品の移植で、深夜のアパートを訪れた配達員が不可解な現象に遭遇する物語です。今回の移植版ではマップ内のマスコットを探す「チラ丸集め」と、原作にはない新たなエンディングが追加されました。\n\n通常価格は両機種とも990円（税込み）で、発売記念セールでは各690円となっています。両機種版のセーブデータや追加コンテンツに互換性はなく、Switch 2版へのアップグレードパスも提供されません。",
+          "publishedAt": "2026-12-24T00:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "レジスタ（公式）",
+              "url": "https://regista.co.jp/products/reigaihaitatusw2/"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612240001/"
+            },
+            {
+              "name": "Steam（原作）",
+              "url": "https://store.steampowered.com/app/1611490/Chillas_Art_Night_Delivery/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0103",
       "edition": "update",
@@ -6899,43 +6966,6 @@
           "importance": 2,
           "imageUrl": "https://www.soccer-king.jp/wp-content/uploads/2026/12/261221_freiburg.jpg",
           "id": "2026-12-21-0238-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-0140",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T01:40:00+09:00",
-      "markets": "日曜日のため国内市場は休場です。21日朝から週明けの取引が始まります。",
-      "highlight": "中国・ハルビンの病死豚肉問題、60人に刑事強制措置　15人の逮捕を承認",
-      "articles": [
-        {
-          "title": "中国・ハルビンの病死豚肉問題、60人に刑事強制措置　15人の逮捕を承認",
-          "summary": "中国黒竜江省の共産党委員会と省政府は20日、ハルビン市の企業が死にかけた病気の豚を処理して販売していた問題について、調査を市から省に引き上げたと明らかにしました。中国メディアの澎湃新聞によると、公安当局はこれまでに60人に刑事強制措置を取り、検察は15人の逮捕を承認しました。省の規律検査・監察委員会も調査を始め、5人に「留置」と呼ばれる拘束措置を取ったということです。\n\nこの問題は11日に澎湃新聞が報じて明らかになり、業者が病気の豚を安く買い取って偽の識別タグを付け、認可を受けた処理場に持ち込んでいたとされます。肉は黒竜江省のほか吉林省や山東省にも流通していました。国務院の食品安全弁公室は17日に調査を監督すると表明し、19日には国家市場監督管理総局など4機関がハルビン市政府の責任者を呼んで説明を求めていました。省当局は「どの機関や個人が関わっていても、事件を徹底的に調べる」としています。",
-          "sources": [
-            {
-              "name": "新浪新聞（澎湃新聞）",
-              "url": "https://news.sina.com.cn/c/2026-12-20/doc-inkeumsm9695162.shtml"
-            },
-            {
-              "name": "The Star（チャイナ・デイリー）",
-              "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/china-approves-arrests-of-15-suspects-in-harbin-sick-pig-meat-probe"
-            },
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668223"
-            }
-          ],
-          "publishedAt": "2026-12-20T17:40:00+09:00",
-          "topics": [
-            "china",
-            "health",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4271693.jpg",
-          "id": "2026-12-21-0140-01"
         }
       ]
     },
