@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T22:01:03+09:00",
+  "updatedAt": "2026-12-23T23:06:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,213 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-2306",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T23:06:47+09:00",
+      "markets": "23日23時のドル円は1ドル＝161円85～86銭（共同通信）。",
+      "highlight": "米11月PCE物価は3.8％上昇　コアは3.4％、7～9月GDPは4.3％増",
+      "articles": [
+        {
+          "title": "米11月PCE物価は3.8％上昇　コアは3.4％、7～9月GDPは4.3％増",
+          "summary": "米商務省が23日（日本時間午後10時30分）発表した11月の個人消費支出（PCE）物価指数は前年同月比3.8％上昇し、10月の3.9％から伸びが鈍化しました。前月比では0.1％上昇しました。食品とエネルギーを除くコア指数は前年同月比3.4％と、10月の3.3％から加速しました。\n\n米連邦準備制度理事会（FRB）が重視する物価指標は、目標の2％を引き続き上回っています。11月の個人消費支出は前月比0.4％増え、同日発表された7～9月期の実質GDP確定値は前期比年率4.3％増と改定値から変わりませんでした。",
+          "publishedAt": "2026-12-23T22:30:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "米商務省経済分析局",
+              "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15424234.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Commerce_Department_DC.JPG",
+          "imageCredit": {
+            "author": "AgnosticPreachersKid",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commerce_Department_DC.JPG",
+            "caption": "資料写真：米商務省庁舎（2008年、改変なし）"
+          },
+          "id": "2026-12-23-2306-01"
+        },
+        {
+          "title": "韓国、最高裁長官の弾劾に抗議する学生が大規模デモ　国会前まで行進",
+          "summary": "韓国のソウルで23日、趙喜大（チョ・ヒデ）最高裁長官に対する弾劾に抗議する大学生らが国会に向けて行進しました。聯合ニュースは午後8時ごろに約5000人が集まったと報じ、ロイターは主催者推計で約8500人と伝えました。学生らは三権分立と司法の独立を守るよう訴えました。\n\n与党「共に民主党」などは10日、2024年の非常戒厳を巡る対応などに問題があったとして弾劾訴追案を可決しました。趙氏は違法行為を否定しており、憲法裁判所が審理する間、職務を停止されています。与党側は学生との対話を求めています。",
+          "publishedAt": "2026-12-23T20:51:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261223009152320?section=national/politics"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korean-students-march-parliament-over-chief-justices-impeachment-2026-12-23/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/National_Assembly_%28Parliament%29_Building_in_Seoul_Korea.jpg",
+          "imageCredit": {
+            "author": "Joongwon Lee - SKKU DOA",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Assembly_(Parliament)_Building_in_Seoul_Korea.jpg",
+            "caption": "資料写真：ソウルの韓国国会議事堂（2019年、改変なし）"
+          },
+          "id": "2026-12-23-2306-02"
+        },
+        {
+          "title": "高市首相、陸自3等陸尉死亡事件の報告遅れに苦言　再発防止徹底を求める",
+          "summary": "高市早苗首相は23日夜、陸上自衛隊員らによる私的な訓練で3等陸尉が死亡した事件について、防衛省から自分への報告がもっと早ければよかったとの認識を示しました。小泉進次郎防衛相には9月25日に死亡がメールで報告されましたが、首相は事件が報道された12月8日朝に秘書官を通じて初めて報告を受けたと説明しました。官房長官や官房副長官への報告も同じ日だったとしています。\n\n首相は現時点で防衛省の対応を断定的に評価する段階ではないと述べました。特別防衛監察で報告や情報共有に問題がなかったかを明らかにし、改善が不十分な場合は防衛省に指示するとしています。",
+          "publishedAt": "2026-12-23T21:32:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "gsdf-matsumoto-private-training",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122301205&g=pol"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15424007.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Takaichi_general_election_announcement_press_conference_09.jpg",
+          "imageCredit": {
+            "author": "内閣広報室",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaichi_general_election_announcement_press_conference_09.jpg",
+            "caption": "資料写真：高市早苗首相（2026年1月の記者会見、改変なし）"
+          },
+          "id": "2026-12-23-2306-03"
+        },
+        {
+          "title": "民主改革の会の早稲田氏、立憲民主党に入党届　年内の組織的合流は断念",
+          "summary": "民主改革の会の早稲田夕季衆院議員は23日、立憲民主党への入党届を提出したことを明らかにしました。有田芳生衆院議員も立民への復党の意向を表明しました。立民の水岡俊一代表は、民主改革を離党した議員の復党申請を受け入れる考えを示しました。\n\n民主改革は中道改革連合の分裂後、立民出身の衆院議員18人が結成した政党です。小川淳也代表は同日、年内の組織的合流は難しいと説明し、所属議員に今後の所属政党の希望を24日正午までに届け出るよう求めました。",
+          "publishedAt": "2026-12-23T20:19:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15423727.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122300928&g=pol"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Junya_Ogawa_20250703_2.jpg",
+          "imageCredit": {
+            "author": "石垣のりこ事務所",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junya_Ogawa_20250703_2.jpg",
+            "caption": "資料写真：小川淳也氏（2025年7月の演説映像、改変なし）"
+          },
+          "id": "2026-12-23-2306-04"
+        },
+        {
+          "title": "天皇杯サッカー、横浜FCが横浜Mを破り4強　柏・鹿島・G大阪も準決勝へ",
+          "summary": "サッカーの第106回天皇杯全日本選手権は23日、準々決勝4試合が行われ、J2から唯一勝ち残っていた横浜FCがJ1の横浜F・マリノスを2対1で破りました。柏レイソルは前回王者のFC町田ゼルビアに4対1で勝利し、4強入りを決めました。鹿島アントラーズは清水エスパルスに2対0、ガンバ大阪はサンフレッチェ広島に1対0で勝ちました。\n\n27日の準決勝では鹿島と横浜FC、柏とG大阪が対戦します。決勝は2027年1月1日に予定されています。",
+          "publishedAt": "2026-12-23T21:11:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122301248&g=spo"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15423909.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/The-pitch.jpg",
+          "imageCredit": {
+            "author": "nodanodaboo",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The-pitch.jpg",
+            "caption": "資料写真：横浜ダービーの会場、ニッパツ三ツ沢球技場（2014年、改変なし）"
+          },
+          "id": "2026-12-23-2306-05"
+        },
+        {
+          "title": "名古屋で現金約1億2000万円奪われる　県警、前日の強盗事件との関連を捜査",
+          "summary": "23日、名古屋市東区の路上で男性が襲われ、現金約1億2000万円が奪われる事件がありました。愛知県警によると男性は負傷して病院に搬送され、命に別条はありません。県警は強盗致傷事件として捜査しています。\n\n名古屋市中心部では22日にも男性2人が襲われる強盗事件が発生しています。県警は二つの事件の関連を調べるとともに、逃走した人物の行方を追っています。",
+          "publishedAt": "2026-12-23T20:45:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15424008.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122301256&g=soc"
+            }
+          ],
+          "id": "2026-12-23-2306-06"
+        },
+        {
+          "title": "米新規失業保険申請、18万1000件で横ばい　一部州のサイバー攻撃で統計に不確実性",
+          "summary": "米労働省が23日発表した19日までの1週間の新規失業保険申請件数は、季節調整済みで18万1000件と前週と同じでした。4週移動平均は18万4500件で、前週より2500件減りました。12日までの1週間の継続受給者数は1万9000人減の165万2000人でした。\n\n一方、ロイターによると少なくとも17州の失業保険システムがサイバー攻撃の影響を受け、一部の州は申請サイトを一時停止しています。米労働省は捜査を開始しており、経済学者からはシステム復旧後に申請件数が増える可能性が指摘されています。",
+          "publishedAt": "2026-12-23T22:30:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "米労働省",
+              "url": "https://www.dol.gov/ui/data.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/US_Dept_of_Labor.jpg",
+          "imageCredit": {
+            "author": "Ed Brown",
+            "license": "Public domain",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg",
+            "caption": "資料写真：米労働省本部（2005年、改変なし）"
+          },
+          "id": "2026-12-23-2306-07"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-2201",
       "edition": "update",
@@ -6600,37 +6807,6 @@
       ]
     },
     {
-      "id": "2026-12-20-2250",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T22:50:00+09:00",
-      "markets": "日曜日のため国内市場は休場です。",
-      "highlight": "M-1グランプリ2026、豪快キャプテンが優勝　1本目3位から最終決戦で逆転",
-      "articles": [
-        {
-          "title": "M-1グランプリ2026、豪快キャプテンが優勝　1本目3位から最終決戦で逆転",
-          "summary": "漫才日本一を決める「M-1グランプリ2026」の決勝が20日夜に行われ、べーやんさんと山下ギャンブルゴリラさんのコンビ「豪快キャプテン」が優勝し、第22代王者になりました。最終決戦では審査員9人のうち6人が豪快キャプテンに投票し、真空ジェシカが3票、ちゃんぴおんずは0票でした。優勝賞金は1000万円です。\n\n1本目（900点満点）はちゃんぴおんずが867点で首位、真空ジェシカが862点、豪快キャプテンが858点の3位で、最終決戦で逆転しました。豪快キャプテンは2019年結成の吉本興業所属のコンビで、決勝進出は2年連続です。今年のエントリーは過去最多の1万2663組でした。",
-          "sources": [
-            {
-              "name": "モデルプレス",
-              "url": "https://mdpr.jp/news/detail/4897046"
-            },
-            {
-              "name": "オリコンニュース",
-              "url": "https://www.oricon.co.jp/news/2501168/full/"
-            }
-          ],
-          "publishedAt": "2026-12-20T22:17:00+09:00",
-          "topics": [
-            "culture"
-          ],
-          "importance": 2,
-          "imageUrl": "https://contents.oricon.co.jp/upimg/news/2502000/2501168/20261220_214703_p_o_92407962.jpg",
-          "id": "2026-12-20-2250-01"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6833,20 +7009,20 @@
   ],
   "stories": [
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は主催した元隊員と現役隊員の計5人を傷害の疑いで逮捕しました。防衛省が特別防衛監察を進める中、高市首相は23日、自身への報告が12月8日朝だったと説明し、報告体制の検証と再発防止を求めました。",
+      "updatedAt": "2026-12-23T21:32:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
       "id": "starship-flight-16",
       "title": "スターシップ第16回飛行試験と機体回収",
       "summary": "スペースXは大型ロケット「スターシップ」の第16回飛行試験で、通信衛星24基を軌道に投入しました。第1段に続き日本時間23日早朝には上段の宇宙船もテキサス州で回収し、軌道飛行を行ったロケットの両段を同じ飛行で回収する世界初の試験を達成しました。",
       "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
       "updatedAt": "2026-12-23T04:46:29+09:00",
       "articleCount": 2
-    },
-    {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は特別防衛監察を指示し、メールで報告を受けていた小泉防衛相は22日の国会で、辞めるべきだとの声も含めて受け止めると述べた。",
-      "updatedAt": "2026-12-22T11:06:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
