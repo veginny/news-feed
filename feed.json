@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T17:06:33+09:00",
+  "updatedAt": "2026-12-23T18:07:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,66 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-1807",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T18:07:38+09:00",
+      "markets": "",
+      "highlight": "サントリー、物流会社の従業員約3000人の個人情報流出　グループの13万4000人も流出の恐れ",
+      "articles": [
+        {
+          "title": "サントリー、物流会社の従業員約3000人の個人情報流出　グループの13万4000人も流出の恐れ",
+          "summary": "サントリーホールディングスは23日、今月のサイバー攻撃により、商品の輸送を委託する物流企業の従業員約3000人の氏名や電話番号が漏えいしたと発表しました。グループ国内37法人の従業員と家族、計約13万4000人の個人情報も流出した可能性があります。うち8人については給与振込先の口座情報も対象となっています。\n\n同社は出荷管理システムに障害が発生し、11日の酒類や飲料、食品の出荷を停止しました。翌12日に出荷業務を再開し、個人情報への影響を調べていました。",
+          "publishedAt": "2026-12-23T15:46:00+09:00",
+          "sources": [
+            {
+              "name": "読売新聞",
+              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00264/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15422875.html"
+            }
+          ],
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Suntory_headquarters01s3200.jpg",
+          "imageCredit": {
+            "author": "663highland",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suntory_headquarters01s3200.jpg",
+            "caption": "資料写真：大阪のサントリー本社（2007年、改変なし）"
+          },
+          "id": "2026-12-23-1807-01"
+        },
+        {
+          "title": "「牧場物語 Let's！風のグランドバザール」、世界累計100万本突破　シリーズ30周年",
+          "summary": "マーベラスは23日、生活シミュレーションゲーム「牧場物語 Let's！風のグランドバザール」の世界累計出荷本数が100万本を超えたと発表しました。ダウンロード版やSteam版の販売数も含みます。2025年8月にNintendo Switch、Switch 2、Steam向けに発売し、今年5月にはPS5とXbox Series X|Sにも対応しました。\n\n本作は2008年にニンテンドーDS向けに発売された作品をリメイクしたもので、牧場で育てた作物などをバザールで販売する仕組みが特徴です。シリーズは今年で30周年を迎え、同社は今後も世界での販売拡大を進める方針です。",
+          "publishedAt": "2026-12-23T15:53:00+09:00",
+          "sources": [
+            {
+              "name": "マーベラス",
+              "url": "https://corp.marv.jp/pr/20261223-001871.html"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437128"
+            }
+          ],
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "id": "2026-12-23-1807-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-1706",
       "edition": "update",
@@ -6165,61 +6225,6 @@
       ]
     },
     {
-      "id": "2026-12-20-1742",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T17:42:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "陸自隊員死亡事件、主催者が口外禁止の誓約書も出させたか　制裁で暴行集中の疑いも",
-      "articles": [
-        {
-          "title": "陸自隊員死亡事件、主催者が口外禁止の誓約書も出させたか　制裁で暴行集中の疑いも",
-          "summary": "長野県松本市の山中で「私的な訓練」に参加した陸上自衛隊弘前駐屯地（青森県）所属の25歳の3等陸尉が死亡した事件で、主催者として逮捕された元自衛隊員が、訓練の内容を外部に話さないことを約束する誓約書も参加者に出させていたことが、捜査関係者への取材で分かりました。NHKが20日に報じました。NHKによると、元隊員は、訓練中のけがについて主催者側は責任を負わないとする同意書も出させていたとされます。\n\n時事通信は20日、傷害の疑いで逮捕された元陸自隊員の阿部亮容疑者（35）が、同意書の秘密保持の決まりに反して3尉が活動内容を口外したことを知り、制裁を加えた疑いがあると報じました。時事通信によると、9月19～22日の訓練では、むちや竹刀で背中などを何度も殴打され、スタンガンを押し当てられるなどの暴行が3尉に集中していたとされます。長野・青森両県警は、複数の人物が代わる代わる暴行を加えたとみて、傷害致死の疑いも視野に暴行と死亡との因果関係を調べています。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261219de94391"
-            },
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59268"
-            }
-          ],
-          "publishedAt": "2026-12-20T15:07:00+09:00",
-          "topics": [
-            "society",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "gsdf-matsumoto-private-training",
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/d/b/1200wm/img_db0cef9ebfd341f2dba7f507e39889ac55936.jpg",
-          "id": "2026-12-20-1742-01"
-        },
-        {
-          "title": "バンス米副大統領、保守派集会で野次浴びる　「戦争を終わらせろ」の声も",
-          "summary": "バンス米副大統領は19日（日本時間20日）、アリゾナ州フェニックスで開かれた保守系団体「ターニング・ポイントUSA」の集会「アメリカフェスト」で演説し、会場の若者の一団から野次やブーイングを浴びました。ロイター通信によると、一団は「バンスはもうこりごりだ」「戦争を終わらせろ」と叫び、警備員が数人を退場させました。バンス氏は「演説を妨害するくらいなら、ここへ上がってきて自分の意見を言ったらどうだ」と応じました。\n\nCNNは、野次の多くはネット配信者ニック・フエンテス氏の支持者らが組織的に行ったもので、フエンテス氏が自身の番組で会場でのブーイングを呼びかけていたと伝えました。フエンテス氏はバンス氏と長く対立しているとされます。ロイター通信によると、バンス氏は約40分の演説で家族の大切さや大企業への批判を語り、イラン戦争には触れませんでした。バンス氏は2028年大統領選の共和党候補指名争いで有力視されています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343883"
-            },
-            {
-              "name": "CNN.co.jp",
-              "url": "https://www.cnn.co.jp/usa/35256663.html"
-            }
-          ],
-          "publishedAt": "2026-12-20T15:03:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "importance": 1,
-          "imageUrl": "https://www.cnn.co.jp/storage/2026/12/20/7320369e73a86fd01ee00c967669948d/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh1eW43NG0wMDAxM2I2dDJoZXYzd3p1-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHV5N2c2ZDAwM3YyN204Ync2cmM3enk_.jpg",
-          "id": "2026-12-20-1742-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6434,7 +6439,7 @@
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は主催した元隊員と現役隊員4人の計5人を傷害の疑いで逮捕した。防衛省は特別防衛監察を指示し、メールで報告を受けていた小泉防衛相は22日の国会で、辞めるべきだとの声も含めて受け止めると述べた。",
       "updatedAt": "2026-12-22T11:06:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
