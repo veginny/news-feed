@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T00:01:30+09:00",
+  "updatedAt": "2026-12-24T00:39:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,63 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0039",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T00:39:00+09:00",
+      "markets": "23日の東京市場で日経平均株価は続落し、終値は前日比816円97銭安の6万0196円63銭でした。TOPIXは21.92ポイント安の3899.59でした（共同）。",
+      "highlight": "ロシア、クリスマス停戦を順守と表明　違反には「大規模」な対応と警告",
+      "articles": [
+        {
+          "id": "2026-12-24-0039-01",
+          "title": "ケニア、エボラ出血熱の終息を宣言　42日間新たな感染なく",
+          "summary": "ケニア保健省は23日、エボラ出血熱の新たな感染が42日間確認されなかったとして、流行の終息を宣言しました。ケニアでは10月6日に隣国コンゴ民主共和国から入国した男性の感染が初めて確認され、感染者は計9人、うち2人が死亡し、7人が回復しました。感染はすべて最初の患者につながる一つの集団でした。\n\nドゥアレ保健相は23日の記者会見で、最後の感染確認は10月19日だったと説明し、各国にエボラ関連の渡航・入国制限を解除するよう求めました。AFP通信によると、コンゴ民主共和国では5月以降に感染が広がり、感染者は1万3566人、死者は少なくとも6800人に上っています。",
+          "publishedAt": "2026-12-23T17:09:00+09:00",
+          "topics": [
+            "health"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668838"
+            },
+            {
+              "name": "News4JAX（AP）",
+              "url": "https://www.news4jax.com/health/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/"
+            },
+            {
+              "name": "The Star（ケニア）",
+              "url": "https://www.the-star.co.ke/news/2026-12-23-kenya-officially-declared-ebola-free-after-42-days-of-surveillance"
+            }
+          ],
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/f/8/1620wm/img_f8f4ac5e972b9f1e437ff7bbacc051cc130554.jpg"
+        },
+        {
+          "id": "2026-12-24-0039-02",
+          "title": "ロシア、クリスマス停戦を順守と表明　違反には「大規模」な対応と警告",
+          "summary": "ロシア大統領府のペスコフ報道官は23日、ウクライナとのクリスマス停戦を順守すると表明し、ウクライナ側が停戦を破ろうとすれば「大規模かつ遅滞なく」対応すると警告しました。ロイター通信によると、最初の停戦は日本時間24日午前6時に始まる予定で、米国の仲介で12月24～26日、12月31日～1月2日、1月6～8日の3回が予定されています。\n\n停戦を前にロシア軍は22日夜から23日にかけてキーウやザポリージャなどを攻撃しました。死者はウクライナ当局の発表としてAFP通信が少なくとも10人、ロイター通信が少なくとも14人と伝えています。ペスコフ氏は和平交渉について、米国の取り組みを評価する一方、欧州は仲介役になれないとの考えを示しました。",
+          "publishedAt": "2026-12-23T23:36:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344312"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3668823"
+            }
+          ],
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/a/1200x/img_4a9a630fbcd219f7dc90d930dd71bf0673153.jpg"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0001",
       "edition": "update",
