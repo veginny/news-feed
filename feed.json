@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T11:00:39+09:00",
+  "updatedAt": "2026-12-23T12:00:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,40 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-1200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T12:00:57+09:00",
+      "markets": "",
+      "highlight": "『パズドラ』初のPC向け作品、Steamで配信開始　デスクトップ常駐型の放置ゲーム",
+      "articles": [
+        {
+          "id": "2026-12-23-1200-01",
+          "title": "『パズドラ』初のPC向け作品、Steamで配信開始　デスクトップ常駐型の放置ゲーム",
+          "summary": "ガンホー・オンライン・エンターテイメントは23日、Windows向けゲーム『タスクバー＆ドラゴンズ』の早期アクセス配信をSteamで始めました。スマートフォン向け『パズル＆ドラゴンズ』の派生作品で、基本プレイは無料です。画面下部に表示されるモンスターが自動で戦い、パソコンで別の作業をしている間にもゲームを進められます。\n\nモンスターの収集や合成、チーム編成などの要素を備え、ゲームを終了している間もコインが貯まります。早期アクセスは3〜6か月程度を見込み、利用者の意見を取り入れた調整やコンテンツの追加を進める予定です。",
+          "sources": [
+            {
+              "name": "ガンホー・オンライン・エンターテイメント",
+              "url": "https://www.gungho.co.jp/jp/news/r5hhha000000004i-att/pr_20261223.pdf"
+            },
+            {
+              "name": "AUTOMATON",
+              "url": "https://automaton-media.com/articles/newsjp/20261223-486534/"
+            },
+            {
+              "name": "Steam",
+              "url": "https://store.steampowered.com/app/5099520/"
+            }
+          ],
+          "publishedAt": "2026-12-23T11:57:49+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-23-1100",
       "edition": "update",
@@ -5970,78 +6004,6 @@
       ]
     },
     {
-      "id": "2026-12-20-1140",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T11:40:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "イスラエル新政権への抗議デモで衝突、警察官29人負傷",
-      "articles": [
-        {
-          "title": "イスラエル新政権への抗議デモで衝突、警察官29人負傷　ネタニヤフ氏が呼びかけ",
-          "summary": "イスラエルのテルアビブで19日夜（日本時間20日未明）、アイゼンコット首相の新政権に反対するデモが警察と衝突しました。警察によると警察官29人が負傷し、20人以上が逮捕されました。参加者の規模について、AFP記者は集会の開始時点で7000〜8000人と推計し、イスラエル紙タイムズ・オブ・イスラエルは数万人と伝えています。警察は放水車などを使い、ロイターによると参加者は投石や花火、路上での放火を行いました。\n\nデモは、前首相で野党を率いるネタニヤフ氏が呼びかけたもので、ネタニヤフ氏はビデオメッセージで、政権が退陣するまで抗議を続けるよう支持者に求めました。同氏はアラブ系政党「統一アラブリスト（ラアム）」の支持に頼る新政権を批判する一方、参加者に暴力をやめるよう呼びかけました。ゴラン国家安全保障相は、暴力を振るう者が抗議の権利を盾にすることは許さないと警告しています。新政権の発足以降、週末ごとの抗議デモが続いており、今後の動きが注目されます。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668229"
-            },
-            {
-              "name": "The Times of Israel",
-              "url": "https://www.timesofisrael.com/tens-of-thousands-rally-against-government-in-tel-aviv-29-cops-hurt-over-20-protesters-arrested/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343879"
-            }
-          ],
-          "publishedAt": "2026-12-20T11:24:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/d/f/1620wm/img_df106eac258d9d3180d21f217b78fb0b93165.jpg",
-          "id": "2026-12-20-1140-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-1101",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T11:01:21+09:00",
-      "markets": "",
-      "highlight": "豪内務省、サイバー攻撃で一部のオンライン窓口を停止",
-      "articles": [
-        {
-          "id": "2026-12-20-1101-01",
-          "title": "豪内務省、サイバー攻撃で一部のオンライン窓口を停止",
-          "summary": "オーストラリア内務省は20日、サイバー攻撃の影響で、一部のオンライン申請フォームやポータルを停止したと明らかにしました。同省によると、影響は基幹業務に当たらない一部のサービスに限られ、停止は調査中の予防措置です。利用者が手続きを続けられるよう、可能な場合は代替手段を用意したとしています。\n\n同国ではこの数週間、政府機関や企業を狙ったサイバー攻撃が相次いでいます。小売大手のKmartとAldiも別々の被害を公表しましたが、内務省の事案との関連は明らかになっていません。",
-          "publishedAt": "2026-12-20T09:29:45+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ガーディアン",
-              "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Canberra_from_Mount_Ainslie_Lookout.jpg",
-          "imageCredit": {
-            "author": "Orion Kahza（資料写真：オーストラリアの首都キャンベラ、2020年撮影）",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canberra_from_Mount_Ainslie_Lookout.jpg"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6272,7 +6234,8 @@
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
       "articleCount": 1,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080"
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2026-12-10T07:00:00+09:00"
     }
   ]
 }
