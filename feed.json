@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T00:39:00+09:00",
+  "updatedAt": "2026-12-24T01:03:59+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,130 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0103",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T01:03:59+09:00",
+      "markets": "23日のNYダウは日本時間午後11時45分時点で前日比203.93ドル高の4万9985.16ドル。",
+      "highlight": "JTと米アルトリア、英たばこ大手に最終買収提案　現金1株40ポンドに引き上げ",
+      "articles": [
+        {
+          "id": "2026-12-24-0103-01",
+          "title": "JTと米アルトリア、英たばこ大手に最終買収提案　現金1株40ポンドに引き上げ",
+          "summary": "日本たばこ産業（JT）と米アルトリアは23日、英インペリアル・ブランズに対し、1株40ポンドの現金を支払う最終買収案を発表しました。買収が2027年9月末から年末までに完了する場合、条件付きで1株約1.70ポンドの配当も受け取れる提案で、ロイターによると総額は約313億ポンド（約400億ドル）になります。インペリアルはこれまで4度の提案について企業価値を過小評価しているとして拒否してきました。\n\n買収側は英国の規則上、24日午後5時（日本時間25日午前2時）までに正式な提案をするか、断念するかを決める必要があり、期限延長を求めています。両社は買収実現後にJTが米国事業を取得する枠組みを維持していますが、今回の発表は正式な買収の確約ではありません。",
+          "publishedAt": "2026-12-23T22:30:37+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "アルトリア（公式発表）",
+              "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Announces-Best-and-Final-Offer-for-Imperial-Brands-plc/default.aspx"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/altria-japan-tobacco-launch-final-bid-imperial-brands-takeover-deadline-looms-2026-12-23/"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15424447.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/JTI_Geneva-01.jpg",
+          "imageCredit": {
+            "author": "MHM55",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JTI_Geneva-01.jpg",
+            "caption": "資料写真：JTインターナショナルのジュネーブ本社（2020年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-0103-02",
+          "title": "フランス大統領選を1週間前倒し　2027年4月11日と25日に投票",
+          "summary": "フランス大統領府は23日、次期大統領選挙の第1回投票を2027年4月11日、決選投票を同月25日に設定すると発表しました。従来予定していた日程よりいずれも1週間早くなります。当初は決選投票が5月1日のメーデー翌日に当たり、各地のデモなどへの懸念から日程変更を求める声が出ていました。\n\n大統領府によると、各政治勢力との再協議を経て決定しました。選挙の正式な招集令は2027年1月末に公表され、翌日から候補者に対する公職者の推薦手続きが始まる予定です。",
+          "publishedAt": "2026-12-24T00:00:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "フランス大統領府",
+              "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Fa%C3%A7ade_du_Palais_de_l%27Elys%C3%A9e.JPG",
+          "imageCredit": {
+            "author": "Erwmat / Polymagou（傾き補正）",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_du_Palais_de_l%27Elys%C3%A9e.JPG",
+            "caption": "資料写真：フランス大統領府エリゼ宮（2013年撮影、公表画像からの改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-0103-03",
+          "title": "米11月の新築住宅販売、年率56万2000戸　4年2カ月ぶり低水準",
+          "summary": "米商務省国勢調査局などが23日（日本時間24日午前0時）発表した11月の新築一戸建て住宅販売件数は、季節調整済みの年率換算で56万2000戸でした。2022年9月以来の低水準で、前年同月比では25.8％減少しました。前月比の推計値は11.1％減でしたが、統計上の誤差を踏まえると減少したかどうかは断定できません。\n\n販売価格の中央値は41万1800ドルで、前年同月から2.3％上昇しました。販売用の在庫は47万1000戸で、11月の販売ペースでは10.1カ月分に相当します。",
+          "publishedAt": "2026-12-24T00:00:00+09:00",
+          "topics": [
+            "real_estate",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "米国勢調査局・住宅都市開発省",
+              "url": "https://www.census.gov/construction/nrs/pdf/newressales_202611.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Farm_land_and_housing_development%2C_Adamstown%2C_Maryland.jpg",
+          "imageCredit": {
+            "author": "Eric Vance / USEPA",
+            "license": "Public domain",
+            "licenseUrl": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farm_land_and_housing_development,_Adamstown,_Maryland.jpg",
+            "caption": "資料写真：米メリーランド州の住宅開発地（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-0103-04",
+          "title": "栃木の強盗殺人、国際手配の容疑者に最高800万円　警察庁が懸賞金",
+          "summary": "警察庁は24日、栃木県上三川町で5月に起きた強盗殺人事件を主導した疑いで国際手配されている48歳の容疑者について、逮捕につながる情報に最高800万円の懸賞金を出すと発表しました。公的懸賞金の通常の上限は300万円で、警察は再犯のおそれなどを考慮して増額しました。情報提供の募集期間は24日から1年間です。\n\n事件では住宅の69歳の女性が殺害され、実行役とみられる少年や指示役とされる人物が起訴されています。栃木・神奈川両県警の合同捜査本部は容疑者の音声や似顔絵も新たに公開し、情報提供を呼びかけています。",
+          "publishedAt": "2026-12-24T00:00:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15424359.html"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1177666"
+            },
+            {
+              "name": "TBS（JNN）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3179664?display=1"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0039",
       "edition": "update",
@@ -6812,42 +6936,6 @@
           "importance": 2,
           "imageUrl": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4271693.jpg",
           "id": "2026-12-21-0140-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-0040",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T00:40:00+09:00",
-      "markets": "日曜日のため国内市場は休場です。週明け21日に取引が始まります。",
-      "highlight": "イラク南部バスラ港でタンカー2隻に無人機攻撃",
-      "articles": [
-        {
-          "title": "イラク南部バスラ港でタンカー2隻に無人機攻撃　イラク当局「死傷者なし」",
-          "summary": "イラク南部バスラの港で20日、船から船へ原油を積み替える海域にいた石油タンカー2隻が無人機による攻撃を受けました。イラク軍最高司令官の事務所に属する治安メディアセルによると、日本時間20日午後7時55分ごろ、所属不明の無人機がマーシャル諸島船籍のタンカー「SHT2」の煙突に当たって海に落ち、近くに停泊していたパナマ船籍の「OPHELIA1」にも破片が落ちました。同セルは、死傷者や物的な損害は報告されていないとしています。\n\n英国海事貿易オペレーション（UKMTO）は、バスラ県ファオの南22.5海里でタンカーが正体不明の飛翔体に当たり損傷したと発表しましたが、同じ事案かどうかは分かっていません。バスラ沖では15日と16日にも無人機がタンカーを狙う攻撃があり、バスラ石油ターミナルはイラク産原油の輸出の大半を担っています。当局が調べており、付近を通る船舶には注意して航行するよう呼びかけています。",
-          "sources": [
-            {
-              "name": "The Star（ロイター）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/20/two-oil-tankers-struck-by-drone-at-iraq039s-basra-ports-say-sources"
-            },
-            {
-              "name": "アナドル通信",
-              "url": "https://www.aa.com.tr/en/middle-east/oil-tanker-targeted-by-unidentified-drone-in-iraqi-territorial-waters/4165242"
-            },
-            {
-              "name": "Shafaq News",
-              "url": "https://shafaq.com/en/Security/Two-foreign-tankers-attacked-by-drones-off-Iraq-s-Basra"
-            }
-          ],
-          "publishedAt": "2026-12-20T22:14:00+09:00",
-          "topics": [
-            "energy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_7b3f2ff97d0c8ea50f8414587a7be335.jpg",
-          "id": "2026-12-21-0040-01"
         }
       ]
     },
