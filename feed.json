@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T04:39:31+09:00",
+  "updatedAt": "2026-12-24T05:03:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,131 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0503",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T05:03:12+09:00",
+      "markets": "23日の米株式市場では午後2時（日本時間24日午前4時）時点でNYダウが0.52％高、ナスダックが0.83％高（ロイター）。",
+      "highlight": "テスラ、自動運転車「Cybercab」を初めて個人客に納車　価格は2万9990ドル",
+      "articles": [
+        {
+          "id": "2026-12-24-0503-01",
+          "title": "テスラ、自動運転車「Cybercab」を初めて個人客に納車　価格は2万9990ドル",
+          "summary": "米テスラのイーロン・マスク最高経営責任者（CEO）は23日、米テキサス州オースティンで自動運転専用車「Cybercab」を初めて社外の顧客に納車したと明らかにしました。同車はハンドルやペダルを備えない2人乗りの電気自動車で、9月から同市で自社の配車サービスに投入されていました。個人向けの販売価格は2万9990ドルで、自動運転機能の利用に月額299ドルが必要です。\n\n購入者が走行できる範囲は同社が認めたロボタクシーの運行区域に限られます。米道路交通安全局（NHTSA）は9月から、この車両が連邦安全基準に適合しているとしたテスラの判断について調査を続けています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/autos-transportation/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-2026-12-23/"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12"
+            },
+            {
+              "name": "Electrek",
+              "url": "https://electrek.co/2026/12/23/tesla-first-cybercab-delivery-mkbhd-bet-stunt/?extended-comments=1"
+            }
+          ],
+          "publishedAt": "2026-12-24T02:07:28+09:00",
+          "topics": [
+            "mobility",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Tesla_Cybercab_Front_Three-Quarter.jpg/1280px-Tesla_Cybercab_Front_Three-Quarter.jpg",
+          "imageCredit": {
+            "author": "Lcaa9",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Cybercab_Front_Three-Quarter.jpg",
+            "caption": "テスラのCybercab（2026年12月5日撮影の資料写真、納車時の写真ではありません）"
+          }
+        },
+        {
+          "id": "2026-12-24-0503-02",
+          "title": "米連邦地裁、ソマリア難民4400人超の強制送還方針を一時停止　1月8日まで",
+          "summary": "米マサチューセッツ州の連邦地裁は23日、トランプ政権がソマリア出身の難民4400人超を強制送還の対象とする方針について、2027年1月8日まで執行を停止する命令を出しました。ルビオ国務長官は18日、2021年以降に難民として入国し永住権を取得していないソマリア人の滞在が米国の外交政策上の重大な問題を生じさせると判断していました。国土安全保障省は22日、対象者に2月中旬までの自主出国を求めていました。\n\n難民支援団体は、方針が憲法上の適正手続きや法の下の平等に反すると主張して提訴しました。地裁は現状を維持して審理の時間を確保するために一時停止を決めたもので、方針の適法性についての最終判断は示していません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us-judge-temporarily-blocks-trump-effort-deport-somali-refugees-2026-12-23/"
+            },
+            {
+              "name": "米マサチューセッツ州連邦地裁（命令書PDF）",
+              "url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/lbpgedwxrpq/12232026somalia.pdf"
+            }
+          ],
+          "publishedAt": "2026-12-24T02:44:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/John_Joseph_Moakley_United_States_Courthouse_September_2024.jpg/960px-John_Joseph_Moakley_United_States_Courthouse_September_2024.jpg",
+          "imageCredit": {
+            "author": "4300streetcar",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Joseph_Moakley_United_States_Courthouse_September_2024.jpg",
+            "caption": "米ボストンのモークリー連邦裁判所（2024年9月の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-24-0503-03",
+          "title": "キーウの赤十字国際委員会事務所に被害　ICRCが国際人道法の順守を要求",
+          "summary": "ウクライナのシビハ外相は23日、首都キーウにある赤十字国際委員会（ICRC）の事務所がロシアの攻撃を受け、建物が大きく損傷したと明らかにしました。ICRCは全職員の安否を確認しており、建物の一部が使用できなくなったとしています。\n\nICRCのミリヤナ・スポリャリッチ総裁は、建物には人道支援施設であることが明示され、所在地も事前に通知していたとして、今回の被害を強く非難しました。国際人道法に基づき、民間人や人道支援施設を保護するよう求めています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/russia-strikes-kyiv-offices-international-committee-red-cross-ukrainian-minister-2026-12-23/"
+            },
+            {
+              "name": "インターファクス・ウクライナ",
+              "url": "https://en.interfax.com.ua/news/general/1257277-amp.html"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/ukraine-war-latest-zelenskyy-pitches-high-level-meeting-between-uk-russia-ukraine-us-and-europe-12541713"
+            }
+          ],
+          "publishedAt": "2026-12-24T02:55:56+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-24-0503-04",
+          "title": "カナダ中銀、12月の利上げは物価上振れリスク抑制で一致　議事要旨を公表",
+          "summary": "カナダ銀行（中央銀行）は23日、12月9日の金融政策決定に関する議事要旨を公表しました。政策金利を2.5％に据え置く案も検討されましたが、エネルギー価格の上昇が広く物価に波及するリスクを重視し、2.75％への利上げで一致したことが分かりました。2026年1～9月の経済成長が潜在成長率を上回り、景気刺激の必要性が低下したことも判断材料でした。\n\n2会合連続で利上げした現在の政策金利は、同行が推計する景気に対して中立的な金利水準の中間にあります。今後については、新たな経済指標と成長・物価の見通しを評価して判断する方針です。",
+          "sources": [
+            {
+              "name": "カナダ銀行",
+              "url": "https://www.bankofcanada.ca/2026/12/summary-of-governing-council-deliberations-fixed-announcement-date-of-december-9-2026/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/americas/bank-canada-reached-clear-consensus-cut-interest-rate-reduce-inflation-risk-2026-12-23/"
+            }
+          ],
+          "publishedAt": "2026-12-24T03:30:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/The_Bank%27s_Head_Office_Si%C3%A8ge_de_la_Banque_du_Canada_%2847758784031%29.jpg/960px-The_Bank%27s_Head_Office_Si%C3%A8ge_de_la_Banque_du_Canada_%2847758784031%29.jpg",
+          "imageCredit": {
+            "author": "Bank of Canada - Banque du Canada",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Bank%27s_Head_Office_Si%C3%A8ge_de_la_Banque_du_Canada_(47758784031).jpg",
+            "caption": "カナダ銀行本店（2019年5月撮影の資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0445",
       "edition": "update",
