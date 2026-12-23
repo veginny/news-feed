@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T19:06:58+09:00",
+  "updatedAt": "2026-12-23T20:07:58+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,92 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-23-2007",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-23T20:07:58+09:00",
+      "markets": "",
+      "highlight": "「プリコネR」、24日正午ごろの再開を予定　補償でジュエル計1万7070個",
+      "articles": [
+        {
+          "title": "「プリコネR」、24日正午ごろの再開を予定　補償でジュエル計1万7070個",
+          "summary": "Cygamesは23日、運営を停止しているRPG「プリンセスコネクト！Re:Dive」のサービスを24日正午ごろに再開する予定だと発表し、利用者への補償内容を明らかにしました。12月7日から続く緊急メンテナンスでは、サーバー環境のAWSへの移行が進められています。\n\n長期停止へのお詫びとしてジュエル5000個、期間中の報酬の補償として1万2070個などを配布する予定です。対象となるのは停止前にゲームを始め、2027年2月28日までにログインした利用者です。さらに1月7日まで、対象ガチャを最大140連無料で引けるキャンペーンも予定しています。",
+          "publishedAt": "2026-12-23T18:31:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AUTOMATON",
+              "url": "https://automaton-media.com/articles/newsjp/20261223-486706/"
+            },
+            {
+              "name": "4Gamer",
+              "url": "https://www.4gamer.net/games/387/G038749/20261223030/"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612230053/"
+            }
+          ],
+          "id": "2026-12-23-2007-01"
+        },
+        {
+          "title": "スマホゲーム「銀魂 すまほ ばとるくろにくる」、来年2月24日にサービス終了へ",
+          "summary": "セガは23日、スマートフォン向けRPG「銀魂 すまほ ばとるくろにくる」のサービスを2027年2月24日正午に終了すると発表しました。2026年2月4日の配信開始から約1年で終了することになります。今後も利用者に満足してもらえるサービスを提供することが難しいと判断したと説明しています。\n\n有料商品の新規購入は23日正午に停止されました。未使用の有償通貨「銀晶」の払い戻しはサービス終了時から受け付ける予定で、具体的な手続きは後日発表します。",
+          "publishedAt": "2026-12-23T18:13:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "銀魂 すまほ ばとるくろにくる公式",
+              "url": "https://gintama-battle.jp/news/?p=126"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437143"
+            }
+          ],
+          "id": "2026-12-23-2007-02"
+        },
+        {
+          "title": "米FCC、テレコム・イタリアの海底ケーブル事業売却を承認　2027年1～3月期に完了見込み",
+          "summary": "米連邦通信委員会（FCC）は、イタリアの通信大手テレコム・イタリア（TIM）が海底通信ケーブル事業を手がける子会社Sparkleを売却することを承認しました。23日に公開された書類で明らかになったとロイターなどが報じました。買い手はイタリア経済財務省が主導し、通信会社Retelitも参加するBoost Bidcoです。\n\n承認には11月25日付の合意書に基づく条件の履行が求められます。TIMは2027年1～3月期中の取引完了を見込んでおり、今回の承認で必要な当局の許可がそろいました。",
+          "publishedAt": "2026-12-23T17:19:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AOL（ロイター）",
+              "url": "https://www.aol.com/articles/us-fcc-clears-sale-telecom-081443000.html"
+            },
+            {
+              "name": "Teleborsa",
+              "url": "https://www.teleborsa.it/News/2026/12/23/tim-via-libera-usa-alla-vendita-di-sparkle-a-mef-e-retelit-closing-possibile-gia-a-inizio-2027-59.html"
+            },
+            {
+              "name": "TIM",
+              "url": "https://www.gruppotim.it/it/archivio-stampa/corporate/2026/CS-TIM-waiver-Sparkle-17-dicembre.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/TIM_sede_di_Via_di_Val_Cannuta%2C_182%2C_Roma_%282026%29.jpg",
+          "imageCredit": {
+            "author": "FrancescoDeChiara",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TIM_sede_di_Via_di_Val_Cannuta,_182,_Roma_(2026).jpg",
+            "caption": "資料写真：TIMローマ本社（2026年10月、改変なし）"
+          },
+          "id": "2026-12-23-2007-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-1906",
       "edition": "update",
@@ -6302,63 +6388,6 @@
           "importance": 2,
           "imageUrl": "https://www.data-max.co.jp/image/article/large/7/8/2/6/78265080a81a4ddcd07d7d11f161c764_1.jpg",
           "id": "2026-12-20-2038-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-20-1939",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-20T19:39:00+09:00",
-      "markets": "20日は日曜日で東京市場は休場です。18日（金）の米国市場では、NYダウが3日続伸しました。",
-      "highlight": "安倍元首相の銅像、台湾・台南の道教施設で除幕式　黄偉哲市長らが出席",
-      "articles": [
-        {
-          "title": "安倍元首相の銅像、台湾・台南の道教施設で除幕式　黄偉哲市長らが出席",
-          "summary": "台湾南部・台南市山上区の道教施設「広済宮」で20日、故安倍晋三元首相の銅像の除幕式が行われました。時事通信によると、胸像は高さ約70センチで約2メートルの台座に載り、費用の約100万台湾元（約500万円）は地元の寄付で賄われました。\n\n式には黄偉哲・台南市長らが出席し、黄市長は中国が台湾産パイナップルの輸入を止めた際に安倍氏が日本での消費を呼びかけたことなどを挙げて、台湾とのつながりをたたえました。日本からは江島潔参院議員が出席し、銅像が両国の友好の象徴となるよう期待を述べました。台湾の聯合報によると、日本台湾交流協会高雄事務所や安倍氏の地元・山口県の関係者も同行しました。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59272"
-            },
-            {
-              "name": "聯合新聞網",
-              "url": "https://udn.com/news/story/7326/9951504"
-            },
-            {
-              "name": "自由時報",
-              "url": "https://news.ltn.com.tw/news/politics/breakingnews/5678509"
-            }
-          ],
-          "publishedAt": "2026-12-20T17:23:00+09:00",
-          "topics": [
-            "diplomacy",
-            "china"
-          ],
-          "importance": 1,
-          "imageUrl": "https://nippon.ismcdn.jp/mwimgs/e/8/1200wm/img_e843d1d7ec695c270fc4a9912a64305b67647.jpg",
-          "id": "2026-12-20-1939-01"
-        },
-        {
-          "title": "ラグビー・リーグワン、神戸が今季初勝利　雪で前半のみの打ち切りも試合は成立",
-          "summary": "ラグビーのNTTリーグワン1部は20日、第2節の残り4試合が行われ、昨季王者のコベルコ神戸スティーラーズがリコーブラックラムズ東京を18－6で破って今季初勝利を挙げました。この試合は前半終了後に降雪の影響で中断し、再開できないまま打ち切られましたが、規定により試合は成立しました。\n\nほかの試合では、静岡が相模原を29－7で破って開幕2連勝とし、東京サントリーサンゴリアスは横浜を29－13で、浦安は栃木を36－12で下してともに今季初勝利を挙げました。神戸とブラックラムズ東京はともに1勝1敗となりました。",
-          "sources": [
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/general/2026/12/20/0021155891.shtml"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94674"
-            }
-          ],
-          "publishedAt": "2026-12-20T19:22:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94674/20261220de94674_E0000293937_1_l.jpg",
-          "id": "2026-12-20-1939-02"
         }
       ]
     },
