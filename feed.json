@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:06:45+09:00",
+  "updatedAt": "2026-12-24T13:05:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,93 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1305",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T13:05:33+09:00",
+      "markets": "",
+      "highlight": "日銀・植田総裁、AI動向を利上げの判断材料に　投資と物価への影響を点検",
+      "articles": [
+        {
+          "id": "2026-12-24-1305-01",
+          "title": "日銀・植田総裁、AI動向を利上げの判断材料に　投資と物価への影響を点検",
+          "summary": "日本銀行の植田和男総裁は24日、経団連の審議員会で講演し、AIを巡る動向は今後の利上げの時期やペースを判断する上で重要だとの認識を示しました。世界的なAI需要が日本の輸出や設備投資を支える一方、メモリなどの価格上昇がパソコンやタブレットの値上がりにつながっていると説明しました。AI関連投資の収益性や資金調達が実体経済と金融システムに与える影響にも注意する必要があると述べました。\n\n中長期的には、AIによる生産性向上が潜在成長率を高め、物価上昇を抑える可能性もあると指摘しました。日銀は経済・物価・金融情勢に応じて政策金利を引き上げる基本方針を維持しつつ、これらの変化を見極める考えです。",
+          "sources": [
+            {
+              "name": "日本銀行",
+              "url": "https://www.boj.or.jp/about/press/koen_2026/data/ko261224a1.pdf"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15426851.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T13:01:00+09:00",
+          "topics": [
+            "ai",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
+          "imageCredit": {
+            "author": "Fg2",
+            "license": "Public domain",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
+            "caption": "日本銀行本店（資料写真、無加工）"
+          }
+        },
+        {
+          "id": "2026-12-24-1305-02",
+          "title": "巨人、阿部慎之助前監督の球団復帰を正式発表　編成部門の新役職に",
+          "summary": "プロ野球の読売ジャイアンツは24日、阿部慎之助前監督が2027年1月1日付で編成本部のエグゼクティブディレクターに就任すると発表しました。球団の編成部門に新設される役職で、阿部氏がフロントに復帰します。\n\n阿部氏は2019年に現役を引退し、2軍監督やコーチを経て2024年に1軍監督に就任し、初年度にリーグ優勝を果たしました。今年5月に監督を辞任しており、松井秀喜新監督が率いるチームを今後は編成側から支えることになります。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3180762?display=1"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15426729.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T12:52:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Shinnosuke_Abe_as_manager.jpg",
+          "imageCredit": {
+            "author": "Hotta Akahane",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinnosuke_Abe_as_manager.jpg",
+            "caption": "巨人監督時代の阿部慎之助氏（2024年6月、資料写真、無加工）"
+          }
+        },
+        {
+          "id": "2026-12-24-1305-03",
+          "title": "ドリコム、「ウィザードリィVI」移植版の新機能公開　最大4倍速や戦闘中のクイックロード",
+          "summary": "ドリコムは24日、1995年にスーパーファミコン向けに発売された「ウィザードリィVI」の移植版について、追加機能の詳細を公開しました。ダンジョンの地図や操作説明を表示し、戦闘の難易度を調整する初心者向けモードと、原作の仕様を再現するモードを選べます。\n\n最大4倍速の進行や、戦闘中でも読み込み可能な10枠のクイックセーブを搭載し、キーボードやマウスにも対応します。日本語、英語、簡体字中国語、繁体字中国語の4言語でプレイでき、2027年にSteamなどで発売する予定です。",
+          "sources": [
+            {
+              "name": "ウィザードリィ公式サイト",
+              "url": "https://45th.wizardry.info/en/wizardry6/"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/wizardry-selection-wizardry-vi-bane-of-the-cosmic-forge-console-1995-details-new-features"
+            }
+          ],
+          "publishedAt": "2026-12-24T12:00:03+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-24-1206",
       "edition": "update",
@@ -7344,63 +7431,6 @@
           "importance": 2,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/f/1200x/img_cf9a4d1bf0ca2b025297032d73b7a63560462.jpg",
           "id": "2026-12-21-1340-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1240",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T12:40:00+09:00",
-      "markets": "日経平均は前引けで前営業日比754円02銭（1.25％）高の6万1236円37銭、TOPIXは1.42％高の3899.01（ロイター）。ドル円は午前、1ドル＝161円台後半で小動き（ロイター）。",
-      "highlight": "マレーシアの国民戦線がアンワル政権への支持を撤回、所属閣僚が辞任へ",
-      "articles": [
-        {
-          "title": "マレーシアの国民戦線、アンワル政権への支持を撤回　所属の閣僚・副大臣が辞任へ",
-          "summary": "マレーシアの連立政権に加わる政党連合「国民戦線（BN）」のザヒド議長（副首相）は21日の声明で、アンワル首相への信頼を失ったとして統一政府への支持を撤回し、BN所属の閣僚と副大臣が全員辞任すると表明しました。ザヒド氏は、アンワル氏が統一国民組織（UMNO）の幹部に電話し、自身に代えてその幹部を副首相に任命するよう国王に助言する考えを伝え、22日に就任宣誓が予定されていたと説明し、2022年11月21日に結んだ連立合意に反すると批判しました。\n\nザヒド氏は議会を解散して総選挙を行うよう求めています。ロイター通信によると、BNが抜けても政権は議会で僅差の過半数を保つ見通しですが、首相の任期を2期までに制限する改革などに必要な3分の2の議席は失います。次の総選挙は2028年2月までに行う必要があり、発表を受けて通貨リンギは1年余りぶりの安値に下がりました。アンワル氏側の反応は、これらの報道の時点では伝えられていません。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343936"
-            },
-            {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/21/barisan-withdraws-support-for-unity-govt-cabinet-reps-quit"
-            },
-            {
-              "name": "The Vibes",
-              "url": "https://www.thevibes.com/articles/news/131005/bn-pulls-out-of-unity-government-zahid-says-all-party-ministers-to-resign"
-            }
-          ],
-          "publishedAt": "2026-12-21T10:21:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/f/1200x/img_8f0f5414934c185ad8b4b6ad51b3cb1843071.jpg",
-          "id": "2026-12-21-1240-01"
-        },
-        {
-          "title": "井上尚弥、フェザー級に転向し5階級制覇に挑戦　2027年3月9日に東京ドームでWBC王者キャリントンと対戦",
-          "summary": "ボクシングのスーパーバンタム級4団体統一王者、井上尚弥選手（33）＝大橋＝が21日、東京都内で記者会見し、1つ上のフェザー級に転向して、2027年3月9日に東京ドームでWBC世界フェザー級王者ブルース・キャリントン選手（29）＝米国＝に挑戦すると発表しました。勝てば日本の男子選手で初めての5階級制覇となります。井上選手は会見の冒頭、3年半保持してきたスーパーバンタム級の王座を返上すると報告しました。\n\nデイリースポーツによると、試合は日本で開かれる興行として初めてネットフリックスで全世界に独占生配信されます。井上選手は33戦全勝（27KO）、キャリントン選手は18戦全勝（10KO）で、身長は約8センチ、リーチは約13センチ井上選手が下回ります。井上選手は「チャレンジャーであるからこそ出せる力があると思う」と話しました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de94906"
-            },
-            {
-              "name": "デイリースポーツ",
-              "url": "https://www.daily.co.jp/ring/2026/12/21/0021157785.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-21T12:01:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94906/20261221de94906_E0000294855_1_l.jpg",
-          "id": "2026-12-21-1240-02"
         }
       ]
     },
