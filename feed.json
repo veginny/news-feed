@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T00:00:39+09:00",
+  "updatedAt": "2026-12-25T01:08:50+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,111 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-0108",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T01:08:50+09:00",
+      "markets": "",
+      "highlight": "日本版DBS、25日施行　教員・保育士などの性犯罪歴確認、当面は書類で運用",
+      "articles": [
+        {
+          "id": "2026-12-25-0108-01",
+          "title": "日本版DBS、25日施行　教員・保育士などの性犯罪歴確認、当面は書類で運用",
+          "summary": "子どもと接する仕事に就く人の性犯罪歴を確認する「日本版DBS」の制度が25日に施行されました。学校や保育所などの事業者は、対象となる職員の性犯罪歴を確認することが義務付けられます。国の確認システムに脆弱性が見つかったため、当面は書類を郵送する方法で運用します。\n\nこども家庭庁は、再構築したシステムの稼働を2028年4月に目指しています。新規採用時の確認には一定の条件で猶予が設けられ、既存の職員については施行から3年以内に確認することになります。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182725?display=1"
+            },
+            {
+              "name": "こども家庭庁",
+              "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
+            }
+          ],
+          "publishedAt": "2026-12-25T00:00:49+09:00",
+          "topics": [
+            "society",
+            "politics"
+          ],
+          "importance": 3,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Kasumigaseki_Building_2022.jpg",
+          "imageCredit": {
+            "author": "Akonnchiroll",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasumigaseki_Building_2022.jpg",
+            "caption": "資料写真：こども家庭庁が入る霞が関ビルディング（2022年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-0108-02",
+          "title": "米東部の暴風雨、クリスマスの航空便に混乱　ニュージャージー州は非常事態",
+          "summary": "米国ではクリスマスイブの24日、複数の地域で暴風雨や雪により航空便に遅延や欠航が相次いでいます。航空便の追跡サービスFlightAwareの集計によると、日本時間25日午前0時40分時点で米国内便や米国発着便の約2200便が遅延し、約400便が欠航しました。ニューヨークやボストンの空港でも運航に影響が出ています。\n\nニュージャージー州は暴風雨に備え、州全域に非常事態を宣言しました。一部の航空会社は影響を受ける空港を発着する便について、予約変更時の手数料などを免除する措置を講じています。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
+            },
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12"
+            },
+            {
+              "name": "ニュージャージー州政府",
+              "url": "https://www.nj.gov/governor/news/2026/20261223a.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-25T00:57:07+09:00",
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-25-0108-03",
+          "title": "簗前農水相の陣営、公選法違反疑惑で捜査　2024年衆院選の報酬支払い巡り",
+          "summary": "2024年の衆院選を巡り、簗和生前農林水産相の陣営に公職選挙法違反の疑いがあるとして、宇都宮地検が捜査していることが24日、報道で明らかになりました。陣営のスタッフが有権者に電話で投票を呼びかけ、報酬を受け取っていた疑いがあるということです。刑事告発が行われており、地検は栃木県警にも協力を求めています。\n\n捜査当局は報酬支払いの実態を調べ、刑事責任の有無を判断する方針です。TBSの取材に対し、簗氏は質問に答えませんでした。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2072706"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182719?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-24T21:19:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-25-0108-04",
+          "title": "KDDI、通話・SMSに特化した「INFOBAR ZERO」を発売　ネット閲覧やSNSに非対応",
+          "summary": "KDDIと沖縄セルラーは25日、通話やSMSを中心とした携帯電話「INFOBAR ZERO」を発売します。価格は3万2780円で、auのSIMフリー端末ブランド「au Flex Style」の初のオリジナルモデルです。インターネット閲覧やSNSの利用には対応せず、約200万画素のカメラや電話帳、カレンダーなどを備えます。\n\nデザインは初代INFOBARからシリーズを手がけてきた深澤直人氏が担当し、3色を展開します。KDDIは、常に情報や通知とつながる環境と距離を置きたいという需要を背景に、機能を絞った端末を投入します。",
+          "sources": [
+            {
+              "name": "GAME Watch",
+              "url": "https://game.watch.impress.co.jp/docs/news/2166343.html"
+            },
+            {
+              "name": "KDDI",
+              "url": "https://newsroom.kddi.com/news/detail/kddi_nr-1245_4832.html"
+            }
+          ],
+          "publishedAt": "2026-12-25T00:00:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-25-0000",
       "edition": "update",
@@ -7384,176 +7489,6 @@
             "license": "CC0 1.0",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_2018.jpg",
             "caption": "シアトルのアマゾン本社敷地内にあるAmazon Spheres（2018年の資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T01:00:01+09:00",
-      "markets": "",
-      "highlight": "ポーランド、政府系企業にサイバー対策強化を要請　エネルギー大手への攻撃受け",
-      "articles": [
-        {
-          "id": "2026-12-22-0100-01",
-          "title": "ポーランド、政府系企業にサイバー対策強化を要請　エネルギー大手への攻撃受け",
-          "summary": "ポーランド政府は21日、国が経営を支配する企業にサイバー対策への支出を増やすよう求めました。国家資産省は政府系企業の経営陣と会合を開き、サイバー攻撃に備えるための勧告19項目をまとめました。\n\n会合のきっかけは、前週にエネルギー大手オルレンと電力大手タウロンが相次いでサイバー攻撃を受けたことです。オルレンでは業務に支障が出ており、タウロンは電力販売部門で顧客データが流出した可能性を調べています。\n\n資料写真：ワルシャワの国家資産省（Wistula／CC BY-SA 4.0、無加工）",
-          "publishedAt": "2026-12-21T20:26:00+09:00",
-          "topics": [
-            "tech",
-            "energy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/poland-tells-state-firms-boost-cybersecurity-spending-amid-growing-threats-2026-12-21/"
-            },
-            {
-              "name": "CyberDefence24",
-              "url": "https://cyberdefence24.pl/polityka-i-prawo/polska/rzad-reaguje-na-cyberataki-19-rekomendacji-dla-panstwowych-spolek"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Ministerstwo_Aktyw%C3%B3w_Pa%C5%84stwowych%2C_Wsp%C3%B3lna_6%2C_Warsaw%2C_206.jpg",
-          "imageCredit": {
-            "author": "Wistula",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministerstwo_Aktyw%C3%B3w_Pa%C5%84stwowych,_Wsp%C3%B3lna_6,_Warsaw,_206.jpg",
-            "caption": "ワルシャワの国家資産省（資料写真、無加工）"
-          }
-        },
-        {
-          "id": "2026-12-22-0100-02",
-          "title": "イスラエル、初の駐モロッコ大使にコーヘン元福祉相　双方が大使を任命",
-          "summary": "イスラエルのラピド外相は21日、初の駐モロッコ大使にメイール・コーヘン元福祉相を任命したと発表しました。モロッコは14日に初の駐イスラエル大使を任命しており、今回で双方が大使を指名しました。\n\n両国は2020年に関係を正常化し、今年9月に連絡事務所を大使館に格上げすることで合意していました。モロッコ出身のコーヘン氏は、2027年夏に首都ラバトで着任する見通しです。\n\n資料写真：メイール・コーヘン氏（Shlomi Amsalem／Knesset Archives／CC BY-SA 4.0、無加工）",
-          "publishedAt": "2026-12-21T20:29:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "エルサレム・ポスト",
-              "url": "https://fr.jpost.com/israel-news/article-918857"
-            },
-            {
-              "name": "アナドル通信",
-              "url": "https://haberintelifi.aa.com.tr/en/middle-east/israel-names-1st-ambassador-to-morocco-in-reciprocal-appointments/4166019"
-            },
-            {
-              "name": "アラブニュース（AFP）",
-              "url": "https://www.arabnews.com/middle-east/israel-names-first-ambassador-to-morocco-reciprocating-kingdoms-move-3017275"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Meir_Cohen_%28SHL_8579%29.jpg",
-          "imageCredit": {
-            "author": "Shlomi Amsalem / Knesset Archives",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meir_Cohen_(SHL_8579).jpg",
-            "caption": "メイール・コーヘン氏（資料写真、無加工）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T00:45:00+09:00",
-      "markets": "21日の東京市場で日経平均の終値は61,438円76銭（前週末比956円41銭高）。NYダウは続伸して始まり、日本時間21日23時45分時点で前週末比171ドル高の49,745ドル。ニューヨーク外国為替市場の円相場は1ドル＝161円60銭台（21日朝）。",
-      "highlight": "英インペリアル・ブランズ、アルトリアとJTの4度目の買収提案も拒否",
-      "articles": [
-        {
-          "title": "英インペリアル・ブランズ、アルトリアとJTの4度目の買収提案も拒否　総額約298億ポンド",
-          "summary": "英たばこ大手インペリアル・ブランズは21日、米アルトリアと日本たばこ産業（JT）による4度目の共同買収提案を拒否したと明らかにしました。提案は1株当たり現金38.50ポンドに配当を加えた39.77ポンドで、同社の価値を298億7000万ポンド（約381億ドル）と評価する内容でした。シティAMによると、インペリアルの取締役会は全会一致で拒否し、提案は引き続き同社の価値を大きく過小評価していると説明しました。\n\nアルトリアとJTは21日に4度目の提案を公表しており、ロイターによると、アルトリアが買収の検討を認める前日の11月25日の株価終値に約31.3％上乗せした水準です。インペリアルは17日に3度目の提案（1株当たり現金38ポンド）を拒否していました。両社は取締役会との面会を求めており、さらに条件を引き上げるかが焦点です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344031"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343984"
-            },
-            {
-              "name": "City AM",
-              "url": "https://cityam.com/imperial-brands-suitors-sweeten-offer-for-ftse-tobacco-giant"
-            }
-          ],
-          "publishedAt": "2026-12-22T00:01:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/5/1200x/img_15aa1d360a2d3f07ed582526f05432aa43735.jpg",
-          "id": "2026-12-22-0045-01"
-        },
-        {
-          "title": "福岡地検、起訴・不起訴の処分結果をホームページで公表　全国の地検で初",
-          "summary": "福岡地検は21日、報道機関に公表した事件の処分結果をホームページに掲載する運用を始めたと明らかにしました。共同通信によると、不起訴処分については理由も掲載し、全国の地検で初めての運用としています。\n\n最高検が昨年12月に示した、個別の事案ごとに検討し相当と認められる範囲で不起訴の理由を説明するよう求める指針を踏まえたものです。NHKが伝えた地検のホームページの画面では、12月14日から18日に公表した事件の処分として、起訴33件、不起訴14件が掲載されています。ほかの地検に同様の運用が広がるかが注目されます。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071260"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95392"
-            }
-          ],
-          "publishedAt": "2026-12-21T23:10:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95392/20261221de95392_E0000298892_1_l.jpg",
-          "id": "2026-12-22-0045-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T00:00:53+09:00",
-      "markets": "",
-      "highlight": "Anthropic、ナスダック100に採用　上場から約1カ月で指数入り",
-      "articles": [
-        {
-          "id": "2026-12-22-0000-01",
-          "title": "Anthropic、ナスダック100に採用　上場から約1カ月で指数入り",
-          "summary": "生成AI「Claude」を開発する米Anthropicが21日、米株式市場の取引開始前にナスダック100指数の構成銘柄に加わりました。11月19日の上場から約1カ月で、一定の条件を満たす新規上場企業を早期に採用できる制度が適用されました。\n\nナスダック100は、ナスダックに上場する主要な非金融企業を対象とする指数で、上場投資信託（ETF）などが連動先にしています。ノルウェーの経済メディアE24によると、21日の米市場の取引開始直後、Anthropic株は前営業日終値を約7％下回りました。\n\n資料写真：ナスダックのマーケットサイト（2006年、Luis Villa del Campo／CC BY 2.0、無加工）",
-          "publishedAt": "2026-12-21T23:36:20+09:00",
-          "topics": [
-            "ai",
-            "stocks"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ナスダック",
-              "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual"
-            },
-            {
-              "name": "E24",
-              "url": "https://e24.no/boers-og-finans/i/dJmPAO/oppgangen-fortsetter-paa-wall-street"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/NASDAQ_studio.jpg",
-          "imageCredit": {
-            "author": "Luis Villa del Campo",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASDAQ_studio.jpg",
-            "caption": "ナスダックのマーケットサイト（2006年の資料写真、無加工）"
           }
         }
       ]
