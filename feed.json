@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:05:33+09:00",
+  "updatedAt": "2026-12-24T14:05:05+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,142 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1405",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T14:05:05+09:00",
+      "markets": "",
+      "highlight": "ソフトバンク、次世代スターリンク衛星の活用でSpaceXと契約　圏外で高速通信と通話へ",
+      "articles": [
+        {
+          "id": "2026-12-24-1405-01",
+          "title": "ソフトバンク、次世代スターリンク衛星の活用でSpaceXと契約　圏外で高速通信と通話へ",
+          "summary": "ソフトバンクは24日、スマートフォンと衛星を直接つなぐ次世代の「Starlink Mobile V2」の利用に向け、米スペースXと契約したと発表しました。日本国内でV2の商用展開が始まり次第、高速データ通信を提供し、音声通話やIoT機器との直接通信にも順次対応する方針です。次世代衛星は従来世代の約20倍の通信処理能力を備えるとされていますが、実際の通信速度を保証するものではありません。\n\n同社は今年4月から第1世代の衛星を使う通信サービスを提供しており、現状はテキストメッセージや対応アプリの利用が中心です。V2を用いたサービスの開始時期や料金、利用条件は今のところ決まっていません。",
+          "sources": [
+            {
+              "name": "ソフトバンク",
+              "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/"
+            },
+            {
+              "name": "テクノエッジ",
+              "url": "https://www.techno-edge.net/article/2026/12/24/6139.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T11:44:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/New_Softbank_heaquarters_in_Hamamatsucho.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Softbank_heaquarters_in_Hamamatsucho.jpg",
+            "caption": "ソフトバンク本社が入る東京ポートシティ竹芝（2023年、資料写真、無加工）"
+          }
+        },
+        {
+          "id": "2026-12-24-1405-02",
+          "title": "「プリコネR」、17日ぶりにサービス再開　iOSの一部ログイン不具合は更新で解消",
+          "summary": "Cygamesは24日正午、スマートフォンとPC向けのゲーム「プリンセスコネクト！Re:Dive」のサービスを再開しました。7日にサーバーへの不正アクセスの痕跡が見つかり緊急メンテナンスに入ったため、およそ17日間利用できない状態が続いていました。\n\n再開に合わせて最大140回の無料ガチャや、対象キャラクターと交換できる記念チケットを配布するキャンペーンが始まりました。一方、一部のiOS利用者でタイトル画面から先に進めない不具合が確認されており、運営はApp Storeから最新版に更新すれば解消すると案内しています。",
+          "sources": [
+            {
+              "name": "プリンセスコネクト！Re:Dive公式",
+              "url": "https://priconne-redive.jp/news/16141738/"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612240022/"
+            },
+            {
+              "name": "プリンセスコネクト！Re:Dive公式・不具合情報",
+              "url": "https://priconne-redive.jp/news/30546996/"
+            }
+          ],
+          "publishedAt": "2026-12-24T12:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-24-1405-03",
+          "title": "ルネサスとアトム、人型ロボット向け半導体開発で協業　製造現場での試験導入も検討",
+          "summary": "ルネサスエレクトロニクスと国産ヒューマノイド開発企業のアトムは24日、人型ロボット向けの半導体開発と製造現場への導入を検討する基本合意書を締結したと発表しました。ロボットのAI処理やモーター制御、センサーなどに関わる半導体の開発・最適化を進める計画です。\n\nまた、アトムのロボットをルネサスの半導体工場で部材搬送や設備点検に活用できるか検証します。安全性や電力効率、量産に必要な品質と供給体制などを評価し、段階的な実用化を判断する方針です。",
+          "sources": [
+            {
+              "name": "ルネサスエレクトロニクス",
+              "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration"
+            },
+            {
+              "name": "アトム（公式発表・PR TIMES）",
+              "url": "https://prtimes.com/main/html/rd/p/000000011.000172692.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T11:00:00+09:00",
+          "topics": [
+            "ai",
+            "semiconductors",
+            "startups"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Renesas_Semiconductor_Manufacturing_Saijo_Factory.jpg",
+          "imageCredit": {
+            "author": "地方の田舎もの",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renesas_Semiconductor_Manufacturing_Saijo_Factory.jpg",
+            "caption": "ルネサスの西条工場（2021年、資料写真、無加工。今回の試験導入先とは特定されていません）"
+          }
+        },
+        {
+          "id": "2026-12-24-1405-04",
+          "title": "BBIX、AIによる電話受付サービスを提供開始　企業・自治体の一次対応を自動化",
+          "summary": "ソフトバンク子会社のBBIXは24日、企業や自治体向けの音声AIサービス「rusubot.ai」の提供を開始しました。専用のウェブ画面で応対方針を文章で設定でき、AIが電話で聞いた用件に回答したり担当部署へ取り次いだりします。通話内容を要約し、メールなどで担当者に共有する機能も備えています。\n\n初期費用は3万円、月額料金は電話番号1つ当たり3万9800円（いずれも税抜き）で、通話料は発信者負担です。営業時間外の問い合わせや多言語対応などへの導入を想定し、人手不足の解消や業務負担の軽減を目指します。",
+          "sources": [
+            {
+              "name": "BBIX",
+              "url": "https://www.bbix.net/information/press/2026-12-24/"
+            },
+            {
+              "name": "BUSINESS NETWORK",
+              "url": "https://businessnetwork.jp/article/39308"
+            }
+          ],
+          "publishedAt": "2026-12-24T13:30:01+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-24-1405-05",
+          "title": "「ゆるキャン△」の協力型キャンプゲーム、Switch・スマートフォン版を配信",
+          "summary": "enishは24日、アニメ「ゆるキャン△」を題材にしたゲーム「ゆるキャン△ みんなでワチャワチャ！キャンピングクック！」をNintendo SwitchとiOS、Android向けに配信しました。今年3月に発売されたPC版に続く展開で、プレイヤーはテント設営や調理などの作業を制限時間内にこなします。\n\n最大4人のオンライン協力プレイに対応し、Switch版では1台の本体でも協力して遊べます。Switch版は3480円（税込み）、スマートフォン版は一部ステージを無料で遊べる形式です。PCとスマートフォン向けには新しいステージや衣装を収録した追加コンテンツも発売しました。",
+          "sources": [
+            {
+              "name": "4Gamer",
+              "url": "https://www.4gamer.net/games/945/G094526/20261224009/"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612240026/"
+            },
+            {
+              "name": "Nintendo Store",
+              "url": "https://store-jp.nintendo.com/item/software/D70010000123820"
+            }
+          ],
+          "publishedAt": "2026-12-24T13:03:02+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-24-1305",
       "edition": "update",
@@ -7370,67 +7506,6 @@
           "importance": 1,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/9/1200x/img_e9098cb363e941b1c237b7d0d2e8014d36230.jpg",
           "id": "2026-12-21-1440-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1340",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T13:40:00+09:00",
-      "markets": "21日の東京市場は、日経平均株価が前引けで前週末比754円02銭高の6万1236円37銭と続伸、ドル円は1ドル＝161円台後半で小動き（ロイター）。",
-      "highlight": "衆院定数削減法案、22日に参院で審議入りへ　自民・立民の参院国対委員長が合意",
-      "articles": [
-        {
-          "title": "衆院定数削減法案、22日に参院で審議入りへ　会期末を前に自民・立民の国対委員長が合意",
-          "summary": "参院自民党の磯崎仁彦国対委員長と立憲民主党の斎藤嘉隆国対委員長が21日、国会内で会談し、衆院議員の定数を削減する法案を22日の参院政治改革特別委員会で審議入りさせることで合意しました。高市早苗首相が出席する予算委員会の集中審議を開くことも確認しました。\n\n共同通信によると、磯崎氏は23日の特別委員会での採決を提案し、斎藤氏は審議が一定程度尽くされれば採決の協議に応じる考えを示しました。集中審議は、野党側が陸上自衛隊の隊員が「私的な訓練」で死亡した事件を受けて求めていたもので、時期は特別防衛監察の進み具合を踏まえて決めるとしています。今国会の会期末は23日で、党首討論は行わないことになりました。",
-          "sources": [
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/politics/2026/12/21/0021158129.shtml"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17149574"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de94967"
-            }
-          ],
-          "publishedAt": "2026-12-21T12:00:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94967/20261221de94967_E0000295278_1_l.jpg",
-          "id": "2026-12-21-1340-01"
-        },
-        {
-          "title": "フィリピンのマルコス大統領、副大統領にソット上院議員を指名　ドゥテルテ氏の罷免受け",
-          "summary": "フィリピンのマルコス大統領は21日、ビセンテ・ソット上院議員（78）を次の副大統領に指名しました。前任のサラ・ドゥテルテ氏は、上院の弾劾裁判で17日に有罪とされて罷免され、公職に就くことも禁じられています。\n\n憲法の規定により、指名された人は上院と下院がそれぞれ別に採決し、全議員の過半数の賛成で承認される必要があります。インクワイアラー紙によると、ラクソン上院議員は、23日に2027年予算案の両院協議会報告の承認と合わせて承認される見通しだと述べました。承認されれば、ソット氏はドゥテルテ氏の残りの任期である2028年6月30日まで務めます。ソット氏はコメディアン・テレビ司会者出身で、2022年の副大統領選ではドゥテルテ氏に敗れていました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343950"
-            },
-            {
-              "name": "Philippine Daily Inquirer",
-              "url": "https://newsinfo.inquirer.net/2360813/marcos-nominates-tito-sotto-as-next-vice-president"
-            },
-            {
-              "name": "GMA News",
-              "url": "https://www.gmanetwork.com/news/topstories/nation/1013259/tito-sotto-nominated-by-marcos-as-ph-s-next-vice-president/story/"
-            }
-          ],
-          "publishedAt": "2026-12-21T11:52:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/f/1200x/img_cf9a4d1bf0ca2b025297032d73b7a63560462.jpg",
-          "id": "2026-12-21-1340-02"
         }
       ]
     },
