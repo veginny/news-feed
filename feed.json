@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T02:00:42+09:00",
+  "updatedAt": "2026-12-25T03:00:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,70 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-0300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T03:00:33+09:00",
+      "markets": "",
+      "highlight": "ウクライナとロシア両首脳、クリスマス停戦はおおむね維持と説明　双方が違反も指摘",
+      "articles": [
+        {
+          "id": "2026-12-25-0300-01",
+          "title": "ウクライナとロシア両首脳、クリスマス停戦はおおむね維持と説明　双方が違反も指摘",
+          "summary": "ウクライナのゼレンスキー大統領とロシアのプーチン大統領は24日、米国の仲介で始まったクリスマス停戦について、おおむね維持されているとの認識をそれぞれ示しました。ゼレンスキー氏は大規模な空からの攻撃はなかった一方、一部では停戦違反で死傷者が出たと説明しました。プーチン氏も軽微な違反があったと述べています。\n\n両国はクリスマス、年末年始、正教会のクリスマスに合わせた3回の一時停戦に合意しています。ウクライナと欧州諸国は来年1月8日までの連続した停戦を求めていますが、ロシア側は現時点で追加の決定はないとしています。",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/ukraine-war-latest-russia-putin-nato-nuclear-belarus-12541713"
+            }
+          ],
+          "publishedAt": "2026-12-25T01:15:38+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Volodymyr_Zelensky_Official_portrait.jpg/960px-Volodymyr_Zelensky_Official_portrait.jpg",
+          "imageCredit": {
+            "author": "ウクライナ大統領府",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait.jpg",
+            "caption": "資料写真：ゼレンスキー大統領の公式肖像（2019年、縮小のみ）"
+          }
+        },
+        {
+          "id": "2026-12-25-0300-02",
+          "title": "競輪、25日も一部レースを順延・打ち切り　不正アクセスで運営への影響続く",
+          "summary": "競輪の運営に関わるJKAと全国競輪施行者協議会は24日夜、基幹システムへの不正アクセスを受け、25日の開催についても一部の順延や打ち切りを決定しました。松山、岸和田の開催を再び順延し、初日を迎える予定だった取手と平塚についても順延します。宇都宮、玉野、武雄は開催を打ち切ります。\n\n西武園、松阪、別府のミッドナイト競輪については、25日に開催可否を改めて発表する予定です。24日には全会場のレースが中止となっており、競輪公式サイトの登録会員情報が漏えいした可能性についても調査を続けています。",
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1178436"
+            },
+            {
+              "name": "netkeirin",
+              "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50857"
+            },
+            {
+              "name": "東スポ競輪",
+              "url": "https://keirin.tokyo-sports.co.jp/articles/-/2330"
+            }
+          ],
+          "publishedAt": "2026-12-24T21:55:00+09:00",
+          "topics": [
+            "sports",
+            "software"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-25-0200",
       "edition": "update",
@@ -7399,130 +7463,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Leaf_Tekna_(Chraging).jpg",
             "caption": "資料写真：英国で充電中の日産リーフ（改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0239",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T02:39:00+09:00",
-      "markets": "21日の東京市場で日経平均の終値は61,438円76銭（前週末比956円41銭高）。NYダウは続伸して始まり、日本時間21日23時45分時点で前週末比171ドル高の49,745ドル。ニューヨーク外国為替市場の円相場は1ドル＝161円台後半（日本時間21日22時台）。",
-      "highlight": "羽田衝突事故の再発防止策、滑走路誤進入を知らせる自動音声警告が遅れ",
-      "articles": [
-        {
-          "title": "羽田衝突事故の再発防止策、滑走路誤進入を知らせる自動音声警告が遅れ　国交省「2026年度中に実施」",
-          "summary": "2024年1月に羽田空港で日本航空機と海上保安庁機が衝突した事故を受けた再発防止策のうち、滑走路への誤進入を管制官に知らせる警報機能の導入が遅れています。国土交通省は21日、有識者らによる対策検討委員会の会合を開き、画面表示や音で警告する仕組みに自動音声で知らせる機能を加える対策について、2026年度中に実施する方針を示しました。\n\n対象は管制官を支援する「滑走路占有監視支援機能」です。共同通信によると、当初は2025年度末の導入を目指して羽田や成田など主要7空港で試験運用していましたが、航空機の位置の誤検知や、実際にはいない航空機の情報が作られて不要な警告が出たため、検証を続けているということです。NHKは、遅れているのは誤進入が起きた場合に管制官が着陸のやり直しを指示するための警報機能だと伝えています。",
-          "sources": [
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://daily.co.jp/society/national/2026/12/21/0021159479.shtml"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95379"
-            }
-          ],
-          "publishedAt": "2026-12-21T22:01:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95379/20261221de95379_E0000298847_1_l.jpg",
-          "id": "2026-12-22-0239-01"
-        },
-        {
-          "title": "JOC、日本代表の「ファッションディレクター」に落合宏理氏　ロサンゼルス五輪の式典服を監修",
-          "summary": "日本オリンピック委員会（JOC）は、ファッションデザイナーの落合宏理氏を、新たに設けた「チームジャパン ファッションディレクター」に起用しました。2028年のロサンゼルス五輪に向けて、日本代表選手団の公式服装のうち主に式典服について、コンセプトの企画・立案やデザインへの助言・監修を担います。アスリート委員会や、ウエアのデザイン・製作を担う企業と連携し、チームジャパンの理念や選手の思いをウエアに反映させるとしています。\n\n落合氏は1977年生まれで、2007年にブランド「ファセッタズム（FACETASM）」を設立し、2016年に毎日ファッション大賞の大賞を受賞しました。リオデジャネイロ五輪閉会式の旗の引き継ぎ式典では衣装製作を担当しています。公式服装のコンセプトやデザインは、準備の進み具合に合わせて順次発表される予定です。",
-          "sources": [
-            {
-              "name": "WWDJAPAN",
-              "url": "https://www.wwdjapan.com/articles/2580340"
-            },
-            {
-              "name": "繊研新聞",
-              "url": "https://senken.co.jp/posts/joc-261221"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95378"
-            }
-          ],
-          "publishedAt": "2026-12-21T21:36:00+09:00",
-          "topics": [
-            "sports",
-            "culture"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95378/20261221de95378_E0000298810_1_l.jpg",
-          "id": "2026-12-22-0239-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0206",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T02:06:13+09:00",
-      "markets": "",
-      "highlight": "OpenAI、未公開のAIモデルを一部の企業・研究機関に提供　第一弾は「GPT-Ada」",
-      "articles": [
-        {
-          "id": "2026-12-22-0206-01",
-          "title": "OpenAI、未公開のAIモデルを一部の企業・研究機関に提供　第一弾は「GPT-Ada」",
-          "summary": "OpenAIは21日、一般公開していないAIモデルを一部の企業や研究機関に提供する「OpenAI Voyager」を発表しました。第一弾のモデルは「GPT-Ada」で、参加先には半導体大手AMDやゲーム会社のEpic Gamesが含まれます。\n\n同社は半導体設計やソフトウェアの最適化、ゲーム制作などでの試験例を公表しました。参加先がモデルを直接使う場合と、開発中のモデルを用いてOpenAIの研究者が実験を代行する場合があり、一般向けの提供時期は示していません。\n\n資料写真：サンフランシスコのOpenAIオフィス（Coolcaesar／CC BY 4.0、無加工）",
-          "publishedAt": "2026-12-21T22:54:00+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "OpenAI",
-              "url": "https://openai.com/index/voyager/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
-          "imageCredit": {
-            "author": "Coolcaesar",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
-            "caption": "サンフランシスコのOpenAIオフィス（資料写真、無加工）"
-          }
-        },
-        {
-          "id": "2026-12-22-0206-02",
-          "title": "アマゾン、外部AIアシスタント「Instinct」と提携　米国で商品候補を表示",
-          "summary": "米アマゾンは21日、個人向けAIアシスタント「Instinct」と提携し、米国でアマゾンの商品を候補として表示する機能を提供し始めました。利用者はiMessageやRCSでInstinctに相談すると、アマゾンの買い物支援機能「Alexa for Shopping」を通じて商品候補を受け取れます。\n\n候補を見るだけなら、アマゾンのアカウントをInstinctに連携する必要はありません。詳しい商品情報の確認や購入は、会話内のリンクからアマゾンのサイトやアプリに移って行います。",
-          "publishedAt": "2026-12-21T22:30:16+09:00",
-          "topics": [
-            "ai",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "アマゾン",
-              "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Amazon_Spheres_2018.jpg",
-          "imageCredit": {
-            "author": "Andy Li",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_Spheres_2018.jpg",
-            "caption": "シアトルのアマゾン本社敷地内にあるAmazon Spheres（2018年の資料写真）"
           }
         }
       ]
