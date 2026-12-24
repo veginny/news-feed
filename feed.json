@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T16:03:25+09:00",
+  "updatedAt": "2026-12-24T17:03:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -135,6 +135,162 @@
   ],
   "editions": [
     {
+      "id": "2026-12-24-1703",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T17:03:13+09:00",
+      "markets": "",
+      "highlight": "沖縄振興予算、2027年度は3178億円　前年度から531億円増",
+      "articles": [
+        {
+          "id": "2026-12-24-1703-01",
+          "title": "沖縄振興予算、2027年度は3178億円　前年度から531億円増",
+          "summary": "高市早苗首相は24日の沖縄政策協議会で、2027年度の沖縄振興予算に3178億円を確保したと沖縄県の古謝玄太知事に伝えました。2026年度当初予算の2647億円を531億円上回り、当初予算で3100億円台となるのは10年ぶりです。子どもの貧困対策や医療・バイオ産業の集積に向けた支援などを盛り込みます。\n\nまた、首相は同日の別の会合で、米軍普天間飛行場の返還期日を明確にするため米国政府との協議を始めたと説明しました。古謝知事は予算について謝意を示しました。",
+          "sources": [
+            {
+              "name": "琉球新報",
+              "url": "https://ryukyushimpo.jp/news/entry-5650650.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122400792&g=pol"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1178146"
+            }
+          ],
+          "publishedAt": "2026-12-24T15:36:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-24-1703-02",
+          "title": "メルカリモバイル、2027年6月末で終了　新規申し込みも停止",
+          "summary": "メルカリは24日、携帯電話通信サービス「メルカリモバイル」を2027年6月30日で終了すると発表しました。24日16時に新規申し込みの受け付けを打ち切りました。2025年3月に提供を始めたサービスで、データ通信量の売買などメルカリと連携した仕組みを設けていました。\n\n同社は市場環境の変化や利用状況を踏まえて終了を決めたと説明しています。利用者には2027年5月末までの他社への乗り換えを推奨し、サービス終了までの解約・転出手数料は免除するとしています。",
+          "sources": [
+            {
+              "name": "メルカリモバイル（公式）",
+              "url": "https://mobile.mercari.com/notice"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2167769.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T16:43:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-24-1703-03",
+          "title": "アップル子会社とマイクロソフト、気象予報の国内許可を取得　気象庁の指導受け",
+          "summary": "気象庁は24日、米アップルの子会社iTunesと米マイクロソフトが、日本で気象予報業務を行う許可を取得したと明らかにしました。両社がアプリなどで提供していた予報について、気象庁は無許可の予報業務に当たるとして指導していました。許可事業者の一覧には、マイクロソフトが第257号、iTunesが第258号として登録されています。\n\n気象庁によると、マイクロソフトは制度が設けられた1952年以降、外国法人として初の取得となります。同庁は無許可の予報が疑われる他の企業にも指導を行い、監視を強化しています。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15427582.html"
+            },
+            {
+              "name": "気象庁",
+              "url": "https://www.jma.go.jp/jma/kishou/minkan/minkan.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T14:18:00+09:00",
+          "topics": [
+            "tech",
+            "science"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/JMA_Toranomon_office_2020-11-24.jpg",
+          "imageCredit": {
+            "author": "Europeans1145",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg",
+            "caption": "資料写真：気象庁の虎ノ門庁舎（2020年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-1703-04",
+          "title": "総務省、NTTドコモに厳重注意　11月の5G通信障害3件で行政指導",
+          "summary": "総務省は24日、NTTドコモが11月に起こした5G SA方式の通信障害3件について、再発防止を求める文書で行政指導しました。11月5日の障害は約159万人、11日は約170万人、16日は約166万人にそれぞれ影響したと推計されています。通話やデータ通信などを利用できない、または利用しづらい状況が生じました。\n\nドコモは16日までに重大事故の報告書を総務省へ提出しました。総務省は携帯電話が社会の重要な通信基盤であることから、再発防止策を確実に実施するよう求めています。",
+          "sources": [
+            {
+              "name": "総務省",
+              "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban05_02000411.html"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15428029.html"
+            },
+            {
+              "name": "NTTドコモ",
+              "url": "https://www.docomo.ne.jp/info/news_release/2026/12/17_00.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T16:36:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-24-1703-05",
+          "title": "富山市の職員21人を書類送検　国勢調査の人口水増し、統計法違反容疑",
+          "summary": "富山市の藤井市長は24日の記者会見で、2025年の国勢調査を巡る人口水増し問題で、当時の企画調整課長ら職員21人が富山地検に書類送検されたと明らかにしました。県警は統計法違反の疑いで捜査しており、人口が2000人以上水増しされたとされています。\n\n総務省は市職員を氏名不詳のまま刑事告発していました。県警は10月に市役所を家宅捜索し、関係書類を押収して捜査を進めていました。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15428047.html"
+            },
+            {
+              "name": "チューリップテレビ（JNN）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182030?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-24T16:40:00+09:00",
+          "topics": [
+            "society",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Toyama_city_office.JPG",
+          "imageCredit": {
+            "author": "RESPITE",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyama_city_office.JPG",
+            "caption": "資料写真：富山市役所（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-1703-06",
+          "title": "名古屋の1億2000万円強盗事件、23歳の男を逮捕　車両法違反容疑",
+          "summary": "名古屋市東区で23日に現金約1億2000万円が奪われた強盗致傷事件に関連し、愛知県警が23歳の男を道路運送車両法違反の疑いで逮捕したことが24日、分かりました。男は盗難車を不正なナンバープレートで運転した疑いが持たれています。\n\n県警は同市内で22日に発生した別の強盗事件との関連も調べています。今回逮捕した男が強盗事件について事情を知っているとみて、捜査を進めています。",
+          "sources": [
+            {
+              "name": "CBCテレビ（JNN）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3181276?display=1"
+            },
+            {
+              "name": "東海テレビ（FNN）",
+              "url": "https://www.fnn.jp/articles/-/1178050"
+            }
+          ],
+          "publishedAt": "2026-12-24T14:40:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-1603",
       "edition": "update",
       "title": "ニュース更新",
@@ -168,7 +324,8 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otemachi_Place_West_Tower.jpg",
             "caption": "資料写真：NTTドコモビジネスが本社を置く大手町プレイス ウエストタワー（2023年、改変なし）"
-          }
+          },
+          "importance": 1
         },
         {
           "id": "2026-12-24-1603-02",
@@ -191,7 +348,8 @@
           "publishedAt": "2026-12-24T14:30:00+09:00",
           "topics": [
             "games"
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -229,7 +387,8 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:TMC_Headquarters_Building,_Toyota-cho_Toyota_2019.jpg",
             "caption": "資料写真：愛知県豊田市のトヨタ自動車本社（2019年、改変なし）"
-          }
+          },
+          "importance": 2
         },
         {
           "id": "2026-12-24-1506-02",
@@ -252,7 +411,8 @@
           "publishedAt": "2026-12-24T14:30:00+09:00",
           "topics": [
             "disaster"
-          ]
+          ],
+          "importance": 2
         },
         {
           "id": "2026-12-24-1506-03",
@@ -275,7 +435,8 @@
           "publishedAt": "2026-12-24T14:46:00+09:00",
           "topics": [
             "games"
-          ]
+          ],
+          "importance": 1
         }
       ]
     },
@@ -7412,81 +7573,6 @@
             "caption": "資料写真：北陸新幹線・金沢駅のホーム"
           },
           "id": "2026-12-21-1703-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1645",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T16:45:00+09:00",
-      "markets": "日経平均は3日続伸し、前週末比956円41銭高の6万1438円76銭で取引を終えました（TOPIXは65.31ポイント高の3909.69）。ドル円は午後3時時点で1ドル＝161円80銭前後でした（共同・ロイター）。",
-      "highlight": "山口・防府の国道2号トンネルでトラック火災、約60人が体調不良で34人搬送",
-      "articles": [
-        {
-          "title": "山口・防府の国道2号トンネルでトラック火災　約60人が体調不良、34人を搬送",
-          "summary": "21日午前9時35分ごろ、山口県防府市の国道2号「防府第3トンネル」（全長約1.8キロ）で、走行中のトラックから火が出たと運転手から110番通報がありました。火は約35分後に消し止められましたが、トンネル内にいた計約60人が体調不良を訴え、34人が病院に搬送されたと共同通信が報じました。NHKによると、前後を走っていた車の人なども体調不良を訴えています。\n\n共同通信によると、消防によるトリアージ（緊急度の判定）では、避難した62人のうち緊急性の高い「赤」が2人、それに次ぐ「黄」が3人で、残りは「緑」でした。症状の程度は分かっていません。県警は、東から西に向かっていた大型トラックが出口の約200メートル手前で燃えたとみて、原因を調べています。",
-          "sources": [
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/national/2026/12/21/0021158460.shtml"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95050"
-            }
-          ],
-          "publishedAt": "2026-12-21T14:02:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95050/20261221de95050_E0000295799_1_l.jpg",
-          "id": "2026-12-21-1645-01"
-        },
-        {
-          "title": "WHO、中国ウルムチでMERS感染3人・1人死亡と公表　中国では2015年以来、感染源は不明",
-          "summary": "世界保健機関（WHO）は日本時間21日までに、中国の新疆ウイグル自治区ウルムチで中東呼吸器症候群（MERS）の感染者3人が確認され、うち1人が死亡したとの報告を中国から受けたと発表しました。中国でMERS感染が報告されるのは2015年以来です。AFP通信によると、中国の国家疾病予防管理局が18日、検査で3人の感染を確認したとWHOに報告しました。\n\n3人はいずれも50歳を超え基礎疾患があり、死亡したのは79歳の女性で、ほかの2人（54歳の男性と83歳の女性）は入院しています。発症前14日間にウルムチ市外へ出ておらず、ラクダやラクダ由来の製品、MERS患者との接触も申告していないため、WHOは「現時点で感染源は特定されていない」としています。ニューズウィークによると、濃厚接触者124人を含む367人を追跡していますが、新たな感染者は見つかっておらず、米疾病対策センター（CDC）は米国民へのリスクは極めて低いとしています。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668404"
-            },
-            {
-              "name": "ニューズウィーク日本版",
-              "url": "https://www.newsweekjapan.jp/articles/-/343968"
-            }
-          ],
-          "publishedAt": "2026-12-21T15:32:00+09:00",
-          "topics": [
-            "health",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/3/1/1620wm/img_310ee25b6b4143ac731057959ac2a4d668739.jpg",
-          "id": "2026-12-21-1645-02"
-        },
-        {
-          "title": "仮釈放中の選挙人名簿登録めぐる訴え、最高裁が却下　刑期終了で「訴えの利益失われた」",
-          "summary": "仮釈放中に選挙人名簿に登録されなかった元受刑者の男性（40）が、高松市選挙管理委員会の決定の取り消しを求めた裁判で、最高裁第2小法廷は21日、裁判官3人全員一致で訴えを却下しました。男性は今年3月に刑期を終え、6月に名簿に登録されたため、訴えの利益が失われたと判断したと共同通信が報じました。\n\nこれにより、登録を認めた一審・高松地裁の判決は破棄されました。一審は、受刑者の選挙権を一律に制限する公職選挙法の規定を違憲としていました。共同通信によると、別の訴訟では最高裁大法廷が11月に、同じ制限を合憲と判断しています。",
-          "sources": [
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/national/2026/12/21/0021157983.shtml"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95088"
-            }
-          ],
-          "publishedAt": "2026-12-21T15:35:00+09:00",
-          "topics": [
-            "society",
-            "politics"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95088/20261221de95088_E0000295892_1_l.jpg",
-          "id": "2026-12-21-1645-03"
         }
       ]
     },
