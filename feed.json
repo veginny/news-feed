@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T03:00:33+09:00",
+  "updatedAt": "2026-12-25T04:05:32+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,45 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-0405",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T04:05:32+09:00",
+      "markets": "",
+      "highlight": "ISSの冷却装置修理、初回の船外活動を終了　ポンプ交換に向け追加作業へ",
+      "articles": [
+        {
+          "id": "2026-12-25-0405-01",
+          "title": "ISSの冷却装置修理、初回の船外活動を終了　ポンプ交換に向け追加作業へ",
+          "summary": "米航空宇宙局（NASA）は日本時間25日午前3時52分、国際宇宙ステーション（ISS）の故障した冷却装置を修理するための初回の船外活動が終了したと発表しました。米国のアニル・メノン飛行士とカナダのジョシュア・クトリク飛行士が6時間20分にわたり作業しました。冷却液配管4本のうち2本を取り外しましたが、一部の部品が固着していたため、ポンプ交換は完了しませんでした。\n\nISSでは21日に外部冷却系統の一つが停止し、別の系統で冷却を維持しています。NASAは残る作業に向け1回以上の追加船外活動を計画しており、実施日程を再検討しています。",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
+            },
+            {
+              "name": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+            }
+          ],
+          "publishedAt": "2026-12-25T03:52:02+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+          "imageCredit": {
+            "author": "NASA+",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+            "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
+          },
+          "storyId": "iss-cooling-system-repair"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-0300",
       "edition": "update",
@@ -7329,145 +7368,6 @@
       ]
     },
     {
-      "id": "2026-12-22-0404",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T04:04:38+09:00",
-      "markets": "",
-      "highlight": "Anthropic、Claudeの行動指針を改定　他のAIと協働する際のルールを追加",
-      "articles": [
-        {
-          "id": "2026-12-22-0404-01",
-          "title": "Anthropic、Claudeの行動指針を改定　他のAIと協働する際のルールを追加",
-          "summary": "米Anthropicは21日、AI「Claude」の行動指針「Claude’s constitution」の第2版を公開しました。Claudeが高い自律性を持って他のAIと作業する場面を想定し、判断や報告のルールをまとめた節を新設しました。自分や他のAIが許可の範囲を逸脱したと認識した場合は、求められていなくても関係する人間の監督者に報告するよう定めています。\n\n危険性の高い操作を許可なく進めず、必要な承認を求める一方、無断で社外に告発することは原則として認めません。同社はこの文書を一般提供する主要モデルの訓練に用いており、特定用途向けの一部モデルは適用対象外としています。\n\n資料写真：Anthropicが入居するサンフランシスコの建物、2020年撮影（HaeB、CC BY-SA 4.0、改変なし）。",
-          "sources": [
-            {
-              "name": "Anthropic（改定履歴）",
-              "url": "https://github.com/anthropics/claude-constitution/commit/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6"
-            },
-            {
-              "name": "Anthropic（行動指針）",
-              "url": "https://www.anthropic.com/constitution"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21/"
-            }
-          ],
-          "publishedAt": "2026-12-22T03:14:55+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
-          "imageCredit": {
-            "author": "HaeB",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
-            "caption": "資料写真：サンフランシスコのAnthropic入居ビル、2020年撮影（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-22-0404-02",
-          "title": "スペイン交通総局、サイバー攻撃で一部サービスを制限　アプリとオンライン手続きに影響",
-          "summary": "スペインの交通総局（DGT）は21日、サイバー攻撃を受け、一部のサービスが数日間制限される可能性があると明らかにしました。スペインの通信社エウロパ・プレスによると、交通総局はスマートフォン向けアプリ「miDGT」とオンライン窓口での手続きに影響が出ていると説明しました。総局はシステムと市民の情報を守るための措置を取り、政府のサイバーセキュリティ機関と連携しています。\n\nクリスマスの移動が増える時期に重なりますが、総局は安全性を確認できたサービスから順次再開する方針です。具体的な復旧時刻は示していません。",
-          "sources": [
-            {
-              "name": "エウロパ・プレス",
-              "url": "https://www.europapress.es/motor/sector-00644/noticia-dgt-sufre-ciberataque-podria-provocar-limitaciones-algunos-servicios-proximos-dias-20261221174315.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/spains-traffic-authority-says-services-affected-cybersecurity-incident-2026-12-21/"
-            }
-          ],
-          "publishedAt": "2026-12-22T00:47:00+09:00",
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_4.JPG",
-          "imageCredit": {
-            "author": "Zarateman",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_4.JPG",
-            "caption": "資料写真：マドリードのスペイン交通総局"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0304",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T03:04:04+09:00",
-      "markets": "",
-      "highlight": "イタリア当局、グーグルとマイクロソフトを調査　AIとゲームの利用制限を巡り",
-      "articles": [
-        {
-          "id": "2026-12-22-0304-01",
-          "title": "イタリア当局、グーグルとマイクロソフトを調査　AIとゲームの利用制限を巡り",
-          "summary": "イタリア競争・市場庁は21日、グーグルとマイクロソフトのデジタルサービスの契約変更を巡り、別々の調査を始めたと発表しました。グーグルについては、AIサービスの利用上限やプランごとの違いが十分に説明されていたかを調べます。利用上限の計算方法を、リクエストの処理に使った計算資源に応じる方式に変更した際、利用者への事前通知や解約の機会が十分だったかも焦点です。\n\nマイクロソフトについては、「Xbox Game Pass」でクラウドゲームの利用時間に上限を設けた変更が、消費者保護法に適合するかを調べます。ロイターによると、両社のイタリア法人は取材にすぐには回答しませんでした。\n\n資料写真：ローマのイタリア競争・市場庁が入る建物（Sergio D’Afflitto、CC BY-SA 4.0、改変なし）。",
-          "sources": [
-            {
-              "name": "イタリア競争・市場庁",
-              "url": "https://www.agcm.it/media/comunicati-stampa/2026/12/PS13224-PS13238"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/italy-competition-authority-opens-probes-into-google-microsoft-2026-12-21/"
-            }
-          ],
-          "publishedAt": "2026-12-22T02:21:22+09:00",
-          "topics": [
-            "ai",
-            "games"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Piazza_Verdi_Consob.jpg",
-          "imageCredit": {
-            "author": "Sergio D’Afflitto",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Verdi_Consob.jpg",
-            "caption": "資料写真：ローマのイタリア競争・市場庁が入る建物（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-22-0304-02",
-          "title": "EUと英国、EVの原産地規則に2年の経過措置　10％関税の適用を回避へ",
-          "summary": "欧州連合（EU）と英国は21日、両地域の間で取引される電気自動車（EV）と電池の原産地規則について、2028年末までの経過措置で合意しました。自動車メーカーはその間、2026年に作成したサプライヤーの申告書を使って取引できます。対策がなければ、2027年1月から厳しくなる原産地要件を満たさない車両に10％の関税がかかる見通しでした。\n\nEUと英国は2023年にも厳格化を延期しています。欧州自動車工業会は今回の措置を歓迎する一方、2029年には加盟メーカーの一部が関税の対象になる可能性が残るとしています。\n\n資料写真：英国で充電中の電気自動車（日産リーフ、Vauxford、CC BY-SA 4.0、改変なし）。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/retail-consumer/eu-britain-delay-ev-trade-rules-avoid-10-tariffs-2026-12-21/"
-            },
-            {
-              "name": "ガーディアン",
-              "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
-            }
-          ],
-          "publishedAt": "2026-12-21T23:27:05+09:00",
-          "topics": [
-            "mobility",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/2018_Nissan_Leaf_Tekna_%28Chraging%29.jpg",
-          "imageCredit": {
-            "author": "Vauxford",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Leaf_Tekna_(Chraging).jpg",
-            "caption": "資料写真：英国で充電中の日産リーフ（改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7669,6 +7569,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "iss-cooling-system-repair",
+      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
+      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。初回の船外活動ではポンプの取り外し準備を進めましたが部品の固着で交換に至らず、NASAは追加の船外活動の日程を再検討しています。",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+      "imageCredit": {
+        "author": "NASA+",
+        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
+      },
+      "articleCount": 1,
+      "updatedAt": "2026-12-25T03:52:02+09:00"
+    },
     {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
