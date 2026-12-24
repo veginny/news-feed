@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:01:19+09:00",
+  "updatedAt": "2026-12-25T07:04:49+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,86 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-0704",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T07:04:49+09:00",
+      "markets": "",
+      "highlight": "トランプ米大統領、対中半導体輸出規制法案に署名へ　拒否権を行使しない意向",
+      "articles": [
+        {
+          "id": "2026-12-25-0704-01",
+          "title": "トランプ米大統領、対中半導体輸出規制法案に署名へ　拒否権を行使しない意向",
+          "summary": "トランプ米大統領は24日、NBCニュースのインタビューで、中国向けの先端半導体の輸出規制を強化する法案に署名する意向を示しました。法案は21日に米議会を通過しており、大統領が署名すれば成立します。\n\n法案には、先端半導体の輸出管理を強化するとともに、同盟国にも中国向け半導体製造装置の輸出規制を米国と同等の水準にするよう求める措置が盛り込まれています。トランプ氏は半導体産業への影響を懸念していましたが、拒否権は行使しないと説明しました。中国側は法案が成立した場合には対抗措置を取ると表明しており、米中が24日に合意した貿易休戦延長への影響が注目されます。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122500093&g=int"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182775?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-25T05:02:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+          "imageCredit": {
+            "author": "Daniel Torok / White House",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+            "caption": "トランプ米大統領の公式肖像（2025年6月撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-25-0704-02",
+          "title": "米国の暴風雨、約25万契約で停電　東部で道路冠水、航空便の遅延は4800便超に",
+          "summary": "米国を襲った冬の暴風雨で、電力供給の状況を集計するPowerOutage.usによると、日本時間25日午前5時時点で約25万契約が停電しました。コネティカット州では4万4000件超、ニューヨーク州では約3万5000件の停電が発生しました。\n\n米東部では強風と大雨により道路の冠水や倒木が相次ぎ、コネティカット州の一部には鉄砲水警報が出されました。航空便追跡サービスFlightAwareによると、24日の米国国内便や米国発着便の遅延は4800便超、欠航は570便超に増えました。米国の気象当局は東部の各地に洪水関連の警報などを出しています。",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f"
+            }
+          ],
+          "publishedAt": "2026-12-25T06:22:33+09:00",
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-25-0704-03",
+          "title": "名古屋市で3日連続の強盗致傷事件　男女2人が負傷、警察が関連を捜査",
+          "summary": "名古屋市中区で24日夜、男女2人が複数の人物に襲われ、かばんを奪われる事件が発生しました。警察などによると、2人はいずれも負傷しましたが、命に別条はありません。奪われたかばんの中身は捜査中です。\n\n名古屋市では22日と23日にも強盗致傷事件が発生し、今回で3日連続となりました。愛知県警は逃走した人物らの行方を追うとともに、3件の事件の関連を調べています。",
+          "sources": [
+            {
+              "name": "CBCテレビ（JNN）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182771?display=1"
+            },
+            {
+              "name": "東海テレビ（FNN）",
+              "url": "https://www.fnn.jp/articles/-/1178526"
+            }
+          ],
+          "publishedAt": "2026-12-25T05:24:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-25-0501",
       "edition": "update",
@@ -7165,295 +7245,6 @@
             "license": "Public domain",
             "sourceUrl": "https://www.planetary.org/space-images/starship-prior-to-first-integrated-test-flight",
             "caption": "資料写真：2023年1月、初の飛行試験前のスターシップ"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0701",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T07:01:15+09:00",
-      "markets": "米国株（21日終値）：ダウ225.20ドル高、S&P500は0.7％高、ナスダック総合は0.5％高。",
-      "highlight": "米下院、AI向け半導体の輸出規制強化法案を可決　賛成331、反対ゼロ",
-      "articles": [
-        {
-          "id": "2026-12-22-0701-01",
-          "title": "米下院、AI向け半導体の輸出規制強化法案を可決　賛成331、反対ゼロ",
-          "publishedAt": "2026-12-22T06:35:04+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "politics"
-          ],
-          "importance": 2,
-          "summary": "米下院は21日、先端半導体の輸出規制を強化する法案を賛成331、反対ゼロで可決しました。上院も週末に異議なく可決しており、法案はトランプ大統領に送られます。\n\n法案は、中国などへの一部の先端半導体の輸出許可について、米政府に議会への事前通知を求めます。輸出した半導体の不正転用を防ぐ措置や、半導体製造装置の輸出規制を巡る同盟国との連携強化も盛り込みました。議会では、米エヌビディアの先端半導体が中国に渡った経緯を調べています。\n\n資料写真：米連邦議会議事堂（Architect of the Capitol、2012年）",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/us-house-representatives-approves-chips-export-control-legislation-2026-12-21/"
-            },
-            {
-              "name": "米政府出版局・法案原文",
-              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088es/xhtml/BILLS-119s6088es.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/East_Front_of_the_U.S._Capitol_at_Night_%288272450187%29.jpg",
-          "imageCredit": {
-            "author": "Architect of the Capitol",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:East_Front_of_the_U.S._Capitol_at_Night_(8272450187).jpg",
-            "caption": "資料写真：米連邦議会議事堂（2012年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-22-0701-02",
-          "title": "スペースX、スターシップ第16回試験で打ち上げ　第1段の回収に成功",
-          "publishedAt": "2026-12-22T06:14:31+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "summary": "米スペースXは現地時間21日、テキサス州から大型ロケット「スターシップ」の第16回飛行試験を実施しました。前日は地上設備の不具合で延期しましたが、今回は打ち上げ後に第1段を発射施設で回収しました。\n\n上段には衛星インターネット「スターリンク」用の衛星24基が搭載されています。同社は飛行を続ける上段についても、現地時間22日に回収を試みる予定です。同じ飛行で両方を回収できれば、スペースXにとって初めてです。\n\n資料写真：2025年10月の第11回飛行試験（撮影：Shujianyang、CC BY-SA 4.0、改変なし）",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/spacex-starship-elon-musk-rocket-74ddebe477905fd61b3e78effe7e0a41"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/"
-            },
-            {
-              "name": "Space.com",
-              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Starship_lifted_off_from_Starbase_during_flight_test_11.jpg",
-          "imageCredit": {
-            "author": "Shujianyang",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starship_lifted_off_from_Starbase_during_flight_test_11.jpg",
-            "caption": "資料写真：2025年10月のスターシップ第11回飛行試験（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-22-0701-03",
-          "title": "米S&P500が4日続伸、7,349.16　アルファベットやメタが上昇",
-          "publishedAt": "2026-12-22T06:00:00+09:00",
-          "topics": [
-            "stocks",
-            "us"
-          ],
-          "importance": 2,
-          "summary": "21日の米株式市場で、S&P500は前営業日比47.83ポイント高の7,349.16で取引を終え、4営業日続伸しました。ダウ工業株30種平均は225.20ドル高の4万9799.83ドル、ナスダック総合指数は129.10ポイント高の2万5017.28でした。\n\nアルファベットが2.7％、メタが1.4％上昇した一方、フィラデルフィア半導体株指数は0.7％下落しました。ナスダック100に組み入れられた初日のAnthropicは、前営業日比4.2％安で引けました。\n\n資料写真：ニューヨーク証券取引所（撮影：Ryan Schwark、CC0 1.0、改変なし）",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
-          "imageCredit": {
-            "author": "Ryan Schwark",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
-            "caption": "資料写真：ニューヨーク証券取引所（2024年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-22-0701-04",
-          "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　API価格は据え置き",
-          "publishedAt": "2026-12-22T04:00:00+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "summary": "米Anthropicは21日、生成AIの新モデル「Claude Opus 5.6」と「Claude Sonnet 5.6」の提供を始めました。同社によると、前世代よりコーディングや業務での性能が向上し、Opus 5.6は大規模なコードの点検など時間のかかる作業、Sonnet 5.6は日常の開発や文書作成を想定しています。\n\nAPIの入出力単価は前世代と同じで、Sonnet 5.6はClaudeアプリの無料プランでも使えます。同社は新モデルで悪用防止策を強化しており、当初は問題のない依頼も一部拒否される可能性があると説明しています。\n\n資料写真：サンフランシスコのAnthropic入居ビル（撮影：HaeB、CC BY-SA 4.0、改変なし）",
-          "sources": [
-            {
-              "name": "Anthropic",
-              "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/"
-            },
-            {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
-          "imageCredit": {
-            "author": "HaeB",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
-            "caption": "資料写真：サンフランシスコのAnthropic入居ビル、2020年撮影（改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T06:40:00+09:00",
-      "markets": "NYダウは21日、4営業日続伸し、前週末比225.20ドル高の4万9799.83ドルで取引を終えました（共同）。ドル円は22日午前6時時点で1ドル＝161円72〜73銭です（共同）。",
-      "highlight": "国連安保理、ポラード事務次長を暫定事務総長に推薦　1月から2カ月",
-      "articles": [
-        {
-          "title": "国連安保理、ポラード事務次長を暫定事務総長に推薦　1月から2カ月、全会一致",
-          "summary": "国連安全保障理事会は12月21日（日本時間22日）、グテレス事務総長の後任を選べなかったため、キャサリン・ポラード事務次長（管理戦略・政策・コンプライアンス担当）を暫定の事務総長として国連総会に推薦する決議を全会一致で採択しました。任期は2027年1月1日から2月28日までの2カ月です。AP通信によると、安保理が任期内に次の事務総長を選べなかったのは1961年以来です。\n\nポラード氏はガイアナ出身の66歳で、1989年から国連で財務や人事、組織運営に携わり、現在は国連の予算を担当しています。総会で任命されれば、暫定とはいえ国連の81年の歴史で初めての女性トップになります。決議は、ポラード氏を正式な次期事務総長の候補としては扱わないと定めています。グテレス氏は12月31日に10年の任期を終え、今後は193カ国が加盟する総会での承認が焦点です。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071373"
-            },
-            {
-              "name": "Arab News（AP）",
-              "url": "https://www.arabnews.com/world/security-council-recommends-senior-un-official-catherine-pollard-as-caretaker-secretary-general-3017332"
-            }
-          ],
-          "publishedAt": "2026-12-22T06:18:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797887846678-13ce9f107e8edf0d.jpg",
-          "id": "2026-12-22-0640-01"
-        },
-        {
-          "title": "ベイルート港爆発の捜査、元軍司令官ら9人逮捕　ディアブ元首相に逮捕状",
-          "summary": "レバノンの首都ベイルートの港で2020年8月に起きた大規模爆発を巡り、司法当局は12月21日、元軍司令官のジャン・カフワジ氏や、元総合治安総局長のアッバス・イブラヒム氏ら元軍・情報機関幹部9人を逮捕しました。共同通信（AP通信の報道を引用）とアラブ・ニュースが伝えました。イブラヒム氏は健康上の理由で聴取に応じず、治療を受けていた病院で拘束されました。\n\n捜査を担うビタル判事は、米国に滞在中とされるディアブ元首相にも欠席のまま逮捕状を出しました。アラブ・ニュースによると、判事は同日、被告を起訴して司法評議会での審理に付すことも決め、遺族の弁護士は「歴史的な日だ」と述べました。サラーム首相はXで捜査の進展を歓迎し、「正義を犠牲にする妥協はしない」と表明しました。爆発は港の倉庫に長年保管されていた大量の硝酸アンモニウムが原因で、200人以上が死亡しました。捜査は政治的な圧力で長く停滞していました。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071370"
-            },
-            {
-              "name": "Arab News",
-              "url": "https://www.arabnews.com/middle-east/lebanese-judge-issues-long-awaited-indictment-over-2020-port-blast-3017251"
-            }
-          ],
-          "publishedAt": "2026-12-22T05:47:00+09:00",
-          "topics": [
-            "society",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797866076180-990152b5df50dd9a.JPG",
-          "id": "2026-12-22-0640-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0603",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T06:03:00+09:00",
-      "markets": "",
-      "highlight": "Earendil、AIエージェントの共同作業ツール「Pi Roam」を公開　2500万ドルを調達",
-      "articles": [
-        {
-          "id": "2026-12-22-0603-01",
-          "title": "Earendil、AIエージェントの共同作業ツール「Pi Roam」を公開　2500万ドルを調達",
-          "summary": "オーストリア・ウィーンに拠点を置くEarendilは21日、複数の利用者がAIエージェントを作成・共有・実行できる「Pi Roam」の公開アルファ版を提供し始めました。オープンソースで、利用者が管理する機器で動かしながら、インターネット経由で共同作業ができます。\n\n同社は、Union Square Ventures、Accel、Baldertonが主導するシードラウンドで2500万ドルを調達したと発表しました。TechCrunchによると、調達資金はチームの拡大と、オープンソースのソフトウェアを軸にした事業づくりに充てます。\n\n資料写真：共同創業者のアルミン・ロナッハー氏（撮影：Tim Lossen、CC BY 2.0、改変なし）",
-          "publishedAt": "2026-12-22T02:00:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "startups"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Earendil",
-              "url": "https://earendil.com/posts/announcing-roam-and-seed/"
-            },
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Armin_Ronacher.jpg",
-          "imageCredit": {
-            "author": "Tim Lossen",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Armin_Ronacher.jpg",
-            "caption": "資料写真：アルミン・ロナッハー氏（2010年、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0504",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T05:04:13+09:00",
-      "markets": "",
-      "highlight": "米アドバンストMD、医療ソフトの復旧開始を延期　電子カルテや患者窓口の停止続く",
-      "articles": [
-        {
-          "id": "2026-12-22-0504-01",
-          "title": "米アドバンストMD、医療ソフトの復旧開始を延期　電子カルテや患者窓口の停止続く",
-          "summary": "米医療ソフト会社アドバンストMDは21日、停止中のサービスを同日正午ごろ（日本時間22日午前4時ごろ）から段階的に再開する計画を延期しました。安全に復旧させるための作業が想定より長引いているとし、新たな再開時刻は示していません。同社は今回の延期について、新たな侵入ではなく予防的な安全対策によるものだと説明しています。\n\n同社は17日から電子カルテ、患者向けポータル、診療予約などのサービスを停止しています。最初の段階ではこれらの機能の一部を再開する計画で、同社は復旧時期や利用できる機能が分かり次第、改めて知らせるとしています。",
-          "sources": [
-            {
-              "name": "AdvancedMD（稼働状況）",
-              "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
-            },
-            {
-              "name": "Gridinsoft",
-              "url": "https://blog.gridinsoft.com/advancedmd-outage-security-incident/"
-            }
-          ],
-          "publishedAt": "2026-12-22T02:43:03+09:00",
-          "topics": [
-            "tech",
-            "health"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-22-0504-02",
-          "title": "米国の転職希望年収、平均9万ドルで調査開始以来最高　NY連銀11月調査",
-          "summary": "米ニューヨーク連邦準備銀行が21日に公表した11月の労働市場調査では、転職を受け入れる最低年収の回答が平均9万16ドルでした。前回7月の8万8387ドルから増え、2014年の調査開始以来で最も高くなりました。一方、回答者が実際に提示されると見込む平均年収は、7万4133ドルから7万3385ドルに下がりました。\n\n過去4週間に仕事を探した人の割合は、24.9％から27.1％に上昇しました。賃金以外の福利厚生と昇進機会に対する満足度は、いずれも調査開始以来の最低水準でした。\n\n資料写真：ニューヨーク連邦準備銀行の建物（Beyond My Ken、CC BY-SA 4.0、改変なし）。",
-          "sources": [
-            {
-              "name": "ニューヨーク連邦準備銀行",
-              "url": "https://www.newyorkfed.org/microeconomics/sce/labor"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/markets/wealth/ny-fed-survey-finds-wage-needed-accept-new-job-record-high-2026-12-21/"
-            }
-          ],
-          "publishedAt": "2026-12-22T01:00:00+09:00",
-          "topics": [
-            "us",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/2013_Federal_Reserve_Bank_of_New_York_from_William_Street_top.jpg",
-          "imageCredit": {
-            "author": "Beyond My Ken",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Federal_Reserve_Bank_of_New_York_from_William_Street_top.jpg",
-            "caption": "資料写真：ニューヨーク連邦準備銀行（改変なし）"
           }
         }
       ]
