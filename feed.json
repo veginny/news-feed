@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T08:41:54+09:00",
+  "updatedAt": "2026-12-24T09:05:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,103 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-0905",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T09:05:33+09:00",
+      "markets": "",
+      "highlight": "米国、2018年以来の包括的農業法が成立　1.4兆ドル規模、エタノール燃料拡大へ",
+      "articles": [
+        {
+          "id": "2026-12-24-0905-01",
+          "title": "米国、2018年以来の包括的農業法が成立　1.4兆ドル規模、エタノール燃料拡大へ",
+          "summary": "トランプ米大統領は23日（日本時間24日朝）、農業政策と食料支援の枠組みを定める5年間の農業法に署名しました。包括的な農業法の成立は2018年以来で、事業規模は今後10年間で約1兆4000億ドルと見込まれます。農産物の価格下落に備える制度や農業融資の上限を拡充し、エタノールを15％混合したガソリンの通年販売も認めます。\n\n低所得者向け食料支援制度（SNAP）の給付費用を州が一部負担する時期は、2029年10月まで延期されます。法案は米上下両院で超党派の賛成を得て可決されており、新たな枠組みは2031会計年度までの政策を定めます。",
+          "publishedAt": "2026-12-24T07:04:31+09:00",
+          "topics": [
+            "us",
+            "politics",
+            "energy"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "米ホワイトハウス",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/20200429-FPAC-Planting-011_Agriculture_in_the_United_States.jpg",
+          "imageCredit": {
+            "author": "Preston Keres / USDA",
+            "license": "Public Domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20200429-FPAC-Planting-011_Agriculture_in_the_United_States.jpg",
+            "caption": "米メリーランド州のトウモロコシ作付け（2020年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-24-0905-02",
+          "title": "11月の企業向けサービス価格、前年比3.7％上昇　伸びは前月から鈍化",
+          "summary": "日銀が24日午前8時50分に発表した11月の企業向けサービス価格指数（速報）は前年同月比3.7％上昇しました。10月の4.2％から伸び率は0.5ポイント縮小し、2020年を100とする指数は116.8でした。海運を含む運輸・郵便の上昇率が前月の9.4％から7.2％に下がったことなどが影響しました。\n\n一方、国際運輸を除く総平均の上昇率は前月と同じ3.2％でした。情報通信では受託ソフトウェア開発などの価格上昇率が拡大し、全体の上昇率を押し上げました。",
+          "publishedAt": "2026-12-24T08:50:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "日本銀行",
+              "url": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf"
+            },
+            {
+              "name": "みんかぶFX",
+              "url": "https://fx.minkabu.jp/indicators/JP-CSPI"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
+          "imageCredit": {
+            "author": "Fg2",
+            "license": "Public Domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
+            "caption": "日本銀行本店（資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-24-0905-03",
+          "title": "ゲーム「LEGO インクレディブル」、ダウンロード販売が終了　Steamなどで予告なく",
+          "summary": "2018年に発売されたゲーム「LEGO インクレディブル」が、Steamなどのデジタル配信ストアで新規購入できなくなりました。Steamの作品ページには販売を終了した旨の告知が掲載されています。Nintendo Switch向けのダウンロード販売も終了したとゲーム専門メディアが報じています。\n\n既に購入済みのユーザーは引き続きダウンロードして遊べるとされています。発売元のワーナー・ブラザースは販売終了の理由を明らかにしていません。",
+          "publishedAt": "2026-12-24T06:37:58+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "Steam",
+              "url": "https://store.steampowered.com/app/818320/LEGO_The_Incredibles/"
+            },
+            {
+              "name": "Nintendo Everything",
+              "url": "https://nintendoeverything.com/lego-the-incredibles-has-been-delisted-including-on-nintendo-switch/"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0841",
       "edition": "update",
