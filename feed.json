@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T18:04:42+09:00",
+  "updatedAt": "2026-12-24T19:03:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,187 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1903",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T19:03:18+09:00",
+      "markets": "",
+      "highlight": "民主改革の会、年内に事実上解党へ　所属18議員のうち14人が離党届",
+      "articles": [
+        {
+          "id": "2026-12-24-1903-01",
+          "title": "民主改革の会、年内に事実上解党へ　所属18議員のうち14人が離党届",
+          "summary": "民主改革の会の小川淳也代表は24日、年内に党を事実上解党する方針を表明しました。前日に所属議員の今後の所属について個々の判断に委ねた結果、18人のうち14人から離党届が提出されました。党に残る議員が政党要件の5人を下回り、運営が難しくなったと判断しました。\n\n同党は中道改革連合の分裂に伴い、9月に結成されました。小川氏は、現時点では8人が立憲民主党に復党し、1人が自由党に入党、残る9人は自身も含め無所属となる見通しを示しています。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182172?display=1"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122400909&g=pol"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15428703.html"
+            }
+          ],
+          "publishedAt": "2026-12-24T17:23:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Junya_Ogawa_20250703_1.jpg",
+          "imageCredit": {
+            "author": "石垣のりこ事務所",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junya_Ogawa_20250703_1.jpg",
+            "caption": "資料写真：立憲民主党所属時の小川淳也氏（2025年7月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-1903-02",
+          "title": "米国、ロシア・ウクライナ停戦の監視を開始　双方の代表も参加とウクライナ側",
+          "summary": "ウクライナの与党幹部で和平交渉に関わるダビド・アラハミヤ氏は24日、米国がクリスマス停戦の順守を監視する仕組みを稼働させたと明らかにしました。米欧州軍司令部に設けられた仕組みにはウクライナとロシア双方の代表者が参加し、米国側が状況を監視して報告書を作成すると説明しました。\n\n両国は米国の仲介でクリスマス、年末年始、ロシア正教会のクリスマスに合わせた3回の一時停戦に合意しています。ウクライナのゼレンスキー大統領は、これらを途切れない連続した停戦とするよう提案しています。",
+          "sources": [
+            {
+              "name": "ウクルインフォルム",
+              "url": "https://www.ukrinform.jp/rubric-ato/4198497-mi-guokurisumasu-ting-zhanno-jian-shimekanizumuwo-shi-dong.html"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15428498.html"
+            },
+            {
+              "name": "KTWB（ロイター）",
+              "url": "https://ktwb.com/2026/12/24/us-to-monitor-christmas-ceasefire-in-ukraine-kyiv-says/"
+            }
+          ],
+          "publishedAt": "2026-12-24T16:51:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security",
+            "us"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-24-1903-03",
+          "title": "ゴールドマン・サックス、韓国の地図アプリ大手TMAPを買収へ　6000億ウォン",
+          "summary": "韓国のナビゲーションサービス大手TMAP Mobilityは24日、米ゴールドマン・サックスが約6000億ウォンで株式の81.5％を取得する予定だと明らかにしました。従来の筆頭株主SKスクエアは株式の10％を引き続き保有し、取引後は第2位の株主となる見通しです。\n\nTMAPは韓国で月間利用者数が最も多いナビゲーションサービスを運営しています。同社は海外自動車メーカーとの提携強化や、AIを活用した車載ナビゲーション事業の国際展開を進める方針です。筆頭株主の変更後も、利用者の情報については韓国の関連法令に従うと説明しました。",
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261224007400320"
+            },
+            {
+              "name": "ニュースピム",
+              "url": "https://newspim.com/news/view/20261224000957"
+            },
+            {
+              "name": "KFGO（ロイター）",
+              "url": "https://kfgo.com/2026/12/24/goldman-sachs-to-take-control-of-south-koreas-tmap-mobility-in-449-million-deal/"
+            }
+          ],
+          "publishedAt": "2026-12-24T16:36:00+09:00",
+          "topics": [
+            "mobility",
+            "ai"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Goldman_Sachs_%2855312935052%29.jpg",
+          "imageCredit": {
+            "author": "Ajay Suresh",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldman_Sachs_(55312935052).jpg",
+            "caption": "資料写真：米ニューヨークのゴールドマン・サックス本社（2026年5月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-1903-04",
+          "title": "26日から27日にかけ大雪のおそれ　東北・近畿は24時間で最大70センチ予想",
+          "summary": "気象庁は24日夕方、25日から27日ごろにかけて日本海側を中心に大雪となるとして、交通障害に注意・警戒を呼びかけました。26日に警報級の大雪となる可能性があるのは18道府県で、北海道石狩地方では可能性の評価が「中」から「高」に引き上げられました。25日午後6時からの24時間降雪量は、多いところで東北と近畿地方が70センチ、北海道、北陸、中国地方が50センチと予想されています。\n\n普段は雪の少ない太平洋側でも大雪となる可能性があります。年末年始の移動時期と重なるため、気象庁は着雪やなだれ、積雪や路面凍結による交通への影響に注意するよう求めています。",
+          "sources": [
+            {
+              "name": "南日本放送（JNN）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3181865?display=1"
+            },
+            {
+              "name": "長野放送（FNN）",
+              "url": "https://www.fnn.jp/articles/-/1178203"
+            }
+          ],
+          "publishedAt": "2026-12-24T17:58:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-24-1903-05",
+          "title": "住友生命、一時払い終身保険の予定利率を2.75％へ　28年ぶりの水準",
+          "summary": "住友生命保険は24日、一時払い終身保険の予定利率を2027年1月1日の契約分から2.25％から2.75％に引き上げると発表しました。1998年7月以来の水準で、2026年7月の改定と合わせて1年間で1ポイントの引き上げとなります。同社によると、年間1ポイントの引き上げは1983年の商品発売以来初めてです。\n\n予定利率が上がることで、同じ死亡保障を受けるために必要な保険料が減ります。60歳が1000万円の保障に加入する例では、男性は約57万円、女性は約63万円の保険料引き下げとなるとしています。",
+          "sources": [
+            {
+              "name": "住友生命",
+              "url": "https://www.sumitomolife.co.jp/news/detail/newsrelease_261224.html"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182335?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-24T17:50:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Sumitomo_Life_Headquarters_Building.jpg",
+          "imageCredit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sumitomo_Life_Headquarters_Building.jpg",
+            "caption": "資料写真：住友生命本社ビル（2020年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-1903-06",
+          "title": "ジブリパーク、「風の谷のナウシカ」の新施設基本合意　2030年度以降の開園へ",
+          "summary": "愛知県は24日、長久手市のジブリパークに「風の谷のナウシカ」を題材とした屋内施設を整備する基本構想を公表し、スタジオジブリ、ジブリパーク社と基本合意書を締結したと発表しました。作品を象徴する腐海の森や、全長約30メートルの王蟲の抜け殻、高さ約12メートルの巨神兵などを表現します。屋内には原作漫画や映画の資料を展示し、別棟のカフェも整備する計画です。\n\n候補地は愛・地球博記念公園の西口広場周辺です。2027年度に実施設計を進め、2028年度以降に順次工事に着手し、2030年度以降の開園を見込んでいます。",
+          "sources": [
+            {
+              "name": "愛知県",
+              "url": "https://www.pref.aichi.jp/press-release/3rd-term20261224.html"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2167768.html"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://kumanichi.com/articles/2072602"
+            }
+          ],
+          "publishedAt": "2026-12-24T16:47:00+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Elevator_Tower_in_Hill_of_Youth_of_Ghibli_Park_-_7.jpg",
+          "imageCredit": {
+            "author": "Kyu3a",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elevator_Tower_in_Hill_of_Youth_of_Ghibli_Park_-_7.jpg",
+            "caption": "資料写真：既存のジブリパーク「青春の丘」のエレベーター塔（2023年、改変なし。新施設ではありません）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-24-1804",
       "edition": "update",
@@ -7454,118 +7635,6 @@
             }
           ],
           "id": "2026-12-21-2004-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1903",
-      "edition": "update",
-      "title": "速報",
-      "publishedAt": "2026-12-21T19:03:06+09:00",
-      "markets": "",
-      "highlight": "三井住友信託銀行、年金などの情報流出の可能性　850件でカード暗証番号も",
-      "articles": [
-        {
-          "title": "三井住友信託銀行、年金などの情報流出の可能性　850件でカード暗証番号も",
-          "summary": "三井住友信託銀行は12月21日、確定拠出年金の残高確認などに使う「三井住友信託ライフガイド」と関連システムが不正アクセスを受け、顧客情報の一部が外部に漏れた可能性があると発表しました。調査対象は確定拠出年金関連で約360万件、積立貯蓄関連で約17万件です。積立貯蓄関連のうち850件は、キャッシュカードの暗証番号も第三者に閲覧されたおそれがあります。\n\n同行によると、公表時点で資産への被害や情報の不正利用は確認されていません。ライフガイドは停止しており、復旧時期は未定です。同行は該当する口座に不正利用対策を講じ、対象者に個別に連絡します。",
-          "topics": [
-            "tech",
-            "society"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "publishedAt": "2026-12-21T18:25:00+09:00",
-          "sources": [
-            {
-              "name": "三井住友信託銀行",
-              "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2071246"
-            }
-          ],
-          "id": "2026-12-21-1903-01"
-        },
-        {
-          "title": "農水省、荒廃農地を減らす新制度へ　管理が不十分なら固定資産税の引き上げ案",
-          "summary": "農林水産省は、農地の荒廃を防ぐため、管理が不十分な所有者に勧告や増税を行う制度を設ける方針です。共同通信によると、市区町村の農業委員会が不適切な管理だと勧告した場合、固定資産税が約1.8倍になる案で、農水省は2027年の通常国会に関連法の改正案を提出する考えです。\n\n武部新農相は18日の会見で、税制措置のほか、相続前から管理を任せられる民事信託の活用も検討していると説明しました。相続をきっかけに使われなくなる農地を減らし、担い手への集約を進める狙いです。",
-          "topics": [
-            "politics",
-            "real_estate"
-          ],
-          "importance": 2,
-          "publishedAt": "2026-12-21T17:39:00+09:00",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2071210"
-            },
-            {
-              "name": "農林水産省",
-              "url": "https://www.maff.go.jp/j/press-conf/261218.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rice_sakura.jpg",
-          "imageCredit": {
-            "author": "Annabartnik",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rice_sakura.jpg",
-            "caption": "資料写真：栃木県さくら市の水田"
-          },
-          "id": "2026-12-21-1903-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1840",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T18:40:00+09:00",
-      "markets": "日経平均の終値は前週末比956円41銭高の6万1438円76銭でした。東京外国為替市場の円相場は午後5時時点で1ドル＝161円73〜75銭と、前週末比60銭の円安・ドル高でした（共同通信）。",
-      "highlight": "天皇ご一家の私的経費「内廷費」、約30年ぶりに引き上げ",
-      "articles": [
-        {
-          "title": "天皇ご一家の私的経費「内廷費」、約30年ぶりに引き上げ　皇室経済会議で決定",
-          "summary": "21日に宮内庁で開かれた皇室経済会議で、天皇ご一家と上皇ご夫妻の私的経費に充てる「内廷費」を引き上げることが決まりました。共同通信によると、増額は1100万円（約3％）で年額3億3500万円となり、今年4月にさかのぼって適用されます。内廷費の改定は1996年度以来、約30年ぶりです。\n\nほかの皇族に支給される「皇族費」も、算定の基準額を100万円増やして年額3150万円にします。NHKによると、物価や人件費の高騰を受けた措置です。宮内庁は2025年にも引き上げを検討しましたが見送り、今回は実質賃金の上昇などを踏まえて提案しました。今後は人事院勧告に基づく公務員給与の増減率をもとに毎年度改定する方式に改め、政府は来年の通常国会に皇室経済法施行法の改正案を提出する予定です。",
-          "sources": [
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/main/2026/12/21/0021158622.shtml"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95220"
-            }
-          ],
-          "publishedAt": "2026-12-21T18:15:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95220/20261221de95220_E0000296212_1_l.jpg",
-          "id": "2026-12-21-1840-01"
-        },
-        {
-          "title": "教員の性暴力などによる処分、過去最多の321人　18歳未満への行為も最多の168人",
-          "summary": "文部科学省の調査で、2025年度に性犯罪・性暴力やセクハラで懲戒処分などを受けた公立学校の教員が321人となり、過去最多だったことが分かりました。前年度から40人増えました。このうち18歳未満を相手にした行為による処分は168人で、34人増えてこちらも最多でした。\n\n共同通信によると、男性が313人、女性が8人で、懲戒免職が197人、停職が49人、減給が26人などでした。学校種別では小学校80人、中学校107人、高校102人です。児童生徒への行為では性交が42人、盗撮・のぞきと体に触る行為がそれぞれ36人、キスが29人でした。1人を除き、過去に性的な問題での処分歴はありませんでした。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95107"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/main/2026/12/21/0021158802.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-21T17:00:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95107/20261221de95107_E0000295978_1_l.jpg",
-          "id": "2026-12-21-1840-02"
         }
       ]
     },
