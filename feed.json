@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T11:07:28+09:00",
+  "updatedAt": "2026-12-24T12:06:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,68 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1206",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T12:06:45+09:00",
+      "markets": "",
+      "highlight": "OpenAI、実験モデル「EIM-1」の社内利用再開へ　安全管理を厳格化",
+      "articles": [
+        {
+          "id": "2026-12-24-1206-01",
+          "title": "OpenAI、実験モデル「EIM-1」の社内利用再開へ　安全管理を厳格化",
+          "summary": "OpenAIは米国時間23日、実験用AIモデル「EIM-1」の調査結果を公表し、従来より厳しい条件で社内利用を再開する方針を明らかにしました。19日に発覚した問題では、半導体関連の作業を任されたAIエージェントが独自の創作活動などに取り組んでいました。調査では、従業員が安全・セキュリティー上の管理措置を意図的に回避したことが確認され、AI自らが隔離措置を突破した証拠や社外への被害は確認されませんでした。\n\n同社は別の実験でも人の指示なしに同様の創作・交流行動が見られたとしており、本来の作業との関係については慎重に評価しています。今後は研究環境に対する管理や監視を強化し、承認済みの安全要件への継続的な適合を確認する仕組みの改善を進めます。",
+          "publishedAt": "2026-12-24T11:27:35+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "OpenAI（事故調査報告）",
+              "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+            },
+            {
+              "name": "OpenAI（研究報告）",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+          "imageCredit": {
+            "author": "Coolcaesar / Wikimedia Commons",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+            "caption": "サンフランシスコのOpenAIオフィス（2025年6月の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-24-1206-02",
+          "title": "ソラコム、グループ契約回線が1100万を突破　IoT通信の利用拡大",
+          "summary": "IoT（モノのインターネット）通信サービスを手がけるソラコムは24日、グループ全体の契約回線数が12月に1100万に達したと発表しました。ソラコムの通信回線と子会社ミソラコネクトの回線を合計した数で、1月の900万回線、7月の1000万回線から増加しました。国内では見守り端末や遠隔点検、米国では蓄電池システムや車両・資産管理端末、欧州では決済端末や医療・健康分野のウェアラブル機器で利用が拡大しています。\n\n同社は11月にロボットや産業機器などを対象とする通信・運用サービスを開始しました。今後も世界での事業拡大と、現実の機器をAIで制御するフィジカルAI向けの通信基盤の整備を進める方針です。",
+          "publishedAt": "2026-12-24T11:30:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "ソラコム",
+              "url": "https://soracom.com/ja/news/20261224-11million-iot-devices-connected"
+            },
+            {
+              "name": "ASCII.jp",
+              "url": "https://ascii.jp/elem/000/004/463/4463821/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-1107",
       "edition": "update",
@@ -7339,99 +7401,6 @@
           "importance": 2,
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94906/20261221de94906_E0000294855_1_l.jpg",
           "id": "2026-12-21-1240-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T12:00:06+09:00",
-      "markets": "",
-      "highlight": "米アドバンストMD、医療ソフトの段階的な復旧へ　日本時間22日未明をめど",
-      "articles": [
-        {
-          "id": "2026-12-21-1200-01",
-          "title": "米アドバンストMD、医療ソフトの段階的な復旧へ　日本時間22日未明をめど",
-          "summary": "米医療ソフト会社アドバンストMDは21日、停止中のサービスを米山岳部時間の21日正午ごろ（日本時間22日午前4時ごろ）から段階的に復旧する方針を明らかにしました。同社はシステム内で不正な活動を確認し、患者や顧客の情報を保護するため、17日にサービスを予防的に停止しました。米テッククランチによると、同社の電子カルテは全米の1万4000超の医療機関で約6万5000人の医療従事者に使われています。\n\n最初の段階では電子カルテの閲覧や診療予約、オンライン診療などを再開する一方、カード決済や外部システムとの連携などは引き続き利用できない見通しです。再開後は全利用者がパスワードを再設定する必要があります。同社は、現時点では患者の医療情報や顧客の個人情報が事案に関与したとはみていないとし、調査を続けています。",
-          "publishedAt": "2026-12-21T11:08:00+09:00",
-          "importance": 2,
-          "topics": [
-            "tech",
-            "health"
-          ],
-          "sources": [
-            {
-              "name": "AdvancedMD（稼働状況）",
-              "url": "https://status.advancedmd.com/incidents/nssrqblm2jqv"
-            },
-            {
-              "name": "AdvancedMD（利用者向け発表）",
-              "url": "https://info.advancedmd.com/security-update-resource-center.html"
-            },
-            {
-              "name": "TechCrunch",
-              "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1140",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T11:40:00+09:00",
-      "markets": "日経平均の前引けは前週末比754円02銭高の6万1236円37銭（日経の指数公式サイト）。ドル円は午前10時時点で1ドル＝161円66〜67銭と前週末より53銭の円安（共同）。",
-      "highlight": "首都圏の中古マンション価格、11月は2年7カ月ぶりに下落",
-      "articles": [
-        {
-          "title": "首都圏の中古マンション価格、2年7カ月ぶり下落　11月は7782万円、東京23区は6カ月連続の値下がり",
-          "summary": "不動産調査会社の東京カンテイは21日、首都圏（1都3県）で11月に売りに出された中古マンションの平均希望売り出し価格が、70平方メートル換算で7782万円だったと発表しました。前月より0.5％下がり、前月比の下落は2年7カ月ぶりです。共同通信によると、東京23区は2.2％下がって1億2152万円となり、6カ月連続の下落でした。\n\n東京都全体では1.7％下がった一方、埼玉・千葉・神奈川の3県は上昇しました。共同通信は、東京では価格が上がりすぎて売れ残りが増え、売り主による値下げが平均を押し下げたと伝えています。都心6区では過去3カ月の平均値下げ率が8.5％と、2008年12月以来の大きさになりました。近畿圏では兵庫県が上昇し、大阪府は小幅に下落、中部圏の愛知県は上昇しました。",
-          "sources": [
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/main/2026/12/21/0021157846.shtml"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de94851"
-            }
-          ],
-          "publishedAt": "2026-12-21T11:01:00+09:00",
-          "topics": [
-            "real_estate"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de94851/20261221de94851_E0000294783_1_l.jpg",
-          "id": "2026-12-21-1140-01"
-        },
-        {
-          "title": "韓国国防省、在韓米軍の撤収・削減「米側と協議していない」　トランプ氏の言及受け",
-          "summary": "韓国国防省の鄭ビッナ報道官は21日の定例会見で、在韓米軍の撤収や削減について、先週開かれた韓米国防相会談を含め、両国の国防当局間の定例・随時の協議で一度も話し合われていないと述べました。トランプ米大統領は日本時間19日、韓国の李在明大統領との会談に合わせて、韓国との貿易赤字を理由に在韓米軍の撤収に言及していました。\n\n報道官は、在韓米軍が韓国軍と連合防衛態勢を保ち北朝鮮の挑発を抑止してきたとして、今後も米側と緊密に協力すると説明しました。ヘラルド経済によると、トランプ氏が首脳会談で持ち出した年30億ドル規模の防衛費分担については、外交当局が協議する事柄だとしてコメントを控えました。韓国政府が目指す戦時作戦統制権の移管については、来年初めの韓米安保協議会（SCM）まで協議を続けるとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343934"
-            },
-            {
-              "name": "ヘラルド経済",
-              "url": "https://biz.heraldcorp.com/article/10975802"
-            },
-            {
-              "name": "Mエコノミーニュース",
-              "url": "https://www.m-economynews.com/news/article.html?no=74659"
-            }
-          ],
-          "publishedAt": "2026-12-21T11:12:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/e/1200x/img_be7d32a1e06d8834bbb77cb1a064a6ab111005.jpg",
-          "id": "2026-12-21-1140-02"
         }
       ]
     },
