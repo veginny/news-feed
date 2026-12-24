@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T20:08:48+09:00",
+  "updatedAt": "2026-12-24T21:05:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,153 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-2105",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T21:05:28+09:00",
+      "markets": "",
+      "highlight": "政府、戦略17分野に5年で160兆円の官民投資を想定　成長戦略実行計画を取りまとめ",
+      "articles": [
+        {
+          "title": "政府、戦略17分野に5年で160兆円の官民投資を想定　成長戦略実行計画を取りまとめ",
+          "summary": "政府は24日、日本成長戦略会議で、2027年度からおおむね5年間に戦略17分野で約160兆円の官民投資を見込む実行計画を取りまとめました。2040年度までに想定する370兆円超の国内投資のうち、約4割をこの集中投資期間に充てる方針です。経済効果などが大きい16の重点項目には、約123兆円の投資を見込んでいます。\n\n初年度の政府支出は分野横断の施策なども含め13.2兆円を予定し、AI・半導体などを支援する特別会計も新設する方針です。政府は25日の閣議決定を予定しています。",
+          "sources": [
+            {
+              "name": "内閣府（実行計画案）",
+              "url": "https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/1224shiryo_03.pdf"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344425"
+            },
+            {
+              "name": "OANDA（共同通信）",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122401001602/"
+            }
+          ],
+          "publishedAt": "2026-12-24T18:12:00+09:00",
+          "topics": [
+            "politics",
+            "ai",
+            "semiconductors"
+          ],
+          "importance": 3,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kantei_PM_Japan_Residence.jpg",
+          "imageCredit": {
+            "author": "内閣官房内閣広報室",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantei_PM_Japan_Residence.jpg",
+            "caption": "資料写真：首相官邸（2020年ごろ、改変なし）"
+          },
+          "id": "2026-12-24-2105-01"
+        },
+        {
+          "title": "京成押上線、25日か26日の運転再開を目指す　脱線事故で全線運休続く",
+          "summary": "京成電鉄は24日、脱線事故で全線の運転を見合わせている押上線について、25日か26日中の再開を目指すと発表しました。23日に押上駅と京成曳舟駅の間で車両が脱線し、乗客5人がけがをしました。事故の影響が広い範囲に及んでいるため、脱線車両の搬出や損傷した施設の復旧を進めています。\n\n現在、押上駅から青砥駅までの全区間で列車が運休し、都営浅草線や京急線への直通運転も中止されています。具体的な再開時刻は見通しが立った段階で発表する方針です。",
+          "sources": [
+            {
+              "name": "京成電鉄",
+              "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/djzwisnQ.pdf"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1178413"
+            }
+          ],
+          "publishedAt": "2026-12-24T20:55:00+09:00",
+          "topics": [
+            "society",
+            "mobility"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Keisei_Electric_Railway%2C_new_headquarters_20130917-1.jpg",
+          "imageCredit": {
+            "author": "掬茶",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keisei_Electric_Railway,_new_headquarters_20130917-1.jpg",
+            "caption": "資料写真：千葉県市川市の京成電鉄本社（2013年、事故現場ではありません・改変なし）"
+          },
+          "id": "2026-12-24-2105-02"
+        },
+        {
+          "title": "欧州首脳、ウクライナ停戦の連続実施を要求　ロシアは米国の監視制度を把握せずと説明",
+          "summary": "フランス、ドイツ、イタリア、ポーランド、英国とEUの首脳は24日、ロシアとウクライナの一時停戦を来年1月8日まで途切れることなく実施するよう共同声明で求めました。停戦の実施状況を監視し、違反の有無や責任を確認できる仕組みが必要だと指摘しました。\n\n一方、ロシア大統領府のペスコフ報道官は、合意済みの3回の停戦以外に決定はなく、ウクライナ側が発表した米国の停戦監視制度についても承知していないと述べました。欧州首脳は、米国、ウクライナ、ロシアとの和平交渉に参加する用意があるとしています。",
+          "sources": [
+            {
+              "name": "フランス大統領府",
+              "url": "https://www.elysee.fr/en/emmanuel-macron/2026/12/24/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/ukraine-war-latest-russian-soldier-murdered-in-car-blast-as-trump-envoys-to-meet-putin-in-moscow-12541713?postid=12827431"
+            },
+            {
+              "name": "アナドル通信",
+              "url": "https://u.aa.com.tr/en/russia-ukraine-war/ukraine-says-us-launched-mechanism-to-monitor-compliance-with-christmas-ceasefire/4169582"
+            }
+          ],
+          "publishedAt": "2026-12-24T19:27:04+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Europa_building_February_2016_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "Samynandpartners",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Europa_building_February_2016_(cropped).jpg",
+            "caption": "資料写真：ブリュッセルの欧州理事会庁舎（2016年、改変なし）"
+          },
+          "id": "2026-12-24-2105-03"
+        },
+        {
+          "title": "GMO、「お名前.com デスクトップクラウド」を終了　不正アクセス後の再開を断念",
+          "summary": "GMOインターネットは24日、10月に不正アクセスを受けて停止していた「お名前.com デスクトップクラウド」のサービスを同日付で終了したと発表しました。外国為替証拠金取引の自動売買などに使われていたサービスで、不正アクセスによる取引被害も報告されています。\n\n同社は不正なプログラムが置かれていた形跡を確認したため、安全を優先してサーバー内の利用者データを原則返却しない方針です。代替サービスを申し込んだ利用者には「ConoHa byGMO」のWindows Server RDSを提供し、申告月の翌月から6か月間は利用料金を請求しないとしています。",
+          "sources": [
+            {
+              "name": "お名前.com（GMOインターネット）",
+              "url": "https://www.onamae.com/news/article/11744"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182595?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-24T19:06:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 2,
+          "id": "2026-12-24-2105-04"
+        },
+        {
+          "title": "自民党、首相の国会出席を減らす衆院改革案を了承　党首討論は月1回を提案",
+          "summary": "自民党は24日の総務会で、首相の国会出席時間を減らすことなどを柱とする衆議院改革の提言を了承しました。首相が出席する審議を原則として本会議の代表質問、予算委員会の基本的質疑、党首討論などに限定する案です。党首討論については毎月1回の定例開催を提案しています。\n\n自民党は、過去10年間の首相の国会出席時間が年平均280時間に上ると指摘し、外交や危機管理に充てる時間を確保する必要があるとしています。年明け以降、衆院の国会改革小委員会などで他党と協議を進める方針です。",
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1178405"
+            },
+            {
+              "name": "mixiニュース（時事通信）",
+              "url": "https://news.mixi.jp/view_news.pl?id=9081456&media_id=4"
+            }
+          ],
+          "publishedAt": "2026-12-24T19:01:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "id": "2026-12-24-2105-05"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-2008",
       "edition": "update",
@@ -7528,130 +7675,6 @@
             }
           ],
           "id": "2026-12-21-2108-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-2045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T20:45:00+09:00",
-      "markets": "21日の日経平均株価の終値は前週末比956円41銭高の6万1438円76銭、円相場は午後5時時点で1ドル＝161円73〜75銭でした（共同）。",
-      "highlight": "JR東日本の通販サイト「JRE MALL」に不正アクセス、最大約15万人分の会員情報が漏えいの可能性",
-      "articles": [
-        {
-          "title": "JR東日本の通販サイト「JRE MALL」に不正アクセス　最大約15万人分の会員情報が漏えいの可能性",
-          "summary": "JR東日本は21日、同社などが運営する通販サイト「JRE MALL ショッピング」が不正アクセスを受け、会員情報が漏えいしたと発表しました。対象は最大で会員15万268人分、注文23万4035件分で、ログインID、氏名、住所、電話番号、メールアドレス、配送先の氏名と住所、購入した商品と日時が含まれます。不正アクセスは18日に確認されました。\n\n攻撃者はJRE MALLのサーバーからグループ共通の「JRE ID」のサーバーにも入り込み、JRE IDの利用者ID423件を取得していました。クレジットカード情報やパスワードの漏えいは確認されていないとしています。数字は影響の可能性がある範囲で、実際の件数は確認中です。ITmediaによると、21日夜の時点でサイトはメンテナンス画面になっていて、再開の時期は決まっていません。JR東日本は対象者に個別に連絡するとし、同社や配送業者をかたる不審なメールやSMSに注意するよう呼びかけています。",
-          "sources": [
-            {
-              "name": "JR東日本",
-              "url": "https://www.jreast.co.jp/press/2026/20261221_ho02.pdf"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004252/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95314"
-            }
-          ],
-          "publishedAt": "2026-12-21T18:26:00+09:00",
-          "topics": [
-            "security",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95314/20261221de95314_E0000297958_1_l.jpg",
-          "id": "2026-12-21-2045-01"
-        },
-        {
-          "title": "12月の月例経済報告、景気判断「総じてみれば緩やかに回復」を維持　企業の業況判断は引き上げ",
-          "summary": "政府は21日、12月の月例経済報告で、景気の基調判断を「総じてみれば緩やかに回復している」のまま据え置きました。中東情勢の影響を注視する必要があるという文言も前月を引き継ぎました。\n\nロイターによると、企業の業況判断は「全体としては」の文言を削って上方修正されました。AIや半導体の需要に支えられた製造業に加え、非製造業も上向いたことが理由です。個人消費は前月に33カ月ぶりに下方修正した「持ち直しの動きに足踏みがみられる」という判断を維持し、NHKによると物価の上昇が消費者の購買意欲に影響しているとしています。国内企業物価は「横ばい」から「緩やかに上昇している」に変わりました。先行きは、雇用・所得環境の改善や政策の効果が緩やかな回復を支えるとの見方を据え置きました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344005"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95305"
-            }
-          ],
-          "publishedAt": "2026-12-21T18:30:00+09:00",
-          "topics": [
-            "politics",
-            "stocks"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/d/1200x/img_9da431cd953c1599815e7793b34d8a1893576.jpg",
-          "id": "2026-12-21-2045-02"
-        },
-        {
-          "title": "マレーシアのアンワル首相、国民戦線離脱後も「安定多数を維持」　ザヒド副首相は辞任",
-          "summary": "マレーシアのアンワル首相は21日、連立与党の主要勢力だった国民戦線（BN）が政権支持を撤回した後も、政府は安定多数を維持していると述べました。ロイターによると、BNを率いるザヒド副首相は連立の協力合意に違反があったとして支持撤回を表明し、BN所属の閣僚全員が辞任すると述べていました。\n\nアンワル首相は、国王がザヒド氏の副首相辞任を承認したと説明しました。ほかのBNの閣僚と副大臣は職にとどまります。地元メディアのザ・ラクヤット・ポストによると、後任の副首相には国防相のモハメド・ハレド・ノルディン氏が就き、アンワル首相は内相を兼ね、財務相は財務省高官のジョハン・マフムード・メリカン氏に譲ります。首相は、サバ、サラワク両州の議員の支持を多数維持の根拠に挙げています。次の総選挙は2028年2月までに行う必要があります。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344024"
-            },
-            {
-              "name": "The Rakyat Post",
-              "url": "https://www.therakyatpost.com/news/2026/12/21/anwar-takes-over-home-ministry-as-khaled-nordin-tapped-to-replace-zahid-as-dpm/"
-            }
-          ],
-          "publishedAt": "2026-12-21T20:24:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/f/1200x/img_8f72b0da5d7f9961dec8d6863eac591340848.jpg",
-          "id": "2026-12-21-2045-03"
-        },
-        {
-          "title": "福岡県議会の百条委、藏内前議長を証人尋問　「金銭の授受はございません」と500万円の受け取りを否定",
-          "summary": "福岡県議会の海外視察での公費の不正支出や、正副議長ポストをめぐる金銭授受の問題を調べている百条委員会は21日、藏内勇夫前議長を証人として尋問しました。\n\nKBC九州朝日放送によると、藏内氏は2012年に料亭で新村雅彦元副議長から現金500万円を受け取ったとされる疑惑について「金銭の授受はございません」と否定し、新村氏と2人きりになった記憶はないと述べました。新村氏はこの日、同じ委員会で料亭で藏内氏に500万円を渡したと証言していました。2024年1月のハワイ視察中のゴルフについては「私が提案した」と認め、同行した2人の議員に迷惑をかけたと謝罪しました。当初予約したホテルのキャンセル料については知らなかったと述べました。",
-          "sources": [
-            {
-              "name": "KBC九州朝日放送",
-              "url": "https://kbc.co.jp/news/article.php?id=18714365&ymd=2026-12-21"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94722"
-            }
-          ],
-          "publishedAt": "2026-12-21T15:30:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://kbc.co.jp/up/news/c08c01ccff487246ef4c023a05ea1b19e6ca8da9.jpg",
-          "id": "2026-12-21-2045-04"
-        },
-        {
-          "title": "東京ディズニーリゾートの予約管理サービス不正アクセス、続報で漏えいの可能性の項目公表　NHKは最大約40万件と報道",
-          "summary": "オリエンタルランドなど3社は21日、東京ディズニーリゾートの一部サービスの予約管理に使っていた外部サービス「eventos」（bravesoft社）への不正アクセスについて続報を公表しました。漏えいした可能性があるのは氏名、生年月日、性別、電話番号、メールアドレス、住所などで、サービスによって項目は異なります。NHKによると、件数は最大でおよそ40万件です。\n\n対象は、ファンダフル・ディズニー会員向けのショー鑑賞席の販売やグッズ抽選販売、ディズニーホテルのウェディング相談の予約、リゾートライン貸切乗車券の抽選販売などに申し込んだ客です。パークチケットやホテルの予約などは対象外で、クレジットカード番号とパスワードはbravesoft社が保持していないため流出はないとしています。eventosを使ったサービスはすべて停止中で、3社は12月21日から2027年1月22日まで特別窓口を設けています。",
-          "sources": [
-            {
-              "name": "東京ディズニーリゾート（オリエンタルランド）",
-              "url": "https://www.tokyodisneyresort.jp/attention/20261212/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95330"
-            }
-          ],
-          "publishedAt": "2026-12-21T19:26:00+09:00",
-          "topics": [
-            "security",
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95330/20261221de95330_E0000147912_1_l.jpg",
-          "id": "2026-12-21-2045-05"
         }
       ]
     },
