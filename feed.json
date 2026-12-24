@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T14:05:05+09:00",
+  "updatedAt": "2026-12-24T15:06:52+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1506",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T15:06:52+09:00",
+      "markets": "",
+      "highlight": "トヨタ、11月の世界販売7.6％減　中国で22％落ち込む",
+      "articles": [
+        {
+          "id": "2026-12-24-1506-01",
+          "title": "トヨタ、11月の世界販売7.6％減　中国で22％落ち込む",
+          "summary": "トヨタ自動車が24日に公表した11月の世界販売台数は、レクサスを含むトヨタ単体で83万2301台となり、前年同月を7.6％下回りました。5カ月連続の減少で、中国ではガソリン価格上昇に伴う市場の低迷などから22％減少しました。北米は6.3％減、日本国内は10.4％減だった一方、欧州は6.9％増でした。\n\n世界生産は83万4313台と1.5％増加し、5カ月ぶりの前年超えとなりました。ダイハツを含むグループの世界販売は89万849台で、前年同月比7.8％減でした。",
+          "sources": [
+            {
+              "name": "トヨタ自動車",
+              "url": "https://global.toyota/jp/company/profile/production-sales-figures/202611.html"
+            },
+            {
+              "name": "ロイター（ニューズウィーク日本版）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344385"
+            }
+          ],
+          "publishedAt": "2026-12-24T13:30:00+09:00",
+          "topics": [
+            "mobility",
+            "china"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/TMC_Headquarters_Building%2C_Toyota-cho_Toyota_2019.jpg",
+          "imageCredit": {
+            "author": "Tomio344456",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TMC_Headquarters_Building,_Toyota-cho_Toyota_2019.jpg",
+            "caption": "資料写真：愛知県豊田市のトヨタ自動車本社（2019年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-1506-02",
+          "title": "年末年始、日本海側で10年に一度程度の大雪の可能性　気象庁が早期情報",
+          "summary": "気象庁は24日、日本海側を中心に年末年始の降雪量が著しく多くなる可能性が高まっているとして、早期天候情報を発表しました。北海道・東北の日本海側では30日ごろ、北陸や長野県北部・群馬県北部、岐阜県の山間部では31日ごろから大雪の可能性があります。近畿の日本海側と山陰では1月2日ごろから警戒が必要とされています。\n\n早期天候情報は、平年と比べてまれな降雪量などとなる確率が30％以上と見込まれる場合に発表されます。気象庁は今後の情報を確認し、交通や除雪、農作物の管理に備えるよう求めています。",
+          "sources": [
+            {
+              "name": "山陰放送（TBS NEWS DIG）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3181392?display=1"
+            },
+            {
+              "name": "RSK山陽放送（TBS NEWS DIG）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3181335?display=1"
+            },
+            {
+              "name": "気象庁（早期天候情報）",
+              "url": "https://www.data.jma.go.jp/cpd/souten/?reg_no=00"
+            }
+          ],
+          "publishedAt": "2026-12-24T14:30:00+09:00",
+          "topics": [
+            "disaster"
+          ]
+        },
+        {
+          "id": "2026-12-24-1506-03",
+          "title": "「グリザイア 集結の百果」、Android版を配信開始　iOS版に3日遅れ",
+          "summary": "CLYREは24日、スマートフォン向け育成シミュレーションゲーム「グリザイア 集結の百果」のAndroid版を配信しました。iOS版は21日に先行公開されており、Google Playでの審査に時間を要したAndroid版も利用可能になりました。シリーズ15周年の記念企画として制作された本作には、歴代作品のキャラクターが登場します。\n\n基本プレイは無料で、一部アイテム課金を採用しています。事前登録キャンペーンで告知された全報酬を配布する方針も発表されました。",
+          "sources": [
+            {
+              "name": "グリザイア 集結の百果 公式サイト",
+              "url": "https://grisaia-s100.com/"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437178"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612240035/"
+            }
+          ],
+          "publishedAt": "2026-12-24T14:46:00+09:00",
+          "topics": [
+            "games"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-1405",
       "edition": "update",
@@ -7342,170 +7426,6 @@
           "importance": 1,
           "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95088/20261221de95088_E0000295892_1_l.jpg",
           "id": "2026-12-21-1645-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1500",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T15:00:01+09:00",
-      "markets": "21日の東京市場では、日経平均が取引時間中に前週末比1.5％上昇しました（ロイター）。",
-      "highlight": "フランキー・ヴァリさん死去、92歳　「シェリー」で知られる米フォー・シーズンズの歌手",
-      "articles": [
-        {
-          "id": "2026-12-21-1500-01",
-          "title": "フランキー・ヴァリさん死去、92歳　「シェリー」で知られる米フォー・シーズンズの歌手",
-          "summary": "米ボーカルグループ「フォー・シーズンズ」のリード歌手、フランキー・ヴァリさんが現地時間20日、92歳で亡くなりました。遺族とグループの運営団体が米誌ピープルに声明を出して明らかにしました。ヴァリさんは高音のファルセットを持ち味とし、1962年に全米1位となった「シェリー」や「ビッグ・ガールズ・ドント・クライ」などを歌いました。\n\nソロでも「君の瞳に恋してる」がヒットし、フォー・シーズンズとして1990年にロックの殿堂入りを果たしました。グループの歩みを題材としたブロードウェーのミュージカル「ジャージー・ボーイズ」は2005年に初演され、トニー賞を受賞しました。写真は2022年の公演です。",
-          "publishedAt": "2026-12-21T12:55:14+09:00",
-          "topics": [
-            "culture"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "People",
-              "url": "https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/frankie-valli-four-seasons-obit-244894932d3d7a257e99e58f7b7415e8"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/frankie-valli-lead-singer-four-seasons-dies-92-people-magazine-reports-2026-12-21/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Frankie_Valli_Liverpool_03.jpg",
-          "imageCredit": {
-            "author": "NewShirtAgency",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankie_Valli_Liverpool_03.jpg"
-          }
-        },
-        {
-          "id": "2026-12-21-1500-02",
-          "title": "『グランブルーファンタジー』の緊急メンテナンス終了　ログイン情報は漏えいの対象外",
-          "summary": "Cygamesは21日、ゲーム『グランブルーファンタジー』の緊急メンテナンス終了を発表し、同日14時からサービスを再開すると案内しました。サーバーへの不正アクセスが判明し、今月7日からサービスを停止して、運用環境を移す作業を進めていました。今回の調査で、一部のゲーム内データやプロフィールに表示されるIDが漏えいした可能性があると説明しました。\n\nログインに使う外部サービスのIDやパスワードは対象に含まれず、従来の方法でログインできるとしています。長期停止のおわびとして全プレイヤーにゲーム内アイテムを配り、停止中に参加できなかったイベントなどについても別途補てんします。",
-          "publishedAt": "2026-12-21T13:08:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437018"
-            },
-            {
-              "name": "Cygames",
-              "url": "https://www.cygames.co.jp/news/id-25214"
-            },
-            {
-              "name": "グランブルーファンタジー公式",
-              "url": "https://granbluefantasy.com/ja/news/9816/"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-21-1500-03",
-          "title": "インド東部の炭鉱爆発、坑内の浸水で捜索難航　救助隊が水中カメラで確認",
-          "summary": "インド東部の西ベンガル州で13日に起きたチナクリ第3炭鉱の爆発事故で、21日も坑内の浸水が行方不明者の捜索を妨げています。救助隊は水中カメラを使って坑道の奥を確認しており、潜水隊員が入れるか判断するために採取した水の分析を進めています。炭鉱を所有するイースタン・コールフィールズの幹部によると、換気や電力の復旧作業も並行して進めています。\n\n地元警察は、事故の証拠を損なった疑いで2人を逮捕し、事故に関連する逮捕者は計8人になったと現地紙が報じました。爆発の原因については調査が続いています。",
-          "publishedAt": "2026-12-21T13:11:43+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/flooding-stalls-recovery-missing-miners-after-india-coal-mine-blast-2026-12-21/"
-            },
-            {
-              "name": "インディアン・エクスプレス",
-              "url": "https://indianexpress.com/article/cities/kolkata/asansol-chinakuri-mine-blast-two-held-cctv-evidence-35-bodies-recovered-11014514/"
-            },
-            {
-              "name": "タイムズ・オブ・インディア",
-              "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-rescuers-use-underwater-cameras-drones-kin-claim-safety-lapses-top-developments/articleshow/136910296.cms"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-21-1500-04",
-          "title": "アーチ、アニメ制作向け絵コンテツールを無料公開　ブラウザーで尺やカット番号を自動集計",
-          "summary": "アニメ制作会社のアーチは21日、ブラウザーで絵コンテを作れる「Griffith（グリフィス）」の無料ベータ版を公開しました。産業技術総合研究所と共同で開発し、日本のアニメ制作で一般的なA4縦・5コマの書式に対応しています。脚本のテキストを取り込んでカットごとに分けられ、途中でカットを挿入・削除しても番号や合計尺が自動で更新されます。\n\nPCやiPadなどのブラウザー上で使え、監督や演出家だけでなく、学生も参加できます。同社は試験公開中も機能を追加し、今後は複数人での同時編集にも対応する予定です。",
-          "publishedAt": "2026-12-21T13:49:00+09:00",
-          "topics": [
-            "software",
-            "culture"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "ARCH",
-              "url": "https://archinc.jp/ja/news/3924"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437022"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1440",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T14:40:00+09:00",
-      "markets": "日経平均は午前の取引を754円高の6万1236円で終え、6万1000円台を回復。ドル円は1ドル＝161円台後半で小動き（ロイター）。",
-      "highlight": "カインズ、会員情報最大175万件余りが漏えいの可能性　不正アクセスの調査で判明",
-      "articles": [
-        {
-          "title": "カインズ、会員情報最大175万件余りが漏えいの可能性　不正アクセスの第三報で判明",
-          "summary": "ホームセンター大手のカインズは21日、外部からの不正アクセスに関する第三報を公表し、会員の情報が最大175万8036件漏えいした可能性があると発表しました。対象は会員番号、氏名、郵便番号、住所、電話番号、メールアドレス、誕生年月、性別、職業・職種のいずれか複数で、2025年5月17日以降に退会した13万2244件を含みます。ネット通販を利用した主に非会員の客の氏名や住所、購入商品などの情報も最大1万7344件漏えいした可能性があるとしています。\n\nカインズによりますと、クレジットカード情報とログインパスワードの漏えいはなく、不正利用などの二次被害も確認されていません。12月8日に不正アクセスの経路を遮断して以降、新たな不正アクセスは確認されていないということです。同社は10日の第一報でリフォームサイトの施工事例など1万7127件、13日の第二報で会員システムの会員番号など約38万件の漏えいの可能性を公表しており、引き続き原因と流出した情報の詳細を調べるとともに、対象者にはメールやダイレクトメールで順次連絡するとしています。",
-          "sources": [
-            {
-              "name": "カインズ（第三報）",
-              "url": "https://www.cainz.co.jp/news/19400/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95048"
-            }
-          ],
-          "publishedAt": "2026-12-21T14:26:00+09:00",
-          "topics": [
-            "security",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95048/20261221de95048_E0000295759_1_l.jpg",
-          "id": "2026-12-21-1440-01"
-        },
-        {
-          "title": "韓国カカオペイ、米コインベースと提携　ウォン建てステーブルコインの事業化を模索",
-          "summary": "韓国カカオ傘下の決済企業カカオペイは21日、米暗号資産（仮想通貨）交換業大手コインベースとウォン建てステーブルコインの事業で協力すると発表しました。両社は国際決済や送金に使うウォン建てステーブルコインの戦略的な課題を検討し、海外市場との連携策を協議します。コインベースは世界各地での活用事例や技術基盤づくりの経験を共有する方針です。\n\nカカオペイのシン・ウォングン代表は、今回の協力を「デジタル資産エコシステムの基盤づくりに向けた一里塚」と位置づけました。コインベースが運営するブロックチェーン「Base」の担当者は、24時間使えて数秒で決済が終わるウォン建てステーブルコインの実現に取り組むと述べています。発行の時期や商用化の詳細は明らかにされていません。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343959"
-            },
-            {
-              "name": "ZDNet Korea",
-              "url": "https://zdnet.co.kr/view/?no=20261221095812"
-            }
-          ],
-          "publishedAt": "2026-12-21T10:01:00+09:00",
-          "topics": [
-            "crypto"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/9/1200x/img_e9098cb363e941b1c237b7d0d2e8014d36230.jpg",
-          "id": "2026-12-21-1440-02"
         }
       ]
     },
