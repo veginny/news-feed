@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T09:05:33+09:00",
+  "updatedAt": "2026-12-24T10:06:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,74 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1006",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T10:06:27+09:00",
+      "markets": "",
+      "highlight": "SKハイニックス、AI・半導体ファンドに100億ドル出資へ　2027年に分割拠出",
+      "articles": [
+        {
+          "id": "2026-12-24-1006-01",
+          "title": "SKハイニックス、AI・半導体ファンドに100億ドル出資へ　2027年に分割拠出",
+          "summary": "韓国の半導体大手SKハイニックスは24日、AI・半導体分野の外部ファンドに100億ドル（約13兆4000億ウォン）を出資すると開示しました。23日に取締役会で決定し、2027年1月から12月まで四半期ごとに現金を拠出する予定です。外部ファンドを通じた間接投資とし、AI産業の長期的な成長への参加と投資収益の向上を目指します。\n\n具体的な投資先は明らかにしていません。同社は投資環境や経営状況によって金額や期間が変わる可能性があるとしています。",
+          "publishedAt": "2026-12-24T07:48:59+09:00",
+          "topics": [
+            "ai",
+            "semiconductors",
+            "stocks"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
+            },
+            {
+              "name": "韓国金融監督院（SKハイニックス開示）",
+              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
+            },
+            {
+              "name": "イーデイリー",
+              "url": "https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02637126645681800"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/SK_Hynix_-_H5TC4G83MFR-8390.jpg",
+          "imageCredit": {
+            "author": "© Raimond Spekking / Wikimedia Commons",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SK_Hynix_-_H5TC4G83MFR-8390.jpg",
+            "caption": "SKハイニックス製DDR3L DRAM（2020年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-24-1006-02",
+          "title": "「ペルソナ４ リバイバル」、新たな衣装紹介映像を公開　2027年2月発売予定",
+          "summary": "アトラスは24日（日本時間）、RPG「ペルソナ４ リバイバル」の衣装を紹介する第2弾の映像を公開しました。仲間のキャラクターが着用できる別衣装を紹介しています。本作は「ペルソナ４ ザ・ゴールデン」のフルリメイクで、映像やユーザーインターフェース、戦闘などを刷新します。\n\nPS5、Xbox Series X|S、PC版は2027年2月18日、Nintendo Switch 2版は5月20日に発売予定です。Xbox Game Passにも対応します。",
+          "publishedAt": "2026-12-24T09:14:33+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "アトラス公式（映像）",
+              "url": "https://www.youtube.com/watch?v=ByW-my2p3-o"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer"
+            },
+            {
+              "name": "アトラス公式サイト",
+              "url": "https://p4re.jp/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-0905",
       "edition": "update",
@@ -7305,122 +7373,6 @@
           "importance": 1,
           "imageUrl": "https://wp.thenewdaily.com.au/wp-content/uploads/2026/12/1797790273-20260724137153034950-original.jpg?resize=1200%2C630",
           "id": "2026-12-21-1045-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-0940",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T09:40:00+09:00",
-      "markets": "21日の東京市場で日経平均は続伸し、午前9時39分時点で前週末比459円高の6万942円（0.76%高）です。寄り付き後には一時6万1000円台に乗せました。",
-      "highlight": "米上院、AI半導体の対中輸出管理法案を全会一致で可決",
-      "articles": [
-        {
-          "title": "米上院、AI半導体の対中輸出管理法案を全会一致で可決　エヌビディアをめぐる問題受け、下院は21日に審議へ",
-          "summary": "米上院は20日（日本時間21日朝）、中国による米国の先端技術の入手を制限する輸出管理法案を全会一致で可決しました。トム・コットン上院議員が提出した「輸出管理近代化法案」で、先端AI半導体の輸出先に対する議会の関与を強める「AI OVERWATCH法案」、輸出規制の対象となる半導体に位置確認などの仕組みを求める「半導体安全保障法案」、半導体製造装置の対中販売を制限するよう同盟国に求める「MATCH法案」などを一本化したものです。これらは国防権限法案に盛り込まれていましたが、同法案の審議が行き詰まったため、切り離して採決しました。\n\nロイター通信によると、下院は米国時間21日に審議する見通しで、可決されればトランプ大統領の署名を経て成立します。背景には、エヌビディア製半導体が中国に密輸された疑いをめぐる上院の公聴会があり、民主党のアンディ・キム上院議員はSNSで「待つ時間はないことが明らかになった」と投稿しました。MATCH法案をめぐっては、規制を受けうるASMLを抱えるオランダのイェッテン首相が「不釣り合い」だとして反対しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343899"
-            },
-            {
-              "name": "SiliconANGLE",
-              "url": "https://siliconangle.com/2026/12/20/senate-passes-ai-chip-export-control-package-after-hearings-on-nvidia-chip-smuggling/"
-            }
-          ],
-          "publishedAt": "2026-12-21T07:31:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/f/1200x/img_4f95fcaba12c70975fbd82f14230620057969.jpg",
-          "id": "2026-12-21-0940-01"
-        },
-        {
-          "title": "レバノンでヒズボラ支持者が大規模デモ　指導者「抗議に制限はない」、集会後の銃撃で死者",
-          "summary": "レバノンの親イラン武装組織ヒズボラの支持者が20日、首都ベイルート中心部の政府庁舎近くで反政府集会を開きました。AFP通信は約20万人が集まったと伝え、治安当局者もUAE紙ザ・ナショナルに参加者を20万人と見積もりました。最高指導者ナイム・カセム師は演説で、抗議活動は「目標を達成するまで、いかなる制限もなく」続くと述べ、内政に干渉しているとしてミシェル・イッサ駐レバノン米大使の国外追放も求めました。アウン大統領は声明で、外国勢力の指示に従ったことはないと反論しました。\n\n集会の後、ベイルートのコラ地区で、集会から帰る支持者らが銃撃されました。AFPはレバノン軍の発表として1人が死亡したと伝え、ザ・ナショナルは治安当局者の話として2人が死亡したと報じています。軍は銃撃した人物を拘束し、サラム首相は早急な捜査を指示しました。抗議は、ヒズボラが関わる爆発物の押収事件を政府が国家安全保障犯罪を扱う司法評議会に付託したことを受けて今月初めに始まり、当局は米国の強い圧力のもとでヒズボラの武装解除を約束しています。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668287"
-            },
-            {
-              "name": "The National",
-              "url": "https://www.thenationalnews.com/news/mena/2026/12/20/two-killed-as-gunmen-open-fire-on-hezbollah-supporters-after-mass-beirut-rally/"
-            }
-          ],
-          "publishedAt": "2026-12-21T00:43:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/1/8/1620wm/img_18c649c844834e1c01cde261aab0c154148149.jpg",
-          "id": "2026-12-21-0940-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-0911",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T09:11:00+09:00",
-      "markets": "週明け21日の東京市場で日経平均は上昇して始まり、午前9時10分時点で前週末比674円高の6万1156円。ドル円は午前9時時点で1ドル＝161円70銭前後と、前週末より円高・ドル安です。",
-      "highlight": "福島・双葉町の「特定帰還居住区域」で初の避難指示解除",
-      "articles": [
-        {
-          "title": "福島・双葉町で「特定帰還居住区域」初の避難指示解除　三字・羽鳥の2地区、原発事故から約15年9カ月",
-          "summary": "東京電力福島第一原発の事故に伴い福島県双葉町に出ていた避難指示が、21日午前9時、町内の三字と羽鳥の2つの行政区、あわせて113ヘクタールで解除されました。対象は、帰還を希望する住民の生活圏を国が除染する「特定帰還居住区域」で、この区域での解除は初めてです。政府が11日に原子力災害対策本部の持ち回り会合で正式に決めていました。\n\n共同通信によると、2地区は東日本大震災以降、約15年9カ月ぶりに住める状態になります。双葉町には特定帰還居住区域が9地区あり、今回はそのうち2地区が対象で、11月17日に伊沢史朗町長と政府の原子力災害現地対策本部、福島県の幹部が解除に合意していました。残る地区の解除の時期や、住民の帰還がどこまで進むかが今後の焦点です。",
-          "sources": [
-            {
-              "name": "双葉町",
-              "url": "https://www.town.fukushima-futaba.lg.jp/item/17861.htm"
-            },
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2067556"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94717"
-            }
-          ],
-          "publishedAt": "2026-12-21T09:00:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261220de94717/20261220de94717_E0000294260_1_l.jpg",
-          "id": "2026-12-21-0911-01"
-        },
-        {
-          "title": "ホルムズ海峡でばら積み船に飛翔体、火災　サウジ南部ジーザーンの港ではフーシ派が桟橋を攻撃",
-          "summary": "英国の海事貿易オペレーション（UKMTO）は21日、ホルムズ海峡を航行していたばら積み船の船長から、正体不明の飛翔体が右舷後部に当たり火災が起きたと報告を受けたと発表しました。報告は日本時間21日午前6時45分に受け付けたもので、UKMTOは船名や船籍、被害の程度を明らかにしておらず、誰による攻撃かも分かっていません。UKMTOは周辺の船舶に警戒を呼びかけています。\n\nまた、サウジアラビア主導の連合軍は21日、イエメンの親イラン武装組織フーシ派がサウジ南部ジーザーン州の産業港の桟橋を攻撃したと発表しました。被害や死傷者の詳細は明らかにしていません。連合軍によると、フーシ派は20日にも西部ジッダのガス会社の施設を無人機で攻撃しており、湾岸では20日にイラク南部バスラの港でもタンカーが無人機攻撃を受けるなど、船舶や港湾・エネルギー施設への攻撃が続いています。",
-          "sources": [
-            {
-              "name": "The Star（ロイター）",
-              "url": "https://www.thestar.com.my/news/world/2026/12/21/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says"
-            },
-            {
-              "name": "Gulf News",
-              "url": "https://gulfnews.com/world/mena/ukmto-reports-projectile-strike-on-bulk-carrier-in-strait-of-hormuz-fire-breaks-out-1.500790865"
-            },
-            {
-              "name": "アナドル通信",
-              "url": "https://www.aa.com.tr/en/asia-pacific/houthis-attack-port-facility-in-saudi-arabia-s-jazan-province-coalition/4165451"
-            }
-          ],
-          "publishedAt": "2026-12-21T08:43:00+09:00",
-          "topics": [
-            "security",
-            "energy"
-          ],
-          "importance": 2,
-          "id": "2026-12-21-0911-02"
         }
       ]
     },
