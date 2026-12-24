@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T21:05:28+09:00",
+  "updatedAt": "2026-12-24T22:01:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,68 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-2201",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T22:01:13+09:00",
+      "markets": "",
+      "highlight": "オランダの裁判所、メタのスマートグラス販売を禁止　プライバシー侵害のおそれ",
+      "articles": [
+        {
+          "id": "2026-12-24-2201-01",
+          "title": "オランダの裁判所、メタのスマートグラス販売を禁止　プライバシー侵害のおそれ",
+          "summary": "オランダのアムステルダム地裁は24日、米メタのカメラ付きスマートグラスの国内販売を直ちに停止するよう命じました。第三者が気付かないまま撮影されることで、広範なプライバシー侵害につながるおそれがあると判断しました。オランダ居住者の録画データの処理やAIモデルの学習への利用も禁止しました。\n\n命令に従わなければ、来年1月18日から1日10万ユーロ、最大1000万ユーロの制裁金が科されます。メタは製品のプライバシー保護に関する評価が誤っているとして、控訴する方針を示しました。",
+          "publishedAt": "2026-12-24T20:55:05+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "オランダ司法当局",
+              "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
+            },
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/18dbbeb3bfd5f4401945d70ae9c43b5f"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+          "imageCredit": {
+            "author": "LPS.1",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meta_Platforms_Headquarters_Menlo_Park_California.jpg",
+            "caption": "資料写真：米カリフォルニア州メタ本社入口（2022年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-2201-02",
+          "title": "XServer VPS、全プランの新規・追加受付を停止へ　サーバー在庫不足で",
+          "summary": "エックスサーバーは24日、仮想専用サーバーサービス「XServer VPS」の全プランの新規・追加申し込みを28日14時から停止すると発表しました。想定を上回る需要に対して提供可能なサーバーの在庫が不足しているためです。11月25日からメモリー4GB以上のプランの新規契約を停止しており、今回は2GBプランと既存契約者の追加申し込みにも対象を広げます。\n\n契約中のサーバーは停止期間中も利用できます。受け付けの再開は2027年3月1日を予定しており、同社は代替としてクラウド型VPSサービスを案内しています。",
+          "publishedAt": "2026-12-24T21:21:18+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "エックスサーバー",
+              "url": "https://vps.xserver.ne.jp/support/news_detail.php?view_id=20287"
+            },
+            {
+              "name": "ITmedia NEWS",
+              "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004390/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-2105",
       "edition": "update",
@@ -7583,98 +7645,6 @@
             "caption": "資料写真：2024年5月のドラゴン宇宙船の移動"
           },
           "id": "2026-12-21-2202-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-2108",
-      "edition": "update",
-      "title": "速報",
-      "publishedAt": "2026-12-21T21:08:00+09:00",
-      "markets": "",
-      "highlight": "ファンケル通販サイトに不正アクセス　約67万人の個人情報が閲覧される",
-      "articles": [
-        {
-          "title": "ファンケル通販サイトに不正アクセス　約67万人の個人情報が閲覧される",
-          "summary": "ファンケルは12月21日、通販サイト「ファンケルオンライン」が不正アクセスを受け、会員67万712人の個人情報の一部が第三者に閲覧されたと発表しました。対象には氏名、住所、電話番号、メールアドレス、生年月日、性別、会員番号が含まれます。クレジットカードなどの決済情報は対象に含まれないとしています。\n\n同社は17日に被害を把握し、閲覧を防ぐ措置を取ったうえで、個人情報保護委員会と警察に報告・相談しました。対象となる会員には順次、個別に連絡する方針で、身に覚えのない注文や登録内容の変更通知が届いた場合は同社への連絡を呼びかけています。",
-          "topics": [
-            "tech",
-            "society"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "publishedAt": "2026-12-21T20:21:00+09:00",
-          "sources": [
-            {
-              "name": "ファンケル",
-              "url": "https://www.fancl.jp/news/pdf/20261221_1.pdf"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2071293"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/FANCL_Ginza_Square%2C_Tokyo_-_Nov_11%2C_2017.jpg",
-          "imageCredit": {
-            "author": "Alejandro",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:FANCL_Ginza_Square%2C_Tokyo_-_Nov_11%2C_2017.jpg",
-            "caption": "資料写真：ファンケル銀座スクエア（2017年）"
-          },
-          "id": "2026-12-21-2108-01"
-        },
-        {
-          "title": "エジプトの歌手ムハンマド・ムニールさん死去、72歳　ヌビアの音楽を広める",
-          "summary": "エジプト文化省は12月21日、歌手のムハンマド・ムニールさんが死去したと発表しました。72歳でした。エジプト南部のアスワン近郊で生まれ、ヌビアの伝統音楽にジャズやレゲエなどを取り入れ、エジプトやアラブ圏で支持を集めました。\n\n1981年のアルバム『シャバビーク』などで知られ、映画監督ユーセフ・シャヒーンの作品にも関わりました。文化省は、ヌビアの伝統と現代音楽を融合させたと功績をたたえました。資料写真：Akhbar El yom TV（CC BY 3.0、動画からの静止画）。",
-          "topics": [
-            "culture"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "publishedAt": "2026-12-21T18:12:00+09:00",
-          "sources": [
-            {
-              "name": "アル・アハラム",
-              "url": "https://gate.ahram.org.eg/News/6031441.aspx"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/africa/egypts-iconic-singer-mohamed-mounir-who-brought-nubian-culture-centre-stage-dies-2026-12-21/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/egypt-singer-mohamed-mounir-dies-eceb362a86a48993edcfaf7cd93d2456"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mohamed_Mounir_2014.jpg",
-          "imageCredit": {
-            "author": "Akhbar El yom TV",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mohamed_Mounir_2014.jpg",
-            "caption": "資料写真：ムハンマド・ムニールさん（動画からの静止画）"
-          },
-          "id": "2026-12-21-2108-02"
-        },
-        {
-          "title": "ポルトガル最大の銀行がサイバー攻撃を公表　サイトとアプリを一時停止",
-          "summary": "ポルトガルの国有銀行カイシャ・ジェラル・デ・デポジトス（CGD）は12月21日、前日にサイバー攻撃を検知し、ウェブサイトとスマートフォンアプリへのアクセスを一時停止したと明らかにしました。同国最大の銀行で、顧客データや口座が侵害された形跡は現時点で確認されていないとしています。デビットカードとクレジットカードは引き続き利用できます。\n\n同行は、安全を確認したうえでオンラインサービスを再開する方針ですが、再開日時は示していません。今回の障害に便乗して個人情報を求める連絡にも注意するよう顧客に呼びかけています。",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "publishedAt": "2026-12-21T19:22:00+09:00",
-          "sources": [
-            {
-              "name": "コレイオ・ダ・マニャン",
-              "url": "https://www.cmjornal.pt/tecnologia/detalhe/caixa-geral-de-depositos-alvo-de-ciberataque-banco-suspende-acesso-ao-site-e-a-aplicacao"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/portugals-caixa-geral-de-depositos-targeted-by-cyberattack-2026-12-21/"
-            }
-          ],
-          "id": "2026-12-21-2108-03"
         }
       ]
     },
