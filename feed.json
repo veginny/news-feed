@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T15:06:52+09:00",
+  "updatedAt": "2026-12-24T16:03:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1603",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T16:03:25+09:00",
+      "markets": "",
+      "highlight": "NTTドコモビジネス、医療機器の遠隔保守にセキュリティ機能付き通信基盤を提供",
+      "articles": [
+        {
+          "id": "2026-12-24-1603-01",
+          "title": "NTTドコモビジネス、医療機器の遠隔保守にセキュリティ機能付き通信基盤を提供",
+          "summary": "NTTドコモビジネスは24日、富士フイルムメディカルの超音波診断装置の遠隔保守サービス「ACTIVE LINE」に、IoT向けネットワークサービス「docomo business SIGN」を提供すると発表しました。診断装置に個別のセキュリティ機器を追加せずに、通信の監視や不正通信の検知が行えるようになります。異常が確認された場合、必要に応じて接続を遮断できる仕組みです。\n\n保守担当者は故障が疑われる機器の稼働状況や故障情報を遠隔で確認できます。同社はサイバー攻撃への対策と保守対応の迅速化を両立し、医療機器の停止時間短縮を目指しています。",
+          "sources": [
+            {
+              "name": "NTTドコモビジネス",
+              "url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1224_2.html"
+            },
+            {
+              "name": "BUSINESS NETWORK",
+              "url": "https://businessnetwork.jp/article/39323/"
+            }
+          ],
+          "publishedAt": "2026-12-24T14:42:51+09:00",
+          "topics": [
+            "software",
+            "health"
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Otemachi_Place_West_Tower.jpg",
+          "imageCredit": {
+            "author": "Beryllium Transistor",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otemachi_Place_West_Tower.jpg",
+            "caption": "資料写真：NTTドコモビジネスが本社を置く大手町プレイス ウエストタワー（2023年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-1603-02",
+          "title": "「RPGツクールU2U」、新規制作素材を公開　発売時はWindowsのみ対応",
+          "summary": "Gotcha Gotcha Gamesは24日、2027年1月28日に発売予定のゲーム制作ソフト「RPGツクールU2U」の新規収録素材や追加コンテンツの概要を明らかにしました。モンスターのグラフィックを70種類以上、サンプルマップを110種類以上収録するほか、発売時に街並みなどを作れる公式追加素材も販売予定です。\n\n同日に公開した開発者Q&Aでは、発売当初の対応OSはWindowsのみと説明しました。macOSとLinuxについては発売後の状況や利用者の要望を踏まえて検討するとしています。既存シリーズの操作感を維持しながら、発売後も機能を拡張する計画です。",
+          "sources": [
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612240027/"
+            },
+            {
+              "name": "Gotcha Gotcha Games（Steam公式発表）",
+              "url": "https://store.steampowered.com/news/app/4856440/view/1852363463758189"
+            },
+            {
+              "name": "Gotcha Gotcha Games（開発者Q&A）",
+              "url": "https://store.steampowered.com/news/app/4856440/view/1852363463758170"
+            }
+          ],
+          "publishedAt": "2026-12-24T14:30:00+09:00",
+          "topics": [
+            "games"
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-1506",
       "edition": "update",
