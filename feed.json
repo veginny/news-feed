@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T22:01:13+09:00",
+  "updatedAt": "2026-12-24T23:02:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,107 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-2302",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T23:02:42+09:00",
+      "markets": "",
+      "highlight": "パキスタン北西部で爆発、死者27人に　政府は捜査と負傷者の治療を指示",
+      "articles": [
+        {
+          "id": "2026-12-24-2302-01",
+          "title": "パキスタン北西部で爆発、死者27人に　政府は捜査と負傷者の治療を指示",
+          "summary": "パキスタン北西部カイバル・パクトゥンクワ州で起きた爆発事件について、州政府は死者が27人に増えたと明らかにしました。負傷者は周辺の病院に搬送され、州当局は医療施設に緊急対応を指示しています。\n\nザルダリ大統領とシャリフ首相は事件を非難し、首相は負傷者の治療と徹底した捜査を求めました。現地警察は事件の詳しい経緯を調べています。犯行声明は確認されていません。",
+          "publishedAt": "2026-12-24T20:56:57+09:00",
+          "topics": [
+            "security",
+            "society"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/85b9b651ac246fdf24edbb4fc076f188"
+            },
+            {
+              "name": "The Express Tribune",
+              "url": "https://tribune.com.pk/story/2647202/12-killed-several-injured-in-explosion-during-funeral-prayer-in-khyber-dpo"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-2302-02",
+          "title": "インド、AIなど先端技術の23事業に121億ルピー超を支援　Sarvam AIも採択",
+          "summary": "インド科学技術省傘下の技術開発委員会（TDB）は24日、研究開発・イノベーション支援制度の第2回採択事業23件を発表しました。事業費総額は569億9680万ルピーで、うち121億4330万ルピーの支援を確約しました。国産AI企業Sarvam AIを運営するAxonwiseと、希土類磁石の生産事業を進めるLohumにはそれぞれ25億ルピーの支援が認められました。\n\nほかにも産業用ロボットや量子技術、医療機器、蓄電技術などの事業が対象です。インド政府は国内技術の研究開発から商用化までを支援し、輸入への依存を減らすことを目指しています。",
+          "publishedAt": "2026-12-24T20:16:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "インド政府広報局（PIB）",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354715&lang=1&reg=3"
+            },
+            {
+              "name": "The Tribune（ANI通信）",
+              "url": "https://www.tribuneindia.com/news/business/around-45-projects-approved-under-rdi-funding-with-rs-3400-crore-commitment-tdb-secretary/"
+            }
+          ],
+          "imageUrl": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261224164758_ff205a.jpg",
+          "imageCredit": {
+            "author": "インド政府広報局（PIB）",
+            "license": "PIB Copyright Policy（出典明記で転載可）",
+            "licenseUrl": "https://www.pib.gov.in/ContentPage.aspx?lang=1&menuid=754&reg=24",
+            "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354715&lang=1&reg=3",
+            "caption": "12月24日の採択発表記者会見（インド政府広報局、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-24-2302-03",
+          "title": "国内ゲーム週間販売、Switch 2は8万7138台　「リズム天国」が首位に返り咲く",
+          "summary": "ファミ通は24日、12月14〜20日の国内ゲームソフト・ハードの週間推定販売数を発表しました。Nintendo Switch 2は8万7138台で、累計693万5745台となりました。PlayStation 5シリーズの販売は合計3万5230台でした。\n\nソフトではSwitch向け「リズム天国 ミラクルスターズ」が3万9858本で前週の3位から首位に返り咲き、上位4作品を任天堂のタイトルが占めました。集計はパッケージ版、ダウンロードカード、本体へのプリインストール版が対象で、次回の発表は来年1月7日の予定です。",
+          "publishedAt": "2026-12-24T22:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ファミ通",
+              "url": "https://www.famitsu.com/article/202612/98457"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-2302-04",
+          "title": "「雷電 I・II・DX COLLECTION」制作発表　シリーズ3作品の9バージョンを収録",
+          "summary": "ゲーム開発会社のMOSSは、「雷電 I・II・DX COLLECTION（仮称）」の制作プロジェクトを発表しました。1990年代に登場したシューティングゲーム「雷電」「雷電II」「雷電DX」の3作品をまとめたコレクションです。各作品の日本版に加え、米国版や韓国版など合計9バージョンを収録します。\n\n初心者向けのプレイ支援機能や、当時の開発資料を閲覧できるギャラリーモードも用意されます。発売日、対応機種、価格は現時点では未定です。",
+          "publishedAt": "2026-12-24T22:10:19+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "MOSS（公式サイト）",
+              "url": "https://raiden.mossjp.co.jp/raiden12dx/"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-2201",
       "edition": "update",
@@ -7471,180 +7572,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
             "caption": "アッヴィ本社（資料写真、無加工）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-2245",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T22:45:00+09:00",
-      "markets": "21日の日経平均株価の終値は前週末比956円41銭高の6万1438円76銭、円相場は午後5時時点で1ドル＝161円73〜75銭でした（共同）。",
-      "highlight": "厚労省、「勤務間インターバル」の義務化案を提示　終業から始業までの休息を確保",
-      "articles": [
-        {
-          "title": "厚労省、「勤務間インターバル」の義務化案を提示　終業から始業までの休息を確保",
-          "summary": "厚生労働省は21日、終業から次の始業までに一定の休息時間を設ける「勤務間インターバル」について、企業への導入を義務付ける案を労働政策審議会の分科会に示しました。現在は企業の努力義務にとどまっており、過重労働を防ぐ狙いがあります。\n\n共同通信によると、制度の導入率は9.3%で、前年より2.4ポイント増えたものの、国の目標の15%以上には届いていません。導入を予定または検討している企業は28.3%でした。分科会では労働者側の委員が義務化案を「一歩前進」と評価しました。休息時間の長さなど制度の詳細が今後の議論の焦点になります。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071194"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95373"
-            }
-          ],
-          "publishedAt": "2026-12-21T21:06:00+09:00",
-          "topics": [
-            "society",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95373/20261221de95373_E0000298435_1_l.jpg",
-          "id": "2026-12-21-2245-01"
-        },
-        {
-          "title": "仏バロ外相がガザに短時間入る　戦闘開始後、外国の外相として初",
-          "summary": "フランスのバロ外相は21日、イスラエル訪問中にガザ南部のケレムシャローム検問所からガザ地区に入ったとSNSで明らかにしました。2023年10月にイスラエルとイスラム組織ハマスの戦闘が始まって以降、外国の外相がガザに入るのは初めてです。AFP通信によると、仏当局者は滞在は数分間だったと説明し、仏が資金を出したテントを積んだトラック7台が同行しました。\n\nバロ氏は、約90トンの支援物資と救急車を数日中にガザに届けると表明し、「人道支援にも記者にも外交官にも、この扉が再び閉ざされてはならない」と述べて、人や物の出入りの制限を緩めるようイスラエルに求めました。ガザの保健当局は同日、昨年10月の停戦発効後の死者が1808人、戦闘開始以降の死者は計7万4947人になったと発表しました。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071307"
-            },
-            {
-              "name": "Arab News（AFP）",
-              "url": "https://www.arabnews.com/middle-east/frances-barrot-enters-gaza-briefly-first-for-a-foreign-minister-since-war-3017242"
-            }
-          ],
-          "publishedAt": "2026-12-21T17:10:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797840598319-8291c2840aa8e0c4.jpg",
-          "id": "2026-12-21-2245-02"
-        },
-        {
-          "title": "関西財界の訪中団、北京で何立峰副首相と面会　日中関係悪化後で2例目",
-          "summary": "北京を訪れている関西経済界の訪中団は21日、人民大会堂で経済政策を統括する何立峰副首相と面会しました。共同通信によると、高市首相の台湾有事をめぐる国会答弁をきっかけに日中関係が悪化して以降、中国指導部が日本の経済団体と会うのは2例目です。訪中団の松本正義共同団長（住友電気工業会長）は、中国甘粛省の地震へのお見舞いを伝えました。\n\nNHKによると、代表団側は中国によるレアアースを含む軍民両用品の輸出規制などを取り上げたとみられます。共同通信によると、何氏は「経済と政治は無縁ではない」と述べ、日本の安全保障関連3文書の改定などにも触れました。訪中団はこの対話を経済・貿易関係の正常化につなげたいとしています。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071225"
-            },
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071295"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95055"
-            }
-          ],
-          "publishedAt": "2026-12-21T18:19:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95055/20261221de95055_E0000296041_1_l.jpg",
-          "id": "2026-12-21-2245-03"
-        },
-        {
-          "title": "中国空母「遼寧」、2カ月余りの遠洋訓練を終え帰港　期間は過去最長",
-          "summary": "中国海軍は21日、空母「遼寧」が2カ月余りにわたる遠方海域での実戦を想定した訓練を終え、母港の青島に戻ったと発表しました。遼寧は年間の訓練計画の一環として10月14日に出港しており、海上展開の期間としては過去最長としています。\n\nロイター通信によると、空母打撃群は南シナ海、スールー海、セレベス海、西太平洋で、防空、海上攻撃、統合火力、捜索救難などの訓練を行い、予定していた30項目を終えました。海軍は外国の艦船や航空機が追尾して「危険な行動」をとり、空母から戦闘機を緊急発進させたとも説明しましたが、詳細は明らかにしていません。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344019"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95374"
-            }
-          ],
-          "publishedAt": "2026-12-21T19:44:00+09:00",
-          "topics": [
-            "china",
-            "diplomacy"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261221de95374/20261221de95374_E0000298802_1_l.jpg",
-          "id": "2026-12-21-2245-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-2202",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T22:02:09+09:00",
-      "markets": "",
-      "highlight": "欧州委、NVIDIAのHugging Face買収案を審査へ　承認前の買収完了は不可",
-      "articles": [
-        {
-          "title": "欧州委、NVIDIAのHugging Face買収案を審査へ　承認前の買収完了は不可",
-          "summary": "欧州委員会は12月21日、米半導体大手NVIDIAによる米Hugging Faceの買収案を、EUの企業結合規則に基づいて審査すると発表しました。Hugging Faceは、開発者らがAIモデルやデータセットを共有する場を運営しています。NVIDIAは9月に買収で合意し、株主への支払い約119億ドルに加え、従業員向けの株式報酬を最大約10億ドルとしています。\n\nこの取引は通常のEUへの届け出基準に達していませんが、NVIDIAが欧州委に審査を要請し、国内で審査できるドイツ、アイルランド、イタリアは期限内に異議を出しませんでした。欧州委は正式な届け出を待っており、NVIDIAは承認を得るまで取引を完了できません。",
-          "topics": [
-            "ai",
-            "semiconductors"
-          ],
-          "importance": 2,
-          "publishedAt": "2026-12-21T19:53:00+09:00",
-          "sources": [
-            {
-              "name": "欧州委員会",
-              "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/mex_26_2893/MEX_26_2893_EN.pdf"
-            },
-            {
-              "name": "NVIDIA（米SEC提出資料）",
-              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm"
-            },
-            {
-              "name": "PolicyQuant",
-              "url": "https://policyquant.com/news/eu-commission-to-review-nvidia-12-9-billion-hugging-face-deal-2026/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Brussels-Berlaymont_building_%281%29.jpg",
-          "imageCredit": {
-            "author": "Romaine",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brussels-Berlaymont_building_(1).jpg",
-            "caption": "資料写真：ブリュッセルの欧州委員会本部"
-          },
-          "id": "2026-12-21-2202-01"
-        },
-        {
-          "title": "クルードラゴン、ISSの別の接続口に再ドッキング　スターライナー試験へ準備",
-          "summary": "米航空宇宙局（NASA）は、宇宙飛行士4人を乗せたスペースXのクルードラゴンが、12月21日21時08分（日本時間）に国際宇宙ステーション（ISS）の別の接続口に再ドッキングしたと発表しました。宇宙船は同日20時20分に「ハーモニー」区画の前方の接続口を離れ、宇宙側を向く接続口に移動しました。有人のドラゴンがISSで接続口を移したのは6回目です。\n\n空いた前方の接続口は、ボーイングの宇宙船「スターライナー」の次回試験飛行に使う予定です。NASAはこの飛行で宇宙船の性能と、将来の有人飛行に向けた設計変更を確認する方針です。",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "publishedAt": "2026-12-21T21:11:53+09:00",
-          "sources": [
-            {
-              "name": "NASA（再ドッキング報告）",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/crew-redocks-dragon-spacecraft-to-different-station-port/"
-            },
-            {
-              "name": "NASA（離脱報告）",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/"
-            },
-            {
-              "name": "SpacePolicyOnline",
-              "url": "https://spacepolicyonline.com/events/crew-13-port-relocation-dec-21-2026-earth-orbit-coverage-begins-600-am-et/"
-            }
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2024/05/iss071e052067.jpg",
-          "imageCredit": {
-            "author": "NASA",
-            "license": "Public domain (NASA)",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/21/dragon-spacecraft-undocks-from-station-to-switch-ports/",
-            "caption": "資料写真：2024年5月のドラゴン宇宙船の移動"
-          },
-          "id": "2026-12-21-2202-02"
         }
       ]
     },
