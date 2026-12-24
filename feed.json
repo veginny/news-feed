@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T04:05:32+09:00",
+  "updatedAt": "2026-12-25T05:01:19+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,97 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-0501",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T05:01:19+09:00",
+      "markets": "NYダウは5万539.15ドル（432.69ドル高）、S&P500は0.7％高、ナスダックは0.6％高。",
+      "highlight": "NYダウ、432ドル高で続伸　クリスマス前の短縮取引で米主要3指数が上昇",
+      "articles": [
+        {
+          "id": "2026-12-25-0501-01",
+          "title": "NYダウ、432ドル高で続伸　クリスマス前の短縮取引で米主要3指数が上昇",
+          "summary": "24日の米国株式市場で、ダウ工業株30種平均は前日比432.69ドル高の5万539.15ドルで取引を終えました。S&P500種は0.7％、ナスダック総合指数は0.6％上昇しました。米中が貿易休戦を来年7月10日まで延長すると発表したことで、対立激化を巡る懸念が和らぎました。\n\n今週は主要3指数がいずれも上昇し、米国株は2週連続の上昇となりました。25日はクリスマスのため米国株式市場は休場です。",
+          "publishedAt": "2026-12-25T03:26:48+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
+            },
+            {
+              "name": "AP通信（終値集計）",
+              "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
+            },
+            {
+              "name": "ライブドアニュース（読売新聞）",
+              "url": "https://news.livedoor.com/article/detail/33149198/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/NYSE_with_Christmas_Tree_in_2025.jpg/960px-NYSE_with_Christmas_Tree_in_2025.jpg",
+          "imageCredit": {
+            "author": "Aude",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_with_Christmas_Tree_in_2025.jpg",
+            "caption": "資料写真：ニューヨーク証券取引所前のクリスマスツリー（2025年、縮小のみ）"
+          }
+        },
+        {
+          "id": "2026-12-25-0501-02",
+          "title": "米住宅ローン金利、30年固定で7.21％　14週連続で7％を上回る",
+          "summary": "米住宅金融機関フレディマックが24日に発表した週次調査によると、米国の30年固定住宅ローンの平均金利は7.21％となりました。前週の7.15％から上昇し、7％を上回るのは14週連続です。15年固定の平均金利も6.55％から6.59％へ上昇しました。\n\n住宅ローン金利の高止まりが続く中、11月の米中古住宅販売は16年以上ぶりの低い水準に落ち込みました。米連邦準備制度理事会（FRB）は今月、今年2回目となる利上げを決め、来年の追加利上げの可能性も示しています。",
+          "publishedAt": "2026-12-25T02:00:00+09:00",
+          "topics": [
+            "real_estate",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "フレディマック",
+              "url": "https://www.freddiemac.com/pmms"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/f896f0bc380a06abc4a30a4c2d74299e"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-0501-03",
+          "title": "ロシア、日本への対抗措置で企業関係者ら16人の入国禁止　期限を設けず",
+          "summary": "ロシア外務省は24日、日本人15人と英国人1人の計16人について、ロシアへの入国を無期限で禁止すると発表しました。対象には日本企業の経営者や技術関連事業の関係者が含まれています。同省は、日本政府がウクライナ侵攻を受けて続けている対ロシア制裁への対抗措置だと説明しています。\n\n個々の対象者を選んだ具体的な理由は明らかにしていません。ロシアは2022年以降、日本の政治家や外交官、報道関係者などにも同様の措置を講じています。",
+          "publishedAt": "2026-12-25T00:33:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1178451"
+            },
+            {
+              "name": "インタファクス通信",
+              "url": "https://www.interfax.ru/russia/1138777"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Ministry_of_Foreign_Affairs_of_Russia_Building.jpg/960px-Ministry_of_Foreign_Affairs_of_Russia_Building.jpg",
+          "imageCredit": {
+            "author": "Alex 'Florstein' Fedorov",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Foreign_Affairs_of_Russia_Building.jpg",
+            "caption": "資料写真：モスクワのロシア外務省庁舎（2016年、縮小のみ）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-0405",
       "edition": "update",
