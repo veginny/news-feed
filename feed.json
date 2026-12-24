@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T10:06:27+09:00",
+  "updatedAt": "2026-12-24T11:07:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,118 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-24-1107",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-24T11:07:28+09:00",
+      "markets": "",
+      "highlight": "運転免許証の不適正流用、33道府県警に拡大　神奈川では延べ約83万人分",
+      "articles": [
+        {
+          "id": "2026-12-24-1107-01",
+          "title": "運転免許証の不適正流用、33道府県警に拡大　神奈川では延べ約83万人分",
+          "summary": "警察庁は24日、更新時に回収した古い運転免許証などの情報が捜査部門に流用されていた問題で、33道府県警で不適正な取り扱いが確認されたと公表しました。これまでに判明していた11府県警に加え、新たに22道県警で確認されました。神奈川県警では延べ約83万人分の情報が対象となり、捜査との関連が明らかでない一般の人の情報もデータベースに登録されていました。\n\n警察庁と神奈川県警は不適正に取得した情報の廃棄・消去を進め、現時点で組織的な指示は確認されていないとしています。警察庁は神奈川以外の32道府県警で実態調査を続け、個人情報の取り扱いに関する指導を強化する方針です。",
+          "publishedAt": "2026-12-24T10:02:32+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3179855?display=1"
+            },
+            {
+              "name": "産経ニュース",
+              "url": "https://www.sankei.com/article/20261224-TCLRB3RALVO37AW2TDHLYNWPXI/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Keisatsucho.jpg",
+          "imageCredit": {
+            "author": "っ / Wikimedia Commons",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keisatsucho.jpg",
+            "caption": "警察庁庁舎（2005年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-24-1107-02",
+          "title": "全国8会場の競輪開催を中止　基幹システムに不正アクセス、情報流出の恐れ",
+          "summary": "競輪を統括する公益財団法人JKAは24日、競輪の基幹システムの一部サーバーに外部からの不正アクセスがあったと発表しました。公式インターネット投票サービスの会員情報が漏えいした可能性があり、範囲や影響を調査しています。松山、岸和田、宇都宮、玉野、武雄、西武園、松阪、別府の8会場で予定していた24日の全開催を中止し、順延することを決めました。\n\n公式サイト「KEIRIN.JP」のサービスも停止し、システム構築メーカーと連携して調査を進めています。25日以降の開催については調査状況を踏まえて改めて発表します。",
+          "publishedAt": "2026-12-24T09:47:00+09:00",
+          "topics": [
+            "tech",
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "JKA",
+              "url": "https://www.keirin-autorace.or.jp/NEWS/20261224.html"
+            },
+            {
+              "name": "FNN（サガテレビ）",
+              "url": "https://www.fnn.jp/articles/-/1177762"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-24-1107-03",
+          "title": "巨人、菅野智之投手の復帰を発表　3季ぶり、背番号18",
+          "summary": "プロ野球の読売巨人軍は24日、米大リーグのロッキーズからフリーエージェントとなっていた菅野智之投手（37）と契約で合意したと発表しました。菅野投手は3季ぶりに古巣に復帰し、背番号は18に決まりました。巨人在籍12年間で136勝を挙げ、2025年からの大リーグ2シーズンでも計22勝を記録しています。\n\n米大リーグは労使協定の失効に伴うロックアウトで選手契約交渉が停止しています。菅野投手は球団を通じて日本一を目指すとコメントし、松井秀喜新監督のもとで来季を迎えます。",
+          "publishedAt": "2026-12-24T09:29:00+09:00",
+          "topics": [
+            "baseball"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "スポーツ報知",
+              "url": "https://hochi.news/articles/20261224-OHT1T51000.html?page=1"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3163522?display=1"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/baseball/news/202612240000443.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Giants_suganotomoyuki19.JPG",
+          "imageCredit": {
+            "author": "Ship1231 / Wikimedia Commons",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giants_suganotomoyuki19.JPG",
+            "caption": "巨人で投球する菅野智之投手（2016年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-24-1107-04",
+          "title": "韓国最高裁、SK会長の離婚財産分与を確定　9440億ウォンの現金支払い",
+          "summary": "韓国の最高裁判所は24日、SKグループの崔泰源（チェ・テウォン）会長の上告を退け、元妻の盧素英（ノ・ソヨン）氏に9440億ウォン（約7億600万ドル）を支払うよう命じた高裁判決を確定させました。ソウル高裁は7月、夫婦の財産形成への寄与などを考慮してこの金額を決定していました。崔氏はグループの持ち株会社SK株の所有権を維持し、財産分与は現金で行います。\n\n2017年に始まった離婚を巡る法廷闘争は、9年以上を経て決着しました。聯合ニュースによると、支払いが完了するまで判決翌日から年率5％の遅延利息が発生します。",
+          "publishedAt": "2026-12-24T10:29:40+09:00",
+          "topics": [
+            "society",
+            "stocks"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261224002251315"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement-2026-12-24/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-24-1006",
       "edition": "update",
@@ -7320,59 +7432,6 @@
           "importance": 2,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/e/1200x/img_be7d32a1e06d8834bbb77cb1a064a6ab111005.jpg",
           "id": "2026-12-21-1140-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-21-1045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-21T10:45:00+09:00",
-      "markets": "日経平均株価は21日午前10時時点で前週末比528円78銭高の6万1011円13銭、円相場は1ドル＝161円66～67銭（共同）。",
-      "highlight": "中国人民銀行、最優遇貸出金利を19カ月連続で据え置き",
-      "articles": [
-        {
-          "title": "中国人民銀行、最優遇貸出金利を19カ月連続で据え置き　1年物3.0％・5年超物3.5％",
-          "summary": "中国人民銀行（中央銀行）は21日、貸し出しの基準となる最優遇貸出金利（ローンプライムレート、LPR）を公表し、1年物を3.0％、5年超物を3.5％で、いずれも据え置きました。据え置きは19カ月連続です。ロイター通信が前週に市場関係者26人に行った調査では、全員が両方の金利の据え置きを予想しており、市場予想どおりの結果でした。\n\nLPRは、指定された商業銀行20行が示す金利をもとに人民銀行が毎月算出し、全国銀行間同業拆借中心を通じて公表します。新規・既存の融資の多くは1年物に基づき、5年超物は住宅ローン金利の目安になります。公表された金利は次回の発表まで適用されます。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/343926"
-            },
-            {
-              "name": "中国新聞網",
-              "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-21T10:00:00+09:00",
-          "topics": [
-            "rates_fx",
-            "china"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/6/1200x/img_7620a5c96717ff0cdd2a5d4e0fba2bbb99068.jpg",
-          "id": "2026-12-21-1045-01"
-        },
-        {
-          "title": "豪カンタスリンクのパイロットが争議行為、21日も30便超が欠航　27日まで続く予定",
-          "summary": "オーストラリアの航空大手カンタス航空の地域路線部門「カンタスリンク」で、子会社ナショナル・ジェット・システムズに所属する約250人のパイロットが20日から争議行為に入り、21日もシドニー、メルボルン、ブリスベンを発着する便の欠航が続いています。ABC放送によると、21日は現地時間午前7時（日本時間午前5時）までに少なくとも36便の欠航が決まりました。争議行為は27日まで続く予定で、クリスマス前の移動の時期と重なっています。\n\nAAP通信によると、対象はカンタスリンクが運航するエアバスA220型機18機の路線で、同社の国内線の運航の約12％にあたります。オーストラリア国際パイロット協会のスティーブ・コーネル会長代行は、A220のパイロットの賃金や労働条件が以前の経営陣のもとで抑えられてきたと主張しています。一方、カンタスリンクのマーク・ダル・プラ最高経営責任者（CEO）は、組合がクリスマスに「乗客に最大限の不確実性」をもたらすことを選んだと述べ、会社側は賃金と労働条件を大きく改善する提案をしていると説明しています。",
-          "sources": [
-            {
-              "name": "ABC News（オーストラリア）",
-              "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762"
-            },
-            {
-              "name": "The New Daily（AAP）",
-              "url": "https://www.thenewdaily.com.au/news/2026/12/21/qantas-flights-cancelled"
-            }
-          ],
-          "publishedAt": "2026-12-21T06:59:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "importance": 1,
-          "imageUrl": "https://wp.thenewdaily.com.au/wp-content/uploads/2026/12/1797790273-20260724137153034950-original.jpg?resize=1200%2C630",
-          "id": "2026-12-21-1045-02"
         }
       ]
     },
