@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T15:05:50+09:00",
+  "updatedAt": "2026-12-25T16:00:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,60 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1600",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T16:00:57+09:00",
+      "markets": "",
+      "highlight": "「RTA in Japan Winter 2026」が開幕　約90タイトルのタイムアタックを7日間配信",
+      "articles": [
+        {
+          "id": "2026-12-25-1600-01",
+          "title": "「RTA in Japan Winter 2026」が開幕　約90タイトルのタイムアタックを7日間配信",
+          "summary": "ゲームのクリアなどにかかった時間を競うチャリティーイベント「RTA in Japan Winter 2026」が25日、東京都内のベルサール飯田橋ファーストで始まりました。最初の競技は「ロックマンエグゼ4」で、31日まで約90タイトルの挑戦が予定されています。\n\n「スーパーマリオ64」を目隠しでプレイする競技や、剣を使わずに「ゼルダの伝説1」のクリアを目指す競技なども予定されています。イベントはTwitchでもライブ配信され、税金を除いた配信収益と直接寄付の全額が国境なき医師団に寄付されます。",
+          "sources": [
+            {
+              "name": "RTA in Japan（公式）",
+              "url": "https://bsky.app/profile/rtainjapan.bsky.social/post/3n5hy4ddhh42d"
+            },
+            {
+              "name": "電ファミニコゲーマー",
+              "url": "https://news.denfaminicogamer.jp/news/261225p"
+            },
+            {
+              "name": "Twitch（公式配信）",
+              "url": "https://www.twitch.tv/rtainjapan"
+            }
+          ],
+          "publishedAt": "2026-12-25T15:34:37+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-25-1600-02",
+          "title": "ポケモンセンターオーサカ、2027年3月に拡張移転へ　現店舗は2月7日まで",
+          "summary": "ポケモンは25日、大阪・梅田の公式ショップ「ポケモンセンターオーサカ」を2027年3月ごろにリニューアルオープンすると発表しました。ルクア サウスの13階から12階に移転し、売り場を拡張します。\n\n現店舗は2027年2月7日に営業を終了し、新店舗の開業準備に入ります。新店舗では開業を記念したグッズ販売やキャンペーンも計画されており、具体的な開業日などは今後案内されます。",
+          "sources": [
+            {
+              "name": "ポケットモンスター公式サイト",
+              "url": "https://www.pokemon.co.jp/sp/osaka_2027/"
+            },
+            {
+              "name": "GAME Watch",
+              "url": "https://game.watch.impress.co.jp/docs/news/2168112.html"
+            }
+          ],
+          "publishedAt": "2026-12-25T14:45:07+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1505",
       "edition": "update",
