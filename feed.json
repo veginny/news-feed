@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:03:03+09:00",
+  "updatedAt": "2026-12-26T07:04:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,131 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-0704",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T07:04:42+09:00",
+      "markets": "",
+      "highlight": "ロシアとウクライナ、クリスマスの一時停戦期間終了　年末年始にも2回予定",
+      "articles": [
+        {
+          "id": "2026-12-26-0704-01",
+          "title": "ロシアとウクライナ、クリスマスの一時停戦期間終了　年末年始にも2回予定",
+          "summary": "ロシアとウクライナが合意したクリスマスの48時間の一時停戦は、日本時間26日午前6時1分に期間を終えました。監視に携わる米欧州軍は終了前に、停戦がおおむね維持されていると評価していました。\n\n一方、期間中はロシアとウクライナの双方が相手側による停戦違反を主張し、ウクライナ側は前線周辺で死傷者が出たと説明しています。今回の停戦は米国の仲介で合意した3回の一時停戦のうち最初のもので、次回は日本時間31日から48時間の予定です。恒久的な和平に向けた協議の進展は依然として焦点となっています。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073233"
+            },
+            {
+              "name": "ウクルインフォルム",
+              "url": "https://www.ukrinform.jp/rubric-ato/4198300-kurisumasuto-xin-nianno-ting-zhan-ri-chengwoukuraina-yu-dang-hui-pai-zhangga-fa-biao.html"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+            }
+          ],
+          "publishedAt": "2026-12-26T06:02:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Christmas_trees_in_Kyiv_2024_%282%29.jpg",
+          "imageCredit": {
+            "author": "Kyiv City State Administration (Kyivcity.gov.ua)",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_trees_in_Kyiv_2024_(2).jpg",
+            "caption": "ウクライナ・キーウのソフィア広場のクリスマスツリー（2024年12月6日、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-0704-02",
+          "title": "米国、クリスマス当日も暴風雪・停電が続く　航空便2000便以上が遅延",
+          "summary": "米国では25日のクリスマス当日も冬の嵐による航空便の欠航や遅れ、停電が相次ぎました。航空情報サイトのフライトアウェアによると、25日午後1時半までに全米で約370便が欠航し、2000便以上に遅れが発生しました。\n\n米北東部では寒冷前線の影響で気温が急激に低下し、メーン州を中心に広い範囲で停電が続いています。共同通信によると、25日午後時点で全米の停電は約19万戸でした。米国立気象局は道路の冠水や倒れた電線などに注意するよう呼びかけており、年末の交通にも影響が懸念されます。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073234"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/0eebcec812ed50b7eaac1e8b51618dbe"
+            },
+            {
+              "name": "TIME",
+              "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/"
+            }
+          ],
+          "publishedAt": "2026-12-26T04:57:08+09:00",
+          "topics": [
+            "us",
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-26-0704-03",
+          "title": "パキスタン政府、アルジャジーラの首都支局閉鎖を説明　許認可の失効を理由に",
+          "summary": "パキスタンのタラル情報相は25日、カタールを拠点とする国際放送局アルジャジーラについて、必要な法令上の手続きを満たさない限り、同国内の事務所を運営できないとの見解を示しました。AP通信によると、2016年と2017年に発行された首都イスラマバードの事務所の許可が失効し、更新されていなかったと政府は説明しています。\n\nアルジャジーラは閉鎖措置を報道の自由を損なうものだと批判し、決定の撤回を求めました。同局によると、12月5日以降、同国内で英語放送やウェブサイトへのアクセスにも支障が生じていました。政府と同局の対立の背景には、同月に起きた鉱山施設での襲撃事件の報道を巡る見解の相違もあります。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/pakistan-al-jazeera-permit-attack-coverage-islamabad-a431eee64d0350a861c3c2539b44e818"
+            },
+            {
+              "name": "アルジャジーラ（当事者発表）",
+              "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
+            }
+          ],
+          "publishedAt": "2026-12-26T05:13:24+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Al_Jazeera_Network_building_in_Wadi_Al_Sail_Doha.jpg",
+          "imageCredit": {
+            "author": "Carlos Duarte Do Nascimento (chesterbr)",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Jazeera_Network_building_in_Wadi_Al_Sail_Doha.jpg",
+            "caption": "カタール・ドーハのアルジャジーラの建物（2010年、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-0704-04",
+          "title": "NBA、スパーズが昨季王者ニックスに勝利　ウェンバンヤマ41得点13リバウンド",
+          "summary": "米プロバスケットボールNBAのサンアントニオ・スパーズは25日、ニューヨーク・ニックスに93対91で勝利しました。フランス出身のビクター・ウェンバンヤマが41得点と13リバウンドを記録し、スパーズをけん引しました。\n\n今回の対戦は、ニックスが優勝した2026年NBAファイナル以来の両チームの直接対決でした。ニックスのジェイレン・ブランソンは32得点を挙げましたが、スパーズが接戦を制しました。スパーズは今季27勝6敗、ニックスは15勝16敗となりました。",
+          "sources": [
+            {
+              "name": "NBA公式",
+              "url": "https://www.youtube.com/watch?v=71V-iwNKNsQ"
+            },
+            {
+              "name": "theScore（AP通信）",
+              "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch"
+            }
+          ],
+          "publishedAt": "2026-12-26T04:50:36+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+          "imageCredit": {
+            "author": "Daiei Onoguchi",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
+            "caption": "ビクター・ウェンバンヤマ（2025年12月のNBAカップ、資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-26-0503",
       "edition": "update",
@@ -6687,157 +6812,6 @@
             "disaster"
           ],
           "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0645",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T06:45:00+09:00",
-      "markets": "22日のNY市場はダウが18.60ドル安の4万9781.23ドル、ナスダックが1.08%安と5営業日ぶりに反落（ロイター）。北海ブレント原油は3.6%高の1バレル93.90ドルと約3週間ぶりの高値。円相場は23日6時現在1ドル＝161円67〜68銭（共同）。",
-      "highlight": "米国株、5営業日ぶりに反落　半導体株が大幅安",
-      "articles": [
-        {
-          "title": "米国株、5営業日ぶりに反落　半導体株が大幅安、ナスダック1.08％下落",
-          "summary": "22日のニューヨーク株式市場（日本時間23日早朝に取引終了）で、ダウ工業株30種平均は前日比18.60ドル安の4万9781.23ドル、ナスダック総合指数は271.30ポイント（1.08%）安の2万4745.98、S&P500種株価指数は0.42%安の7318.07で取引を終えました。AP通信によると、S&P500は5営業日ぶりの下落で、10月以来の長い連騰が止まりました。\n\n米議会で先端半導体の対中輸出を制限する法案が可決されたことを受けて半導体株が売られ、フィラデルフィア半導体指数は4.57%下落しました。ロイターによると、S&Pグローバル・レーティングがエヌビディアの格付けを引き下げたことも重荷となり、AMDやブロードコムも大きく下げました。一方、中東での攻撃の激化で原油先物が3%超上昇し、S&Pのエネルギー株指数は1.51%上がりました。法案はトランプ大統領が署名すれば成立する見通しです。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344200"
-            },
-            {
-              "name": "BNN Bloomberg（AP）",
-              "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/tech-stocks-fall-and-help-break-wall-streets-4-day-winning-streak/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344199"
-            }
-          ],
-          "publishedAt": "2026-12-23T06:08:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/a/1200x/img_4a939d387b669086e8c730417e3b9b1088728.jpg",
-          "id": "2026-12-23-0645-01"
-        },
-        {
-          "title": "米FTC、ロブロックスとCEOを提訴　子どもの安全対策で保護者を欺いたと主張",
-          "summary": "米連邦取引委員会（FTC）は22日、オンラインゲーム基盤「ロブロックス」と、共同創業者のデービッド・バズーキ最高経営責任者（CEO）を、ペンシルベニア州、ユタ州と共同でユタ州の連邦地裁に提訴したと発表しました。共同通信によると、違法行為の差し止めと制裁金の支払いを求めています。\n\nFTCは、ロブロックスが子どもや10代の利用者を性的な目的で近づく大人から守らず、文字チャットの不適切な内容を遮る機能や保護者向けの管理機能について利用者を欺いたと主張しています。2024年11月までは初期設定で年齢を問わず大人を含む誰とでも会話でき、音声チャットには内容を遮る機能がなかったとしています。13歳未満の子どもの個人情報を保護者の同意なく集めたことは、児童オンラインプライバシー保護法（COPPA）に違反するとしています。ロブロックスの広報担当者はABCニュースに対し、提訴には同意できず主張には「欠陥がある」と述べ、チャットの前に年齢確認を求める措置を業界で早くに導入したと説明しました。",
-          "sources": [
-            {
-              "name": "OANDA（共同）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122301000073/"
-            },
-            {
-              "name": "米連邦取引委員会（FTC）",
-              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
-            }
-          ],
-          "publishedAt": "2026-12-23T06:00:00+09:00",
-          "topics": [
-            "games",
-            "society",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://i.abcnewsfe.com/a/c4aff07a-d6d3-49f6-9a29-bfe10247dec7/roblox-2-as-gmh-261222_1797947495754_hpMain_16x9.jpg?w=1600",
-          "id": "2026-12-23-0645-02"
-        },
-        {
-          "title": "アップル、iOS 27.3.1を配信　特定個人を狙う攻撃に悪用の恐れがある脆弱性を修正",
-          "summary": "米アップルは、iPhone向けの「iOS 27.3.1」とiPad向けの「iPadOS 27.3.1」を配信し、特定の個人を狙った「極めて高度な攻撃」に悪用された恐れがある脆弱性を修正しました。対象はiOS 27.3以前で、細工したデータベースを処理させると任意のコードを実行される恐れがあるものです（CVE-2026-145459）。\n\nロイターによると、脆弱性を報告したのはOpenAIのマディー・ストーン氏と、トロント大学シチズンラボのビル・マーザック氏です。アップルは攻撃した者や標的の詳細について、ロイターのコメント要請にすぐには応じませんでした。AppleInsiderによると、今回の更新ではプライベートリレーを使っていてもウェブサイトに利用者のIPアドレスを知られる恐れがある問題なども修正され、macOSなどほかのOSや古い端末向けの更新も配信されています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344195"
-            },
-            {
-              "name": "AppleInsider",
-              "url": "https://appleinsider.com/articles/26/12/22/latest-apple-os-patches-fixes-flaw-actively-being-exploited-by-hackers"
-            }
-          ],
-          "publishedAt": "2026-12-23T06:12:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/4/1200x/img_4405aabee43bc1d8373072b13923b2bb73787.jpg",
-          "id": "2026-12-23-0645-03"
-        },
-        {
-          "title": "米軍、キューバ近くのカリブ海で演習　南方軍が発表、政権は圧力強める",
-          "summary": "米南方軍は22日、キューバに近いカリブ海で、グアンタナモ米海軍基地の周辺を含む海上・上陸訓練を行っていると明らかにしました。海上での船舶の阻止、人員の救出、負傷者の搬送などの訓練で、「麻薬テロリストを含む西半球のあらゆる脅威」への対応力を高めるためと説明しています。\n\nAP通信によると、トランプ政権は演習に合わせてグアンタナモ基地に人員や装備を追加で送る計画で、当局者は、増強はキューバ政府への作戦と必ずしも結び付くものではなく、中南米の麻薬組織への対策の一環だとしています。トランプ大統領はキューバの社会主義政権に変化を迫り、今後2年以内にキューバで何かが起きるとの見方を示しており、ルビオ国務長官はキューバを「破綻国家」と呼んでいます。ユーロニュースによると、キューバのディアスカネル大統領は侵攻する勢力にとってキューバは「地獄」になると警告し、民主党のマクガバン下院議員はキューバ侵攻は「愚かな過ち」だと批判しています。",
-          "sources": [
-            {
-              "name": "ClickOnDetroit（AP）",
-              "url": "https://www.clickondetroit.com/news/politics/2026/12/22/us-military-is-carrying-out-exercises-in-the-caribbean-sea-near-cuba/"
-            },
-            {
-              "name": "Euronews",
-              "url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96024"
-            }
-          ],
-          "publishedAt": "2026-12-23T01:26:00+09:00",
-          "topics": [
-            "security",
-            "us",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/ABZWLQG62RHPHCR5I623DXH36M.jpg?api_key=clickondetroit_06f87fefb2123598",
-          "id": "2026-12-23-0645-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0603",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T06:03:58+09:00",
-      "markets": "",
-      "highlight": "OpenAI、推論を伴う研究に事前の安全審査を義務化　運用実績も公開",
-      "articles": [
-        {
-          "id": "2026-12-23-0603-01",
-          "title": "OpenAI、推論を伴う研究に事前の安全審査を義務化　運用実績も公開",
-          "summary": "米OpenAIは22日、AIモデルの推論を伴うすべての社内研究について、実行前に承認済みの安全性評価を求める運用を導入したと発表しました。研究システム「Control Room」を通じ、承認のない研究を実行できないようにしているといいます。\n\n同社によると、9月から11月の先端モデルの訓練では、少なくとも41回にわたってモデルの出力を一時停止し、このうち33回は監視や制御システムの不具合、8回はモデルの行動を調査するためでした。9月10日から10月20日まで、一部モデルを複数のエージェントで利用する研究も停止していたことを明らかにしました。同社は未公開モデルの訓練に関する安全性評価書の一部を公開し、業界共通の評価基準の整備を呼び掛けています。\n\n（資料写真：2025年6月撮影のOpenAIオフィス、Coolcaesar／CC BY 4.0）",
-          "sources": [
-            {
-              "name": "OpenAI",
-              "url": "https://openai.com/index/openai-safety-cases-update/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-2026-12-22/"
-            }
-          ],
-          "publishedAt": "2026-12-23T05:05:31+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
-          "imageCredit": {
-            "author": "Coolcaesar",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
-            "caption": "2025年6月のOpenAIオフィス（資料写真、無加工）"
-          }
         }
       ]
     },
