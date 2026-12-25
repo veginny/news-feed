@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:06:58+09:00",
+  "updatedAt": "2026-12-25T14:04:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,102 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1404",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T14:04:20+09:00",
+      "markets": "",
+      "highlight": "Sakana AI、経産省・NEDOの研究事業に採択　最大220億円で国産AIの開発を加速",
+      "articles": [
+        {
+          "id": "2026-12-25-1404-01",
+          "title": "Sakana AI、経産省・NEDOの研究事業に採択　最大220億円で国産AIの開発を加速",
+          "summary": "赤沢亮正経済産業相は25日、Sakana AIがAIの研究開発事業に採択され、最大220億円規模の支援を受けると明らかにしました。同社はAIを活用してモデルの開発自体を効率化し、事前学習から独自の言語モデルと世界モデルを開発します。\n\nこの研究を自社の基盤モデル「Sakana Sawara」の開発にも生かす方針です。成果は国産AIの開発を進めるNoetraにも提供され、ロボットなど現実世界で動作するフィジカルAIへの応用を目指します。",
+          "publishedAt": "2026-12-25T12:20:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "Sakana AI",
+              "url": "https://sakana.ai/nedo-sawara/"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2072926"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344489"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Llion_Jones%2C_author_of_Attention_is_All_You_Need%2C_at_CIC_Tokyo_speaking_about_sakana.ai.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Llion_Jones,_author_of_Attention_is_All_You_Need,_at_CIC_Tokyo_speaking_about_sakana.ai.jpg",
+            "caption": "資料写真：Sakana AIについて講演する共同創業者のライオン・ジョーンズ氏（2024年2月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1404-02",
+          "title": "国立情報学研究所とSakana AIが協定　国産言語モデルを統合、研究者向けに2027年試験提供へ",
+          "summary": "国立情報学研究所（NII）とSakana AIは25日、国産大規模言語モデル「LLM-jp」を複数のAIモデルを連携させるシステム「Sakana Fugu」に組み込むための協定を締結しました。各モデルの得意な処理を組み合わせ、回答の検証や統合を通じて性能と信頼性を保ちつつ利用費用を抑えることを目指します。\n\n機密性の高いデータを扱う環境を想定し、システムの安全性の設計と評価も行います。大学・研究機関の研究者に2027年中に試験提供し、科学研究でのAI活用と国産モデルの改良につなげる計画です。",
+          "topics": [
+            "ai",
+            "science"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "国立情報学研究所",
+              "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html"
+            },
+            {
+              "name": "Sakana AI",
+              "url": "https://sakana.ai/nii-press-release/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NII_-_National_Center_of_Sciences_Build.jpg",
+          "imageCredit": {
+            "author": "Gabriel Synnaeve",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NII_-_National_Center_of_Sciences_Build.jpg",
+            "caption": "資料写真：国立情報学研究所が入る学術総合センター（2009年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1404-03",
+          "title": "AI映像スタジオが「にこにこず」をテレビアニメ化　2027年1月から放送",
+          "summary": "ディー・エル・イー（DLE）は25日、イラストレーターのわかる氏によるキャラクターシリーズ「にこにこず」をテレビアニメ化すると発表しました。制作は同社が2025年に開設したAI映像スタジオ「OBETA AI STUDIO」が担当します。\n\n原作の動物たちをぬいぐるみのような質感の3Dキャラクターとして表現し、監督は生成AIを使いながら動きや表情を調整したと説明しています。2027年1月10日からテレビ愛知で毎週日曜日に放送し、TVerでも見逃し配信を予定しています。",
+          "publishedAt": "2026-12-25T12:00:00+09:00",
+          "topics": [
+            "ai",
+            "culture"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "ディー・エル・イー",
+              "url": "https://www.dle.jp/jp/news/ai_1/3678.html"
+            },
+            {
+              "name": "AI Watch",
+              "url": "https://ai.watch.impress.co.jp/docs/news/2168062.html"
+            },
+            {
+              "name": "テレビ愛知",
+              "url": "https://tv-aichi.co.jp/Nikonikos/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1306",
       "edition": "update",
@@ -7057,65 +7153,6 @@
           "importance": 2,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/c/1200x/img_ec81bb953f371d985c5d21dbf570beb338480.jpg",
           "id": "2026-12-22-1445-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1403",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T14:03:33+09:00",
-      "markets": "",
-      "highlight": "ライブ配信アプリ「REALITY」に不正アクセス　最大700万件超のユーザーIDが閲覧・流出",
-      "articles": [
-        {
-          "title": "ライブ配信アプリ「REALITY」に不正アクセス　最大700万件超のユーザーIDが閲覧・流出",
-          "summary": "グリーホールディングス傘下のREALITYは22日、アバターを使ったライブ配信アプリが不正アクセスを受け、緊急メンテナンスのためサービスを停止していると発表しました。21日から22日にかけて2度の不正アクセスがあり、影響を受けた可能性のあるユーザーIDは最大700万788件に上ります。アプリ内のユーザー名は最大1万1155件、購入コイン数は4万4818件、端末識別情報は13万6517件です。\n\n同社によると、現時点で氏名、住所、電話番号、銀行口座やクレジットカードの情報が閲覧された形跡は確認されていません。復旧には2～3日程度を見込んでおり、詳しい調査を続けるとともに、利用者には同社を装う不審な連絡に注意するよう呼び掛けています。",
-          "publishedAt": "2026-12-22T12:53:48+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "REALITY",
-              "url": "https://reality.inc/news/000596/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004282/"
-            }
-          ],
-          "id": "2026-12-22-1403-01"
-        },
-        {
-          "title": "PayPay、推奨iOSを18以上の最新バージョンに変更へ　安全対策で更新呼び掛け",
-          "summary": "PayPayは22日、iPhone向けアプリの推奨動作環境をiOS 16以上からiOS 18以上の最新バージョンに引き上げると案内しました。同日12時10分には推奨バージョンの表記を修正し、安全に利用するため、条件を満たさない端末のOS更新を求めています。\n\niOSのバージョンは設定アプリの「一般」「情報」で確認でき、更新は「ソフトウェアアップデート」から行えます。今回の告知では、旧OSでのアプリ利用が停止される具体的な日程は示されていません。\n\n資料写真：金沢・近江町市場のPayPay案内（2019年、dconvertini / Wikimedia Commons、CC BY-SA 2.0）",
-          "publishedAt": "2026-12-22T12:10:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "PayPay",
-              "url": "https://paypay.ne.jp/notice/20261222/f-01/"
-            },
-            {
-              "name": "ITmedia NEWS",
-              "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004288/"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/%E3%83%9A%E3%82%A4%E3%83%9A%E3%82%A4_%E4%BD%BF%E3%81%84%E3%81%BE%E3%81%A3%E3%81%97%E3%80%82_%2848877153177%29.jpg/1280px-%E3%83%9A%E3%82%A4%E3%83%9A%E3%82%A4_%E4%BD%BF%E3%81%84%E3%81%BE%E3%81%A3%E3%81%97%E3%80%82_%2848877153177%29.jpg",
-          "imageCredit": {
-            "author": "dconvertini",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E3%83%9A%E3%82%A4%E3%83%9A%E3%82%A4_%E4%BD%BF%E3%81%84%E3%81%BE%E3%81%A3%E3%81%97%E3%80%82_(48877153177).jpg",
-            "caption": "2019年の金沢・近江町市場（資料写真）"
-          },
-          "id": "2026-12-22-1403-02"
         }
       ]
     },
