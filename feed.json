@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:03:27+09:00",
+  "updatedAt": "2026-12-25T21:08:07+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,115 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-2108",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T21:08:07+09:00",
+      "markets": "",
+      "highlight": "AMEDの研究評価システムに不正アクセス　研究提案書など約15万6000ファイル流出",
+      "articles": [
+        {
+          "id": "2026-12-25-2108-01",
+          "title": "AMEDの研究評価システムに不正アクセス　研究提案書など約15万6000ファイル流出",
+          "summary": "日本医療研究開発機構（AMED）は25日、研究課題のオンライン評価システムへの不正アクセスで、申請書類など約15万6000ファイルの流出が確認されたと発表しました。研究者の氏名や所属先、評価委員の生年月日やメールアドレスなども漏えいした可能性が極めて高いとしています。\n\n同機構は19日にシステムへの外部アクセスを遮断し、運用を停止しました。現時点では二次被害は確認されておらず、ほかの研究管理システムへの不正アクセスも認められていません。影響範囲の調査と対象者への通知を進める方針です。",
+          "publishedAt": "2026-12-25T20:17:00+09:00",
+          "topics": [
+            "health",
+            "tech",
+            "science"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "AMED",
+              "url": "https://www.amed.go.jp/news/other/20261225.html"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073168"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Yomiuri_Shimbun_Tokyo_Headquarters_Building_2.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yomiuri_Shimbun_Tokyo_Headquarters_Building_2.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "AMED本部が入る東京都千代田区の読売新聞ビル（2016年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-25-2108-02",
+          "title": "タモリさん、「ミュージックステーション」の司会を卒業へ　39年8カ月に幕",
+          "summary": "タレントのタモリさんは25日、テレビ朝日系の音楽番組「ミュージックステーション」の司会を同日限りで退くと、生放送の年末特番で発表しました。視聴者や番組スタッフに長年の支援への感謝を伝えました。\n\n1986年に始まった番組で、タモリさんは1987年4月から約40年にわたり司会を務めてきました。2021年には同一司会者による生放送音楽番組の放送期間でギネス世界記録に認定されています。番組自体は今後も続くと説明しました。",
+          "publishedAt": "2026-12-25T19:30:00+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "スポーツニッポン",
+              "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/25/kiji/20261225s00041000269000c.html"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/entertainment/news/202612250001717.html"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073169"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-2108-03",
+          "title": "全日本レスリング、吉田アラシが男子97キロ級で4連覇　恒村友香子らも優勝",
+          "summary": "レスリングの全日本選手権は25日、東京・駒沢体育館で各階級の決勝が行われ、男子フリースタイル97キロ級で吉田アラシ選手が4連覇を達成しました。世界選手権銀メダリストの吉田選手は決勝で中央大学の濱田豊喜選手に勝利しました。\n\n女子59キロ級は恒村友香子選手、65キロ級は元木日陽里選手が制し、男子グレコローマン130キロ級では奈良勇太選手が優勝しました。今大会は2028年ロサンゼルス五輪代表選考の初戦に位置付けられており、来年5月の全日本選抜選手権と合わせて世界選手権代表の選考につながります。",
+          "publishedAt": "2026-12-25T20:01:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "日本レスリング協会",
+              "url": "https://www.japan-wrestling.jp/wp-content/uploads/2026/12/DAY_02_Prize.pdf"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073151"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-2108-04",
+          "title": "「麻雀ファイトガール」、PC・スマホ向けのコナステ版制作決定　事前登録を開始",
+          "summary": "コナミアーケードゲームスは25日、アーケード向けオンライン対戦ゲーム「麻雀ファイトガール」のコナステ版を制作すると発表しました。PCやスマートフォンで遊べるようになり、KONAMI IDを使えばアーケード版とのデータ連動も可能です。\n\n事前登録の受け付けを開始しており、正式な配信日と対応OSは未定です。29日から31日に東京ビッグサイトで開催されるコミックマーケット109では、コナステ版の試遊が行われる予定です。",
+          "publishedAt": "2026-12-25T19:51:48+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "コナミ公式",
+              "url": "https://p.eagate.573.jp/game/mfg/1/konasta/pre/index.html?type=3"
+            },
+            {
+              "name": "GAME Watch",
+              "url": "https://game.watch.impress.co.jp/docs/news/2168290.html"
+            },
+            {
+              "name": "4Gamer",
+              "url": "https://www.4gamer.net/games/070/G107047/20261225067/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-2003",
       "edition": "update",
@@ -7165,180 +7274,6 @@
           "importance": 2,
           "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201001889.-.-.CI0003.jpg?itok=mEQR9cQ1",
           "id": "2026-12-22-2245-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-2102",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T21:02:25+09:00",
-      "markets": "20時時点のドル円は161円56～57銭。",
-      "highlight": "経産省、重要技術の国外移転に事前届け出制を検討　AI向けクラウドも規制へ",
-      "articles": [
-        {
-          "id": "2026-12-22-2102-01",
-          "title": "経産省、重要技術の国外移転に事前届け出制を検討　AI向けクラウドも規制へ",
-          "summary": "経済産業省は22日、経済安全保障上の重要技術の国外移転を管理するため、外国為替及び外国貿易法（外為法）の改正を検討する方針を示しました。技術指導やデータ提供などの前に届け出を求め、懸念を解消できない場合に変更や中止を求める仕組みを想定しています。規制の対象となる技術の具体例は、まだ示されていません。\n\n国内のデータセンターで高度な計算能力を提供するクラウドサービスについても、規制対象とする方向です。経産省は2027年の通常国会への改正案提出を目指します。\n\n資料写真：経済産業省本館（BlackRiver／CC BY 3.0、Wikimedia Commons）。",
-          "publishedAt": "2026-12-22T19:17:00+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15418243.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUA228MY0S6A221C2000000/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122201162&g=eco"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/METI_Japan1.jpg",
-          "imageCredit": {
-            "author": "BlackRiver",
-            "license": "CC BY 3.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:METI_Japan1.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "caption": "経済産業省本館（2007年撮影・資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-22-2102-02",
-          "title": "火星衛星探査機MMXの小型ローバーが正常起動　宇宙空間で初画像を撮影",
-          "summary": "宇宙航空研究開発機構（JAXA）は22日、火星衛星探査機MMXに搭載した小型ローバー「IDEFIX」と近赤外線分光装置「MIRS」の初期動作が正常だったと発表しました。ローバーは飛行中のMMX本体を撮影し、公開画像には着陸脚などが写っています。IDEFIXはフランス国立宇宙研究センターとドイツ航空宇宙センターが共同開発しました。\n\nMMXは10月20日に打ち上げられ、2027年8月の火星圏到着を予定しています。火星の衛星フォボスから試料を持ち帰り、2031年度に地球へ帰還する計画です。",
-          "publishedAt": "2026-12-22T20:56:00+09:00",
-          "topics": [
-            "space",
-            "science"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "JAXA",
-              "url": "https://mmx-news.isas.jaxa.jp/?p=3207&lang=ja"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15418523.html"
-            },
-            {
-              "name": "フランス国立宇宙研究センター（CNES）",
-              "url": "https://www.cnes.fr/en/news/mmxs-french-instruments-successfully-complete-health-testing"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-22-2102-03",
-          "title": "ウリ信用組合の預金着服、約14億7300万円と認定　北海道財務局が刑事告発",
-          "summary": "札幌市のウリ信用組合の第三者委員会は22日、元副理事長による顧客預金の着服額が約14億7300万円に上るとする調査結果を公表しました。着服は2002年から2013年にかけて行われ、長期間にわたり組織的に隠されていたと認定しました。北海道財務局は同日、立ち入り検査での資料隠しなどを巡り、信用組合と元役員らを北海道警に刑事告発しました。\n\n第三者委員会は、歴代経営陣の法令順守への姿勢に問題があったと指摘しました。金和彦理事長は、旧経営陣の責任追及を検討し、再発防止策を実施する考えを示しました。\n\n資料写真：ウリ信用組合（Ozizo／パブリックドメイン、Wikimedia Commons）。",
-          "publishedAt": "2026-12-22T20:04:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15418149.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122201135&g=eco"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Uri_Credit_Union.jpg",
-          "imageCredit": {
-            "author": "Ozizo",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Uri_Credit_Union.jpg",
-            "caption": "ウリ信用組合（2010年撮影・資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-2006",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T20:06:35+09:00",
-      "markets": "",
-      "highlight": "「NHK ONE」で個人情報1871件流出　メールアドレス変更などを停止",
-      "articles": [
-        {
-          "id": "2026-12-22-2006-01",
-          "title": "「NHK ONE」で個人情報1871件流出　メールアドレス変更などを停止",
-          "summary": "NHKは22日、インターネット配信サービス「NHK ONE」で不正アクセスが発生し、利用者の個人情報1871件が流出したと発表しました。1937件のアカウントでパスワードが不正に再設定される被害も確認されています。流出した情報にはメールアドレスやログインID、電話番号、お気に入り番組などが含まれます。\n\nNHKはメールアドレス変更とパスワード再設定の機能を停止し、原因調査と復旧を進めています。受信料アカウントを管理するシステムへの不正アクセスや情報流出は確認されておらず、番組配信には影響がないとしています。",
-          "publishedAt": "2026-12-22T18:38:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "NHK ONE（公式お知らせ）",
-              "url": "https://www.web.nhk/notification/xc341fin_r00"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15418206.html"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUC228VS0S6A221C2000000/"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-22-2006-02",
-          "title": "「ウマ娘」、23日11時ごろに再開予定　お詫びでジュエル5000個を配布へ",
-          "summary": "Cygamesは22日、長期メンテナンス中のゲーム「ウマ娘 プリティーダービー」を23日午前11時ごろに再開する予定だと発表しました。12月7日に関連サーバーへの不正アクセスを受けてサービスを停止し、AWSへの移行作業を進めてきました。再開後は既存の利用者も最大約2GBのデータを改めて取得する必要があります。\n\n長期停止のお詫びとして対象の利用者にジュエル5000個を配布し、停止中に獲得できなかった報酬などの補填も行います。再開直後はアクセス集中でゲームに接続しづらくなる可能性があるとしています。",
-          "publishedAt": "2026-12-22T18:42:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "電撃オンライン",
-              "url": "https://dengekionline.com/article/202612/98262"
-            },
-            {
-              "name": "GAME Watch",
-              "url": "https://game.watch.impress.co.jp/docs/news/2167066.html"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-22-2006-03",
-          "title": "旧規格のETC車載器、2031年度末から順次利用できなくなる　国交省など発表",
-          "summary": "国土交通省と高速道路各社は22日、ETC決済の安全性を高めるため、2031年度末にセキュリティ規格を変更する予定だと発表しました。変更後は新規格だけに対応するETCカードが順次発行され、旧規格の車載器はカードの切り替えに伴って使えなくなります。2027年4月から旧規格の車載器の新規セットアップを停止し、2030年度末には再セットアップも受け付けなくなります。\n\n車載器管理番号の先頭が「1」なら新規格、「0」なら旧規格です。国交省によると、2025年度のETC利用者の約4割が旧規格を使っており、期限までに新規格の機器への交換を呼びかけています。",
-          "publishedAt": "2026-12-22T19:06:00+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "国土交通省",
-              "url": "https://www.mlit.go.jp/report/press/road01_hh_002189.html"
-            },
-            {
-              "name": "NEXCO中日本",
-              "url": "https://www.c-nexco.co.jp/corporate/pressroom/news_release/6744.html"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15418229.html"
-            }
-          ]
         }
       ]
     },
