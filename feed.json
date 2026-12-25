@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:01:14+09:00",
+  "updatedAt": "2026-12-25T19:00:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,155 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1900",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T19:00:57+09:00",
+      "markets": "",
+      "highlight": "陸自隊員死亡事案の特別防衛監察、初期報告を公表　小泉防衛相「指摘を真摯に受け止める」",
+      "articles": [
+        {
+          "id": "2026-12-25-1900-01",
+          "title": "陸自隊員死亡事案の特別防衛監察、初期報告を公表　小泉防衛相「指摘を真摯に受け止める」",
+          "summary": "小泉進次郎防衛相は25日、陸上自衛隊員が公務外の活動に参加した後に死亡した事案を巡る特別防衛監察の初期報告を受け、記者会見で内容を明らかにしました。防衛相に伝えられた報告には重要な情報が十分に反映されず、小泉氏自身も積極的に情報を得ようとする姿勢ではなかったとの指摘を受けたと説明しました。小泉氏は指摘を重く受け止めていると述べました。\n\n同氏は監察の聞き取りを対面で受けたことを明らかにし、責任を果たすため課題に向き合う考えを示しました。今後も組織内の報告体制などの検証が続きます。",
+          "publishedAt": "2026-12-25T18:03:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "gsdf-matsumoto-private-training",
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1178952"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073100"
+            },
+            {
+              "name": "広島ホームテレビ（ANN）",
+              "url": "https://www.home-tv.co.jp/news/content/?news_id=000557938"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Shinjir%C5%8D_Koizumi_Ministry_of_Defence_portrait.jpg",
+          "imageCredit": {
+            "author": "防衛省ウェブサイト",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinjir%C5%8D_Koizumi_Ministry_of_Defence_portrait.jpg",
+            "caption": "資料写真：小泉進次郎防衛相（2025年10月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1900-02",
+          "title": "フルタイム労働者の平均月給、34万8500円で過去最高　前年比2.3％増",
+          "summary": "厚生労働省が25日に公表した2026年の賃金構造基本統計調査の速報によると、一般労働者の平均賃金は月34万8500円で、前年比2.3％増となりました。比較可能な1976年以降で最高額となり、5年連続で増加しました。学歴別では高校卒が30万7400円、大卒が40万2300円で、それぞれ3.4％と1.5％上昇しました。\n\n約5万3千の事業所からの回答に基づき、今年6月の賃金を集計した結果です。今回の速報は来年の春闘に向けた資料となり、今後公表される確定的な集計で数値が変わることがあります。",
+          "publishedAt": "2026-12-25T18:34:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/z2026/dl/sokuhou.pdf"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073099"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Koseirodosho1.jpg",
+          "imageCredit": {
+            "author": "っ",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koseirodosho1.jpg",
+            "caption": "資料写真：厚生労働省などが入る中央合同庁舎第5号館（2005年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1900-03",
+          "title": "1月使用分の電気料金、全10社値下がり　政府補助の拡大で最大910円安く",
+          "summary": "大手電力10社は25日、2027年1月使用分（2月請求分）の料金を発表し、標準家庭では全社で前月より713～910円下がることが分かりました。大手都市ガス4社も179～236円の値下がりとなります。政府の電気・ガス料金支援により、家庭向けの電気料金の値引きが1キロワット時当たり1円から4.5円に拡大します。\n\n東京電力エナジーパートナーでは標準的な家庭の料金が780円安い8783円になります。政府は2月使用分についても同水準の電気料金支援を予定しています。",
+          "publishedAt": "2026-12-25T17:44:00+09:00",
+          "topics": [
+            "energy",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073076"
+            },
+            {
+              "name": "東京電力エナジーパートナー",
+              "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261225j0101.pdf"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/TEPCO_HQ.jpg",
+          "imageCredit": {
+            "author": "Akonnchiroll",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TEPCO_HQ.jpg",
+            "caption": "資料写真：東京電力本社（2023年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1900-04",
+          "title": "中道改革連合、来年の政党交付金を受け取らず　1月末から2月に解散へ",
+          "summary": "中道改革連合の渡辺創代表は25日、2027年分の政党交付金を受け取る権利を放棄し、清算を終えた後に党を解散する方針を発表しました。合流を想定していた民主改革の会が24日に解党方針を示したことを受けた判断です。今年分の政党交付金については約3億6000万円を国庫に返す見通しで、28日に財政処理を説明します。\n\n渡辺氏は、民主改革の会の小川淳也氏から入党願が出されたことも明らかにしました。渡辺氏自身は手続きが順調に進めば28日に立憲民主党に入党届を提出する考えで、中道改革連合は1月末から2月の解散を想定しています。",
+          "publishedAt": "2026-12-25T17:00:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3185600?display=1"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073048"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-1900-05",
+          "title": "2025年の農業総産出額、過去最高の12兆3851億円　米や鶏卵の価格上昇",
+          "summary": "農林水産省は25日、2025年の全国の農業総産出額が前年比14.9％増の12兆3851億円となったと発表しました。1955年の統計開始以来の最高額で、米や鶏卵の価格上昇などが産出額を押し上げました。米は57.7％増の4兆241億円、鶏卵は36.3％増の7859億円でした。\n\n一方、野菜は価格低下などで6.8％減少しました。農業生産資材の価格が高水準で推移する中、生産農業所得は33.0％増の5兆2732億円となりました。",
+          "publishedAt": "2026-12-25T17:34:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "農林水産省",
+              "url": "https://www.maff.go.jp/j/tokei/kouhyou/nougyou_sansyutu/pdf/shotoku_zenkoku_25.pdf"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073067"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Norinsuisansho.jpg",
+          "imageCredit": {
+            "author": "っ",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Norinsuisansho.jpg",
+            "caption": "資料写真：農林水産省（2005年、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1801",
       "edition": "update",
@@ -7218,60 +7367,6 @@
       ]
     },
     {
-      "id": "2026-12-22-1803",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T18:03:55+09:00",
-      "markets": "",
-      "highlight": "韓国、SKブロードバンドのAI基盤事業分割を条件付き承認　来年2月に新会社",
-      "articles": [
-        {
-          "id": "2026-12-22-1803-01",
-          "title": "韓国、SKブロードバンドのAI基盤事業分割を条件付き承認　来年2月に新会社",
-          "summary": "韓国の科学技術情報通信部は12月22日、通信会社SKブロードバンドのデータセンターと海底ケーブル事業を新会社SKホライゾン（仮称）へ移す計画を条件付きで承認しました。分割予定日は2027年2月1日で、当初は親会社のSKテレコムが両社の全株式を保有します。同省は既存通信網への5年間で約4兆1700億ウォン以上の投資や、分割を理由とした個人利用者への不当な不利益の禁止を条件にしました。\n\n新会社には318メガワット以上のデータセンター容量と3本以上の海底ケーブルの拡充計画なども求めています。今後は外部投資家による株式取得に関する公益性審査などが行われる予定です。",
-          "sources": [
-            {
-              "name": "韓国科学技術情報通信部",
-              "url": "https://www.msit.go.kr/bbs/view.do?mId=307&mPid=208&bbsSeqNo=94&nttSeqNo=3188138"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261222008000320"
-            },
-            {
-              "name": "AI Times",
-              "url": "https://www.aitimes.com/news/articleView.html?idxno=218753"
-            }
-          ],
-          "publishedAt": "2026-12-22T15:01:57+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-22-1803-02",
-          "title": "オムロンデジタルとGSX、工場のサイバー対策で提携へ　25日に開始",
-          "summary": "サイバーセキュリティ企業のグローバルセキュリティエキスパート（GSX）は12月22日、オムロンの完全子会社であるオムロンデジタルと業務提携することを取締役会で決議しました。契約の締結と事業の開始は25日を予定しています。\n\n製造現場のデジタル化が進む一方、サイバー攻撃による生産停止が供給網全体に波及するリスクが高まっています。両社は製造設備の運用・制御技術と情報システム向けのセキュリティ対策を組み合わせ、工場のリスク分析から対策計画の策定までを支援します。安全なデジタル化の導入支援や、製造現場の担当者に対する教育も提供する方針です。",
-          "sources": [
-            {
-              "name": "グローバルセキュリティエキスパート（適時開示）",
-              "url": "https://www.release.tdnet.info/inbs/140120261222500938.pdf"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOUF226JN0S6A221C2000000/"
-            }
-          ],
-          "publishedAt": "2026-12-22T15:30:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7474,6 +7569,14 @@
   ],
   "stories": [
     {
+      "id": "gsdf-matsumoto-private-training",
+      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
+      "summary": "陸上自衛隊員が公務外の活動に参加した後に死亡した事案で、防衛省は特別防衛監察を実施しています。25日の初期報告では、防衛相に重要な情報が十分伝わっておらず、小泉防衛相自身も積極的に情報を得ようとする姿勢ではなかったと指摘されました。小泉氏は指摘を受け止め、責任を果たすため課題に向き合う考えを示しました。",
+      "updatedAt": "2026-12-25T18:03:00+09:00",
+      "articleCount": 3,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
+    },
+    {
       "id": "mynaportal-data-breach",
       "title": "マイナポータル関連システムの不正アクセスと情報流出",
       "summary": "デジタル庁が運用する電子申請システムなどで約30万人分の個人情報が流出した可能性が判明しました。電子申請サービスの一部は停止しており、調査と対象者への通知を進めながら2027年1月の早期復旧を目指しています。",
@@ -7494,14 +7597,6 @@
       },
       "articleCount": 2,
       "updatedAt": "2026-12-25T08:53:00+09:00"
-    },
-    {
-      "id": "gsdf-matsumoto-private-training",
-      "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
-      "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は主催した元隊員と現役隊員の計5人を傷害の疑いで逮捕しました。防衛省が特別防衛監察を進める中、高市首相は23日、自身への報告が12月8日朝だったと説明し、報告体制の検証と再発防止を求めました。",
-      "updatedAt": "2026-12-23T21:32:00+09:00",
-      "articleCount": 2,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
       "id": "starship-flight-16",
