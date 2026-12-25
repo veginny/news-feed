@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T11:07:13+09:00",
+  "updatedAt": "2026-12-25T12:00:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,94 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T12:00:12+09:00",
+      "markets": "",
+      "highlight": "政府、AI・半導体・ロボット支援に1兆9815億円　2027年度予算案に計上",
+      "articles": [
+        {
+          "id": "2026-12-25-1200-01",
+          "title": "政府、AI・半導体・ロボット支援に1兆9815億円　2027年度予算案に計上",
+          "summary": "政府が25日に閣議決定した2027年度予算案で、AI・半導体・ロボット分野の支援に計1兆9815億円が盛り込まれました。エネルギー対策特別会計に8875億円、新設する特別会計に1兆940億円を計上します。前者には次世代半導体の技術開発やフィジカルAI向けのマルチモーダル基盤モデル開発費4187億円などが含まれます。\n\n新設の特別会計では、AIロボットの部品開発・量産化や先端半導体の国内製造拠点整備などを後押しします。政府はこれらの支援を通じ、国内のAI・半導体産業の供給基盤と国際競争力を強化する方針です。",
+          "publishedAt": "2026-12-25T09:23:00+09:00",
+          "topics": [
+            "ai",
+            "semiconductors",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "財務省（経済産業関連予算）",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/07.pdf"
+            },
+            {
+              "name": "経済産業省（予算概要）",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/08.pdf"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344277"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/METI_Japan1.jpg",
+          "imageCredit": {
+            "author": "BlackRiver",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:METI_Japan1.jpg",
+            "caption": "資料写真：経済産業省総合庁舎本館（2007年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1200-02",
+          "title": "アドウェイズ子会社AWU、ゲームの新ブランド3つを設立　外部開発者の配信支援も",
+          "summary": "アドウェイズ子会社のAWUは25日、Steam向けゲームを展開する3つの新ブランドを設立したと発表しました。友人同士の協力プレイに重点を置く「FullPa Games」、物語を中心とした「Hollow Ink」、VTuberや配信者と共同企画する「Clip Arcade」です。2027年に3ブランドから合計7本以上の発売を予定しています。\n\nFullPa Gamesでは自社開発に加え、国内外の個人・法人が制作するオンライン協力ゲームの販売を支援します。同日から事前相談を受け付け、配信者を活用した広報、多言語化、ストアページ制作などの支援を行う方針です。",
+          "publishedAt": "2026-12-25T10:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "4Gamer",
+              "url": "https://www.4gamer.net/games/991/G999101/20261224043/"
+            },
+            {
+              "name": "Gamer（メーカー発表）",
+              "url": "https://www.gamer.ne.jp/news/202612250005/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-1200-03",
+          "title": "協力型ゲーム「ナマコリウム」、大型更新を配信　6ステージと新たな協力要素を追加",
+          "summary": "Polyscapeは25日、PC向けリアルタイムストラテジー「NAMAKORIUM（ナマコリウム）」のバージョン1.1.0を配信しました。海中の汚染を取り除くナマコを操作し、最大4人で協力するゲームです。今回の更新では6ステージが加わり、ソロ用と協力用を合わせて12マップが追加されました。\n\n新要素の「親分ナマコ」は仲間と合流して大きくなり、海流をせき止めたり、背中を橋として利用したりできます。また、鑑賞できる海の生物が18種類増えて69種類になり、協力プレイ中の接続に関する不具合も修正されました。",
+          "publishedAt": "2026-12-25T09:47:07+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "Polyscape（Steam）",
+              "url": "https://steamcommunity.com/games/3866920/announcements/detail/391413824907905100"
+            },
+            {
+              "name": "4Gamer",
+              "url": "https://www.4gamer.net/games/939/G093967/20261225003/"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612250003/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1107",
       "edition": "update",
