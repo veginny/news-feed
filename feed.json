@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T14:04:20+09:00",
+  "updatedAt": "2026-12-25T15:05:50+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,142 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1505",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T15:05:50+09:00",
+      "markets": "",
+      "highlight": "マイナポータル連携サービス、約30万人の個人情報流出の可能性　9000人分のマイナンバーも",
+      "articles": [
+        {
+          "id": "2026-12-25-1505-01",
+          "title": "マイナポータル連携サービス、約30万人の個人情報流出の可能性　9000人分のマイナンバーも",
+          "summary": "デジタル庁は25日、マイナポータルを通じた電子申請システムなどへの不正アクセスで、約30万人の個人情報が外部に漏れた可能性があると発表しました。氏名や住所などに加え、約9000人分のマイナンバー、約1万1000人分の口座番号が含まれます。マイナポータル本体やマイナ保険証の仕組みへの不正アクセスは確認されていません。\n\n対象者への通知を順次行う予定で、現時点で情報悪用による二次被害は確認されていません。引っ越しやパスポートなどの電子申請、法人設立のワンストップサービスは停止しており、同庁は2027年1月中の早期復旧を目指しています。",
+          "publishedAt": "2026-12-25T14:03:00+09:00",
+          "topics": [
+            "tech",
+            "society",
+            "politics"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "storyId": "mynaportal-data-breach",
+          "sources": [
+            {
+              "name": "デジタル庁",
+              "url": "https://www.digital.go.jp/press/20261225_01"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2072952"
+            },
+            {
+              "name": "Impress Watch",
+              "url": "https://www.watch.impress.co.jp/docs/news/2168095.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Toshiharu_Furukawa_20260918_shunin.jpg",
+          "imageCredit": {
+            "author": "デジタル庁",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toshiharu_Furukawa_20260918_shunin.jpg",
+            "caption": "資料写真：古川俊治デジタル大臣の就任会見（2026年9月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1505-02",
+          "title": "日韓外相、首脳会談に向け調整加速で一致　年明けに次官戦略対話も",
+          "summary": "茂木敏充外相は25日、韓国の任雄淳外相と電話会談しました。2027年1月に調整されている日韓首脳会談で、幅広い分野の具体的な成果を出すため準備を加速させることで一致しました。\n\n両外相は日韓関係を安定的に発展させることと、米国を含む3カ国の連携の重要性を確認しました。また、年明け早期に外交次官による戦略対話を開催する方針です。茂木氏は北朝鮮による日本人拉致問題の解決への協力も求め、任氏は支持を表明しました。",
+          "publishedAt": "2026-12-25T14:17:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04681.html"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2072955"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Official_portrait_of_Toshimitsu_Motegi_2024.jpg",
+          "imageCredit": {
+            "author": "外務省",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Toshimitsu_Motegi_2024.jpg",
+            "caption": "資料写真：茂木敏充氏（2024年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1505-03",
+          "title": "中部電力、原子力本部長に植田光紀氏　浜岡原発の不正受け組織改革",
+          "summary": "中部電力は25日、2027年2月1日付で静岡地域本部長の植田光紀常務執行役員を専務執行役員・原子力本部長に起用する人事を発表しました。共同通信によると、林欣吾前社長や勝野哲前会長ら歴代3社長は2026年度末に特別顧問を退く予定です。\n\n同社は浜岡原発の耐震審査に関する不正を受け、経営や組織体制の見直しを進めています。原子力規制委員会は23日に追加検査の実施を決めており、改善策の実効性が今後の焦点です。",
+          "publishedAt": "2026-12-25T14:44:00+09:00",
+          "topics": [
+            "energy",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "中部電力（役員人事）",
+              "url": "https://www.chuden.co.jp/publicity/press/1218898_3273.html"
+            },
+            {
+              "name": "中部電力（2月1日付人事資料）",
+              "url": "https://www.chuden.co.jp/resource/file/20261225_HD0201yakuin.pdf"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2072966"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hamaoka_NPP_201005.jpg",
+          "imageCredit": {
+            "author": "E-190",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamaoka_NPP_201005.jpg",
+            "caption": "資料写真：浜岡原子力発電所（2010年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1505-04",
+          "title": "いのちの党、所属参院議員5人全員が離党届　天畠共同代表も提出",
+          "summary": "いのちの党（旧れいわ新選組）の天畠大輔参院議員は25日、離党届を提出し、共同代表を退くことを自身の公式サイトで公表しました。これにより、党所属の参院議員5人が全員、離党届を提出したことになります。\n\n天畠氏は党改革の方針を巡って執行部内の意見が一致しなかったことを理由に挙げました。同党は24日に参院会派の解散届を提出しており、天畠氏は今後無所属で議員活動を続ける考えを示しています。",
+          "publishedAt": "2026-12-25T14:24:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "天畠大輔参院議員（公式サイト）",
+              "url": "https://tennohatakenimihanarunoka.com/preliminary-report/%E3%81%84%E3%81%A4%E3%82%82%E6%94%AF%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%82%8B%E7%9A%86%E3%81%95%E3%81%BE%E3%81%B8/"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2072968"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Daisuke_Tenbata_2022-6-26%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "Noukei314",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daisuke_Tenbata_2022-6-26(cropped).jpg",
+            "caption": "資料写真：天畠大輔氏（2022年6月、掲載元のトリミング済み写真を改変せず使用）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1404",
       "edition": "update",
@@ -6968,195 +7104,6 @@
       ]
     },
     {
-      "id": "2026-12-22-1501",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T15:01:51+09:00",
-      "markets": "日経平均は14時58分時点で前日比358円59銭安の6万1080円17銭（0.58％安）、ドル円は14時53分時点で161円54～56銭。",
-      "highlight": "JR九州、加盟店向け精算システムに不正アクセス　明細約1万1000件が流出",
-      "articles": [
-        {
-          "title": "JR九州、加盟店向け精算システムに不正アクセス　明細約1万1000件が流出",
-          "summary": "JR九州は22日、ポイントサービス「JRキューポアプリ」の加盟店との精算に使うシステムが不正アクセスを受け、約1万1000件の明細データが流出したと発表しました。対象は取引日時、店舗名、支払金額、決済手段と内部の会員識別番号で、氏名や住所、電話番号、メールアドレス、クレジットカード番号は含まれていません。\n\n同社によると、利用者向けアプリとポイントの付与・利用システムへの影響はなく、通常どおり利用できます。不正利用や外部への公開は確認されておらず、被害を受けた精算システムは外部アクセスを遮断しています。同社は安全対策と調査を進め、対象となる可能性のある利用者への通知について改めて案内する方針です。\n\n資料写真：JR九州本社が入る博多駅前ビジネスセンター（2024年、Hirho / Wikimedia Commons、CC BY-SA 4.0）",
-          "publishedAt": "2026-12-22T14:50:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "JR九州",
-              "url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/22/20261222_jr_kyupo.pdf"
-            },
-            {
-              "name": "日本経済新聞",
-              "url": "https://www.nikkei.com/article/DGXZQOJC223BW0S6A221C2000000/"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Hakata_Ekimae_Business_Center_the_SE_side_25-21_Hakata-eki-mae_3-ch%C5%8Dme_Hakata-ku_Fukuoka_20240430.jpg/1280px-Hakata_Ekimae_Business_Center_the_SE_side_25-21_Hakata-eki-mae_3-ch%C5%8Dme_Hakata-ku_Fukuoka_20240430.jpg",
-          "imageCredit": {
-            "author": "Hirho",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakata_Ekimae_Business_Center_the_SE_side_25-21_Hakata-eki-mae_3-ch%C5%8Dme_Hakata-ku_Fukuoka_20240430.jpg",
-            "caption": "JR九州本社が入るビル（2024年の資料写真）"
-          },
-          "id": "2026-12-22-1501-01"
-        },
-        {
-          "title": "福岡県議2人が辞職　海外視察中のゴルフ問題で本会議が許可",
-          "summary": "福岡県議会は22日の本会議で、松尾統章議員と秋田章二議員の辞職願を許可しました。両氏は2024年1月のハワイ視察中、公務の時間帯に蔵内勇夫前議長らとゴルフをしたことなどが問題となり、自民党県議団を離脱していました。\n\n前日に両氏への議員辞職勧告決議案が提出されていましたが、22日午前に辞職願が出されたため、決議案は取り下げられました。松尾氏と秋田氏は記者団に反省と謝罪を表明しました。県議会の百条委員会や第三者委員会は、海外視察を巡る問題の調査を続けています。\n\n資料写真：福岡県議会棟（2022年、Hirho / Wikimedia Commons、CC BY-SA 4.0）",
-          "publishedAt": "2026-12-22T14:18:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "RKB毎日放送",
-              "url": "https://newsdig.tbs.co.jp/articles/rkb/3174940?display=1"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15415583.html"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Fukuoka_Prefectural_Assembly_7-7_Higashik%C5%8Den_Hakata-ku_Fukuoka_City_20221103.jpg/1280px-Fukuoka_Prefectural_Assembly_7-7_Higashik%C5%8Den_Hakata-ku_Fukuoka_City_20221103.jpg",
-          "imageCredit": {
-            "author": "Hirho",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fukuoka_Prefectural_Assembly_7-7_Higashik%C5%8Den_Hakata-ku_Fukuoka_City_20221103.jpg",
-            "caption": "福岡県議会棟（2022年の資料写真）"
-          },
-          "id": "2026-12-22-1501-02"
-        },
-        {
-          "title": "彦根城の世界文化遺産推薦を閣議了解　2028年夏の登録審議目指す",
-          "summary": "政府は22日、滋賀県彦根市の彦根城を世界文化遺産に推薦するため、正式な推薦書をユネスコ世界遺産センターに提出することを閣議で了解しました。江戸時代の大名による地方統治の仕組みを示す遺産として推薦します。\n\n文化庁によると、推薦書は2027年2月1日までに提出する予定です。同年春以降に諮問機関のイコモスが現地調査を行い、2028年春ごろの勧告を経て、同年夏ごろの世界遺産委員会で登録の可否が審議される見通しです。\n\n資料写真：彦根城天守（2022年、先従隗始 / Wikimedia Commons、CC0 1.0）",
-          "publishedAt": "2026-12-22T13:39:43+09:00",
-          "topics": [
-            "culture"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "文化庁",
-              "url": "https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/pdf/94480201_01.pdf"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15416314.html"
-            }
-          ],
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hikone_Castle_20221113_04.jpg/1280px-Hikone_Castle_20221113_04.jpg",
-          "imageCredit": {
-            "author": "先従隗始",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hikone_Castle_20221113_04.jpg",
-            "caption": "彦根城天守（2022年の資料写真）"
-          },
-          "id": "2026-12-22-1501-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1445",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T14:45:00+09:00",
-      "markets": "日経平均は14時時点で前日比244円94銭安の6万1193円82銭、TOPIXは13.86ポイント高の3923.55（共同）。ドル円は1ドル＝161円台後半で方向感に乏しい動き（ロイター）。",
-      "highlight": "厚労省、血管炎治療薬「タブネオス」の承認取り消しを決定　23人死亡、キッセイ薬品に業務改善命令",
-      "articles": [
-        {
-          "title": "厚労省、血管炎治療薬「タブネオス」の承認取り消しを決定　23人死亡、キッセイ薬品に業務改善命令",
-          "summary": "厚生労働省は22日、キッセイ薬品工業（長野県）の血管炎治療薬「タブネオス」（一般名アバコパン）について、医薬品医療機器法に基づき製造販売の承認を取り消すと発表しました。取り消しは来年3月31日付で、同社には同日付で業務改善命令を出しました。承認の根拠となった国際臨床試験の評価結果の信頼性に問題があったためで、希少疾病用医薬品の指定も3月末で取り消されます。\n\nタブネオスは2022年に発売され、国内では重い肝機能障害による死亡が23例報告されており、このうち8例は副作用との因果関係が否定できないとされています。共同通信によると、試験の当初の解析では有効性が示されず、その後、担当者が選んだ症例で再評価して承認申請していました。読売新聞は、検証の結果、既存薬より高い効果があるとはいえないことが分かったと伝えています。米国では今年4月に取り消しが提案され、欧州は8月に承認を取り消しており、英国も来年3月に取り消す予定です。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071481"
-            },
-            {
-              "name": "Medical Tribune（読売新聞）",
-              "url": "https://medical-tribune.co.jp/news/articles/?blogid=7&entryid=626897"
-            }
-          ],
-          "publishedAt": "2026-12-22T12:00:00+09:00",
-          "topics": [
-            "health"
-          ],
-          "importance": 3,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201000685.-.-.CI0003.jpg?itok=9iK43HJ_",
-          "id": "2026-12-22-1445-01"
-        },
-        {
-          "title": "ファミレス「ココス」の持ち帰り予約サイトに不正アクセス　顧客情報最大約115万件が漏えいの恐れ",
-          "summary": "ゼンショーホールディングスは22日、子会社のココスジャパンが運営するファミリーレストラン「ココス」の持ち帰り予約サイトに関連するファイルに不正アクセスがあり、顧客の個人情報114万9405件が閲覧された可能性が高いと発表しました。共同通信によると、クレジットカード番号は上6桁と下2桁だけが閲覧できる状態でした。\n\nメールアドレスや電話番号も流出した可能性がありますが、直接は読み取れない形に変換されていたということです。時事通信によると、現時点で情報の不正利用は確認されていません。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071509"
-            },
-            {
-              "name": "リスク対策.com（時事）",
-              "url": "https://www.risktaisaku.com/articles/370253041353"
-            }
-          ],
-          "publishedAt": "2026-12-22T12:33:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 2,
-          "id": "2026-12-22-1445-02"
-        },
-        {
-          "title": "福島第1原発の廃炉工程表、来夏までに改定へ　木原官房長官が赤沢経産相に指示",
-          "summary": "政府は22日、首相官邸で東京電力福島第1原発の廃炉と処理水に関する関係閣僚会議を開き、木原官房長官が赤沢経済産業相に、政府と東電の廃炉工程表「中長期ロードマップ」を来年夏ごろまでに改定するよう指示しました。現行の工程表は2051年までの廃炉完了を目標としています。\n\n最難関とされる溶融核燃料（デブリ）の取り出しは当初の計画から遅れており、専門家からは2051年の完了は難しいとの指摘も出ています。木原長官は会見で、安全確保を最優先に2051年までの廃止措置終了を目指すと述べ、目標を維持する考えを示しました。会議では廃炉と地域経済の好循環に向けた政策の取りまとめも求められ、自律して動く「フィジカルAI」を使った作業の安全性・効率化も進める方針です。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071459"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17152800"
-            }
-          ],
-          "publishedAt": "2026-12-22T12:03:00+09:00",
-          "topics": [
-            "energy",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201000751.-.-.CI0003.jpg?itok=dEoCOps2",
-          "id": "2026-12-22-1445-03"
-        },
-        {
-          "title": "米政府、赤十字本部をトランプ氏の大統領図書館財団に2500万ドルで売却へ　米紙報道、赤十字は「法的根拠ない」",
-          "summary": "米紙ワシントン・ポストは21日（日本時間22日）、連邦政府の不動産を管理する一般調達局（GSA）が、首都ワシントンにある米赤十字社の本部施設を、トランプ大統領の大統領図書館財団に2500万ドル（約40億円）で売却することで合意したと報じました。ロイター通信とAFP通信によると、売却価格は不動産評価額の4分の1に満たず、対象はホワイトハウス近くの建物3棟で、手続きは90日以内に完了する見通しです。\n\n米赤十字社のクリフ・ホルツCEOは、GSAやホワイトハウスとは協議しておらず、GSAに売却の法的根拠はないとの見解を示しました。AFPによると、GSAの報道官は取引は売却の法的要件をすべて満たし、本部としての指定や歴史的建造物としての保護も維持されると説明しています。野党民主党の議員からは違法だとして阻止を目指す声が出ています。トランプ氏は図書館本体をフロリダ州マイアミに建設する意向を示しています。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668565"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344101"
-            }
-          ],
-          "publishedAt": "2026-12-22T11:15:00+09:00",
-          "topics": [
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/c/1200x/img_ec81bb953f371d985c5d21dbf570beb338480.jpg",
-          "id": "2026-12-22-1445-04"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7358,6 +7305,13 @@
     }
   ],
   "stories": [
+    {
+      "id": "mynaportal-data-breach",
+      "title": "マイナポータル関連システムの不正アクセスと情報流出",
+      "summary": "デジタル庁が運用する電子申請システムなどで約30万人分の個人情報が流出した可能性が判明しました。電子申請サービスの一部は停止しており、調査と対象者への通知を進めながら2027年1月の早期復旧を目指しています。",
+      "articleCount": 1,
+      "updatedAt": "2026-12-25T14:03:00+09:00"
+    },
     {
       "id": "iss-cooling-system-repair",
       "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
