@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T21:08:07+09:00",
+  "updatedAt": "2026-12-25T23:01:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,93 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-2301",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T23:01:51+09:00",
+      "markets": "",
+      "highlight": "北海道・三陸沖後発地震注意情報、特別な備えの呼びかけ終了　日頃の地震対策は継続を",
+      "articles": [
+        {
+          "id": "2026-12-25-2301-01",
+          "title": "北海道・三陸沖後発地震注意情報、特別な備えの呼びかけ終了　日頃の地震対策は継続を",
+          "summary": "気象庁と防災庁による「北海道・三陸沖後発地震注意情報」に伴う特別な備えの呼びかけが、25日午後10時に終了しました。18日に北海道東方沖で最大震度5強を観測した地震を受け、北海道から千葉県までの182市町村が対象となっていました。政府は今回の地震から1週間が経過したことを踏まえ、特別な対応を終えました。\n\n千島海溝や日本海溝沿いでは引き続き大規模地震や津波が起こる可能性があり、両庁は家具の固定や避難経路の確認など、平時の備えを続けるよう求めています。",
+          "publishedAt": "2026-12-25T22:00:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179214"
+            },
+            {
+              "name": "防災庁・気象庁",
+              "url": "https://www.bousai.go.jp/pdf/261225_1700.pdf"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/JMA_Toranomon_office_2020-11-24.jpg",
+          "imageCredit": {
+            "author": "Europeans1145",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg",
+            "caption": "資料写真：東京都港区の気象庁庁舎（2020年11月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-2301-02",
+          "title": "DeepSeek、検索APIが画像検索に対応　文章や画像から検索可能に",
+          "summary": "中国のAI企業DeepSeekは25日、開発者向け検索APIの公式文書を更新し、画像検索への対応を明らかにしました。文章を使って画像を探す方法と、入力画像をもとに類似の画像を探す方法の両方に対応します。画像の一部を指定した検索や、補足の文章を組み合わせた検索も可能で、画像とテキストを含む構造化された結果を返します。\n\n独自の検索エンジンを利用するこのAPIは10月に提供が始まり、AIエージェントなどに検索機能を組み込む用途を想定しています。直接APIを利用する場合の料金はテキスト検索と同じで、成功したリクエスト1000件当たり0.75ドルです。",
+          "publishedAt": "2026-12-25T22:28:33+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/740.htm"
+            },
+            {
+              "name": "DeepSeek（公式API文書）",
+              "url": "https://api-docs.deepseek.com/guides/search/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-2301-03",
+          "title": "三浦佳生、全日本フィギュア男子SPで首位　104.37点、中田璃士が2位",
+          "summary": "フィギュアスケートの全日本選手権が25日に大阪府門真市で開幕し、男子ショートプログラム（SP）で三浦佳生選手が104.37点を獲得して首位に立ちました。三浦選手は2種類の4回転ジャンプを成功させ、技術点は59.98点でした。昨季の世界ジュニア選手権王者、中田璃士選手が100.00点で2位となりました。ミラノ・コルティナ冬季五輪銅メダルの佐藤駿選手は94.79点で3位につけ、上位24選手がフリーへ進みます。",
+          "publishedAt": "2026-12-25T21:06:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "日本スケート連盟（公式結果）",
+              "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/SEG001.htm"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073058"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Kao_Miura_2024_Worlds_Short_Program_8.jpg",
+          "imageCredit": {
+            "author": "FloweringDagwood",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kao_Miura_2024_Worlds_Short_Program_8.jpg",
+            "caption": "資料写真：2024年世界選手権男子SPで演技する三浦佳生選手（改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-2108",
       "edition": "update",
@@ -7168,112 +7255,6 @@
             }
           ],
           "id": "2026-12-22-2307-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-2245",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T22:45:00+09:00",
-      "markets": "日経平均の終値は425円16銭安の6万1013円60銭、TOPIXは11.82ポイント高の3921.51（共同）。北海ブレント先物は1バレル91.63ドルと2週間ぶりの高値（日本時間18時46分、ロイター）。",
-      "highlight": "中国商務省、米議会の半導体輸出規制強化法案を「極めて悪質」と非難",
-      "articles": [
-        {
-          "title": "中国商務省、米議会の半導体輸出規制強化法案を「極めて悪質」と非難　赤沢経産相も懸念",
-          "summary": "中国商務省の報道官は22日、米議会が米東部時間21日に可決した「2026年輸出管理近代化法案」について、国家安全保障の概念を過度に広げ、国際的な経済・貿易秩序を大きく損なうとする談話を出しました。AFP通信によると、報道官は米国の行為を「極めて悪質だ」と非難し、米国が一方的な行動を続けるなら断固として対抗措置を取ると警告しました。法案は先端半導体や関連品目の輸出規制を強め、同盟国にも中国向けの製造装置の販売を絞るよう促す内容です。\n\n日本の赤沢亮正経済産業相も22日の閣議後の記者会見で、米国の規制を域外に適用する仕組みについて「各国が自らの主権の下に連携して輸出管理を行うという前提を毀損する恐れがある」と述べました。ロイター通信によると、赤沢氏は法律として成立するかを注視するとし、日本の装置メーカーへの影響は、成立前で運用も分からないとしてコメントを控えました。法案はトランプ大統領の署名を待つ段階で、ホワイトハウスは署名するかどうかを明らかにしていません。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668619"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344131"
-            },
-            {
-              "name": "証券時報（中国商務省の談話）",
-              "url": "https://www.stcn.com/article/detail/4390842.html"
-            }
-          ],
-          "publishedAt": "2026-12-22T16:52:00+09:00",
-          "topics": [
-            "semiconductors",
-            "china",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/c/a/1620wm/img_ca141be05952a5e007f3a268a864fbd11658305.jpg",
-          "id": "2026-12-22-2245-01"
-        },
-        {
-          "title": "イラン、イラク南部の無人機攻撃で自国民3人死亡　米国を非難し「痛みを伴う報復」を警告",
-          "summary": "イラク南部ジーカール県で21日、バスラとバグダッドを結ぶ幹線道路を走っていた車が無人機による攻撃を受け、イラン人3人とイラク人1人の計4人が死亡しました。AP通信によると、イラクの武装組織関係者は、死亡したのは親イラン組織カタイブ・ヒズボラの司令官と、イラン革命防衛隊に関係する顧問3人だと説明しています。イラン外務省は22日、攻撃を「米国の犯罪者によるテロ攻撃」と非難し、自国民と権益を守るためあらゆる手段を使うと表明しました。\n\nロイター通信によると、イラン最高安全保障委員会のモフセン・レザイ事務局長も22日、Xに敵は「性急な暗殺」に訴えたと投稿し、「痛みを伴う報復」が待っていると警告しました。米中央軍はコメントを控えており、米国は関与を認めていません。イラク政府は攻撃を主権を侵害する「犯罪的な攻撃」と非難しましたが、誰の仕業かには触れていません。テヘラン西方では20日にも車の爆発で2人が死亡しており、イラン側は暗殺だとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344163"
-            },
-            {
-              "name": "WSET（TNND・AP）",
-              "url": "https://wset.com/news/nation-world/iran-blames-united-states-for-iraq-drone-strike-that-killed-4-including-3-iranians-us-central-command-dhi-qar-province-foreign-ministry-kataib-hezbollah-militia-prime-minister-ali-al-zaidi"
-            }
-          ],
-          "publishedAt": "2026-12-22T21:44:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/9/1200x/img_49f59bd8422790f31230b5d9083a44d055332.jpg",
-          "id": "2026-12-22-2245-02"
-        },
-        {
-          "title": "知床観光船の運航会社社長、押収された船体の受け取りを拒否　「処分して差し支えない」と回答",
-          "summary": "2022年に北海道・知床半島沖で観光船「KAZU 1（カズワン）」が沈没し、乗客乗員26人が死亡・行方不明となった事故で、釧路地検は22日、証拠品として押収していた船体の受け取りを、運航会社「知床遊覧船」社長の桂田精一被告（63）が拒否したと明らかにしました。UHB北海道文化放送によると、桂田被告と同社は14日、それぞれの名義で返還を拒む回答書を検察に送り、理由の説明はなく「検察が法令に従い処分して差し支えない」との趣旨だったということです。\n\n桂田被告は今年6月、年度内に船体を受け取るとの誓約書を地検に出していましたが、10月の現況確認に姿を見せず、手続きが滞っていました。STV札幌テレビは、被告側が引き取った場合にかかる費用を乗客家族らへの賠償に充てたい考えだと伝えています。船体は網走市で保管されており、一部の遺族は事故を風化させないため保管を求めています。地検は「誠に遺憾」とコメントし、今後は法令に従って扱いを判断します。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071659"
-            },
-            {
-              "name": "UHB北海道文化放送",
-              "url": "https://www.uhb.jp/news/single.html?id=64412"
-            },
-            {
-              "name": "STV札幌テレビ",
-              "url": "https://www.stv.jp/news/stvnews/kiji/st72810bcd24a140a2a9956e896a82ceb5.html"
-            }
-          ],
-          "publishedAt": "2026-12-22T15:14:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201001576.-.-.CI0003.jpg?itok=JoqD7PcR",
-          "id": "2026-12-22-2245-03"
-        },
-        {
-          "title": "高齢者医療費の3割負担拡大、結論先送りへ　自民・維新が調整",
-          "summary": "自民党と日本維新の会は、70歳以上の医療費の窓口負担を3割とする対象の拡大について、実施時期や範囲の結論を先送りする方向で調整に入りました。共同通信が22日伝えました。年内に一定の結論を出す予定でしたが、高齢者の負担増が2027年の統一地方選や28年の参院選に響くとの懸念が自民党内で強まったためで、少数与党の参院では関連法改正案の可決も見通しにくいとしています。両党は来年以降も検討を続けます。\n\n政府側は15日、70～74歳の窓口負担を原則2割から3割に上げ、3割となる「現役並み所得」の基準を383万円以上から280万円以上に下げる案を示していました。テレビ朝日系（ANN）は17日、政府・与党が年内の結論を先送りする方向で調整していると報じていました。現役世代の社会保険料負担の軽減は維新が重視する政策で、連立合意にも盛り込まれています。現在の窓口負担は原則、70～74歳が2割、75歳以上が1割です。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071850"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17141642"
-            }
-          ],
-          "publishedAt": "2026-12-22T21:49:00+09:00",
-          "topics": [
-            "health",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201001889.-.-.CI0003.jpg?itok=mEQR9cQ1",
-          "id": "2026-12-22-2245-04"
         }
       ]
     },
