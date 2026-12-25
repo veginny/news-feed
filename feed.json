@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T00:04:35+09:00",
+  "updatedAt": "2026-12-26T01:03:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,96 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-0103",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T01:03:01+09:00",
+      "markets": "",
+      "highlight": "ゆうちょ銀行、国際送金サービスに不正アクセス　約4万5000人の情報が流出した可能性",
+      "articles": [
+        {
+          "id": "2026-12-26-0103-01",
+          "title": "ゆうちょ銀行、国際送金サービスに不正アクセス　約4万5000人の情報が流出した可能性",
+          "summary": "ゆうちょ銀行は25日、インターネットの国際送金サービスが不正アクセスを受け、利用者の個人情報が流出したと発表しました。利用登録者約4万5000人と送金の受取人が調査対象で、現時点で送金人379人、受取人360人の情報流出を確認しています。流出の可能性がある情報は氏名、住所、口座番号などで、残高や暗証番号、パスワードの流出は確認されていません。\n\n不正アクセスは20～21日に発生し、銀行が24日に検知してサービスを停止しました。不正送金や他サービスへの影響は確認されておらず、同行は対象者への個別連絡を進めるとともに、銀行を装った不審なメールなどに注意するよう求めています。",
+          "publishedAt": "2026-12-25T23:14:00+09:00",
+          "topics": [
+            "tech",
+            "society"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073213"
+            },
+            {
+              "name": "ゆうちょ銀行",
+              "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Osaka_Central_Postal_Office_%26_Japan_Post_Bank_Osaka_Branch.jpg",
+          "imageCredit": {
+            "author": "Mr.ちゅらさん",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_Central_Postal_Office_%26_Japan_Post_Bank_Osaka_Branch.jpg",
+            "caption": "資料写真：ゆうちょ銀行大阪支店（2024年8月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-26-0103-02",
+          "title": "フィンランド、領空侵入の飛行物体はロシアのミサイルの可能性が高いと発表　大使を召喚",
+          "summary": "フィンランドのストゥブ大統領は25日、23日に同国領空で撃墜された飛行物体について、ロシアの巡航ミサイルだった可能性が高いと明らかにしました。現段階ではフィンランドを意図的に標的とした根拠はなく、差し迫った軍事的脅威もないとし、調査を続けています。フィンランド外務省はロシア大使を召喚し、事案について説明するよう求めました。\n\n北大西洋条約機構（NATO）のルッテ事務総長はフィンランドとの連帯を表明しました。フィンランドはロシアによるウクライナ侵攻を受け、2023年にNATOに加盟しています。",
+          "publishedAt": "2026-12-25T19:57:59+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/bb36b7a2ce3ce3b6762454b486165257"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179221"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Alexander_Stubb_2024_%282%29.jpg",
+          "imageCredit": {
+            "author": "Kynnap（Jaan Kynnap）",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_2024_(2).jpg",
+            "caption": "資料写真：フィンランドのストゥブ大統領（2024年5月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-26-0103-03",
+          "title": "全国のスキー場で営業開始の遅れ　予定日を過ぎて未開業・発表なし137カ所",
+          "summary": "雪不足などの影響で、全国のスキー場で今季の営業開始が遅れています。情報サイト「SURF&SNOW」によると、26日時点で掲載対象の375カ所のうち、予定日を過ぎても開業していないか、開業の発表がない施設は137カ所で、滑走できるのは87カ所でした。FNNによると、福島県南会津町の北日光たかつえスキー場は積雪がなく、18日に予定していた営業開始のめどが立っていません。\n\n長野県の白馬岩岳マウンテンリゾートも開業を延期し、25日には積雪のある一部エリアで別のイベントを開催しました。各施設は積雪状況を見ながら営業開始を判断する見通しです。",
+          "publishedAt": "2026-12-26T00:42:00+09:00",
+          "topics": [
+            "society",
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179238"
+            },
+            {
+              "name": "SURF&SNOW（営業情報）",
+              "url": "https://surfsnow.jp/open/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-26-0004",
       "edition": "update",
@@ -7056,151 +7146,6 @@
             }
           ],
           "id": "2026-12-23-0106-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T00:45:00+09:00",
-      "markets": "22日のニューヨーク株式市場でダウ工業株30種平均は続伸して始まり、午前9時45分（日本時間23日午前0時前）現在、前日比61ドル07セント高の4万9860ドル90セントを付けました（共同通信）。",
-      "highlight": "ゼレンスキー氏がトランプ氏と電話会談、防空用の迎撃弾が近く届く見通し",
-      "articles": [
-        {
-          "title": "ゼレンスキー氏、トランプ氏と電話会談　防空用の迎撃弾「近く到着の見込み」",
-          "summary": "ウクライナのゼレンスキー大統領は22日、トランプ米大統領と電話会談したと通信アプリへの投稿で明らかにしました。ゼレンスキー氏は防空に関する米国の決定に謝意を示し、迎撃弾の供給が「さらに一歩進み、近く到着する見込みだ」と述べました。両首脳は、米国の仲介によるロシアとの捕虜交換や、クリスマスと新年に合わせた停戦についても話し合ったということです。\n\nゼレンスキー氏は、さらに約700人のウクライナ人が近くロシアから解放されることに期待を示し、クリスマスに合わせた停戦を円滑に進めることが「非常に重要だ」と投稿しました。キーウ・インディペンデントによると、ウクライナは米国製の防空システム「パトリオット」や「NASAMS」向けの迎撃弾の納入の遅れを訴えており、ロシアは冬に入ってエネルギー施設への攻撃を強めています。迎撃弾がいつ、どれだけ届くかは明らかにされていません。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344181"
-            },
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071871"
-            },
-            {
-              "name": "インタファクス・ウクライナ通信",
-              "url": "https://en.interfax.com.ua/news/general/1256438.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T00:07:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/5/1200x/img_558041e03df7ce27f777df4e334376ad50078.jpg",
-          "id": "2026-12-23-0045-01"
-        },
-        {
-          "title": "イラクとUAEの沖合でタンカー被弾相次ぐ　ホールファカン沖ではLNG船に火災",
-          "summary": "英国海運貿易オペレーション（UKMTO）は22日、アラブ首長国連邦（UAE）東部ホールファカンの南東約7カイリでLNGタンカーが正体不明の飛翔体を受けて火災が起きたと発表しました。火は消し止められ、乗組員は全員無事が確認されましたが、被害の程度や環境への影響は分かっていません。ロイター通信によると、今週に入ってイラクとUAEの沖合で少なくとも4隻のタンカーが攻撃を受けています。\n\nイラク南部のバスラ港では22日、パナマ船籍のタンカー「オフェリア1」が飛翔体の攻撃を受け、ガラスの一部が割れましたが負傷者はいませんでした。イラク軍によると、タンカー「MTトライデント9」もイラク領海内で無人機の攻撃を受けました。UKMTOは21日にもイラクのファオ港沖でタンカーが2発の飛翔体を受けたと発表しています。いずれも犯行声明は出ておらず、イラク政府は誰の攻撃か分かっていないとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344178"
-            },
-            {
-              "name": "Türkiye Today",
-              "url": "https://www.turkiyetoday.com/region/tankers-hit-off-khor-fakkan-at-basra-as-gulf-shipping-attacks-mount-3235038"
-            },
-            {
-              "name": "Arab News（ロイター・AFP）",
-              "url": "https://www.arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360"
-            }
-          ],
-          "publishedAt": "2026-12-22T23:47:00+09:00",
-          "topics": [
-            "energy",
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/3/1200x/img_c37ce1da99a01fb743d84a5a5f91b71e26601.jpg",
-          "id": "2026-12-23-0045-02"
-        },
-        {
-          "title": "テレビ岩手と岩手めんこいテレビ、経営統合を検討　系列の違う民放同士なら初",
-          "summary": "岩手県の日本テレビ系「テレビ岩手」とフジテレビ系「岩手めんこいテレビ」が経営統合を検討していることが22日、関係者への取材で分かったと共同通信が報じました。NHKは、2027年中に持ち株会社を設立して経営統合する方向で調整を進めていると報じています。実現すれば、同じ放送地域で系列の異なる民放テレビ局どうしの統合は初めてになります。\n\n総務省は9月に省令を改正し、同じ地域で競合する二つの民放局の統合を認めました。統合後は一つの局が二つのチャンネルを持つ「1局2波」が基本になります。背景には人口減少による地域経済の縮小があり、今月9日にはTBS系の東北放送、テレビユー山形、テレビユー福島の3社が共同持ち株会社を設立して経営統合することで合意したと発表していました。",
-          "sources": [
-            {
-              "name": "OANDA（共同）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122201001919/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95960"
-            }
-          ],
-          "publishedAt": "2026-12-22T20:14:00+09:00",
-          "topics": [
-            "tech",
-            "culture"
-          ],
-          "importance": 1,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261222de95960/20261222de95960_E0000302725_1_l.jpg",
-          "id": "2026-12-23-0045-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0006",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T00:06:14+09:00",
-      "markets": "",
-      "highlight": "実写映画「ゼルダの伝説」の初予告映像を公開　日本で2027年4月29日公開へ",
-      "articles": [
-        {
-          "title": "実写映画「ゼルダの伝説」の初予告映像を公開　日本で2027年4月29日公開へ",
-          "summary": "任天堂は22日夜の公式配信で、ゲームシリーズ「ゼルダの伝説」を題材とした実写映画の初の予告映像を公開しました。映像にはリンクやゼルダ姫、ガノンドロフ、コログなどが登場し、日本での劇場公開日は従来予定より1日早い2027年4月29日と発表されました。\n\n新たに4人の配役も発表され、ガノンドロフをウリ・ラトゥケフさん、インパをディーチェン・ラックマンさん、商人のテリーをサイモン・ヘルバーグさん、ローム王を故サム・ニールさんが演じます。原作のシリーズは今年40周年を迎え、映画にはシリーズを生み出した宮本茂氏もプロデューサーとして参加しています。",
-          "publishedAt": "2026-12-22T23:05:48+09:00",
-          "topics": [
-            "games",
-            "culture"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "任天堂",
-              "url": "https://www.nintendo.com/zelda-movie/ja/index.html"
-            },
-            {
-              "name": "GAME Watch",
-              "url": "https://game.watch.impress.co.jp/docs/news/2167115.html"
-            },
-            {
-              "name": "4Gamer",
-              "url": "https://www.4gamer.net/games/015/G101542/20261222058/"
-            }
-          ],
-          "id": "2026-12-23-0006-01"
-        },
-        {
-          "title": "Xbox Liveで大規模障害　ログインやゲーム利用に影響、段階的に復旧",
-          "summary": "米マイクロソフトのオンラインサービス「Xbox Live」で22日、利用者がアカウントにログインできなくなる大規模な障害が発生しました。公式ステータスページによると、障害は日本時間の22日午後7時半ごろに確認され、ログインが必要な多くのゲームやアプリ、交流機能が利用できない状態になりました。\n\nXboxは同日午後11時25分ごろ、影響を受けたシステムが順次復旧していると説明しましたが、完全復旧まで一部の利用者には問題が残る可能性があるとしています。原因や復旧完了の見通しは明らかにされていません。",
-          "publishedAt": "2026-12-22T19:30:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
-            },
-            {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
-            },
-            {
-              "name": "VG",
-              "url": "https://www.vg.no/nyheter/i/2v3w7q/store-problemer-med-xbox-live"
-            }
-          ],
-          "id": "2026-12-23-0006-02"
         }
       ]
     },
