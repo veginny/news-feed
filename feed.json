@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T16:00:57+09:00",
+  "updatedAt": "2026-12-25T17:03:08+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,166 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1703",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T17:03:08+09:00",
+      "markets": "日経平均終値は6万245円04銭（前日比370円35銭安）。",
+      "highlight": "個人向け国債、購入単位を1000円に引き下げへ　2029年には複利型も導入",
+      "articles": [
+        {
+          "id": "2026-12-25-1703-01",
+          "title": "個人向け国債、購入単位を1000円に引き下げへ　2029年には複利型も導入",
+          "summary": "財務省は25日、個人向け国債の商品体系を見直す方針を正式に公表しました。2027年10月募集分から最低購入単位を1万円から1000円に引き下げ、変動10年物の金利算定に用いる係数を0.66から0.76に引き上げます。\n\n2029年1月募集分からは利息を元本に組み入れる満期10年・20年の複利型を導入し、中途換金できない期間を1年から半年へ短縮します。購入単位の変更時期は金融機関によって異なり、既発行の国債の条件は変更されません。",
+          "sources": [
+            {
+              "name": "財務省",
+              "url": "https://www.mof.go.jp/jgbs/issuance_plan/kojinmuke_new/20261225.html"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1178833"
+            }
+          ],
+          "publishedAt": "2026-12-25T16:13:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ministry_of_Finance_Building_%28Japan%29.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Finance_Building_(Japan).jpg",
+            "caption": "資料写真：財務省庁舎（2024年10月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1703-02",
+          "title": "中井亜美、全日本フィギュア女子SPで首位　81.18点、住吉りをんが2位",
+          "summary": "フィギュアスケートの全日本選手権が25日に大阪府門真市の東和薬品RACTABドームで始まり、女子ショートプログラムで中井亜美選手が81.18点を記録して首位に立ちました。住吉りをん選手が72.58点で2位、三宅咲綺選手が72.11点で3位に入りました。\n\nグランプリファイナル優勝の島田麻央選手は71.92点で4位、千葉百音選手は67.14点で7位でした。女子のフリーは26日に行われ、ショートとの合計点で順位が決まります。",
+          "sources": [
+            {
+              "name": "日本スケート連盟（公式結果）",
+              "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/FSKWSINGLES---------01QUAL000100--_SegmentResults.pdf"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073036"
+            }
+          ],
+          "publishedAt": "2026-12-25T16:44:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Ami_Nakai_of_Japan_at_2025_Skate_Canada_International._01.jpg",
+          "imageCredit": {
+            "author": "SpiritedMichelle",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ami_Nakai_of_Japan_at_2025_Skate_Canada_International._01.jpg",
+            "caption": "資料写真：2025年スケートカナダの中井亜美選手（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1703-03",
+          "title": "国交省、10年固定住宅ローン開発へ　フラット35の金利優遇も拡充",
+          "summary": "国土交通省は25日、住宅ローン金利上昇に対応する支援策を取りまとめました。住宅金融支援機構を通じて新たな10年固定金利型住宅ローンの開発を進めるほか、民間金融機関の商品開発を支援します。\n\n全期間固定金利のフラット35では、当初5年間の金利引き下げの上限を現在の1.0ポイントから1.5ポイントへ拡大する方針です。関係機関との調整を経て2027年春から順次導入し、遅くとも秋までに全施策の実施を目指します。",
+          "sources": [
+            {
+              "name": "国土交通省",
+              "url": "https://www.mlit.go.jp/report/press/house02_hh_000252.html"
+            },
+            {
+              "name": "熊本朝日放送（ANN）",
+              "url": "https://www.kab.co.jp/news/article/17164472"
+            }
+          ],
+          "publishedAt": "2026-12-25T15:12:00+09:00",
+          "topics": [
+            "real_estate",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Central-Government-Building-3-01.jpg",
+          "imageCredit": {
+            "author": "Rs1421",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central-Government-Building-3-01.jpg",
+            "caption": "資料写真：国土交通省が入る中央合同庁舎3号館（2012年10月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1703-04",
+          "title": "上皇ご夫妻、新年一般参賀への出席を見合わせ　宮内庁が発表",
+          "summary": "宮内庁は25日、上皇さまと上皇后美智子さまが2027年1月2日の新年一般参賀への出席を見合わせられると発表しました。93歳の上皇さまと92歳の上皇后さまの年齢や体調を考慮し、身体に負担がかからないようにするためです。\n\nご夫妻は退位後も新年一般参賀に毎回出席されてきました。宮内庁によると侍医とも相談して今回の見合わせを決められ、元日にお住まいの仙洞御所で行われる新年祝賀行事には出席される予定です。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3184477?display=1"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://kumanichi.com/articles/2073030"
+            },
+            {
+              "name": "mixiニュース（時事通信）",
+              "url": "https://news.mixi.jp/view_news.pl?from=recent_list&id=9082614&media_id=4"
+            }
+          ],
+          "publishedAt": "2026-12-25T15:23:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Emperor_Akihito_and_Empress_Michiko_of_Japan_-_Tokyo_Imperial_Palace_-_2_Jan._2013.jpg",
+          "imageCredit": {
+            "author": "kanegen",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Akihito_and_Empress_Michiko_of_Japan_-_Tokyo_Imperial_Palace_-_2_Jan._2013.jpg",
+            "caption": "資料写真：2013年1月2日の一般参賀に臨む上皇ご夫妻（当時の天皇・皇后、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1703-05",
+          "title": "日経平均、370円安で反落　半導体・AI関連株が下落",
+          "summary": "25日の東京株式市場で日経平均株価は前日比370円35銭（0.61％）安の6万245円04銭で取引を終えました。TOPIXは14.37ポイント安の3910.96でした。\n\n米国の半導体輸出規制強化への警戒や前日の米半導体株安を受け、アドバンテストや東京エレクトロンなどが売られました。東証プライム市場の売買代金は約4兆3252億円と今年最低で、クリスマス休暇に入った海外投資家が多い中、商いが細りました。",
+          "sources": [
+            {
+              "name": "株探",
+              "url": "https://s.kabutan.jp/news/n202612250897/"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2072989"
+            },
+            {
+              "name": "外為オンライン（ロイター）",
+              "url": "https://www.gaitameonline.com/reuters/outdir/20261225nRTROPT20261225065715KBN3XU0AG.html"
+            }
+          ],
+          "publishedAt": "2026-12-25T15:32:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg",
+          "imageCredit": {
+            "author": "Suicasmo",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Entrance_of_Tokyo_Stock_Exchange_Main_Building_20240329.jpg",
+            "caption": "資料写真：東京証券取引所（2024年3月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1600",
       "edition": "update",
@@ -7122,36 +7282,6 @@
           "publishedAt": "2026-12-22T15:25:00+09:00",
           "topics": [
             "baseball"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1605",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T16:05:53+09:00",
-      "markets": "",
-      "highlight": "楽天カード、Android向けタッチ決済を2月15日に終了　Google Payへの移行を案内",
-      "articles": [
-        {
-          "id": "2026-12-22-1605-01",
-          "title": "楽天カード、Android向けタッチ決済を2月15日に終了　Google Payへの移行を案内",
-          "summary": "楽天カードは12月22日、Android版の楽天ペイアプリで提供している楽天カードのタッチ決済を、2027年2月15日午後1時に終了すると発表しました。同サービスの終了方針は9月16日に公表されており、新規登録は9月30日に終了しています。\n\n同社は引き続きAndroid端末で楽天カードのタッチ決済を使いたい利用者に、Google Payへの移行を案内しています。Google ウォレットではAndroid 9以上の対応端末でVisa、Mastercard、JCBの楽天カードを登録できます。iPhoneのApple Payには今回の終了による影響はありません。",
-          "sources": [
-            {
-              "name": "楽天カード",
-              "url": "https://www.rakuten-card.co.jp/info/news/20261222/"
-            },
-            {
-              "name": "ケータイ Watch",
-              "url": "https://k-tai.watch.impress.co.jp/docs/news/2166875.html"
-            }
-          ],
-          "publishedAt": "2026-12-22T13:45:37+09:00",
-          "topics": [
-            "software"
           ],
           "importance": 2
         }
