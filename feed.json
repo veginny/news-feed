@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T10:00:36+09:00",
+  "updatedAt": "2026-12-25T11:07:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,124 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1107",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T11:07:13+09:00",
+      "markets": "",
+      "highlight": "2027年度予算案を閣議決定　過去最大の151兆6587億円、前年度比24％増",
+      "articles": [
+        {
+          "id": "2026-12-25-1107-01",
+          "title": "2027年度予算案を閣議決定　過去最大の151兆6587億円、前年度比24％増",
+          "summary": "政府は25日、2027年度当初予算案を閣議決定しました。一般会計の総額は151兆6587億円となり、2026年度当初予算を24.0％上回ります。社会保障関係費は41兆4682億円、防衛関係費は13兆3359億円となり、成長投資などに7兆9080億円の特別枠を設けます。\n\n税収は99兆7610億円を見込み、新規国債の発行額は39兆5120億円、国債依存度は26.1％です。政府は同時に2026年度第2次補正予算案を決定し、年明けの通常国会で予算案の成立を目指します。",
+          "publishedAt": "2026-12-25T09:23:00+09:00",
+          "topics": [
+            "politics",
+            "rates_fx"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "財務省",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/03.pdf"
+            },
+            {
+              "name": "財務省（予算フレーム）",
+              "url": "https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf"
+            },
+            {
+              "name": "mixiニュース（時事通信）",
+              "url": "https://news.mixi.jp/view_news.pl?id=9082076&media_id=4"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ministry_of_Finance_Building_%28Japan%29.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Finance_Building_(Japan).jpg",
+            "caption": "資料写真：財務省庁舎（2024年10月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1107-02",
+          "title": "消費者庁、初の「早期警戒情報」を公表　生成AIで悪質商法の兆候を分析",
+          "summary": "消費者庁は25日、投資や出資の勧誘に関する7つの手口を初の早期警戒情報として公表しました。全国の消費生活センターに寄せられた相談を生成AIで分析し、過去に財産被害を招いた事案に共通する言い回しを抽出する取り組みです。職員が新たな相談内容を確認し、被害拡大前の注意喚起につなげます。\n\n今回の対象には暗号資産の自動運用や不動産への出資をうたう勧誘などが含まれます。同庁は、個別事業者の法令違反を認定した情報ではないと説明し、支払い前に消費者ホットライン188へ相談するよう呼びかけています。",
+          "publishedAt": "2026-12-25T10:08:00+09:00",
+          "topics": [
+            "ai",
+            "society",
+            "crypto"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "消費者庁",
+              "url": "https://www.caa.go.jp/policies/policy/consumer_policy/measures/#information"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182906?display=1"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-1107-03",
+          "title": "EV購入補助金、25日以降の新車登録を対象に　上限は78万円に引き下げ",
+          "summary": "経済産業省は25日、同日以降に新規登録する電気自動車（EV）などを2027年度の購入補助金の対象とすると発表しました。政府は2027年度予算案にクリーンエネルギー自動車導入促進補助金として1100億円を計上し、補助金の申請を4月以降に受け付ける方針です。2026年度の受付は予算上限に達したため11月に終了していました。\n\nEVの補助上限は従来の130万円から78万円、プラグインハイブリッド車は最大51万円となります。経産省は普及状況などを踏まえ、2027年4月下旬をめどに補助額を見直す方針です。",
+          "publishedAt": "2026-12-25T09:15:00+09:00",
+          "topics": [
+            "mobility",
+            "energy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182868?display=1"
+            },
+            {
+              "name": "広島ホームテレビ（ANN）",
+              "url": "https://www.home-tv.co.jp/news/content/?news_id=000557747"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-1107-04",
+          "title": "NBAニックス、タウンズと4年2億2000万ドルの契約延長で合意　2031年まで",
+          "summary": "NBAのニューヨーク・ニックスとカールアンソニー・タウンズが、4年総額2億2000万ドルの契約延長で合意したと、日本時間25日に代理人がESPNに明らかにしました。契約は2030～31年シーズンまでとなり、AP通信も関係者の話として合意を報じました。31歳のタウンズは2024年にミネソタ・ティンバーウルブズから移籍し、2026年のニックスの優勝に貢献しました。\n\n今季は出場した28試合すべてで得点とリバウンドの両方を2桁に乗せ、平均21.4得点、13.5リバウンドを記録しています。AP通信によると、球団は当初、長期延長契約を見送っていましたが、交渉で合意に至りました。",
+          "publishedAt": "2026-12-25T08:48:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ESPN（ABC7 New York）",
+              "url": "https://abc7ny.com/post/knicks-karl-anthony-towns-agrees-year-220-million-extension/20194140/"
+            },
+            {
+              "name": "WRAL（AP通信）",
+              "url": "https://www.wral.com/news/ap/e13eb-knicks-and-karl-anthony-towns-agree-to-4-year-220-million-extension-ap-source-says/"
+            },
+            {
+              "name": "NBA",
+              "url": "https://www.nba.com/news/knicks-extend-karl-anthony-towns"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Washington_Wizards_vs._New_York_Knicks_%282%29%60.jpg",
+          "imageCredit": {
+            "author": "Billy Sabatini / All-Pro Reels",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Wizards_vs._New_York_Knicks_(2)%60.jpg",
+            "caption": "資料写真：12月18日のウィザーズ戦で競り合うタウンズ（背番号32、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1000",
       "edition": "update",
@@ -7019,190 +7137,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_Oct_2023.jpg"
           },
           "id": "2026-12-22-1200-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T11:00:56+09:00",
-      "markets": "日経平均は0.4％安、韓国KOSPIは2％安、ドル円は161円台後半（午前10時30分ごろの報道）。",
-      "highlight": "日韓株式市場が下落　米半導体規制法案の可決で韓国KOSPIは2％安",
-      "articles": [
-        {
-          "id": "2026-12-22-1100-01",
-          "title": "日韓株式市場が下落　米半導体規制法案の可決で韓国KOSPIは2％安",
-          "summary": "22日午前のアジア株式市場は、米国のAI関連半導体の輸出規制強化法案を受け、日韓の半導体株を中心に売りが出ました。韓国総合株価指数（KOSPI）は午前10時20分の現地報道で前日比1.80％安、SKハイニックスは4.01％安、サムスン電子は3.02％安でした。\n\nロイターが午前10時30分ごろに伝えた市況では日経平均株価も0.4％下落し、KOSPIは2％安となりました。米議会で可決された法案は大統領の署名を待つ段階で、米国の規制強化が半導体各社の事業に与える影響が注目されています。米国では23日の個人消費支出（PCE）物価指数の発表も控えています。\n\n資料写真：東京証券取引所（撮影：Fg2、パブリックドメイン）。",
-          "publishedAt": "2026-12-22T10:20:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/"
-            },
-            {
-              "name": "Aju Press",
-              "url": "https://www.ajupress.com/view/20261222101708360"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261222001851320?section=economy-finance/economy"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Tokyo_Stock_Exchange_1146.jpg",
-          "imageCredit": {
-            "author": "Fg2",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Stock_Exchange_1146.jpg"
-          }
-        },
-        {
-          "id": "2026-12-22-1100-02",
-          "title": "韓国、7カ国から犯罪容疑者146人を移送　カンボジアからは46人",
-          "summary": "韓国外務省などによる政府の対策チームは22日、約1カ月間の国際協力で、薬物取引やオンライン詐欺などの容疑者146人を7カ国から韓国に移送したと明らかにしました。これにはカンボジアから集団移送された46人も含まれます。46人のうち38人は正式な犯罪人引き渡しの手続きによるもので、残り8人は国外退去処分を受けました。\n\n移送は外務省や法務省、警察などが各国の当局と協力して進めました。韓国政府は今後、国内外の犯罪組織の捜査や犯罪収益の追跡を行い、被害者への資産返還につなげる方針です。\n\n資料写真：韓国外務省の庁舎（2024年撮影、Leslieyun、CC BY 4.0）。",
-          "publishedAt": "2026-12-22T08:05:00+09:00",
-          "topics": [
-            "society",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261218009500315?section=national/diplomacy"
-            },
-            {
-              "name": "Aju Press",
-              "url": "https://www.ajupress.com/view/20261222083115775"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%99%B8%EA%B5%90%EB%B6%80_%EC%B2%AD%EC%82%AC.jpg",
-          "imageCredit": {
-            "author": "Leslieyun",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:대한민국_외교부_청사.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1042",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T10:42:00+09:00",
-      "markets": "日経平均は22日午前の取引で前日比11円安の6万1427円、TOPIXは23ポイント高の3933。ドル円は1ドル＝161円台後半（共同）。",
-      "highlight": "米トランプ政権、低所得世帯向け保育補助金を在宅育児の親にも　片方が週35時間以上働く家庭が対象",
-      "articles": [
-        {
-          "title": "米トランプ政権、低所得世帯向け保育補助金を在宅育児の親にも　片方が週35時間以上働く家庭が対象",
-          "summary": "トランプ米政権は21日、低所得世帯の保育費用を補助する連邦の「児童保育開発基金（CCDF）」について、夫婦の一方が自宅で子どもを育てる家庭にも補助金を出せるようにする規則案を発表しました。ロイターによると、夫婦の一方が週35時間以上働き、もう一方が家で子育てをする場合が対象で、通常は子ども1人あたり年約9000ドルを受け取れます。基金は年124億ドル規模で、新しい仕組みを導入するかどうかは各州が決めます。共同通信によると、ケネディ保健福祉長官は声明で「子どもの世話を誰がするのかは親が決めるべきだ」と述べました。\n\nロイターによると、基金の総額は据え置かれるため、各州は在宅育児の世帯と就労世帯のどちらに財源を回すかを選ぶ必要があります。規則案には子どもや親の在留資格を確かめる要件があり、移民世帯の一部が対象から外れるおそれがあると指摘されています。規則案は22日付の官報に載り、60日間の意見募集を経て、来年に最終規則がまとまる見通しです。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344068"
-            },
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071411"
-            }
-          ],
-          "publishedAt": "2026-12-22T08:44:00+09:00",
-          "topics": [
-            "us",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/6/1200x/img_76f2822362b7d363071ec920adaca97b51644.jpg",
-          "id": "2026-12-22-1042-01"
-        },
-        {
-          "title": "豪中銀が議事要旨、「当面は引き締め的な金融政策が必要」　追加利上げと利下げの両方の可能性に言及",
-          "summary": "オーストラリア準備銀行（RBA、中央銀行）は22日、7〜8日に開いた金融政策会合の議事要旨を公表しました。会合では政策金利を4.85％で据え置くことを全会一致で決めており、議事要旨は、インフレ率を目標に戻すには当面、金融政策を引き締め的に保つ必要がある可能性が高いとしました。一方で、2027年に向けて追加の引き締めが必要になる展開も、緩和が必要になる展開も十分に考えられるとし、どちらの方向にも政策を調整する用意があると記しました。\n\nロイターによると、政策金利は18年ぶりの高水準で、RBAは2026年に5回利上げしています。議事要旨によると、失業率は10月に4.9％まで上がりました。リスクとしては、住宅市場の低迷や雇用の弱まりで景気が想定より早く減速する可能性と、中東情勢が再び緊迫して原油が上がり、インフレが長引く可能性の両方を挙げています。",
-          "sources": [
-            {
-              "name": "オーストラリア準備銀行（議事要旨）",
-              "url": "https://www.rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344085"
-            }
-          ],
-          "publishedAt": "2026-12-22T09:30:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/c/1200x/img_1cf12f7b3a2865e839a9e3ad383abb3249536.jpg",
-          "id": "2026-12-22-1042-02"
-        },
-        {
-          "title": "オランダ検察、ハッカー集団の捜査で逮捕の男がグーグル元研究者らの殺害を指示した疑い　弁護側は否認",
-          "summary": "オランダ検察は21日、ハッカー集団「シャイニーハンターズ」をめぐる捜査で9月に逮捕した24歳のオランダ人の男が、海外での殺害2件を指示した疑いがあると、ロッテルダム地裁の審理で明らかにしました。オランダ公共放送NOSによると、警察が押収した男のノートパソコンから計画に関する情報が見つかり、標的の1人は最近までグーグルでハッカー集団を調べていた研究者、もう1人は同集団とつながりがあるとされフランスで拘束中の人物でした。殺害はいずれも実行されていません。\n\nロイターによると、男の弁護士は殺害の指示を否認し、やりとりは同集団のメンバーを特定するための情報収集だったと主張しました。標的とされたグーグルの元主席脅威アナリスト、オースティン・ラーセン氏は声明で「深刻なエスカレートを示している」と述べ、FBIとオランダ当局に謝意を示しました。シャイニーハンターズは大規模なデータ流出や恐喝で知られ、同集団は男との関係を否定しています。",
-          "sources": [
-            {
-              "name": "NOS",
-              "url": "https://nos.nl/artikel/2644903-moordopdracht-van-nederlandse-hacker-24-was-gericht-op-google-onderzoeker"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344070"
-            }
-          ],
-          "publishedAt": "2026-12-21T23:24:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/0/1200x/img_f030dc3332b656335462ab1256fd866d59976.jpg",
-          "id": "2026-12-22-1042-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1005",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T10:05:41+09:00",
-      "markets": "",
-      "highlight": "アリアン6、欧州気象衛星の打ち上げを再延期　悪天候で日本時間23日朝に",
-      "articles": [
-        {
-          "id": "2026-12-22-1005-01",
-          "title": "アリアン6、欧州気象衛星の打ち上げを再延期　悪天候で日本時間23日朝に",
-          "summary": "欧州宇宙機関（ESA）は、気象衛星MetOp-SG-B1を載せたアリアン6の打ち上げを悪天候のため再延期したと発表しました。仏領ギアナのクールーで現地21日夜に予定していた打ち上げは、現地22日午後9時36分（日本時間23日午前9時36分）に変更されました。当初の打ち上げは地上設備の不具合で見送られ、その後も天候の影響で日程がずれています。\n\nMetOp-SG-B1は、2025年8月に打ち上げられた同シリーズの衛星を補完し、降水や海氷などを観測します。観測データは、気象予報の精度向上や気候変動の監視に使われます。\n\n資料写真：2023年、仏領ギアナの宇宙基地で撮影されたアリアン6（ESA / M. Pedoussaut、CC BY-SA 3.0 IGO）。",
-          "publishedAt": "2026-12-22T09:00:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "欧州宇宙機関（ESA）",
-              "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
-            },
-            {
-              "name": "Spaceflight Now",
-              "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
-            },
-            {
-              "name": "Space.com",
-              "url": "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Ariane_6_ESA-CC.jpg",
-          "imageCredit": {
-            "author": "ESA / M. Pedoussaut",
-            "license": "CC BY-SA 3.0 IGO",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ariane_6_ESA-CC.jpg"
-          }
         }
       ]
     },
