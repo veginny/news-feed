@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T09:00:45+09:00",
+  "updatedAt": "2026-12-25T10:00:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -135,6 +135,37 @@
   ],
   "editions": [
     {
+      "id": "2026-12-25-1000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T10:00:36+09:00",
+      "markets": "",
+      "highlight": "データ圧縮ライブラリLZ4 1.12.0を公開　処理を高速化、AI生成の変更提案による負担も指摘",
+      "articles": [
+        {
+          "id": "2026-12-25-1000-01",
+          "title": "データ圧縮ライブラリLZ4 1.12.0を公開　処理を高速化、AI生成の変更提案による負担も指摘",
+          "summary": "高速データ圧縮のオープンソースソフトウェア「LZ4」の開発チームは、日本時間25日午前9時2分にバージョン1.12.0を公開しました。今回の更新には前バージョンから約6週間で300件以上のコミットが取り込まれました。\n\n開発チームの測定では、既定の圧縮方式の変更によって処理中のメモリ使用量が62MBから9MBに減少し、最初の出力までの時間も短縮されました。展開処理の高速化やファイル操作の安全性向上、Windows ARM64向け配布なども盛り込まれています。開発チームはAI生成の提案が大量に寄せられることでレビュー負担が増しており、今回の開発ペースを長期的に維持するのは難しいと説明しています。",
+          "sources": [
+            {
+              "name": "LZ4（公式GitHub）",
+              "url": "https://github.com/lz4/lz4/releases/tag/v1.12.0"
+            },
+            {
+              "name": "Phoronix",
+              "url": "https://www.phoronix.com/news/LZ4-1.12-Released"
+            }
+          ],
+          "publishedAt": "2026-12-25T09:02:38+09:00",
+          "topics": [
+            "software",
+            "ai"
+          ],
+          "importance": 1
+        }
+      ]
+    },
+    {
       "id": "2026-12-25-0900",
       "edition": "update",
       "title": "ニュース更新",
@@ -195,7 +226,7 @@
           "sources": [
             {
               "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
             },
             {
               "name": "Space.com",
@@ -213,7 +244,7 @@
             "author": "NASA",
             "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
             "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
             "caption": "2021年11月8日、クルードラゴンから撮影したISSの合成写真（実写モザイク、資料写真）"
           }
         }
@@ -7171,43 +7202,6 @@
             "license": "CC BY-SA 3.0 IGO",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ariane_6_ESA-CC.jpg"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0904",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T09:04:36+09:00",
-      "markets": "",
-      "highlight": "鈴木彩艶が完封、アストンビラがチェルシーに2―0　プレミアリーグ12戦無敗",
-      "articles": [
-        {
-          "id": "2026-12-22-0904-01",
-          "title": "鈴木彩艶が完封、アストンビラがチェルシーに2―0　プレミアリーグ12戦無敗",
-          "summary": "サッカーのイングランド・プレミアリーグで21日、アストンビラが敵地でチェルシーを2―0で破りました。GK鈴木彩艶はフル出場し、後半の追加時間にも相手のシュートを防いで無失点に抑えました。\n\nアストンビラは前半にアリソンが2得点し、いずれもヨハン・マンザンビがアシストしました。後半にジョアン・ゴメスが退場して10人になりましたが、リードを守り、リーグ戦の無敗を12試合に伸ばしました。\n\n資料写真：試合会場のスタンフォード・ブリッジ（撮影：Razzairpina、2007年、パブリックドメイン）",
-          "publishedAt": "2026-12-22T07:59:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sports/soccer/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-2026-12-21/"
-            },
-            {
-              "name": "The Guardian・試合速報",
-              "url": "https://www.theguardian.com/football/live/2026/dec/21/chelsea-v-aston-villa-premier-league-live-score-updates"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Chelsea_Stamford_Bridge.jpg",
-          "imageCredit": {
-            "author": "Razzairpina",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chelsea_Stamford_Bridge.jpg",
-            "caption": "資料写真：試合会場のスタンフォード・ブリッジ（2007年、改変なし）"
           }
         }
       ]
