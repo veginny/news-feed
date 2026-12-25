@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T03:07:02+09:00",
+  "updatedAt": "2026-12-26T05:03:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,74 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-0503",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T05:03:03+09:00",
+      "markets": "",
+      "highlight": "ナイジェリア大統領、食料配給を巡る群衆事故に弔意　少なくとも19人死亡",
+      "articles": [
+        {
+          "id": "2026-12-26-0503-01",
+          "title": "ナイジェリア大統領、食料配給を巡る群衆事故に弔意　少なくとも19人死亡",
+          "summary": "ナイジェリアのティヌブ大統領は、南部クロスリバー州のカラバルで発生した群衆事故について、遺族への弔意を表明しました。地元警察によると、クリスマスに合わせた食料などの配布を求めて住民が集まり、少なくとも19人が死亡、12人が負傷しました。\n\n大統領は負傷者が必要な医療や支援を受けられるよう関係当局に求めました。また、慈善活動を続けながら、配布の方法を見直して安全を確保する必要があると述べました。現地では事故が起きた経緯の確認が進められています。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/68c1070deab91b557bd06b8da8a0c24f"
+            },
+            {
+              "name": "TVC News（ナイジェリア）",
+              "url": "https://www.tvcnews.tv/tinubu-mourns-victims-of-calabar-christmas-palliative-stampede/"
+            },
+            {
+              "name": "Daily Post Nigeria",
+              "url": "https://dailypost.ng/2026/12/25/tinubu-reacts-after-christmas-palliative-stampede-in-cross-river/"
+            }
+          ],
+          "publishedAt": "2026-12-26T02:44:06+09:00",
+          "topics": [
+            "society",
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bola_Tinubu_portrait.jpg",
+          "imageCredit": {
+            "author": "Nosa Asemota",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+            "caption": "ナイジェリアのティヌブ大統領（2023年5月の公式肖像、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-0503-02",
+          "title": "大雪警報、北海道東部にも拡大　釧路・根室・十勝で交通障害に警戒",
+          "summary": "北海道で雪が強まり、帯広測候所は26日午前3時55分、帯広市などに大雪警報を発表しました。釧路地方気象台も午前4時20分ごろ、釧路市の一部や根室市などに大雪警報を発表しました。\n\n釧路・根室地方では明け方から朝にかけて、大雪による交通障害への警戒が必要です。根室地方には暴風雪や高潮の警報も出ている地域があります。外出や帰省に際しては最新の警報と交通機関の運行情報を確認してください。",
+          "sources": [
+            {
+              "name": "帯広測候所（気象庁）",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225185518_0_VPWW53_014030.xml"
+            },
+            {
+              "name": "釧路地方気象台",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225192114_0_VPWW53_014100.xml"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3185881"
+            }
+          ],
+          "publishedAt": "2026-12-26T04:20:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-26-0307",
       "edition": "update",
@@ -6774,186 +6842,6 @@
       ]
     },
     {
-      "id": "2026-12-23-0501",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T05:01:00+09:00",
-      "markets": "23日午前4時のニューヨーク外国為替市場は1ドル＝161円69～70銭、前日比17銭の円高（共同通信）。",
-      "highlight": "スターシップ、上段の回収にも成功　軌道飛行で世界初の両段回収",
-      "articles": [
-        {
-          "id": "2026-12-23-0501-01",
-          "title": "スターシップ、上段の回収にも成功　軌道飛行で世界初の両段回収",
-          "summary": "米スペースXは日本時間23日早朝、大型ロケット「スターシップ」の第16回飛行試験で、地球を周回した上段の宇宙船を米テキサス州の打ち上げ施設に回収しました。先に第1段も回収しており、軌道飛行を行ったロケットの両段を同一の飛行で回収したのは世界初です。\n\n今回の試験では22日に通信衛星「スターリンク」24基を軌道に投入しています。スペースXは、両段の再利用によって宇宙輸送の費用を引き下げ、打ち上げ頻度を高めることを目指しています。今回の回収はその実現に向けた節目ですが、回収した機体を繰り返し使用できることの実証は今後の課題です。\n\n（資料写真：2023年1月のスターシップ、SpaceX／パブリックドメイン）",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/"
-            },
-            {
-              "name": "Space.com",
-              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
-            }
-          ],
-          "publishedAt": "2026-12-23T04:46:29+09:00",
-          "topics": [
-            "space"
-          ],
-          "storyId": "starship-flight-16",
-          "importance": 3,
-          "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
-          "imageCredit": {
-            "author": "SpaceX",
-            "license": "Public domain",
-            "sourceUrl": "https://www.planetary.org/space-images/starship-prior-to-first-integrated-test-flight",
-            "caption": "2023年1月撮影、資料写真"
-          }
-        },
-        {
-          "id": "2026-12-23-0501-02",
-          "title": "Anthropicの社内AI監視に課題　外部評価機関METRが調査結果を公表",
-          "summary": "米AI評価機関METRは22日、Anthropicの社内AIエージェントに対する監視・制御システムを調査した結果を発表しました。10月から12月上旬まで同社内部の記録やシステムを調べ、監視が不正な行動を十分に検出できない可能性を指摘しています。\n\n調査チームが行った861件の模擬テストでは、人間の確認に回ったものは約2％で、重大な疑いがあるとして報告された例はありませんでした。ただし、今回の結果は主に模擬試験に基づくもので、AIが実際に意図的な妨害を行ったと断定するものではありません。Anthropicの担当者はロイターの取材に、監視上の問題が従来把握していたより広範だったと認める一方、現時点でのリスクは低いとの見方を示しました。",
-          "sources": [
-            {
-              "name": "METR",
-              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
-            }
-          ],
-          "publishedAt": "2026-12-23T04:00:15+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-23-0501-03",
-          "title": "トランプ氏、米赤十字本部売却を正式に表明　ホワイトハウス拡張目的と説明",
-          "summary": "トランプ米大統領は22日、ワシントンにある米赤十字本部の建物を自身の大統領図書館財団へ売却する合意を認め、主な目的は隣接するホワイトハウスの拡張だと説明しました。売却額は2500万ドルで、これまで報道で伝えられていた計画を大統領自身が確認した形です。\n\n米一般調達局は売却手続きが法令に従っているとする一方、赤十字側は法的根拠がないとの見解を維持しています。民主党幹部も売却阻止の意向を示しました。赤十字はホワイトハウスと一般調達局との協議に向け、日程を調整しています。\n\n（資料写真：米赤十字本部、2006年撮影、D Monack／パブリックドメイン）",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/ck5yy3p0py7qo"
-            }
-          ],
-          "publishedAt": "2026-12-23T03:51:45+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/AmRedCross.jpg",
-          "imageCredit": {
-            "author": "D Monack",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AmRedCross.jpg",
-            "caption": "2006年撮影、米赤十字本部"
-          }
-        },
-        {
-          "id": "2026-12-23-0501-04",
-          "title": "女子サッカーのサム・カー、チェルシー復帰へ　米ゴッサムから半年で移籍",
-          "summary": "イングランド女子サッカーのチェルシーは22日、オーストラリア代表FWサム・カー選手（33）が来年1月に米ゴッサムFCから復帰すると発表しました。契約期間は3年半で、移籍金は公表されていません。\n\nカー選手は以前のチェルシー在籍中に116得点を挙げ、クラブ最多得点記録を保持する1人となっています。米ゴッサムでは19試合に出場し、4得点4アシストを記録しました。チェルシーは冬季中断後の1月10日にマンチェスター・シティと対戦する予定です。\n\n（資料写真：ゴッサムFC時代、2026年7月撮影、Bryan Berlin／CC BY-SA 4.0）",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/sam-kerr-chelsea-gotham-nwsl-2c47f67bf06f40dfea6265446de9dc7d"
-            },
-            {
-              "name": "Yahoo Sports（BBC）",
-              "url": "https://ca.sports.yahoo.com/news/kerr-rejoin-chelsea-just-six-163007685.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T01:30:07+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sam_Kerr_Gotham_v_Seattle_18_July_2026-378_%28cropped%29.jpg",
-          "imageCredit": {
-            "author": "Bryan Berlin",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sam_Kerr_Gotham_v_Seattle_18_July_2026-378_(cropped).jpg",
-            "caption": "ゴッサムFC時代のカー選手、2026年7月18日撮影"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0440",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T04:40:00+09:00",
-      "markets": "ニューヨーク外国為替市場の円相場は、日本時間23日午前4時時点で1ドル＝161円69〜70銭、1ユーロ＝173円06〜07銭でした（共同）。",
-      "highlight": "フーシ派、首都サヌア郊外の攻撃で19人死亡と発表　報復にリヤドのアラムコ施設などを攻撃と主張",
-      "articles": [
-        {
-          "title": "フーシ派、首都サヌア郊外の攻撃で19人死亡と発表　報復にリヤドのアラムコ施設などを攻撃と主張",
-          "summary": "イエメンの親イラン武装組織フーシ派は22日、支配下にある首都サヌア郊外バニ・アルハリス地区の、貧困世帯が暮らすキャンプがサウジアラビア側の攻撃を受けたと発表しました。ロイター通信によると、フーシ派系のサバ通信は少なくとも17人が死亡、30人が負傷したと伝え、NHKによると、フーシ派はその後、死者は19人になったと発表しました。フーシ派のサリー軍報道官は「虐殺」への報復として、サウジ東部州のウスマニヤ・ガスプラント、首都リヤドのサウジアラムコの施設、南西部ジザンの港を攻撃したと表明しました。\n\n一方、イエメン暫定政府の軍報道官は、フーシ派がダマル県から発射した弾道ミサイルが同地区に落下したと主張しています。ロイター通信は攻撃の発射元を独自に確認できていないとしており、サウジ側はロイターの取材にコメントしていません。双方の主張が食い違うなか、サウジとフーシ派の攻撃の応酬がさらに続くかが焦点です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344184"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96018"
-            }
-          ],
-          "publishedAt": "2026-12-23T03:13:00+09:00",
-          "topics": [
-            "security",
-            "energy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/c/1200x/img_bc213fa0d9bf2be946af5aa1deda041569065.jpg",
-          "id": "2026-12-23-0440-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0402",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T04:02:14+09:00",
-      "markets": "",
-      "highlight": "Xbox Liveの大規模障害が復旧　原因はサーバー間の同期エラー",
-      "articles": [
-        {
-          "id": "2026-12-23-0402-01",
-          "title": "Xbox Liveの大規模障害が復旧　原因はサーバー間の同期エラー",
-          "summary": "米マイクロソフトは日本時間23日未明、オンラインゲームサービス「Xbox Live」のログインやその他のオンライン機能が復旧したと発表しました。サーバー間の同期エラーが原因だったと説明しています。\n\n障害は22日夜から数時間にわたり、アカウントにログインできなくなったり、ゲームやアプリが利用できなくなったりする問題が発生していました。一部の利用者はオンライン対戦だけでなく、1人で遊ぶゲームも起動できなかったと報告しています。同社は利用者に謝罪し、障害の発生につながった同期エラーの詳しい経緯は明らかにしていません。",
-          "sources": [
-            {
-              "name": "VG",
-              "url": "https://www.vg.no/nyheter/i/2v3w7q/store-problemer-med-xbox-live"
-            },
-            {
-              "name": "Engadget",
-              "url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
-            },
-            {
-              "name": "The Times of India",
-              "url": "https://timesofindia.indiatimes.com/technology/tech-news/xbox-outage-resolved-microsoft-apologises-for-major-disruption-that-continued-for-hours-and-says-todays-issue-was-caused-by/articleshow/136960148.cms"
-            }
-          ],
-          "publishedAt": "2026-12-23T02:37:35+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7184,14 +7072,6 @@
       },
       "articleCount": 2,
       "updatedAt": "2026-12-25T08:53:00+09:00"
-    },
-    {
-      "id": "starship-flight-16",
-      "title": "スターシップ第16回飛行試験と機体回収",
-      "summary": "スペースXは大型ロケット「スターシップ」の第16回飛行試験で、通信衛星24基を軌道に投入しました。第1段に続き日本時間23日早朝には上段の宇宙船もテキサス州で回収し、軌道飛行を行ったロケットの両段を同じ飛行で回収する世界初の試験を達成しました。",
-      "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
-      "updatedAt": "2026-12-23T04:46:29+09:00",
-      "articleCount": 1
     },
     {
       "id": "markets-ai-funding-fed-hikes",
