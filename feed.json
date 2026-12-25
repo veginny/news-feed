@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T12:00:12+09:00",
+  "updatedAt": "2026-12-25T13:06:58+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,134 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-1306",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T13:06:58+09:00",
+      "markets": "",
+      "highlight": "セカンドストリート、通販のカード情報5万4059件が流出　不正アクセスで",
+      "articles": [
+        {
+          "id": "2026-12-25-1306-01",
+          "title": "セカンドストリート、通販のカード情報5万4059件が流出　不正アクセスで",
+          "summary": "ゲオホールディングスは25日、セカンドストリートのオンライン通販への不正アクセスで、5万4059件のクレジットカード情報の流出を確認したと発表しました。対象は6月22日から12月21日午前9時10分までの間に決済した利用者で、カード番号、有効期限、セキュリティーコードのほか、配送先情報なども流出した可能性があります。\n\n同社は影響のあるサービスを停止し、対象者に個別に連絡する方針です。カード再発行にかかる費用を負担するなどの対応を進め、利用者にカードの利用明細を確認するよう呼びかけています。",
+          "publishedAt": "2026-12-25T11:30:00+09:00",
+          "topics": [
+            "tech",
+            "society"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "ゲオホールディングス（適時開示）",
+              "url": "https://www.release.tdnet.info/inbs/140120261225503545.pdf"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3183792?display=1"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/2nd_STREET_Taish%C5%8D_store.jpg",
+          "imageCredit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2nd_STREET_Taish%C5%8D_store.jpg",
+            "caption": "資料写真：セカンドストリート大正店（2023年、通販への不正アクセスとは無関係、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1306-02",
+          "title": "チューリッヒ生命、最大150万件の個人情報が流出　契約者らが対象",
+          "summary": "チューリッヒ生命保険は25日、外部からの不正アクセスにより、最大150万件の個人情報が流出したと発表しました。現在の契約者に加え、過去の契約者や資料を請求した人なども対象になります。氏名や住所、電話番号、メールアドレスなどが含まれる一方、クレジットカード情報や銀行口座情報、健康情報などの流出は確認されていません。\n\n同社は22日に不正アクセスを検知し、インターネット上の顧客向けサービスなどを停止しました。対象者への個別連絡を進め、不審な電話やメールに注意するよう呼びかけています。",
+          "publishedAt": "2026-12-25T10:32:00+09:00",
+          "topics": [
+            "tech",
+            "society"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2072874"
+            },
+            {
+              "name": "テレビ朝日（東日本放送）",
+              "url": "https://www.khb-tv.co.jp/news/17163738"
+            },
+            {
+              "name": "チューリッヒ生命（サービス停止の案内）",
+              "url": "https://www.zurichlife.co.jp/received/2026/20261222"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-25-1306-03",
+          "title": "日米、在日米軍駐留経費で合意　2027年度から5年間で最大1兆6600億円",
+          "summary": "日米両政府は25日、2027年度から5年間の在日米軍駐留経費の日本側負担について合意しました。負担の総額は最大1兆6600億円で、年間平均では3320億円になります。現行の5年間の総額1兆551億円から増加します。\n\n政府は安定的な駐留と日米同盟の維持・強化につながると説明しています。現行協定が2027年3月末に期限を迎えるため、新たな協定を年明けの通常国会に提出する方針です。",
+          "publishedAt": "2026-12-25T10:32:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04679.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://news.mixi.jp/view_news.pl?from=ranking&id=9082150&media_id=4"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3183162?display=1"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
+            "caption": "資料写真：外務省庁舎（2018年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-25-1306-04",
+          "title": "外国人受け入れ、社会の対応能力踏まえた検討を　政府の有識者会議が提言",
+          "summary": "外国人の受け入れのあり方を検討する政府の有識者会議は25日、受け入れの規模や増加の速度が社会の対応能力を超えないようにする必要があると提言しました。経済や労働市場、行政サービス、地域ごとの実情などを多角的に分析することを求めています。\n\n高度な技能を持つ外国人の受け入れを促す一方、人手不足の分野では必要性に応じた受け入れを検討する考え方を示しました。受け入れ人数の具体的な上限は示していません。政府は提言を踏まえ、来年3月をめどに基本的な考え方をまとめる方針です。",
+          "publishedAt": "2026-12-25T10:43:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2072869"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://news.mixi.jp/view_news.pl?from=recent_list&id=9082152&media_id=4"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kimi_Onoda_20251022_hatsutocho.jpg",
+          "imageCredit": {
+            "author": "内閣府",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kimi_Onoda_20251022_hatsutocho.jpg",
+            "caption": "小野田紀美氏の大臣初登庁（2025年10月、資料写真、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-1200",
       "edition": "update",
@@ -6992,243 +7120,6 @@
       ]
     },
     {
-      "id": "2026-12-22-1304",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T13:04:23+09:00",
-      "markets": "日経平均は午前の取引を50円56銭高の6万1489円32銭で終了し、12時36分には40円03銭安の6万1398円73銭。",
-      "highlight": "『モンハンアウトランダーズ』の初月課金収益は推計4,500万ドル超　日本が6割",
-      "articles": [
-        {
-          "title": "『モンハンアウトランダーズ』の初月課金収益は推計4,500万ドル超　日本が6割",
-          "summary": "調査会社Sensor Towerは22日、スマートフォン向けゲーム『モンスターハンターアウトランダーズ』の配信初月の世界ダウンロード数が460万件を超え、アプリ内課金の推計収益が4,500万ドルを超えたとする分析を公表しました。集計期間は10月29日から11月28日で、日本市場が収益全体の約61％を占め、香港の10％、台湾の7％が続きました。\n\n日本はダウンロード数でも首位で、世界全体の約2割を占めています。同作はカプコンのライセンスを受け、TiMi Studio Groupが開発したシリーズのモバイル作品です。推計収益はApp StoreとGoogle Playの手数料控除前のアプリ内課金を対象とし、広告や公式サイトなどでの決済収入は含まれていません。",
-          "publishedAt": "2026-12-22T12:34:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Sensor Tower",
-              "url": "https://sensortower.com/ja/blog/monster-hunter-outlanders-JP"
-            },
-            {
-              "name": "4Gamer.net",
-              "url": "https://www.4gamer.net/games/667/G066758/20261222009/"
-            }
-          ],
-          "id": "2026-12-22-1304-01"
-        },
-        {
-          "title": "怪獣対戦ゲーム『GigaBash』のiOS版が配信開始　最大4人で対戦",
-          "summary": "マレーシアのゲーム開発会社Passion Republic Gamesの怪獣対戦アクション『GigaBash Mobile』が22日、iPhoneとiPad向けのApp Storeで配信されました。家庭用ゲーム機とPC向けに展開されてきた作品のモバイル版で、オンラインやローカルで最大4人の対戦が可能です。\n\nストーリーモードなどの一人用モードにも対応し、追加コンテンツではゴジラ、ウルトラマン、ガメラなどのキャラクターが登場します。ダウンロードは無料ですが、基本ゲームの全内容を解放するには日本のApp Storeで1,500円のアプリ内購入が必要です。動作環境はiOS・iPadOS 26.0以降です。",
-          "publishedAt": "2026-12-22T13:04:23+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "Passion Republic Games",
-              "url": "https://passionrepublicgames.com/gigabash-mobile/"
-            },
-            {
-              "name": "Apple App Store",
-              "url": "https://apps.apple.com/jp/app/gigabash-mobile/id6755032915"
-            }
-          ],
-          "id": "2026-12-22-1304-02"
-        },
-        {
-          "title": "名古屋市中心部で男性2人が負傷　警察が強盗容疑で捜査",
-          "summary": "22日午前、名古屋市中区丸の内の路上で男性2人が襲われ、病院に搬送されました。警察と消防によると、男性は30代と40代で、いずれも意識があるということです。\n\n搬送された男性の一人は物を奪われたと話しており、警察は強盗事件とみて捜査しています。現場は地下鉄久屋大通駅近くのオフィス街で、警察は事件に関与したとみられる人物の行方を追っています。",
-          "publishedAt": "2026-12-22T11:58:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "Yahoo!ニュース（中京テレビ）",
-              "url": "https://news.yahoo.co.jp/articles/8a24487caa0a027128e5d77e9830850f4984a4f5"
-            },
-            {
-              "name": "Yahoo!ニュース（毎日新聞）",
-              "url": "https://news.yahoo.co.jp/articles/78f20b318421bc1f445a4ce3dc8f3424ce5ce013"
-            }
-          ],
-          "id": "2026-12-22-1304-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1241",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T12:41:00+09:00",
-      "markets": "日経平均株価の22日午前の終値は前日比50円56銭高の6万1489円32銭、TOPIXは23.20ポイント高の3932.89（共同）。ドル円は1ドル＝161円台後半（ロイター）。",
-      "highlight": "マイナポータルに不正アクセス　転入・転出届など一部の電子申請を停止",
-      "articles": [
-        {
-          "title": "マイナポータルに不正アクセス　転入・転出届など一部の電子申請を停止",
-          "summary": "古川俊治デジタル相は22日の記者会見で、マイナンバーカードを使う行政手続きサイト「マイナポータル」が不正アクセスを受け、一部のサービスを止めていると明らかにしました。不正アクセスは19日に検知され、デジタル庁は自治体への電子申請システムと法人設立などのワンストップサービスを停止し、外部との通信を遮断しました。\n\n22日午前11時半の時点で、転入・転出届の申請や公金受取口座の登録・変更などができない状態です。原因や影響の範囲、個人情報が流出したかどうかは調査中で、デジタル庁は児童手当や旅券の申請など急ぐ手続きは自治体などの窓口を利用するよう呼びかけています。古川デジタル相は「原因及び影響範囲等について、引き続き詳細な調査を進めるとともに、早期復旧に向けて全力で取り組んでおります」と述べました。デジタル庁は今年9月と11月にも、政府の業務システムへの不正アクセスによる個人情報漏えいの可能性を公表しています。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071496"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17152648"
-            },
-            {
-              "name": "INTERNET Watch",
-              "url": "https://internet.watch.impress.co.jp/docs/news/2166841.html"
-            }
-          ],
-          "publishedAt": "2026-12-22T11:39:00+09:00",
-          "topics": [
-            "security",
-            "society"
-          ],
-          "importance": 3,
-          "imageUrl": "https://internet.watch.impress.co.jp/img/iw/list/2166/841/01.png",
-          "id": "2026-12-22-1241-01"
-        },
-        {
-          "title": "小泉防衛相「辞めるべきとの声含め受け止める」　陸自3尉死亡事件、報告メールでは暴行を想起できずと説明",
-          "summary": "小泉進次郎防衛相は22日、私的な「訓練」に参加した陸上自衛隊の3等陸尉が死亡した事件をめぐり、参院外交防衛委員会で、防衛相を辞めるべきだとの声も含めてあらゆる声を受け止めると述べました。小泉氏は9月24日から10月19日までにメールで計3回報告を受けており、報告には格闘イベントへの参加、司法解剖で全身に無数のあざが確認されたこと、警察が人為的行為と判断して捜査していることなどが含まれていました。\n\n小泉氏は閣議後の記者会見で、報告には集団暴行や道具を使った暴行を想起させる内容はなく、当時の情報で状況を正確に推察するのは難しかったとしつつ、「それでもなお気づくべきだったという指摘は重く受け止める」と述べました。木原稔官房長官は、事実関係の全容はまだ明らかになっておらず、防衛相の対応を評価する段階にはないとしました。事件では、訓練を主催した元自衛官と現役自衛官4人が17日に傷害の疑いで逮捕されています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344092"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261222de95471"
-            }
-          ],
-          "publishedAt": "2026-12-22T11:06:00+09:00",
-          "topics": [
-            "politics",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "gsdf-matsumoto-private-training",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/0/1200x/img_003aa8f4691259ff2d4f913c5a53ae0e52509.jpg",
-          "id": "2026-12-22-1241-02"
-        },
-        {
-          "title": "両陛下、来年デンマークとルクセンブルクを公式訪問へ　6月を軸に調整",
-          "summary": "天皇、皇后両陛下が来年、デンマークとルクセンブルクの2カ国を公式訪問する方向で調整が進められていることが分かりました。共同通信とNHKが22日、関係者への取材として伝えました。共同通信によると、訪問は6月を軸に検討されています。\n\n実現すれば即位後5回目の外国訪問で、今年のオランダ・ベルギー訪問に続く欧州歴訪となります。来年は日本とデンマークの外交関係樹立から160周年、ルクセンブルクとは100周年の節目にあたります。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071491"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261221de95395"
-            }
-          ],
-          "publishedAt": "2026-12-22T12:06:00+09:00",
-          "topics": [
-            "society",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201000686.-.-.CI0003.jpg?itok=0GILer1e",
-          "id": "2026-12-22-1241-03"
-        },
-        {
-          "title": "中島みゆきさん、12年ぶり紅白出場　特別企画で「慕情」を歌唱",
-          "summary": "NHKは22日、大みそかの第77回NHK紅白歌合戦に、シンガー・ソングライターの中島みゆきさん（74）が特別企画で出場すると発表しました。出場は2014年以来12年ぶり3回目です。歌うのは「慕情」で、今年9月に亡くなった脚本家の倉本聰さんが手がけた2017年のドラマ「やすらぎの郷」のために中島さんが書き下ろした主題歌です。\n\n中島さんは過去に、2002年に「地上の星」、2014年に「麦の唄」を紅白で歌っています。紅白歌合戦は12月31日午後7時20分から11時45分まで、NHK総合テレビなどで放送されます。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071492"
-            },
-            {
-              "name": "ぴあ音楽",
-              "url": "https://lp.p.pia.jp/article/news/530173/index.html?detail=true"
-            }
-          ],
-          "publishedAt": "2026-12-22T12:00:00+09:00",
-          "topics": [
-            "culture"
-          ],
-          "importance": 2,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122201000689.-.-.CI0003.jpg?itok=tDnKiis9",
-          "id": "2026-12-22-1241-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-1200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T12:00:46+09:00",
-      "markets": "",
-      "highlight": "ISSの外部冷却システムの一つが停止　NASA、乗員の安全を確認",
-      "articles": [
-        {
-          "title": "ISSの外部冷却システムの一つが停止　NASA、乗員の安全を確認",
-          "summary": "米航空宇宙局（NASA）は22日、国際宇宙ステーション（ISS）で外部冷却システムの一つが停止したと発表しました。もう一方の冷却システムは正常に動作しており、乗員は安全で、ISSの運用状態も安定しています。\n\n地上の管制チームは冷却負荷を抑えるため、日本の実験棟「きぼう」などで一部の機器を停止し、生命維持や研究試料の保存を優先しています。故障した設備の再起動は成功しておらず、NASAは船外活動による交換も含め、対応方法を検討しています。\n\n資料写真：NASA（2021年11月8日撮影）。",
-          "publishedAt": "2026-12-22T09:40:13+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
-            },
-            {
-              "name": "Space.com",
-              "url": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
-            }
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
-          "imageCredit": {
-            "author": "NASA",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/21/nasa-troubleshooting-space-station-thermal-system-issue/"
-          },
-          "id": "2026-12-22-1200-01"
-        },
-        {
-          "title": "豪州政府、相次ぐサイバー攻撃で州政府と連携継続　供給網の維持へ",
-          "summary": "オーストラリアのアルバニージー首相は22日、連邦政府と州・準州の首脳会合を開き、相次ぐサイバー攻撃への対応を協議しました。会合の共同声明によると、豪通信情報局が7月1日から12月21日までに受けたサイバー事案の報告は1,089件で、前年同期の639件から増えました。\n\n小売業や医療、金融などに影響が及んでおり、大手スーパーのウールワースではオンライン販売が停止し、一部店舗で商品が不足しています。首相は年末年始の供給網を維持するために対応を続け、消費者には買いだめを避けるよう呼びかけました。各政府は対応の連携を継続し、個人や企業に多要素認証やソフトウェアの更新などを促す方針を確認しました。\n\n資料写真：Elizabeth Fraser / U.S. Army（2023年10月、公開資料、PD、トリミング済み）。",
-          "publishedAt": "2026-12-22T10:53:01+09:00",
-          "topics": [
-            "software",
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "豪首相府",
-              "url": "https://www.pm.gov.au/media/meeting-national-cabinet-22-december-2026"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Anthony_Albanese_Oct_2023.jpg",
-          "imageCredit": {
-            "author": "Elizabeth Fraser / U.S. Army / Arlington National Cemetery",
-            "license": "Public Domain (U.S. Government work; cropped)",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Army",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthony_Albanese_Oct_2023.jpg"
-          },
-          "id": "2026-12-22-1200-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7450,7 +7341,7 @@
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "長野県松本市で私的な訓練に参加した陸自の3等陸尉が死亡した事件で、警察は主催した元隊員と現役隊員の計5人を傷害の疑いで逮捕しました。防衛省が特別防衛監察を進める中、高市首相は23日、自身への報告が12月8日朝だったと説明し、報告体制の検証と再発防止を求めました。",
       "updatedAt": "2026-12-23T21:32:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
