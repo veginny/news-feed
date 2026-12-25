@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T07:04:49+09:00",
+  "updatedAt": "2026-12-25T09:00:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-25-0900",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-25T09:00:45+09:00",
+      "markets": "",
+      "highlight": "東京都区部の消費者物価、12月は3.1％上昇　光熱費の上昇が押し上げ",
+      "articles": [
+        {
+          "id": "2026-12-25-0900-01",
+          "title": "東京都区部の消費者物価、12月は3.1％上昇　光熱費の上昇が押し上げ",
+          "summary": "総務省が25日に公表した12月の東京都区部の消費者物価指数（中旬速報値）は、生鮮食品を除いた総合指数が前年同月比3.1％上昇しました。改定後の11月の2.8％から伸びが拡大しました。\n\n総合指数も3.1％上昇し、生鮮食品とエネルギーを除く総合指数は2.6％上昇しました。電気代は11.6％、ガス代は18.1％上がり、光熱・水道の上昇率は前月の8.5％から10.8％に拡大しました。東京都区部の指数は全国の消費者物価に先立つ指標で、今後の日銀の金融政策を判断する材料の一つとなります。",
+          "sources": [
+            {
+              "name": "総務省統計局",
+              "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf"
+            },
+            {
+              "name": "ザイFX！",
+              "url": "https://zai.diamond.jp/articles/-/501415"
+            }
+          ],
+          "publishedAt": "2026-12-25T08:30:00+09:00",
+          "topics": [
+            "rates_fx",
+            "society"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-25-0900-02",
+          "title": "11月の完全失業率、2.5％に上昇　有効求人倍率は1.20倍に改善",
+          "summary": "総務省が25日に発表した11月の完全失業率（季節調整値）は2.5％で、前月から0.1ポイント上昇しました。就業者数は6878万人で前年同月から16万人増え、4か月連続で増加しました。完全失業者数は168万人と前年同月から3万人減少しました。\n\n厚生労働省が同日公表した有効求人倍率（季節調整値）は1.20倍となり、10月の1.19倍を上回りました。新規求人倍率も前月から0.07ポイント上昇し2.16倍となりました。",
+          "sources": [
+            {
+              "name": "総務省統計局",
+              "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html"
+            },
+            {
+              "name": "厚生労働省",
+              "url": "https://www.mhlw.go.jp/stf/newpage_78177.html"
+            },
+            {
+              "name": "ザイFX！",
+              "url": "https://zai.diamond.jp/articles/-/501416"
+            }
+          ],
+          "publishedAt": "2026-12-25T08:30:00+09:00",
+          "topics": [
+            "society",
+            "rates_fx"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-25-0900-03",
+          "title": "NASA、ISS冷却装置修理の次回船外活動を27日に延期　固着部品の取り外し方法を検討",
+          "summary": "米航空宇宙局（NASA）は日本時間25日午前8時53分、国際宇宙ステーション（ISS）の冷却装置を修理する次回の船外活動を、当初予定の26日から27日以降に延期すると発表しました。新たな開始予定は日本時間27日午後9時30分です。\n\n24日の船外活動で部品が固着し作業が完了しなかったため、地上の技術者が新たな取り外し方法を検討しています。次回はアニル・メノン飛行士とジョシュア・クトリク飛行士が作業を再開し、故障したポンプを予備品に交換する計画です。ISSはもう一方の冷却系統で安定した状態を保っており、必要に応じて3回目の船外活動の日程も決めるとしています。",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
+            },
+            {
+              "name": "Space.com",
+              "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
+            }
+          ],
+          "publishedAt": "2026-12-25T08:53:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "storyId": "iss-cooling-system-repair",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
+          "imageCredit": {
+            "author": "NASA",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/general-blog/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
+            "caption": "2021年11月8日、クルードラゴンから撮影したISSの合成写真（実写モザイク、資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-25-0704",
       "edition": "update",
@@ -7128,128 +7213,6 @@
       ]
     },
     {
-      "id": "2026-12-22-0840",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T08:40:00+09:00",
-      "markets": "NYダウは21日、225ドル高の4万9799ドルで4日続伸。NY原油（WTI1月物）は0.69ドル高の1バレル81.94ドル、ドル円は161円台後半（共同）。",
-      "highlight": "北朝鮮の金総書記、核戦力態勢を強める「追加措置」を表明",
-      "articles": [
-        {
-          "title": "北朝鮮の金総書記、核戦力態勢を強める「追加措置」を表明　党中央委総会",
-          "summary": "北朝鮮の朝鮮中央通信（KCNA）は22日、朝鮮労働党が18〜21日に平壌で中央委員会総会の拡大会議を開き、金正恩総書記が演説で、国家の核戦力態勢を強化する追加措置を講じたと述べたと伝えました。ロイターによると、金氏は世界最強の国防力を築くことが引き続き最優先課題だとし、核反撃態勢は「非常に満足できる水準にある」と述べました。共同通信によると、金氏は敵対勢力による一方的な現状変更の試みは許さず、抑止するとも表明しました。\n\n共同通信は、この発言について、北朝鮮が反発を強める日本の長射程ミサイル配備を念頭に置いた可能性があると伝えています。ロイターによると、金氏は第9回党大会で示した軍事・外交方針に変わりはないと述べました。総会では今年の政策の総括や来年の予算、人事なども議題になりました。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071377"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344050"
-            }
-          ],
-          "publishedAt": "2026-12-22T06:41:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/6/1200x/img_b6bd7233321754df3df167498b4f6659100331.jpg",
-          "id": "2026-12-22-0840-01"
-        },
-        {
-          "title": "トランプ米大統領、無煙炭の輸入に100％関税　日本やEUなどは合計15％が上限",
-          "summary": "トランプ米大統領は21日、無煙炭の輸入に100％の追加関税を課す布告に署名しました。通商拡大法232条に基づく商務省の調査を受けた措置で、2027年1月11日午前0時1分（米東部時間、日本時間同日午後2時1分）から適用されます。日本、韓国、台湾、スイス、リヒテンシュタイン、EU加盟国は既存の関税と合わせて15％、英国は10％が上限です。\n\n布告は、無煙炭の輸入が国家安全保障を損なうおそれがあると認定し、電炉による鉄鋼生産に使われることや、2024年以降に人件費の安さや補助金などを背景にした国からの輸入が急増したことを理由に挙げています。商務長官と米通商代表部（USTR）には貿易相手国との交渉を指示し、180日以内に合意できなければ別の措置を取る可能性があるとしています。ロイターは、石炭産業を支える政権の取り組みの一環だと伝えています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344057"
-            },
-            {
-              "name": "ホワイトハウス",
-              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/"
-            }
-          ],
-          "publishedAt": "2026-12-22T07:33:00+09:00",
-          "topics": [
-            "us",
-            "energy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/a/1200x/img_4a43c766ead8c0c21229c5b246a4c5d9121755.jpg",
-          "id": "2026-12-22-0840-02"
-        },
-        {
-          "title": "米議会、予測市場で戦争やテロ、暗殺を対象にした賭けを禁止する法案を可決　大統領の署名へ",
-          "summary": "米下院は21日、予測市場を含む先物取引所で、テロや暗殺、戦争、米軍の作戦などを対象にした取引を禁じる法案を可決しました。上院は11月に全会一致で可決しており、法案はトランプ大統領のもとに送られます。AP通信によると、下院は発声投票で可決しました。\n\nAPによると、ベネズエラのマドゥロ前大統領を拘束した米軍の作戦に参加した陸軍兵士が、軍の機密を使って予測市場ポリマーケットで40万ドル以上を得たとして通信詐欺で有罪となり、規制を求める声が強まっていました。ロイターによると、事業の大きな部分を占めるスポーツ関連の取引は対象外です。予測市場大手のカルシは法案を支持する一方、米国ゲーミング協会などは州や先住民による賭博規制への影響を懸念しているとAPは伝えています。下院で法案を提出したレビン議員は、来年さらに対応を進める考えを示しました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344059"
-            },
-            {
-              "name": "KUER（AP）",
-              "url": "https://www.kuer.org/politics-government/2026-12-21/congress-moves-to-ban-prediction-market-deaths-assassinations-war-bets"
-            },
-            {
-              "name": "The National",
-              "url": "https://thenationalnews.com/future/technology/2026/12/21/prediction-market-ban-death-war-trump"
-            }
-          ],
-          "publishedAt": "2026-12-22T07:44:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/3/1200x/img_73584a4f59a1d086113d7d0efbca633f45760.jpg",
-          "id": "2026-12-22-0840-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-22-0800",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-22T08:00:13+09:00",
-      "markets": "",
-      "highlight": "スターシップ、スターリンク衛星24基の軌道投入を完了　第16回飛行試験",
-      "articles": [
-        {
-          "id": "2026-12-22-0800-01",
-          "title": "スターシップ、スターリンク衛星24基の軌道投入を完了　第16回飛行試験",
-          "summary": "米スペースXは日本時間22日朝、大型ロケット「スターシップ」の第16回飛行試験で、新型の通信衛星「スターリンクV3」全24基の放出を終えたと発表しました。衛星は軌道に入った上段から放出されました。\n\nロケットの第1段はすでにテキサス州の打ち上げ施設で回収されています。上段は衛星投入後も飛行を続けており、スペースXは現地時間22日に同じ施設での回収を目指します。\n\n資料写真：2023年のスターシップ（SpaceX、パブリックドメイン）",
-          "publishedAt": "2026-12-22T07:37:43+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "storyId": "starship-flight-16",
-          "sources": [
-            {
-              "name": "Space.com",
-              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
-            },
-            {
-              "name": "SpaceX・公式中継",
-              "url": "https://www.spacex.com/launches/starship-flight-16/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/spacex-starship-elon-musk-rocket-74ddebe477905fd61b3e78effe7e0a41"
-            }
-          ],
-          "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
-          "imageCredit": {
-            "author": "SpaceX",
-            "license": "Public domain",
-            "sourceUrl": "https://www.planetary.org/space-images/starship-prior-to-first-integrated-test-flight",
-            "caption": "資料写真：2023年1月、初の飛行試験前のスターシップ"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7454,7 +7417,7 @@
     {
       "id": "iss-cooling-system-repair",
       "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
-      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。初回の船外活動ではポンプの取り外し準備を進めましたが部品の固着で交換に至らず、NASAは追加の船外活動の日程を再検討しています。",
+      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。24日の初回船外活動では部品の固着でポンプ交換に至らず、NASAは次回の船外活動を27日以降に延期しました。地上チームは取り外し方法を検討しており、必要に応じて3回目の船外活動も実施する方針です。",
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
       "imageCredit": {
         "author": "NASA+",
@@ -7463,8 +7426,8 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 1,
-      "updatedAt": "2026-12-25T03:52:02+09:00"
+      "articleCount": 2,
+      "updatedAt": "2026-12-25T08:53:00+09:00"
     },
     {
       "id": "gsdf-matsumoto-private-training",
@@ -7480,7 +7443,7 @@
       "summary": "スペースXは大型ロケット「スターシップ」の第16回飛行試験で、通信衛星24基を軌道に投入しました。第1段に続き日本時間23日早朝には上段の宇宙船もテキサス州で回収し、軌道飛行を行ったロケットの両段を同じ飛行で回収する世界初の試験を達成しました。",
       "imageUrl": "https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x630_crop_center-center_82_none/starship-s24-jan-2023.jpg",
       "updatedAt": "2026-12-23T04:46:29+09:00",
-      "articleCount": 2
+      "articleCount": 1
     },
     {
       "id": "markets-ai-funding-fed-hikes",
