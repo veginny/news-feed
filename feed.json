@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T07:04:42+09:00",
+  "updatedAt": "2026-12-26T09:00:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,69 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-0900",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T09:00:21+09:00",
+      "markets": "",
+      "highlight": "兵庫・岡山に大雪警報　近畿では24時間に最大80センチの降雪予想",
+      "articles": [
+        {
+          "id": "2026-12-26-0900-01",
+          "title": "兵庫・岡山に大雪警報　近畿では24時間に最大80センチの降雪予想",
+          "summary": "気象台は26日午前8時10分に、兵庫県の豊岡市、養父市、宍粟市、香美町、新温泉町に大雪警報を発表しました。午前8時12分には岡山県の真庭市、新庄村、鏡野町にも大雪警報が出ました。\n\n強い冬型の気圧配置が27日にかけて続き、26日午前6時からの24時間降雪量は多い所で近畿80センチ、中国70センチ、北陸60センチと予想されています。普段雪の少ない太平洋側でも大雪になる所がある見込みで、気象庁は積雪や路面凍結による交通障害への警戒を呼びかけています。",
+          "publishedAt": "2026-12-26T08:10:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "神戸地方気象台",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225231031_0_VPWW53_280000.xml"
+            },
+            {
+              "name": "岡山地方気象台",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225231204_0_VPWW60_330000.xml"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3185948"
+            }
+          ],
+          "storyId": "japan-yearend-snow-2026"
+        },
+        {
+          "id": "2026-12-26-0900-02",
+          "title": "NBA、セルティックスがヒートに46点差で快勝　11連勝で東地区首位を維持",
+          "summary": "米プロバスケットボールNBAは日本時間26日、ボストン・セルティックスがマイアミ・ヒートに131対85で勝利しました。ジェイソン・テイタムは第4クオーターに出場せず、30得点、9アシスト、4スティールを記録しました。\n\nテイタムはクリスマスに30得点以上を挙げるのが通算3度目となり、セルティックスの選手として最多を更新しました。セルティックスはレギュラーシーズン11連勝で23勝8敗とし、東地区2位のヒートは20勝11敗となりました。",
+          "publishedAt": "2026-12-26T07:05:22+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "CelticsBlog（SB Nation）",
+              "url": "https://www.celticsblog.com/boston-celtics-news/153232/celtics-jayson-tatum-heat-in-christmas-day-matchup"
+            },
+            {
+              "name": "NBA公式",
+              "url": "https://www.youtube.com/watch?v=SF4YYhbAcrE"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jayson_Tatum_%2851839569977%29.jpg",
+          "imageCredit": {
+            "author": "All-Pro Reels",
+            "license": "CC BY-SA 2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum_(51839569977).jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "ジェイソン・テイタム（2022年1月23日の資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-26-0704",
       "edition": "update",
@@ -6590,232 +6653,6 @@
       ]
     },
     {
-      "id": "2026-12-23-0840",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T08:40:00+09:00",
-      "markets": "22日のNY市場は、ダウが18.60ドル安の4万9781.23ドル、ナスダックが1.08％安で、ドル円はNY終盤に1ドル＝161円66〜68銭、米10年債利回りは5.01％でした（ロイター）。",
-      "highlight": "トランプ氏とイスラエルのアイゼンコット首相が初の対面会談　イラン情勢など協議",
-      "articles": [
-        {
-          "title": "トランプ氏とイスラエルのアイゼンコット首相が初の対面会談　イラン情勢など協議",
-          "summary": "トランプ米大統領は米東部時間22日（日本時間23日）、フロリダ州パームビーチの私邸「マール・ア・ラーゴ」で、イスラエルのアイゼンコット新首相と対面では初めてとなる首脳会談を行いました。AP通信によると、トランプ氏は「うまくやっていけると思う」と述べ、イランをめぐってはアイゼンコット氏と考えが一致しているとの認識を示しました。\n\nアイゼンコット氏は、イランの核兵器保有を阻止するため「あらゆる手を尽くす」と述べましたが、米国との共同作戦を再び求めるかどうかには触れませんでした。APは、トランプ氏がガザの和平計画への新政権の姿勢やシリアでの軍事行動の縮小などについても話し合う見通しだと伝えています。トランプ氏は10月のイスラエル総選挙でネタニヤフ前首相を支持していました。",
-          "sources": [
-            {
-              "name": "KIVI（AP）",
-              "url": "https://www.kivitv.com/us-news/trump-and-israels-eisenkot-meet-to-discuss-iran-gaza-and-syria"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96019"
-            }
-          ],
-          "publishedAt": "2026-12-23T07:42:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261223de96019/20261223de96019_E0000303639_1_l.jpg",
-          "id": "2026-12-23-0840-01"
-        },
-        {
-          "title": "トランプ氏、AI半導体の輸出規制強化法案に署名するか明言せず　「様子を見る」",
-          "summary": "トランプ米大統領は22日、議会が可決したAI向け先端半導体の輸出規制強化法案に署名するかどうかを記者団に問われ、「様子を見る。いま見ているところだ。受け取ったばかりだ」と述べ、態度を明らかにしませんでした。\n\n法案は、先端半導体の輸出許可に議会の監督権限を与え、密輸を防ぐため企業に半導体の追跡を求めるほか、同盟国にも同様の規制を求める内容です。上院が全会一致で、下院が21日に賛成331、反対ゼロで可決し、大統領に送られていました。CBCによると、大統領が拒否権を使った場合、覆すには上下両院で3分の2の賛成が必要です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344209"
-            },
-            {
-              "name": "Yahoo News Canada（CBC）",
-              "url": "https://ca.news.yahoo.com/trump-caught-between-china-congress-231240026.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T08:12:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/f/2/1200x/img_f2df669798d822c2d09ea19cb68323f292493.jpg",
-          "id": "2026-12-23-0840-02"
-        },
-        {
-          "title": "ロシア軍、クリスマス停戦を前にキーウを弾道ミサイル攻撃　ザポリージャでも6人死亡",
-          "summary": "ウクライナの首都キーウで現地時間22日夜、ロシア軍による弾道ミサイル攻撃があり、ロイター通信によると少なくとも1人が死亡し、6人がけがをしました。インフラ施設や住宅、学校が被害を受け、電気や水道の供給が止まりました（負傷者数は、ウクライナのLBが14人、ABCニュースが少なくとも5人と伝えるなど、報道で異なります）。\n\n南東部ザポリージャでは約3時間にわたる攻撃で6人が死亡し、ドニプロペトロウシク州でも3人が死亡しました。ロシア国防省は、モスクワ時間24日午前0時1分から26日午前0時1分までのクリスマス停戦を発表しており、ロイターは双方が停戦を守ると表明していると伝えています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344208"
-            },
-            {
-              "name": "ABC News",
-              "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856"
-            },
-            {
-              "name": "LB.ua",
-              "url": "https://en.lb.ua/news/2026/12/23/55800_russian_ballistic_missile_attack.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T07:39:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/c/c/1200x/img_cc942c32e0b8ba1ced5e22fa6ca3052169405.jpg",
-          "id": "2026-12-23-0840-03"
-        },
-        {
-          "title": "ペルー南部で土砂崩れ、少なくとも23人死亡　バスなどが巻き込まれる",
-          "summary": "ペルー南部プーノ州サンガバン地区で現地時間21日夜に土砂崩れが起き、当局によると少なくとも23人が死亡しました。幹線道路の大洋間横断道路が約200メートルにわたって被害を受け、バスなどの車両が土砂に埋まったり川に流されたりしました。負傷者はロイターが保健当局の話として47人、アルジャジーラが約100人と伝えています。\n\n農業開発相は「まだ捜索を続けている」と述べ、行方不明者の捜索が続いています。ペルーでは先週もワンカベリカ州の土砂崩れで少なくとも25人が死亡しており、エルニーニョ現象の影響で大規模な災害が2週続けて起きています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344206"
-            },
-            {
-              "name": "Al Jazeera（AFP・ロイター）",
-              "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river"
-            }
-          ],
-          "publishedAt": "2026-12-23T07:42:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2acf18b729-1797967640.jpg?resize=1200%2C675",
-          "id": "2026-12-23-0840-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0807",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T08:07:18+09:00",
-      "markets": "",
-      "highlight": "GrammarlyのAIによる専門家の氏名利用、和解案に合意　最大350万ドル支払いへ",
-      "articles": [
-        {
-          "id": "2026-12-23-0807-01",
-          "title": "GrammarlyのAIによる専門家の氏名利用、和解案に合意　最大350万ドル支払いへ",
-          "summary": "文章校正サービス「Grammarly」を運営する米Superhumanと、ジャーナリストのジュリア・アングウィン氏らは22日、AI機能を巡る集団訴訟の和解案に合意しました。原告側は、有名な著者や編集者らの名前を本人の同意なく使い、AIがその専門家に代わって文章を添削するかのように助言を提供したと主張していました。この機能は3月に停止されました。\n\n和解案では、同社は300万ドルの基金を設け、総支払額は最大350万ドルとなります。少なくとも今後3年間、同様の商用機能で専門家の名前を使う際には本人の同意を得て報酬を支払うことなども盛り込まれました。和解の発効には裁判所の承認が必要です。\n\n（資料写真：原告のジュリア・アングウィン氏、2020年撮影、Wikisolipsist／CC BY-SA 4.0）",
-          "publishedAt": "2026-12-23T07:54:35+09:00",
-          "topics": [
-            "ai",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Romer-Friedman Berman Law（原告代理人）",
-              "url": "https://www.rfb-law.com/udpateongrammarlysettlement"
-            },
-            {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-            },
-            {
-              "name": "米連邦地裁提出の和解合意書（原告代理人公開）",
-              "url": "https://rfb-law.com/s/0041-001-12-22-2026-Exhibit-1-Settlement-Agreement-t958.pdf"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Julia_Angwin_Headshot.jpg",
-          "imageCredit": {
-            "author": "Wikisolipsist",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Julia_Angwin_Headshot.jpg",
-            "caption": "原告のジュリア・アングウィン氏（2020年資料写真、無加工）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0708",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T07:08:28+09:00",
-      "markets": "23日午前7時のドル円は161円66～69銭、22日のNY原油は84.34ドル（前日比3.3％高）。",
-      "highlight": "IMF、ウクライナへの16億ドルの融資を承認　経済成長はマイナスを予測",
-      "articles": [
-        {
-          "id": "2026-12-23-0708-01",
-          "title": "IMF、ウクライナへの16億ドルの融資を承認　経済成長はマイナスを予測",
-          "summary": "国際通貨基金（IMF）は22日、ウクライナに対する4年間・総額約81億ドルの拡大信用供与措置の第2回、第3回審査を終え、約16億ドルの融資を承認しました。今回の承認により、同措置に基づく累計融資額は約39億ドルとなります。IMFが示した見通しでは、実質国内総生産（GDP）は2026年に0.8％、2027年に1.0％減少する一方、2028年には4.3％増加すると予測しています。\n\nウクライナのコレツキー首相は、エネルギー・輸送インフラへの攻撃が経済に影響しているとし、今回の資金が経済の安定を支えると述べました。IMFによると、9月時点の定量的な審査基準はすべて達成され、構造改革の6項目のうち4項目が達成されました。\n\n（資料写真：IMF本部、国際通貨基金／パブリックドメイン）",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/"
-            },
-            {
-              "name": "ウクルインフォルム",
-              "url": "https://www.ukrinform.net/rubric-economy/4198030-ukraine-to-receive-nearly-16-bn-from-imf-koretskyi.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T04:30:14+09:00",
-          "topics": [
-            "diplomacy",
-            "rates_fx"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/IMF_building_HR.jpg",
-          "imageCredit": {
-            "author": "International Monetary Fund",
-            "license": "Public domain",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
-            "caption": "IMF本部（資料写真、無加工）"
-          }
-        },
-        {
-          "id": "2026-12-23-0708-02",
-          "title": "NY原油、3.3％高の84.34ドル　中東情勢で供給懸念",
-          "summary": "22日のニューヨーク原油先物市場で、米国産標準油種（WTI）の2月渡しは前日比2.67ドル（3.3％）高の1バレル84.34ドルで取引を終えました。北海ブレント原油も3.29ドル（3.6％）高の93.90ドルとなり、両指標とも約3週間ぶりの高値を付けました。\n\nロイターによると、中東での緊張激化や原油輸送への影響が供給懸念を強めました。イエメンのフーシ派はサウジアラビアのエネルギー関連施設を攻撃したと主張しており、サウジ政府はロイターの報道時点で直ちにはコメントしていません。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15419421.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T06:56:26+09:00",
-          "topics": [
-            "energy"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-23-0708-03",
-          "title": "名古屋駅近くの飲食店で火災　ホテル客が避難、けが人の情報なし",
-          "summary": "23日未明、名古屋駅西口近くの飲食店で火災が発生しました。消防車両など26台が出動し、火の勢いは約2時間後に弱まりました。東海テレビの23日朝の報道によると、近くのホテルでは宿泊客ら数十人が避難し、けが人の情報は入っていないということです。\n\n出火した飲食店は当時営業していなかったとみられ、警察と消防が出火原因などを調べています。",
-          "sources": [
-            {
-              "name": "Yahoo!ニュース（FNN・東海テレビ）",
-              "url": "https://news.yahoo.co.jp/articles/481b4305fb22ff26f3cc3071791007b66a15186b"
-            },
-            {
-              "name": "NewsDigest",
-              "url": "https://newsdigest.jp/news/343a11d9-4bd4-4db6-b15d-09df5bb1c424"
-            }
-          ],
-          "publishedAt": "2026-12-23T06:08:00+09:00",
-          "topics": [
-            "society",
-            "disaster"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7017,6 +6854,13 @@
     }
   ],
   "stories": [
+    {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "年末の強い寒気で、北海道から西日本にかけて大雪への警戒が続いています。26日朝には兵庫県と岡山県にも大雪警報が発表され、気象庁は交通障害への警戒を呼びかけています。",
+      "updatedAt": "2026-12-26T08:10:00+09:00",
+      "articleCount": 1
+    },
     {
       "id": "gsdf-matsumoto-private-training",
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
