@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:06:16+09:00",
+  "updatedAt": "2026-12-26T20:00:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,36 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-2000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T20:00:21+09:00",
+      "markets": "",
+      "highlight": "『アルカナディア』初のスマホゲーム、2027年1月6日配信決定　事前登録10万人突破",
+      "articles": [
+        {
+          "id": "2026-12-26-2000-01",
+          "title": "『アルカナディア』初のスマホゲーム、2027年1月6日配信決定　事前登録10万人突破",
+          "summary": "アルカナディア グリームギャザラーズ製作委員会は26日、スマートフォン向けゲーム『アルカナディア - Gleam Gatherers -』を2027年1月6日に配信すると発表しました。コトブキヤのプラモデルシリーズを題材とした初のスマートフォン向けゲームで、iOSとAndroidに対応します。\n\n作品独自のシナリオに加え、装備の収集や着せ替え、オートバトル機能を備えています。事前登録者数は10万人を突破し、スカウトチケット10枚や限定コーデセットなど、事前登録キャンペーンの全報酬を配信開始時に受け取れることも決まりました。",
+          "publishedAt": "2026-12-26T19:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "アルカナディアGG公式サイト",
+              "url": "https://www.arcanadea-agg.com/post/20261226001"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437257"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-26-1906",
       "edition": "update",
@@ -6111,246 +6141,6 @@
             "caption": "資料写真：TIMローマ本社（2026年10月、改変なし）"
           },
           "id": "2026-12-23-2007-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-1906",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T19:06:58+09:00",
-      "markets": "ドル円は19時現在1ドル161円78～79銭。",
-      "highlight": "JR西日本、運賃を平均10.4％値上げへ　2028年3月、民営化後初の全般的改定",
-      "articles": [
-        {
-          "title": "JR西日本、運賃を平均10.4％値上げへ　2028年3月、民営化後初の全般的改定",
-          "summary": "JR西日本は23日、2028年3月の鉄道運賃引き上げに向け、国土交通省に認可を申請したと発表しました。普通運賃などの改定率は全エリアで平均10.4％となります。消費税増税に伴う改定などを除けば、全般的な値上げは1987年の国鉄民営化以来初めてです。\n\n同社は物価上昇や人手不足で経営環境が厳しくなる中、安全対策への投資を続けるために値上げが必要だと説明しています。値上げによる増収は年間722億円を見込んでいます。",
-          "publishedAt": "2026-12-23T18:21:00+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423072.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122301103&g=eco"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423226.html"
-            }
-          ],
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 3,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Headquarters_of_West_Japan_Railway_Company.jpg",
-          "imageCredit": {
-            "author": "そらみみ (Soramimi)",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Headquarters_of_West_Japan_Railway_Company.jpg",
-            "caption": "資料写真：JR西日本本社（2015年）（改変なし）"
-          },
-          "id": "2026-12-23-1906-01"
-        },
-        {
-          "title": "トヨタと日産、エンジン分野の提携交渉へ　資本関係も検討と報道",
-          "summary": "トヨタ自動車と日産自動車がエンジン分野の提携交渉を開始することが23日、共同通信などの報道で明らかになりました。トヨタが日産にハイブリッド車向けシステムを供給する案が検討され、資本提携も視野に入っているといいます。日産はホンダとも次世代車の開発で協力しています。\n\n日産の広報担当者はロイターの取材に対し、報道内容へのコメントは控えつつ、競争力を高めるために様々な選択肢を検討していると述べました。報道時点で提携に関する正式合意は確認されていません。",
-          "publishedAt": "2026-12-23T18:35:00+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423322.html"
-            },
-            {
-              "name": "ロイター（日経報道）",
-              "url": "https://www.reuters.com/business/toyota-nissan-talks-engine-supply-capital-tie-up-nikkei-says-2026-12-23/"
-            }
-          ],
-          "topics": [
-            "mobility"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/TMC_Headquarters_Building%2C_Toyota-cho_Toyota_2019.jpg",
-          "imageCredit": {
-            "author": "Tomio344456",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TMC_Headquarters_Building,_Toyota-cho_Toyota_2019.jpg",
-            "caption": "資料写真：愛知県豊田市のトヨタ自動車本社（2019年、改変なし）"
-          },
-          "id": "2026-12-23-1906-02"
-        },
-        {
-          "title": "阪急阪神、梅田駅周辺再開発に8200億円　2029年着工、39年完成へ",
-          "summary": "阪急阪神ホールディングスは23日、阪急大阪梅田駅周辺の約3万3420平方メートルを再開発する計画を正式決定しました。鉄道と不動産事業を合わせた投資額は約8200億円を見込んでいます。大阪新阪急ホテルの跡地と阪急ターミナルビルの跡地に、オフィスや商業施設、高級ホテルなどが入る2棟の複合ビルを整備します。\n\n駅には吹き抜けの広場や屋上広場を設け、JR大阪駅などとの歩行者動線も改善します。2029年に新築工事を始め、2039年の全体完成を予定しています。",
-          "publishedAt": "2026-12-23T17:22:00+09:00",
-          "sources": [
-            {
-              "name": "阪急阪神ホールディングス",
-              "url": "https://www.hankyu-hanshin.co.jp/release/2026/12/28495c40f9b8d1d7a18f37f33504f6bdb0a142d5.pdf"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15422883.html"
-            }
-          ],
-          "topics": [
-            "real_estate",
-            "mobility"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Hankyu_Osaka-umeda_Station%2C_Sanbangai_and_17bangai.jpg",
-          "imageCredit": {
-            "author": "トレインファン",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hankyu_Osaka-umeda_Station,_Sanbangai_and_17bangai.jpg",
-            "caption": "資料写真：阪急大阪梅田駅（2022年）（改変なし）"
-          },
-          "id": "2026-12-23-1906-03"
-        },
-        {
-          "title": "幼稚園から高校までの学習費、全て公立で634万円　私立は2249万円に",
-          "summary": "文部科学省は23日、2025年度の子供の学習費調査結果を公表しました。幼稚園から高校までの15年間の学習費は、全て公立なら約634万円、全て私立なら約2249万円になると試算しました。前回の2023年度調査からそれぞれ約20万円と約281万円増え、いずれも過去最高となりました。\n\n学習費には授業料だけでなく、給食費や学習塾、部活動などに支払った費用も含まれます。文科省は物価上昇や修学旅行などの活動の再活発化が増加の背景にあると分析し、調査結果を教育施策の検討に活用する方針です。",
-          "publishedAt": "2026-12-23T17:46:00+09:00",
-          "sources": [
-            {
-              "name": "文部科学省",
-              "url": "https://www.mext.go.jp/content/20261223-mxt_chousa01-000054245_1.pdf"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15422793.html"
-            }
-          ],
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Central_Government_Building_No.7.jpg",
-          "imageCredit": {
-            "author": "そらみみ (Soramimi)",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Government_Building_No.7.jpg",
-            "caption": "資料写真：文部科学省などが入る中央合同庁舎第7号館（2015年）（改変なし）"
-          },
-          "id": "2026-12-23-1906-04"
-        },
-        {
-          "title": "みずほFG、M&A向け融資ファンド設立へ　3兆円規模を目指す",
-          "summary": "みずほフィナンシャルグループが、企業の合併や買収（M&A）の資金供給を目的としたファンドを2027年にも設立する方針を固めたことが23日、分かりました。運用規模は3兆円を目指しており、同種のファンドとして国内最大級となります。みずほ銀行に加え、生命保険会社など国内の機関投資家から資金を集める計画です。\n\n借入金を活用して企業を買収する取引向けに、1件数千億円規模の融資を想定しています。増加するM&A資金需要への対応が狙いです。",
-          "publishedAt": "2026-12-23T17:50:00+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15422859.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122301086&g=eco"
-            }
-          ],
-          "topics": [
-            "stocks",
-            "rates_fx"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/%C5%8Ctemachi_Tower.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C5%8Ctemachi_Tower.jpg",
-            "caption": "資料写真：みずほFG本店の入る大手町タワー（2024年）（改変なし）"
-          },
-          "id": "2026-12-23-1906-05"
-        },
-        {
-          "title": "韓国の憲法裁判所、最高裁の確定判決を初めて取り消し　3月導入の新制度で",
-          "summary": "韓国の憲法裁判所は23日、製薬会社GC Biopharmaが申し立てた憲法訴願を裁判官9人全員一致で認め、最高裁に再審理を命じました。同社はワクチンの入札を巡り公正取引委員会から課徴金を科され、最高裁は今年2月に実質的な審理を行わず上告を退けていました。憲法裁判所はこの判断が同社の裁判を受ける権利を侵害したとしました。\n\n韓国では3月12日に、確定判決が基本的人権を侵害しているなどの場合に憲法訴願を行える制度が導入されました。新制度に基づく確定判決の取り消しは今回が初めてとなります。",
-          "publishedAt": "2026-12-23T16:47:00+09:00",
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261223008100315?section=national/national"
-            },
-            {
-              "name": "SBS",
-              "url": "https://news.sbs.co.kr/english/article.do?cooper=SBSNEWSMAIN&news_id=N1008907020&plink=TOPHEAD"
-            },
-            {
-              "name": "Aju Press",
-              "url": "https://www.ajupress.com/view/20261223163914251"
-            }
-          ],
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg",
-          "imageCredit": {
-            "author": "Pauloleong2002",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg",
-            "caption": "資料写真：韓国憲法裁判所（2014年）（改変なし）"
-          },
-          "id": "2026-12-23-1906-06"
-        },
-        {
-          "title": "テレビ岩手と岩手めんこいテレビ、経営統合で基本合意　2027年4月に持ち株会社",
-          "summary": "日本テレビ系列のテレビ岩手とフジテレビ系列の岩手めんこいテレビは23日、経営統合に向けた基本合意を正式発表しました。来年2月の臨時株主総会を経て、4月1日に共同持ち株会社を設立する予定です。異なる系列の民放テレビ局同士が同一地域で経営統合するのは全国初となります。\n\n人口減少などにより地方の放送局の経営環境が厳しくなる中、総務省は9月に1局が2つのチャンネルを運営できるように省令を改正しました。両局は統合後も別々のチャンネルで放送を続け、番組編成や報道の独立性も維持すると説明しています。",
-          "publishedAt": "2026-12-23T17:13:00+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15422975.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122301116&g=eco"
-            }
-          ],
-          "topics": [
-            "society",
-            "culture"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Iwate_Menkoi_Television.jpg",
-          "imageCredit": {
-            "author": "掬茶",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iwate_Menkoi_Television.jpg",
-            "caption": "資料写真：岩手めんこいテレビ本社（2026年12月）（改変なし）"
-          },
-          "id": "2026-12-23-1906-07"
-        },
-        {
-          "title": "カバー、Notion AIの委託先への不正アクセスで784件の情報流出の恐れ",
-          "summary": "VTuber事業を手掛けるカバーは23日、業務で利用していたNotion AIの委託先が不正アクセスを受け、延べ784件の個人情報が流出した可能性があると公表しました。対象は10月5日から24日までに取り扱った情報で、取引先や関係者772件、顧客12件です。氏名やメールアドレス、業務上入力した文章などが含まれます。\n\nNotionは委託先のFireworks AIとの接続を停止し、該当データを削除したと説明しています。カバーは個人情報保護委員会に報告し、対象者への連絡を開始しました。現時点でカバーの関連サービスへの不正アクセスや二次被害は確認されていません。",
-          "publishedAt": "2026-12-23T18:59:00+09:00",
-          "sources": [
-            {
-              "name": "カバー",
-              "url": "https://cover-corp.com/news/detail/c2026122301"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437146"
-            }
-          ],
-          "topics": [
-            "ai",
-            "security"
-          ],
-          "importance": 1,
-          "id": "2026-12-23-1906-08"
         }
       ]
     },
