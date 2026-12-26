@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T09:00:21+09:00",
+  "updatedAt": "2026-12-26T11:07:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,127 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-1107",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T11:07:27+09:00",
+      "markets": "",
+      "highlight": "島根・隠岐の島町にも大雪警報　北海道の十勝では路線バス終日運休",
+      "articles": [
+        {
+          "id": "2026-12-26-1107-01",
+          "title": "島根・隠岐の島町にも大雪警報　北海道の十勝では路線バス終日運休",
+          "summary": "気象台は26日午前10時25分、島根県隠岐の島町に大雪警報を発表しました。松江市や出雲市、安来市、雲南市、奥出雲町、飯南町にも警報が出ており、県東部と隠岐で大雪への警戒を呼びかけています。\n\n北海道では、十勝バスが降雪の影響で一般路線バスと帯広・札幌間の高速バスを終日運休としました。帯広・旭川間の高速バスと帯広空港連絡バスは通常運行の予定です。運行状況は気象や道路の状況により変わる可能性があります。",
+          "publishedAt": "2026-12-26T10:25:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186014?display=1"
+            },
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261226012527_0_VPWW60_320000.xml"
+            },
+            {
+              "name": "十勝バス",
+              "url": "https://www.tokachibus.jp/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-1107-02",
+          "title": "京成押上線、八広・青砥間で運転再開　押上・八広間は補修続く",
+          "summary": "京成電鉄は26日午前7時、脱線事故により全線で運転を見合わせていた押上線の八広駅から青砥駅までの区間で運転を再開しました。23日に発生した事故では乗客5人が重軽傷を負い、脱線した車両の撤去作業が続いていました。\n\n京成電鉄は全車両の搬出を終えたと発表しています。残る押上・八広間では橋梁の補修に時間を要しており、全線の運転再開時刻は決まっていません。同社は26日中の再開を目指しています。",
+          "publishedAt": "2026-12-26T09:03:00+09:00",
+          "topics": [
+            "society",
+            "mobility"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3185952?display=1"
+            },
+            {
+              "name": "京成電鉄",
+              "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/ppouHmsz.pdf"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073277"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-1107-03",
+          "title": "NBA、レブロンとブロニーが史上初の親子対決　76ersがレイカーズに勝利",
+          "summary": "米プロバスケットボールNBAのクリスマスゲームで、フィラデルフィア・76ersがロサンゼルス・レイカーズに126対104で勝利しました。レブロン・ジェームズは昨季まで所属したレイカーズを相手に24得点、12リバウンド、6アシストを記録しました。\n\n終盤には息子のブロニー・ジェームズと対戦し、NBAで親子が敵チームの選手として同じ試合に出場した初の事例となりました。76ersはタイリース・マクシーが29得点を挙げ、連敗を2で止めました。レイカーズは負傷したルカ・ドンチッチを欠いていました。",
+          "publishedAt": "2026-12-26T09:46:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "NBA公式",
+              "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+            },
+            {
+              "name": "ロイター（Field Level Media）",
+              "url": "https://www.reuters.com/sports/basketball/lebron-james-powers-sixers-past-luka-less-lakers-la-return--flm-2026-12-26/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/LeBron_James_Lakers.jpg",
+          "imageCredit": {
+            "author": "All-Pro Reels",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LeBron_James_Lakers.jpg",
+            "caption": "レブロン・ジェームズ（レイカーズ所属時の2018年12月16日の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-1107-04",
+          "title": "NFL、ビルズがブロンコスに逆転勝利　球団最多タイの13勝に到達",
+          "summary": "米プロフットボールNFLのクリスマスゲームで、バッファロー・ビルズがデンバー・ブロンコスに24対20で逆転勝利しました。第4クオーター終盤にクオーターバックのジョシュ・アレンからDJムーアへのタッチダウンパスが決勝点となりました。\n\nビルズは13勝2敗とし、球団のレギュラーシーズン最多勝記録に並びました。ブロンコスは11勝4敗となり、1ポゼッション差の試合での連勝記録が18で途切れました。ビルズは同週のジャガーズ対カウボーイズ戦でジャガーズが敗れるか引き分ければ、AFCの第1シードが確定します。",
+          "publishedAt": "2026-12-26T09:55:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター（Field Level Media）",
+              "url": "https://www.reuters.com/sports/nfl/bills-beat-broncos-dramatic-fashion-close-afcs-no1-seed--flm-2026-12-26/"
+            },
+            {
+              "name": "SB Nation",
+              "url": "https://www.sbnation.com/nfl/1140703/bills-playoff-picture-clinching-scenarios-tiebreakers-week-16"
+            },
+            {
+              "name": "Buffalo Rumblings",
+              "url": "https://www.buffalorumblings.com/buffalo-bills-history/148686/buffalo-bills-tie-franchise-record-with-13th-win"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Washington_Football_Team_at_Buffalo_Bills_%2826_September_2021%29_JMG_2031_%2851530114465%29.jpg",
+          "imageCredit": {
+            "author": "Joe Glorioso / All-Pro Reels",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Football_Team_at_Buffalo_Bills_(26_September_2021)_JMG_2031_(51530114465).jpg",
+            "caption": "ジョシュ・アレン（2021年9月26日の資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-26-0900",
       "edition": "update",
@@ -386,7 +507,8 @@
             "disaster",
             "society"
           ],
-          "importance": 2
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026"
         }
       ]
     },
@@ -421,7 +543,8 @@
             "disaster",
             "society"
           ],
-          "importance": 2
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026"
         }
       ]
     },
@@ -6398,261 +6521,6 @@
       ]
     },
     {
-      "id": "2026-12-23-1100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T11:00:39+09:00",
-      "markets": "10時30分時点の日経平均は6万0593円99銭（前日比419円61銭安）、ドル円は161円67〜68銭。",
-      "highlight": "イオンモール熊本の爆発事故、ガス遮断装置が作動せず　調査委が中間整理",
-      "articles": [
-        {
-          "id": "2026-12-23-1100-01",
-          "title": "イオンモール熊本の爆発事故、ガス遮断装置が作動せず　調査委が中間整理",
-          "summary": "経済産業省の事故調査委員会は23日、7月の熊本地震後に熊本県嘉島町のイオンモール熊本で起きた爆発事故について、中間整理を公表しました。液化石油ガス（LPガス）の供給を止める設備が地震後も作動せず、施設へのガス供給が続いていたとしています。共同通信によると、遮断弁のセンサーは地震の揺れを感知していませんでした。\n\n事故ではテナントの従業員7人が亡くなりました。調査委員会は、ガス配管やタンクなどを調べて原因の究明を進めています。",
-          "publishedAt": "2026-12-23T10:44:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300464&g=flash"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15420317.html"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3140447?display=1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-1045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T10:44:46+09:00",
-      "markets": "23日午前10時の日経平均株価は前日比329円58銭安の6万0684円02銭、ドル円は1ドル＝161円60～62銭（共同通信）。",
-      "highlight": "京成押上線の脱線事故、5人けが　8両編成の3両目が脱線",
-      "articles": [
-        {
-          "title": "京成押上線の脱線事故、5人けが　8両編成の3両目が脱線",
-          "summary": "23日午前8時40分ごろ、東京都墨田区の京成押上線で、京成曳舟駅と押上駅の間を走っていた列車が脱線しました。時事通信によると、乗客から、異音がして列車が止まり前方の車両が傾いているとの通報がありました。東京消防庁によると、5人がけがをしました。\n\nテレビ朝日系（ANN）によると、脱線したのは8両編成の3両目で、頭から血を流した男性が担架で運ばれる様子も見られました。京成電鉄は脱線事故として押上線の運転を見合わせており、警察と消防が詳しい状況を調べています。",
-          "sources": [
-            {
-              "name": "nippon.com（時事）",
-              "url": "https://www.nippon.com/ja/articles/-/59395"
-            },
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071987"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17155689"
-            }
-          ],
-          "publishedAt": "2026-12-23T10:16:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122301000403.-.-.CI0003.jpg?itok=tJcBCllr",
-          "id": "2026-12-23-1045-01"
-        },
-        {
-          "title": "日米、95年に沖縄の基地負担見直しを「日本国内で調整」と合意　外交文書公開",
-          "summary": "外務省は23日、作成から30年がたった1995年の外交文書を公開しました。共同通信によると、同年9月に沖縄県で起きた米兵による少女暴行事件を受け、日米両政府は沖縄に偏る米軍基地の負担の見直しを「日本国内で調整する」ことで合意していました。同年11月にペリー米国防長官が河野洋平外相に提案して河野氏が同意したもので、基地の国外移転は当初から検討の対象にしていなかったといいます。\n\nペリー氏は衛藤征士郎防衛庁長官を交えた会談で、日米地位協定の改定を「パンドラの箱を開けるようなもの」と評し、拒む立場を示しました。テレビ朝日系（ANN）によると、米国防総省の幹部は、基地問題の深刻化で米軍が全面撤退したフィリピンを例に挙げ、基地機能の移転などを検討する意向を示していました。日米は1996年12月の沖縄に関する特別行動委員会（SACO）の最終報告で、県内移設を条件とする普天間飛行場の返還などをまとめましたが、移設は今も実現していません。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2071994"
-            },
-            {
-              "name": "KSB瀬戸内海放送（ANN）",
-              "url": "https://news.ksb.co.jp/ann/article/17155717"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261220de94679"
-            }
-          ],
-          "publishedAt": "2026-12-23T10:00:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2026-12PN2026122301000247.-.-.CI0003.jpg?itok=mW7DeUBs",
-          "id": "2026-12-23-1045-02"
-        },
-        {
-          "title": "北朝鮮外務省、日本の安保3文書改定を非難　「日本列島全体が標的に」",
-          "summary": "北朝鮮の朝鮮中央通信は23日、外務省報道官が日本の安全保障関連3文書の改定を非難した見解を伝えました。共同通信によると、報道官は21日に同通信の記者に見解を示し、改定を「重大な挑戦行為」と批判したうえで、日本の長射程ミサイルの配備地域を北朝鮮の戦略兵器の「重要な標的と指定するしかない」と改めて警告しました。\n\nAFP通信によると、報道官は、日本が地域の軍事的緊張を高め続けるなら「日本列島全体がわれわれの標的となるのは必然的な帰結だ」とも述べました。日本政府は18日に3文書の改定を閣議決定しており、共同通信によると、北朝鮮当局が反応を示したのは初めてです。北朝鮮は18日から21日まで労働党中央委員会の拡大総会などを開き、対外政策や軍事面の対応を協議していました。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668687"
-            },
-            {
-              "name": "デイリースポーツ（共同）",
-              "url": "https://www.daily.co.jp/society/world/2026/12/23/0021164102.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-23T08:29:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/4/e/1620wm/img_4eb9ca3d5f77250b4116d82de04c74fa77250.jpg",
-          "id": "2026-12-23-1045-03"
-        },
-        {
-          "title": "村田諒太氏、帝拳ジムの新会長に　62年ぶりのトップ交代",
-          "summary": "ボクシングのロンドン五輪金メダリストで元世界ミドル級王者の村田諒太氏が23日、帝拳ジムの新会長に就任することを自身のSNSで明らかにしました。eFightによると、就任は2027年1月からで、村田氏は「全力を尽くします」とつづりました。\n\neFightによると、60年以上会長を務めた本田明彦氏は名誉職に退き、プロモーター業に専念します。帝拳ジムの会長が代わるのは62年ぶりです。村田氏は2012年のロンドン五輪で金メダルを獲得し、プロではWBA世界ミドル級王座を獲得して、2023年3月に現役を引退しました。12月10日には同ジムのスポーティング・ディレクターに就いたと報じられていました。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2072001"
-            },
-            {
-              "name": "eFight",
-              "url": "https://efight.jp/news-20261223_1765453"
-            }
-          ],
-          "publishedAt": "2026-12-23T10:18:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "id": "2026-12-23-1045-04"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-0905",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T09:05:47+09:00",
-      "markets": "23日午前9時のドル円は161円61～62銭（共同通信）。",
-      "highlight": "京成押上線、全線で運転見合わせ　京成電鉄が脱線事故を発表",
-      "articles": [
-        {
-          "id": "2026-12-23-0905-01",
-          "title": "京成押上線、全線で運転見合わせ　京成電鉄が脱線事故を発表",
-          "summary": "23日朝、京成電鉄の押上線で上下線の運転が止まりました。京成電鉄は午前9時3分時点の運行情報で、押上駅から京成曳舟駅の間で脱線事故が発生したと発表しました。押上線の全区間が運休の対象となっています。\n\nレスキューナウの運行情報も午前8時55分に同線の運転見合わせと振替輸送の実施を伝えました。京成電鉄は午前9時3分の発表で、運転再開の時刻や負傷者の有無については明らかにしていません。",
-          "sources": [
-            {
-              "name": "京成電鉄 運行情報",
-              "url": "https://www.keisei.co.jp/traininfo/index.php"
-            },
-            {
-              "name": "Yahoo!路線情報（レスキューナウ）",
-              "url": "https://transit.yahoo.co.jp/traininfo/detail/98/0/"
-            }
-          ],
-          "publishedAt": "2026-12-23T09:03:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 3,
-          "breaking": true
-        },
-        {
-          "id": "2026-12-23-0905-02",
-          "title": "トランプ氏、対イランで差し迫った計画はないと表明　イスラエル首相との会談後",
-          "summary": "米トランプ大統領は22日（日本時間23日）、イスラエルのアイゼンコット首相との初の対面会談を終え、イランを巡り差し迫った計画はないと記者団に述べました。共同通信によると、両首脳はイラン情勢に加え、レバノンの親イラン組織ヒズボラについても協議しました。\n\nアイゼンコット氏は今月就任し、今回、米フロリダ州でトランプ氏と会談しました。会談後の発言では、イランへの具体的な新たな対応策は発表されていません。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15419693.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300313&g=flash"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15419676.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T08:48:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "security"
-          ],
-          "importance": 3
-        },
-        {
-          "id": "2026-12-23-0905-03",
-          "title": "日銀、10月会合の議事要旨を公表　追加利上げの時期やペースで議論",
-          "summary": "日本銀行は23日、政策金利を1.25％程度に据え置いた10月29日・30日の金融政策決定会合の議事要旨を公表しました。多くの委員は9月の利上げの影響をさらに確認する必要があると判断し、複数の委員は当時の景気の一部に弱さがあることなどを踏まえ、据え置きを支持しました。一方、利上げを進めて早期に中立的な金利水準に近づけるべきだとの意見もありました。\n\n委員は、中東情勢やAI需要、為替などが経済と物価に及ぼす影響を点検して、追加利上げの時期や速度を考えることが重要だとの認識を共有しました。その後、日銀は12月18日に政策金利を1.5％程度へ引き上げると賛成7、反対2で決めています。\n\n（資料写真：日本銀行本店、Fg2／パブリックドメイン）",
-          "sources": [
-            {
-              "name": "日本銀行（10月会合議事要旨）",
-              "url": "https://www.boj.or.jp/mopo/mpmsche_minu/minu_2026/g261030.pdf"
-            },
-            {
-              "name": "日本銀行（12月会合の決定文）",
-              "url": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-23T08:50:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
-          "imageCredit": {
-            "author": "Fg2",
-            "license": "Public domain",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
-            "caption": "日本銀行本店（資料写真、無加工）"
-          }
-        },
-        {
-          "id": "2026-12-23-0905-04",
-          "title": "介護サービスの2割負担、単身240万円・夫婦306万円へ基準引き下げ方針",
-          "summary": "厚生労働省は、介護保険サービスの利用時に自己負担が2割となる対象者を広げる方針です。テレビ朝日の23日朝の報道によると、年金などの収入基準を単身世帯は240万円以上、夫婦世帯は306万円以上へ引き下げる方向です。単身世帯の現在の基準は280万円以上で、新たに約30万人が2割負担の対象となると厚労省は試算しています。\n\n急な負担増を防ぐため、当面は1割負担との差額を月7000円までに抑える措置を設ける方針です。介護報酬の改定などとあわせ、23日に財務相と厚労相が協議する予定です。\n\n（資料写真：厚生労働省の入る中央合同庁舎第5号館、Lombroso／パブリックドメイン）",
-          "sources": [
-            {
-              "name": "テレビ朝日",
-              "url": "https://news.tv-asahi.co.jp/news_society/articles/000557266.html"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2071874"
-            }
-          ],
-          "publishedAt": "2026-12-23T08:25:00+09:00",
-          "topics": [
-            "health",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Central_Gov%27t_Bldg._No.5.jpg",
-          "imageCredit": {
-            "author": "Lombroso",
-            "license": "Public domain",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Central_Gov%27t_Bldg._No.5.jpg",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Gov%27t_Bldg._No.5.jpg",
-            "caption": "厚生労働省の入る中央合同庁舎第5号館（2007年資料写真、無加工）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6857,9 +6725,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の強い寒気で、北海道から西日本にかけて大雪への警戒が続いています。26日朝には兵庫県と岡山県にも大雪警報が発表され、気象庁は交通障害への警戒を呼びかけています。",
-      "updatedAt": "2026-12-26T08:10:00+09:00",
-      "articleCount": 1
+      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は島根県隠岐の島町にも警報が出て、北海道十勝地方では路線バスなどが終日運休するなど交通に影響が出ています。",
+      "updatedAt": "2026-12-26T10:25:00+09:00",
+      "articleCount": 4
     },
     {
       "id": "gsdf-matsumoto-private-training",
