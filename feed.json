@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T11:07:27+09:00",
+  "updatedAt": "2026-12-26T12:03:40+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,40 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-1203",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T12:03:40+09:00",
+      "markets": "",
+      "highlight": "OPPO、1万2000mAhの大容量電池搭載スマホを中国で発売　A7 Ultra",
+      "articles": [
+        {
+          "id": "2026-12-26-1203-01",
+          "title": "OPPO、1万2000mAhの大容量電池搭載スマホを中国で発売　A7 Ultra",
+          "summary": "中国のスマートフォンメーカーOPPOは26日、同社のスマートフォンで最大となる1万2000mAhの電池を搭載した「A7 Ultra」の販売を中国で開始しました。6GBメモリと256GBストレージのモデルは3099元からです。\n\n電池にはシリコン・カーボン系の負極材料を採用し、最大80Wの有線充電と27Wのリバース充電に対応します。端末には6.78インチのディスプレイとMediaTekのDimensity 7400 Maxを搭載し、防水・防じん性能はIP68、IP69、IP69Kに対応しています。OPPOは長時間の利用と低温環境での電力供給の安定性を重視した製品としています。",
+          "publishedAt": "2026-12-26T11:19:04+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/807.htm"
+            },
+            {
+              "name": "OPPO公式",
+              "url": "https://www.oppo.com/cn/smartphones/series-a/a7-ultra/"
+            },
+            {
+              "name": "OPPO公式製品仕様",
+              "url": "https://www.oppo.com/cn/smartphones/series-a/a7-ultra/specs/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-26-1107",
       "edition": "update",
@@ -6483,40 +6517,6 @@
           "importance": 2,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_2094112e7e422606b1e885c2e19c0e79125254.jpg",
           "id": "2026-12-23-1241-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-1200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T12:00:57+09:00",
-      "markets": "",
-      "highlight": "『パズドラ』初のPC向け作品、Steamで配信開始　デスクトップ常駐型の放置ゲーム",
-      "articles": [
-        {
-          "id": "2026-12-23-1200-01",
-          "title": "『パズドラ』初のPC向け作品、Steamで配信開始　デスクトップ常駐型の放置ゲーム",
-          "summary": "ガンホー・オンライン・エンターテイメントは23日、Windows向けゲーム『タスクバー＆ドラゴンズ』の早期アクセス配信をSteamで始めました。スマートフォン向け『パズル＆ドラゴンズ』の派生作品で、基本プレイは無料です。画面下部に表示されるモンスターが自動で戦い、パソコンで別の作業をしている間にもゲームを進められます。\n\nモンスターの収集や合成、チーム編成などの要素を備え、ゲームを終了している間もコインが貯まります。早期アクセスは3〜6か月程度を見込み、利用者の意見を取り入れた調整やコンテンツの追加を進める予定です。",
-          "sources": [
-            {
-              "name": "ガンホー・オンライン・エンターテイメント",
-              "url": "https://www.gungho.co.jp/jp/news/r5hhha000000004i-att/pr_20261223.pdf"
-            },
-            {
-              "name": "AUTOMATON",
-              "url": "https://automaton-media.com/articles/newsjp/20261223-486534/"
-            },
-            {
-              "name": "Steam",
-              "url": "https://store.steampowered.com/app/5099520/"
-            }
-          ],
-          "publishedAt": "2026-12-23T11:57:49+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2
         }
       ]
     },
