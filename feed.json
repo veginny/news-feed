@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T23:00:00+09:00",
+  "updatedAt": "2026-12-27T01:05:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,85 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-0105",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T01:05:51+09:00",
+      "markets": "",
+      "highlight": "米国の冬の嵐、週末は一時小康状態に　週明けに再び東西の沿岸で悪天候の見通し",
+      "articles": [
+        {
+          "id": "2026-12-27-0105-01",
+          "title": "米国の冬の嵐、週末は一時小康状態に　週明けに再び東西の沿岸で悪天候の見通し",
+          "summary": "クリスマス前後の嵐に見舞われた米国では26日、悪天候が一時的に弱まり、復旧が進められています。APによると、ワシントン州で約7万5000件、メーン州で4万5000件超の停電が残っています。ニュージャージー州では非常事態宣言が25日に解除されましたが、洪水への警戒は続いています。\n\n米国立気象局は、27日夜以降に東海岸で雨や強風が強まり、北東部では雪なども降る可能性があるとしています。西海岸でも週明けに強い雨が再び予想され、帰省客らの移動への影響が懸念されています。",
+          "publishedAt": "2026-12-27T00:08:06+09:00",
+          "sources": [
+            {
+              "name": "AP",
+              "url": "https://apnews.com/article/holiday-travel-storms-629c52aedba8488833bcb722da8a9239"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/ck055pjm7gyno"
+            }
+          ],
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-27-0105-02",
+          "title": "鈴木彩艶が3試合連続無失点　アストン・ヴィラがリーズに2-0で勝利",
+          "summary": "イングランド・プレミアリーグ第17節が日本時間26日に行われ、アストン・ヴィラが本拠地でリーズを2-0で下しました。アストン・ヴィラのGK鈴木彩艶とリーズのMF田中碧がともに先発し、日本代表選手同士の対戦となりました。アストン・ヴィラはニコラス・ジャクソンの先制点と相手のオウンゴールで2点を奪いました。\n\n鈴木は3試合連続、今季6度目の無失点試合を記録しました。チームはリーグ戦13試合無敗で勝ち点28となり、リーズを抜いて暫定5位に上がりました。",
+          "publishedAt": "2026-12-26T23:22:00+09:00",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186708"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/villas-deadly-duo-strike-again-2-0-win-over-leeds-2026-12-26/"
+            }
+          ],
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/ZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg",
+          "imageCredit": {
+            "author": "RuinDig/Yuki Uchida",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg",
+            "caption": "鈴木彩艶（資料写真、2024年1月の日本代表戦、元写真を切り抜いた画像）"
+          }
+        },
+        {
+          "id": "2026-12-27-0105-03",
+          "title": "Epic Games Store、『UNBEATABLE』を無料配布　12月28日午前1時まで",
+          "summary": "Epic Games Storeは27日、リズムアドベンチャーゲーム『UNBEATABLE』のWindows版を24時間限定で無料配布し始めました。通常価格は3200円で、日本時間28日午前1時までにライブラリへ追加すれば、配布終了後も遊べます。本作はD-CELL GAMESが開発し、Playstackが販売する2025年12月発売の作品です。\n\n音楽を禁止された世界でバンドの仲間と冒険するストーリーと、2つのボタンで操作するリズムゲームを組み合わせています。日本語表示に対応し、ストーリーとは別にアーケードモードも用意されています。",
+          "publishedAt": "2026-12-27T01:00:00+09:00",
+          "sources": [
+            {
+              "name": "Epic Games Store",
+              "url": "https://store.epicgames.com/ja/p/unbeatable-e0ea49"
+            },
+            {
+              "name": "AUTOMATON",
+              "url": "https://automaton-media.com/articles/newsjp/20261227-487324/"
+            }
+          ],
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-26-2300",
       "edition": "update",
@@ -5546,433 +5625,6 @@
       ]
     },
     {
-      "id": "2026-12-24-0103",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T01:03:59+09:00",
-      "markets": "23日のNYダウは日本時間午後11時45分時点で前日比203.93ドル高の4万9985.16ドル。",
-      "highlight": "JTと米アルトリア、英たばこ大手に最終買収提案　現金1株40ポンドに引き上げ",
-      "articles": [
-        {
-          "id": "2026-12-24-0103-01",
-          "title": "JTと米アルトリア、英たばこ大手に最終買収提案　現金1株40ポンドに引き上げ",
-          "summary": "日本たばこ産業（JT）と米アルトリアは23日、英インペリアル・ブランズに対し、1株40ポンドの現金を支払う最終買収案を発表しました。買収が2027年9月末から年末までに完了する場合、条件付きで1株約1.70ポンドの配当も受け取れる提案で、ロイターによると総額は約313億ポンド（約400億ドル）になります。インペリアルはこれまで4度の提案について企業価値を過小評価しているとして拒否してきました。\n\n買収側は英国の規則上、24日午後5時（日本時間25日午前2時）までに正式な提案をするか、断念するかを決める必要があり、期限延長を求めています。両社は買収実現後にJTが米国事業を取得する枠組みを維持していますが、今回の発表は正式な買収の確約ではありません。",
-          "publishedAt": "2026-12-23T22:30:37+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "アルトリア（公式発表）",
-              "url": "https://investor.altria.com/press-releases/news-details/2026/Altria-Announces-Best-and-Final-Offer-for-Imperial-Brands-plc/default.aspx"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/altria-japan-tobacco-launch-final-bid-imperial-brands-takeover-deadline-looms-2026-12-23/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15424447.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/JTI_Geneva-01.jpg",
-          "imageCredit": {
-            "author": "MHM55",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JTI_Geneva-01.jpg",
-            "caption": "資料写真：JTインターナショナルのジュネーブ本社（2020年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-24-0103-02",
-          "title": "フランス大統領選を1週間前倒し　2027年4月11日と25日に投票",
-          "summary": "フランス大統領府は23日、次期大統領選挙の第1回投票を2027年4月11日、決選投票を同月25日に設定すると発表しました。従来予定していた日程よりいずれも1週間早くなります。当初は決選投票が5月1日のメーデー翌日に当たり、各地のデモなどへの懸念から日程変更を求める声が出ていました。\n\n大統領府によると、各政治勢力との再協議を経て決定しました。選挙の正式な招集令は2027年1月末に公表され、翌日から候補者に対する公職者の推薦手続きが始まる予定です。",
-          "publishedAt": "2026-12-24T00:00:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "フランス大統領府",
-              "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/france-moves-presidential-election-rounds-forward-2026-12-23/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Fa%C3%A7ade_du_Palais_de_l%27Elys%C3%A9e.JPG",
-          "imageCredit": {
-            "author": "Erwmat / Polymagou（傾き補正）",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_du_Palais_de_l%27Elys%C3%A9e.JPG",
-            "caption": "資料写真：フランス大統領府エリゼ宮（2013年撮影、公表画像からの改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-24-0103-03",
-          "title": "米11月の新築住宅販売、年率56万2000戸　4年2カ月ぶり低水準",
-          "summary": "米商務省国勢調査局などが23日（日本時間24日午前0時）発表した11月の新築一戸建て住宅販売件数は、季節調整済みの年率換算で56万2000戸でした。2022年9月以来の低水準で、前年同月比では25.8％減少しました。前月比の推計値は11.1％減でしたが、統計上の誤差を踏まえると減少したかどうかは断定できません。\n\n販売価格の中央値は41万1800ドルで、前年同月から2.3％上昇しました。販売用の在庫は47万1000戸で、11月の販売ペースでは10.1カ月分に相当します。",
-          "publishedAt": "2026-12-24T00:00:00+09:00",
-          "topics": [
-            "real_estate",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "米国勢調査局・住宅都市開発省",
-              "url": "https://www.census.gov/construction/nrs/pdf/newressales_202611.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/us/us-new-home-sales-drop-more-than-four-year-low-november-2026-12-23/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Farm_land_and_housing_development%2C_Adamstown%2C_Maryland.jpg",
-          "imageCredit": {
-            "author": "Eric Vance / USEPA",
-            "license": "Public domain",
-            "licenseUrl": "https://www.epa.gov/web-policies-and-procedures/epa-disclaimers",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Farm_land_and_housing_development,_Adamstown,_Maryland.jpg",
-            "caption": "資料写真：米メリーランド州の住宅開発地（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-24-0103-04",
-          "title": "栃木の強盗殺人、国際手配の容疑者に最高800万円　警察庁が懸賞金",
-          "summary": "警察庁は24日、栃木県上三川町で5月に起きた強盗殺人事件を主導した疑いで国際手配されている48歳の容疑者について、逮捕につながる情報に最高800万円の懸賞金を出すと発表しました。公的懸賞金の通常の上限は300万円で、警察は再犯のおそれなどを考慮して増額しました。情報提供の募集期間は24日から1年間です。\n\n事件では住宅の69歳の女性が殺害され、実行役とみられる少年や指示役とされる人物が起訴されています。栃木・神奈川両県警の合同捜査本部は容疑者の音声や似顔絵も新たに公開し、情報提供を呼びかけています。",
-          "publishedAt": "2026-12-24T00:00:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15424359.html"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1177666"
-            },
-            {
-              "name": "TBS（JNN）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3179664?display=1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0039",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T00:39:00+09:00",
-      "markets": "23日の東京市場で日経平均株価は続落し、終値は前日比816円97銭安の6万0196円63銭でした。TOPIXは21.92ポイント安の3899.59でした（共同）。",
-      "highlight": "ロシア、クリスマス停戦を順守と表明　違反には「大規模」な対応と警告",
-      "articles": [
-        {
-          "id": "2026-12-24-0039-01",
-          "title": "ケニア、エボラ出血熱の終息を宣言　42日間新たな感染なく",
-          "summary": "ケニア保健省は23日、エボラ出血熱の新たな感染が42日間確認されなかったとして、流行の終息を宣言しました。ケニアでは10月6日に隣国コンゴ民主共和国から入国した男性の感染が初めて確認され、感染者は計9人、うち2人が死亡し、7人が回復しました。感染はすべて最初の患者につながる一つの集団でした。\n\nドゥアレ保健相は23日の記者会見で、最後の感染確認は10月19日だったと説明し、各国にエボラ関連の渡航・入国制限を解除するよう求めました。AFP通信によると、コンゴ民主共和国では5月以降に感染が広がり、感染者は1万3566人、死者は少なくとも6800人に上っています。",
-          "publishedAt": "2026-12-23T17:09:00+09:00",
-          "topics": [
-            "health"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668838"
-            },
-            {
-              "name": "News4JAX（AP）",
-              "url": "https://www.news4jax.com/health/2026/12/23/kenya-declared-ebola-free-after-42-days-with-no-new-infections/"
-            },
-            {
-              "name": "The Star（ケニア）",
-              "url": "https://www.the-star.co.ke/news/2026-12-23-kenya-officially-declared-ebola-free-after-42-days-of-surveillance"
-            }
-          ],
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/f/8/1620wm/img_f8f4ac5e972b9f1e437ff7bbacc051cc130554.jpg"
-        },
-        {
-          "id": "2026-12-24-0039-02",
-          "title": "ロシア、クリスマス停戦を順守と表明　違反には「大規模」な対応と警告",
-          "summary": "ロシア大統領府のペスコフ報道官は23日、ウクライナとのクリスマス停戦を順守すると表明し、ウクライナ側が停戦を破ろうとすれば「大規模かつ遅滞なく」対応すると警告しました。ロイター通信によると、最初の停戦は日本時間24日午前6時に始まる予定で、米国の仲介で12月24～26日、12月31日～1月2日、1月6～8日の3回が予定されています。\n\n停戦を前にロシア軍は22日夜から23日にかけてキーウやザポリージャなどを攻撃しました。死者はウクライナ当局の発表としてAFP通信が少なくとも10人、ロイター通信が少なくとも14人と伝えています。ペスコフ氏は和平交渉について、米国の取り組みを評価する一方、欧州は仲介役になれないとの考えを示しました。",
-          "publishedAt": "2026-12-23T23:36:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344312"
-            },
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668823"
-            }
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/4/a/1200x/img_4a9a630fbcd219f7dc90d930dd71bf0673153.jpg"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0001",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T00:01:30+09:00",
-      "markets": "",
-      "highlight": "カナダのMDAスペース、買収防衛策を導入　株式20％以上の取得が発動条件",
-      "articles": [
-        {
-          "id": "2026-12-24-0001-01",
-          "title": "カナダのMDAスペース、買収防衛策を導入　株式20％以上の取得が発動条件",
-          "summary": "カナダの宇宙技術企業MDAスペースは23日、株主の権利計画を導入したと発表しました。投資家が共同保有者と合わせて発行済み株式の20％以上を取得する場合などに、所定の条件を満たさなければ他の株主が割安で株式を購入できる仕組みです。同社によると、取締役会は具体的な買収提案を把握しておらず、今回の措置は特定の提案への対応ではありません。\n\nロイターによると、チェコのCSGは10月、MDAスペースの株式約9.5％を取得し、筆頭株主になりました。権利計画は2027年4～6月期に予定する株主総会での承認が必要で、承認されれば当初3年間有効となる見通しです。",
-          "publishedAt": "2026-12-23T21:30:00+09:00",
-          "topics": [
-            "space",
-            "stocks"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "MDAスペース（公式発表）",
-              "url": "https://mda-en.investorroom.com/2026-12-23-MDA-SPACE-ANNOUNCES-ADOPTION-OF-SHAREHOLDER-RIGHTS-PLAN"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/canadas-mda-space-adopts-poison-pill-after-czech-defense-group-becomes-top-2026-12-23/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Canadarm2_%28iss066e136625%29.jpg",
-          "imageCredit": {
-            "author": "NASA / Thomas Marshburn",
-            "license": "Public domain",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canadarm2_(iss066e136625).jpg",
-            "caption": "資料写真：MDAが開発した国際宇宙ステーションのロボットアーム、カナダアーム2（2022年撮影、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-2306",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T23:06:47+09:00",
-      "markets": "23日23時のドル円は1ドル＝161円85～86銭（共同通信）。",
-      "highlight": "米11月PCE物価は3.8％上昇　コアは3.4％、7～9月GDPは4.3％増",
-      "articles": [
-        {
-          "title": "米11月PCE物価は3.8％上昇　コアは3.4％、7～9月GDPは4.3％増",
-          "summary": "米商務省が23日（日本時間午後10時30分）発表した11月の個人消費支出（PCE）物価指数は前年同月比3.8％上昇し、10月の3.9％から伸びが鈍化しました。前月比では0.1％上昇しました。食品とエネルギーを除くコア指数は前年同月比3.4％と、10月の3.3％から加速しました。\n\n米連邦準備制度理事会（FRB）が重視する物価指標は、目標の2％を引き続き上回っています。11月の個人消費支出は前月比0.4％増え、同日発表された7～9月期の実質GDP確定値は前期比年率4.3％増と改定値から変わりませんでした。",
-          "publishedAt": "2026-12-23T22:30:00+09:00",
-          "topics": [
-            "rates_fx",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "米商務省経済分析局",
-              "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15424234.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Commerce_Department_DC.JPG",
-          "imageCredit": {
-            "author": "AgnosticPreachersKid",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commerce_Department_DC.JPG",
-            "caption": "資料写真：米商務省庁舎（2008年、改変なし）"
-          },
-          "id": "2026-12-23-2306-01"
-        },
-        {
-          "title": "韓国、最高裁長官の弾劾に抗議する学生が大規模デモ　国会前まで行進",
-          "summary": "韓国のソウルで23日、趙喜大（チョ・ヒデ）最高裁長官に対する弾劾に抗議する大学生らが国会に向けて行進しました。聯合ニュースは午後8時ごろに約5000人が集まったと報じ、ロイターは主催者推計で約8500人と伝えました。学生らは三権分立と司法の独立を守るよう訴えました。\n\n与党「共に民主党」などは10日、2024年の非常戒厳を巡る対応などに問題があったとして弾劾訴追案を可決しました。趙氏は違法行為を否定しており、憲法裁判所が審理する間、職務を停止されています。与党側は学生との対話を求めています。",
-          "publishedAt": "2026-12-23T20:51:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261223009152320?section=national/politics"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/south-korean-students-march-parliament-over-chief-justices-impeachment-2026-12-23/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/National_Assembly_%28Parliament%29_Building_in_Seoul_Korea.jpg",
-          "imageCredit": {
-            "author": "Joongwon Lee - SKKU DOA",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Assembly_(Parliament)_Building_in_Seoul_Korea.jpg",
-            "caption": "資料写真：ソウルの韓国国会議事堂（2019年、改変なし）"
-          },
-          "id": "2026-12-23-2306-02"
-        },
-        {
-          "title": "高市首相、陸自3等陸尉死亡事件の報告遅れに苦言　再発防止徹底を求める",
-          "summary": "高市早苗首相は23日夜、陸上自衛隊員らによる私的な訓練で3等陸尉が死亡した事件について、防衛省から自分への報告がもっと早ければよかったとの認識を示しました。小泉進次郎防衛相には9月25日に死亡がメールで報告されましたが、首相は事件が報道された12月8日朝に秘書官を通じて初めて報告を受けたと説明しました。官房長官や官房副長官への報告も同じ日だったとしています。\n\n首相は現時点で防衛省の対応を断定的に評価する段階ではないと述べました。特別防衛監察で報告や情報共有に問題がなかったかを明らかにし、改善が不十分な場合は防衛省に指示するとしています。",
-          "publishedAt": "2026-12-23T21:32:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "gsdf-matsumoto-private-training",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122301205&g=pol"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15424007.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Takaichi_general_election_announcement_press_conference_09.jpg",
-          "imageCredit": {
-            "author": "内閣広報室",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaichi_general_election_announcement_press_conference_09.jpg",
-            "caption": "資料写真：高市早苗首相（2026年1月の記者会見、改変なし）"
-          },
-          "id": "2026-12-23-2306-03"
-        },
-        {
-          "title": "民主改革の会の早稲田氏、立憲民主党に入党届　年内の組織的合流は断念",
-          "summary": "民主改革の会の早稲田夕季衆院議員は23日、立憲民主党への入党届を提出したことを明らかにしました。有田芳生衆院議員も立民への復党の意向を表明しました。立民の水岡俊一代表は、民主改革を離党した議員の復党申請を受け入れる考えを示しました。\n\n民主改革は中道改革連合の分裂後、立民出身の衆院議員18人が結成した政党です。小川淳也代表は同日、年内の組織的合流は難しいと説明し、所属議員に今後の所属政党の希望を24日正午までに届け出るよう求めました。",
-          "publishedAt": "2026-12-23T20:19:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423727.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300928&g=pol"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Junya_Ogawa_20250703_2.jpg",
-          "imageCredit": {
-            "author": "石垣のりこ事務所",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Junya_Ogawa_20250703_2.jpg",
-            "caption": "資料写真：小川淳也氏（2025年7月の演説映像、改変なし）"
-          },
-          "id": "2026-12-23-2306-04"
-        },
-        {
-          "title": "天皇杯サッカー、横浜FCが横浜Mを破り4強　柏・鹿島・G大阪も準決勝へ",
-          "summary": "サッカーの第106回天皇杯全日本選手権は23日、準々決勝4試合が行われ、J2から唯一勝ち残っていた横浜FCがJ1の横浜F・マリノスを2対1で破りました。柏レイソルは前回王者のFC町田ゼルビアに4対1で勝利し、4強入りを決めました。鹿島アントラーズは清水エスパルスに2対0、ガンバ大阪はサンフレッチェ広島に1対0で勝ちました。\n\n27日の準決勝では鹿島と横浜FC、柏とG大阪が対戦します。決勝は2027年1月1日に予定されています。",
-          "publishedAt": "2026-12-23T21:11:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122301248&g=spo"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423909.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/The-pitch.jpg",
-          "imageCredit": {
-            "author": "nodanodaboo",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The-pitch.jpg",
-            "caption": "資料写真：横浜ダービーの会場、ニッパツ三ツ沢球技場（2014年、改変なし）"
-          },
-          "id": "2026-12-23-2306-05"
-        },
-        {
-          "title": "名古屋で現金約1億2000万円奪われる　県警、前日の強盗事件との関連を捜査",
-          "summary": "23日、名古屋市東区の路上で男性が襲われ、現金約1億2000万円が奪われる事件がありました。愛知県警によると男性は負傷して病院に搬送され、命に別条はありません。県警は強盗致傷事件として捜査しています。\n\n名古屋市中心部では22日にも男性2人が襲われる強盗事件が発生しています。県警は二つの事件の関連を調べるとともに、逃走した人物の行方を追っています。",
-          "publishedAt": "2026-12-23T20:45:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15424008.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122301256&g=soc"
-            }
-          ],
-          "id": "2026-12-23-2306-06"
-        },
-        {
-          "title": "米新規失業保険申請、18万1000件で横ばい　一部州のサイバー攻撃で統計に不確実性",
-          "summary": "米労働省が23日発表した19日までの1週間の新規失業保険申請件数は、季節調整済みで18万1000件と前週と同じでした。4週移動平均は18万4500件で、前週より2500件減りました。12日までの1週間の継続受給者数は1万9000人減の165万2000人でした。\n\n一方、ロイターによると少なくとも17州の失業保険システムがサイバー攻撃の影響を受け、一部の州は申請サイトを一時停止しています。米労働省は捜査を開始しており、経済学者からはシステム復旧後に申請件数が増える可能性が指摘されています。",
-          "publishedAt": "2026-12-23T22:30:00+09:00",
-          "topics": [
-            "us",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "米労働省",
-              "url": "https://www.dol.gov/ui/data.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-unchanged-historically-low-levels-2026-12-23/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/US_Dept_of_Labor.jpg",
-          "imageCredit": {
-            "author": "Ed Brown",
-            "license": "Public domain",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg",
-            "caption": "資料写真：米労働省本部（2005年、改変なし）"
-          },
-          "id": "2026-12-23-2306-07"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6186,7 +5838,7 @@
       "title": "陸自隊員が死亡した私的訓練と防衛省の特別監察",
       "summary": "陸上自衛隊員が公務外の活動に参加した後に死亡した事案で、防衛省は特別防衛監察を実施しています。25日の初期報告では、防衛相に重要な情報が十分伝わっておらず、小泉防衛相自身も積極的に情報を得ようとする姿勢ではなかったと指摘されました。小泉氏は指摘を受け止め、責任を果たすため課題に向き合う考えを示しました。",
       "updatedAt": "2026-12-25T18:03:00+09:00",
-      "articleCount": 3,
+      "articleCount": 2,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
     },
     {
