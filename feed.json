@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T18:06:58+09:00",
+  "updatedAt": "2026-12-26T19:06:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,123 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-1906",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T19:06:16+09:00",
+      "markets": "",
+      "highlight": "コンゴ民主共和国、エボラ出血熱の死者7000人超　感染確認は1万3946人",
+      "articles": [
+        {
+          "id": "2026-12-26-1906-01",
+          "title": "コンゴ民主共和国、エボラ出血熱の死者7000人超　感染確認は1万3946人",
+          "summary": "コンゴ民主共和国の保健省は26日、5月に始まったエボラ出血熱の流行による死者が7021人、感染確認者が1万3946人となったと発表しました。感染は同国の8州に広がり、確認された患者に占める死者の割合は50％を超えています。\n\n今回の流行はブンディブギョ型のエボラウイルスによるもので、同型に対する承認済みのワクチンや治療薬はありません。アフリカ疾病予防管理センターの今月のデータによると、死者の6割超はエボラ治療施設の外で亡くなっており、医療へのアクセスが課題になっています。",
+          "publishedAt": "2026-12-26T17:49:00+09:00",
+          "topics": [
+            "health"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/d5c75fa14b524ec7af9db9d58806757c"
+            },
+            {
+              "name": "WHO",
+              "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-1906-02",
+          "title": "新千歳空港、到着便の受け入れを一部制限　大雪で鉄道運休、午後8時ごろまで",
+          "summary": "北海道エアポートは26日、大雪で鉄道の運休が相次いだことを受け、新千歳空港の到着便の受け入れを午後8時ごろまで一部制限しました。JR北海道から、空港に到着した乗客を継続的に輸送できないおそれがあるとして要請を受けたものです。\n\nすでに出発していた30便や、航空会社が空港からの移動手段を確保できる便は受け入れる予定です。午後4時時点で新千歳空港発着の81便が欠航し、札幌方面への空港連絡バスも運休しています。",
+          "publishedAt": "2026-12-26T18:28:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073359"
+            },
+            {
+              "name": "札幌テレビ",
+              "url": "https://www.stv.jp/news/stvnews/kiji/st2b274b07e5764b15b0172a9636b3f0c1.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/New_Chitose_Airport_Terminal_from_the_airplane%3B_July_2018.jpg",
+          "imageCredit": {
+            "author": "MIKI Yoshihito",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Chitose_Airport_Terminal_from_the_airplane;_July_2018.jpg",
+            "caption": "新千歳空港ターミナル（2018年7月撮影・資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-1906-03",
+          "title": "クリスマス停戦終了後のキーウで死傷者　停電・断水も発生",
+          "summary": "ウクライナの当局は26日、クリスマスに合わせた一時停戦の終了後、首都キーウがロシアの攻撃を受け、1人が死亡し13人が負傷したと発表しました。市長によると、市内の一部で水道の供給が止まり、電力網にも被害が出ています。\n\nウクライナの電力事業者は安全を確保できる地域から復旧作業を進めていると説明しました。米国が仲介した一時停戦は年末年始と正教会のクリスマスにも実施される予定です。",
+          "publishedAt": "2026-12-26T16:21:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/ukraine-war-latest-ceasefire-putin-moscow-zelenskyy-live-kyiv-12541713?postid=13097100"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-1906-04",
+          "title": "J1セレッソ大阪、渡邉晋氏の新監督就任を発表　残留争いから巻き返しへ",
+          "summary": "サッカーJ1のセレッソ大阪は26日、渡邉晋氏が新監督に就任すると発表しました。現在53歳の渡邉氏はベガルタ仙台やレノファ山口、モンテディオ山形で監督を務め、2026年から韓国の蔚山HDでコーチを務めていました。\n\nセレッソ大阪は成績不振で今月15日に前監督が退任し、J2降格圏と勝ち点差1の17位で中断期間に入っています。渡邉氏は最後まで戦い抜くチームを作る考えを表明しており、ライセンス審査と登録手続き完了後に正式就任する予定です。",
+          "publishedAt": "2026-12-26T17:00:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "セレッソ大阪",
+              "url": "https://www.cerezo.jp/news/2026-1226-1700/"
+            },
+            {
+              "name": "サッカーキング",
+              "url": "https://www.soccer-king.jp/news/japan/jl/20261226/2242005.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/NagaiBallField220226.jpg",
+          "imageCredit": {
+            "author": "Kanko3131",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NagaiBallField220226.jpg",
+            "caption": "セレッソ大阪の本拠地・ヨドコウ桜スタジアム（2022年2月撮影・資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-26-1806",
       "edition": "update",
@@ -6238,66 +6355,6 @@
       ]
     },
     {
-      "id": "2026-12-23-1807",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T18:07:38+09:00",
-      "markets": "",
-      "highlight": "サントリー、物流会社の従業員約3000人の個人情報流出　グループの13万4000人も流出の恐れ",
-      "articles": [
-        {
-          "title": "サントリー、物流会社の従業員約3000人の個人情報流出　グループの13万4000人も流出の恐れ",
-          "summary": "サントリーホールディングスは23日、今月のサイバー攻撃により、商品の輸送を委託する物流企業の従業員約3000人の氏名や電話番号が漏えいしたと発表しました。グループ国内37法人の従業員と家族、計約13万4000人の個人情報も流出した可能性があります。うち8人については給与振込先の口座情報も対象となっています。\n\n同社は出荷管理システムに障害が発生し、11日の酒類や飲料、食品の出荷を停止しました。翌12日に出荷業務を再開し、個人情報への影響を調べていました。",
-          "publishedAt": "2026-12-23T15:46:00+09:00",
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00264/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15422875.html"
-            }
-          ],
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Suntory_headquarters01s3200.jpg",
-          "imageCredit": {
-            "author": "663highland",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suntory_headquarters01s3200.jpg",
-            "caption": "資料写真：大阪のサントリー本社（2007年、改変なし）"
-          },
-          "id": "2026-12-23-1807-01"
-        },
-        {
-          "title": "「牧場物語 Let's！風のグランドバザール」、世界累計100万本突破　シリーズ30周年",
-          "summary": "マーベラスは23日、生活シミュレーションゲーム「牧場物語 Let's！風のグランドバザール」の世界累計出荷本数が100万本を超えたと発表しました。ダウンロード版やSteam版の販売数も含みます。2025年8月にNintendo Switch、Switch 2、Steam向けに発売し、今年5月にはPS5とXbox Series X|Sにも対応しました。\n\n本作は2008年にニンテンドーDS向けに発売された作品をリメイクしたもので、牧場で育てた作物などをバザールで販売する仕組みが特徴です。シリーズは今年で30周年を迎え、同社は今後も世界での販売拡大を進める方針です。",
-          "publishedAt": "2026-12-23T15:53:00+09:00",
-          "sources": [
-            {
-              "name": "マーベラス",
-              "url": "https://corp.marv.jp/pr/20261223-001871.html"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437128"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "id": "2026-12-23-1807-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6502,9 +6559,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は午後4時時点でJR北海道の列車488本が運休し、全日空と日本航空でも大雪の影響で計117便の欠航が決まりました。鳥取県の大山では6時間に40センチの降雪を観測し、気象台は大規模な交通障害のおそれを呼びかけています。",
-      "updatedAt": "2026-12-26T16:00:00+09:00",
-      "articleCount": 7
+      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は午後4時時点でJR北海道の列車488本が運休し、乗客の滞留を防ぐため新千歳空港では午後8時ごろまで到着便の受け入れを一部制限します。鳥取県の大山では6時間に40センチの降雪を観測し、気象台は大規模な交通障害のおそれを呼びかけています。",
+      "updatedAt": "2026-12-26T18:28:00+09:00",
+      "articleCount": 8
     },
     {
       "id": "gsdf-matsumoto-private-training",
