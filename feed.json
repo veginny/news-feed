@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:05:27+09:00",
+  "updatedAt": "2026-12-27T07:05:31+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,95 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-0705",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T07:05:31+09:00",
+      "markets": "",
+      "highlight": "イスラエル軍、ヒズボラの参謀長を標的に攻撃　6月の停戦後で首都ベイルートに最も近く",
+      "articles": [
+        {
+          "id": "2026-12-27-0705-01",
+          "title": "イスラエル軍、ヒズボラの参謀長を標的に攻撃　6月の停戦後で首都ベイルートに最も近く",
+          "summary": "イスラエル軍はレバノンでヒズボラの参謀長ビラル・アブイッサ氏を標的に攻撃したと発表しました。同氏の死亡は確認されておらず、ヒズボラ側からも直ちに声明は出ていません。イスラエル軍は差し迫った脅威を排除するためだったと説明しました。\n\nロイターによると、今年6月の停戦合意後、首都ベイルートに最も近い場所でのイスラエル軍の攻撃です。12月10日に発足したアイゼンコット政権下で、ヒズボラの高位幹部を標的とした初の攻撃となります。",
+          "publishedAt": "2026-12-27T04:37:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186740"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-0705-02",
+          "title": "マンチェスター・シティ、ニューカッスルに2-1　暫定2位に浮上",
+          "summary": "イングランド・プレミアリーグでマンチェスター・シティはニューカッスルに敵地で2-1で勝利しました。17分にアーリング・ハーランドが先制し、41分にジェイコブ・マーフィーに同点とされましたが、その直後にジェレミー・ドクが勝ち越し点を挙げました。\n\nシティはリーグ戦2連勝で暫定2位に浮上し、首位アーセナルとの勝ち点差を3に縮めました。ニューカッスルは9位にとどまっています。",
+          "publishedAt": "2026-12-27T06:58:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "BBC Sport",
+              "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t"
+            },
+            {
+              "name": "The Sun（スポーツ）",
+              "url": "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/ManCity20240722-033.jpg",
+          "imageCredit": {
+            "author": "Hameltion",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ManCity20240722-033.jpg",
+            "caption": "2024年のマンチェスター・シティ公開練習でのハーランド（資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-0705-03",
+          "title": "岐阜県4市町村に大雪警報　北陸・東海で28日朝まで最大60センチの降雪予想",
+          "summary": "気象台は27日午前6時44分、岐阜県の高山市、郡上市、揖斐川町、白川村に大雪警報を発表しました。冬型の気圧配置により日本海側を中心に雪が強まり、28日朝にかけて北陸・東海では多い所で60センチの降雪が予想されています。\n\n太平洋側でも一部で雪が降る見通しで、北日本では最高気温が0度未満となる所もあります。年末の移動時期と重なり、交通機関の運行状況や積雪、路面の凍結に注意が必要です。",
+          "publishedAt": "2026-12-27T06:45:43+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186751"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179629"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186747"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-0605",
       "edition": "update",
@@ -5305,179 +5394,6 @@
       ]
     },
     {
-      "id": "2026-12-24-0702",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T07:02:02+09:00",
-      "markets": "23日の米国株はダウ平均0.65％高、S&P500は0.82％高、ナスダックは1.14％高でした。",
-      "highlight": "ロシア・ウクライナ、クリスマス停戦が発効　48時間の攻撃停止へ",
-      "articles": [
-        {
-          "id": "2026-12-24-0702-01",
-          "title": "ロシア・ウクライナ、クリスマス停戦が発効　48時間の攻撃停止へ",
-          "summary": "米国の仲介でロシアとウクライナが合意したクリスマスに合わせた48時間の停戦期間が、24日朝（日本時間）に始まりました。今回の停戦は、年末年始と正教会のクリスマスも含む3回の一時停戦のうち最初のものです。両国は攻撃を全面的に停止する取り決めですが、相手側の違反には対抗すると表明しています。\n\n停戦前まで攻撃が続き、ウクライナでは停電などの被害も出ています。今回の停戦が実際に維持されるかが焦点です。",
-          "publishedAt": "2026-12-24T06:04:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15424828.html"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3179732?display=1"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122400177&g=int"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-24-0702-02",
-          "title": "米国株が反発、ダウ5万ドルを回復　エヌビディアは4.4％高",
-          "summary": "23日の米株式市場は主要3指数が反発し、ダウ工業株30種平均は前日比325.23ドル（0.65％）高の5万106.46ドルで取引を終えました。S&P500種指数は0.82％、ナスダック総合指数は1.14％上昇しました。前日に売られた半導体関連株が買い戻され、エヌビディアは4.4％高、ブロードコムは2.8％高でした。\n\n米中は同日、貿易休戦を半年延長することで合意しました。一方、11月の米物価指標を受け、市場では来年の追加利上げが意識されています。",
-          "publishedAt": "2026-12-24T06:00:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122400198&g=int"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
-          "imageCredit": {
-            "author": "Ryan Schwark",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
-            "caption": "ニューヨーク証券取引所（資料写真、2024年）"
-          }
-        },
-        {
-          "id": "2026-12-24-0702-03",
-          "title": "アップル、米カリフォルニア州の年齢確認に対応へ　アラバマ州は導入保留",
-          "summary": "アップルは日本時間24日、2027年1月1日から米カリフォルニア州で18歳未満の利用者が新規Apple Accountを作る際、保護者による年齢確認を求めると発表しました。アプリ開発者は専用APIを通じて、新規アカウントの利用者の年齢区分を取得できるようになります。生年月日そのものは共有されず、iOS、iPadOS、macOSの27.3以降が対応します。\n\n一方、同日に年齢確認関連法が発効するアラバマ州では、詳細な規則の策定が済んでいないため、アップルは対応機能の導入を保留します。同社はインドネシアとアラブ首長国連邦でも年齢確認要件への対応を予定しています。",
-          "publishedAt": "2026-12-24T06:11:01+09:00",
-          "topics": [
-            "software",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Apple Developer",
-              "url": "https://developer.apple.com/support/age-assurance/"
-            },
-            {
-              "name": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Apple_Park_aerial_view%2C_June_2024.jpg/1280px-Apple_Park_aerial_view%2C_June_2024.jpg",
-          "imageCredit": {
-            "author": "Nils Huenerfuerst",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_Park_aerial_view,_June_2024.jpg",
-            "caption": "米カリフォルニア州のアップル本社（資料写真、2024年）"
-          }
-        },
-        {
-          "id": "2026-12-24-0702-04",
-          "title": "米ペンシルベニア州のはしか感染、2000人超に　州が対策を継続",
-          "summary": "米ペンシルベニア州保健局は23日、2026年の州内のはしか感染者が2018人に達したと発表しました。21日時点から34人増え、感染が確認されたのは46郡です。州内ではこれまでに456人が入院し、はしかに関連する死亡例は11件となっています。\n\n州保健局によると、4月下旬の流行開始以来、臨時の接種会場324カ所で延べ7900回以上の麻疹・おたふくかぜ・風疹（MMR）ワクチン接種を行いました。保健局は追加の接種会場を設ける方針で、米疾病対策センター（CDC）との連携も続けています。",
-          "publishedAt": "2026-12-24T04:31:00+09:00",
-          "topics": [
-            "health",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ペンシルベニア州保健局",
-              "url": "https://www.pa.gov/agencies/health/newsroom/pa-department-of-health-provides-statewide-update-on-measles-out26"
-            },
-            {
-              "name": "Daily Voice",
-              "url": "https://dailyvoice.com/article/pennsylvania-measles-cases-top-2000-just-before-christmas/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0638",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T06:38:00+09:00",
-      "markets": "23日のNY市場は主要3指数が反発し、ダウは325.23ドル高の50,106.46ドル、ナスダックは1.14％高、S&P500は0.82％高で終えました。原油はWTIが3.62％安の81.29ドル、ドル円は161.81円前後（ロイター）。",
-      "highlight": "米中、貿易休戦を6カ月延長　2027年7月10日まで",
-      "articles": [
-        {
-          "title": "米中、貿易休戦を6カ月延長　2027年7月10日まで",
-          "summary": "ベセント米財務長官は23日（日本時間24日朝）、米国と中国が貿易戦争の休戦を6カ月延長し、期限を2027年7月10日とすることで合意したと明らかにしました。グリア米通商代表部（USTR）代表との共同声明をソーシャルメディアに投稿し、延長は「経済への不必要な混乱を避けるもの」で、重要産業の再建に向けた取り組みを強めると説明しました。\n\n休戦は2025年10月に韓国・釜山で合意したもので、米国が対中関税を停止し、中国はレアアース（希土類）の輸出規制を停止して米国産農産物の購入を増やすことを約束しました。米国側はこの合意の下でも米企業がレアアースなど重要鉱物を十分に確保できていないと不満を示しています。スウェーデンのTT通信によると、中国側は声明についてまだコメントしていません。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344334"
-            },
-            {
-              "name": "Sweden Herald（TT通信）",
-              "url": "https://swedenherald.com/article/us-and-china-extend-trade-truce-until-july-10-next-year-bessent-says"
-            }
-          ],
-          "publishedAt": "2026-12-24T06:11:00+09:00",
-          "topics": [
-            "us",
-            "china",
-            "diplomacy"
-          ],
-          "importance": 3,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/3/1200x/img_834d4c8ab234bd0e7bf9f4e0fa7297d346660.jpg",
-          "id": "2026-12-24-0638-01"
-        },
-        {
-          "title": "国連総会、ポラード事務次長を暫定事務総長に任命　女性で初、後任選びが難航",
-          "summary": "国連総会は23日（日本時間24日朝）、安全保障理事会の勧告を受けて、キャサリン・ポラード事務次長（ガイアナ出身）を暫定事務総長に任命しました。任期は2027年1月1日から2月28日までの2カ月で、安保理の決議により、ポラード氏は正式な後任の候補にはなりません。国連によると、女性が国連を率いるのは初めてです。\n\nグテレス事務総長の2期目の任期は12月31日に終わりますが、主要国の交渉が数カ月続いても後任の人選で合意できていません。国連総会のラーマン議長は、暫定のトップを置くのは1961年以来だとして、正式な事務総長の選出を急ぐ必要があると述べました。ポラード氏は「深い謙虚さ」をもって宣誓したと述べ、一貫性と安定を重んじ、開かれた運営をすると約束しました。",
-          "sources": [
-            {
-              "name": "国連ニュース",
-              "url": "https://news.un.org/en/story/2026/12/1169065"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344333"
-            }
-          ],
-          "publishedAt": "2026-12-24T05:38:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/1/1200x/img_819611bf48a3d5e14402985a7a7751b759721.jpg",
-          "id": "2026-12-24-0638-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5682,9 +5598,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日はJR北海道の列車500本以上が運休し、ANA・JALの欠航は計204便、約2万4000人に影響が出ました。27日も日本海側を中心に大雪や交通への影響に注意が必要です。",
-      "updatedAt": "2026-12-26T21:03:00+09:00",
-      "articleCount": 9
+      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日はANA・JALの欠航204便が約2万4000人に影響し、JR北海道でも運休が相次ぎました。27日朝には岐阜県の4市町村に大雪警報が発表され、28日朝までに北陸・東海で最大60センチの降雪が予想されています。",
+      "updatedAt": "2026-12-27T06:45:43+09:00",
+      "articleCount": 10
     },
     {
       "id": "gsdf-matsumoto-private-training",
