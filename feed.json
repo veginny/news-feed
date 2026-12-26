@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T14:01:09+09:00",
+  "updatedAt": "2026-12-26T15:03:02+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,93 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-1503",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T15:03:02+09:00",
+      "markets": "",
+      "highlight": "京成押上線、午後3時ごろ全線で運転再開へ　脱線事故から4日目",
+      "articles": [
+        {
+          "id": "2026-12-26-1503-01",
+          "title": "京成押上線、午後3時ごろ全線で運転再開へ　脱線事故から4日目",
+          "summary": "京成電鉄は26日、東京・墨田区で起きた脱線事故の影響で運転を見合わせていた押上線について、安全確認を終え、午後3時ごろから全線の運転を再開すると発表しました。同日午前7時には八広駅と青砥駅の間で運転を再開しており、残る押上駅と八広駅の間も復旧工事を終えました。\n\n23日の事故では乗客5人が負傷し、車両の撤去や設備の補修に時間を要していました。再開後も通常より本数を減らして運行する予定で、運輸安全委員会などが事故原因の調査を進めています。",
+          "publishedAt": "2026-12-26T14:29:00+09:00",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186380"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179385"
+            }
+          ],
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Keisei-railway-KS49-Keisei-tateishi-station-platform-1-20260102-143500.jpg",
+          "imageCredit": {
+            "author": "LERK",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keisei-railway-KS49-Keisei-tateishi-station-platform-1-20260102-143500.jpg",
+            "caption": "京成押上線・京成立石駅のホーム（2026年1月撮影・資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-1503-02",
+          "title": "鳥取・大山で6時間に40センチの雪　気象台が大規模な交通障害に警戒呼びかけ",
+          "summary": "鳥取地方気象台は26日午後1時22分、県中・西部に短時間大雪に関する気象防災速報を発表しました。大山町大山では午後1時までの6時間に40センチの降雪を観測しました。\n\n気象台は強い雪が27日明け方にかけて続くと見込んでいます。米子地区の山地では除雪が追い付かず、車両の立ち往生など大規模な交通障害が起きるおそれが高まっているとして、警戒を呼びかけています。",
+          "publishedAt": "2026-12-26T13:22:00+09:00",
+          "sources": [
+            {
+              "name": "鳥取地方気象台",
+              "url": "https://www.data.jma.go.jp/developer/xml/data/20261226042210_0_VPBS50_310000.xml"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/weather/327755123af74889bf9aec375767d910"
+            }
+          ],
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026"
+        },
+        {
+          "id": "2026-12-26-1503-03",
+          "title": "NBA、サンダーがウルブズに114-107で勝利　ギルジャス・アレクサンダーが球団新記録",
+          "summary": "NBAのクリスマスゲームが日本時間26日に行われ、オクラホマシティ・サンダーがミネソタ・ティンバーウルブズを114対107で破りました。シェイ・ギルジャス・アレクサンダーが38得点7アシスト、ジャレッド・マケインが今季最多の31得点を挙げました。\n\nギルジャス・アレクサンダーはサンダーでの30得点以上の試合を240に伸ばし、ケビン・デュラントが持っていた球団記録を上回りました。ウルブズではアキレス腱のけがで長期離脱していたドンテ・ディビンチェンゾが約8カ月ぶりに復帰し、13得点を記録しました。",
+          "publishedAt": "2026-12-26T12:51:00+09:00",
+          "sources": [
+            {
+              "name": "ESPN（AP）",
+              "url": "https://www.espn.com/nba/recap/_/gameId/401909100"
+            },
+            {
+              "name": "ロイター（Field Level Media）",
+              "url": "https://www.reuters.com/sports/shai-gilgeous-alexander-38-thunder-keep-rolling-vs-wolves--flm-2026-12-26/"
+            }
+          ],
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Shai_Gilgeous-Alexander_%2851815871018%29_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "All-Pro Reels",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shai_Gilgeous-Alexander_(51815871018)_(cropped).jpg",
+            "caption": "シェイ・ギルジャス・アレクサンダー（2022年1月撮影・資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-26-1401",
       "edition": "update",
@@ -6265,162 +6352,6 @@
       ]
     },
     {
-      "id": "2026-12-23-1502",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T15:02:54+09:00",
-      "markets": "日経平均は14時時点で6万0290円18銭（723円42銭安）、ドル円は15時時点で161円71～72銭、台湾加権指数は3.61％安で取引を終了。",
-      "highlight": "2027年度予算案、過去最大の151.7兆円に　高市首相が新規国債39.5兆円と表明",
-      "articles": [
-        {
-          "id": "2026-12-23-1502-01",
-          "title": "2027年度予算案、過去最大の151.7兆円に　高市首相が新規国債39.5兆円と表明",
-          "summary": "高市早苗首相は23日、2027年度当初予算案の一般会計総額が151兆7000億円となる見通しを明らかにしました。2026年度の122兆3000億円から約30兆円増え、3年連続で過去最大となります。成長投資や防衛力強化のほか、これまで補正予算で対応していた支出の当初予算への組み入れが予算規模を押し上げます。\n\n税収は100兆円に迫ると見込み、新規国債発行額は39兆5000億円に抑える方針です。政府は25日に予算案を閣議決定する予定です。",
-          "publishedAt": "2026-12-23T13:17:00+09:00",
-          "topics": [
-            "politics",
-            "rates_fx"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15421790.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300677&g=pol"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/markets/asia/japans-new-government-debt-next-fiscal-year-will-total-244-billion-2026-12-23/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Takaichi_general_election_announcement_press_conference_09.jpg",
-          "imageCredit": {
-            "author": "内閣広報室",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takaichi_general_election_announcement_press_conference_09.jpg",
-            "caption": "高市早苗首相（2026年1月の記者会見、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-23-1502-02",
-          "title": "台湾株、3.61％安で取引終了　半導体株指数は4.15％下落",
-          "summary": "23日の台湾株式市場で、主要な株価指数の加権指数は前日比1396.36ポイント（3.61％）安の3万7271.13で取引を終えました。売買代金は7081億1000万台湾ドルでした。\n\n台湾証券取引所の業種別指数では半導体が4.15％、電子部品が6.96％下落しました。米議会が先端半導体の対中輸出規制強化法案を可決したことを受け、前日の米国市場でも半導体関連株が売られていました。",
-          "publishedAt": "2026-12-23T14:45:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "中央通信社（Focus Taiwan）",
-              "url": "https://focustaiwan.tw/business/202612230009"
-            },
-            {
-              "name": "台湾証券取引所",
-              "url": "https://www.twse.com.tw/rwd/en/afterTrading/MI_INDEX?date=20261223&type=IND&response=json"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-chips-17a566bf5272a1f013615c61d20430b2"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg",
-          "imageCredit": {
-            "author": "玄史生",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg",
-            "caption": "台湾証券取引所の投資家閲覧室（2016年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-23-1502-03",
-          "title": "中国、日系企業2社に計5億1855万元の罰金　ガリウムの無許可輸出が理由",
-          "summary": "中国商務省は23日、輸出管理法違反を理由として日系企業2社を行政処分すると発表しました。商務省によると、当局の許可を得ずに輸出規制対象の希少金属ガリウムを大量に輸出したとされています。\n\n処分対象のうち1社は信越化学工業の中国法人です。2社に科す罰金の総額は5億1855万元で、日本円に換算すると約120億円に上ります。",
-          "publishedAt": "2026-12-23T14:42:00+09:00",
-          "topics": [
-            "china",
-            "semiconductors"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15421815.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300761&g=eco"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ministry_of_Commerce_of_the_People%27s_Republic_of_China.jpg",
-          "imageCredit": {
-            "author": "EditQ",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Commerce_of_the_People%27s_Republic_of_China.jpg",
-            "caption": "北京の中国商務省（2023年5月の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-23-1502-04",
-          "title": "レギュラーガソリン、全国平均175円に　4週連続の値上がり",
-          "summary": "資源エネルギー庁が23日公表した21日時点のレギュラーガソリンの全国平均価格は、1リットル175円となりました。前週から1円50銭上昇し、4週連続の値上がりです。軽油も1円40銭高い164円60銭、灯油は18リットル当たり17円高い2671円となりました。\n\n政府は燃料価格を抑える補助金を12月に段階的に縮小してきました。24日から1月6日までのレギュラーガソリンの補助額は1リットル当たり17円20銭で、来年春先までは価格抑制の目安を175円に据え置く方針です。",
-          "publishedAt": "2026-12-23T14:04:00+09:00",
-          "topics": [
-            "energy",
-            "mobility"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00199/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15421809.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-1402",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T14:02:32+09:00",
-      "markets": "",
-      "highlight": "バンナム、新作スマホゲーム「ガンダム ブリッツオーダー」の事前登録開始　ゲーム紹介映像も公開",
-      "articles": [
-        {
-          "id": "2026-12-23-1402-01",
-          "title": "バンナム、新作スマホゲーム「ガンダム ブリッツオーダー」の事前登録開始　ゲーム紹介映像も公開",
-          "summary": "バンダイナムコエンターテインメントは23日、スマートフォン向け新作ゲーム「ガンダム ブリッツオーダー」の事前登録をApp StoreとGoogle Playで開始しました。ダウンロードは無料で、一部アイテム課金があります。\n\n同作は歴代のガンダムシリーズの機体や戦艦を集めて部隊を編成する放置型シミュレーションです。アプリを起動していない間も育成素材を集められ、部隊全体でレベルを共有する仕組みを採用しています。同社はゲーム内容を紹介する映像も公開し、事前登録者数に応じたゲーム内アイテムの配布を予定しています。",
-          "publishedAt": "2026-12-23T13:18:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "バンダイナムコエンターテインメント",
-              "url": "https://gundam-blitzorder.ggame.jp/"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437120"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6625,9 +6556,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は北海道でJR212本、新千歳空港で国内線20便が運休・欠航し、帰省客らの移動に影響が広がっています。",
-      "updatedAt": "2026-12-26T12:19:00+09:00",
-      "articleCount": 5
+      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は北海道でJR212本などが運休し、空路にも影響が広がりました。鳥取県の大山では6時間に40センチの降雪を観測し、気象台は大規模な交通障害のおそれを呼びかけています。",
+      "updatedAt": "2026-12-26T13:22:00+09:00",
+      "articleCount": 6
     },
     {
       "id": "gsdf-matsumoto-private-training",
