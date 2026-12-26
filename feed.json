@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T17:04:06+09:00",
+  "updatedAt": "2026-12-26T18:06:58+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,36 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-1806",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T18:06:58+09:00",
+      "markets": "",
+      "highlight": "『Escape from Tarkov』シーズン2への大型更新を開始　新マップや操作性の改善も",
+      "articles": [
+        {
+          "id": "2026-12-26-1806-01",
+          "title": "『Escape from Tarkov』シーズン2への大型更新を開始　新マップや操作性の改善も",
+          "summary": "Battlestate Gamesは26日、PC向けゲーム『Escape from Tarkov』の新シーズン「UNTAR Control」に向け、大型アップデート1.4.0.0を発表しました。新シーズンでは独自のクエストや物資の入手制限などが導入され、PvP・PvE・Seasonの各モードで遊べる新マップも追加されます。\n\nアイテム管理画面では複数アイテムの一括選択に対応し、シーズン終了後もバトルパスの進行状況を保存する仕組みが導入されます。開発元は同日午後4時ごろ、更新作業に7〜9時間を要する見込みと案内しています。",
+          "publishedAt": "2026-12-26T16:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "4Gamer.net",
+              "url": "https://www.4gamer.net/games/375/G037564/20261225017/"
+            },
+            {
+              "name": "Game*Spark",
+              "url": "https://www.gamespark.jp/article/2026/12/26/176566.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-26-1704",
       "edition": "update",
@@ -6264,175 +6294,6 @@
           ],
           "importance": 2,
           "id": "2026-12-23-1807-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-1706",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T17:06:33+09:00",
-      "markets": "日経平均は6万0196円63銭（前日比816円97銭安）、TOPIXは3899.59（21.92ポイント安）。",
-      "highlight": "政府、2027年度の実質成長率を1.4％と予測　食料品減税や設備投資で上方修正",
-      "articles": [
-        {
-          "title": "政府、2027年度の実質成長率を1.4％と予測　食料品減税や設備投資で上方修正",
-          "summary": "政府は23日、2027年度の実質GDP成長率を前年度比1.4％とする経済見通しを閣議了解しました。7月時点の1.1％から引き上げ、2026年度の見通しも0.9％から1.0％に修正しました。\n\n来年4月から食料品の消費税率を8％から1％に引き下げることなどを前提に、個人消費は1.5％増、企業の設備投資は3.5％増を見込んでいます。2027年度の消費者物価上昇率は1.2％、名目GDPは3.9％増の731兆1000億円になるとの予測です。民間エコノミストの成長率予測の平均を上回る見通しで、来年度予算の税収見積もりの前提にもなります。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-2026-12-23/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300929&g=eco"
-            }
-          ],
-          "publishedAt": "2026-12-23T15:20:34+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 3,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cabinet_Office_Government_Buildings.jpg",
-          "imageCredit": {
-            "author": "Yuukokusya",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabinet_Office_Government_Buildings.jpg",
-            "caption": "資料写真：内閣府庁舎（2014年、改変なし）"
-          },
-          "id": "2026-12-23-1706-01"
-        },
-        {
-          "title": "日本の労働生産性、OECD加盟38カ国中31位　比較可能な1970年以降で最低",
-          "summary": "日本生産性本部は23日、2025年の日本の就業1時間当たりの労働生産性が購買力平価換算で62.5ドル（6072円）だったと公表しました。OECD加盟38カ国で31位となり、ポーランドと韓国に抜かれ、比較可能な1970年以降で最も低い順位になりました。\n\n一方、物価変動を調整した実質の労働生産性は前年比2.6％上昇し、G7では最も高い伸びでした。就業者1人当たりの生産性は購買力平価換算で10万1385ドル（984万円）で38カ国中32位でした。同本部は人手不足などを背景に、デジタル技術を活用した生産性向上の必要性を指摘しています。",
-          "sources": [
-            {
-              "name": "日本生産性本部",
-              "url": "https://www.jpc-net.jp/research/detail/008309.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300967&g=eco"
-            }
-          ],
-          "publishedAt": "2026-12-23T16:16:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "id": "2026-12-23-1706-02"
-        },
-        {
-          "title": "フィリピン議会、ソット上院議員の副大統領就任を承認　罷免されたドゥテルテ氏の後任",
-          "summary": "フィリピンの上下両院は23日、マルコス大統領が副大統領に指名したビセンテ・ソット上院議員（78）の就任をそれぞれ承認しました。ソット氏は24日に宣誓する予定で、前副大統領の残りの任期である2028年6月まで務めます。\n\nソット氏は元テレビ司会者で、上院議員を5期務め、上院議長も経験しました。サラ・ドゥテルテ氏は17日、説明のつかない資産を蓄積したとして上院の弾劾裁判で有罪となり、罷免されたうえ公職への就任を永久に禁じられました。同氏は判決に従う意向を示す一方、弾劾は政治的な権力争いによるものだと主張しています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/philippines-confirms-vice-president-vicente-sotto-duterte-da28c4cb3c5ddf58817cbd51cd6d2111"
-            },
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15422101.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T15:23:15+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "id": "2026-12-23-1706-03"
-        },
-        {
-          "title": "東京ガス、顧客情報約4万5000件の流出を確認　外部サービスへの不正アクセスで",
-          "summary": "東京ガスと東京ガスネットワークは23日、請求・入金情報の管理に利用する外部サービスへの不正アクセスにより、顧客情報約4万5000件が流出したと発表しました。対象は2024年3月から2026年9月までにガス工事や各種サービスで取引のあった法人・個人の一部で、通常のガス・電気料金の取引は対象外です。\n\n流出した情報には氏名・住所・電話番号・取引日時や金額などが含まれますが、銀行口座やクレジットカード情報は含まれていません。現時点で不正利用や二次被害は確認されておらず、両社は対象者に順次個別連絡するとしています。両社をかたる不審な電話やメール、振込先変更の連絡に注意するよう呼びかけています。",
-          "sources": [
-            {
-              "name": "東京ガス",
-              "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00287/"
-            }
-          ],
-          "publishedAt": "2026-12-23T16:20:00+09:00",
-          "topics": [
-            "security",
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tokyo_gas_company.JPG",
-          "imageCredit": {
-            "author": "TokyoMontana",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_gas_company.JPG",
-            "caption": "資料写真：東京ガス本社（2009年撮影、改変なし）"
-          },
-          "id": "2026-12-23-1706-04"
-        },
-        {
-          "title": "会社法見直しの要綱案を取りまとめ　株主提案権の要件厳格化、オンライン総会は緩和",
-          "summary": "法務省の法制審議会部会は23日、会社法の見直しに向けた要綱案を取りまとめました。株主提案権の行使要件のうち、議決権を300個以上保有していれば提案できる規定を廃止し、議決権の割合が1％以上という要件に一本化します。\n\n企業が株主名簿上の株主に対して、実際に議決権などを保有する実質株主の情報を求められる制度も設ける方針です。オンラインのみで開く株主総会の要件を緩和し、自社株式を対価として企業買収を行う株式交付制度の対象も拡大します。法務省は2027年の国会に改正案を提出する方針です。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15421862.html"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1177229"
-            }
-          ],
-          "publishedAt": "2026-12-23T14:55:01+09:00",
-          "topics": [
-            "politics",
-            "stocks"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ministry_of_Justice_Building_02.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Justice_Building_02.jpg",
-            "caption": "資料写真：法務省旧本館（2018年、改変なし）"
-          },
-          "id": "2026-12-23-1706-05"
-        },
-        {
-          "title": "公取委、トヨタ・マツダ系販売店5社に勧告　整備業者に車両を無償で運搬させる",
-          "summary": "公正取引委員会は23日、トヨタ系の自動車販売店4社とマツダ系の1社について、下請法違反を認定し勧告しました。5社は板金塗装などを委託した整備業者に対し、車両の引き渡しや受け取りの際に、運送費を負担せず無償で運搬させていました。\n\n違反が認定された取引は141業者、8933台分に上ります。一部の販売店では、代車の提供や修理で取り外した部品の廃棄費用の負担も要請していました。公取委は各社に対し、整備業者が負担した費用の支払いと再発防止を求めています。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300893&g=eco"
-            },
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15422409.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T15:35:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Central_Government_Building_No.6_B_and_C_2013-04-29.JPG",
-          "imageCredit": {
-            "author": "Asanagi",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Government_Building_No.6_B_and_C_2013-04-29.JPG",
-            "caption": "資料写真：公正取引委員会が入居する中央合同庁舎第6号館B棟（右、2013年、改変なし）"
-          },
-          "id": "2026-12-23-1706-06"
         }
       ]
     },
