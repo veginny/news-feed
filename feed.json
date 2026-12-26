@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T01:05:51+09:00",
+  "updatedAt": "2026-12-27T03:06:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,104 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-0306",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T03:06:33+09:00",
+      "markets": "",
+      "highlight": "バングラデシュ、インドとの主要陸路貿易を2日間停止へ　ハシナ元首相の帰国表明で緊張",
+      "articles": [
+        {
+          "id": "2026-12-27-0306-01",
+          "title": "バングラデシュ、インドとの主要陸路貿易を2日間停止へ　ハシナ元首相の帰国表明で緊張",
+          "summary": "バングラデシュのベナポール陸路港の通関業者団体は26日、27日と28日の輸出入業務を停止すると発表しました。ハシナ元首相がインドから帰国する意向を示したことを受け、国内の政治的緊張が高まっています。BBCによると、支持者による抗議活動で道路交通が妨げられ、首都と南部・南西部との移動にも影響が出ています。\n\nハシナ氏は2024年に政権を追われ、インドに逃れた後、抗議活動の弾圧を巡り欠席裁判で死刑判決を受けました。通関業者団体は、情勢が落ち着けば29日に輸出入を再開する方針です。",
+          "publishedAt": "2026-12-26T22:25:00+09:00",
+          "sources": [
+            {
+              "name": "The Business Standard（バングラデシュ）",
+              "url": "https://www.tbsnews.net/economy/import-export-benapole-remain-suspended-two-days-1643526"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/cqrkk011ggjno"
+            },
+            {
+              "name": "UNB",
+              "url": "https://www.unb.com.bd/category/Bangladesh/benapole-port-suspends-cross-border-trade-amid-prevailing-situation/203652"
+            }
+          ],
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sheikh_Hasina_Presiding_Over_Cabinet_Meeting_2023-03-28_%28PID-0016825%29.jpg",
+          "imageCredit": {
+            "author": "Press Information Department, Bangladesh",
+            "license": "Public Domain (PID Bangladesh)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Presiding_Over_Cabinet_Meeting_2023-03-28_(PID-0016825).jpg",
+            "caption": "ハシナ元首相（資料写真、2023年3月の閣議）"
+          }
+        },
+        {
+          "id": "2026-12-27-0306-02",
+          "title": "ルノー、アルピーヌEV「A390」の緊急リコール対象は世界約2200台　発火の恐れ",
+          "summary": "フランスの自動車大手ルノーは26日、傘下ブランドのアルピーヌが販売する電気自動車「A390」の緊急リコール対象が世界で約2200台に上ると明らかにしました。後部モーター用インバーターの部品の不具合により、過熱や発火につながる恐れがあります。ルノーは対象車両の所有者に運転を直ちに中止するよう要請しています。\n\n同社によると、現時点で実際の過熱や発火は報告されていません。対象車両の利用者には代替の移動手段を確保する対応を進めています。",
+          "publishedAt": "2026-12-27T00:05:17+09:00",
+          "sources": [
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155"
+            },
+            {
+              "name": "ZeelandNet（ANP・ブルームバーグ・Belga）",
+              "url": "https://www.zeelandnet.nl/nieuws/renault-waarschuwt-voor-brandgevaar-elektrische-alpine-a390"
+            },
+            {
+              "name": "RTL（AFP）",
+              "url": "https://infos-prod.rtl.lu/news/monde/renault-immobilise-plus-de-1-100-voitures-alpine-1509040129"
+            }
+          ],
+          "topics": [
+            "mobility"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-27-0306-03",
+          "title": "ブライトン、フラムに4-0で快勝　プレミアリーグ暫定2位に浮上",
+          "summary": "イングランド・プレミアリーグの第17節が26日に行われ、ブライトンは敵地でフラムに4-0で勝利しました。ジャック・ヒンシェルウッドが2得点し、ハラランボス・コストゥラスとヤシン・アヤリもゴールを挙げました。今季10勝目を挙げたブライトンは17試合で勝ち点33となりました。\n\n首位アーセナルとは勝ち点4差で、マンチェスター・シティの試合を前に暫定2位に浮上しました。ブライトンはリーグ最少の11失点に抑えています。",
+          "publishedAt": "2026-12-27T02:00:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
+            },
+            {
+              "name": "Sofascore",
+              "url": "https://www.sofascore.com/news/hinshelwood-scores-twice-as-brighton-beat-fulham-4-0"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/559608"
+            }
+          ],
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Jack_Hinshelwood_24012026_%281%29.jpg",
+          "imageCredit": {
+            "author": "Timmy96",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Hinshelwood_24012026_(1).jpg",
+            "caption": "ジャック・ヒンシェルウッド（資料写真、2026年1月撮影）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-27-0105",
       "edition": "update",
@@ -5441,186 +5539,6 @@
             "sourceUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
             "caption": "2026年12月、JPLで実物大の3Dプリント模型を囲むMoonFallの開発チーム。"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0303",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T03:03:32+09:00",
-      "markets": "23日の欧州株はSTOXX600が前日比1%高の657.07と、12月9日以来の高水準を付けました（ロイター）。",
-      "highlight": "パラグアイ、洪水で全国に気候災害宣言　20万人超に被害、軍が避難支援",
-      "articles": [
-        {
-          "id": "2026-12-24-0303-01",
-          "title": "パラグアイ、洪水で全国に気候災害宣言　20万人超に被害、軍が避難支援",
-          "summary": "パラグアイのペドロ・アリアナ大統領は23日、豪雨と河川の増水を受け、全国を対象とする120日間の気候災害宣言を出しました。大統領府によると、軍は住民の救助・避難、救援物資の輸送、避難所の整備、医療支援などに投入されます。\n\n政府は4万2000世帯以上、20万人超が被害を受けたと推計しています。ロイターによると、8日の暴風雨以降、少なくとも24人が死亡したと政府はみています。エルニーニョ現象の影響で南米各地で豪雨が続いており、パラグアイ政府は26日から来年1月5日にかけての降雨と河川のさらなる増水を警戒しています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/environment/paraguay-deploys-soldiers-tackle-climate-catastrophe-after-deadly-storms-2026-12-23/"
-            },
-            {
-              "name": "パラグアイ大統領府",
-              "url": "https://www.presidencia.gov.py/noticias/gobierno-declara-catastrofe-climatica-en-todo-el-pais-y-activa-coordinacion-de-las-fuerzas-armadas-para-enfrentar-la-emergencia/"
-            },
-            {
-              "name": "Europa Press（notimérica）",
-              "url": "https://www.notimerica.com/sociedad/noticia-paraguay-paraguay-decreta-estado-catastrofe-climatica-120-dias-todo-pais-inundaciones-20261223161914.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T23:57:51+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 3,
-          "breaking": true
-        },
-        {
-          "id": "2026-12-24-0303-02",
-          "title": "ボリビアの金鉱山で34人が閉じ込められる　救助隊が排水機材を空輸",
-          "summary": "ボリビア西部ラパス県ソラタの金鉱山で、豪雨による洪水で閉じ込められた作業員の救助が23日に本格化しました。地元市長によると、作業員2人が死亡し、34人が坑内に残されています。フスティニアノ国防相は、30時間以上閉じ込められている作業員と連絡が取れたと明らかにしました。\n\n道路や鉱山の入り口が土砂などで塞がれており、軍のヘリコプターが排水ポンプなどの機材を運び込んでいます。政府は被災地域に兵士や救助要員180人以上を投入しており、作業員の救出を急いでいます。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/environment/deadly-bolivian-floods-trap-34-gold-miners-2026-12-23/"
-            },
-            {
-              "name": "El Día（ボリビア国営通信ABI）",
-              "url": "https://eldia.com.bo/2026-12-23/pais/confirman-contacto-con-mineros-atrapados-en-sorata-y-la-fab-lleva-equipos-de-bombeo-para-evacuar-el-agua.html"
-            },
-            {
-              "name": "Vision360",
-              "url": "https://www.vision360.bo/noticias/2026/12/23/82963-los-34-mineros-llevan-mas-de-30-horas-atrapados-bajo-tierra-dieron-nuevas-senales-de-vida-y-activan-operativo-de-rescate"
-            }
-          ],
-          "publishedAt": "2026-12-23T23:20:36+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0240",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T02:40:00+09:00",
-      "markets": "23日の日経平均株価の終値は6万196円63銭（816円97銭安）、TOPIXは3899.59でした。",
-      "highlight": "イラク南部沖でタンカー2隻に無人機攻撃　政府は調査団をバスラに派遣",
-      "articles": [
-        {
-          "title": "イラク南部沖でタンカー2隻に無人機攻撃　政府は調査団をバスラに派遣",
-          "summary": "イラクの治安当局は23日、南部バスラ港の南のイラク領海で、石油タンカー2隻が無人機（ドローン）による攻撃を受けたと発表しました。イラクの報道機関964メディアによると、「フロリア」は現地時間午後1時45分（日本時間午後7時45分）にタンカーの待機海域で、「ワイルドビースト」は午後3時（同午後9時）に船から船へ原油を積み替える海域で攻撃されました。死傷者はなく、1隻に軽い損傷が出たということです。\n\nイラク沖では15日以降、タンカーへの攻撃が繰り返し報告されており、22日にはイラクとアラブ首長国連邦（UAE）の沖合で少なくとも4隻が被害を受けました。ザイディ首相は22日に国家安全保障閣僚評議会を臨時に開いて調査団を設け、アブーディ国家安全保障顧問が率いる調査団が23日にバスラに到着しました。調査団は24時間以内に攻撃の実態と背後にいる者を報告することになっており、攻撃した主体はまだ明らかになっていません。",
-          "publishedAt": "2026-12-23T22:34:00+09:00",
-          "topics": [
-            "energy",
-            "security"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344317"
-            },
-            {
-              "name": "964media",
-              "url": "https://en.964media.com/57687/"
-            }
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/d/5/1200x/img_d5ac3a67f33f6422fdcdc38a61f4196c60344.jpg",
-          "id": "2026-12-24-0240-01"
-        },
-        {
-          "title": "カナダのコヒア、独アレフ・アルファとの統合を完了　「主権AI」を前面に",
-          "summary": "カナダのAI企業コヒアは23日、ドイツのAI企業アレフ・アルファとの事業統合が完了したと発表しました。必要な規制当局の承認をすべて得たとしており、統合後はコヒアのブランドで1つの会社として世界で事業を行います。アレフ・アルファのイルハン・シェア最高経営責任者（CEO）がコヒアの最高執行責任者（COO）に、同社のサミュエル・ワインバッハ氏が最高研究責任者に就きます。\n\n両社の統合は2026年4月に発表されていました。コヒアはトロント、アレフ・アルファはハイデルベルクに拠点を置き、コヒアは両国を研究・製品開発・顧客対応の戦略拠点として投資を続けるとしています。データや技術を自ら管理できる「主権AI」を政府や金融、通信、医療、エネルギーなどの分野に売り込む方針で、欧州ではシュワルツ・デジッツやSTACKITとの協力を深め、AI基盤づくりを進めるとしています。",
-          "publishedAt": "2026-12-23T21:17:00+09:00",
-          "topics": [
-            "ai",
-            "startups"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Cohere",
-              "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
-            },
-            {
-              "name": "ITPro",
-              "url": "https://www.itpro.com/it-infrastructure/cloud-platforms/cohere-and-aleph-alpha-complete-merger-target-transatlantic-sovereignty-gains"
-            }
-          ],
-          "imageUrl": "https://cdn.mos.cms.futurecdn.net/7aTKzJ2iQWntoNFFCTKt8a-1920-80.jpg",
-          "id": "2026-12-24-0240-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T02:00:27+09:00",
-      "markets": "",
-      "highlight": "火星探査車キュリオシティ、最長稼働記録を更新　火星時間で5112日",
-      "articles": [
-        {
-          "id": "2026-12-24-0200-01",
-          "title": "火星探査車キュリオシティ、最長稼働記録を更新　火星時間で5112日",
-          "summary": "NASAは23日、火星探査車キュリオシティが火星時間で5112日目に達し、オポチュニティが持っていた他の惑星の地表での最長稼働記録を更新したと発表しました。地球時間では5253日で、2012年に火星のゲール・クレーターに着陸して以来、14年以上にわたって探査を続けています。今回の記録を記念し、12月11日と17日に撮影した画像を合成した約5年ぶりの自画像も公開しました。\n\nキュリオシティはシャープ山の地層を調査しており、8月には着陸したクレーターの底から1キロメートル高い地点に到達しました。探査チームは、かつての火星に生命が存在できる環境があったかを調べるため、岩石や堆積物の分析を続けています。",
-          "publishedAt": "2026-12-23T21:16:05+09:00",
-          "topics": [
-            "space",
-            "science"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-            },
-            {
-              "name": "Space.com",
-              "url": "https://www.space.com/astronomy/mars/5-253-days-nasas-curiosity-rover-is-now-the-longest-serving-rover-on-mars-and-its-not-done-yet"
-            },
-            {
-              "name": "AOL（Newsweek）",
-              "url": "https://www.aol.com/articles/nasas-curiosity-rover-breaks-record-121605000.html"
-            }
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?resize=819,1024",
-          "imageCredit": {
-            "author": "NASA/JPL-Caltech/MSSS",
-            "license": "NASA Media Usage Guidelines（報道利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-            "caption": "NASAが23日に公開したキュリオシティの自画像（2026年12月11日・17日撮影、NASAによる合成・色調調整）"
-          }
-        },
-        {
-          "id": "2026-12-24-0200-02",
-          "title": "ホラーゲーム「例外配達」、SwitchとSwitch 2版が発売　新エンディングも追加",
-          "summary": "レジスタは24日、チラズアートが開発したホラーアドベンチャー「例外配達」のNintendo Switch版とNintendo Switch 2版の配信を開始しました。2021年にSteamで発売された作品の移植で、深夜のアパートを訪れた配達員が不可解な現象に遭遇する物語です。今回の移植版ではマップ内のマスコットを探す「チラ丸集め」と、原作にはない新たなエンディングが追加されました。\n\n通常価格は両機種とも990円（税込み）で、発売記念セールでは各690円となっています。両機種版のセーブデータや追加コンテンツに互換性はなく、Switch 2版へのアップグレードパスも提供されません。",
-          "publishedAt": "2026-12-24T00:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "レジスタ（公式）",
-              "url": "https://regista.co.jp/products/reigaihaitatusw2/"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612240001/"
-            },
-            {
-              "name": "Steam（原作）",
-              "url": "https://store.steampowered.com/app/1611490/Chillas_Art_Night_Delivery/"
-            }
-          ]
         }
       ]
     },
