@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T12:03:40+09:00",
+  "updatedAt": "2026-12-26T13:04:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,87 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-1304",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T13:04:36+09:00",
+      "markets": "",
+      "highlight": "北海道の大雪、JR212本運休　新千歳空港でも国内線20便欠航",
+      "articles": [
+        {
+          "id": "2026-12-26-1304-01",
+          "title": "北海道の大雪、JR212本運休　新千歳空港でも国内線20便欠航",
+          "summary": "26日午前、発達した低気圧の影響で北海道の広い範囲で雪や風が強まり、JR北海道では快速エアポート43本を含む計212本が運休しました。室蘭線、釧網線、石北線など5路線で一部または全線の運転を見合わせ、新千歳空港でも国内線20便が欠航しました。\n\n午前11時までの24時間降雪量は大樹町で48センチ、小樽市で42センチ、札幌市で37センチに達しています。札幌駅や空港では年末の移動客が混雑しており、引き続き交通障害や猛吹雪への警戒が必要です。",
+          "publishedAt": "2026-12-26T12:19:00+09:00",
+          "sources": [
+            {
+              "name": "FNN（北海道文化放送）",
+              "url": "https://www.fnn.jp/articles/-/1179370"
+            },
+            {
+              "name": "TBS NEWS DIG（北海道放送）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186165"
+            }
+          ],
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026"
+        },
+        {
+          "id": "2026-12-26-1304-02",
+          "title": "「majica」の不正ポイント利用で9人逮捕　ドン・キホーテなどで約1800万円の被害",
+          "summary": "警視庁は26日までに、ドン・キホーテなどで使える電子マネー「majica」の不正に取得されたポイントを利用し、商品をだまし取った疑いなどで男女9人を逮捕しました。捜査関係者によると、今年10月にシステムへの不正アクセスがあり、約4500万円相当のポイントが不正に付与されたとみられています。\n\n約30店舗で約1800万円の被害が確認されています。警視庁は容疑者らの認否を明らかにしておらず、組織的な犯行の可能性も含めて調べる方針です。",
+          "publishedAt": "2026-12-26T12:45:00+09:00",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186246"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/07bc2a42a7b447f685e0eeb1a9edc56f"
+            }
+          ],
+          "topics": [
+            "society",
+            "tech"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-26-1304-03",
+          "title": "年末年始の帰省・出国ラッシュが本格化　成田空港は26日に約5万7000人が出国予定",
+          "summary": "26日、年末年始の帰省や旅行に向かう人で全国の主要駅や空港が混雑しました。成田国際空港では出国がピークを迎え、空港会社によると26日だけで約5万7000人が出国する予定です。\n\nJR各社の9日時点の集計では、新幹線と在来線の指定席予約数は前年比2%増でした。全国の列車の予約は下りで29日、上りで2027年1月3日がピークとなる見通しで、交通各社は日程をずらした利用を呼びかけています。",
+          "publishedAt": "2026-12-26T10:49:00+09:00",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073270"
+            },
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179351"
+            }
+          ],
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tokyo_Station_Shinkansen_platforms_2023-07-04.jpg",
+          "imageCredit": {
+            "author": "LMP 2001",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Station_Shinkansen_platforms_2023-07-04.jpg",
+            "caption": "東京駅の新幹線ホーム（2023年7月撮影・資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-26-1203",
       "edition": "update",
@@ -6464,63 +6545,6 @@
       ]
     },
     {
-      "id": "2026-12-23-1241",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T12:41:00+09:00",
-      "markets": "日経平均の午前終値は6万341円97銭（671円63銭安、1.1％安）、TOPIXは0.58％安の3898.70。米半導体株安を受けてアドバンテストや東京エレクトロンが売られ、ドル円は午前に161円後半で小動きでした（ロイター）。",
-      "highlight": "クリント・イーストウッドさん死去、96歳　「許されざる者」などでアカデミー賞",
-      "articles": [
-        {
-          "title": "クリント・イーストウッドさん死去、96歳　「許されざる者」などでアカデミー賞",
-          "summary": "米国の俳優で映画監督のクリント・イーストウッドさんが22日（米国時間）、カリフォルニア州カーメルの自宅で死去しました。96歳でした。家族の広報担当者が声明で明らかにし、死因は自然死としています。カーメルはイーストウッドさんがかつて市長を務めた町です。\n\nテレビ西部劇「ローハイド」で人気を集め、「荒野の用心棒」や「ダーティハリー」シリーズで世界的なスターになりました。監督としては「許されざる者」と「ミリオンダラー・ベイビー」でアカデミー賞の作品賞と監督賞を受賞し、太平洋戦争の硫黄島の戦いを日本側から描いた「硫黄島からの手紙」も監督しました。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668754"
-            },
-            {
-              "name": "熊本日日新聞（共同）",
-              "url": "https://kumanichi.com/articles/2072014"
-            },
-            {
-              "name": "MPR News（AP）",
-              "url": "https://www.mprnews.org/story/2026/12/22/clint-eastwood-obituary"
-            }
-          ],
-          "publishedAt": "2026-12-23T10:58:00+09:00",
-          "topics": [
-            "culture"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/8/8/1620wm/img_88c66e6921964627a7f2d394aa4f5472120217.jpg",
-          "id": "2026-12-23-1241-01"
-        },
-        {
-          "title": "韓国、中央銀行をソウルから世宗に移転へ　174の公共機関の地方移転計画",
-          "summary": "韓国政府は23日、首都圏から地方へ174の公共機関を移す計画を発表し、その一環として韓国銀行（中央銀行）を行政都市の世宗に移すと明らかにしました。ロイターによると約3万5000人の職員が移る計画で、世宗には韓国銀行を含む27機関が移ります。韓国産業銀行、韓国輸出入銀行、金融監督院などはソウルにとどまります。\n\n移転の時期は示されておらず、政府は中央銀行の象徴性と金融政策の独立性を考慮し、時期や範囲、韓国銀行法の改正などを中銀と緊密に協議して決めるとしています。Korea Timesによると、韓国銀行の申鉉松総裁は職員に宛てた書簡で独立性と信頼性が損なわれかねないと懸念を示し、労働組合は移転が進めばストライキの手続きに入るとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344228"
-            },
-            {
-              "name": "The Korea Times",
-              "url": "https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan"
-            }
-          ],
-          "publishedAt": "2026-12-23T10:04:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_2094112e7e422606b1e885c2e19c0e79125254.jpg",
-          "id": "2026-12-23-1241-02"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6725,9 +6749,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は島根県隠岐の島町にも警報が出て、北海道十勝地方では路線バスなどが終日運休するなど交通に影響が出ています。",
-      "updatedAt": "2026-12-26T10:25:00+09:00",
-      "articleCount": 4
+      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は北海道でJR212本、新千歳空港で国内線20便が運休・欠航し、帰省客らの移動に影響が広がっています。",
+      "updatedAt": "2026-12-26T12:19:00+09:00",
+      "articleCount": 5
     },
     {
       "id": "gsdf-matsumoto-private-training",
