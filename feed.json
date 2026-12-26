@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:04:36+09:00",
+  "updatedAt": "2026-12-26T14:01:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,45 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-1401",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T14:01:09+09:00",
+      "markets": "",
+      "highlight": "中国工業情報化省、2027年の重点方針を発表　6Gの開発と大規模AI計算基盤整備を推進",
+      "articles": [
+        {
+          "id": "2026-12-26-1401-01",
+          "title": "中国工業情報化省、2027年の重点方針を発表　6Gの開発と大規模AI計算基盤整備を推進",
+          "summary": "中国の工業情報化省は25～26日に北京で開いた全国の工業・情報化に関する会議で、2027年の産業・情報通信政策の重点項目を示しました。次世代通信網の整備を加速し、第6世代移動通信システム（6G）の技術革新や大規模なAI向け計算基盤の構築を進める方針です。\n\n製造業でのAI活用や質の高いデータセットの整備、AIを利用した消費者向け端末の普及も重点に掲げました。また、通信料金体系の見直しや迷惑電話対策、通信を利用した詐欺への対応強化を進めるとしています。",
+          "publishedAt": "2026-12-26T12:07:00+09:00",
+          "sources": [
+            {
+              "name": "中国工業情報化省",
+              "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/818.htm"
+            }
+          ],
+          "topics": [
+            "ai",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.jpg",
+          "imageCredit": {
+            "author": "維基小霸王",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.jpg",
+            "caption": "中国工業情報化省（2021年6月撮影・資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-26-1304",
       "edition": "update",
@@ -6378,169 +6417,6 @@
               "url": "https://gamebiz.jp/news/437120"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-1306",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T13:06:31+09:00",
-      "markets": "23日13時の日経平均は6万0261円94銭（前日比751円66銭安）、ドル円は161円64〜65銭。",
-      "highlight": "政府、基金80件の見直しで3.5兆円を国庫返納へ　2027年度の財源に活用",
-      "articles": [
-        {
-          "id": "2026-12-23-1306-01",
-          "title": "政府、基金80件の見直しで3.5兆円を国庫返納へ　2027年度の財源に活用",
-          "summary": "片山さつき財務相は23日、政府の歳出見直しの取り組み「日本版DOGE」を通じ、約3兆5000億円を国庫に返納する方針を発表しました。80件の基金を対象に、長期間使われていない資金や事業の政策効果を点検しました。\n\n将来必要となる資金には国庫債務負担行為などを活用し、基金に積み立てておく額を減らす方針です。返納した資金は2027年度予算に充て、防衛費や飲食料品の消費税減税の財源として活用する考えです。\n\n（資料写真：片山さつき財務相（2025年10月の記者会見、資料写真）、財務省／CC BY 4.0）",
-          "publishedAt": "2026-12-23T12:49:57+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15421318.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300650&g=eco"
-            },
-            {
-              "name": "共同通信（財源の使途）",
-              "url": "https://www.47news.jp/15421442.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Satsuki_Katayama_20251022_kaiken.jpg",
-          "imageCredit": {
-            "author": "財務省",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Satsuki_Katayama_20251022_kaiken.jpg",
-            "caption": "片山さつき財務相（2025年10月の記者会見、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-23-1306-02",
-          "title": "トヨタ、2027年の世界生産を1000万台に　HVは過去最多の530万台を計画",
-          "summary": "トヨタ自動車は23日、2027年のトヨタ・レクサス両ブランドの世界生産を1000万台とする計画を主要部品メーカーに伝えました。2026年の見込みである970万台から約30万台を増やす計画です。北米などで販売が好調なハイブリッド車（HV）が増産の中心で、530万台と過去最多を見込んでいます。\n\n国内生産は約340万台で、海外が全体の約7割を占めます。世界生産の過去最高は2023年の約1003万台で、今回の計画はこれに近い水準です。\n\n（資料写真：トヨタ自動車本社（2012年資料写真）、Tokumeigakarinoaoshima／CC0 1.0）",
-          "publishedAt": "2026-12-23T12:05:35+09:00",
-          "topics": [
-            "mobility"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15421296.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300596&g=eco"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Headquarter_of_Toyota_Motor_Corporation_1.JPG",
-          "imageCredit": {
-            "author": "Tokumeigakarinoaoshima",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Headquarter_of_Toyota_Motor_Corporation_1.JPG",
-            "caption": "トヨタ自動車本社（2012年資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-23-1306-03",
-          "title": "介護報酬3.71％引き上げで正式合意　2割負担は約26万人拡大へ",
-          "summary": "片山さつき財務相と上野賢一郎厚生労働相は23日、2027年度の介護報酬を3.71％引き上げることで合意しました。通常の改定として過去最大の上げ幅で、補助金などを含めると実質6.08％の引き上げとなります。今回の改定は2028年度までの2年間を対象とし、物価高や介護職員の賃上げに対応します。\n\n2027年8月からは介護サービスの自己負担が2割となる単身者の年収基準を280万円から240万円へ引き下げ、新たな対象者は時事通信によると約26万人と見込まれます。両相は標準的な出産費用を公的医療保険で賄う新制度についても、2028年2月の開始で合意しました。\n\n（資料写真：上野賢一郎厚労相（2026年資料写真）、内閣官房内閣広報室（首相官邸ホームページ）／CC BY 4.0）",
-          "publishedAt": "2026-12-23T12:33:00+09:00",
-          "topics": [
-            "health",
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300157&g=eco"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15420985.html"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1177127"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Official_portrait_of_Kenichiro_Ueno_2026.jpg",
-          "imageCredit": {
-            "author": "内閣官房内閣広報室（首相官邸ホームページ）",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Kenichiro_Ueno_2026.jpg",
-            "caption": "上野賢一郎厚労相（2026年資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-23-1306-04",
-          "title": "地方交付税、2027年度は過去最大24.7兆円　一般財源も77.3兆円に",
-          "summary": "藤井比早之総務相と片山さつき財務相は23日、2027年度の地方交付税を24兆7000億円とすることで合意しました。前年度より4兆5000億円増え、9年連続の増額となります。物価上昇や自治体職員の給与引き上げに加え、当初予算と補正予算を一体的に編成する方針が背景にあります。\n\n交付税や地方税など、自治体が自由に使える一般財源は交付税不交付団体を除くベースで過去最大の77兆3000億円となります。財源不足を補う臨時財政対策債の発行は3年連続でゼロとする方針です。\n\n（資料写真：総務省の入る中央合同庁舎第2号館（2009年資料写真）、Wiiii／CC BY-SA 3.0）",
-          "publishedAt": "2026-12-23T12:29:31+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15420872.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300158&g=eco"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Government_Office_Complex_2_of_Japan_2009.jpg",
-          "imageCredit": {
-            "author": "Wiiii",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Office_Complex_2_of_Japan_2009.jpg",
-            "caption": "総務省の入る中央合同庁舎第2号館（2009年資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-23-1306-05",
-          "title": "浜岡原発、規制委が追加検査を正式決定　改善確認まで再稼働審査を見送り",
-          "summary": "原子力規制委員会は23日の定例会合で、中部電力浜岡原子力発電所の耐震データ不正問題を受け、追加の規制検査を実施することを正式に決めました。法令違反の深刻度は4段階で最も重い「重大な事態」と評価しています。\n\n追加検査では不正が起きた組織上の原因や再発防止策が機能するかを確認します。中部電力から再稼働のための申請が改めて提出されても、自律的な改善が見込める状態になるまで審査を行わない方針です。検査は年単位に及ぶ見通しで、浜岡原発3〜5号機の再稼働時期は一層不透明となります。\n\n（資料写真：浜岡原子力発電所（2010年資料写真）、E-190／CC BY-SA 3.0）",
-          "publishedAt": "2026-12-23T11:08:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300153&g=eco"
-            },
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/science/20261223-GYT1T00102/"
-            },
-            {
-              "name": "日本テレビ",
-              "url": "https://news.ntv.co.jp/category/society/342de61ddab1484db95a9f3132d7b06c"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hamaoka_NPP_201005.jpg",
-          "imageCredit": {
-            "author": "E-190",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamaoka_NPP_201005.jpg",
-            "caption": "浜岡原子力発電所（2010年資料写真）"
-          }
         }
       ]
     },
