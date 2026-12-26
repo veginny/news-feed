@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:04:03+09:00",
+  "updatedAt": "2026-12-26T17:04:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -135,6 +135,91 @@
   ],
   "editions": [
     {
+      "id": "2026-12-26-1704",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T17:04:06+09:00",
+      "markets": "",
+      "highlight": "北海道の大雪、JRの運休488本に拡大　ANA・JALも計117便欠航へ",
+      "articles": [
+        {
+          "id": "2026-12-26-1704-01",
+          "title": "北海道の大雪、JRの運休488本に拡大　ANA・JALも計117便欠航へ",
+          "summary": "JR北海道は26日午後4時時点で、降雪の影響により特急54本、快速エアポート102本、普通・快速列車332本の計488本が運休すると発表しました。札幌圏では線路のポイントが切り替わらないケースが相次いでおり、除雪などをしながら運転を続けています。\n\n函館線の小樽―長万部間や釧網線の全線などでは終日運転を見合わせます。全日空と日本航空も午後3時までに北海道や山陰地方発着便を中心に計117便の欠航を決めており、年末年始の帰省客らへの影響が広がっています。",
+          "publishedAt": "2026-12-26T16:00:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "日テレNEWS（STV）",
+              "url": "https://news.ntv.co.jp/category/society/steed974bbe571428b9b77ac418a48262c"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073314"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186581"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-1704-02",
+          "title": "中国・蘇州に8インチのシリコンフォトニクス製造ライン　2027年初めの量産目指す",
+          "summary": "中国の星鑰光子は26日、江蘇省蘇州市で8インチウエハーを使うシリコンフォトニクスの製造ラインの立ち上げに向けた設備の接続を終えました。中国国内初の8インチ専用製造ラインで、90ナノメートルのプロセス技術を採用しています。\n\nシリコンフォトニクスは光によるデータ伝送を集積回路で実現する技術で、AI向けデータセンターなどの高速通信への応用が見込まれています。同社は2027年初めの生産開始を予定し、年間6万枚の生産能力を見込んでいます。",
+          "publishedAt": "2026-12-26T14:28:00+09:00",
+          "topics": [
+            "semiconductors",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/047/891.htm"
+            },
+            {
+              "name": "東方財富網（人民財訊・新華日報）",
+              "url": "https://finance.eastmoney.com/a/202612263964926160.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-1704-03",
+          "title": "NBA、ナゲッツがウォリアーズに116-108で勝利　ヨキッチが通算205回目のトリプルダブル",
+          "summary": "米プロバスケットボールNBAのナゲッツは日本時間26日、敵地でウォリアーズに116-108で勝ちました。ニコラ・ヨキッチは22得点、14リバウンド、14アシストを記録し、レギュラーシーズン通算205回目のトリプルダブルを達成しました。\n\nジャマール・マレーは27得点、ウォリアーズのステフィン・カリーは23得点を挙げました。ナゲッツは3連勝となり、今季3度目の対戦で初めてウォリアーズに勝利しました。",
+          "publishedAt": "2026-12-26T15:15:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ESPN（AP通信）",
+              "url": "https://www.espn.com/nba/recap/_/gameId/401909101"
+            },
+            {
+              "name": "ロイター（Field Level Media）",
+              "url": "https://www.reuters.com/sports/basketball/nikola-jokics-triple-double-powers-nuggets-to-victory-over-warriors--flm-2026-12-26/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "All-Pro Reels",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
+            "caption": "ニコラ・ヨキッチ（2020年1月4日撮影・資料写真）"
+          }
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-1604",
       "edition": "update",
       "title": "ニュース更新",
@@ -194,21 +279,25 @@
       "title": "ニュース更新",
       "publishedAt": "2026-12-26T15:03:02+09:00",
       "markets": "",
-      "highlight": "京成押上線、午後3時ごろ全線で運転再開へ　脱線事故から4日目",
+      "highlight": "京成押上線、全線で運転再開　都営浅草線も再開",
       "articles": [
         {
           "id": "2026-12-26-1503-01",
-          "title": "京成押上線、午後3時ごろ全線で運転再開へ　脱線事故から4日目",
-          "summary": "京成電鉄は26日、東京・墨田区で起きた脱線事故の影響で運転を見合わせていた押上線について、安全確認を終え、午後3時ごろから全線の運転を再開すると発表しました。同日午前7時には八広駅と青砥駅の間で運転を再開しており、残る押上駅と八広駅の間も復旧工事を終えました。\n\n23日の事故では乗客5人が負傷し、車両の撤去や設備の補修に時間を要していました。再開後も通常より本数を減らして運行する予定で、運輸安全委員会などが事故原因の調査を進めています。",
+          "title": "京成押上線、全線で運転再開　都営浅草線も再開",
+          "summary": "京成電鉄は26日、東京・墨田区で起きた脱線事故の影響で運転を見合わせていた押上線について、午後3時ごろから全線の運転を再開しました。同日午前7時に八広駅と青砥駅の間で先に運転を再開し、残る押上駅と八広駅の間も安全確認を終えました。\n\n都営浅草線の浅草橋―押上間も午後3時に運転を再開しました。23日の事故では乗客5人が負傷し、再開後も京成押上線は通常より本数を減らして運行する予定です。運輸安全委員会などが事故原因の調査を進めています。",
           "publishedAt": "2026-12-26T14:29:00+09:00",
           "sources": [
             {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186380"
+              "name": "日テレNEWS",
+              "url": "https://news.ntv.co.jp/category/society/43d5ba627f2f4083b98b9b32c61f12ae"
             },
             {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179385"
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073284"
+            },
+            {
+              "name": "京成電鉄",
+              "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/FlqpvR6Z.pdf"
             }
           ],
           "topics": [
@@ -6552,9 +6641,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は北海道でJR212本などが運休し、空路にも影響が広がりました。鳥取県の大山では6時間に40センチの降雪を観測し、気象台は大規模な交通障害のおそれを呼びかけています。",
-      "updatedAt": "2026-12-26T13:22:00+09:00",
-      "articleCount": 6
+      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日は午後4時時点でJR北海道の列車488本が運休し、全日空と日本航空でも大雪の影響で計117便の欠航が決まりました。鳥取県の大山では6時間に40センチの降雪を観測し、気象台は大規模な交通障害のおそれを呼びかけています。",
+      "updatedAt": "2026-12-26T16:00:00+09:00",
+      "articleCount": 7
     },
     {
       "id": "gsdf-matsumoto-private-training",
