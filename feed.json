@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:00:21+09:00",
+  "updatedAt": "2026-12-26T21:05:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,113 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-26-2105",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-26T21:05:18+09:00",
+      "markets": "",
+      "highlight": "全日本フィギュア、中井亜美が女子初優勝　合計230.29点、住吉りをん2位",
+      "articles": [
+        {
+          "id": "2026-12-26-2105-01",
+          "title": "全日本フィギュア、中井亜美が女子初優勝　合計230.29点、住吉りをん2位",
+          "summary": "フィギュアスケートの全日本選手権は26日、大阪府門真市で女子フリーを行い、中井亜美が合計230.29点で初優勝しました。ショートプログラムで首位に立った中井は、フリーでもトップの149.11点を記録しました。\n\n住吉りをんが215.48点で2位、島田麻央が212.48点で3位に入りました。中井は今年2月のミラノ・コルティナ五輪で銅メダルを獲得しており、5連覇していた坂本花織の引退後初となる全日本選手権で頂点に立ちました。",
+          "publishedAt": "2026-12-26T20:59:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "日本スケート連盟",
+              "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/CAT002RS.htm"
+            },
+            {
+              "name": "スポニチアネックス",
+              "url": "https://www.sponichi.co.jp/sports/news/2026/12/26/kiji/20261226s00079000196000c.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ami_NAKAI_of_Japan_at_the_2026_Winter_Olympics_by_YantsImages_04_%28cropped_2%29.jpg",
+          "imageCredit": {
+            "author": "YantsImages",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ami_NAKAI_of_Japan_at_the_2026_Winter_Olympics_by_YantsImages_04_(cropped_2).jpg",
+            "caption": "中井亜美（2026年2月19日・ミラノ・コルティナ五輪の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-2105-02",
+          "title": "全日本レスリング、清岡もえが女子53キロ級3連覇　藤波朱理らが決勝進出",
+          "summary": "レスリングの全日本選手権は26日、東京・駒沢体育館で第3日が行われ、女子53キロ級の清岡もえが決勝で吉元玲美那を破り3連覇を達成しました。清岡は10月の世界選手権でも優勝しています。\n\n女子57キロ級の藤波朱理や50キロ級の須崎優衣らは27日の決勝に進出しました。男子ではパリ五輪金メダリストの文田健一郎と清岡幸大郎が準決勝で敗れ、今大会は2028年ロサンゼルス五輪の代表選考の初戦に位置付けられています。",
+          "publishedAt": "2026-12-26T18:10:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179508"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073380"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Akari_Fujinami_%28JAP%29_2021.JPG",
+          "imageCredit": {
+            "author": "Jørgen Løken",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akari_Fujinami_(JAP)_2021.JPG",
+            "caption": "藤波朱理（2021年世界選手権の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-26-2105-03",
+          "title": "新潟・湯沢町で男児が意識不明で見つかる　雪遊びの課外活動中に行方不明か",
+          "summary": "新潟県湯沢町を訪れていた幼稚園関係者から26日、3歳の男児が行方不明になったと警察に通報がありました。捜索していた消防隊が同日午後、道路脇の側溝でスキーウェア姿の男児を発見しました。\n\n男児は意識不明の状態で南魚沼市の病院に搬送されました。警察は首都圏から雪遊びの課外活動に参加していた行方不明の男児とみて、身元や詳しい経緯を調べています。",
+          "publishedAt": "2026-12-26T18:50:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179537"
+            },
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073369"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-26-2105-04",
+          "title": "ロシアで拘束の北海道新聞記者、解放求め東京で集会　署名6万2000筆",
+          "summary": "ロシア当局に拘束されている北海道新聞の今井裕紀記者の解放を求める集会が26日、東京・池袋で開かれました。ジャーナリストら約200人が参加し、拘束の長期化を受けて報道関係者や市民の連帯を広げる必要性を訴えました。\n\n集会を主催した団体は、これまでに解放を求める署名が約6万2000筆集まったと報告しました。会場では記者の家族からのメッセージも読み上げられ、関心を持ち続けるよう呼びかけが行われました。",
+          "publishedAt": "2026-12-26T18:06:00+09:00",
+          "topics": [
+            "diplomacy",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同通信）",
+              "url": "https://www.kumanichi.com/articles/2073345"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186695"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-26-2000",
       "edition": "update",
@@ -5841,306 +5948,6 @@
             }
           ],
           "id": "2026-12-23-2201-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-2104",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T21:04:37+09:00",
-      "markets": "21時現在、ドル円は1ドル＝161円74～75銭。",
-      "highlight": "衆院比例定数31削減法が成立　総定数434に、戦後最大の削減幅",
-      "articles": [
-        {
-          "title": "衆院比例定数31削減法が成立　総定数434に、戦後最大の削減幅",
-          "summary": "衆院の比例代表定数を31議席減らす選挙制度改革法が23日夜、参院本会議で可決、成立しました。共同提出した自民党、日本維新の会、国民民主党が賛成し、立憲民主党、公明党、共産党、参政党などは反対しました。衆院の総定数は465から434に、比例代表は176から145に減り、戦後最大の定数削減となります。\n\n比例の中国・四国ブロックを統合し、議席配分方式は中小政党が議席を得やすいとされる修正サンラグ式に変更します。野党からは民意を十分に反映できなくなるとの懸念が示されました。早ければ2027年夏に施行される見通しです。",
-          "publishedAt": "2026-12-23T19:44:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "フジテレビ",
-              "url": "https://www.fnn.jp/articles/-/1177438"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122300155&g=pol"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423484.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/National_Diet_Building.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Diet_Building.jpg",
-            "caption": "資料写真：国会議事堂（2018年10月、改変なし）"
-          },
-          "id": "2026-12-23-2104-01"
-        },
-        {
-          "title": "ケンタッキー、最大1745万人分の会員情報流出の恐れ　プリペイドカード情報も",
-          "summary": "日本ケンタッキー・フライド・チキンは23日、外部事業者のクラウド型データ分析サービスへの不正アクセスで、アプリ会員の個人情報が流出した可能性があると発表しました。最大約1745万人分が調査対象で、実際の流出人数は確定していません。氏名や電話番号、生年月日、プリペイド式のKFCカード番号・暗証番号、ポイントサービスの会員番号などが対象です。\n\nクレジットカード番号やログインパスワードは同社が保有しておらず、流出していないと説明しています。同社はKFCカードの一部機能を停止しましたが、アプリ注文やクリスマス予約の受け取りは通常通り利用できるとしています。",
-          "publishedAt": "2026-12-23T18:30:00+09:00",
-          "topics": [
-            "tech",
-            "society"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "日本ケンタッキー・フライド・チキン",
-              "url": "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP"
-            },
-            {
-              "name": "47NEWS（ORICON NEWS）",
-              "url": "https://www.47news.jp/15423530.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/KFC_Nagata_Higashi-Osaka.jpg",
-          "imageCredit": {
-            "author": "Mr.ちゅらさん",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:KFC_Nagata_Higashi-Osaka.jpg",
-            "caption": "資料写真：ケンタッキーフライドチキン長田中央大通り店（2023年12月、改変なし）"
-          },
-          "id": "2026-12-23-2104-02"
-        },
-        {
-          "title": "2026年度第2次補正予算案、14.1兆円規模へ　新規国債発行に頼らず",
-          "summary": "政府が2026年度第2次補正予算案の一般会計歳出を14兆1000億円規模とする方針を固めたことが23日、分かりました。財源は税収の上振れなどで賄い、新規の国債発行には頼らない方針です。燃料価格抑制対策には1兆7000億円、中東情勢への対応予備費には2兆円を計上する方向です。\n\n防衛力強化資金に3兆7000億円、災害からの復旧・復興や防災に1兆2000億円、地方交付税交付金に4兆3000億円を充てる予定です。政府は25日にも2027年度当初予算案とともに閣議決定する見通しです。",
-          "publishedAt": "2026-12-23T19:18:00+09:00",
-          "topics": [
-            "politics",
-            "energy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122301046&g=eco"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423666.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Ministry_of_Finance_Building_%28Japan%29.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Finance_Building_(Japan).jpg",
-            "caption": "資料写真：財務省庁舎（2024年10月、改変なし）"
-          },
-          "id": "2026-12-23-2104-03"
-        },
-        {
-          "title": "京成押上線、24日始発も全線運休へ　運輸安全委、トンネル内で脱線が始まったと確認",
-          "summary": "京成電鉄は23日、押上線で発生した脱線事故を受け、同日中の全線での運転再開を断念しました。24日の始発以降も押上―青砥間の全線で当面運転を見合わせる方針です。運輸安全委員会は現地調査の結果、列車が停止した地点より手前のトンネル内で脱線が始まっていたことを明らかにしました。\n\n脱線した車両の損傷は大きいとみられ、高架上からの撤去に時間がかかる見込みです。安全委員会は運転士や車掌からも事情を聴き、事故原因の解明を進めます。",
-          "publishedAt": "2026-12-23T20:42:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "フジテレビ",
-              "url": "https://www.fnn.jp/articles/-/1177555"
-            },
-            {
-              "name": "TBSテレビ",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3179567?display=1"
-            },
-            {
-              "name": "TBSテレビ",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3179610?display=1"
-            }
-          ],
-          "id": "2026-12-23-2104-04"
-        },
-        {
-          "title": "東北電気保安協会、顧客情報最大約605万件が流出の恐れ　不正アクセスで",
-          "summary": "東北電気保安協会は23日、サーバーへの不正アクセスにより、東北6県と新潟県の顧客情報最大約605万件が流出した可能性があると発表しました。20日に不審な通信を検知し、サーバーを隔離した後の調査で、内部のフォルダにアクセスされた形跡が見つかりました。\n\n対象は一般家庭の漏電調査に関する氏名、住所、顧客番号など最大600万件と、保安管理を委託している事業者の連絡先や一部の口座番号など約5万件です。現時点で実際の流出は確認されていません。協会は関係機関に報告し、停止中の顧客向けサービスの再開時期を検討しています。",
-          "publishedAt": "2026-12-23T19:46:00+09:00",
-          "topics": [
-            "tech",
-            "energy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "東北電気保安協会",
-              "url": "https://www.t-hoan.or.jp/topics/detail.php?id=280"
-            },
-            {
-              "name": "新潟放送（TBS NEWS DIG）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3179552?display=1"
-            }
-          ],
-          "id": "2026-12-23-2104-05"
-        },
-        {
-          "title": "キッセイ薬品、血管炎治療薬「タブネオス」の自主回収を開始　承認取り消し受け",
-          "summary": "キッセイ薬品工業は23日、血管炎治療薬「タブネオスカプセル10mg」の使用期限内の全ロットを対象に自主回収を始めると発表しました。厚生労働省は承認時の提出資料の信頼性に問題があるとして、2027年3月31日付で製造販売承認を取り消すことを決定しています。\n\n自主回収の期限も3月31日で、同社は医療機関に対しそれまでに患者の治療薬切り替えや服用中止を進めるよう求めています。現在服用している患者には、自己判断で服用を中止せず、主治医や薬剤師と今後の治療について相談するよう案内しています。",
-          "publishedAt": "2026-12-23T20:21:00+09:00",
-          "topics": [
-            "health"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "キッセイ薬品工業（医療関係者向け）",
-              "url": "https://med.kissei.co.jp/information/info160.pdf"
-            },
-            {
-              "name": "キッセイ薬品工業（患者向け）",
-              "url": "https://med.kissei.co.jp/information/info161.pdf"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423667.html"
-            }
-          ],
-          "id": "2026-12-23-2104-06"
-        },
-        {
-          "title": "ジャックス、個人情報3万2622件の流出確認　免許証やマイナカード画像も",
-          "summary": "信販大手ジャックスは23日、業務委託先のスカラコミュニケーションズが提供する申込フォームシステムへの不正アクセスで、顧客らの個人情報3万2622件が流出したと発表しました。流出した情報には運転免許証の画像8件、マイナンバーカードの表面画像2件、学生証の画像176件が含まれます。\n\n法人向け給油カードを申し込んだ企業代表者の年収や家族構成などの情報も6831件流出しました。クレジットカード番号や銀行口座番号は流出しておらず、現時点では二次被害も確認されていないとしています。",
-          "publishedAt": "2026-12-23T19:15:00+09:00",
-          "topics": [
-            "tech",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "読売新聞",
-              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00332/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423359.html"
-            }
-          ],
-          "id": "2026-12-23-2104-07"
-        },
-        {
-          "title": "日本サッカー協会のサイトに不正アクセス　報道関係者向けサービスで約4200人分の流出の恐れ",
-          "summary": "日本サッカー協会（JFA）は23日、報道関係者向けサイトなどを運営するサーバーが不正アクセスを受け、一部利用者の個人情報の流出を確認したと発表しました。メディアチャンネルの仮登録者10人のメールアドレスや一部のハッシュ化されたパスワード、指導者・審判の登録番号などが流出しました。正式登録者約4200人のメールアドレスやハッシュ化されたパスワードについても流出の可能性があります。\n\nクレジットカード情報は含まれておらず、二次被害は確認されていません。協会は対象サーバーを停止し、メディアチャンネルの再開時には利用者にパスワードの再設定を求める予定です。",
-          "publishedAt": "2026-12-23T20:24:00+09:00",
-          "topics": [
-            "soccer",
-            "tech"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "日本サッカー協会",
-              "url": "https://www.jfa.jp/news/00037203/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15423672.html"
-            }
-          ],
-          "id": "2026-12-23-2104-08"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-23-2007",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-23T20:07:58+09:00",
-      "markets": "",
-      "highlight": "「プリコネR」、24日正午ごろの再開を予定　補償でジュエル計1万7070個",
-      "articles": [
-        {
-          "title": "「プリコネR」、24日正午ごろの再開を予定　補償でジュエル計1万7070個",
-          "summary": "Cygamesは23日、運営を停止しているRPG「プリンセスコネクト！Re:Dive」のサービスを24日正午ごろに再開する予定だと発表し、利用者への補償内容を明らかにしました。12月7日から続く緊急メンテナンスでは、サーバー環境のAWSへの移行が進められています。\n\n長期停止へのお詫びとしてジュエル5000個、期間中の報酬の補償として1万2070個などを配布する予定です。対象となるのは停止前にゲームを始め、2027年2月28日までにログインした利用者です。さらに1月7日まで、対象ガチャを最大140連無料で引けるキャンペーンも予定しています。",
-          "publishedAt": "2026-12-23T18:31:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AUTOMATON",
-              "url": "https://automaton-media.com/articles/newsjp/20261223-486706/"
-            },
-            {
-              "name": "4Gamer",
-              "url": "https://www.4gamer.net/games/387/G038749/20261223030/"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612230053/"
-            }
-          ],
-          "id": "2026-12-23-2007-01"
-        },
-        {
-          "title": "スマホゲーム「銀魂 すまほ ばとるくろにくる」、来年2月24日にサービス終了へ",
-          "summary": "セガは23日、スマートフォン向けRPG「銀魂 すまほ ばとるくろにくる」のサービスを2027年2月24日正午に終了すると発表しました。2026年2月4日の配信開始から約1年で終了することになります。今後も利用者に満足してもらえるサービスを提供することが難しいと判断したと説明しています。\n\n有料商品の新規購入は23日正午に停止されました。未使用の有償通貨「銀晶」の払い戻しはサービス終了時から受け付ける予定で、具体的な手続きは後日発表します。",
-          "publishedAt": "2026-12-23T18:13:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "銀魂 すまほ ばとるくろにくる公式",
-              "url": "https://gintama-battle.jp/news/?p=126"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437143"
-            }
-          ],
-          "id": "2026-12-23-2007-02"
-        },
-        {
-          "title": "米FCC、テレコム・イタリアの海底ケーブル事業売却を承認　2027年1～3月期に完了見込み",
-          "summary": "米連邦通信委員会（FCC）は、イタリアの通信大手テレコム・イタリア（TIM）が海底通信ケーブル事業を手がける子会社Sparkleを売却することを承認しました。23日に公開された書類で明らかになったとロイターなどが報じました。買い手はイタリア経済財務省が主導し、通信会社Retelitも参加するBoost Bidcoです。\n\n承認には11月25日付の合意書に基づく条件の履行が求められます。TIMは2027年1～3月期中の取引完了を見込んでおり、今回の承認で必要な当局の許可がそろいました。",
-          "publishedAt": "2026-12-23T17:19:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AOL（ロイター）",
-              "url": "https://www.aol.com/articles/us-fcc-clears-sale-telecom-081443000.html"
-            },
-            {
-              "name": "Teleborsa",
-              "url": "https://www.teleborsa.it/News/2026/12/23/tim-via-libera-usa-alla-vendita-di-sparkle-a-mef-e-retelit-closing-possibile-gia-a-inizio-2027-59.html"
-            },
-            {
-              "name": "TIM",
-              "url": "https://www.gruppotim.it/it/archivio-stampa/corporate/2026/CS-TIM-waiver-Sparkle-17-dicembre.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/TIM_sede_di_Via_di_Val_Cannuta%2C_182%2C_Roma_%282026%29.jpg",
-          "imageCredit": {
-            "author": "FrancescoDeChiara",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TIM_sede_di_Via_di_Val_Cannuta,_182,_Roma_(2026).jpg",
-            "caption": "資料写真：TIMローマ本社（2026年10月、改変なし）"
-          },
-          "id": "2026-12-23-2007-03"
         }
       ]
     },
