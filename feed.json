@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:00:00+09:00",
+  "updatedAt": "2026-12-27T21:00:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,105 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-2100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T21:00:21+09:00",
+      "markets": "",
+      "highlight": "宮崎県知事選、東国原英夫氏の当選確実　16年ぶりに返り咲きへ",
+      "articles": [
+        {
+          "id": "2026-12-27-2100-01",
+          "title": "宮崎県知事選、東国原英夫氏の当選確実　16年ぶりに返り咲きへ",
+          "summary": "任期満了に伴う宮崎県知事選は27日に投開票が行われ、MRTなどは元知事の東国原英夫氏（69）の当選が確実になったと報じました。5期目を目指した現職の河野俊嗣氏（62）との事実上の一騎打ちでした。東国原氏は2007年から2011年まで知事を1期務め、2022年の知事選では河野氏に敗れていました。\n\n東国原氏は農業や観光、製造業を軸に県の経済規模を10年で倍増させると訴え、河野氏は県民所得の倍増を掲げていました。新たな任期は2027年1月21日からで、東国原氏が当選すれば16年ぶりの知事復帰となります。",
+          "publishedAt": "2026-12-27T20:00:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "MRT宮崎放送",
+              "url": "https://newsdig.tbs.co.jp/articles/mrt/3187379?display=1"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15442869.html"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1179889"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hideo_Higashikokubaru_2007_1216.jpg",
+          "imageCredit": {
+            "author": "Sanjo",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hideo_Higashikokubaru_2007_1216.jpg",
+            "caption": "東国原英夫氏（2007年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-2100-02",
+          "title": "北海道岩内町の火災、4人の遺体発見　1人の安否なお不明",
+          "summary": "北海道岩内町で27日未明に住宅などが焼けた火災で、警察は新たに2人の遺体を発見し、発見された遺体は計4人となりました。火元とみられる住宅にいた家族6人のうち、1人は搬送され、命に別条はないと報じられています。\n\n残る1人の安否が分かっていません。火災では住宅など5棟が全焼し、1棟が一部焼損しました。警察は遺体の身元の確認を進めるとともに、火災の原因を調べています。",
+          "publishedAt": "2026-12-27T19:44:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1179887"
+            },
+            {
+              "name": "HBC北海道放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3187361?display=1"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15441075.html"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-2100-03",
+          "title": "全日本フィギュア、三浦佳生が男子初優勝　合計294.39点",
+          "summary": "大阪府門真市で開催された全日本フィギュアスケート選手権は27日、男子フリーが行われ、三浦佳生（明治大学）が合計294.39点で初優勝しました。25日のショートプログラムを104.37点で首位通過し、フリーも190.02点でトップとなりました。\n\n2位は中田璃士の286.22点、3位は佐藤駿の267.64点でした。三浦は今季のグランプリシリーズ中国杯で優勝し、グランプリファイナルでは5位に入っていました。三浦は2027年3月にフィンランドで行われる世界選手権の代表に内定したとスポニチが報じました。",
+          "publishedAt": "2026-12-27T20:54:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "日本スケート連盟（公式結果）",
+              "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/CAT001RS.htm"
+            },
+            {
+              "name": "スポニチ",
+              "url": "https://www.sponichi.co.jp/sports/news/2026/12/27/kiji/20261227s00079000355000c.html"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/sports/figure/news/202612250001980.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Kao_Miura_2024_Worlds_Short_Program_8.jpg",
+          "imageCredit": {
+            "author": "FloweringDagwood",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kao_Miura_2024_Worlds_Short_Program_8.jpg",
+            "caption": "三浦佳生選手（2024年世界選手権の資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-27-2000",
       "edition": "update",
@@ -4879,88 +4978,6 @@
           ],
           "importance": 2,
           "id": "2026-12-24-2105-05"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-2008",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T20:08:48+09:00",
-      "markets": "",
-      "highlight": "ハッブル宇宙望遠鏡、恒星の磁場に吸い込まれる系外惑星の大気を観測",
-      "articles": [
-        {
-          "title": "ハッブル宇宙望遠鏡、恒星の磁場に吸い込まれる系外惑星の大気を観測",
-          "summary": "NASAは24日、ハッブル宇宙望遠鏡の観測から、恒星の磁場が近くを公転する惑星の大気を引き寄せているとみられる現象を初めて確認したと発表しました。対象は地球から約140光年離れた海王星ほどの大きさの惑星「DS Tucanae A b」で、約8日で恒星を一周します。研究チームは紫外線の観測で、秒速100～400キロメートルで恒星へ向かう水素ガスを検出しました。\n\n観測データとモデルを比較した結果、惑星から流出したガスが恒星の磁場に捕捉された可能性が高いとしています。研究結果は学術誌「Nature Astronomy」に掲載され、チームはほかの惑星系でも同様の現象が起きるかを調べる計画です。",
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
-            },
-            {
-              "name": "研究論文（arXiv）",
-              "url": "https://arxiv.org/abs/2612.37208"
-            }
-          ],
-          "publishedAt": "2026-12-24T19:00:00+09:00",
-          "topics": [
-            "space",
-            "science"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hubble_2009_close-up_2.jpg",
-          "imageCredit": {
-            "author": "NASA",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg",
-            "caption": "資料写真：スペースシャトル・アトランティスから撮影されたハッブル宇宙望遠鏡（2009年、改変なし）"
-          },
-          "id": "2026-12-24-2008-01"
-        },
-        {
-          "title": "日東電工、シャープ久居工場の取得完了　半導体用薄型基板の量産拠点に",
-          "summary": "日東電工は24日、シャープが三重県津市に保有していた久居工場の土地と建物などの取得を完了したと発表しました。取得額は222億円で、製品開発や設備などを含め、2026年度に約420億円の投資を決定しています。\n\n同工場を半導体チップを搭載する薄型基板の生産拠点とし、2027年度下期から設備を順次稼働させる計画です。2029年度の量産開始を目指しており、まずは放熱スペースの確保が課題となる高性能スマートフォン向けに事業化を進めます。",
-          "sources": [
-            {
-              "name": "マイナビニュース TECH+",
-              "url": "https://news.mynavi.jp/techplus/article/20261224-5596101/"
-            },
-            {
-              "name": "ロイター（ニューズウィーク日本版）",
-              "url": "https://www.newsweekjapan.jp/articles/-/339884"
-            }
-          ],
-          "publishedAt": "2026-12-24T18:14:28+09:00",
-          "topics": [
-            "semiconductors"
-          ],
-          "importance": 2,
-          "id": "2026-12-24-2008-02"
-        },
-        {
-          "title": "「シャドバWB」、第11弾カードパックを配信　新カード78種を追加",
-          "summary": "Cygamesは24日、対戦型デジタルカードゲーム「Shadowverse: Worlds Beyond」に第11弾カードパック「トゥインクル・スノーフェスタ ～不思議で素敵な贈り物～」を追加しました。新パックには78種類のカードと2種類のエクスチェンジチケットが収録され、来年1月末のメンテナンスまではクリスマス限定のチケットも登場します。\n\n配信記念のミッションは、期間内の初回ログインから3日間にわたって追加され、すべて達成すると新パックのチケットを計10枚受け取れます。また、ロイヤルとネメシスの2種類のデッキから1つを選んで無料で獲得できるキャンペーンも始まりました。",
-          "sources": [
-            {
-              "name": "Cygames（Steam公式告知）",
-              "url": "https://store.steampowered.com/news/app/2584990/view/1852363463758764"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612240067/"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437203"
-            }
-          ],
-          "publishedAt": "2026-12-24T18:02:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "id": "2026-12-24-2008-03"
         }
       ]
     },
