@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T02:03:05+09:00",
+  "updatedAt": "2026-12-28T03:00:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,100 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-0300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T03:00:28+09:00",
+      "markets": "",
+      "highlight": "宮崎県知事選の開票結果確定　東国原氏が31万票超、現職に12万票差",
+      "articles": [
+        {
+          "id": "2026-12-28-0300-01",
+          "title": "宮崎県知事選の開票結果確定　東国原氏が31万票超、現職に12万票差",
+          "summary": "宮崎県知事選で27日夜に開票が終了し、元知事の東国原英夫氏が31万2870票を獲得して当選しました。5期目を目指した現職の河野俊嗣氏は19万2400票、右松隆央氏は9759票で、東国原氏は河野氏に12万470票の差をつけました。投票率は60.52%で、前回の56.69%を上回りました。\n\n東国原氏は県内26市町村のうち19市町村で得票が最多となり、宮崎市、都城市、延岡市などでも河野氏を上回りました。2027年1月21日から新たな任期に入り、16年ぶりに知事に復帰します。",
+          "sources": [
+            {
+              "name": "MRT宮崎放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3187403?display=1"
+            },
+            {
+              "name": "宮崎県選挙管理委員会",
+              "url": "https://www.pref.miyazaki.lg.jp/documents/113304/113304_20261228003234-1.pdf"
+            },
+            {
+              "name": "FNN（テレビ宮崎）",
+              "url": "https://www.fnn.jp/articles/-/1179919"
+            }
+          ],
+          "publishedAt": "2026-12-27T23:15:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hideo_Higashikokubaru_2007_1216.jpg",
+          "imageCredit": {
+            "author": "Sanjo",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hideo_Higashikokubaru_2007_1216.jpg",
+            "caption": "東国原英夫氏（2007年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0300-02",
+          "title": "チェルシー、コベントリーに3-1で勝利　ジョアン・ペドロが先発復帰戦で3得点",
+          "summary": "サッカーのイングランド・プレミアリーグで27日、チェルシーが敵地でコベントリー・シティを3-1で破りました。負傷から復帰し10月以来の先発出場となったブラジル出身のFWジョアン・ペドロが、前半7分、後半56分と62分に得点してハットトリックを達成しました。ペドロはその後、負傷で治療を受け交代しました。\n\nフランク・ランパード監督の率いるコベントリーは76分に1点を返しましたが、追い上げは及びませんでした。チェルシーは暫定8位に浮上し、コベントリーは16位となりました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/joao-pedro-treble-lampard-suffers-unhappy-chelsea-reunion-2026-12-27/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
+            }
+          ],
+          "publishedAt": "2026-12-28T00:55:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ricoh_Arena_-_geograph.org.uk_-_901396.jpg",
+          "imageCredit": {
+            "author": "Julieanne Savage",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ricoh_Arena_-_geograph.org.uk_-_901396.jpg",
+            "caption": "試合会場のコベントリー・ビルディング・ソサエティ・アリーナ（2008年の資料写真、旧称リコー・アリーナ）"
+          }
+        },
+        {
+          "id": "2026-12-28-0300-03",
+          "title": "『Monument Valley 3』PC版をEpic Games Storeが無料配布　29日午前1時まで",
+          "summary": "Epic Games Storeは28日午前1時（日本時間）から、パズルアドベンチャーゲーム『Monument Valley 3』のWindows版を24時間限定で無料配布しています。年末年始のホリデーセールにおける日替わり無料配布の第12弾です。期間中にアカウントのライブラリに追加すると、配布終了後もプレイできます。\n\n本作はustwo gamesが開発したシリーズ第3作で、視点や建築物を変化させながら謎を解くゲームです。日本語のテキストにも対応し、無料の拡張コンテンツ「生命の庭」も利用できます。",
+          "sources": [
+            {
+              "name": "Epic Games Store",
+              "url": "https://store.epicgames.com/p/monument-valley-3-e8f642"
+            },
+            {
+              "name": "Game*Spark",
+              "url": "https://www.gamespark.jp/article/2026/12/28/176589.html"
+            }
+          ],
+          "publishedAt": "2026-12-28T01:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-28-0203",
       "edition": "update",
