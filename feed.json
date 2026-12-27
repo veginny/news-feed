@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:06:43+09:00",
+  "updatedAt": "2026-12-27T23:00:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,142 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-2300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T23:00:28+09:00",
+      "markets": "",
+      "highlight": "フィギュア指導者のタチアナ・タラソワさん死去　浅田真央さんらを指導",
+      "articles": [
+        {
+          "id": "2026-12-27-2300-01",
+          "title": "ISSの冷却装置修理、固着部品の取り外しに成功　2回目の船外活動で前進",
+          "summary": "国際宇宙ステーション（ISS）の故障した外部冷却装置を修理するため、NASAのアニル・メノン飛行士とカナダ宇宙庁のジョシュア・クトリック飛行士は27日、2回目の船外活動を始めました。BBCはNASAの中継を基に、24日の作業で外せなかった固着部品の取り外しに成功したと報じました。\n\n故障したポンプに接続されている残りの配管を外し、予備のポンプへの交換を進める計画です。ISSでは21日から外部冷却系統の一つが停止していますが、もう一つの系統が稼働しており、NASAは施設が安定した状態にあると説明しています。現時点ではポンプ交換と冷却機能の復旧は完了していません。",
+          "publishedAt": "2026-12-27T22:17:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "storyId": "iss-cooling-system-repair",
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/live/cm36600nk301t"
+            },
+            {
+              "name": "NASA（船外活動の公式発表）",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
+            }
+          ],
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-kutryk-useva-102-122726c.jpg",
+          "imageCredit": {
+            "author": "NASA+",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
+            "caption": "12月24日の初回船外活動中のジョシュア・クトリック飛行士"
+          }
+        },
+        {
+          "id": "2026-12-27-2300-02",
+          "title": "フィギュア指導者のタチアナ・タラソワさん死去　浅田真央さんらを指導",
+          "summary": "ロシア・フィギュアスケート連盟は27日、コーチのタチアナ・タラソワさんが病気のため亡くなったと発表しました。79歳でした。現役時代はペアの選手で、けがで18歳で引退した後、指導者に転身しました。\n\n長野五輪のイリヤ・クーリック選手やソルトレークシティー五輪のアレクセイ・ヤグディン選手らを金メダルに導いたほか、日本の荒川静香さん、浅田真央さんの指導にも携わりました。2008年には世界フィギュアスケートの殿堂入りを果たしており、ロシア連盟が追悼の意を表しました。",
+          "publishedAt": "2026-12-27T21:18:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "インターファクス通信",
+              "url": "https://m.interfax.ru/1139213"
+            },
+            {
+              "name": "スポニチ",
+              "url": "https://www.sponichi.co.jp/sports/news/2026/12/27/kiji/20261227s00079000388000c.html"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15443246.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mao_Asada_with_Tatiana_Tarasova_and_Shanetta_Folle_kiss_%26_cry_2008-2009_GPF.jpg",
+          "imageCredit": {
+            "author": "David W. Carmichael",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Asada_with_Tatiana_Tarasova_and_Shanetta_Folle_kiss_%26_cry_2008-2009_GPF.jpg",
+            "caption": "2008年グランプリファイナルで浅田真央選手とタラソワコーチら（資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-2300-03",
+          "title": "イスラエル中銀のヤロン総裁が辞任表明　後任任命まで最長3月末在任へ",
+          "summary": "イスラエル銀行のアミール・ヤロン総裁は27日、ガディ・アイゼンコット首相宛ての書簡で辞任する意向を明らかにしました。政府が後任を任命するまで、必要に応じて2027年3月末まで職務を続けるとしています。ヤロン氏は2018年12月から8年間、中央銀行を率いてきました。\n\n書簡では、新型コロナウイルスの流行や地域紛争、インフレなどへの政策対応を振り返りました。現在の政策金利は3.25%で、ヤロン氏は中央銀行の独立性を守ることが国の利益だと強調しました。",
+          "publishedAt": "2026-12-27T22:05:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/"
+            },
+            {
+              "name": "イスラエル銀行総裁の書簡（Calcalist掲載）",
+              "url": "https://z.calcalist.co.il/assets/pickerul/6be333a1-4d12-4d96-b7cd-db7dd656e786.pdf"
+            },
+            {
+              "name": "タイムズ・オブ・インディア",
+              "url": "https://timesofindia.indiatimes.com/world/middle-east/israels-central-bank-governor-amir-yaron-announces-resignation-to-stay-on-until-march-2027/articleshow/137083292.cms"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bank_of_Israel.jpg",
+          "imageCredit": {
+            "author": "אורי פרקש",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Israel.jpg",
+            "caption": "エルサレムのイスラエル銀行（2023年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-2300-04",
+          "title": "世界フィギュアの日本代表発表　三浦佳生、中井亜美、島田麻央らが選出",
+          "summary": "日本スケート連盟は27日、2027年3月にフィンランドのタンペレで行われる世界フィギュアスケート選手権の代表を発表しました。男子シングルは三浦佳生、中田璃士、佐藤駿の3選手、女子シングルは中井亜美、島田麻央、住吉りをんの3選手が選出されました。\n\nペアは長岡柚奈・森口澄士組、アイスダンスは紀平梨花・西山真瑚組が代表に入りました。紀平・西山組には出場に必要な最低技術点の取得が条件となります。連盟は同時に四大陸選手権の代表も発表し、友野一希、千葉百音、青木祐奈らが選ばれました。",
+          "publishedAt": "2026-12-27T22:24:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "日本スケート連盟",
+              "url": "https://www.skatingjapan.or.jp/figure/news/detail.php?id=319"
+            },
+            {
+              "name": "スポニチ",
+              "url": "https://www.sponichi.co.jp/sports/news/2026/12/27/kiji/20261227s00079000398000c.html"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15443385.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ami_Nakai_following_her_short_program_at_the_2024%E2%80%9325_Grand_Prix_Final.jpg",
+          "imageCredit": {
+            "author": "Phantom Kabocha",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ami_Nakai_following_her_short_program_at_the_2024%E2%80%9325_Grand_Prix_Final.jpg",
+            "caption": "中井亜美選手（2024年グランプリファイナルの資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-27-2206",
       "edition": "update",
@@ -5038,6 +5174,21 @@
   ],
   "stories": [
     {
+      "id": "iss-cooling-system-repair",
+      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
+      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日の2回目の船外活動では24日に外せなかった固着部品を取り外しました。故障ポンプの交換と冷却系統の復旧に向け、作業が続いています。",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+      "imageCredit": {
+        "author": "NASA+",
+        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
+      },
+      "articleCount": 3,
+      "updatedAt": "2026-12-27T22:17:00+09:00"
+    },
+    {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日はANA・JALの欠航204便が約2万4000人に影響し、27日も北海道で鉄道運休が続きました。山陰地方では雪のピークが過ぎて一部の鉄道が順次再開したものの、浜坂―鳥取間などでは運転見合わせが続いています。",
@@ -5058,21 +5209,6 @@
       "summary": "デジタル庁が運用する電子申請システムなどで約30万人分の個人情報が流出した可能性が判明しました。電子申請サービスの一部は停止しており、調査と対象者への通知を進めながら2027年1月の早期復旧を目指しています。",
       "articleCount": 1,
       "updatedAt": "2026-12-25T14:03:00+09:00"
-    },
-    {
-      "id": "iss-cooling-system-repair",
-      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
-      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。24日の初回船外活動では部品の固着でポンプ交換に至らず、NASAは次回の船外活動を27日以降に延期しました。地上チームは取り外し方法を検討しており、必要に応じて3回目の船外活動も実施する方針です。",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
-      "imageCredit": {
-        "author": "NASA+",
-        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
-      },
-      "articleCount": 2,
-      "updatedAt": "2026-12-25T08:53:00+09:00"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
