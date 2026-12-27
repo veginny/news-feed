@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T16:05:47+09:00",
+  "updatedAt": "2026-12-27T17:05:05+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,96 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-1705",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T17:05:05+09:00",
+      "markets": "",
+      "highlight": "有馬記念、クロワデュノールが優勝　C・デムーロ騎手は2連覇",
+      "articles": [
+        {
+          "id": "2026-12-27-1705-01",
+          "title": "有馬記念、クロワデュノールが優勝　C・デムーロ騎手は2連覇",
+          "summary": "中央競馬の第71回有馬記念（G1）が27日、中山競馬場の芝2500メートルで行われ、クリスチャン・デムーロ騎手が騎乗するクロワデュノールが優勝しました。最後の直線で抜け出し、G1で通算5勝目を挙げました。\n\n昨年の日本ダービーを制した同馬は今年の大阪杯と天皇賞（春）にも勝利しています。2着はバステール、3着はダノンデサイルで、デムーロ騎手は昨年のミュージアムマイルに続く有馬記念連覇となりました。",
+          "publishedAt": "2026-12-27T15:45:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179718"
+            },
+            {
+              "name": "netkeiba（スポニチ）",
+              "url": "https://news.netkeiba.com/?no=353699&pid=news_view"
+            },
+            {
+              "name": "47NEWS（共同通信）",
+              "url": "https://www.47news.jp/15442131.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Cristian_Demuro_2025_at_Tokyo_Racecourse.jpg",
+          "imageCredit": {
+            "author": "nakashi",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristian_Demuro_2025_at_Tokyo_Racecourse.jpg",
+            "caption": "クリスチャン・デムーロ騎手（2025年、東京競馬場での資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-1705-02",
+          "title": "全日本フィギュア、紀平・西山組がアイスダンス初優勝　紀平は女子初の2種目制覇",
+          "summary": "フィギュアスケート全日本選手権のアイスダンスで27日、紀平梨花・西山真瑚組が合計172.59点を記録して初優勝しました。結成2季目の2人は26日のリズムダンスで首位に立ち、27日のフリーダンスでも102.96点を挙げました。\n\n女子シングルで全日本2連覇の経験がある紀平は、女子選手として初めてシングルとアイスダンスの両種目で全日本の頂点に立ちました。2位は吉田唄菜・森田真沙也組、3位は櫛田育良・島田高志郎組で、本田真凜・宇野昌磨組は4位でした。",
+          "publishedAt": "2026-12-27T15:39:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "47NEWS（共同通信）",
+              "url": "https://www.47news.jp/15442183.html"
+            },
+            {
+              "name": "THE DIGEST",
+              "url": "https://thedigestweb.com/topics_detail13/id=124514"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Rika_KIHIRA-GPFrance_2018-Ladies_FS-IMG_0561.jpeg",
+          "imageCredit": {
+            "author": "Rama",
+            "license": "CC BY-SA 3.0 France",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rika_KIHIRA-GPFrance_2018-Ladies_FS-IMG_0561.jpeg",
+            "caption": "女子シングル時代の紀平梨花選手（2018年フランス杯の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-1705-03",
+          "title": "宮城・柴田町の給食で22人食中毒　ノロウイルス検出、施設を2日間営業停止",
+          "summary": "宮城県は27日、柴田町の事業所の給食施設で食事をした30代から90代の男女22人がノロウイルスによる食中毒を発症したと発表しました。23日の昼食後に嘔吐や下痢などの症状を訴え、患者や調理従事者の便からノロウイルスが検出されました。\n\n仙南保健所はシダックスフードサービスが調理を受託する給食施設を27日から2日間の営業停止処分としました。重症者はおらず、全員が快方に向かっているということです。県は十分な加熱や調理器具の洗浄・消毒を徹底するよう呼びかけています。",
+          "publishedAt": "2026-12-27T16:09:00+09:00",
+          "topics": [
+            "health"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179722"
+            },
+            {
+              "name": "河北新報",
+              "url": "https://kahoku.news/articles/JY77X2N47GKHN.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-1605",
       "edition": "update",
@@ -4923,162 +5013,6 @@
             "software"
           ],
           "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-1703",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T17:03:13+09:00",
-      "markets": "",
-      "highlight": "沖縄振興予算、2027年度は3178億円　前年度から531億円増",
-      "articles": [
-        {
-          "id": "2026-12-24-1703-01",
-          "title": "沖縄振興予算、2027年度は3178億円　前年度から531億円増",
-          "summary": "高市早苗首相は24日の沖縄政策協議会で、2027年度の沖縄振興予算に3178億円を確保したと沖縄県の古謝玄太知事に伝えました。2026年度当初予算の2647億円を531億円上回り、当初予算で3100億円台となるのは10年ぶりです。子どもの貧困対策や医療・バイオ産業の集積に向けた支援などを盛り込みます。\n\nまた、首相は同日の別の会合で、米軍普天間飛行場の返還期日を明確にするため米国政府との協議を始めたと説明しました。古謝知事は予算について謝意を示しました。",
-          "sources": [
-            {
-              "name": "琉球新報",
-              "url": "https://ryukyushimpo.jp/news/entry-5650650.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122400792&g=pol"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1178146"
-            }
-          ],
-          "publishedAt": "2026-12-24T15:36:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-24-1703-02",
-          "title": "メルカリモバイル、2027年6月末で終了　新規申し込みも停止",
-          "summary": "メルカリは24日、携帯電話通信サービス「メルカリモバイル」を2027年6月30日で終了すると発表しました。24日16時に新規申し込みの受け付けを打ち切りました。2025年3月に提供を始めたサービスで、データ通信量の売買などメルカリと連携した仕組みを設けていました。\n\n同社は市場環境の変化や利用状況を踏まえて終了を決めたと説明しています。利用者には2027年5月末までの他社への乗り換えを推奨し、サービス終了までの解約・転出手数料は免除するとしています。",
-          "sources": [
-            {
-              "name": "メルカリモバイル（公式）",
-              "url": "https://mobile.mercari.com/notice"
-            },
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2167769.html"
-            }
-          ],
-          "publishedAt": "2026-12-24T16:43:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-24-1703-03",
-          "title": "アップル子会社とマイクロソフト、気象予報の国内許可を取得　気象庁の指導受け",
-          "summary": "気象庁は24日、米アップルの子会社iTunesと米マイクロソフトが、日本で気象予報業務を行う許可を取得したと明らかにしました。両社がアプリなどで提供していた予報について、気象庁は無許可の予報業務に当たるとして指導していました。許可事業者の一覧には、マイクロソフトが第257号、iTunesが第258号として登録されています。\n\n気象庁によると、マイクロソフトは制度が設けられた1952年以降、外国法人として初の取得となります。同庁は無許可の予報が疑われる他の企業にも指導を行い、監視を強化しています。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15427582.html"
-            },
-            {
-              "name": "気象庁",
-              "url": "https://www.jma.go.jp/jma/kishou/minkan/minkan.html"
-            }
-          ],
-          "publishedAt": "2026-12-24T14:18:00+09:00",
-          "topics": [
-            "tech",
-            "science"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/JMA_Toranomon_office_2020-11-24.jpg",
-          "imageCredit": {
-            "author": "Europeans1145",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg",
-            "caption": "資料写真：気象庁の虎ノ門庁舎（2020年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-24-1703-04",
-          "title": "総務省、NTTドコモに厳重注意　11月の5G通信障害3件で行政指導",
-          "summary": "総務省は24日、NTTドコモが11月に起こした5G SA方式の通信障害3件について、再発防止を求める文書で行政指導しました。11月5日の障害は約159万人、11日は約170万人、16日は約166万人にそれぞれ影響したと推計されています。通話やデータ通信などを利用できない、または利用しづらい状況が生じました。\n\nドコモは16日までに重大事故の報告書を総務省へ提出しました。総務省は携帯電話が社会の重要な通信基盤であることから、再発防止策を確実に実施するよう求めています。",
-          "sources": [
-            {
-              "name": "総務省",
-              "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban05_02000411.html"
-            },
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15428029.html"
-            },
-            {
-              "name": "NTTドコモ",
-              "url": "https://www.docomo.ne.jp/info/news_release/2026/12/17_00.html"
-            }
-          ],
-          "publishedAt": "2026-12-24T16:36:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-24-1703-05",
-          "title": "富山市の職員21人を書類送検　国勢調査の人口水増し、統計法違反容疑",
-          "summary": "富山市の藤井市長は24日の記者会見で、2025年の国勢調査を巡る人口水増し問題で、当時の企画調整課長ら職員21人が富山地検に書類送検されたと明らかにしました。県警は統計法違反の疑いで捜査しており、人口が2000人以上水増しされたとされています。\n\n総務省は市職員を氏名不詳のまま刑事告発していました。県警は10月に市役所を家宅捜索し、関係書類を押収して捜査を進めていました。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15428047.html"
-            },
-            {
-              "name": "チューリップテレビ（JNN）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3182030?display=1"
-            }
-          ],
-          "publishedAt": "2026-12-24T16:40:00+09:00",
-          "topics": [
-            "society",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Toyama_city_office.JPG",
-          "imageCredit": {
-            "author": "RESPITE",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyama_city_office.JPG",
-            "caption": "資料写真：富山市役所（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-24-1703-06",
-          "title": "名古屋の1億2000万円強盗事件、23歳の男を逮捕　車両法違反容疑",
-          "summary": "名古屋市東区で23日に現金約1億2000万円が奪われた強盗致傷事件に関連し、愛知県警が23歳の男を道路運送車両法違反の疑いで逮捕したことが24日、分かりました。男は盗難車を不正なナンバープレートで運転した疑いが持たれています。\n\n県警は同市内で22日に発生した別の強盗事件との関連も調べています。今回逮捕した男が強盗事件について事情を知っているとみて、捜査を進めています。",
-          "sources": [
-            {
-              "name": "CBCテレビ（JNN）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3181276?display=1"
-            },
-            {
-              "name": "東海テレビ（FNN）",
-              "url": "https://www.fnn.jp/articles/-/1178050"
-            }
-          ],
-          "publishedAt": "2026-12-24T14:40:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2
         }
       ]
     },
