@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:00:28+09:00",
+  "updatedAt": "2026-12-28T04:03:48+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,49 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-0403",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T04:03:48+09:00",
+      "markets": "",
+      "highlight": "ISSの2回目の船外活動終了　予備ポンプの設置と電気系統の試験に成功",
+      "articles": [
+        {
+          "id": "2026-12-28-0403-01",
+          "title": "ISSの2回目の船外活動終了　予備ポンプの設置と電気系統の試験に成功",
+          "summary": "米航空宇宙局（NASA）とカナダ宇宙庁の宇宙飛行士2人は、日本時間28日午前3時23分、国際宇宙ステーション（ISS）の冷却装置を修理する2回目の船外活動を6時間9分で終えました。故障したポンプの取り外しに続いて予備ポンプを固定し、5本の電気ケーブルの接続を完了しました。地上管制チームは予備ポンプのモーターを短時間動かす試験に成功しました。\n\nただし、冷却系統の復旧に必要な4本の配管の接続は残っています。NASAは早ければ29日に3回目の船外活動を実施し、配管の接続や故障したポンプの恒久的な保管を行う計画です。",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/live/cm36600nk301t?post=asset:aca8e42f-d622-47d0-b39e-44d4453ea59f"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/live/cm36600nk301t?post=asset:3a8dceb4-6290-4e6d-86b2-d257e34bc2dc"
+            }
+          ],
+          "publishedAt": "2026-12-28T03:33:45+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "storyId": "iss-cooling-system-repair",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg",
+          "imageCredit": {
+            "author": "NASA+",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
+            "caption": "故障したポンプを仮置きした後、ロボットアームに乗るアニル・メノン飛行士"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-0300",
       "edition": "update",
@@ -4894,70 +4937,6 @@
       ]
     },
     {
-      "id": "2026-12-25-0300",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T03:00:33+09:00",
-      "markets": "",
-      "highlight": "ウクライナとロシア両首脳、クリスマス停戦はおおむね維持と説明　双方が違反も指摘",
-      "articles": [
-        {
-          "id": "2026-12-25-0300-01",
-          "title": "ウクライナとロシア両首脳、クリスマス停戦はおおむね維持と説明　双方が違反も指摘",
-          "summary": "ウクライナのゼレンスキー大統領とロシアのプーチン大統領は24日、米国の仲介で始まったクリスマス停戦について、おおむね維持されているとの認識をそれぞれ示しました。ゼレンスキー氏は大規模な空からの攻撃はなかった一方、一部では停戦違反で死傷者が出たと説明しました。プーチン氏も軽微な違反があったと述べています。\n\n両国はクリスマス、年末年始、正教会のクリスマスに合わせた3回の一時停戦に合意しています。ウクライナと欧州諸国は来年1月8日までの連続した停戦を求めていますが、ロシア側は現時点で追加の決定はないとしています。",
-          "sources": [
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
-            },
-            {
-              "name": "Sky News",
-              "url": "https://news.sky.com/story/ukraine-war-latest-russia-putin-nato-nuclear-belarus-12541713"
-            }
-          ],
-          "publishedAt": "2026-12-25T01:15:38+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Volodymyr_Zelensky_Official_portrait.jpg/960px-Volodymyr_Zelensky_Official_portrait.jpg",
-          "imageCredit": {
-            "author": "ウクライナ大統領府",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_Official_portrait.jpg",
-            "caption": "資料写真：ゼレンスキー大統領の公式肖像（2019年、縮小のみ）"
-          }
-        },
-        {
-          "id": "2026-12-25-0300-02",
-          "title": "競輪、25日も一部レースを順延・打ち切り　不正アクセスで運営への影響続く",
-          "summary": "競輪の運営に関わるJKAと全国競輪施行者協議会は24日夜、基幹システムへの不正アクセスを受け、25日の開催についても一部の順延や打ち切りを決定しました。松山、岸和田の開催を再び順延し、初日を迎える予定だった取手と平塚についても順延します。宇都宮、玉野、武雄は開催を打ち切ります。\n\n西武園、松阪、別府のミッドナイト競輪については、25日に開催可否を改めて発表する予定です。24日には全会場のレースが中止となっており、競輪公式サイトの登録会員情報が漏えいした可能性についても調査を続けています。",
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1178436"
-            },
-            {
-              "name": "netkeirin",
-              "url": "https://keirin.netkeiba.com/news/news_detail.html?id=50857"
-            },
-            {
-              "name": "東スポ競輪",
-              "url": "https://keirin.tokyo-sports.co.jp/articles/-/2330"
-            }
-          ],
-          "publishedAt": "2026-12-24T21:55:00+09:00",
-          "topics": [
-            "sports",
-            "software"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5162,7 +5141,7 @@
     {
       "id": "iss-cooling-system-repair",
       "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
-      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日に始まった2回目の船外活動では、固着部品と残りの配管を外し、故障したポンプ本体の取り外しに成功しました。予備ポンプの設置と冷却系統の復旧に向けて作業が続いています。",
+      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日から28日にかけての2回目の船外活動で故障したポンプの取り外しと予備ポンプの設置、電気系統の試験に成功しました。NASAは早ければ29日に3回目の船外活動を行い、残る配管の接続と故障したポンプの恒久的な保管を進める予定です。",
       "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
       "imageCredit": {
         "author": "NASA+",
@@ -5171,8 +5150,8 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 4,
-      "updatedAt": "2026-12-28T00:54:13+09:00"
+      "articleCount": 5,
+      "updatedAt": "2026-12-28T03:33:45+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
