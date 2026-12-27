@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:06:16+09:00",
+  "updatedAt": "2026-12-27T20:00:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,98 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-2000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T20:00:00+09:00",
+      "markets": "",
+      "highlight": "中国ホライゾン・ロボティクスとBYD、5年間の戦略提携　車載半導体・ロボットで協力",
+      "articles": [
+        {
+          "id": "2026-12-27-2000-01",
+          "title": "中国ホライゾン・ロボティクスとBYD、5年間の戦略提携　車載半導体・ロボットで協力",
+          "summary": "中国の自動車向け半導体・運転支援技術を手掛けるホライゾン・ロボティクスは27日、BYDと25日付で5年間の戦略提携に関する枠組み契約を結んだと香港証券取引所を通じて発表しました。運転支援、車内の情報システム、先端の車載半導体における協力を深め、ロボットなどのフィジカルAI分野にも連携を広げる方針です。両社は供給網の安定化や海外市場での協力も検討します。\n\nホライゾンは同日、BYD傘下の企業に約3億9000万香港ドルの新株を発行する計画も公表しました。併せて発行する新株予約権がすべて行使された場合、さらに約3億9000万香港ドルを調達する見込みで、いずれも株主の承認などが条件です。",
+          "publishedAt": "2026-12-27T19:08:00+09:00",
+          "topics": [
+            "mobility",
+            "semiconductors",
+            "ai"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ホライゾン・ロボティクス（香港証券取引所）",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/048/217.htm"
+            },
+            {
+              "name": "ホライゾン・ロボティクス（増資発表）",
+              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700037.pdf"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Horizon_Robotics_at_IC_Park_%2820251008105836%29.jpg",
+          "imageCredit": {
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horizon_Robotics_at_IC_Park_(20251008105836).jpg",
+            "caption": "北京のホライゾン・ロボティクスの拠点（2025年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-2000-02",
+          "title": "『勝利の女神：NIKKE』、新SSR「ドロシー：ゴッデス」を発表　新春イベントも開催へ",
+          "summary": "Level InfiniteとSHIFT UPは27日の新年特別番組で、『勝利の女神：NIKKE』に新SSRキャラクター「ドロシー：ゴッデス」を追加すると発表しました。声は斎藤千和さんが担当し、支援型のキャラクターとして登場します。\n\n新コスチューム「勝利の女神」も2027年1月1日から22日まで登場する予定です。12月31日のメンテナンス後から1月21日まで、ドロシーを中心としたフルボイスの新イベント「FAIRY TALE'S END」も開催されます。",
+          "publishedAt": "2026-12-27T19:11:03+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "電ファミニコゲーマー",
+              "url": "https://news.denfaminicogamer.jp/news/261227h"
+            },
+            {
+              "name": "ファミ通.com",
+              "url": "https://www.famitsu.com/article/202612/98737"
+            },
+            {
+              "name": "電撃オンライン",
+              "url": "https://dengekionline.com/article/202612/98730"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-2000-03",
+          "title": "『グランブルーファンタジー』と『シャングリラ・フロンティア』がコラボ　2027年7月に開催",
+          "summary": "Cygamesは27日に開催した「グラブルフェス2026」2日目の生放送で、『グランブルーファンタジー』とテレビアニメ『シャングリラ・フロンティア』のコラボイベントを2027年7月に開催すると発表しました。開催に先駆けて、内田雄馬さんが声を担当する主人公サンラクのイラストが公開されました。\n\n同アニメはVRゲームを舞台とする作品で、2027年1月10日には第3期の放送開始が予定されています。コラボの詳しい内容は今後、ゲームの公式サイトなどで発表される予定です。",
+          "publishedAt": "2026-12-27T18:03:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "ファミ通.com",
+              "url": "https://www.famitsu.com/article/202612/98729"
+            },
+            {
+              "name": "電撃オンライン",
+              "url": "https://dengekionline.com/article/202612/98728"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437282"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-1905",
       "edition": "update",
