@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T14:00:01+09:00",
+  "updatedAt": "2026-12-27T15:05:11+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-1505",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T15:05:11+09:00",
+      "markets": "",
+      "highlight": "カメルーンのコンサート会場で群衆事故　国営放送は9人死亡と報道",
+      "articles": [
+        {
+          "id": "2026-12-27-1505-01",
+          "title": "ヒズボラ、軍事部門トップの死亡を確認　イスラエルの攻撃を受け",
+          "summary": "レバノンのイスラム教シーア派組織ヒズボラは27日、軍事部門トップのアブイッサ氏がイスラエルの攻撃で死亡したと発表しました。イスラエル軍は同氏を攻撃したと発表していましたが、死亡したかどうかは当初確認できていませんでした。\n\nイスラエルのアイゼンコット首相が今月就任してから、ヒズボラの上級幹部が攻撃で死亡したのは初めてです。6月にイスラエルとレバノンが停戦で合意しましたが、ヒズボラは合意を受け入れておらず、イスラエル軍はレバノン南部の一部地域に駐留を続けています。",
+          "publishedAt": "2026-12-27T13:00:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/hezbollah-chief-killed-after-israeli-strike-near-beirut-in-lebanon-militant-group-says-13627768"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-1505-02",
+          "title": "カメルーンのコンサート会場で群衆事故　国営放送は9人死亡と報道",
+          "summary": "カメルーンの首都ヤウンデで日本時間27日、フランスのラッパー、ティアコラさんのコンサート会場の入り口に観客が殺到する事故が起きました。国営放送CRTVによると、市内の病院には若い女性9人の遺体が運ばれました。政府の担当閣僚は緊急会見で群衆事故が発生したことを認めましたが、死傷者数は正式に発表していません。\n\nティアコラさんはアフリカ各地を巡るツアーの途中で、事故の後、ステージに立ちませんでした。",
+          "publishedAt": "2026-12-27T13:58:00+09:00",
+          "topics": [
+            "disaster",
+            "culture"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "sources": [
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/nine-women-killed-crowd-crush-french-rappers-show-cameroon"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/cv5yye85lrrro"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-1505-03",
+          "title": "J2モンテディオ山形が横内監督との契約解除　後任に樹森大介氏",
+          "summary": "サッカーJ2のモンテディオ山形は27日、横内昭展監督との契約を解除し、樹森大介氏が新監督に就任すると発表しました。山形は今季前半戦を7勝2分け13敗の16位で終え、成績が低迷していました。\n\n樹森氏は今季10月まで水戸ホーリーホックを率いており、山形では来年2月の宮崎戦から指揮を執る予定です。樹森氏はチームの再建に向け、選手やスタッフと力を合わせて勝利を目指す考えを示しました。",
+          "publishedAt": "2026-12-27T13:59:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "FNNプライムオンライン",
+              "url": "https://www.fnn.jp/articles/-/1179707"
+            },
+            {
+              "name": "フットボールチャンネル",
+              "url": "https://www.footballchannel.jp/2026/12/27/post1064524/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/NDsoftstadium20090628.JPG",
+          "imageCredit": {
+            "author": "Waka77",
+            "license": "Public domain (PD-self)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDsoftstadium20090628.JPG",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:NDsoftstadium20090628.JPG#Licensing",
+            "caption": "モンテディオ山形のホームスタジアム（2009年撮影の資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-27-1400",
       "edition": "update",
@@ -5110,142 +5195,6 @@
             }
           ],
           "publishedAt": "2026-12-24T14:46:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-1405",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T14:05:05+09:00",
-      "markets": "",
-      "highlight": "ソフトバンク、次世代スターリンク衛星の活用でSpaceXと契約　圏外で高速通信と通話へ",
-      "articles": [
-        {
-          "id": "2026-12-24-1405-01",
-          "title": "ソフトバンク、次世代スターリンク衛星の活用でSpaceXと契約　圏外で高速通信と通話へ",
-          "summary": "ソフトバンクは24日、スマートフォンと衛星を直接つなぐ次世代の「Starlink Mobile V2」の利用に向け、米スペースXと契約したと発表しました。日本国内でV2の商用展開が始まり次第、高速データ通信を提供し、音声通話やIoT機器との直接通信にも順次対応する方針です。次世代衛星は従来世代の約20倍の通信処理能力を備えるとされていますが、実際の通信速度を保証するものではありません。\n\n同社は今年4月から第1世代の衛星を使う通信サービスを提供しており、現状はテキストメッセージや対応アプリの利用が中心です。V2を用いたサービスの開始時期や料金、利用条件は今のところ決まっていません。",
-          "sources": [
-            {
-              "name": "ソフトバンク",
-              "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/"
-            },
-            {
-              "name": "テクノエッジ",
-              "url": "https://www.techno-edge.net/article/2026/12/24/6139.html"
-            }
-          ],
-          "publishedAt": "2026-12-24T11:44:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/New_Softbank_heaquarters_in_Hamamatsucho.jpg",
-          "imageCredit": {
-            "author": "Syced",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Softbank_heaquarters_in_Hamamatsucho.jpg",
-            "caption": "ソフトバンク本社が入る東京ポートシティ竹芝（2023年、資料写真、無加工）"
-          }
-        },
-        {
-          "id": "2026-12-24-1405-02",
-          "title": "「プリコネR」、17日ぶりにサービス再開　iOSの一部ログイン不具合は更新で解消",
-          "summary": "Cygamesは24日正午、スマートフォンとPC向けのゲーム「プリンセスコネクト！Re:Dive」のサービスを再開しました。7日にサーバーへの不正アクセスの痕跡が見つかり緊急メンテナンスに入ったため、およそ17日間利用できない状態が続いていました。\n\n再開に合わせて最大140回の無料ガチャや、対象キャラクターと交換できる記念チケットを配布するキャンペーンが始まりました。一方、一部のiOS利用者でタイトル画面から先に進めない不具合が確認されており、運営はApp Storeから最新版に更新すれば解消すると案内しています。",
-          "sources": [
-            {
-              "name": "プリンセスコネクト！Re:Dive公式",
-              "url": "https://priconne-redive.jp/news/16141738/"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612240022/"
-            },
-            {
-              "name": "プリンセスコネクト！Re:Dive公式・不具合情報",
-              "url": "https://priconne-redive.jp/news/30546996/"
-            }
-          ],
-          "publishedAt": "2026-12-24T12:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-24-1405-03",
-          "title": "ルネサスとアトム、人型ロボット向け半導体開発で協業　製造現場での試験導入も検討",
-          "summary": "ルネサスエレクトロニクスと国産ヒューマノイド開発企業のアトムは24日、人型ロボット向けの半導体開発と製造現場への導入を検討する基本合意書を締結したと発表しました。ロボットのAI処理やモーター制御、センサーなどに関わる半導体の開発・最適化を進める計画です。\n\nまた、アトムのロボットをルネサスの半導体工場で部材搬送や設備点検に活用できるか検証します。安全性や電力効率、量産に必要な品質と供給体制などを評価し、段階的な実用化を判断する方針です。",
-          "sources": [
-            {
-              "name": "ルネサスエレクトロニクス",
-              "url": "https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration"
-            },
-            {
-              "name": "アトム（公式発表・PR TIMES）",
-              "url": "https://prtimes.com/main/html/rd/p/000000011.000172692.html"
-            }
-          ],
-          "publishedAt": "2026-12-24T11:00:00+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "startups"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Renesas_Semiconductor_Manufacturing_Saijo_Factory.jpg",
-          "imageCredit": {
-            "author": "地方の田舎もの",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renesas_Semiconductor_Manufacturing_Saijo_Factory.jpg",
-            "caption": "ルネサスの西条工場（2021年、資料写真、無加工。今回の試験導入先とは特定されていません）"
-          }
-        },
-        {
-          "id": "2026-12-24-1405-04",
-          "title": "BBIX、AIによる電話受付サービスを提供開始　企業・自治体の一次対応を自動化",
-          "summary": "ソフトバンク子会社のBBIXは24日、企業や自治体向けの音声AIサービス「rusubot.ai」の提供を開始しました。専用のウェブ画面で応対方針を文章で設定でき、AIが電話で聞いた用件に回答したり担当部署へ取り次いだりします。通話内容を要約し、メールなどで担当者に共有する機能も備えています。\n\n初期費用は3万円、月額料金は電話番号1つ当たり3万9800円（いずれも税抜き）で、通話料は発信者負担です。営業時間外の問い合わせや多言語対応などへの導入を想定し、人手不足の解消や業務負担の軽減を目指します。",
-          "sources": [
-            {
-              "name": "BBIX",
-              "url": "https://www.bbix.net/information/press/2026-12-24/"
-            },
-            {
-              "name": "BUSINESS NETWORK",
-              "url": "https://businessnetwork.jp/article/39308"
-            }
-          ],
-          "publishedAt": "2026-12-24T13:30:01+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-24-1405-05",
-          "title": "「ゆるキャン△」の協力型キャンプゲーム、Switch・スマートフォン版を配信",
-          "summary": "enishは24日、アニメ「ゆるキャン△」を題材にしたゲーム「ゆるキャン△ みんなでワチャワチャ！キャンピングクック！」をNintendo SwitchとiOS、Android向けに配信しました。今年3月に発売されたPC版に続く展開で、プレイヤーはテント設営や調理などの作業を制限時間内にこなします。\n\n最大4人のオンライン協力プレイに対応し、Switch版では1台の本体でも協力して遊べます。Switch版は3480円（税込み）、スマートフォン版は一部ステージを無料で遊べる形式です。PCとスマートフォン向けには新しいステージや衣装を収録した追加コンテンツも発売しました。",
-          "sources": [
-            {
-              "name": "4Gamer",
-              "url": "https://www.4gamer.net/games/945/G094526/20261224009/"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612240026/"
-            },
-            {
-              "name": "Nintendo Store",
-              "url": "https://store-jp.nintendo.com/item/software/D70010000123820"
-            }
-          ],
-          "publishedAt": "2026-12-24T13:03:02+09:00",
           "topics": [
             "games"
           ],
