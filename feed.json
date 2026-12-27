@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T09:07:42+09:00",
+  "updatedAt": "2026-12-27T10:00:22+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,41 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-1000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T10:00:22+09:00",
+      "markets": "",
+      "highlight": "SKハイニックス、次世代HBM4Eの量産開始　AI向けメモリーの競争が激化",
+      "articles": [
+        {
+          "id": "2026-12-27-1000-01",
+          "title": "SKハイニックス、次世代HBM4Eの量産開始　AI向けメモリーの競争が激化",
+          "summary": "韓国の半導体大手SKハイニックスは27日、第7世代の広帯域メモリー「HBM4E」の開発を完了し、8層・32GBタイプの量産を開始したと発表しました。同社によると、データ転送速度は1端子当たり16Gbps以上に達し、従来のHBM4に比べて電力効率が20％以上向上しました。\n\n早期の量産開始により、複数の世界的な顧客企業に評価用の製品を供給し、顧客ごとのシステムに合わせた最適化を進めます。AIデータセンター向けのHBMではサムスン電子との競争が強まっています。顧客向けの本格的な供給開始時期について、同社は具体的な日程を明らかにしていません。",
+          "publishedAt": "2026-12-27T08:34:00+09:00",
+          "sources": [
+            {
+              "name": "SK hynix",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261227012100003"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/"
+            }
+          ],
+          "topics": [
+            "semiconductors",
+            "ai"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-27-0907",
       "edition": "update",
