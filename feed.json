@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T04:03:48+09:00",
+  "updatedAt": "2026-12-28T05:02:54+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-0502",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T05:02:54+09:00",
+      "markets": "",
+      "highlight": "トランプ米大統領、ソマリアへの送金を禁止する方針　大統領令を近く発出へ",
+      "articles": [
+        {
+          "id": "2026-12-28-0502-01",
+          "title": "トランプ米大統領、ソマリアへの送金を禁止する方針　大統領令を近く発出へ",
+          "summary": "トランプ米大統領は27日、米国からソマリアへの送金を禁止する大統領令を近く出す方針を表明しました。大統領は安全保障上の理由を挙げ、ソマリアに向けた送金の一部が犯罪組織などに流れていると主張しましたが、具体的な証拠は示していません。\n\nロイターによると、移民支援団体などは一部の不正事件を理由に移民社会全体を対象にしていると批判しています。現時点で大統領令の詳細や施行時期は明らかにされていません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/trump-somali-immigrants-remittances-786f0b8001c10e7ad2d720772d0fa32f"
+            }
+          ],
+          "publishedAt": "2026-12-28T02:26:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+          "imageCredit": {
+            "author": "Daniel Torok / White House",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+            "caption": "トランプ米大統領の公式肖像（2025年6月撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0502-02",
+          "title": "マンチェスターU、ノッティンガムに2-0で勝利　ラッシュフォードが約2年ぶりの得点",
+          "summary": "イングランド・プレミアリーグで27日、マンチェスター・ユナイテッドが本拠地でノッティンガム・フォレストを2-0で下しました。後半2分にユーリ・ティーレマンスが先制し、後半6分にマーカス・ラッシュフォードが追加点を挙げました。ラッシュフォードが同クラブで得点するのは2024年12月以来で、他クラブへの期限付き移籍を経て756日ぶりです。\n\nマンチェスターUは今季リーグ戦3勝目で勝ち点14とし、試合終了時点で最下位から17位に浮上しました。次戦は30日にホームでサンダーランドと対戦します。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/rashford-ends-two-year-goal-drought-man-united-escape-relegation-zone-2026-12-27/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live?page=with%3Ablock-6b3157928f0804d7830167ec#block-6b3157928f0804d7830167ec"
+            },
+            {
+              "name": "マンチェスター・ユナイテッド",
+              "url": "https://www.manutd.com/en/news/report-manchester-united-2-nottingham-forest-0-dec-2026"
+            }
+          ],
+          "publishedAt": "2026-12-28T03:24:41+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Marcus_Rashford.jpg",
+          "imageCredit": {
+            "author": "Egghead06",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford.jpg",
+            "caption": "マンチェスター・ユナイテッドのラッシュフォード選手（2016年5月の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0502-03",
+          "title": "インドのアクシス銀行、サイバーセキュリティー事案を確認　銀行サービスは継続",
+          "summary": "インドの大手民間銀行アクシス銀行は27日、サイバーセキュリティー上の事案を検知したと証券取引所への届け出で明らかにしました。同行は検知後、予防措置と是正措置を速やかに開始したと説明しています。初期調査では業務や事業継続への影響はなく、オンラインバンキングや決済を含むサービスも通常どおり提供されています。\n\nインドでは今月、複数の金融機関が同様のセキュリティー事案を公表しており、アクシス銀行は今回の事案について詳細な調査を進めています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/india/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-2026-12-27/"
+            },
+            {
+              "name": "Business Standard",
+              "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html"
+            },
+            {
+              "name": "Business Upturn",
+              "url": "https://businessupturn.com/business/axis-bank-reports-cyber-security-incident-with-no-impact-on-operations/"
+            }
+          ],
+          "publishedAt": "2026-12-28T02:35:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Axis_Bank%2C_Neyyattinkara_Tvm_Kl_Branch.jpg",
+          "imageCredit": {
+            "author": "Athulvis",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Axis_Bank,_Neyyattinkara_Tvm_Kl_Branch.jpg",
+            "caption": "インド・ケーララ州にあるアクシス銀行の支店（2024年の資料写真。今回の事案との直接の関係は確認されていない）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-0403",
       "edition": "update",
@@ -4807,136 +4909,6 @@
       ]
     },
     {
-      "id": "2026-12-25-0501",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T05:01:19+09:00",
-      "markets": "NYダウは5万539.15ドル（432.69ドル高）、S&P500は0.7％高、ナスダックは0.6％高。",
-      "highlight": "NYダウ、432ドル高で続伸　クリスマス前の短縮取引で米主要3指数が上昇",
-      "articles": [
-        {
-          "id": "2026-12-25-0501-01",
-          "title": "NYダウ、432ドル高で続伸　クリスマス前の短縮取引で米主要3指数が上昇",
-          "summary": "24日の米国株式市場で、ダウ工業株30種平均は前日比432.69ドル高の5万539.15ドルで取引を終えました。S&P500種は0.7％、ナスダック総合指数は0.6％上昇しました。米中が貿易休戦を来年7月10日まで延長すると発表したことで、対立激化を巡る懸念が和らぎました。\n\n今週は主要3指数がいずれも上昇し、米国株は2週連続の上昇となりました。25日はクリスマスのため米国株式市場は休場です。",
-          "publishedAt": "2026-12-25T03:26:48+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/ceabc709c06e206927e661735bf34927"
-            },
-            {
-              "name": "AP通信（終値集計）",
-              "url": "https://apnews.com/article/dcbd87ad2f33878336d558458af1d023"
-            },
-            {
-              "name": "ライブドアニュース（読売新聞）",
-              "url": "https://news.livedoor.com/article/detail/33149198/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/NYSE_with_Christmas_Tree_in_2025.jpg/960px-NYSE_with_Christmas_Tree_in_2025.jpg",
-          "imageCredit": {
-            "author": "Aude",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_with_Christmas_Tree_in_2025.jpg",
-            "caption": "資料写真：ニューヨーク証券取引所前のクリスマスツリー（2025年、縮小のみ）"
-          }
-        },
-        {
-          "id": "2026-12-25-0501-02",
-          "title": "米住宅ローン金利、30年固定で7.21％　14週連続で7％を上回る",
-          "summary": "米住宅金融機関フレディマックが24日に発表した週次調査によると、米国の30年固定住宅ローンの平均金利は7.21％となりました。前週の7.15％から上昇し、7％を上回るのは14週連続です。15年固定の平均金利も6.55％から6.59％へ上昇しました。\n\n住宅ローン金利の高止まりが続く中、11月の米中古住宅販売は16年以上ぶりの低い水準に落ち込みました。米連邦準備制度理事会（FRB）は今月、今年2回目となる利上げを決め、来年の追加利上げの可能性も示しています。",
-          "publishedAt": "2026-12-25T02:00:00+09:00",
-          "topics": [
-            "real_estate",
-            "rates_fx"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "フレディマック",
-              "url": "https://www.freddiemac.com/pmms"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/f896f0bc380a06abc4a30a4c2d74299e"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-25-0501-03",
-          "title": "ロシア、日本への対抗措置で企業関係者ら16人の入国禁止　期限を設けず",
-          "summary": "ロシア外務省は24日、日本人15人と英国人1人の計16人について、ロシアへの入国を無期限で禁止すると発表しました。対象には日本企業の経営者や技術関連事業の関係者が含まれています。同省は、日本政府がウクライナ侵攻を受けて続けている対ロシア制裁への対抗措置だと説明しています。\n\n個々の対象者を選んだ具体的な理由は明らかにしていません。ロシアは2022年以降、日本の政治家や外交官、報道関係者などにも同様の措置を講じています。",
-          "publishedAt": "2026-12-25T00:33:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1178451"
-            },
-            {
-              "name": "インタファクス通信",
-              "url": "https://www.interfax.ru/russia/1138777"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Ministry_of_Foreign_Affairs_of_Russia_Building.jpg/960px-Ministry_of_Foreign_Affairs_of_Russia_Building.jpg",
-          "imageCredit": {
-            "author": "Alex 'Florstein' Fedorov",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Foreign_Affairs_of_Russia_Building.jpg",
-            "caption": "資料写真：モスクワのロシア外務省庁舎（2016年、縮小のみ）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-0405",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T04:05:32+09:00",
-      "markets": "",
-      "highlight": "ISSの冷却装置修理、初回の船外活動を終了　ポンプ交換に向け追加作業へ",
-      "articles": [
-        {
-          "id": "2026-12-25-0405-01",
-          "title": "ISSの冷却装置修理、初回の船外活動を終了　ポンプ交換に向け追加作業へ",
-          "summary": "米航空宇宙局（NASA）は日本時間25日午前3時52分、国際宇宙ステーション（ISS）の故障した冷却装置を修理するための初回の船外活動が終了したと発表しました。米国のアニル・メノン飛行士とカナダのジョシュア・クトリク飛行士が6時間20分にわたり作業しました。冷却液配管4本のうち2本を取り外しましたが、一部の部品が固着していたため、ポンプ交換は完了しませんでした。\n\nISSでは21日に外部冷却系統の一つが停止し、別の系統で冷却を維持しています。NASAは残る作業に向け1回以上の追加船外活動を計画しており、実施日程を再検討しています。",
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/"
-            },
-            {
-              "name": "Spaceflight Now",
-              "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
-            }
-          ],
-          "publishedAt": "2026-12-25T03:52:02+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
-          "imageCredit": {
-            "author": "NASA+",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-            "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
-          },
-          "storyId": "iss-cooling-system-repair"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5150,7 +5122,7 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 5,
+      "articleCount": 4,
       "updatedAt": "2026-12-28T03:33:45+09:00"
     },
     {
