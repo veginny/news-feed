@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T19:05:57+09:00",
+  "updatedAt": "2026-12-27T19:06:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -140,7 +140,7 @@
       "title": "ニュース更新",
       "publishedAt": "2026-12-27T19:05:57+09:00",
       "markets": "",
-      "highlight": "サッカー天皇杯、元日決勝は鹿島とG大阪　ともに6度目の優勝へ",
+      "highlight": "ベイルート国際空港、航空便の運航再開　ヒズボラ支持者の道路封鎖解除を受け",
       "articles": [
         {
           "id": "2026-12-27-1905-01",
@@ -195,6 +195,34 @@
           ],
           "storyId": "japan-yearend-snow-2026",
           "importance": 2
+        },
+        {
+          "id": "2026-12-27-1905-03",
+          "title": "ベイルート国際空港、航空便の運航再開　ヒズボラ支持者の道路封鎖解除を受け",
+          "summary": "レバノンの航空当局とベイルート国際空港は27日、空港に出入りする航空便の運航を再開したと発表しました。ヒズボラ支持者の抗議活動による道路封鎖で、航空会社や空港の職員が出勤できず、同空港は27日午前の運航を停止していました。\n\nヒズボラは幹部の葬儀に参列できるよう、支持者による空港周辺での座り込みを一時中断しました。レバノンの治安当局も空港への道路が再開されたと発表しましたが、抗議活動を再開する時期は示されていません。",
+          "publishedAt": "2026-12-27T17:20:00+09:00",
+          "sources": [
+            {
+              "name": "アナトリア通信",
+              "url": "https://mobile.aa.com.tr/ar/%D9%84%D8%A8%D9%86%D8%A7%D9%86/%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-/4172261"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/c6y44ped40gzo"
+            }
+          ],
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Beyrouth_-_Rafic_Hariri_Intl_Airport_%2811264225256%29.jpg",
+          "imageCredit": {
+            "author": "abdallahh",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_Rafic_Hariri_Intl_Airport_(11264225256).jpg",
+            "caption": "ベイルート国際空港の資料写真（2013年撮影）"
+          }
         }
       ]
     },
