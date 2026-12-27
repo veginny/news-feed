@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T06:06:25+09:00",
+  "updatedAt": "2026-12-28T07:02:50+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,111 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-0702",
+      "edition": "update",
+      "title": "速報",
+      "publishedAt": "2026-12-28T07:02:50+09:00",
+      "markets": "",
+      "highlight": "セルビア大統領選、学生運動が擁立したサイチッチ氏が勝利宣言　得票率83.7%の予測",
+      "articles": [
+        {
+          "id": "2026-12-28-0702-01",
+          "title": "セルビア大統領選、学生運動が擁立したサイチッチ氏が勝利宣言　得票率83.7%の予測",
+          "summary": "セルビアで27日に行われた大統領選挙で、学生運動が擁立した化学者のラドミル・サイチッチ氏（65）が勝利を宣言しました。独立した選挙監視団体CRTAの集計に基づく予測で、同氏は83.7%を得票し、過半数に達する見通しです。CRTAによる投票率の推計は33.2%で、10月の議会選挙の69%を大きく下回りました。\n\n9月に辞任したブチッチ前大統領が率いるセルビア進歩党は今回の選挙をボイコットしました。学生運動が議会選挙に続いて大統領選でも勝利する見通しとなり、正式な開票結果と1月に予定される新政権の発足が注目されます。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
+            },
+            {
+              "name": "Radio Slobodna Evropa",
+              "url": "https://www.slobodnaevropa.org/a/predsednicki-izbori-srbija-glasanje-biralista/33927888.html?lbis=477867"
+            }
+          ],
+          "publishedAt": "2026-12-28T05:05:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg",
+          "imageCredit": {
+            "author": "Sholjash",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg",
+            "caption": "セルビア大統領選のサイチッチ候補（2026年12月1日、選挙管理委員会での資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0702-02",
+          "title": "アーセナル、クリスタル・パレスと1-1　鎌田大地が同点ゴールをアシスト",
+          "summary": "イングランド・プレミアリーグで27日、首位のアーセナルは敵地でクリスタル・パレスと1-1で引き分けました。71分にカイ・ハフェルツが先制しましたが、80分に鎌田大地のフリーキックをアクセル・ディサシが頭で合わせ、同点に追いつきました。\n\nアーセナルは勝ち点38となり、2位マンチェスター・シティとの差は4に縮まりました。クリスタル・パレスは勝ち点13で降格圏内ながら、リーグ戦4試合連続で負けなしとなりました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live"
+            }
+          ],
+          "publishedAt": "2026-12-28T05:53:46+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Selhurst_Park_Stadium.jpg",
+          "imageCredit": {
+            "author": "Ashley Martin",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selhurst_Park_Stadium.jpg",
+            "caption": "試合会場のセルハースト・パーク（資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0702-03",
+          "title": "スーダン、駐エチオピア大使を召還　国境付近での戦闘を巡り緊張",
+          "summary": "スーダンのモヒエルディン・サレム外相は27日、エチオピアの首都アディスアベバに駐在する大使を協議のため召還すると明らかにしました。スーダン軍と準軍事組織「即応支援部隊（RSF）」の戦闘がエチオピア国境付近に及ぶ中、スーダンの軍主導政府はエチオピアがRSFを支援していると非難しています。エチオピア側はこの主張を否定しています。\n\nスーダンでは2023年4月に始まった内戦による住民の避難が続いています。国境の緊張を巡り、スーダン政府の要請で国連安全保障理事会が28日に緊急会合を開く予定です。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/"
+            },
+            {
+              "name": "The Sudan Times",
+              "url": "https://thesudantimes.com/sudan/saf-government-recalls-ambassador-ethiopia/"
+            }
+          ],
+          "publishedAt": "2026-12-28T04:38:18+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Embassy_Of_Republic_Of_Sudan_In_Ethiopia.jpg",
+          "imageCredit": {
+            "author": "Sajda Abdelrahim",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embassy_Of_Republic_Of_Sudan_In_Ethiopia.jpg",
+            "caption": "エチオピアのスーダン大使館（2026年11月撮影、資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-0606",
       "edition": "update",
