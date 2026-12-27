@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T07:05:31+09:00",
+  "updatedAt": "2026-12-27T09:07:42+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,125 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-0907",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T09:07:42+09:00",
+      "markets": "",
+      "highlight": "ベイルート国際空港、27日午後から一時全便を運航停止へ　抗議による道路封鎖で乗務員ら出勤できず",
+      "articles": [
+        {
+          "id": "2026-12-27-0907-01",
+          "title": "ベイルート国際空港、27日午後から一時全便を運航停止へ　抗議による道路封鎖で乗務員ら出勤できず",
+          "summary": "レバノンの航空当局とベイルート国際空港は、空港への道路が抗議活動によって封鎖されていることを受け、27日午後1時（日本時間）から少なくとも6時間、全ての発着便を停止すると発表しました。乗務員や空港職員が出勤できないことが理由です。同国のミドル・イースト航空は同日に予定されていた30便以上の発着便を欠航すると発表しました。\n\nヒズボラ支持者は政府による組織の軍事活動の制限などに反対する抗議活動を続けており、年末の旅行シーズンの交通に影響が広がっています。",
+          "publishedAt": "2026-12-27T08:03:13+09:00",
+          "topics": [
+            "society",
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "アナドル通信",
+              "url": "https://m.aa.com.tr/en/middle-east/lebanon-suspends-flights-at-beirut-airport-for-6-hours-over-protests/4172099"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/c6y44ped40gzo"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Beirut_Airport_DSC_0439.JPG",
+          "imageCredit": {
+            "author": "Captainm",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beirut_Airport_DSC_0439.JPG",
+            "caption": "ベイルート国際空港（2013年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-0907-02",
+          "title": "SpaceX、スターリンク衛星27機の打ち上げ成功　延期を経て米カリフォルニア州から",
+          "summary": "米宇宙企業SpaceXは27日午前7時28分（日本時間）、カリフォルニア州からファルコン9でスターリンクの通信衛星27機を打ち上げました。専門追跡サイトNext Spaceflightと宇宙打ち上げデータベースLaunch Library 2は、予定された低軌道への投入に成功したと記録しています。今回のロケットの第1段は10回目の飛行を終え、太平洋上の無人船への着陸にも成功しました。\n\n今回の打ち上げは海上の悪天候や航空機の進入などにより延期されていました。衛星はスターリンクの高速インターネット通信網の拡充に用いられます。",
+          "publishedAt": "2026-12-27T07:28:02+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Next Spaceflight",
+              "url": "https://nextspaceflight.com/launches/details/8441/"
+            },
+            {
+              "name": "The Space Devs（Launch Library 2）",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/"
+            },
+            {
+              "name": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Vandenberg_Launches_Starlink_Mission_Aboard_Falcon_9_Rocket_%289635197%29.jpg",
+          "imageCredit": {
+            "author": "米宇宙軍 Andrew Taller",
+            "license": "Public domain（米国政府著作物）",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vandenberg_Launches_Starlink_Mission_Aboard_Falcon_9_Rocket_(9635197).jpg",
+            "caption": "2026年4月の別のスターリンク打ち上げ（資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-0907-03",
+          "title": "イスラエルで反政府デモと警察が衝突　警察官31人負傷、29人逮捕",
+          "summary": "イスラエルのテルアビブで、ネタニヤフ前首相の呼びかけによる反政府デモの参加者と警察が衝突しました。警察の発表では、少なくとも31人の警察官が負傷し、29人が逮捕されました。ネタニヤフ氏は新政権が退陣するまで抗議を続ける考えを示す一方、参加者に暴力を控えるよう呼びかけました。\n\nアイゼンコット首相は抗議する権利を保障するとしながら、暴力や憎悪をあおる行為を非難しています。治安担当相は27日に首相と緊急会議を開く予定です。",
+          "publishedAt": "2026-12-27T07:30:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.com/news/articles/c50mmvep8xwzo"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/pro-netanyahu-protesters-clash-with-israeli-police-set-fires-2026-12-26/"
+            },
+            {
+              "name": "The Times",
+              "url": "https://www.thetimes.com/world/middle-east/israel-hezbollah-war/article/hezbollah-military-commander-killed-beirut-israel-8wlx0zrs8"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-27-0907-04",
+          "title": "オーストラリア北東部沖の熱帯低気圧、サイクロンに発達する見通し　28日にも上陸のおそれ",
+          "summary": "オーストラリア気象局は27日、クイーンズランド州北部沖の熱帯低気圧がサイクロンに発達する可能性があると発表しました。熱帯低気圧はケアンズの北方にあり、27日午後に発達して28日早朝に州北部に上陸する見通しです。\n\n気象局は最大瞬間風速が時速120キロに達し、大雨による急激な洪水のおそれもあるとしています。一部沿岸海域には強風警報が出されており、今後の気象情報に注意が必要です。",
+          "publishedAt": "2026-12-27T08:30:14+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/tropical-cyclone-brewing-off-australias-queensland-state-2026-12-26/"
+            },
+            {
+              "name": "豪州気象局",
+              "url": "https://www.bom.gov.au/marine/lite/forecast/north-queensland-coastal-waters.shtml"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-27-0705",
       "edition": "update",
@@ -5197,199 +5316,6 @@
               "url": "https://p4re.jp/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0905",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T09:05:33+09:00",
-      "markets": "",
-      "highlight": "米国、2018年以来の包括的農業法が成立　1.4兆ドル規模、エタノール燃料拡大へ",
-      "articles": [
-        {
-          "id": "2026-12-24-0905-01",
-          "title": "米国、2018年以来の包括的農業法が成立　1.4兆ドル規模、エタノール燃料拡大へ",
-          "summary": "トランプ米大統領は23日（日本時間24日朝）、農業政策と食料支援の枠組みを定める5年間の農業法に署名しました。包括的な農業法の成立は2018年以来で、事業規模は今後10年間で約1兆4000億ドルと見込まれます。農産物の価格下落に備える制度や農業融資の上限を拡充し、エタノールを15％混合したガソリンの通年販売も認めます。\n\n低所得者向け食料支援制度（SNAP）の給付費用を州が一部負担する時期は、2029年10月まで延期されます。法案は米上下両院で超党派の賛成を得て可決されており、新たな枠組みは2031会計年度までの政策を定めます。",
-          "publishedAt": "2026-12-24T07:04:31+09:00",
-          "topics": [
-            "us",
-            "politics",
-            "energy"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "米ホワイトハウス",
-              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/trump-farm-bill-2026/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/20200429-FPAC-Planting-011_Agriculture_in_the_United_States.jpg",
-          "imageCredit": {
-            "author": "Preston Keres / USDA",
-            "license": "Public Domain",
-            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20200429-FPAC-Planting-011_Agriculture_in_the_United_States.jpg",
-            "caption": "米メリーランド州のトウモロコシ作付け（2020年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-24-0905-02",
-          "title": "11月の企業向けサービス価格、前年比3.7％上昇　伸びは前月から鈍化",
-          "summary": "日銀が24日午前8時50分に発表した11月の企業向けサービス価格指数（速報）は前年同月比3.7％上昇しました。10月の4.2％から伸び率は0.5ポイント縮小し、2020年を100とする指数は116.8でした。海運を含む運輸・郵便の上昇率が前月の9.4％から7.2％に下がったことなどが影響しました。\n\n一方、国際運輸を除く総平均の上昇率は前月と同じ3.2％でした。情報通信では受託ソフトウェア開発などの価格上昇率が拡大し、全体の上昇率を押し上げました。",
-          "publishedAt": "2026-12-24T08:50:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "日本銀行",
-              "url": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf"
-            },
-            {
-              "name": "みんかぶFX",
-              "url": "https://fx.minkabu.jp/indicators/JP-CSPI"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
-          "imageCredit": {
-            "author": "Fg2",
-            "license": "Public Domain",
-            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
-            "caption": "日本銀行本店（資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-24-0905-03",
-          "title": "ゲーム「LEGO インクレディブル」、ダウンロード販売が終了　Steamなどで予告なく",
-          "summary": "2018年に発売されたゲーム「LEGO インクレディブル」が、Steamなどのデジタル配信ストアで新規購入できなくなりました。Steamの作品ページには販売を終了した旨の告知が掲載されています。Nintendo Switch向けのダウンロード販売も終了したとゲーム専門メディアが報じています。\n\n既に購入済みのユーザーは引き続きダウンロードして遊べるとされています。発売元のワーナー・ブラザースは販売終了の理由を明らかにしていません。",
-          "publishedAt": "2026-12-24T06:37:58+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "Steam",
-              "url": "https://store.steampowered.com/app/818320/LEGO_The_Incredibles/"
-            },
-            {
-              "name": "Nintendo Everything",
-              "url": "https://nintendoeverything.com/lego-the-incredibles-has-been-delisted-including-on-nintendo-switch/"
-            },
-            {
-              "name": "PC Gamer",
-              "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-0841",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T08:41:00+09:00",
-      "markets": "23日のNY市場はダウ平均が325.23ドル高の5万0106.46ドルで終え、ナスダックは1.14％高、S&P500は0.82％高でした。WTI原油先物は3.62％安の1バレル＝81.29ドル、ドル円は1ドル＝161円80銭台で推移しました。",
-      "highlight": "北朝鮮外務省、日本の安保3文書改定に「実践的な対応措置」　備忘録を公表",
-      "articles": [
-        {
-          "title": "北朝鮮外務省、日本の安保3文書改定に「実践的な対応措置」　備忘録を公表",
-          "summary": "北朝鮮外務省は、日本が改定した安全保障関連3文書を非難する備忘録を公表し、朝鮮中央通信が24日に伝えました。ロイター通信と韓国の京郷新聞によると、備忘録は日本の「新軍国主義」がアジア太平洋地域の平和と安定を壊し、新たな地政学的な対立を招く「深刻な挑戦」だとして、より強い「実践的な対応措置」を講じると表明しました。\n\n京郷新聞によると、日本政府は12月18日に4年ぶりとなる3文書の改定を閣議決定し、2027年度中の原子力潜水艦の保有判断や、2031年度までに安全保障関連の経費をGDP比で約3％に引き上げることなどを盛り込みました。北朝鮮外務省は23日にも、日本が地域の緊張を高め続ければ「日本列島全体が標的になる」とする談話を出していました。日本政府の反応や、北朝鮮が具体的な行動に出るかが注目されます。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344341"
-            },
-            {
-              "name": "京郷新聞",
-              "url": "https://www.khan.co.kr/article/202612240737001/"
-            }
-          ],
-          "publishedAt": "2026-12-24T07:37:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/1/1200x/img_a14e1fa2aa62eb2293c0d6e442e1d4e285565.jpg",
-          "id": "2026-12-24-0841-01"
-        },
-        {
-          "title": "米国のガソリン価格、12月として2000年以来の高値　軽油は5ドル台続く",
-          "summary": "米自動車協会（AAA）のデータによると、12月1日から21日までの米国のレギュラーガソリンの全米平均は1ガロン＝3.43ドル、軽油は5.33ドルで、いずれもAAAの統計がある2000年以降で12月として最も高い水準でした。ロイター通信が23日に報じました。AAAの集計では、23日時点の全米平均はレギュラーが3.36ドルで1年前より約0.50ドル高く、軽油は5.00ドルで1年前の3.59ドルを大きく上回っています。\n\nロイターによると、米国とイスラエルによるイラン攻撃後の中東情勢の緊迫や、ウクライナによるロシアの製油所への攻撃などが背景にあります。ガスバディのアナリスト、パトリック・デハーン氏は、軽油が7月16日から12月21日まで5ドルを上回り続け、過去最長になったとしています。1カ月前と比べると、レギュラー、軽油とも値下がりしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344339"
-            },
-            {
-              "name": "AAA（米自動車協会）",
-              "url": "https://gasprices.aaa.com/"
-            }
-          ],
-          "publishedAt": "2026-12-24T07:59:00+09:00",
-          "topics": [
-            "energy",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/3/1200x/img_b3c2ccdb8575d3e648eb0975f9b4615576975.jpg",
-          "id": "2026-12-24-0841-02"
-        },
-        {
-          "title": "リオデジャネイロ市、宿泊税を導入へ　外国人観光客は1泊20レアル、3月23日から",
-          "summary": "ブラジル南東部リオデジャネイロ市のエドゥアルド・カバリエレ市長は23日、観光客から宿泊税を徴収する条例に署名し、市の官報で公布されました。AFP通信とブラジルのSBTニュースが伝えました。海外に住む観光客は1泊最大20レアル（約570円）、ブラジルのほかの州から来た人はその半額を支払います。\n\nSBTニュースによると、ホテルや民泊仲介サイトの宿泊、下船して観光するクルーズ船の乗客も対象で、徴収は連続7日分までです。リオデジャネイロ州の住民と12歳未満の子どもは免除されます。市議会が12月10日に可決していたもので、徴収は2027年3月23日に始まり、収入は観光基金に入れて観光地の整備や環境保全などに充てるとしています。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3668888"
-            },
-            {
-              "name": "SBT News",
-              "url": "https://sbtnews.sbt.com.br/noticia/brasil/rio-sanciona-taxa-de-turismo-de-ate-r-20-por-dia-para-visitantes"
-            }
-          ],
-          "publishedAt": "2026-12-24T08:25:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/7/a/1620wm/img_7ae878358751af31c9d92597a4fab894132532.jpg",
-          "id": "2026-12-24-0841-03"
-        },
-        {
-          "title": "韓国プロ野球NC、キム・ジュウォンと10年契約　大リーグ挑戦も保証",
-          "summary": "韓国プロ野球のNCダイノスは23日、24歳の遊撃手キム・ジュウォン選手と10年総額310億ウォン（約37億4000万円）の契約を結んだと発表しました。スポーツソウルによると、内訳は年俸の総額252億ウォンと出来高58億ウォンで、韓国プロ野球の契約としてこれまでの最高額だった308億ウォンを上回ります。\n\n契約には、2027年と2028年の各シーズン終了後にポスティングシステムで大リーグに挑戦する機会を保証する条項が入っています。スターニュースによると、大リーグに移籍した場合は双方の合意で契約を解除し、韓国に残る場合は10年間NCでプレーします。NCがフリーエージェントを経ない複数年契約を結ぶのは、2022年12月のク・チャンモ投手以来2人目です。",
-          "sources": [
-            {
-              "name": "スターニュース",
-              "url": "https://www.starnewskorea.com/ja/sports/2026/12/24/2026122320114950925"
-            },
-            {
-              "name": "RBB TODAY（スポーツソウル）",
-              "url": "https://www.rbbtoday.com/article/2026/12/24/257844.html"
-            }
-          ],
-          "publishedAt": "2026-12-23T20:11:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "importance": 1,
-          "imageUrl": "https://image.starnewskorea.com/i/og169/21/2026/12/2026122320114950925_3.jpg",
-          "id": "2026-12-24-0841-04"
         }
       ]
     },
