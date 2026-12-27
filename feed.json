@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T10:00:22+09:00",
+  "updatedAt": "2026-12-27T11:00:15+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,85 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-1100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T11:00:15+09:00",
+      "markets": "",
+      "highlight": "北海道岩内町の新聞販売店兼住宅で火災　5人と連絡取れず、周辺にも延焼",
+      "articles": [
+        {
+          "id": "2026-12-27-1100-01",
+          "title": "北海道岩内町の新聞販売店兼住宅で火災　5人と連絡取れず、周辺にも延焼",
+          "summary": "27日未明、北海道岩内町万代の新聞販売店兼住宅で火災が起きました。消防によると、建物内にいたとみられる6人のうち50代の男性1人が救助されて病院に運ばれ、残る5人とは連絡が取れていません。\n\n火元を含む5棟が全焼し、別の1棟にも燃え移りました。火は出火から約8時間後にほぼ消し止められ、警察と消防が安否確認と現場の調査を進めています。",
+          "publishedAt": "2026-12-27T09:39:00+09:00",
+          "sources": [
+            {
+              "name": "47NEWS（共同通信）",
+              "url": "https://www.47news.jp/15441075.html"
+            },
+            {
+              "name": "北海道放送（TBS NEWS DIG）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186757?display=1"
+            }
+          ],
+          "topics": [
+            "society",
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-27-1100-02",
+          "title": "中国・吉利の通信衛星12機が軌道投入に成功　年内最後の海上打ち上げ",
+          "summary": "中国は27日、山東省沖から吉利汽車グループの低軌道通信衛星12機を打ち上げ、予定の軌道への投入に成功しました。中国中央テレビの報道によると、衛星は日本時間の同日午前9時51分に打ち上げられました。\n\n今回の衛星は吉利による衛星通信網の第7グループで、自動運転や車両間通信の実証などに活用される予定です。海洋観測用の機器も搭載しています。今回の発射は、山東省海陽の宇宙港にとって2026年最後の海上打ち上げとなりました。",
+          "publishedAt": "2026-12-27T10:24:09+09:00",
+          "sources": [
+            {
+              "name": "IT之家（中国中央テレビなど）",
+              "url": "https://www.ithome.com/1/048/020.htm"
+            },
+            {
+              "name": "The Space Devs",
+              "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
+            }
+          ],
+          "topics": [
+            "space"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-27-1100-03",
+          "title": "NBA、ペイサーズがジャズに118-114で勝利　シアカムが20得点・8アシスト",
+          "summary": "NBAのインディアナ・ペイサーズは日本時間27日、敵地でユタ・ジャズに118-114で勝利しました。パスカル・シアカムが20得点、5リバウンド、8アシストを記録しました。\n\nペイサーズは第4クオーターに18点のリードを奪いましたが、ジャズの追い上げで終盤に1点差まで詰め寄られました。フリースローなどで逃げ切り、今回の遠征の成績を3勝1敗としました。",
+          "publishedAt": "2026-12-27T10:10:49+09:00",
+          "sources": [
+            {
+              "name": "NBA・ペイサーズ公式",
+              "url": "https://www.nba.com/pacers/news/game-rewind-pacers-118-jazz-114"
+            },
+            {
+              "name": "ロイター（Field Level Media）",
+              "url": "https://www.reuters.com/sports/basketball/furious-4th-quarter-jazz-rally-comes-up-just-short-pacers-prevail--flm-2026-12-27/"
+            }
+          ],
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/1_pascal_siakam_2025_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "Chensiyuan",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_pascal_siakam_2025_(cropped).jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "パスカル・シアカム（2025年の資料写真、トリミング版）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-27-1000",
       "edition": "update",
@@ -5281,74 +5360,6 @@
             {
               "name": "ロイター",
               "url": "https://www.reuters.com/world/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement-2026-12-24/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-1006",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T10:06:27+09:00",
-      "markets": "",
-      "highlight": "SKハイニックス、AI・半導体ファンドに100億ドル出資へ　2027年に分割拠出",
-      "articles": [
-        {
-          "id": "2026-12-24-1006-01",
-          "title": "SKハイニックス、AI・半導体ファンドに100億ドル出資へ　2027年に分割拠出",
-          "summary": "韓国の半導体大手SKハイニックスは24日、AI・半導体分野の外部ファンドに100億ドル（約13兆4000億ウォン）を出資すると開示しました。23日に取締役会で決定し、2027年1月から12月まで四半期ごとに現金を拠出する予定です。外部ファンドを通じた間接投資とし、AI産業の長期的な成長への参加と投資収益の向上を目指します。\n\n具体的な投資先は明らかにしていません。同社は投資環境や経営状況によって金額や期間が変わる可能性があるとしています。",
-          "publishedAt": "2026-12-24T07:48:59+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "stocks"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/sk-hynix-says-it-will-invest-10-billion-ai-semiconductors-2026-12-23/"
-            },
-            {
-              "name": "韓国金融監督院（SKハイニックス開示）",
-              "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800001"
-            },
-            {
-              "name": "イーデイリー",
-              "url": "https://www3.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02637126645681800"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/SK_Hynix_-_H5TC4G83MFR-8390.jpg",
-          "imageCredit": {
-            "author": "© Raimond Spekking / Wikimedia Commons",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SK_Hynix_-_H5TC4G83MFR-8390.jpg",
-            "caption": "SKハイニックス製DDR3L DRAM（2020年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-24-1006-02",
-          "title": "「ペルソナ４ リバイバル」、新たな衣装紹介映像を公開　2027年2月発売予定",
-          "summary": "アトラスは24日（日本時間）、RPG「ペルソナ４ リバイバル」の衣装を紹介する第2弾の映像を公開しました。仲間のキャラクターが着用できる別衣装を紹介しています。本作は「ペルソナ４ ザ・ゴールデン」のフルリメイクで、映像やユーザーインターフェース、戦闘などを刷新します。\n\nPS5、Xbox Series X|S、PC版は2027年2月18日、Nintendo Switch 2版は5月20日に発売予定です。Xbox Game Passにも対応します。",
-          "publishedAt": "2026-12-24T09:14:33+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "アトラス公式（映像）",
-              "url": "https://www.youtube.com/watch?v=ByW-my2p3-o"
-            },
-            {
-              "name": "Gematsu",
-              "url": "https://www.gematsu.com/2026/12/persona-4-revival-costume-change-vol-2-trailer"
-            },
-            {
-              "name": "アトラス公式サイト",
-              "url": "https://p4re.jp/"
             }
           ]
         }
