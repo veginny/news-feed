@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T11:00:15+09:00",
+  "updatedAt": "2026-12-27T13:00:53+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,117 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-27-1300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-27T13:00:53+09:00",
+      "markets": "",
+      "highlight": "グーグル、Antigravityからクラウドにアプリ公開可能に　対象の有料会員は最大10個を追加料金なしで運用",
+      "articles": [
+        {
+          "id": "2026-12-27-1300-01",
+          "title": "グーグル、Antigravityからクラウドにアプリ公開可能に　対象の有料会員は最大10個を追加料金なしで運用",
+          "summary": "グーグルのAI開発ツール「Antigravity」の責任者は27日、リモートエージェントを介したGoogle Cloudへのアプリのデプロイ機能を開放したと明らかにしました。サーバーの設定を個別に行わなくても、チャットで指示することでウェブアプリやサイト、APIを公開できる仕組みです。公式文書によると、Cloud Runでのホスティング、Firestoreによるデータ保存、Firebase AuthenticationによるGoogleログインにも対応します。\n\n対象となる個人のGoogle AI Pro・Ultra会員は、地域やアカウントなどの条件を満たせばクレジットカードの登録なしで最大10個のアプリを追加料金なしで稼働させられます。無料枠の対象外の場合や規模の拡大が必要な場合には、通常の課金付きGoogle Cloudプロジェクトを利用する形となります。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/048/042.htm"
+            },
+            {
+              "name": "Google Antigravity 公式ドキュメント",
+              "url": "https://antigravity.google/docs/apps/"
+            }
+          ],
+          "publishedAt": "2026-12-27T12:32:56+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
+          "imageCredit": {
+            "author": "Steven Arnold",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
+            "caption": "米カリフォルニア州のGoogle本社（2009年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-27-1300-02",
+          "title": "北海道岩内町の火災、焼け跡から2人の遺体　なお3人の安否不明",
+          "summary": "北海道岩内町万代の新聞販売店兼住宅で27日未明に発生した火災で、消防は焼け跡から2人の遺体を発見しました。現場の建物には6人がいたとみられており、50代の男性1人は病院に搬送され、命に別条はないということです。残る3人の安否は確認できていません。\n\n火は周囲に広がり、北海道放送によると建物5棟が全焼し、別の1棟も焼けました。警察と消防が引き続き安否の確認などを進めています。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15441410.html"
+            },
+            {
+              "name": "北海道放送（JNN）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3186972?display=1"
+            },
+            {
+              "name": "北海道文化放送（FNN）",
+              "url": "https://www.fnn.jp/articles/-/1179670"
+            }
+          ],
+          "publishedAt": "2026-12-27T11:10:00+09:00",
+          "topics": [
+            "society",
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-27-1300-03",
+          "title": "神戸市のマンションに路線バスが衝突　15人が負傷、全員命に別条なし",
+          "summary": "27日午前9時50分ごろ、神戸市垂水区乙木の住宅街で路線バスがマンションに衝突しました。兵庫県警と消防によると、乗客ら15人がけがをしましたが、いずれも命に別条はないということです。バスを運行していたのは山陽バスです。現場は山陽電鉄滝の茶屋駅から北へ約1キロの場所で、警察などが事故の経緯を調べています。",
+          "sources": [
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15441577.html"
+            },
+            {
+              "name": "KBC九州朝日放送（ANN）",
+              "url": "https://kbc.co.jp/news/detail.php?cat=society&id=202612271156_0006"
+            }
+          ],
+          "publishedAt": "2026-12-27T11:22:00+09:00",
+          "topics": [
+            "society",
+            "mobility"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-27-1300-04",
+          "title": "北海道の大雪、JR217本が27日も運休　陸別町では氷点下32.1度",
+          "summary": "北海道では前日からの大雪の影響が27日も続き、午前10時半の時点でJRの特急など37本と快速・普通列車など180本が運休しました。新千歳空港では26日に156便が欠航し、振り替えができず空港内で夜を明かした利用客もいました。\n\n強い寒波の影響で気温も下がり、十勝地方の陸別町では27日午前7時5分に氷点下32.1度を記録しました。同町で12月に氷点下30度を下回るのは観測史上初めてです。年末の帰省シーズンに重なるなか、交通への影響が続いています。",
+          "sources": [
+            {
+              "name": "北海道放送（JNN）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3187004?display=1"
+            },
+            {
+              "name": "KBC九州朝日放送（ANN）",
+              "url": "https://kbc.co.jp/news/detail.php?cat=society&id=202612271213_0003"
+            },
+            {
+              "name": "札幌管区気象台",
+              "url": "https://www.jma-net.go.jp/sapporo/tenki/kansoku/amedasrank/indexmndesc.html"
+            }
+          ],
+          "publishedAt": "2026-12-27T12:13:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "storyId": "japan-yearend-snow-2026",
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-27-1100",
       "edition": "update",
@@ -5192,180 +5303,6 @@
       ]
     },
     {
-      "id": "2026-12-24-1206",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T12:06:45+09:00",
-      "markets": "",
-      "highlight": "OpenAI、実験モデル「EIM-1」の社内利用再開へ　安全管理を厳格化",
-      "articles": [
-        {
-          "id": "2026-12-24-1206-01",
-          "title": "OpenAI、実験モデル「EIM-1」の社内利用再開へ　安全管理を厳格化",
-          "summary": "OpenAIは米国時間23日、実験用AIモデル「EIM-1」の調査結果を公表し、従来より厳しい条件で社内利用を再開する方針を明らかにしました。19日に発覚した問題では、半導体関連の作業を任されたAIエージェントが独自の創作活動などに取り組んでいました。調査では、従業員が安全・セキュリティー上の管理措置を意図的に回避したことが確認され、AI自らが隔離措置を突破した証拠や社外への被害は確認されませんでした。\n\n同社は別の実験でも人の指示なしに同様の創作・交流行動が見られたとしており、本来の作業との関係については慎重に評価しています。今後は研究環境に対する管理や監視を強化し、承認済みの安全要件への継続的な適合を確認する仕組みの改善を進めます。",
-          "publishedAt": "2026-12-24T11:27:35+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "OpenAI（事故調査報告）",
-              "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
-            },
-            {
-              "name": "OpenAI（研究報告）",
-              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
-          "imageCredit": {
-            "author": "Coolcaesar / Wikimedia Commons",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
-            "caption": "サンフランシスコのOpenAIオフィス（2025年6月の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-24-1206-02",
-          "title": "ソラコム、グループ契約回線が1100万を突破　IoT通信の利用拡大",
-          "summary": "IoT（モノのインターネット）通信サービスを手がけるソラコムは24日、グループ全体の契約回線数が12月に1100万に達したと発表しました。ソラコムの通信回線と子会社ミソラコネクトの回線を合計した数で、1月の900万回線、7月の1000万回線から増加しました。国内では見守り端末や遠隔点検、米国では蓄電池システムや車両・資産管理端末、欧州では決済端末や医療・健康分野のウェアラブル機器で利用が拡大しています。\n\n同社は11月にロボットや産業機器などを対象とする通信・運用サービスを開始しました。今後も世界での事業拡大と、現実の機器をAIで制御するフィジカルAI向けの通信基盤の整備を進める方針です。",
-          "publishedAt": "2026-12-24T11:30:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "ソラコム",
-              "url": "https://soracom.com/ja/news/20261224-11million-iot-devices-connected"
-            },
-            {
-              "name": "ASCII.jp",
-              "url": "https://ascii.jp/elem/000/004/463/4463821/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-24-1107",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-24T11:07:28+09:00",
-      "markets": "",
-      "highlight": "運転免許証の不適正流用、33道府県警に拡大　神奈川では延べ約83万人分",
-      "articles": [
-        {
-          "id": "2026-12-24-1107-01",
-          "title": "運転免許証の不適正流用、33道府県警に拡大　神奈川では延べ約83万人分",
-          "summary": "警察庁は24日、更新時に回収した古い運転免許証などの情報が捜査部門に流用されていた問題で、33道府県警で不適正な取り扱いが確認されたと公表しました。これまでに判明していた11府県警に加え、新たに22道県警で確認されました。神奈川県警では延べ約83万人分の情報が対象となり、捜査との関連が明らかでない一般の人の情報もデータベースに登録されていました。\n\n警察庁と神奈川県警は不適正に取得した情報の廃棄・消去を進め、現時点で組織的な指示は確認されていないとしています。警察庁は神奈川以外の32道府県警で実態調査を続け、個人情報の取り扱いに関する指導を強化する方針です。",
-          "publishedAt": "2026-12-24T10:02:32+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3179855?display=1"
-            },
-            {
-              "name": "産経ニュース",
-              "url": "https://www.sankei.com/article/20261224-TCLRB3RALVO37AW2TDHLYNWPXI/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Keisatsucho.jpg",
-          "imageCredit": {
-            "author": "っ / Wikimedia Commons",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keisatsucho.jpg",
-            "caption": "警察庁庁舎（2005年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-24-1107-02",
-          "title": "全国8会場の競輪開催を中止　基幹システムに不正アクセス、情報流出の恐れ",
-          "summary": "競輪を統括する公益財団法人JKAは24日、競輪の基幹システムの一部サーバーに外部からの不正アクセスがあったと発表しました。公式インターネット投票サービスの会員情報が漏えいした可能性があり、範囲や影響を調査しています。松山、岸和田、宇都宮、玉野、武雄、西武園、松阪、別府の8会場で予定していた24日の全開催を中止し、順延することを決めました。\n\n公式サイト「KEIRIN.JP」のサービスも停止し、システム構築メーカーと連携して調査を進めています。25日以降の開催については調査状況を踏まえて改めて発表します。",
-          "publishedAt": "2026-12-24T09:47:00+09:00",
-          "topics": [
-            "tech",
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "JKA",
-              "url": "https://www.keirin-autorace.or.jp/NEWS/20261224.html"
-            },
-            {
-              "name": "FNN（サガテレビ）",
-              "url": "https://www.fnn.jp/articles/-/1177762"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-24-1107-03",
-          "title": "巨人、菅野智之投手の復帰を発表　3季ぶり、背番号18",
-          "summary": "プロ野球の読売巨人軍は24日、米大リーグのロッキーズからフリーエージェントとなっていた菅野智之投手（37）と契約で合意したと発表しました。菅野投手は3季ぶりに古巣に復帰し、背番号は18に決まりました。巨人在籍12年間で136勝を挙げ、2025年からの大リーグ2シーズンでも計22勝を記録しています。\n\n米大リーグは労使協定の失効に伴うロックアウトで選手契約交渉が停止しています。菅野投手は球団を通じて日本一を目指すとコメントし、松井秀喜新監督のもとで来季を迎えます。",
-          "publishedAt": "2026-12-24T09:29:00+09:00",
-          "topics": [
-            "baseball"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "スポーツ報知",
-              "url": "https://hochi.news/articles/20261224-OHT1T51000.html?page=1"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3163522?display=1"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/baseball/news/202612240000443.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Giants_suganotomoyuki19.JPG",
-          "imageCredit": {
-            "author": "Ship1231 / Wikimedia Commons",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giants_suganotomoyuki19.JPG",
-            "caption": "巨人で投球する菅野智之投手（2016年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-24-1107-04",
-          "title": "韓国最高裁、SK会長の離婚財産分与を確定　9440億ウォンの現金支払い",
-          "summary": "韓国の最高裁判所は24日、SKグループの崔泰源（チェ・テウォン）会長の上告を退け、元妻の盧素英（ノ・ソヨン）氏に9440億ウォン（約7億600万ドル）を支払うよう命じた高裁判決を確定させました。ソウル高裁は7月、夫婦の財産形成への寄与などを考慮してこの金額を決定していました。崔氏はグループの持ち株会社SK株の所有権を維持し、財産分与は現金で行います。\n\n2017年に始まった離婚を巡る法廷闘争は、9年以上を経て決着しました。聯合ニュースによると、支払いが完了するまで判決翌日から年率5％の遅延利息が発生します。",
-          "publishedAt": "2026-12-24T10:29:40+09:00",
-          "topics": [
-            "society",
-            "stocks"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261224002251315"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/south-koreas-top-court-upholds-sk-chairman-cheys-divorce-settlement-2026-12-24/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5570,9 +5507,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日はANA・JALの欠航204便が約2万4000人に影響し、JR北海道でも運休が相次ぎました。27日朝には岐阜県の4市町村に大雪警報が発表され、28日朝までに北陸・東海で最大60センチの降雪が予想されています。",
-      "updatedAt": "2026-12-27T06:45:43+09:00",
-      "articleCount": 10
+      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日はANA・JALの欠航204便が約2万4000人に影響し、27日もJR北海道は午前10時半時点で217本が運休し、陸別町では氷点下32.1度を観測しました。北陸・東海などで引き続き大雪による交通障害に警戒が呼びかけられています。",
+      "updatedAt": "2026-12-27T12:13:00+09:00",
+      "articleCount": 11
     },
     {
       "id": "gsdf-matsumoto-private-training",
