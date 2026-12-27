@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:02:24+09:00",
+  "updatedAt": "2026-12-28T02:03:05+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,67 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-0203",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T02:03:05+09:00",
+      "markets": "",
+      "highlight": "グーグル、Geminiに暗号解読の悪用を防ぐ安全対策　CarbonとNeonから導入",
+      "articles": [
+        {
+          "id": "2026-12-28-0203-01",
+          "title": "グーグル、Geminiに暗号解読の悪用を防ぐ安全対策　CarbonとNeonから導入",
+          "summary": "グーグル・ディープマインドは27日、広く利用されている暗号方式の安全性を損なう目的で生成AI「Gemini」が使われることを防ぐ新たな安全対策の導入を始めたと発表しました。対象は最新モデルのCarbonとNeonで、生成AIの禁止利用方針も更新する予定です。背景には、AIを活用した暗号解析が進展し、通信や金融などを支える暗号技術の安全性に懸念が高まっていることがあります。\n\n同社は耐量子暗号への移行やセキュリティーの点検、暗号学の教育、数学的証明などの正当な利用は引き続き支援するとしています。必要な研究まで拒否してしまう可能性があることも認め、誤判定を減らすため対策を改善していく方針です。",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/048/262.htm"
+            }
+          ],
+          "publishedAt": "2026-12-27T23:50:31+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
+          "imageCredit": {
+            "author": "Steven Arnold",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
+            "caption": "米カリフォルニア州のGoogle本社（2009年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0203-02",
+          "title": "中国の複数の決済機関、サイバー攻撃を受けたと確認　AI悪用の可能性",
+          "summary": "中国の経済紙「毎日経済新聞」は27日、複数の決済機関が最近サイバー攻撃を受けたことを同紙の取材に対して認めたと報じました。別の経済メディア「財新」は26日、50社を超える第三者決済機関の企業向け銀行接続サービスに関連する口座がAIを悪用した攻撃の対象となり、ある企業で数百万元の資金が不正に移されたと伝えていました。一方、取材に応じた機関の一つは、システムによる防御と認証により資金や情報の安全を確保したと説明しています。\n\n企業向け経営管理ソフトを提供する金蝶は顧客に、送金時の追加承認や取引額の上限設定などの対策を促しました。金融機関や企業のシステムをつなぐサービスの安全性が課題となっています。",
+          "sources": [
+            {
+              "name": "毎日経済新聞（中国）",
+              "url": "https://www.nbd.com.cn/articles/2026-12-27/4688388.html"
+            },
+            {
+              "name": "外為オンライン（ロイター）",
+              "url": "https://www.gaitameonline.com/reuters/outdir/20261227nRTROPT20261227061302KBN3XW04K.html"
+            }
+          ],
+          "publishedAt": "2026-12-27T20:05:32+09:00",
+          "topics": [
+            "ai",
+            "software",
+            "china"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-28-0102",
       "edition": "update",
@@ -4799,145 +4860,6 @@
             "software"
           ],
           "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-0200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T02:00:42+09:00",
-      "markets": "",
-      "highlight": "プログラミング言語Rust 1.101をリリース　関数ごとの最適化指定に対応",
-      "articles": [
-        {
-          "id": "2026-12-25-0200-01",
-          "title": "プログラミング言語Rust 1.101をリリース　関数ごとの最適化指定に対応",
-          "summary": "Rustの開発チームは24日、プログラミング言語Rustの新しい安定版1.101.0を公開しました。今回の更新では関数ごとに処理速度やバイナリーの小ささを優先したり、最適化を抑えたりする指定ができるようになりました。コンパイラーへの指示であり、特定の性能向上が保証されるわけではありません。\n\nビルドツールCargoでは、既定のコンパイルプロファイルを設定できるようになったほか、ビルド成果物から絶対パスを除去する機能も安定版に入りました。Gitの依存関係を取得する際は、インストール済みのGitコマンドを既定で利用するよう変更されました。",
-          "sources": [
-            {
-              "name": "Rust公式ブログ",
-              "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"
-            },
-            {
-              "name": "Phoronix",
-              "url": "https://www.phoronix.com/news/Rust-1.101"
-            },
-            {
-              "name": "Rust公式リリースノート",
-              "url": "https://doc.rust-lang.org/releases.html"
-            }
-          ],
-          "publishedAt": "2026-12-24T23:25:48+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-0108",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T01:08:50+09:00",
-      "markets": "",
-      "highlight": "日本版DBS、25日施行　教員・保育士などの性犯罪歴確認、当面は書類で運用",
-      "articles": [
-        {
-          "id": "2026-12-25-0108-01",
-          "title": "日本版DBS、25日施行　教員・保育士などの性犯罪歴確認、当面は書類で運用",
-          "summary": "子どもと接する仕事に就く人の性犯罪歴を確認する「日本版DBS」の制度が25日に施行されました。学校や保育所などの事業者は、対象となる職員の性犯罪歴を確認することが義務付けられます。国の確認システムに脆弱性が見つかったため、当面は書類を郵送する方法で運用します。\n\nこども家庭庁は、再構築したシステムの稼働を2028年4月に目指しています。新規採用時の確認には一定の条件で猶予が設けられ、既存の職員については施行から3年以内に確認することになります。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3182725?display=1"
-            },
-            {
-              "name": "こども家庭庁",
-              "url": "https://www.cfa.go.jp/policies/child-safety/efforts/koseibouhou/system"
-            }
-          ],
-          "publishedAt": "2026-12-25T00:00:49+09:00",
-          "topics": [
-            "society",
-            "politics"
-          ],
-          "importance": 3,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Kasumigaseki_Building_2022.jpg",
-          "imageCredit": {
-            "author": "Akonnchiroll",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kasumigaseki_Building_2022.jpg",
-            "caption": "資料写真：こども家庭庁が入る霞が関ビルディング（2022年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-0108-02",
-          "title": "米東部の暴風雨、クリスマスの航空便に混乱　ニュージャージー州は非常事態",
-          "summary": "米国ではクリスマスイブの24日、複数の地域で暴風雨や雪により航空便に遅延や欠航が相次いでいます。航空便の追跡サービスFlightAwareの集計によると、日本時間25日午前0時40分時点で米国内便や米国発着便の約2200便が遅延し、約400便が欠航しました。ニューヨークやボストンの空港でも運航に影響が出ています。\n\nニュージャージー州は暴風雨に備え、州全域に非常事態を宣言しました。一部の航空会社は影響を受ける空港を発着する便について、予約変更時の手数料などを免除する措置を講じています。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/b48c71ef0edba911f00fdfa9872fbc1f"
-            },
-            {
-              "name": "Business Insider",
-              "url": "https://www.businessinsider.com/christmas-eve-storm-travel-chaos-flight-delays-2026-12"
-            },
-            {
-              "name": "ニュージャージー州政府",
-              "url": "https://www.nj.gov/governor/news/2026/20261223a.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-25T00:57:07+09:00",
-          "topics": [
-            "disaster",
-            "us"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-25-0108-03",
-          "title": "簗前農水相の陣営、公選法違反疑惑で捜査　2024年衆院選の報酬支払い巡り",
-          "summary": "2024年の衆院選を巡り、簗和生前農林水産相の陣営に公職選挙法違反の疑いがあるとして、宇都宮地検が捜査していることが24日、報道で明らかになりました。陣営のスタッフが有権者に電話で投票を呼びかけ、報酬を受け取っていた疑いがあるということです。刑事告発が行われており、地検は栃木県警にも協力を求めています。\n\n捜査当局は報酬支払いの実態を調べ、刑事責任の有無を判断する方針です。TBSの取材に対し、簗氏は質問に答えませんでした。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2072706"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3182719?display=1"
-            }
-          ],
-          "publishedAt": "2026-12-24T21:19:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-25-0108-04",
-          "title": "KDDI、通話・SMSに特化した「INFOBAR ZERO」を発売　ネット閲覧やSNSに非対応",
-          "summary": "KDDIと沖縄セルラーは25日、通話やSMSを中心とした携帯電話「INFOBAR ZERO」を発売します。価格は3万2780円で、auのSIMフリー端末ブランド「au Flex Style」の初のオリジナルモデルです。インターネット閲覧やSNSの利用には対応せず、約200万画素のカメラや電話帳、カレンダーなどを備えます。\n\nデザインは初代INFOBARからシリーズを手がけてきた深澤直人氏が担当し、3色を展開します。KDDIは、常に情報や通知とつながる環境と距離を置きたいという需要を背景に、機能を絞った端末を投入します。",
-          "sources": [
-            {
-              "name": "GAME Watch",
-              "url": "https://game.watch.impress.co.jp/docs/news/2166343.html"
-            },
-            {
-              "name": "KDDI",
-              "url": "https://newsroom.kddi.com/news/detail/kddi_nr-1245_4832.html"
-            }
-          ],
-          "publishedAt": "2026-12-25T00:00:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 1
         }
       ]
     },
