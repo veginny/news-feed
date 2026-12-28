@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:08:44+09:00",
+  "updatedAt": "2026-12-28T23:02:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,95 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-2302",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T23:02:09+09:00",
+      "markets": "",
+      "highlight": "米国のキューバ攻撃に各国が反応　フランス、メキシコは非難、コロンビアは支持",
+      "articles": [
+        {
+          "id": "2026-12-28-2302-01",
+          "title": "米国のキューバ攻撃に各国が反応　フランス、メキシコは非難、コロンビアは支持",
+          "summary": "米国による28日のキューバへの軍事攻撃について、フランスのマクロン大統領は国際法に反する行為だと非難し、米国に自制を求めました。メキシコのシェインバウム大統領もキューバの主権尊重を求め、ロシアと中国の政府も攻撃を非難しました。\n\n一方、コロンビアのデラエスプリエジャ大統領は米国の軍事行動を支持しました。英国は事態を懸念し国際法の順守を求め、ドイツ政府は軍事介入が国際法上正当化されるか判断するのに十分な情報が得られていないと説明しました。米国の行動を巡って各国の立場が分かれています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/us-attack-cuba-divides-washingtons-allies-2026-12-28/"
+            },
+            {
+              "name": "BFMTV",
+              "url": "https://www.bfmtv.com/politique/elysee/frappes-americaines-sur-cuba-emmanuel-macron-denonce-une-violation-du-droit-international-et-appelle-les-etats-unis-a-faire-preuve-de-retenue_AN-202612280287.html"
+            }
+          ],
+          "publishedAt": "2026-12-28T22:24:59+09:00",
+          "topics": [
+            "us",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/President_Emmanuel_Macron_in_May_2025.jpg",
+          "imageCredit": {
+            "author": "Christophe Licoppe / European Union, 2025 / EC - Audiovisual Service",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Emmanuel_Macron_in_May_2025.jpg",
+            "caption": "資料写真：フランスのマクロン大統領（2025年5月、パリで撮影された写真のトリミング版）"
+          }
+        },
+        {
+          "id": "2026-12-28-2302-02",
+          "title": "国立成育医療研究センター、診療報酬の不適切請求で戒告　理事長ら報酬を返納へ",
+          "summary": "国立成育医療研究センターは28日、診療報酬の不正・不当な請求を巡り、23日付で戒告の行政指導を受けたと発表しました。医師が診察せず、臨床心理士が行った心理面接を通院精神療法として請求していた事案などが指摘されました。\n\nセンターによる自主検証では、2023年12月から2026年3月までの通院精神療法1万6861件のうち、691件が算定要件を満たしていないと判断されました。センターは管理体制を見直し、理事長と病院長が報酬・給与の10％を3か月間自主返納するとしています。",
+          "sources": [
+            {
+              "name": "国立成育医療研究センター",
+              "url": "https://www.ncchd.go.jp/news/2026/1228.html"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15447901.html"
+            }
+          ],
+          "publishedAt": "2026-12-28T21:55:51+09:00",
+          "topics": [
+            "health",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Center_for_Child_Health_and_Development_20130720.jpg",
+          "imageCredit": {
+            "author": "Waka77",
+            "license": "Public domain（権利者による放棄）",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Center_for_Child_Health_and_Development_20130720.jpg",
+            "caption": "資料写真：国立成育医療研究センター病院（2013年7月撮影）"
+          }
+        },
+        {
+          "id": "2026-12-28-2302-03",
+          "title": "ガザ保健当局、戦闘開始以降の死者が7万5千人に達したと発表",
+          "summary": "パレスチナ自治区ガザの保健当局は28日、2023年10月に始まったイスラエルとハマスの戦闘によるガザでの死者が7万5千人に達したと発表しました。この集計は戦闘員と民間人を区別していません。2025年10月に発効した停戦後も、ガザでは死傷者が出る事態が続いています。\n\nイスラエル側は、脅威となる武装勢力への対応や停戦違反への対処を行っていると説明しています。アイゼンコット新政権は米国が示したガザ停戦計画に協力する方針を示していますが、現地では食料や医薬品などの不足が続いています。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15448061.html"
+            },
+            {
+              "name": "Vernon Matters（AP通信）",
+              "url": "https://vernonmatters.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/"
+            }
+          ],
+          "publishedAt": "2026-12-28T21:04:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-28-2208",
       "edition": "update",
@@ -4909,93 +4998,6 @@
       ]
     },
     {
-      "id": "2026-12-25-2301",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T23:01:51+09:00",
-      "markets": "",
-      "highlight": "北海道・三陸沖後発地震注意情報、特別な備えの呼びかけ終了　日頃の地震対策は継続を",
-      "articles": [
-        {
-          "id": "2026-12-25-2301-01",
-          "title": "北海道・三陸沖後発地震注意情報、特別な備えの呼びかけ終了　日頃の地震対策は継続を",
-          "summary": "気象庁と防災庁による「北海道・三陸沖後発地震注意情報」に伴う特別な備えの呼びかけが、25日午後10時に終了しました。18日に北海道東方沖で最大震度5強を観測した地震を受け、北海道から千葉県までの182市町村が対象となっていました。政府は今回の地震から1週間が経過したことを踏まえ、特別な対応を終えました。\n\n千島海溝や日本海溝沿いでは引き続き大規模地震や津波が起こる可能性があり、両庁は家具の固定や避難経路の確認など、平時の備えを続けるよう求めています。",
-          "publishedAt": "2026-12-25T22:00:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179214"
-            },
-            {
-              "name": "防災庁・気象庁",
-              "url": "https://www.bousai.go.jp/pdf/261225_1700.pdf"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/JMA_Toranomon_office_2020-11-24.jpg",
-          "imageCredit": {
-            "author": "Europeans1145",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JMA_Toranomon_office_2020-11-24.jpg",
-            "caption": "資料写真：東京都港区の気象庁庁舎（2020年11月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-2301-02",
-          "title": "DeepSeek、検索APIが画像検索に対応　文章や画像から検索可能に",
-          "summary": "中国のAI企業DeepSeekは25日、開発者向け検索APIの公式文書を更新し、画像検索への対応を明らかにしました。文章を使って画像を探す方法と、入力画像をもとに類似の画像を探す方法の両方に対応します。画像の一部を指定した検索や、補足の文章を組み合わせた検索も可能で、画像とテキストを含む構造化された結果を返します。\n\n独自の検索エンジンを利用するこのAPIは10月に提供が始まり、AIエージェントなどに検索機能を組み込む用途を想定しています。直接APIを利用する場合の料金はテキスト検索と同じで、成功したリクエスト1000件当たり0.75ドルです。",
-          "publishedAt": "2026-12-25T22:28:33+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/047/740.htm"
-            },
-            {
-              "name": "DeepSeek（公式API文書）",
-              "url": "https://api-docs.deepseek.com/guides/search/"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-25-2301-03",
-          "title": "三浦佳生、全日本フィギュア男子SPで首位　104.37点、中田璃士が2位",
-          "summary": "フィギュアスケートの全日本選手権が25日に大阪府門真市で開幕し、男子ショートプログラム（SP）で三浦佳生選手が104.37点を獲得して首位に立ちました。三浦選手は2種類の4回転ジャンプを成功させ、技術点は59.98点でした。昨季の世界ジュニア選手権王者、中田璃士選手が100.00点で2位となりました。ミラノ・コルティナ冬季五輪銅メダルの佐藤駿選手は94.79点で3位につけ、上位24選手がフリーへ進みます。",
-          "publishedAt": "2026-12-25T21:06:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "日本スケート連盟（公式結果）",
-              "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/SEG001.htm"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073058"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Kao_Miura_2024_Worlds_Short_Program_8.jpg",
-          "imageCredit": {
-            "author": "FloweringDagwood",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kao_Miura_2024_Worlds_Short_Program_8.jpg",
-            "caption": "資料写真：2024年世界選手権男子SPで演技する三浦佳生選手（改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5200,7 +5202,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国は12月28日にキューバへの軍事攻撃を発表しました。キューバのディアスカネル大統領は米国の主張に反論し、緊張の激化を避ける一方で自衛権を維持する方針を示し、トランプ大統領は直ちに追加攻撃する考えはないと述べています。",
+      "summary": "米国は12月28日にキューバへの軍事攻撃を発表しました。キューバは米国の主張に反論して緊張の激化回避と自衛権の維持を表明し、米大統領は直ちに追加攻撃する考えはないと述べています。フランスやメキシコ、中国、ロシアが攻撃を非難する一方、コロンビアは支持し、各国の立場が分かれています。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -5209,8 +5211,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-28T20:28:00+09:00",
-      "articleCount": 2
+      "updatedAt": "2026-12-28T22:24:59+09:00",
+      "articleCount": 3
     },
     {
       "id": "japan-yearend-snow-2026",
