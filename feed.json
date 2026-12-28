@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T12:04:02+09:00",
+  "updatedAt": "2026-12-28T13:08:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,106 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-1308",
+      "edition": "update",
+      "title": "速報",
+      "publishedAt": "2026-12-28T13:08:12+09:00",
+      "markets": "",
+      "highlight": "新文科相に高階恵美子氏を起用へ　高市首相が後任人事を発表",
+      "articles": [
+        {
+          "id": "2026-12-28-1308-01",
+          "title": "新文科相に高階恵美子氏を起用へ　高市首相が後任人事を発表",
+          "summary": "高市早苗首相は28日、辞任した関芳弘文部科学相の後任に、自民党の高階恵美子衆院議員を充てる方針を明らかにしました。高階氏は厚生労働副大臣や党文部科学部会長などを歴任しており、首相は文科行政の知識と経験を評価したと説明しました。首相は関氏の辞意が固かったため申し出を受け入れたと述べました。\n\n閣僚の相次ぐ辞任について、首相自身の任命責任を重く受け止めているとも述べています。首相官邸は高階氏の認証式を28日午後1時から皇居で行うと発表していました。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800354&g=flash"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3188033?display=1"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1180042"
+            }
+          ],
+          "publishedAt": "2026-12-28T11:26:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Takagai_Emiko_%282018%29.png",
+          "imageCredit": {
+            "author": "内閣官房内閣広報室（首相官邸ホームページ）",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Takagai_Emiko_(2018).png",
+            "caption": "資料写真：厚生労働副大臣時代の高階恵美子氏（2018年10月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1308-02",
+          "title": "元日、24都道府県で警報級の強風・風雪の可能性　2日は大雪にも注意",
+          "summary": "気象庁が28日午前11時に発表した早期注意情報によると、元日に新潟県で警報級の強風や風雪となる可能性が高く、北海道から九州にかけての23都道府県でもその可能性が示されました。19都道府県では警報級の高波となる可能性も示されました。1月2日には北陸4県や北海道、山形県など8道県で警報級の大雪となる可能性があります。\n\n大みそかから元日にかけては発達する低気圧が通過し、その後は冬型の気圧配置が強まる見通しです。帰省や初詣、Uターンの際は最新の気象情報と交通機関の運行情報を確認する必要があります。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG（新潟放送）",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3187953?display=1"
+            },
+            {
+              "name": "ウェザーニュース",
+              "url": "https://weathernews.jp/news/202612/280031/"
+            }
+          ],
+          "publishedAt": "2026-12-28T11:00:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/20200208_Snowy_roads_in_Hara%2C_Oguni%2C_Nagaoka%2C_Niigata_37.25766%2C138.701.jpg",
+          "imageCredit": {
+            "author": "Tyutyanya",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20200208_Snowy_roads_in_Hara,_Oguni,_Nagaoka,_Niigata_37.25766,138.701.jpg",
+            "caption": "資料写真：雪が降る新潟県長岡市の道路（2020年2月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1308-03",
+          "title": "宮城の女性2人遺体事件、横浜地検が会社員を起訴　死亡経緯の捜査続く",
+          "summary": "宮城県七ケ宿町の山中で女性2人の遺体が発見された事件で、横浜地検は28日、同県大河原町の会社員の男（34）を未成年者誘拐、死体損壊、死体遺棄の罪で起訴しました。起訴状によると、10月に横浜市泉区の高校1年の女子生徒を誘拐し、宮城県内で遺体を遺棄したとされています。地検は被告の認否を明らかにしていません。\n\nもう1人の遺体は9月中旬から行方不明だった静岡県掛川市の19歳の女子大学生と判明しています。神奈川・宮城両県警の合同捜査本部は、2人が死亡した経緯などについて捜査を続けています。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800448&g=soc"
+            },
+            {
+              "name": "共同通信（47NEWS）",
+              "url": "https://www.47news.jp/15445598.html"
+            }
+          ],
+          "publishedAt": "2026-12-28T12:23:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Yokohama_District_Public_Prosecutors_Office.jpg",
+          "imageCredit": {
+            "author": "妖精書士",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama_District_Public_Prosecutors_Office.jpg",
+            "caption": "資料写真：横浜地方検察庁（2021年2月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-1204",
       "edition": "update",
@@ -4917,134 +5017,6 @@
       ]
     },
     {
-      "id": "2026-12-25-1306",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T13:06:58+09:00",
-      "markets": "",
-      "highlight": "セカンドストリート、通販のカード情報5万4059件が流出　不正アクセスで",
-      "articles": [
-        {
-          "id": "2026-12-25-1306-01",
-          "title": "セカンドストリート、通販のカード情報5万4059件が流出　不正アクセスで",
-          "summary": "ゲオホールディングスは25日、セカンドストリートのオンライン通販への不正アクセスで、5万4059件のクレジットカード情報の流出を確認したと発表しました。対象は6月22日から12月21日午前9時10分までの間に決済した利用者で、カード番号、有効期限、セキュリティーコードのほか、配送先情報なども流出した可能性があります。\n\n同社は影響のあるサービスを停止し、対象者に個別に連絡する方針です。カード再発行にかかる費用を負担するなどの対応を進め、利用者にカードの利用明細を確認するよう呼びかけています。",
-          "publishedAt": "2026-12-25T11:30:00+09:00",
-          "topics": [
-            "tech",
-            "society"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "ゲオホールディングス（適時開示）",
-              "url": "https://www.release.tdnet.info/inbs/140120261225503545.pdf"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3183792?display=1"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/2nd_STREET_Taish%C5%8D_store.jpg",
-          "imageCredit": {
-            "author": "Tokumeigakarinoaoshima",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2nd_STREET_Taish%C5%8D_store.jpg",
-            "caption": "資料写真：セカンドストリート大正店（2023年、通販への不正アクセスとは無関係、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-1306-02",
-          "title": "チューリッヒ生命、最大150万件の個人情報が流出　契約者らが対象",
-          "summary": "チューリッヒ生命保険は25日、外部からの不正アクセスにより、最大150万件の個人情報が流出したと発表しました。現在の契約者に加え、過去の契約者や資料を請求した人なども対象になります。氏名や住所、電話番号、メールアドレスなどが含まれる一方、クレジットカード情報や銀行口座情報、健康情報などの流出は確認されていません。\n\n同社は22日に不正アクセスを検知し、インターネット上の顧客向けサービスなどを停止しました。対象者への個別連絡を進め、不審な電話やメールに注意するよう呼びかけています。",
-          "publishedAt": "2026-12-25T10:32:00+09:00",
-          "topics": [
-            "tech",
-            "society"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2072874"
-            },
-            {
-              "name": "テレビ朝日（東日本放送）",
-              "url": "https://www.khb-tv.co.jp/news/17163738"
-            },
-            {
-              "name": "チューリッヒ生命（サービス停止の案内）",
-              "url": "https://www.zurichlife.co.jp/received/2026/20261222"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-25-1306-03",
-          "title": "日米、在日米軍駐留経費で合意　2027年度から5年間で最大1兆6600億円",
-          "summary": "日米両政府は25日、2027年度から5年間の在日米軍駐留経費の日本側負担について合意しました。負担の総額は最大1兆6600億円で、年間平均では3320億円になります。現行の5年間の総額1兆551億円から増加します。\n\n政府は安定的な駐留と日米同盟の維持・強化につながると説明しています。現行協定が2027年3月末に期限を迎えるため、新たな協定を年明けの通常国会に提出する方針です。",
-          "publishedAt": "2026-12-25T10:32:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "外務省",
-              "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04679.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://news.mixi.jp/view_news.pl?from=ranking&id=9082150&media_id=4"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3183162?display=1"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-            "caption": "資料写真：外務省庁舎（2018年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-1306-04",
-          "title": "外国人受け入れ、社会の対応能力踏まえた検討を　政府の有識者会議が提言",
-          "summary": "外国人の受け入れのあり方を検討する政府の有識者会議は25日、受け入れの規模や増加の速度が社会の対応能力を超えないようにする必要があると提言しました。経済や労働市場、行政サービス、地域ごとの実情などを多角的に分析することを求めています。\n\n高度な技能を持つ外国人の受け入れを促す一方、人手不足の分野では必要性に応じた受け入れを検討する考え方を示しました。受け入れ人数の具体的な上限は示していません。政府は提言を踏まえ、来年3月をめどに基本的な考え方をまとめる方針です。",
-          "publishedAt": "2026-12-25T10:43:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2072869"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://news.mixi.jp/view_news.pl?from=recent_list&id=9082152&media_id=4"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Kimi_Onoda_20251022_hatsutocho.jpg",
-          "imageCredit": {
-            "author": "内閣府",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kimi_Onoda_20251022_hatsutocho.jpg",
-            "caption": "小野田紀美氏の大臣初登庁（2025年10月、資料写真、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5247,6 +5219,13 @@
   ],
   "stories": [
     {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "26日から27日にかけて北海道や日本海側で大雪となり、航空便や鉄道の運休が相次ぎました。28日午前11時発表の早期注意情報では、元日に24都道府県で警報級の強風や風雪、1月2日に8道県で警報級の大雪となる可能性が示されています。帰省やUターン時の交通への影響に注意が必要です。",
+      "updatedAt": "2026-12-28T11:00:00+09:00",
+      "articleCount": 13
+    },
+    {
       "id": "iss-cooling-system-repair",
       "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
       "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日から28日にかけての2回目の船外活動で故障したポンプの取り外しと予備ポンプの設置、電気系統の試験に成功しました。NASAは早ければ29日に3回目の船外活動を行い、残る配管の接続と故障したポンプの恒久的な保管を進める予定です。",
@@ -5260,13 +5239,6 @@
       },
       "articleCount": 3,
       "updatedAt": "2026-12-28T03:33:45+09:00"
-    },
-    {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末の寒気で北海道から西日本にかけて大雪警報が相次いでいます。26日はANA・JALの欠航204便が約2万4000人に影響し、27日も北海道で鉄道運休が続きました。山陰地方では雪のピークが過ぎて一部の鉄道が順次再開したものの、浜坂―鳥取間などでは運転見合わせが続いています。",
-      "updatedAt": "2026-12-27T17:40:00+09:00",
-      "articleCount": 12
     },
     {
       "id": "gsdf-matsumoto-private-training",
