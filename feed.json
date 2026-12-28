@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:01:23+09:00",
+  "updatedAt": "2026-12-28T16:01:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,96 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-1601",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T16:01:57+09:00",
+      "markets": "",
+      "highlight": "イオンネットスーパー、不正アクセスでサービス停止　影響範囲を調査",
+      "articles": [
+        {
+          "id": "2026-12-28-1601-01",
+          "title": "イオンネットスーパー、不正アクセスでサービス停止　影響範囲を調査",
+          "summary": "イオンリテールは28日、食品などを注文できる「おうちでイオン イオンネットスーパー」が不正アクセスを受けたと発表しました。同社は26日朝にシステムの異常を検知し、サイトを停止して原因の調査を進めていました。影響のある範囲は関東、中部、近畿、中国・四国地方で、新規注文やサイト上での変更などができない状態です。\n\n注文済み商品のキャンセルや配送日の変更については、店頭などで受け付けています。同社は影響範囲を調査中で、システムの安全性と復旧を確認した後に再開時期を案内するとしています。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15446179.html"
+            },
+            {
+              "name": "福島放送（ANN）",
+              "url": "https://www.kfb.co.jp/news/article/17169919"
+            }
+          ],
+          "publishedAt": "2026-12-28T14:46:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Aeon_Tower_1.jpg",
+          "imageCredit": {
+            "author": "掬茶",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeon_Tower_1.jpg",
+            "caption": "資料写真：イオングループ本社ビル（2012年2月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1601-02",
+          "title": "任天堂、2026年のダウンロード売上ランキング発表　Switch 2は『ぽこ あ ポケモン』首位",
+          "summary": "任天堂は28日、Nintendo Switch 2とNintendo Switchそれぞれの2026年年間ダウンロードランキングを発表しました。Switch 2では『ぽこ あ ポケモン』が首位となり、『スプラトゥーン レイダース』『ゼルダの伝説 時のオカリナ』が続きました。初代Switchでは『リズム天国 ミラクルスターズ』が首位、『トモダチコレクション わくわく生活』が2位でした。\n\n集計期間は1月1日から12月21日までで、ニンテンドーeショップとNintendo Storeの有料ダウンロードソフトの販売金額を基準にしています。販売本数の順位ではなく、ソフトと本体のセットなども対象に含まれます。",
+          "sources": [
+            {
+              "name": "任天堂公式 Nintendo Store",
+              "url": "https://store-jp.nintendo.com/feature/feature_year_dl_ranking_2026"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437306"
+            }
+          ],
+          "publishedAt": "2026-12-28T15:02:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Nintendo_Headquarters_in_Kyoto.jpg",
+          "imageCredit": {
+            "author": "Insightwm",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nintendo_Headquarters_in_Kyoto.jpg",
+            "caption": "資料写真：任天堂本社（2024年4月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1601-03",
+          "title": "『エリオスライジングヒーローズ』、オンライン版終了に伴う有償通貨の払戻し受付を案内",
+          "summary": "Happy Elementsは28日、オンライン版のサービス終了に伴い、『エリオスライジングヒーローズ』の未使用有償ルビーについて払戻しの手続きを公表しました。受付期間は28日午後3時から2027年3月30日午後2時59分までです。対象となるのはサービス終了時に対象アカウントが保有する未使用の有償ルビーで、無償分は含まれません。\n\n払戻しの申請はVer.9.0.0以降のオフライン版アプリで行い、申請完了までアプリを削除しないよう呼びかけています。2020年8月に始まったオンライン版は28日午後2時59分に終了する日程が公表されており、オフライン版では従来のストーリーなどを閲覧できる予定です。",
+          "sources": [
+            {
+              "name": "エリオスR公式（払戻し公告）",
+              "url": "https://helios-r.jp/refund_notice/"
+            },
+            {
+              "name": "エリオスR公式（移行案内）",
+              "url": "https://helios-r.jp/news/gHQifl2IBEs4/"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/433265"
+            }
+          ],
+          "publishedAt": "2026-12-28T16:01:57+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-28-1501",
       "edition": "update",
@@ -4881,196 +4971,6 @@
       ]
     },
     {
-      "id": "2026-12-25-1600",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T16:00:57+09:00",
-      "markets": "",
-      "highlight": "「RTA in Japan Winter 2026」が開幕　約90タイトルのタイムアタックを7日間配信",
-      "articles": [
-        {
-          "id": "2026-12-25-1600-01",
-          "title": "「RTA in Japan Winter 2026」が開幕　約90タイトルのタイムアタックを7日間配信",
-          "summary": "ゲームのクリアなどにかかった時間を競うチャリティーイベント「RTA in Japan Winter 2026」が25日、東京都内のベルサール飯田橋ファーストで始まりました。最初の競技は「ロックマンエグゼ4」で、31日まで約90タイトルの挑戦が予定されています。\n\n「スーパーマリオ64」を目隠しでプレイする競技や、剣を使わずに「ゼルダの伝説1」のクリアを目指す競技なども予定されています。イベントはTwitchでもライブ配信され、税金を除いた配信収益と直接寄付の全額が国境なき医師団に寄付されます。",
-          "sources": [
-            {
-              "name": "RTA in Japan（公式）",
-              "url": "https://bsky.app/profile/rtainjapan.bsky.social/post/3n5hy4ddhh42d"
-            },
-            {
-              "name": "電ファミニコゲーマー",
-              "url": "https://news.denfaminicogamer.jp/news/261225p"
-            },
-            {
-              "name": "Twitch（公式配信）",
-              "url": "https://www.twitch.tv/rtainjapan"
-            }
-          ],
-          "publishedAt": "2026-12-25T15:34:37+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-25-1600-02",
-          "title": "ポケモンセンターオーサカ、2027年3月に拡張移転へ　現店舗は2月7日まで",
-          "summary": "ポケモンは25日、大阪・梅田の公式ショップ「ポケモンセンターオーサカ」を2027年3月ごろにリニューアルオープンすると発表しました。ルクア サウスの13階から12階に移転し、売り場を拡張します。\n\n現店舗は2027年2月7日に営業を終了し、新店舗の開業準備に入ります。新店舗では開業を記念したグッズ販売やキャンペーンも計画されており、具体的な開業日などは今後案内されます。",
-          "sources": [
-            {
-              "name": "ポケットモンスター公式サイト",
-              "url": "https://www.pokemon.co.jp/sp/osaka_2027/"
-            },
-            {
-              "name": "GAME Watch",
-              "url": "https://game.watch.impress.co.jp/docs/news/2168112.html"
-            }
-          ],
-          "publishedAt": "2026-12-25T14:45:07+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-1505",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T15:05:50+09:00",
-      "markets": "",
-      "highlight": "マイナポータル連携サービス、約30万人の個人情報流出の可能性　9000人分のマイナンバーも",
-      "articles": [
-        {
-          "id": "2026-12-25-1505-01",
-          "title": "マイナポータル連携サービス、約30万人の個人情報流出の可能性　9000人分のマイナンバーも",
-          "summary": "デジタル庁は25日、マイナポータルを通じた電子申請システムなどへの不正アクセスで、約30万人の個人情報が外部に漏れた可能性があると発表しました。氏名や住所などに加え、約9000人分のマイナンバー、約1万1000人分の口座番号が含まれます。マイナポータル本体やマイナ保険証の仕組みへの不正アクセスは確認されていません。\n\n対象者への通知を順次行う予定で、現時点で情報悪用による二次被害は確認されていません。引っ越しやパスポートなどの電子申請、法人設立のワンストップサービスは停止しており、同庁は2027年1月中の早期復旧を目指しています。",
-          "publishedAt": "2026-12-25T14:03:00+09:00",
-          "topics": [
-            "tech",
-            "society",
-            "politics"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "storyId": "mynaportal-data-breach",
-          "sources": [
-            {
-              "name": "デジタル庁",
-              "url": "https://www.digital.go.jp/press/20261225_01"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2072952"
-            },
-            {
-              "name": "Impress Watch",
-              "url": "https://www.watch.impress.co.jp/docs/news/2168095.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Toshiharu_Furukawa_20260918_shunin.jpg",
-          "imageCredit": {
-            "author": "デジタル庁",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toshiharu_Furukawa_20260918_shunin.jpg",
-            "caption": "資料写真：古川俊治デジタル大臣の就任会見（2026年9月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-1505-02",
-          "title": "日韓外相、首脳会談に向け調整加速で一致　年明けに次官戦略対話も",
-          "summary": "茂木敏充外相は25日、韓国の任雄淳外相と電話会談しました。2027年1月に調整されている日韓首脳会談で、幅広い分野の具体的な成果を出すため準備を加速させることで一致しました。\n\n両外相は日韓関係を安定的に発展させることと、米国を含む3カ国の連携の重要性を確認しました。また、年明け早期に外交次官による戦略対話を開催する方針です。茂木氏は北朝鮮による日本人拉致問題の解決への協力も求め、任氏は支持を表明しました。",
-          "publishedAt": "2026-12-25T14:17:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "外務省",
-              "url": "https://www.mofa.go.jp/mofaj/press/release/pressit_000001_04681.html"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2072955"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Official_portrait_of_Toshimitsu_Motegi_2024.jpg",
-          "imageCredit": {
-            "author": "外務省",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Toshimitsu_Motegi_2024.jpg",
-            "caption": "資料写真：茂木敏充氏（2024年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-1505-03",
-          "title": "中部電力、原子力本部長に植田光紀氏　浜岡原発の不正受け組織改革",
-          "summary": "中部電力は25日、2027年2月1日付で静岡地域本部長の植田光紀常務執行役員を専務執行役員・原子力本部長に起用する人事を発表しました。共同通信によると、林欣吾前社長や勝野哲前会長ら歴代3社長は2026年度末に特別顧問を退く予定です。\n\n同社は浜岡原発の耐震審査に関する不正を受け、経営や組織体制の見直しを進めています。原子力規制委員会は23日に追加検査の実施を決めており、改善策の実効性が今後の焦点です。",
-          "publishedAt": "2026-12-25T14:44:00+09:00",
-          "topics": [
-            "energy",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "中部電力（役員人事）",
-              "url": "https://www.chuden.co.jp/publicity/press/1218898_3273.html"
-            },
-            {
-              "name": "中部電力（2月1日付人事資料）",
-              "url": "https://www.chuden.co.jp/resource/file/20261225_HD0201yakuin.pdf"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2072966"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Hamaoka_NPP_201005.jpg",
-          "imageCredit": {
-            "author": "E-190",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamaoka_NPP_201005.jpg",
-            "caption": "資料写真：浜岡原子力発電所（2010年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-1505-04",
-          "title": "いのちの党、所属参院議員5人全員が離党届　天畠共同代表も提出",
-          "summary": "いのちの党（旧れいわ新選組）の天畠大輔参院議員は25日、離党届を提出し、共同代表を退くことを自身の公式サイトで公表しました。これにより、党所属の参院議員5人が全員、離党届を提出したことになります。\n\n天畠氏は党改革の方針を巡って執行部内の意見が一致しなかったことを理由に挙げました。同党は24日に参院会派の解散届を提出しており、天畠氏は今後無所属で議員活動を続ける考えを示しています。",
-          "publishedAt": "2026-12-25T14:24:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "天畠大輔参院議員（公式サイト）",
-              "url": "https://tennohatakenimihanarunoka.com/preliminary-report/%E3%81%84%E3%81%A4%E3%82%82%E6%94%AF%E3%81%88%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%82%8B%E7%9A%86%E3%81%95%E3%81%BE%E3%81%B8/"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2072968"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Daisuke_Tenbata_2022-6-26%28cropped%29.jpg",
-          "imageCredit": {
-            "author": "Noukei314",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daisuke_Tenbata_2022-6-26(cropped).jpg",
-            "caption": "資料写真：天畠大輔氏（2022年6月、掲載元のトリミング済み写真を改変せず使用）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5301,13 +5201,6 @@
       "updatedAt": "2026-12-25T18:03:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
-      "id": "mynaportal-data-breach",
-      "title": "マイナポータル関連システムの不正アクセスと情報流出",
-      "summary": "デジタル庁が運用する電子申請システムなどで約30万人分の個人情報が流出した可能性が判明しました。電子申請サービスの一部は停止しており、調査と対象者への通知を進めながら2027年1月の早期復旧を目指しています。",
-      "articleCount": 1,
-      "updatedAt": "2026-12-25T14:03:00+09:00"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
