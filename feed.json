@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T14:00:55+09:00",
+  "updatedAt": "2026-12-28T15:01:23+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,102 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-1501",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T15:01:23+09:00",
+      "markets": "",
+      "highlight": "年明け1週間、日本海側で大雪が続くおそれ　気象庁と国交省がUターン時の交通に注意喚起",
+      "articles": [
+        {
+          "id": "2026-12-28-1501-01",
+          "title": "年明け1週間、日本海側で大雪が続くおそれ　気象庁と国交省がUターン時の交通に注意喚起",
+          "summary": "気象庁と国土交通省は28日、年明けから1週間程度、北日本から西日本の日本海側を中心に大雪となるおそれがあると注意を呼びかけました。気象庁は同日午後2時半、北海道から山陰にかけて早期天候情報を発表しました。1月3日頃から5日間の降雪量が、この時期としては10年に1度程度の多さとなる可能性があるとしています。\n\n対象には北陸、近畿の日本海側、長野・群馬の北部、岐阜県山間部も含まれます。道路の通行止めや公共交通機関の遅延、運休などが帰省先からのUターンに影響するおそれがあり、両機関は最新情報の確認を求めています。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3188478?display=1"
+            },
+            {
+              "name": "南日本放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3188321?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-28T14:30:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "storyId": "japan-yearend-snow-2026",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/20200206_Snowy_roads_in_Kawaguchi%2C_Nagaoka%2C_Niigata_37.2926%2C138.7019.jpg",
+          "imageCredit": {
+            "author": "Tyutyanya",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20200206_Snowy_roads_in_Kawaguchi,_Nagaoka,_Niigata_37.2926,138.7019.jpg",
+            "caption": "資料写真：降雪後の新潟県長岡市の国道403号（2020年2月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1501-02",
+          "title": "常陸宮さまが退院　脳梗塞で約2週間入院",
+          "summary": "宮内庁は28日、脳梗塞と診断され入院していた常陸宮さまが、東京都江東区のがん研有明病院を退院されたと明らかにしました。常陸宮さまは91歳で、今月14日に検査を受けた際に脳梗塞と診断され、そのまま入院していました。入院当初は手足の力が弱くなる症状がみられましたが、まひの程度は軽く、リハビリで状態が改善していたということです。\n\n常陸宮さまは上皇さまの弟で、皇位継承順位は3位です。近年は高齢のため各種行事への出席を控えていました。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.kumanichi.com/articles/2073749"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/society/c31087532d15496ba6d8e09998db924c"
+            }
+          ],
+          "publishedAt": "2026-12-28T14:25:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Princess_Hanako_and_Prince_Masahito_cropped_The_New_Year_Greeting_2011_at_the_Tokyo_Imperial_Palace.jpg",
+          "imageCredit": {
+            "author": "Kounosu1",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princess_Hanako_and_Prince_Masahito_cropped_The_New_Year_Greeting_2011_at_the_Tokyo_Imperial_Palace.jpg",
+            "caption": "資料写真：常陸宮ご夫妻（2011年1月、新年一般参賀、掲載ファイルを改変せず使用）"
+          }
+        },
+        {
+          "id": "2026-12-28-1501-03",
+          "title": "マレーシア・アンワル首相が国王と面会　連立政権の混迷続く",
+          "summary": "マレーシアのアンワル首相は28日、南部ジョホールの宮殿でイブラヒム国王と約2時間面会しました。連立政権を巡る政治情勢や閣僚人事などについて国王に報告し、助言を受けることが目的とされています。国営ベルナマ通信などによると、首相は現地時間午後0時55分頃に宮殿を離れ、記者団に説明はしませんでした。\n\n連立を組む国民戦線（BN）は21日に首相への支持を撤回し、閣僚らの辞任を表明していました。その後、BNのザヒド議長は27日、国王との面会後に閣僚らが職務を続けるとの方針を示しており、28日の面会でどのような結論が出たかはまだ明らかになっていません。",
+          "sources": [
+            {
+              "name": "ベルナマ通信",
+              "url": "https://www.bernama.com/en/news.php?id=2652560"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/28/anwar-leaves-palace-after-audience-with-king"
+            }
+          ],
+          "publishedAt": "2026-12-28T14:18:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Anwar_Ibrahim_%282024-05-23%29.jpg",
+          "imageCredit": {
+            "author": "首相官邸ホームページ",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_(2024-05-23).jpg",
+            "caption": "資料写真：アンワル首相（2024年5月、掲載ファイルを改変せず使用）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-1400",
       "edition": "update",
@@ -4975,102 +5071,6 @@
       ]
     },
     {
-      "id": "2026-12-25-1404",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T14:04:20+09:00",
-      "markets": "",
-      "highlight": "Sakana AI、経産省・NEDOの研究事業に採択　最大220億円で国産AIの開発を加速",
-      "articles": [
-        {
-          "id": "2026-12-25-1404-01",
-          "title": "Sakana AI、経産省・NEDOの研究事業に採択　最大220億円で国産AIの開発を加速",
-          "summary": "赤沢亮正経済産業相は25日、Sakana AIがAIの研究開発事業に採択され、最大220億円規模の支援を受けると明らかにしました。同社はAIを活用してモデルの開発自体を効率化し、事前学習から独自の言語モデルと世界モデルを開発します。\n\nこの研究を自社の基盤モデル「Sakana Sawara」の開発にも生かす方針です。成果は国産AIの開発を進めるNoetraにも提供され、ロボットなど現実世界で動作するフィジカルAIへの応用を目指します。",
-          "publishedAt": "2026-12-25T12:20:00+09:00",
-          "topics": [
-            "ai",
-            "startups"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "Sakana AI",
-              "url": "https://sakana.ai/nedo-sawara/"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://www.kumanichi.com/articles/2072926"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344489"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Llion_Jones%2C_author_of_Attention_is_All_You_Need%2C_at_CIC_Tokyo_speaking_about_sakana.ai.jpg",
-          "imageCredit": {
-            "author": "Syced",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Llion_Jones,_author_of_Attention_is_All_You_Need,_at_CIC_Tokyo_speaking_about_sakana.ai.jpg",
-            "caption": "資料写真：Sakana AIについて講演する共同創業者のライオン・ジョーンズ氏（2024年2月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-1404-02",
-          "title": "国立情報学研究所とSakana AIが協定　国産言語モデルを統合、研究者向けに2027年試験提供へ",
-          "summary": "国立情報学研究所（NII）とSakana AIは25日、国産大規模言語モデル「LLM-jp」を複数のAIモデルを連携させるシステム「Sakana Fugu」に組み込むための協定を締結しました。各モデルの得意な処理を組み合わせ、回答の検証や統合を通じて性能と信頼性を保ちつつ利用費用を抑えることを目指します。\n\n機密性の高いデータを扱う環境を想定し、システムの安全性の設計と評価も行います。大学・研究機関の研究者に2027年中に試験提供し、科学研究でのAI活用と国産モデルの改良につなげる計画です。",
-          "topics": [
-            "ai",
-            "science"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "国立情報学研究所",
-              "url": "https://www.nii.ac.jp/news/release/2026/1225-1.html"
-            },
-            {
-              "name": "Sakana AI",
-              "url": "https://sakana.ai/nii-press-release/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/NII_-_National_Center_of_Sciences_Build.jpg",
-          "imageCredit": {
-            "author": "Gabriel Synnaeve",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NII_-_National_Center_of_Sciences_Build.jpg",
-            "caption": "資料写真：国立情報学研究所が入る学術総合センター（2009年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-25-1404-03",
-          "title": "AI映像スタジオが「にこにこず」をテレビアニメ化　2027年1月から放送",
-          "summary": "ディー・エル・イー（DLE）は25日、イラストレーターのわかる氏によるキャラクターシリーズ「にこにこず」をテレビアニメ化すると発表しました。制作は同社が2025年に開設したAI映像スタジオ「OBETA AI STUDIO」が担当します。\n\n原作の動物たちをぬいぐるみのような質感の3Dキャラクターとして表現し、監督は生成AIを使いながら動きや表情を調整したと説明しています。2027年1月10日からテレビ愛知で毎週日曜日に放送し、TVerでも見逃し配信を予定しています。",
-          "publishedAt": "2026-12-25T12:00:00+09:00",
-          "topics": [
-            "ai",
-            "culture"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "ディー・エル・イー",
-              "url": "https://www.dle.jp/jp/news/ai_1/3678.html"
-            },
-            {
-              "name": "AI Watch",
-              "url": "https://ai.watch.impress.co.jp/docs/news/2168062.html"
-            },
-            {
-              "name": "テレビ愛知",
-              "url": "https://tv-aichi.co.jp/Nikonikos/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5275,9 +5275,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "26日から27日にかけて北海道や日本海側で大雪となり、航空便や鉄道の運休が相次ぎました。28日午前11時発表の早期注意情報では、元日に24都道府県で警報級の強風や風雪、1月2日に8道県で警報級の大雪となる可能性が示されています。帰省やUターン時の交通への影響に注意が必要です。",
-      "updatedAt": "2026-12-28T11:00:00+09:00",
-      "articleCount": 13
+      "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
+      "updatedAt": "2026-12-28T14:30:00+09:00",
+      "articleCount": 14
     },
     {
       "id": "iss-cooling-system-repair",
