@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T23:02:09+09:00",
+  "updatedAt": "2026-12-29T00:02:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,102 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0002",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T00:02:36+09:00",
+      "markets": "",
+      "highlight": "米国防総省、中国のメモリー大手CXMTを中国軍関連企業リストから除外へ",
+      "articles": [
+        {
+          "id": "2026-12-29-0002-01",
+          "title": "米国防総省、中国のメモリー大手CXMTを中国軍関連企業リストから除外へ",
+          "summary": "米国防総省は28日、中国のDRAM大手、長鑫存儲科技（CXMT）を国防権限法第1260H条に基づく中国軍関連企業の一覧から外す決定を公表しました。29日付の米連邦官報に正式掲載される予定です。国防総省は、別の中国企業の指定を巡って8月18日に連邦控訴裁判所が出した判決に従った措置だと説明しました。\n\n追加の根拠があれば再指定する可能性も残しています。この一覧は米国の輸出規制対象企業を定める商務省のリストとは別の制度で、今回の措置だけで半導体の対中輸出規制が解除されるわけではありません。",
+          "publishedAt": "2026-12-28T22:45:00+09:00",
+          "sources": [
+            {
+              "name": "米連邦官報（事前公開）",
+              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://ca.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5029614"
+            },
+            {
+              "name": "iNews24",
+              "url": "https://www.inews24.com/view/9992751"
+            }
+          ],
+          "topics": [
+            "semiconductors",
+            "us",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Pentagon_January_2008.jpg",
+          "imageCredit": {
+            "author": "David B. Gleason",
+            "license": "CC BY-SA 2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "米国防総省庁舎（2008年撮影）"
+          }
+        },
+        {
+          "id": "2026-12-29-0002-02",
+          "title": "台湾モバイル、AIデータセンター事業に15億台湾ドルを出資へ",
+          "summary": "台湾の通信大手、台湾モバイル（台湾大哥大）は28日、富邦智能運算の増資を引き受けることを取締役会で決めました。15億台湾ドルを自己資金で投じ、1億5千万株、持ち株比率5%を取得します。AI向け計算基盤の開発や運営を行う事業への投資です。\n\n富邦グループでは10月にも富邦人寿が同社への出資計画を決議していました。通信事業者も同グループのデータセンター投資に加わる形となります。",
+          "publishedAt": "2026-12-28T18:48:00+09:00",
+          "sources": [
+            {
+              "name": "台湾大哥大（適時開示）",
+              "url": "https://stock.capital.com.tw/z/zf/zufz_A2743509-6895-4CEF-A0D9-BE02EA307E80_E.djhtm"
+            },
+            {
+              "name": "経済日報",
+              "url": "https://money.udn.com/money/story/5612/9966922"
+            },
+            {
+              "name": "太報",
+              "url": "https://www.taisounds.com/news/content/77/317759"
+            }
+          ],
+          "topics": [
+            "ai"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Taiwan_Mobile_Taipei_Nangang_Service_Center_20171210.jpg",
+          "imageCredit": {
+            "author": "Solomon203",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Mobile_Taipei_Nangang_Service_Center_20171210.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "台湾モバイルの台北南港直営サービスセンター（2017年撮影）"
+          }
+        },
+        {
+          "id": "2026-12-29-0002-03",
+          "title": "アクションRPG『The Awakener: Battle Tendency』、PS5版の配信開始",
+          "summary": "Taner GamesのアクションRPG『The Awakener: Battle Tendency』が28日、PlayStation 5向けに配信されました。日本のPlayStation Storeでの販売価格は1650円です。PC版は今年5月にSteamで発売されていました。\n\nプレイヤーは複数の戦闘スタイルを持つキャラクターを操作して、多数の敵に挑みます。装備収集やキャラクター育成に加え、同じ端末で2人で遊ぶローカル協力プレイにも対応しています。",
+          "publishedAt": "2026-12-28T23:27:00+09:00",
+          "sources": [
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5"
+            },
+            {
+              "name": "PlayStation Store",
+              "url": "https://store.playstation.com/ja-jp/concept/10020099"
+            }
+          ],
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-28-2302",
       "edition": "update",
