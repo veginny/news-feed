@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:08:57+09:00",
+  "updatedAt": "2026-12-28T21:06:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,131 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-2106",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T21:06:25+09:00",
+      "markets": "",
+      "highlight": "キューバ大統領、米国の攻撃に反論　軍事的緊張の激化を避ける方針",
+      "articles": [
+        {
+          "id": "2026-12-28-2106-01",
+          "title": "キューバ大統領、米国の攻撃に反論　軍事的緊張の激化を避ける方針",
+          "summary": "キューバのディアスカネル大統領は28日、米国の軍事攻撃を非難する声明を発表し、米国を攻撃するための兵器は保有していないと主張しました。軍事的な緊張の激化を避けるために努力する一方、自衛権を行使する立場は維持すると述べました。\n\nロイター通信によると、大統領はこの攻撃で1人が負傷したと説明しています。トランプ米大統領は同日、米紙ウォールストリート・ジャーナルの取材に対し、現時点で直ちに追加攻撃を行う考えはないと述べました。",
+          "publishedAt": "2026-12-28T20:28:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15447588.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afpbb.com/articles/-/3669436"
+            }
+          ],
+          "topics": [
+            "us",
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Miguel_D%C3%ADaz-Canel_2023.jpg",
+          "imageCredit": {
+            "author": "Ricardo Stuckert/PR・Palácio do Planalto",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2023.jpg",
+            "caption": "資料写真：ディアスカネル大統領（2023年6月、パリで撮影された写真のトリミング版）"
+          }
+        },
+        {
+          "id": "2026-12-28-2106-02",
+          "title": "ドイツの集合住宅崩壊、救助活動が続く　死者1人、負傷者4人を確認",
+          "summary": "ドイツ西部レーバークーゼンで28日、集合住宅が部分的に崩壊し、州政府によると1人が死亡、4人が負傷しました。公共放送WDRによれば、崩壊した建物のがれきには少なくとも11人が取り残されていると当局がみており、市は救助活動を続けています。\n\n消防当局はがれきの下にいる1人と連絡が取れたものの、その後途絶えたと説明しました。市は周辺住民を避難させるとともに、行方不明者に関する問い合わせ窓口を設けています。建物が崩壊した原因は調査中です。",
+          "publishedAt": "2026-12-28T20:30:00+09:00",
+          "sources": [
+            {
+              "name": "ドイツ公共放送WDR",
+              "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+            },
+            {
+              "name": "レーバークーゼン市",
+              "url": "https://www2.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
+            }
+          ],
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-28-2106-03",
+          "title": "日イスラエル首脳が初の電話会談　中東情勢の安定へ対話継続で一致",
+          "summary": "高市早苗首相は28日、イスラエルのガディ・アイゼンコット首相と電話会談しました。今月11日のイスラエル新政権発足後、両首脳による会談は初めてで、イランやレバノンを含む中東情勢について意見を交わしました。\n\n外務省によると、両首脳はガザ地区とヨルダン川西岸の情勢改善に向けた進展が重要だという認識で一致しました。高市首相は入植地拡大や暴力の激化への懸念を伝え、アイゼンコット首相は新政権の立場を説明しました。両首脳は来年の外交関係樹立75周年も見据え、幅広い分野で対話を重ねることを確認しました。",
+          "publishedAt": "2026-12-28T18:28:00+09:00",
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/me_a/me1/il/pageit_000001_03423.html"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3188926?display=1"
+            }
+          ],
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Gadi_Eizenkot_%282016%29.jpg",
+          "imageCredit": {
+            "author": "U.S. Embassy Tel Aviv",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gadi_Eizenkot_(2016).jpg",
+            "caption": "資料写真：アイゼンコット氏（2016年8月、イスラエル軍参謀総長当時、トリミング版）"
+          }
+        },
+        {
+          "id": "2026-12-28-2106-04",
+          "title": "高校バスケ男子、決勝は中部大第一と開志国際　前回王者の福岡大大濠が敗退",
+          "summary": "全国高校バスケットボール選手権（ウインターカップ）は28日、東京体育館で男子準決勝2試合が行われました。中部大第一（愛知）は大会3連覇を狙った福岡大大濠（福岡）を70対64で下し、決勝進出を決めました。\n\nもう一方の準決勝では開志国際（新潟）が東山（京都）に101対91で勝ち、決勝に進出しました。日本バスケットボール協会の公式記録によると、開志国際の池田楓真は26得点、15アシストを記録しました。男子決勝は29日に行われます。",
+          "publishedAt": "2026-12-28T19:03:00+09:00",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800655&g=spo"
+            },
+            {
+              "name": "日本バスケットボール協会（準決勝第1試合）",
+              "url": "https://boxscore.japanbasketball.jp/wintercup2026/20261228_157.pdf"
+            },
+            {
+              "name": "日本バスケットボール協会（準決勝第2試合）",
+              "url": "https://boxscore.japanbasketball.jp/wintercup2026/20261228_158.pdf"
+            }
+          ],
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
+          "imageCredit": {
+            "author": "MaedaAkihiko",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
+            "caption": "資料写真：会場の東京体育館（2024年4月撮影）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-2008",
       "edition": "update",
@@ -5085,7 +5210,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "トランプ米大統領は12月28日、米軍がキューバを攻撃したと発表し、追加の対応も警告しました。米国がキューバへの経済制裁などを通じて圧力を強める中、被害の全容やキューバ政府の反応が注目されています。",
+      "summary": "米国は12月28日にキューバへの軍事攻撃を発表しました。キューバのディアスカネル大統領は米国の主張に反論し、緊張の激化を避ける一方で自衛権を維持する方針を示し、トランプ大統領は直ちに追加攻撃する考えはないと述べています。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -5094,8 +5219,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-28T16:17:00+09:00",
-      "articleCount": 1
+      "updatedAt": "2026-12-28T20:28:00+09:00",
+      "articleCount": 2
     },
     {
       "id": "japan-yearend-snow-2026",
