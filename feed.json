@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T05:02:45+09:00",
+  "updatedAt": "2026-12-29T06:01:59+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,69 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0601",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T06:01:59+09:00",
+      "markets": "",
+      "highlight": "OpenAI、Codex CloudでiPhone・iPadアプリのライブプレビューを提供開始",
+      "articles": [
+        {
+          "id": "2026-12-29-0601-01",
+          "title": "OpenAI、Codex CloudでiPhone・iPadアプリのライブプレビューを提供開始",
+          "summary": "OpenAIは28日、クラウド上でプログラミング作業を行うCodex Cloudに、iPhoneおよびiPad向けアプリのライブプレビュー機能を追加しました。利用者はアプリの作成や変更を指示し、チャットに表示されるプレビューを操作しながら改良を重ねられます。\n\n対象はCodex Cloudを利用できるChatGPT Plus、Pro、Businessのユーザーで、スマートフォンからもプレビューをブラウザーで開けます。プレビューはXcodeの設定なしで利用できますが、実際のネイティブアプリのビルド・署名・端末へのインストールには引き続きXcodeを搭載したMacが必要です。現時点でAndroidやApple Watch向けのプレビューには対応していません。",
+          "sources": [
+            {
+              "name": "OpenAI",
+              "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+            },
+            {
+              "name": "iClarified",
+              "url": "https://www.iclarified.com/104781/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-video"
+            }
+          ],
+          "publishedAt": "2026-12-29T03:38:40+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+          "imageCredit": {
+            "author": "Coolcaesar",
+            "license": "CC BY 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "caption": "資料写真：サンフランシスコのOpenAI本社建物（2025年6月撮影、掲載時の改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-0601-02",
+          "title": "IT業務管理ソフトHaloPSAの脆弱性悪用を確認　未修正の自社運用サーバーに停止を要請",
+          "summary": "ITサービスの業務管理ソフトHaloPSAを提供する英Halo Service Solutionsは28日、修正プログラムが適用されていない一部の自社運用型サーバーで、重大な脆弱性が実際に悪用されたことを確認しました。同社は対象顧客にサーバーを一時停止して修正を適用するよう求め、侵害の有無を確認するための案内も公開しました。\n\n同社が管理するクラウド環境では修正を適用して運用を再開しており、現時点で侵害の証拠は見つかっていないとしています。HaloPSAはITサービス事業者の問い合わせ対応や請求処理などに使われるため、侵害されると顧客情報や連携先サービスの認証情報にも影響するおそれがあります。同社は引き続き調査と監視を行っています。",
+          "sources": [
+            {
+              "name": "Halo Service Solutions",
+              "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+            }
+          ],
+          "publishedAt": "2026-12-29T03:50:00+09:00",
+          "topics": [
+            "software"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0502",
       "edition": "update",
@@ -5198,75 +5261,6 @@
       ]
     },
     {
-      "id": "2026-12-26-0503",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T05:03:03+09:00",
-      "markets": "",
-      "highlight": "ナイジェリア大統領、食料配給を巡る群衆事故に弔意　少なくとも19人死亡",
-      "articles": [
-        {
-          "id": "2026-12-26-0503-01",
-          "title": "ナイジェリア大統領、食料配給を巡る群衆事故に弔意　少なくとも19人死亡",
-          "summary": "ナイジェリアのティヌブ大統領は、南部クロスリバー州のカラバルで発生した群衆事故について、遺族への弔意を表明しました。地元警察によると、クリスマスに合わせた食料などの配布を求めて住民が集まり、少なくとも19人が死亡、12人が負傷しました。\n\n大統領は負傷者が必要な医療や支援を受けられるよう関係当局に求めました。また、慈善活動を続けながら、配布の方法を見直して安全を確保する必要があると述べました。現地では事故が起きた経緯の確認が進められています。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/68c1070deab91b557bd06b8da8a0c24f"
-            },
-            {
-              "name": "TVC News（ナイジェリア）",
-              "url": "https://www.tvcnews.tv/tinubu-mourns-victims-of-calabar-christmas-palliative-stampede/"
-            },
-            {
-              "name": "Daily Post Nigeria",
-              "url": "https://dailypost.ng/2026/12/25/tinubu-reacts-after-christmas-palliative-stampede-in-cross-river/"
-            }
-          ],
-          "publishedAt": "2026-12-26T02:44:06+09:00",
-          "topics": [
-            "society",
-            "disaster"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bola_Tinubu_portrait.jpg",
-          "imageCredit": {
-            "author": "Nosa Asemota",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-            "caption": "ナイジェリアのティヌブ大統領（2023年5月の公式肖像、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-0503-02",
-          "title": "大雪警報、北海道東部にも拡大　釧路・根室・十勝で交通障害に警戒",
-          "summary": "北海道で雪が強まり、帯広測候所は26日午前3時55分、帯広市などに大雪警報を発表しました。釧路地方気象台も午前4時20分ごろ、釧路市の一部や根室市などに大雪警報を発表しました。\n\n釧路・根室地方では明け方から朝にかけて、大雪による交通障害への警戒が必要です。根室地方には暴風雪や高潮の警報も出ている地域があります。外出や帰省に際しては最新の警報と交通機関の運行情報を確認してください。",
-          "sources": [
-            {
-              "name": "帯広測候所（気象庁）",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225185518_0_VPWW53_014030.xml"
-            },
-            {
-              "name": "釧路地方気象台",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225192114_0_VPWW53_014100.xml"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3185881"
-            }
-          ],
-          "publishedAt": "2026-12-26T04:20:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5488,7 +5482,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 13
+      "articleCount": 12
     },
     {
       "id": "iss-cooling-system-repair",
