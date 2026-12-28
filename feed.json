@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T03:03:59+09:00",
+  "updatedAt": "2026-12-29T05:02:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,125 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0502",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T05:02:45+09:00",
+      "markets": "",
+      "highlight": "米民主党、1月4日から大統領の軍事権限制限へ　キューバ攻撃受け",
+      "articles": [
+        {
+          "id": "2026-12-29-0502-01",
+          "title": "米民主党、1月4日から大統領の軍事権限制限へ　キューバ攻撃受け",
+          "summary": "米国のキューバへの軍事攻撃を受け、議会民主党は28日、来年1月に上下両院の主導権を握った後、大統領の軍事権限を制限する決議や、議会の承認を得ない軍事作戦への資金拠出を阻止する措置を進める方針を示しました。民主党のティム・ケイン上院議員は、新議会が招集される1月4日から対応に着手すると述べました。\n\nトランプ大統領は攻撃の必要性を主張していますが、民主党幹部は事前に協議を受けていないと批判しています。共和党内でも攻撃を支持する議員と、議会の承認を得なかった理由について説明を求める議員に意見が分かれています。大統領には拒否権があるため、民主党が実際にどこまで軍事行動を制限できるかは不透明です。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/cuba-strikes-spur-democrats-seek-limits-trumps-war-powers-2026-12-28/"
+            },
+            {
+              "name": "AFP",
+              "url": "https://www.afp.com/en/trump-cuba-strikes-spark-fury-cheers-us-congress"
+            }
+          ],
+          "publishedAt": "2026-12-29T03:27:00+09:00",
+          "topics": [
+            "us",
+            "politics",
+            "diplomacy"
+          ],
+          "storyId": "us-cuba-tensions-2026",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/United_States_Capitol_west_front_edit2.jpg",
+          "imageCredit": {
+            "author": "Architect of the Capitol / O.J.",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+            "caption": "資料写真：米国連邦議会議事堂（1997年、掲載時の改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-0502-02",
+          "title": "ナイジェリア北西部の集落で襲撃、少なくとも18人死亡　地元議員ら証言",
+          "summary": "ナイジェリア北西部ザムファラ州ブクユム地区の集落で襲撃があり、少なくとも18人が死亡したと地元議員や住民が28日、ロイターとAP通信に明らかにしました。住民によれば、住宅などにも被害が出ており、負傷者は病院に搬送されました。\n\n地元議員によると、28日には現地の状況は落ち着きを取り戻しました。州政府や警察、軍からは直ちにコメントが得られていません。ナイジェリア北部では武装集団による暴力や誘拐が続き、住民の安全確保が課題となっています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/africa/gunmen-kill-least-18-nigeria-village-lawmaker-residents-say-2026-12-28/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/nigeria-attack-zamfara-bukkuyum-41cdc2be1e9b4a00bb29369587f813c4"
+            }
+          ],
+          "publishedAt": "2026-12-29T01:36:43+09:00",
+          "topics": [
+            "security",
+            "society"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-29-0502-03",
+          "title": "インド財務省、国有銀行にサイバー対策と復旧計画の見直しを要請",
+          "summary": "インド財務省は28日、国有銀行の経営トップとの会合を開き、相次ぐサイバーセキュリティー事案を受けて、脅威への備えや対応・復旧計画を経営陣のレベルで見直すよう要請しました。同省は、顧客の資産とデータの安全確保を銀行の優先的な責務と位置付けています。\n\n各行には政府とインド準備銀行（中央銀行）の指針を実施するよう求めました。インドでは今月、バンク・オブ・マハラシュトラやバンク・オブ・インディアなど、複数の金融機関がサイバーセキュリティー事案を報告しています。金融サービスの安定性を確保するため、銀行の管理体制が点検されることになります。",
+          "sources": [
+            {
+              "name": "インド政府報道情報局",
+              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356160&lang=2&reg=48"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/india/india-asks-state-run-banks-review-cybersecurity-preparedness-after-recent-2026-12-28/"
+            }
+          ],
+          "publishedAt": "2026-12-28T23:50:00+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
+          "imageCredit": {
+            "author": "DesiBoy101",
+            "license": "CC BY 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "caption": "資料写真：インド準備銀行ムンバイ本部（2024年9月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-0502-04",
+          "title": "米FDA、新型コロナ関連医療機器の緊急使用許可終了を確認",
+          "summary": "米食品医薬品局（FDA）は28日、新型コロナウイルス感染症に関連する医療機器の緊急使用許可が26日をもって失効したと通知しました。対象には検査機器や呼吸用保護具、その他の緊急使用を認められていた医療機器が含まれます。\n\n米保健福祉長官は6月、通常の承認手続きで利用できる製品の普及を理由に、緊急使用許可を維持する状況ではなくなったと判断していました。FDAは180日間の移行期間の終了に伴い、輸入事業者に新しい手続きも案内しています。今後は通常の販売承認や適用される移行措置に従って流通することになります。",
+          "sources": [
+            {
+              "name": "米食品医薬品局（FDA）",
+              "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/437ce78"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/us-fda-ends-all-covid-19-medical-device-emergency-use-authorizations-2026-12-28/"
+            }
+          ],
+          "publishedAt": "2026-12-29T00:05:00+09:00",
+          "topics": [
+            "health",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FDA_Entrance_%2816792957331%29.jpg",
+          "imageCredit": {
+            "author": "Michael J. Ermarth / U.S. Food and Drug Administration",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg",
+            "caption": "資料写真：米FDA本部の建物（2015年3月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0303",
       "edition": "update",
@@ -5148,42 +5267,6 @@
       ]
     },
     {
-      "id": "2026-12-26-0307",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T03:07:02+09:00",
-      "markets": "",
-      "highlight": "北海道で大雪警報が拡大　富良野市など5市町村に発表、札幌でも暴風雪に警戒",
-      "articles": [
-        {
-          "id": "2026-12-26-0307-01",
-          "title": "北海道で大雪警報が拡大　富良野市など5市町村に発表、札幌でも暴風雪に警戒",
-          "summary": "旭川地方気象台は26日午前2時18分、富良野市、上富良野町、中富良野町、南富良野町、占冠村に大雪警報を発表しました。札幌管区気象台も同日午前1時34分時点で、札幌市や江別市に大雪・暴風雪警報、千歳市に大雪警報が出ているとしています。\n\n札幌市では26日昼前まで大雪による交通障害、同日朝から昼過ぎにかけて暴風雪に警戒が必要です。富良野市などでも昼前まで大雪による交通障害への警戒が呼びかけられています。年末の移動を予定する人は、最新の気象情報や交通情報を確認する必要があります。",
-          "sources": [
-            {
-              "name": "旭川地方気象台",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225171843_0_VPWW53_012000.xml"
-            },
-            {
-              "name": "札幌管区気象台",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225163458_0_VPWW53_016000.xml"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3185863"
-            }
-          ],
-          "publishedAt": "2026-12-26T02:18:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5388,7 +5471,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶し、国連安保理と総会の緊急会合開催を求めました。国連事務総長は攻撃を国際法違反だと非難し、両国に対話と緊張緩和を呼び掛けました。日本の外務省もキューバへの渡航延期を含めた再検討を求めており、外交上の対応が焦点です。",
+      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶し、国連安保理と総会の緊急会合開催を求めました。国連事務総長は攻撃を国際法違反だと非難し、緊張緩和を求めました。米議会民主党は新議会で大統領の軍事権限を制限する方針を示しており、外交と米国内の議会対応が焦点です。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -5397,15 +5480,15 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-29T01:49:00+09:00",
-      "articleCount": 6
+      "updatedAt": "2026-12-29T03:27:00+09:00",
+      "articleCount": 7
     },
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "iss-cooling-system-repair",
