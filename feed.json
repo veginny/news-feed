@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T21:06:25+09:00",
+  "updatedAt": "2026-12-28T22:08:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,105 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-2208",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T22:08:44+09:00",
+      "markets": "",
+      "highlight": "欧州のVega-C、イタリアの地球観測衛星6機を軌道投入　IRIDEは計45機に",
+      "articles": [
+        {
+          "id": "2026-12-28-2208-01",
+          "title": "欧州のVega-C、イタリアの地球観測衛星6機を軌道投入　IRIDEは計45機に",
+          "summary": "欧州宇宙機関（ESA）と打ち上げ事業者Avioは28日、南米仏領ギアナから打ち上げたVega-Cロケットがイタリアの地球観測計画「IRIDE」の衛星6機を軌道に投入したと発表しました。衛星は高度約550キロの軌道に配置され、IRIDEの軌道上の衛星は計45機となりました。\n\n今回のNimbus SAR衛星は、昼夜や雲の有無にかかわらず地表の高解像度レーダー画像を取得するために設計されています。イタリア宇宙機関（ASI）によると、打ち上げ後に衛星からの最初の信号を受信し、運用開始に向けた確認作業が始まっています。今後は地盤変動や洪水などの監視、災害対応への活用が期待されています。",
+          "sources": [
+            {
+              "name": "欧州宇宙機関（ESA）",
+              "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
+            },
+            {
+              "name": "Avio",
+              "url": "https://www.avio.com/press-release/avio-successfully-launches-six-nimbus-sar-satellites-of-the-italian-iride-program-with-vega-c-"
+            },
+            {
+              "name": "イタリア宇宙機関（ASI）",
+              "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/"
+            }
+          ],
+          "publishedAt": "2026-12-28T21:45:50+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://media.esa.int/global/public/common/image/2026/12/403258/image-thumb__403258__social_share/six-iride-satellites-lift-off-on-vega-c.5fb01f0e.jpg",
+          "imageCredit": {
+            "author": "© 2026 ESA-CNES-AVIO/Optique video du CSG–T. Leduc",
+            "license": "ESA報道・編集目的利用条件",
+            "licenseUrl": "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
+            "sourceUrl": "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/iride/six-iride-satellites-lift-off-on-vega-c",
+            "caption": "ESAが公表したIRIDE衛星を搭載するVega-Cの打ち上げ写真"
+          }
+        },
+        {
+          "id": "2026-12-28-2208-02",
+          "title": "NASA、アルテミスIIIのロケットを発射台へ移動開始　燃料充填試験に向け",
+          "summary": "米航空宇宙局（NASA）は28日、有人月探査計画「アルテミスIII」に使用するSLSロケットの一部を、フロリダ州のケネディ宇宙センターで発射台へ移動し始めたと発表しました。今回の移動はオリオン宇宙船を搭載していない地上試験用の構成で実施しています。\n\n発射台に到着した後は、燃料充填試験に向けた準備を進める予定です。アルテミスIIIでは宇宙飛行士4人が地球低軌道で約14日間の飛行を行い、民間企業が開発する月着陸船の試験機との接近・ドッキングを実証する計画です。2028年に予定するアルテミスIVでの有人月面着陸に向けた段階的な取り組みです。",
+          "sources": [
+            {
+              "name": "NASA（移動開始発表）",
+              "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/"
+            },
+            {
+              "name": "NASA（燃料充填試験計画）",
+              "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+            }
+          ],
+          "publishedAt": "2026-12-28T21:38:43+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/sls-short-stack-roll-out-dec-2026.jpg",
+          "imageCredit": {
+            "author": "NASA/Frankie Martin",
+            "license": "Public domain（米国政府の公式撮影）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
+            "caption": "組立棟から移動を開始したアルテミスIIIのSLSロケット（2026年12月28日）"
+          }
+        },
+        {
+          "id": "2026-12-28-2208-03",
+          "title": "マイナポータル障害、年末年始も電話相談を受付　電子申請停止は年明けも継続",
+          "summary": "デジタル庁は28日、不正アクセスに伴いマイナポータルの一部機能を停止していることを受け、12月29日から1月3日までの年末年始も電話で問い合わせを受け付けると発表しました。受付時間は午前9時30分から午後5時30分までです。\n\n当初から計画していた年末年始のメンテナンスにより、29日午前0時から1月4日午前8時30分まではマイナポータル全般が利用できなくなります。計画停止終了後も電子申請システムや法人設立等ワンストップサービスのメンテナンスを継続し、1月中のできるだけ早い再開を目指す方針です。デジタル庁は急ぎの手続きについて、自治体窓口や郵送などの代替手段を案内しています。",
+          "sources": [
+            {
+              "name": "デジタル庁",
+              "url": "https://www.digital.go.jp/press/20261228_01"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15447878.html"
+            }
+          ],
+          "publishedAt": "2026-12-28T21:28:00+09:00",
+          "topics": [
+            "software",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Tokyo_Garden_Terrace4.jpg",
+          "imageCredit": {
+            "author": "江戸村のとくぞう",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Garden_Terrace4.jpg",
+            "caption": "資料写真：デジタル庁が入居する東京ガーデンテラス紀尾井町（2016年7月撮影）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-2106",
       "edition": "update",
@@ -4893,115 +4992,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kao_Miura_2024_Worlds_Short_Program_8.jpg",
             "caption": "資料写真：2024年世界選手権男子SPで演技する三浦佳生選手（改変なし）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-2108",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T21:08:07+09:00",
-      "markets": "",
-      "highlight": "AMEDの研究評価システムに不正アクセス　研究提案書など約15万6000ファイル流出",
-      "articles": [
-        {
-          "id": "2026-12-25-2108-01",
-          "title": "AMEDの研究評価システムに不正アクセス　研究提案書など約15万6000ファイル流出",
-          "summary": "日本医療研究開発機構（AMED）は25日、研究課題のオンライン評価システムへの不正アクセスで、申請書類など約15万6000ファイルの流出が確認されたと発表しました。研究者の氏名や所属先、評価委員の生年月日やメールアドレスなども漏えいした可能性が極めて高いとしています。\n\n同機構は19日にシステムへの外部アクセスを遮断し、運用を停止しました。現時点では二次被害は確認されておらず、ほかの研究管理システムへの不正アクセスも認められていません。影響範囲の調査と対象者への通知を進める方針です。",
-          "publishedAt": "2026-12-25T20:17:00+09:00",
-          "topics": [
-            "health",
-            "tech",
-            "science"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "AMED",
-              "url": "https://www.amed.go.jp/news/other/20261225.html"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073168"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Yomiuri_Shimbun_Tokyo_Headquarters_Building_2.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yomiuri_Shimbun_Tokyo_Headquarters_Building_2.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "AMED本部が入る東京都千代田区の読売新聞ビル（2016年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-25-2108-02",
-          "title": "タモリさん、「ミュージックステーション」の司会を卒業へ　39年8カ月に幕",
-          "summary": "タレントのタモリさんは25日、テレビ朝日系の音楽番組「ミュージックステーション」の司会を同日限りで退くと、生放送の年末特番で発表しました。視聴者や番組スタッフに長年の支援への感謝を伝えました。\n\n1986年に始まった番組で、タモリさんは1987年4月から約40年にわたり司会を務めてきました。2021年には同一司会者による生放送音楽番組の放送期間でギネス世界記録に認定されています。番組自体は今後も続くと説明しました。",
-          "publishedAt": "2026-12-25T19:30:00+09:00",
-          "topics": [
-            "culture"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "スポーツニッポン",
-              "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/25/kiji/20261225s00041000269000c.html"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/entertainment/news/202612250001717.html"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073169"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-25-2108-03",
-          "title": "全日本レスリング、吉田アラシが男子97キロ級で4連覇　恒村友香子らも優勝",
-          "summary": "レスリングの全日本選手権は25日、東京・駒沢体育館で各階級の決勝が行われ、男子フリースタイル97キロ級で吉田アラシ選手が4連覇を達成しました。世界選手権銀メダリストの吉田選手は決勝で中央大学の濱田豊喜選手に勝利しました。\n\n女子59キロ級は恒村友香子選手、65キロ級は元木日陽里選手が制し、男子グレコローマン130キロ級では奈良勇太選手が優勝しました。今大会は2028年ロサンゼルス五輪代表選考の初戦に位置付けられており、来年5月の全日本選抜選手権と合わせて世界選手権代表の選考につながります。",
-          "publishedAt": "2026-12-25T20:01:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "日本レスリング協会",
-              "url": "https://www.japan-wrestling.jp/wp-content/uploads/2026/12/DAY_02_Prize.pdf"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073151"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-25-2108-04",
-          "title": "「麻雀ファイトガール」、PC・スマホ向けのコナステ版制作決定　事前登録を開始",
-          "summary": "コナミアーケードゲームスは25日、アーケード向けオンライン対戦ゲーム「麻雀ファイトガール」のコナステ版を制作すると発表しました。PCやスマートフォンで遊べるようになり、KONAMI IDを使えばアーケード版とのデータ連動も可能です。\n\n事前登録の受け付けを開始しており、正式な配信日と対応OSは未定です。29日から31日に東京ビッグサイトで開催されるコミックマーケット109では、コナステ版の試遊が行われる予定です。",
-          "publishedAt": "2026-12-25T19:51:48+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "コナミ公式",
-              "url": "https://p.eagate.573.jp/game/mfg/1/konasta/pre/index.html?type=3"
-            },
-            {
-              "name": "GAME Watch",
-              "url": "https://game.watch.impress.co.jp/docs/news/2168290.html"
-            },
-            {
-              "name": "4Gamer",
-              "url": "https://www.4gamer.net/games/070/G107047/20261225067/"
-            }
-          ]
         }
       ]
     },
