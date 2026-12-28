@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T00:02:36+09:00",
+  "updatedAt": "2026-12-29T01:05:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,105 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0105",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T01:05:03+09:00",
+      "markets": "",
+      "highlight": "キューバ、米国との外交関係断絶を表明　国連事務総長は攻撃を非難",
+      "articles": [
+        {
+          "id": "2026-12-29-0105-01",
+          "title": "キューバ、米国との外交関係断絶を表明　国連事務総長は攻撃を非難",
+          "summary": "キューバのロドリゲス外相は28日、米国による軍事攻撃を受け、米国との外交関係を断つと発表しました。外相は米国との協議が行われていたとする米側の説明も否定しました。これに対しトランプ米大統領は記者会見で、キューバの人権侵害こそ国際法違反だとの考えを示しました。\n\n国連のグテレス事務総長は同日、米国の攻撃は国際法に違反すると非難し、双方に緊張の緩和と自制を求めました。両国が対話を通じて問題を解決するよう呼び掛けています。",
+          "publishedAt": "2026-12-28T23:20:42+09:00",
+          "sources": [
+            {
+              "name": "ドイツ通信（WELT）",
+              "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b327039c4219ced89dc7f21/kuba-bricht-diplomatische-beziehungen-zu-den-usa-ab.html"
+            },
+            {
+              "name": "AFP（Jamaica Observer）",
+              "url": "https://www.jamaicaobserver.com/2026/12/28/cuba-breaks-off-diplomatic-ties-us-foreign-minister/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/"
+            }
+          ],
+          "topics": [
+            "us",
+            "diplomacy",
+            "security"
+          ],
+          "storyId": "us-cuba-tensions-2026",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bruno_Rodr%C3%ADguez_Parrilla.jpg",
+          "imageCredit": {
+            "author": "Presidencia El Salvador",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruno_Rodr%C3%ADguez_Parrilla.jpg",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "caption": "キューバのロドリゲス外相（2017年撮影）"
+          }
+        },
+        {
+          "id": "2026-12-29-0105-02",
+          "title": "外務省、キューバへの渡航延期も含めた再検討を呼び掛け",
+          "summary": "日本の外務省は28日、米国によるキューバへの攻撃を受け、同国の情勢変化に関する海外安全情報を発表しました。渡航を予定する人には必要性を慎重に判断し、延期も選択肢に入れるよう求めています。すでに滞在中の人には、航空便や現地情勢の最新情報を確認し、現地当局の指示に従うよう呼び掛けました。\n\n外務省は自宅待機が長引く可能性も考慮し、水や食料、医薬品などの備蓄を促しています。外務大臣の同日のメッセージによると、発表時点で日本人の被害情報は確認されていません。",
+          "publishedAt": "2026-12-28T23:46:00+09:00",
+          "sources": [
+            {
+              "name": "外務省・海外安全ホームページ",
+              "url": "https://www.anzen.mofa.go.jp/info/pcspotinfo_2026C058.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261228de99130"
+            },
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/fp/nsp/pageit_000001_00006.html"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "society"
+          ],
+          "storyId": "us-cuba-tensions-2026",
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "東京・霞が関の外務省庁舎（2018年撮影）"
+          }
+        },
+        {
+          "id": "2026-12-29-0105-03",
+          "title": "Epic Games Store、『Alien: Isolation』を24時間限定で無料配布",
+          "summary": "Epic Games Storeは29日午前1時（日本時間）、PC向けホラーゲーム『Alien: Isolation』の無料配布を開始しました。通常価格3980円のゲーム本編を、日本時間30日午前1時まで無料で受け取れます。期間中に入手手続きを完了すれば、終了後もプレイできます。\n\n2014年に発売された本作は、映画『エイリアン』の世界を舞台に、行方不明の母親を探すアマンダ・リプリーの物語を描きます。今回の配布は年末年始のホリデーセールの一環です。",
+          "publishedAt": "2026-12-29T01:00:00+09:00",
+          "sources": [
+            {
+              "name": "Epic Games Store",
+              "url": "https://store.epicgames.com/p/alien-isolation?lang=ja"
+            },
+            {
+              "name": "Game*Spark",
+              "url": "https://www.gamespark.jp/article/2026/12/29/176604.html"
+            }
+          ],
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0002",
       "edition": "update",
@@ -4970,130 +5069,6 @@
       ]
     },
     {
-      "id": "2026-12-26-0103",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T01:03:01+09:00",
-      "markets": "",
-      "highlight": "ゆうちょ銀行、国際送金サービスに不正アクセス　約4万5000人の情報が流出した可能性",
-      "articles": [
-        {
-          "id": "2026-12-26-0103-01",
-          "title": "ゆうちょ銀行、国際送金サービスに不正アクセス　約4万5000人の情報が流出した可能性",
-          "summary": "ゆうちょ銀行は25日、インターネットの国際送金サービスが不正アクセスを受け、利用者の個人情報が流出したと発表しました。利用登録者約4万5000人と送金の受取人が調査対象で、現時点で送金人379人、受取人360人の情報流出を確認しています。流出の可能性がある情報は氏名、住所、口座番号などで、残高や暗証番号、パスワードの流出は確認されていません。\n\n不正アクセスは20～21日に発生し、銀行が24日に検知してサービスを停止しました。不正送金や他サービスへの影響は確認されておらず、同行は対象者への個別連絡を進めるとともに、銀行を装った不審なメールなどに注意するよう求めています。",
-          "publishedAt": "2026-12-25T23:14:00+09:00",
-          "topics": [
-            "tech",
-            "society"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073213"
-            },
-            {
-              "name": "ゆうちょ銀行",
-              "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Osaka_Central_Postal_Office_%26_Japan_Post_Bank_Osaka_Branch.jpg",
-          "imageCredit": {
-            "author": "Mr.ちゅらさん",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_Central_Postal_Office_%26_Japan_Post_Bank_Osaka_Branch.jpg",
-            "caption": "資料写真：ゆうちょ銀行大阪支店（2024年8月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-26-0103-02",
-          "title": "フィンランド、領空侵入の飛行物体はロシアのミサイルの可能性が高いと発表　大使を召喚",
-          "summary": "フィンランドのストゥブ大統領は25日、23日に同国領空で撃墜された飛行物体について、ロシアの巡航ミサイルだった可能性が高いと明らかにしました。現段階ではフィンランドを意図的に標的とした根拠はなく、差し迫った軍事的脅威もないとし、調査を続けています。フィンランド外務省はロシア大使を召喚し、事案について説明するよう求めました。\n\n北大西洋条約機構（NATO）のルッテ事務総長はフィンランドとの連帯を表明しました。フィンランドはロシアによるウクライナ侵攻を受け、2023年にNATOに加盟しています。",
-          "publishedAt": "2026-12-25T19:57:59+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/bb36b7a2ce3ce3b6762454b486165257"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179221"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Alexander_Stubb_2024_%282%29.jpg",
-          "imageCredit": {
-            "author": "Kynnap（Jaan Kynnap）",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexander_Stubb_2024_(2).jpg",
-            "caption": "資料写真：フィンランドのストゥブ大統領（2024年5月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-26-0103-03",
-          "title": "全国のスキー場で営業開始の遅れ　予定日を過ぎて未開業・発表なし137カ所",
-          "summary": "雪不足などの影響で、全国のスキー場で今季の営業開始が遅れています。情報サイト「SURF&SNOW」によると、26日時点で掲載対象の375カ所のうち、予定日を過ぎても開業していないか、開業の発表がない施設は137カ所で、滑走できるのは87カ所でした。FNNによると、福島県南会津町の北日光たかつえスキー場は積雪がなく、18日に予定していた営業開始のめどが立っていません。\n\n長野県の白馬岩岳マウンテンリゾートも開業を延期し、25日には積雪のある一部エリアで別のイベントを開催しました。各施設は積雪状況を見ながら営業開始を判断する見通しです。",
-          "publishedAt": "2026-12-26T00:42:00+09:00",
-          "topics": [
-            "society",
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179238"
-            },
-            {
-              "name": "SURF&SNOW（営業情報）",
-              "url": "https://surfsnow.jp/open/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-0004",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T00:04:35+09:00",
-      "markets": "",
-      "highlight": "「ペルソナ4 リバイバル」、収録曲の先行配信開始　30周年特番で新アレンジを公開",
-      "articles": [
-        {
-          "id": "2026-12-26-0004-01",
-          "title": "「ペルソナ4 リバイバル」、収録曲の先行配信開始　30周年特番で新アレンジを公開",
-          "summary": "アトラスは25日、RPG「ペルソナ4 リバイバル」の収録曲「SNOWFLAKES -Revival-」の先行配信を開始しました。同シリーズ30周年のクリスマス特番で紹介した楽曲で、SpotifyやApple Musicなどを通じ世界向けに配信しています。新アレンジはアトラスサウンドチームが手がけ、佐々木詩織さんがボーカルを担当します。公式の歌詞付き映像も同日公開され、オリジナル・サウンドトラックは2027年2月18日に発売予定です。",
-          "publishedAt": "2026-12-25T21:23:17+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "ATLUS GAME MUSIC",
-              "url": "https://www.atlus.co.jp/gamemusic/news/1772/"
-            },
-            {
-              "name": "4Gamer.net",
-              "url": "https://www.4gamer.net/games/918/G091829/20261225073/"
-            },
-            {
-              "name": "ペルソナチャンネル",
-              "url": "https://p-ch.jp/news/27528/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5298,7 +5273,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国は12月28日にキューバへの軍事攻撃を発表しました。キューバは米国の主張に反論して緊張の激化回避と自衛権の維持を表明し、米大統領は直ちに追加攻撃する考えはないと述べています。フランスやメキシコ、中国、ロシアが攻撃を非難する一方、コロンビアは支持し、各国の立場が分かれています。",
+      "summary": "米国によるキューバへの軍事攻撃を受け、キューバ政府は米国との外交関係の断絶を表明しました。国連事務総長は国際法違反だと非難し、対話と緊張緩和を求めています。日本の外務省も渡航延期を含めた再検討を呼び掛けており、今後の外交・安全情勢が焦点です。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -5307,8 +5282,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-28T22:24:59+09:00",
-      "articleCount": 3
+      "updatedAt": "2026-12-28T23:46:00+09:00",
+      "articleCount": 5
     },
     {
       "id": "japan-yearend-snow-2026",
