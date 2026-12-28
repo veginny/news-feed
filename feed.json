@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:02:47+09:00",
+  "updatedAt": "2026-12-29T07:58:40+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,48 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0758",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T07:58:40+09:00",
+      "markets": "",
+      "highlight": "NASA、アルテミスIIIのロケットが発射台に到着　燃料充填試験へ",
+      "articles": [
+        {
+          "id": "2026-12-29-0758-01",
+          "title": "NASA、アルテミスIIIのロケットが発射台に到着　燃料充填試験へ",
+          "summary": "NASAは28日、有人月探査計画アルテミスIIIに使うSLSロケットの一部が米フロリダ州ケネディ宇宙センターの発射台に到着したと発表しました。移動は約10時間かかり、現地時間午後4時ごろに完了しました。今後は燃料充填試験に向けた準備を進めます。\n\nアルテミスIIIでは2027年に4人の宇宙飛行士を地球周回軌道に送り、民間企業が開発する月着陸船との接近・ドッキングを実証する計画です。2028年の有人月着陸を目指すアルテミスIVに向けた準備の一環となります。",
+          "publishedAt": "2026-12-29T07:54:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "NASA（到着発表）",
+              "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/"
+            },
+            {
+              "name": "NASA（発射台のライブ映像）",
+              "url": "https://www.youtube.com/watch?v=PhI1EBqEcmc"
+            }
+          ],
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png",
+          "imageCredit": {
+            "author": "NASA/Jonathan Shaban",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+            "caption": "現地時間12月28日、ケネディ宇宙センターの発射台に到着したアルテミスIIIのロケット（NASA撮影、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0702",
       "edition": "update",
@@ -5241,131 +5283,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum_(51839569977).jpg",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
             "caption": "ジェイソン・テイタム（2022年1月23日の資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-0704",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T07:04:42+09:00",
-      "markets": "",
-      "highlight": "ロシアとウクライナ、クリスマスの一時停戦期間終了　年末年始にも2回予定",
-      "articles": [
-        {
-          "id": "2026-12-26-0704-01",
-          "title": "ロシアとウクライナ、クリスマスの一時停戦期間終了　年末年始にも2回予定",
-          "summary": "ロシアとウクライナが合意したクリスマスの48時間の一時停戦は、日本時間26日午前6時1分に期間を終えました。監視に携わる米欧州軍は終了前に、停戦がおおむね維持されていると評価していました。\n\n一方、期間中はロシアとウクライナの双方が相手側による停戦違反を主張し、ウクライナ側は前線周辺で死傷者が出たと説明しています。今回の停戦は米国の仲介で合意した3回の一時停戦のうち最初のもので、次回は日本時間31日から48時間の予定です。恒久的な和平に向けた協議の進展は依然として焦点となっています。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073233"
-            },
-            {
-              "name": "ウクルインフォルム",
-              "url": "https://www.ukrinform.jp/rubric-ato/4198300-kurisumasuto-xin-nianno-ting-zhan-ri-chengwoukuraina-yu-dang-hui-pai-zhangga-fa-biao.html"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
-            }
-          ],
-          "publishedAt": "2026-12-26T06:02:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Christmas_trees_in_Kyiv_2024_%282%29.jpg",
-          "imageCredit": {
-            "author": "Kyiv City State Administration (Kyivcity.gov.ua)",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christmas_trees_in_Kyiv_2024_(2).jpg",
-            "caption": "ウクライナ・キーウのソフィア広場のクリスマスツリー（2024年12月6日、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-0704-02",
-          "title": "米国、クリスマス当日も暴風雪・停電が続く　航空便2000便以上が遅延",
-          "summary": "米国では25日のクリスマス当日も冬の嵐による航空便の欠航や遅れ、停電が相次ぎました。航空情報サイトのフライトアウェアによると、25日午後1時半までに全米で約370便が欠航し、2000便以上に遅れが発生しました。\n\n米北東部では寒冷前線の影響で気温が急激に低下し、メーン州を中心に広い範囲で停電が続いています。共同通信によると、25日午後時点で全米の停電は約19万戸でした。米国立気象局は道路の冠水や倒れた電線などに注意するよう呼びかけており、年末の交通にも影響が懸念されます。",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073234"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/0eebcec812ed50b7eaac1e8b51618dbe"
-            },
-            {
-              "name": "TIME",
-              "url": "https://time.com/article/2026/12/25/storm-disrupts-christmas-travel/"
-            }
-          ],
-          "publishedAt": "2026-12-26T04:57:08+09:00",
-          "topics": [
-            "us",
-            "disaster"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-26-0704-03",
-          "title": "パキスタン政府、アルジャジーラの首都支局閉鎖を説明　許認可の失効を理由に",
-          "summary": "パキスタンのタラル情報相は25日、カタールを拠点とする国際放送局アルジャジーラについて、必要な法令上の手続きを満たさない限り、同国内の事務所を運営できないとの見解を示しました。AP通信によると、2016年と2017年に発行された首都イスラマバードの事務所の許可が失効し、更新されていなかったと政府は説明しています。\n\nアルジャジーラは閉鎖措置を報道の自由を損なうものだと批判し、決定の撤回を求めました。同局によると、12月5日以降、同国内で英語放送やウェブサイトへのアクセスにも支障が生じていました。政府と同局の対立の背景には、同月に起きた鉱山施設での襲撃事件の報道を巡る見解の相違もあります。",
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/pakistan-al-jazeera-permit-attack-coverage-islamabad-a431eee64d0350a861c3c2539b44e818"
-            },
-            {
-              "name": "アルジャジーラ（当事者発表）",
-              "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
-            }
-          ],
-          "publishedAt": "2026-12-26T05:13:24+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Al_Jazeera_Network_building_in_Wadi_Al_Sail_Doha.jpg",
-          "imageCredit": {
-            "author": "Carlos Duarte Do Nascimento (chesterbr)",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Al_Jazeera_Network_building_in_Wadi_Al_Sail_Doha.jpg",
-            "caption": "カタール・ドーハのアルジャジーラの建物（2010年、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-0704-04",
-          "title": "NBA、スパーズが昨季王者ニックスに勝利　ウェンバンヤマ41得点13リバウンド",
-          "summary": "米プロバスケットボールNBAのサンアントニオ・スパーズは25日、ニューヨーク・ニックスに93対91で勝利しました。フランス出身のビクター・ウェンバンヤマが41得点と13リバウンドを記録し、スパーズをけん引しました。\n\n今回の対戦は、ニックスが優勝した2026年NBAファイナル以来の両チームの直接対決でした。ニックスのジェイレン・ブランソンは32得点を挙げましたが、スパーズが接戦を制しました。スパーズは今季27勝6敗、ニックスは15勝16敗となりました。",
-          "sources": [
-            {
-              "name": "NBA公式",
-              "url": "https://www.youtube.com/watch?v=71V-iwNKNsQ"
-            },
-            {
-              "name": "theScore（AP通信）",
-              "url": "https://www.thescore.com/nba/news/3692740/wemby-leads-spurs-past-knicks-in-christmas-day-nba-finals-rematch"
-            }
-          ],
-          "publishedAt": "2026-12-26T04:50:36+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
-          "imageCredit": {
-            "author": "Daiei Onoguchi",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2025_NBA_Cup.jpg",
-            "caption": "ビクター・ウェンバンヤマ（2025年12月のNBAカップ、資料写真）"
           }
         }
       ]
