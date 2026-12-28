@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:02:51+09:00",
+  "updatedAt": "2026-12-29T03:03:59+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0303",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T03:03:59+09:00",
+      "markets": "",
+      "highlight": "キューバ国連大使、安保理と総会の緊急会合を要請　開催日程は調整中",
+      "articles": [
+        {
+          "id": "2026-12-29-0303-01",
+          "title": "キューバ国連大使、安保理と総会の緊急会合を要請　開催日程は調整中",
+          "summary": "キューバのグスマン国連大使は28日、米国の軍事攻撃を巡り、安全保障理事会と国連総会の緊急会合を開くよう要請したと明らかにしました。大使はキューバが米国を攻撃する計画を持っていたとの主張を否定し、国連に平和と安全の維持を求めました。トランプ米大統領はこれに対し、キューバの人権侵害を問題視し、攻撃を正当化する立場を示しています。\n\nロイターによると、国連関係の外交官らは安保理の会合が29日に開かれる可能性があるとしています。ただし、報道時点で開催日程は確定していません。",
+          "publishedAt": "2026-12-29T01:49:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/"
+            },
+            {
+              "name": "APA通信",
+              "url": "https://en.apa.az/america/cuba-calls-for-emergency-un-security-council-meeting-545031"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/United_Nations_General_Assembly_Building.jpg",
+          "imageCredit": {
+            "author": "Superbass",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Building.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "ニューヨークの国連総会議場のある建物（2024年撮影、掲載画像の改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-0303-02",
+          "title": "佳子さま、32歳の誕生日　子どもや障害のある人との交流を重ねる",
+          "summary": "秋篠宮家の次女、佳子さまは29日、32歳の誕生日を迎えられました。宮内庁は今月4日に赤坂御用地で撮影された映像と、この1年の活動について公表しました。3月には浜松市でブラジルやペルーにルーツがある子どもたちの通う学校を訪問されました。\n\n手話を用いた公務や障害のある人たちとの交流にも引き続き取り組まれています。宮内庁によると、誰もが安心して生活でき、選択肢を広く持てる社会を願われているということです。",
+          "publishedAt": "2026-12-29T00:00:00+09:00",
+          "sources": [
+            {
+              "name": "宮内庁",
+              "url": "https://www.kunaicho.go.jp/watch/activity/activity03/a03/birthday03-r081229.html"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3189101?display=1"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2073934"
+            }
+          ],
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/11.06.2025_-_Princesa_Imperial_do_Jap%C3%A3o%2C_Kako_de_Akishino_%2854583320225%29.jpg",
+          "imageCredit": {
+            "author": "Ricardo Stuckert / ブラジル大統領府（Lula Oficial）",
+            "license": "CC BY-SA 2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:11.06.2025_-_Princesa_Imperial_do_Jap%C3%A3o%2C_Kako_de_Akishino_(54583320225).jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "ブラジル訪問時の佳子さま（2025年6月11日、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-29-0303-03",
+          "title": "米政権、40億ドルのホームレス支援制度見直しを巡り最高裁に申請",
+          "summary": "トランプ米政権は28日、ホームレス支援の助成制度を見直すことを認めるよう連邦最高裁に緊急申請しました。政権は2026会計年度の40億ドル超の予算のうち、13億ドルを一時的な住居や支援サービスを提供する事業に振り向ける計画です。ロードアイランド州の連邦地裁は11月、住宅都市開発省による制度変更を違法と判断していました。\n\n政権側は地裁が行政機関の権限に介入したと主張しています。一方、原告の支援団体などは従来の恒久的な住宅支援が削減されることを問題視しており、最高裁の判断が注目されます。",
+          "publishedAt": "2026-12-29T02:04:05+09:00",
+          "sources": [
+            {
+              "name": "米連邦最高裁（事件記録）",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26a921.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/trump-administration-asks-high-court-allow-homelessness-program-revamp-2026-12-28/"
+            }
+          ],
+          "topics": [
+            "us",
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/US_Supreme_Court_-_original.jpg",
+          "imageCredit": {
+            "author": "Jarek Tuszyński",
+            "license": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_-_original.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "ワシントンの米連邦最高裁庁舎（2009年撮影）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0202",
       "edition": "update",
@@ -5082,36 +5184,6 @@
       ]
     },
     {
-      "id": "2026-12-26-0206",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T02:06:01+09:00",
-      "markets": "",
-      "highlight": "Epic Games Store、「DEATHLOOP」を無料配布　12月27日午前1時まで",
-      "articles": [
-        {
-          "id": "2026-12-26-0206-01",
-          "title": "Epic Games Store、「DEATHLOOP」を無料配布　12月27日午前1時まで",
-          "summary": "Epic Games Storeは日本時間26日午前1時、PC向けゲーム「DEATHLOOP」の24時間限定の無料配布を開始しました。通常価格は8778円で、27日午前1時までに入手すれば配布終了後もプレイできます。\n\n2021年に発売された同作は、Arkane Studiosが開発し、Bethesda Softworksが販売するアクションゲームです。同じ一日を繰り返す島を舞台に、時間のループから抜け出すための探索や謎解きを行います。Windows向けで、日本語の音声とテキストに対応します。",
-          "sources": [
-            {
-              "name": "Epic Games Store",
-              "url": "https://store.epicgames.com/ja/p/deathloop"
-            },
-            {
-              "name": "Game*Spark",
-              "url": "https://www.gamespark.jp/article/2026/12/26/176551.html"
-            }
-          ],
-          "publishedAt": "2026-12-26T01:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5316,7 +5388,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国によるキューバへの軍事攻撃を受け、キューバ政府は米国との外交関係の断絶を表明しました。国連事務総長は国際法違反だと非難し、対話と緊張緩和を求めています。日本の外務省も渡航延期を含めた再検討を呼び掛けており、今後の外交・安全情勢が焦点です。",
+      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶し、国連安保理と総会の緊急会合開催を求めました。国連事務総長は攻撃を国際法違反だと非難し、両国に対話と緊張緩和を呼び掛けました。日本の外務省もキューバへの渡航延期を含めた再検討を求めており、外交上の対応が焦点です。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -5325,8 +5397,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-28T23:46:00+09:00",
-      "articleCount": 5
+      "updatedAt": "2026-12-29T01:49:00+09:00",
+      "articleCount": 6
     },
     {
       "id": "japan-yearend-snow-2026",
