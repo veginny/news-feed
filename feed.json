@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T06:01:59+09:00",
+  "updatedAt": "2026-12-29T07:02:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,116 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0702",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T07:02:47+09:00",
+      "markets": "米ダウ57.23ドル安、WTI79.89ドル",
+      "highlight": "国連安保理、キューバ情勢巡り緊急会合の開催決定　日本時間30日午前0時",
+      "articles": [
+        {
+          "id": "2026-12-29-0702-01",
+          "title": "国連安保理、キューバ情勢巡り緊急会合の開催決定　日本時間30日午前0時",
+          "summary": "国連安全保障理事会は28日、米国によるキューバへの軍事攻撃を受け、29日午前10時（日本時間30日午前0時）に緊急会合を開くことを決めました。今月の議長国リベリアが開催日程を明らかにしました。ロシアの国連代表部によると、ロシアと中国も会合の開催を求めています。\n\nキューバは安保理に加え、国連総会でも緊急会合を開くよう要請していました。安保理では緊張緩和に向けた国際社会の対応が焦点となります。",
+          "publishedAt": "2026-12-29T05:59:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "security"
+          ],
+          "storyId": "us-cuba-tensions-2026",
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15448522.html"
+            },
+            {
+              "name": "AFP通信（NAMPA掲載）",
+              "url": "https://www.nampa.org/text/23100484"
+            },
+            {
+              "name": "国連",
+              "url": "https://transcripts.un.org/en/asset/k1o/k1obh81lc9"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg",
+          "imageCredit": {
+            "author": "Jdforrester",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg",
+            "caption": "資料写真：ニューヨークの国連安保理議場（2024年9月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-0702-02",
+          "title": "NYダウ57ドル安、3営業日ぶり反落　ナスダックも下落",
+          "summary": "28日の米株式市場で、ダウ工業株30種平均は連休前の24日比57.23ドル安（0.11%安）の50,481.92ドルで取引を終えました。S&P500は0.16%安、ナスダック総合指数は0.38%安でした。米国のキューバ攻撃に伴う地政学リスクや、対中AI半導体輸出規制を巡る懸念が投資家の心理を圧迫しました。\n\n大型テック株や旅行関連株が下落する一方、レアアース関連株の一部は上昇しました。年末休暇で米市場の売買高は直近20営業日の平均を下回りました。",
+          "publishedAt": "2026-12-29T06:00:00+09:00",
+          "topics": [
+            "stocks",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-1ddfc7c05f6a6ae4723282764044f2be"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15448590.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
+          "imageCredit": {
+            "author": "Ryan Schwark",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
+            "caption": "資料写真：ニューヨーク証券取引所（2024年6月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-0702-03",
+          "title": "NY原油先物79.89ドル、3営業日続落　キューバ情勢の供給への影響は限定的との見方",
+          "summary": "28日のニューヨーク原油先物市場で、米国産WTIの2027年2月渡しは前営業日比1.04ドル安の1バレル79.89ドルで終了し、3営業日続落しました。北海ブレント原油も65セント安の90.15ドルとなりました。米国によるキューバへの軍事攻撃を受けて一時上昇しましたが、キューバは主要な原油供給国ではなく、供給への影響は限定的との見方が広がりました。\n\n市場では中東情勢や米国とイランの交渉の行方も引き続き注視されています。",
+          "publishedAt": "2026-12-29T04:42:00+09:00",
+          "topics": [
+            "energy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15448602.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
+            },
+            {
+              "name": "みんかぶ",
+              "url": "https://fu.minkabu.jp/news/741756"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pumpjacks_in_Texas.JPG",
+          "imageCredit": {
+            "author": "ErgoSum88",
+            "license": "Public domain（著作者による権利放棄）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pumpjacks_in_Texas.JPG",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpjacks_in_Texas.JPG",
+            "caption": "資料写真：米テキサス州ミッドランド近郊の油田（2006年7月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0601",
       "edition": "update",
@@ -5465,7 +5575,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶し、国連安保理と総会の緊急会合開催を求めました。国連事務総長は攻撃を国際法違反だと非難し、緊張緩和を求めました。米議会民主党は新議会で大統領の軍事権限を制限する方針を示しており、外交と米国内の議会対応が焦点です。",
+      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理はキューバ情勢に関する緊急会合を29日午前10時（日本時間30日午前0時）に開催すると決定しました。国連事務総長は緊張緩和を求め、米議会民主党は新議会で大統領の軍事権限を制限する方針を示しています。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -5474,8 +5584,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-29T03:27:00+09:00",
-      "articleCount": 7
+      "updatedAt": "2026-12-29T05:59:00+09:00",
+      "articleCount": 8
     },
     {
       "id": "japan-yearend-snow-2026",
