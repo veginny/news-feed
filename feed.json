@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:02:50+09:00",
+  "updatedAt": "2026-12-28T09:01:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,97 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-0901",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T09:01:03+09:00",
+      "markets": "",
+      "highlight": "トランプ米大統領、対中半導体規制法案に署名せず　拒否権は行使せず成立を容認",
+      "articles": [
+        {
+          "id": "2026-12-28-0901-01",
+          "title": "トランプ米大統領、対中半導体規制法案に署名せず　拒否権は行使せず成立を容認",
+          "summary": "トランプ米大統領は27日、先端半導体や半導体製造装置の輸出管理を強化する法案に署名しない一方、法律の成立は容認する意向を表明しました。24日に署名する考えを示していたことから、方針を転換した形です。トランプ氏は法案が中国との関係を損なうと主張しています。\n\n法案は米議会の上下両院をすでに通過しており、拒否権を行使しなければ2027年1月1日に成立する見通しです。米国の先端半導体の輸出管理に対する議会の権限を強化するほか、日本やオランダなど半導体製造装置の供給国にも影響する内容となっています。",
+          "publishedAt": "2026-12-28T06:36:00+09:00",
+          "topics": [
+            "semiconductors",
+            "us",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800114&g=int"
+            },
+            {
+              "name": "TBSテレビ",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3187460?display=1"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+          "imageCredit": {
+            "author": "Daniel Torok / White House",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+            "caption": "トランプ米大統領の公式肖像（2025年撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0901-02",
+          "title": "サッカー豪州代表、ポポビッチ監督が退任　クラブの指導者に転身へ",
+          "summary": "オーストラリアサッカー連盟は28日、男子代表のトニー・ポポビッチ監督が退任すると発表しました。クラブチームで指導する新たな機会を求めての決断と説明しています。ポポビッチ氏は2024年9月に就任し、今年のワールドカップでは豪州を決勝トーナメント1回戦に導きました。\n\n代表監督としての成績は26試合で12勝7分けでした。連盟は2027年3月の国際試合期間に向けて、後任監督の選定を進めます。",
+          "publishedAt": "2026-12-28T08:06:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ABC（オーストラリア）",
+              "url": "https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028"
+            },
+            {
+              "name": "news.com.au",
+              "url": "https://www.news.com.au/sport/football/socceroos-on-the-hunt-for-a-new-coach-after-tony-popovic-quits/news-story/2e708731f6f4df7b8f2f4882edeeb0e3"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tony_Popovic-2010-08-03.jpg",
+          "imageCredit": {
+            "author": "Camw",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tony_Popovic-2010-08-03.jpg",
+            "caption": "シドニーFCで指導するトニー・ポポビッチ氏（2010年の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-0901-03",
+          "title": "豪クイーンズランド州の熱帯低気圧、サイクロンへの発達見通しを撤回　大雨警戒は継続",
+          "summary": "オーストラリア気象局は28日午前、クイーンズランド州北部沖の熱帯低気圧04Uがサイクロンに発達する見通しを撤回しました。現地時間午前7時時点（日本時間午前6時）にクックタウンの北約100キロにあり、中心付近の持続風速は時速55キロでした。\n\n気象局はサイクロン警報を解除した一方、強風と局地的な激しい雨への警報を継続しています。沿岸の一部では24時間で300ミリを超える降雨が予想されており、急激な浸水や洪水に警戒が必要です。気象局は住民に自治体の防災情報を確認するよう呼びかけています。",
+          "publishedAt": "2026-12-28T07:12:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "オーストラリア気象局（公式発表）",
+              "url": "https://www.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.txt"
+            },
+            {
+              "name": "ABC（オーストラリア）",
+              "url": "https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-28-0702",
       "edition": "update",
@@ -4921,171 +5012,6 @@
       ]
     },
     {
-      "id": "2026-12-25-0900",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T09:00:45+09:00",
-      "markets": "",
-      "highlight": "東京都区部の消費者物価、12月は3.1％上昇　光熱費の上昇が押し上げ",
-      "articles": [
-        {
-          "id": "2026-12-25-0900-01",
-          "title": "東京都区部の消費者物価、12月は3.1％上昇　光熱費の上昇が押し上げ",
-          "summary": "総務省が25日に公表した12月の東京都区部の消費者物価指数（中旬速報値）は、生鮮食品を除いた総合指数が前年同月比3.1％上昇しました。改定後の11月の2.8％から伸びが拡大しました。\n\n総合指数も3.1％上昇し、生鮮食品とエネルギーを除く総合指数は2.6％上昇しました。電気代は11.6％、ガス代は18.1％上がり、光熱・水道の上昇率は前月の8.5％から10.8％に拡大しました。東京都区部の指数は全国の消費者物価に先立つ指標で、今後の日銀の金融政策を判断する材料の一つとなります。",
-          "sources": [
-            {
-              "name": "総務省統計局",
-              "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf"
-            },
-            {
-              "name": "ザイFX！",
-              "url": "https://zai.diamond.jp/articles/-/501415"
-            }
-          ],
-          "publishedAt": "2026-12-25T08:30:00+09:00",
-          "topics": [
-            "rates_fx",
-            "society"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-25-0900-02",
-          "title": "11月の完全失業率、2.5％に上昇　有効求人倍率は1.20倍に改善",
-          "summary": "総務省が25日に発表した11月の完全失業率（季節調整値）は2.5％で、前月から0.1ポイント上昇しました。就業者数は6878万人で前年同月から16万人増え、4か月連続で増加しました。完全失業者数は168万人と前年同月から3万人減少しました。\n\n厚生労働省が同日公表した有効求人倍率（季節調整値）は1.20倍となり、10月の1.19倍を上回りました。新規求人倍率も前月から0.07ポイント上昇し2.16倍となりました。",
-          "sources": [
-            {
-              "name": "総務省統計局",
-              "url": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html"
-            },
-            {
-              "name": "厚生労働省",
-              "url": "https://www.mhlw.go.jp/stf/newpage_78177.html"
-            },
-            {
-              "name": "ザイFX！",
-              "url": "https://zai.diamond.jp/articles/-/501416"
-            }
-          ],
-          "publishedAt": "2026-12-25T08:30:00+09:00",
-          "topics": [
-            "society",
-            "rates_fx"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-25-0900-03",
-          "title": "NASA、ISS冷却装置修理の次回船外活動を27日に延期　固着部品の取り外し方法を検討",
-          "summary": "米航空宇宙局（NASA）は日本時間25日午前8時53分、国際宇宙ステーション（ISS）の冷却装置を修理する次回の船外活動を、当初予定の26日から27日以降に延期すると発表しました。新たな開始予定は日本時間27日午後9時30分です。\n\n24日の船外活動で部品が固着し作業が完了しなかったため、地上の技術者が新たな取り外し方法を検討しています。次回はアニル・メノン飛行士とジョシュア・クトリク飛行士が作業を再開し、故障したポンプを予備品に交換する計画です。ISSはもう一方の冷却系統で安定した状態を保っており、必要に応じて3回目の船外活動の日程も決めるとしています。",
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/"
-            },
-            {
-              "name": "Space.com",
-              "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
-            }
-          ],
-          "publishedAt": "2026-12-25T08:53:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "storyId": "iss-cooling-system-repair",
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2021e064216-alt.jpg",
-          "imageCredit": {
-            "author": "NASA",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/nasa-updates-spacewalk-dates-to-replace-space-station-pump-module/",
-            "caption": "2021年11月8日、クルードラゴンから撮影したISSの合成写真（実写モザイク、資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-0704",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T07:04:49+09:00",
-      "markets": "",
-      "highlight": "トランプ米大統領、対中半導体輸出規制法案に署名へ　拒否権を行使しない意向",
-      "articles": [
-        {
-          "id": "2026-12-25-0704-01",
-          "title": "トランプ米大統領、対中半導体輸出規制法案に署名へ　拒否権を行使しない意向",
-          "summary": "トランプ米大統領は24日、NBCニュースのインタビューで、中国向けの先端半導体の輸出規制を強化する法案に署名する意向を示しました。法案は21日に米議会を通過しており、大統領が署名すれば成立します。\n\n法案には、先端半導体の輸出管理を強化するとともに、同盟国にも中国向け半導体製造装置の輸出規制を米国と同等の水準にするよう求める措置が盛り込まれています。トランプ氏は半導体産業への影響を懸念していましたが、拒否権は行使しないと説明しました。中国側は法案が成立した場合には対抗措置を取ると表明しており、米中が24日に合意した貿易休戦延長への影響が注目されます。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122500093&g=int"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3182775?display=1"
-            }
-          ],
-          "publishedAt": "2026-12-25T05:02:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-          "imageCredit": {
-            "author": "Daniel Torok / White House",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-            "caption": "トランプ米大統領の公式肖像（2025年6月撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-25-0704-02",
-          "title": "米国の暴風雨、約25万契約で停電　東部で道路冠水、航空便の遅延は4800便超に",
-          "summary": "米国を襲った冬の暴風雨で、電力供給の状況を集計するPowerOutage.usによると、日本時間25日午前5時時点で約25万契約が停電しました。コネティカット州では4万4000件超、ニューヨーク州では約3万5000件の停電が発生しました。\n\n米東部では強風と大雨により道路の冠水や倒木が相次ぎ、コネティカット州の一部には鉄砲水警報が出されました。航空便追跡サービスFlightAwareによると、24日の米国国内便や米国発着便の遅延は4800便超、欠航は570便超に増えました。米国の気象当局は東部の各地に洪水関連の警報などを出しています。",
-          "sources": [
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/holiday-travel-storms-christmas-eve-b48c71ef0edba911f00fdfa9872fbc1f"
-            }
-          ],
-          "publishedAt": "2026-12-25T06:22:33+09:00",
-          "topics": [
-            "disaster",
-            "us"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-25-0704-03",
-          "title": "名古屋市で3日連続の強盗致傷事件　男女2人が負傷、警察が関連を捜査",
-          "summary": "名古屋市中区で24日夜、男女2人が複数の人物に襲われ、かばんを奪われる事件が発生しました。警察などによると、2人はいずれも負傷しましたが、命に別条はありません。奪われたかばんの中身は捜査中です。\n\n名古屋市では22日と23日にも強盗致傷事件が発生し、今回で3日連続となりました。愛知県警は逃走した人物らの行方を追うとともに、3件の事件の関連を調べています。",
-          "sources": [
-            {
-              "name": "CBCテレビ（JNN）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3182771?display=1"
-            },
-            {
-              "name": "東海テレビ（FNN）",
-              "url": "https://www.fnn.jp/articles/-/1178526"
-            }
-          ],
-          "publishedAt": "2026-12-25T05:24:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5299,7 +5225,7 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 4,
+      "articleCount": 3,
       "updatedAt": "2026-12-28T03:33:45+09:00"
     },
     {
