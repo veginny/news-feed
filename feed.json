@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T01:05:03+09:00",
+  "updatedAt": "2026-12-29T02:02:51+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,49 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0202",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T02:02:51+09:00",
+      "markets": "",
+      "highlight": "Blackboard、世界の学習システムを大部分復旧　被害を受けた一部顧客は除く",
+      "articles": [
+        {
+          "id": "2026-12-29-0202-01",
+          "title": "Blackboard、世界の学習システムを大部分復旧　被害を受けた一部顧客は除く",
+          "summary": "米教育ソフト企業Blackboardは28日、サイバーセキュリティー事案に伴う世界的な学習管理システム（LMS）の停止について、直接影響を受けた一部の顧客を除いて復旧したと発表しました。公式の稼働状況ページを復旧後の監視段階に移しています。ログインできない機関に対しては、認証設定を確認し、必要に応じてサポートに連絡するよう案内しました。\n\nベルギーのアントワープ大学も同日、動作試験が完了して学生・教員向けにサービスを再開したと発表しました。同大学ではデータの窃取は確認されておらず、試験期間中は代替の学習環境を引き続き利用可能にする方針です。",
+          "publishedAt": "2026-12-28T22:35:23+09:00",
+          "sources": [
+            {
+              "name": "Blackboard（稼働状況）",
+              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+            },
+            {
+              "name": "アントワープ大学",
+              "url": "https://www.uantwerpen.be/nl/overuantwerpen/pers/persberichten-nieuws/2026/blackboard-update/"
+            },
+            {
+              "name": "ノースダコタ大学システム（稼働状況）",
+              "url": "https://status.ndus.edu/notices/btihdloopaffzivc-blackboard-lms-service-interruption-global-incident-report-for-blackboard-inc"
+            }
+          ],
+          "topics": [
+            "software",
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Blackboard_Inc..JPG",
+          "imageCredit": {
+            "author": "AgnosticPreachersKid",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackboard_Inc..JPG",
+            "caption": "米ワシントンのBlackboard旧本社（2008年撮影の資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0105",
       "edition": "update",
