@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:01:03+09:00",
+  "updatedAt": "2026-12-28T10:07:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,69 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-1007",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-28T10:07:06+09:00",
+      "markets": "",
+      "highlight": "教育プラットフォームBlackboard、復旧作業を開始　不正アクセスの経路も公表",
+      "articles": [
+        {
+          "id": "2026-12-28-1007-01",
+          "title": "教育プラットフォームBlackboard、復旧作業を開始　不正アクセスの経路も公表",
+          "summary": "教育機関向け学習管理システム「Blackboard LMS」の運営会社は日本時間28日午前、不正アクセスを受けて停止していたサービスの復旧作業を開始したと発表しました。不正アクセスはシングルサインオンの設定に関する問題を通じ、一部の利用機関の環境で発生したと説明しました。同社は直接影響を受けたとみられる機関すべてに連絡済みで、それ以外の機関ではデータへの不正アクセスはなかったとしています。\n\nまず試験環境、続いて本番環境を復旧させ、24～36時間かけて全サービスを利用可能にする見通しです。一部の機関には再開前の設定変更が必要で、運営会社は外部の専門家と引き続き調査を進めます。",
+          "publishedAt": "2026-12-28T08:30:00+09:00",
+          "topics": [
+            "software",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Blackboard（公式発表）",
+              "url": "https://www.blackboard.com/outage-updates"
+            },
+            {
+              "name": "Blackboard（稼働状況）",
+              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Blackboard_Inc..JPG",
+          "imageCredit": {
+            "author": "AgnosticPreachersKid",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackboard_Inc..JPG",
+            "caption": "米ワシントンのBlackboard旧本社（2008年撮影の資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-28-1007-02",
+          "title": "『フォートナイト』と『ロード・オブ・ザ・リング』のコラボアイテムが登場　4キャラクターの衣装を販売",
+          "summary": "Epic Gamesの『フォートナイト』で28日午前9時から、映画『ロード・オブ・ザ・リング』とのコラボアイテムがアイテムショップに登場しました。ガンダルフ、アラゴルン、レゴラス、サウロンの4キャラクターの衣装が購入できます。\n\nゴラムのサイドキックや大鷲グワイヒアのグライダーなども登場しています。衣装や関連アイテム計19点を収録したセットの価格は4500 V-Bucksです。",
+          "publishedAt": "2026-12-28T09:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Fortnite（公式アイテムショップ）",
+              "url": "https://www.fortnite.com/item-shop/offers/lord-of-the-rings-bundle-a681fdbb?assetType=Offer&itemNotAvailable=true&title=Fallow+the+Fallen"
+            },
+            {
+              "name": "FNAtlas",
+              "url": "https://fnatlas.com/shop"
+            },
+            {
+              "name": "Sebastian.gg",
+              "url": "https://sebastian.gg/shop"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-28-0901",
       "edition": "update",
@@ -4977,37 +5040,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Wizards_vs._New_York_Knicks_(2)%60.jpg",
             "caption": "資料写真：12月18日のウィザーズ戦で競り合うタウンズ（背番号32、改変なし）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-25-1000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-25T10:00:36+09:00",
-      "markets": "",
-      "highlight": "データ圧縮ライブラリLZ4 1.12.0を公開　処理を高速化、AI生成の変更提案による負担も指摘",
-      "articles": [
-        {
-          "id": "2026-12-25-1000-01",
-          "title": "データ圧縮ライブラリLZ4 1.12.0を公開　処理を高速化、AI生成の変更提案による負担も指摘",
-          "summary": "高速データ圧縮のオープンソースソフトウェア「LZ4」の開発チームは、日本時間25日午前9時2分にバージョン1.12.0を公開しました。今回の更新には前バージョンから約6週間で300件以上のコミットが取り込まれました。\n\n開発チームの測定では、既定の圧縮方式の変更によって処理中のメモリ使用量が62MBから9MBに減少し、最初の出力までの時間も短縮されました。展開処理の高速化やファイル操作の安全性向上、Windows ARM64向け配布なども盛り込まれています。開発チームはAI生成の提案が大量に寄せられることでレビュー負担が増しており、今回の開発ペースを長期的に維持するのは難しいと説明しています。",
-          "sources": [
-            {
-              "name": "LZ4（公式GitHub）",
-              "url": "https://github.com/lz4/lz4/releases/tag/v1.12.0"
-            },
-            {
-              "name": "Phoronix",
-              "url": "https://www.phoronix.com/news/LZ4-1.12-Released"
-            }
-          ],
-          "publishedAt": "2026-12-25T09:02:38+09:00",
-          "topics": [
-            "software",
-            "ai"
-          ],
-          "importance": 1
         }
       ]
     },
