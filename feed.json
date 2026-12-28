@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T10:07:06+09:00",
+  "updatedAt": "2026-12-28T11:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,141 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-1100",
+      "edition": "update",
+      "title": "速報",
+      "publishedAt": "2026-12-28T11:00:01+09:00",
+      "markets": "",
+      "highlight": "関文科相が辞任、高市首相が辞表受理　政治資金パーティー問題で",
+      "articles": [
+        {
+          "id": "2026-12-28-1100-01",
+          "title": "関文科相が辞任、高市首相が辞表受理　政治資金パーティー問題で",
+          "summary": "関芳弘文部科学相は28日午前、首相官邸で高市早苗首相に辞表を提出し、受理されました。関氏は2024年に開いた政治資金パーティーに経済産業省や厚生労働省の職員を講師として招き、バイオ医薬品企業の関係者らから1人9万円の会費を受け取っていたことが問題となっていました。11月末に参院で野党が提出した問責決議案は4票差で否決されましたが、その後も別のパーティーに官僚が参加していたことが明らかになりました。\n\n高市政権で閣僚が辞任するのは、10月の簗和生前農林水産相に続いて2人目です。来月には通常国会の召集が予定されています。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800189&g=pol"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1179996"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800198&g=flash"
+            }
+          ],
+          "publishedAt": "2026-12-28T09:32:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kantei_PM_Japan_Residence.jpg",
+          "imageCredit": {
+            "author": "内閣官房内閣広報室（首相官邸ホームページ）",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantei_PM_Japan_Residence.jpg",
+            "caption": "資料写真：首相官邸の外観（2020年頃、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1100-02",
+          "title": "法務省、津久井やまゆり園事件の確定死刑囚ら2人の死刑執行",
+          "summary": "法務省は28日、神奈川県相模原市の障害者施設「津久井やまゆり園」の殺傷事件で死刑が確定していた植松聖死刑囚（36）ら2人の死刑を執行しました。植松死刑囚は2020年3月に横浜地裁で死刑判決を受け、本人が控訴を取り下げたことで同月に刑が確定しました。これまで2回の再審請求が退けられ、今年11月に3回目の請求をしていました。\n\n今回の執行は今年8月以来で、高市政権下では2回目です。FNNによると、今回の執行で収容されている確定死刑囚は97人となりました。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800208&g=soc"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1179998"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3187507?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-28T09:54:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ministry_of_Justice_Japan02s3200.jpg",
+          "imageCredit": {
+            "author": "663highland（Artanisenによる明るさ・コントラスト調整）",
+            "license": "CC BY 2.5",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Justice_Japan02s3200.jpg",
+            "caption": "資料写真：法務省旧本館（2007年、掲載時の追加改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1100-03",
+          "title": "日銀12月会合の主な意見公表　円安による物価上振れへの警戒",
+          "summary": "日本銀行は28日、政策金利を1.5%程度に引き上げることを決めた12月17、18日の金融政策決定会合の主な意見を公表しました。委員からは、円安が進む中で物価上昇率がさらに高まる恐れがあり、利上げを見送るリスクが大きいとの指摘がありました。一方、個人消費の回復が確認できるまで金利を据え置くべきだとする意見も出ました。\n\n世界的なAI投資に伴うメモリー価格の上昇も、物価を押し上げる要因として挙げられました。会合では、金融環境が依然として緩和的だとの見方が示されています。",
+          "sources": [
+            {
+              "name": "日本銀行",
+              "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800275&g=eco"
+            }
+          ],
+          "publishedAt": "2026-12-28T08:50:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
+          "imageCredit": {
+            "author": "Fg2",
+            "license": "Public domain",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
+            "caption": "資料写真：日本銀行本店（2007年以前、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1100-04",
+          "title": "11月の鉱工業生産、前月比0.2%上昇　半導体製造装置が寄与",
+          "summary": "経済産業省が28日に発表した11月の鉱工業生産指数の速報値は、2020年を100とする季節調整済み指数で102.6となり、前月から0.2%上昇しました。生産の上昇は2カ月ぶりで、15業種のうち9業種で生産が増えました。生産用機械工業は4.1%上昇し、中国や台湾向けの半導体製造装置の輸出が増加しました。\n\n一方、電気・情報通信機械工業は外部記憶装置の反動減などにより5.8%低下しました。経産省は生産の基調判断を据え置き、改善と悪化が交互にみられる状況だとしています。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800174&g=eco"
+            },
+            {
+              "name": "共同通信（大分合同新聞）",
+              "url": "https://www.oita-press.co.jp/1002000000/2026/12/28/NP2026122801000211"
+            },
+            {
+              "name": "みんかぶ",
+              "url": "https://fx.minkabu.jp/news/388166"
+            }
+          ],
+          "publishedAt": "2026-12-28T08:50:00+09:00",
+          "topics": [
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Keizaisangyosho2.jpg",
+          "imageCredit": {
+            "author": "っ",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keizaisangyosho2.jpg",
+            "caption": "資料写真：経済産業省などの庁舎（2005年12月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-1007",
       "edition": "update",
