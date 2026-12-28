@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:01:57+09:00",
+  "updatedAt": "2026-12-28T17:01:49+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,165 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-28-1701",
+      "edition": "update",
+      "title": "速報",
+      "publishedAt": "2026-12-28T17:01:49+09:00",
+      "markets": "日経平均 59,947.27（−0.49%）",
+      "highlight": "米国がキューバを攻撃、トランプ大統領が発表　両国の緊張が新たな局面",
+      "articles": [
+        {
+          "id": "2026-12-28-1701-01",
+          "title": "米国がキューバを攻撃、トランプ大統領が発表　両国の緊張が新たな局面",
+          "summary": "トランプ米大統領は28日、米軍がキューバに対して軍事攻撃を実施したと発表しました。大統領は米国の安全保障上の脅威を取り除く目的だったと主張し、作戦は成功したとの認識を示しました。キューバが米国に対して攻撃的な行動を取れば、さらに強い対応をすると警告しました。\n\n米政府はこれまでキューバへの経済制裁などを通じて圧力を強めてきており、今回の発表で両国間の緊張は新たな局面を迎えました。現時点で被害の全容やキューバ政府の反応は確認されていません。",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122800661&g=flash"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15446400.html"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3188678?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-28T16:17:00+09:00",
+          "topics": [
+            "us",
+            "diplomacy",
+            "security"
+          ],
+          "importance": 3,
+          "breaking": true,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+          "imageCredit": {
+            "author": "Molly Riley / The White House",
+            "license": "Public domain（米国政府の公式撮影）",
+            "licenseUrl": "https://www.whitehouse.gov/copyright/",
+            "sourceUrl": "https://www.whitehouse.gov/gallery/",
+            "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1701-02",
+          "title": "マレーシア国王、現政権の維持を表明　全閣僚の職務再開と小幅な内閣改造を承認",
+          "summary": "マレーシア王室は28日、イブラヒム国王がアンワル首相の助言に基づく議会解散まで、現連邦政府の体制を維持する方針を示したと発表しました。国王は全閣僚と副大臣が職務を再開することを承認し、首相が提案した小幅な内閣改造にも同意しました。国王は政党間の政治的な働きかけには応じない考えも示しています。\n\n連立からの支持撤回を巡って政権内の対立が続いていましたが、統一マレー国民組織（UMNO）の幹事長は同日、国王の方針に従って党所属の政府役職者が職務を維持すると表明しました。内閣改造の具体的な内容はまだ発表されていません。",
+          "sources": [
+            {
+              "name": "ベルナマ通信",
+              "url": "https://www.bernama.com/en/news.php?id=2652591"
+            },
+            {
+              "name": "The Star",
+              "url": "https://www.thestar.com.my/news/nation/2026/12/28/all-umno-representatives-to-retain-govt-posts-under-kings-decree-says-party-sec-gen"
+            }
+          ],
+          "publishedAt": "2026-12-28T15:45:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Anwar_Ibrahim_%282024-05-23%29.jpg",
+          "imageCredit": {
+            "author": "首相官邸ホームページ",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_(2024-05-23).jpg",
+            "caption": "資料写真：アンワル首相（2024年5月、掲載ファイルを改変せず使用）"
+          }
+        },
+        {
+          "id": "2026-12-28-1701-03",
+          "title": "日経平均297円安、6万円割れ　米半導体輸出規制への懸念で関連株売られる",
+          "summary": "28日の東京株式市場で日経平均株価は続落し、前週末比297円77銭安の5万9947円27銭で引けました。下落率は0.49%でした。米国の対中半導体輸出規制強化への警戒から、ハイテク関連銘柄の一部に売りが出ました。\n\n一方、東証株価指数（TOPIX）は前週末比5.61ポイント高の3916.57で取引を終えました。日経平均は取引時間中に5万9787円45銭まで下落する場面もありました。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15446164.html"
+            },
+            {
+              "name": "日本経済新聞（日経平均プロフィル）",
+              "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=12282026&idx=nk225"
+            }
+          ],
+          "publishedAt": "2026-12-28T15:30:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Outside_Tokyo_Stock_Exchange_%2859463%29.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
+            "caption": "資料写真：東京証券取引所（2025年12月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1701-04",
+          "title": "韓国政府、国産AIサービス「AI for All」の回答精度改善へ　先端AIモデル開発も視野",
+          "summary": "韓国大統領府のAI未来企画首席秘書官のイ・ヘミン氏は28日の記者会見で、政府が支援する無料AIサービス「AI for All」の誤回答への対応に全力を挙げていると説明しました。今月15日に始まった同サービスにはSKテレコム、KT、カカオが参加し、国産技術を用いたAIエージェントを広く提供することを目指しています。利用者からの指摘を受け、開発側は推論の誤りを減らすための追加学習などを進めています。\n\nイ氏によると、ボランティアによるテストと意見収集が30日まで行われます。さらに2027年前半にも最先端のAIモデル開発に着手し、年内に中国の公開モデルに匹敵する性能を目指す方針を示しました。",
+          "sources": [
+            {
+              "name": "ロイター（The Star掲載）",
+              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/south-korea-mounts-039all-out-efforts039-to-fix-errors-in-homegrown-ai-service"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261227046500017"
+            }
+          ],
+          "publishedAt": "2026-12-28T16:15:06+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/20240720_cheongwadae_main_building_01.jpg",
+          "imageCredit": {
+            "author": "*Youngjin",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240720_cheongwadae_main_building_01.jpg",
+            "caption": "資料写真：ソウルの青瓦台本館（2024年7月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-28-1701-05",
+          "title": "全国高校サッカー選手権が開幕　三重が堀越をPK戦4-1で破る",
+          "summary": "第105回全国高校サッカー選手権大会が28日、東京の国立競技場で開幕しました。開幕戦で三重県代表の三重高校と東京B代表の堀越高校が対戦し、前後半を0-0で終えました。PK戦では三重が4人連続で成功し、4-1で勝利しました。\n\n三重は2回戦に進出しました。今大会には全国から48校が出場し、決勝は2027年1月11日に国立競技場で行われる予定です。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3188131?display=1"
+            },
+            {
+              "name": "日本サッカー協会（公式試合結果）",
+              "url": "https://www.jfa.jp/match/alljapan_highschool_2026/match_page/m1.html"
+            }
+          ],
+          "publishedAt": "2026-12-28T16:47:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Exterior_of_Japan_National_Stadium.jpg",
+          "imageCredit": {
+            "author": "Indiana jo",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_Japan_National_Stadium.jpg",
+            "caption": "資料写真：東京の国立競技場（2022年10月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-28-1601",
       "edition": "update",
@@ -5172,6 +5331,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "us-cuba-tensions-2026",
+      "title": "米国とキューバの軍事的緊張",
+      "summary": "トランプ米大統領は12月28日、米軍がキューバを攻撃したと発表し、追加の対応も警告しました。米国がキューバへの経済制裁などを通じて圧力を強める中、被害の全容やキューバ政府の反応が注目されています。",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+      "imageCredit": {
+        "author": "Molly Riley / The White House",
+        "license": "Public domain（米国政府の公式撮影）",
+        "licenseUrl": "https://www.whitehouse.gov/copyright/",
+        "sourceUrl": "https://www.whitehouse.gov/gallery/",
+        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
+      },
+      "updatedAt": "2026-12-28T16:17:00+09:00",
+      "articleCount": 1
+    },
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
