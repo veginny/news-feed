@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:30:00+09:00",
+  "updatedAt": "2026-12-29T21:07:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,129 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-2107",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T21:07:44+09:00",
+      "markets": "",
+      "highlight": "テンセントの個人向けAI「小元」、Android版も配布開始　予約や配車を代行",
+      "articles": [
+        {
+          "id": "2026-12-29-2107-01",
+          "title": "テンセントの個人向けAI「小元」、Android版も配布開始　予約や配車を代行",
+          "summary": "中国テンセントのAIサービス「元宝」の開発チームが手掛ける個人向けアシスタント「小元」のAndroid版が29日、中国の主要アプリストアに登場しました。iPhone・iPad向けにも配布されており、利用には招待コードが必要です。\n\n飲食店の予約や配車、商品の価格比較、会議の管理などを会話形式で依頼できるほか、ニュースの定期配信や画面共有による操作案内にも対応します。ユーザーの好みを記憶する機能を備え、注文や電話の発信は利用者の確認を経て行う仕様です。中国の大手IT企業が生活上の具体的な作業を代行するAIサービスを相次いで投入しています。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/362.htm"
+            },
+            {
+              "name": "テンセント（中国App Store）",
+              "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699?uo=4"
+            },
+            {
+              "name": "PANews",
+              "url": "https://www.panewslab.com/zh/articles/01a2c12d-9e89-7357-81ad-82bc8f4ea696"
+            }
+          ],
+          "publishedAt": "2026-12-29T18:35:00+09:00",
+          "topics": [
+            "ai",
+            "software",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TencentHQ2020.jpg",
+          "imageCredit": {
+            "author": "Josephua",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TencentHQ2020.jpg",
+            "caption": "資料写真：テンセント本社（深圳、2020年4月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-2107-02",
+          "title": "米当局、テスラの電子式ドアハンドル調査を370万台に拡大",
+          "summary": "米道路交通安全局（NHTSA）が、テスラ車の電子式ドアハンドルが作動しなくなる問題について、本格的な技術分析に移行しました。2025年9月に始めた予備調査の対象をモデルYからモデルS・X・3、サイバートラックにも広げ、調査対象は推計370万台となります。\n\nNHTSAにはドアハンドルが作動しなかったとの苦情が34件寄せられ、うち29件は車内に閉じ込められたとの申告でした。低電圧バッテリーの電力が失われた際に外部からドアを開けられなくなる可能性があります。当局は安全上の影響を調べており、現時点で米国でのリコールが決まったわけではありません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/us-expands-tesla-door-handle-probe-37-million-vehicles-2026-12-29/"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/business/autos/nhtsa-expands-tesla-door-handle-probe-eafab289"
+            }
+          ],
+          "publishedAt": "2026-12-29T18:35:00+09:00",
+          "topics": [
+            "mobility",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tesla_Model_Y.jpg",
+          "imageCredit": {
+            "author": "Lekhaki",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y.jpg",
+            "caption": "資料写真：テスラ モデルY（2021年2月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-2107-03",
+          "title": "韓国の出入国関連3サイト、外国人の個人情報約39万8000件が流出か",
+          "summary": "韓国法務部は29日、出入国関連のウェブサイトへの不正アクセスで外国人の個人情報約39万8000件が流出したとみられると発表しました。内訳は電子渡航認証（K-ETA）の申請情報約1万2000件、査証申請情報約35万2000件、滞在管理サービスHiKoreaの情報約3万4000件です。\n\n氏名、生年月日、国籍、旅券番号、連絡先や滞在資格などが含まれる可能性があり、対象となる項目は個人によって異なります。法務部は対象者に個別通知を行い、一部の照会サービスを停止して安全対策を進めています。件数は暫定値で、個人情報保護委員会の調査などを通じて確定する予定です。",
+          "sources": [
+            {
+              "name": "韓国法務部",
+              "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261229170300004?section=society/all"
+            }
+          ],
+          "publishedAt": "2026-12-29T18:30:00+09:00",
+          "topics": [
+            "security",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Government_Complex_Gwacheon_5.jpg",
+          "imageCredit": {
+            "author": "최광모",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Complex_Gwacheon_5.jpg",
+            "caption": "資料写真：韓国・果川政府庁舎（2015年3月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-2107-04",
+          "title": "トレファクの通販2サイトで情報流出の恐れ、カード決済1261件が対象",
+          "summary": "トレジャー・ファクトリーは29日、運営する通販サイト「トレファクONLINE」と「TREFAC FASHION」が不正アクセスを受け、注文・決済画面の一部が改ざんされていたと発表しました。カード決済1261件とその他の決済690件の情報が流出した恐れがあり、別に顧客1人の個人情報が読み取られたことを確認しました。\n\nカード番号や有効期限、セキュリティーコード、住所などが対象となり得ますが、決済画面の情報が実際に送信されたかは不明です。両サイトの営業は継続する一方、28日からカード決済を停止し、再開時期は未定としています。同社は外部専門機関による調査を進める方針で、該当する利用者にカード明細の確認を呼び掛けています。",
+          "sources": [
+            {
+              "name": "トレジャー・ファクトリー（適時開示）",
+              "url": "https://tdnet-pdf.kabutan.jp/20261229/140120261229504936.pdf"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99311"
+            }
+          ],
+          "publishedAt": "2026-12-29T18:00:00+09:00",
+          "topics": [
+            "security",
+            "society"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-29-2030",
       "edition": "update",
@@ -5720,113 +5843,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:TT061125B_Fredrik_Str%C3%B6mberg,_Hideshi_Hino.jpg",
             "caption": "日野日出志さんとフレドリック・ストレムベリ氏（2006年11月25日・資料写真）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-2105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T21:05:18+09:00",
-      "markets": "",
-      "highlight": "全日本フィギュア、中井亜美が女子初優勝　合計230.29点、住吉りをん2位",
-      "articles": [
-        {
-          "id": "2026-12-26-2105-01",
-          "title": "全日本フィギュア、中井亜美が女子初優勝　合計230.29点、住吉りをん2位",
-          "summary": "フィギュアスケートの全日本選手権は26日、大阪府門真市で女子フリーを行い、中井亜美が合計230.29点で初優勝しました。ショートプログラムで首位に立った中井は、フリーでもトップの149.11点を記録しました。\n\n住吉りをんが215.48点で2位、島田麻央が212.48点で3位に入りました。中井は今年2月のミラノ・コルティナ五輪で銅メダルを獲得しており、5連覇していた坂本花織の引退後初となる全日本選手権で頂点に立ちました。",
-          "publishedAt": "2026-12-26T20:59:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "日本スケート連盟",
-              "url": "https://www.jsfresults.com/National/2026-2027/fs_j/nationalsenior/CAT002RS.htm"
-            },
-            {
-              "name": "スポニチアネックス",
-              "url": "https://www.sponichi.co.jp/sports/news/2026/12/26/kiji/20261226s00079000196000c.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Ami_NAKAI_of_Japan_at_the_2026_Winter_Olympics_by_YantsImages_04_%28cropped_2%29.jpg",
-          "imageCredit": {
-            "author": "YantsImages",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ami_NAKAI_of_Japan_at_the_2026_Winter_Olympics_by_YantsImages_04_(cropped_2).jpg",
-            "caption": "中井亜美（2026年2月19日・ミラノ・コルティナ五輪の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-2105-02",
-          "title": "全日本レスリング、清岡もえが女子53キロ級3連覇　藤波朱理らが決勝進出",
-          "summary": "レスリングの全日本選手権は26日、東京・駒沢体育館で第3日が行われ、女子53キロ級の清岡もえが決勝で吉元玲美那を破り3連覇を達成しました。清岡は10月の世界選手権でも優勝しています。\n\n女子57キロ級の藤波朱理や50キロ級の須崎優衣らは27日の決勝に進出しました。男子ではパリ五輪金メダリストの文田健一郎と清岡幸大郎が準決勝で敗れ、今大会は2028年ロサンゼルス五輪の代表選考の初戦に位置付けられています。",
-          "publishedAt": "2026-12-26T18:10:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179508"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073380"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Akari_Fujinami_%28JAP%29_2021.JPG",
-          "imageCredit": {
-            "author": "Jørgen Løken",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akari_Fujinami_(JAP)_2021.JPG",
-            "caption": "藤波朱理（2021年世界選手権の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-2105-03",
-          "title": "新潟・湯沢町で男児が意識不明で見つかる　雪遊びの課外活動中に行方不明か",
-          "summary": "新潟県湯沢町を訪れていた幼稚園関係者から26日、3歳の男児が行方不明になったと警察に通報がありました。捜索していた消防隊が同日午後、道路脇の側溝でスキーウェア姿の男児を発見しました。\n\n男児は意識不明の状態で南魚沼市の病院に搬送されました。警察は首都圏から雪遊びの課外活動に参加していた行方不明の男児とみて、身元や詳しい経緯を調べています。",
-          "publishedAt": "2026-12-26T18:50:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179537"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073369"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-2105-04",
-          "title": "ロシアで拘束の北海道新聞記者、解放求め東京で集会　署名6万2000筆",
-          "summary": "ロシア当局に拘束されている北海道新聞の今井裕紀記者の解放を求める集会が26日、東京・池袋で開かれました。ジャーナリストら約200人が参加し、拘束の長期化を受けて報道関係者や市民の連帯を広げる必要性を訴えました。\n\n集会を主催した団体は、これまでに解放を求める署名が約6万2000筆集まったと報告しました。会場では記者の家族からのメッセージも読み上げられ、関心を持ち続けるよう呼びかけが行われました。",
-          "publishedAt": "2026-12-26T18:06:00+09:00",
-          "topics": [
-            "diplomacy",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073345"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186695"
-            }
-          ]
         }
       ]
     },
