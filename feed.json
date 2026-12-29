@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T00:06:27+09:00",
+  "updatedAt": "2026-12-30T00:41:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0041",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T00:41:00+09:00",
+      "markets": "29日の東京市場は日経平均株価が808円54銭高の6万0755円81銭で取引を終え、ドル円は午後3時時点で1ドル＝162円台後半でした（ロイター）。",
+      "highlight": "ロシアとウクライナ、30～31日に捕虜1400人を交換へ　トランプ氏が発表",
+      "articles": [
+        {
+          "title": "ロシアとウクライナ、30～31日に捕虜1400人を交換へ　トランプ氏が発表",
+          "summary": "トランプ米大統領は29日、自身のSNSで、ロシアとウクライナが30日と31日にベラルーシで双方700人ずつ、計1400人の捕虜を交換すると明らかにしました。米国の仲介でアブダビで合意した枠組みに基づく最後の交換で、捕虜は新年までに帰国できる見通しだとしています。トランプ氏は、ベラルーシのルカシェンコ大統領、ロシアのプーチン大統領、ウクライナのゼレンスキー大統領に謝意を示しました。\n\nトランプ氏はまた、新年の停戦がモスクワ時間31日午前0時1分（日本時間31日午前6時1分）に始まるとし、双方が約束を完全に守ることを期待すると述べました。インタファクス・ウクライナ通信によると、停戦は日本時間1月2日午前6時1分までの予定です。同じ枠組みでは12月15～16日に双方1002人ずつ、計2004人の交換が行われており、今回の交換が予定どおり進むかが焦点です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344721"
+            },
+            {
+              "name": "Kyiv Post（AFP）",
+              "url": "https://www.kyivpost.com/post/94185"
+            },
+            {
+              "name": "インタファクス・ウクライナ",
+              "url": "https://en.interfax.com.ua/news/general/1259411.html"
+            }
+          ],
+          "publishedAt": "2026-12-29T23:59:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/f/1200x/img_ef85b7dd347bce4a44ddb29012187dfa61934.jpg",
+          "id": "2026-12-30-0041-01"
+        },
+        {
+          "title": "プーチン大統領、キューバ大統領と電話会談　米国の攻撃を「国際法違反」と批判",
+          "summary": "ロシアのプーチン大統領は29日、キューバのディアスカネル大統領と電話で会談しました。ロシア大統領府によると、プーチン氏は、米国が28日にキューバに対して行った攻撃は国際法に違反するとの見解を伝え、キューバ政府と国民への連帯を表明しました。\n\nロシア大統領府は28日にも米国の攻撃を非難していました。国連安全保障理事会は、日本時間30日午前0時からの予定でキューバ情勢をめぐる緊急会合を開くことになっており、各国の主張が注目されます。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344722"
+            },
+            {
+              "name": "コメルサント",
+              "url": "https://www.kommersant.ru/doc/9226710"
+            }
+          ],
+          "publishedAt": "2026-12-29T23:44:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/3/1200x/img_b39d42bd5e246629fd50f69c09d48a0c64380.jpg",
+          "id": "2026-12-30-0041-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0006",
       "edition": "update",
@@ -6303,6 +6361,21 @@
   ],
   "stories": [
     {
+      "id": "us-cuba-tensions-2026",
+      "title": "米国とキューバの軍事的緊張",
+      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理は日本時間30日午前0時に緊急会合を開く予定で、英国は攻撃を支持しないと表明しました。日本の外務省は滞在邦人約40人全員の無事を確認したうえで、キューバ全土の危険情報をレベル3（渡航中止勧告）に引き上げ、双方に外交による緊張緩和を求めています。",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+      "imageCredit": {
+        "author": "Molly Riley / The White House",
+        "license": "Public domain（米国政府の公式撮影）",
+        "licenseUrl": "https://www.whitehouse.gov/copyright/",
+        "sourceUrl": "https://www.whitehouse.gov/gallery/",
+        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
+      },
+      "updatedAt": "2026-12-29T23:44:00+09:00",
+      "articleCount": 13
+    },
+    {
       "id": "iss-cooling-system-repair",
       "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
       "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日から28日にかけての2回目の船外活動で予備ポンプの設置と電気系統の試験に成功し、29日21時06分（日本時間）には3回目の船外活動が始まりました。最初の配管接続が完了し、残る配管接続と故障したポンプの保管作業が予定されています。冷却系統全体の復旧完了はまだ確認されていません。",
@@ -6316,21 +6389,6 @@
       },
       "articleCount": 4,
       "updatedAt": "2026-12-29T21:06:00+09:00"
-    },
-    {
-      "id": "us-cuba-tensions-2026",
-      "title": "米国とキューバの軍事的緊張",
-      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理は日本時間30日午前0時に緊急会合を開く予定で、英国は攻撃を支持しないと表明しました。日本の外務省は滞在邦人約40人全員の無事を確認したうえで、キューバ全土の危険情報をレベル3（渡航中止勧告）に引き上げ、双方に外交による緊張緩和を求めています。",
-      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
-      "imageCredit": {
-        "author": "Molly Riley / The White House",
-        "license": "Public domain（米国政府の公式撮影）",
-        "licenseUrl": "https://www.whitehouse.gov/copyright/",
-        "sourceUrl": "https://www.whitehouse.gov/gallery/",
-        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
-      },
-      "updatedAt": "2026-12-29T18:45:00+09:00",
-      "articleCount": 12
     },
     {
       "id": "japan-yearend-snow-2026",
