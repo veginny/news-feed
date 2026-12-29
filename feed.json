@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T09:05:36+09:00",
+  "updatedAt": "2026-12-29T10:04:59+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,48 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1004",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T10:04:59+09:00",
+      "markets": "",
+      "highlight": "Google、ChromeのタブやアドレスバーをRustで試作　公開コードから判明",
+      "articles": [
+        {
+          "id": "2026-12-29-1004-01",
+          "title": "Google、ChromeのタブやアドレスバーをRustで試作　公開コードから判明",
+          "summary": "Googleの開発者らが、Chromeのブラウザー上部の画面をプログラミング言語Rustで実装する複数の試作を進めていることが29日、公開コードレビューから明らかになりました。Windows Latestによると、対象にはタブ、アドレスバー、ツールバーなどが含まれます。C++への依存を減らし、メモリ安全性を高めるための取り組みの一環です。\n\n試作はまだ正式版に統合されておらず、HTMLなどのWeb技術を使う別の方式も検討されています。今回の試作は描画エンジンBlinkやJavaScriptエンジンV8を置き換えるものではなく、正式採用の時期や性能への効果も未確定です。",
+          "publishedAt": "2026-12-29T08:47:36+09:00",
+          "topics": [
+            "software"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Windows Latest",
+              "url": "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/"
+            },
+            {
+              "name": "Chromium（コードレビュー）",
+              "url": "https://chromium-review.googlesource.com/c/chromium/src/+/9053922"
+            },
+            {
+              "name": "Chromium（試作コード）",
+              "url": "https://chromium.googlesource.com/chromium/src/+/refs/changes/22/9010322/16/chrome/browser/flag_descriptions.h#4409"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
+          "imageCredit": {
+            "author": "Steven Arnold",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
+            "caption": "資料写真：米カリフォルニア州のGoogle本社（2009年、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0905",
       "edition": "update",
