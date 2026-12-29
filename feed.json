@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T03:04:09+09:00",
+  "updatedAt": "2026-12-30T04:05:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,45 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0405",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T04:05:12+09:00",
+      "markets": "",
+      "highlight": "ISSの外部冷却系統が正常運転に復帰　3回目の船外活動を完了",
+      "articles": [
+        {
+          "id": "2026-12-30-0405-01",
+          "title": "ISSの外部冷却系統が正常運転に復帰　3回目の船外活動を完了",
+          "summary": "NASAは、国際宇宙ステーション（ISS）の外部冷却装置を修理する3回目の船外活動が日本時間30日午前3時33分に終了したと発表しました。約6時間27分の活動で、アニル・メノン飛行士とジョシュア・カトリク飛行士が予備ポンプの配管接続を完了し、故障したポンプを外部の保管場所へ移しました。\n\n地上管制チームは新しいポンプの起動に成功し、冷却系統Bは正常に稼働しています。この系統は21日に停止しており、一部の機器への電力供給が停止されていました。NASAは今後数日かけて、それらの機器や実験装置を順次復旧させる方針です。",
+          "publishedAt": "2026-12-30T03:49:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "storyId": "iss-cooling-system-repair",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+            },
+            {
+              "name": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/live/"
+            }
+          ],
+          "imageUrl": "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg",
+          "imageCredit": {
+            "author": "NASA / Anil Menon",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "caption": "資料写真：12月27日の冷却装置修理の船外活動中、自撮りするアニル・メノン飛行士（改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0304",
       "edition": "update",
@@ -6342,104 +6381,6 @@
       ]
     },
     {
-      "id": "2026-12-27-0306",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T03:06:33+09:00",
-      "markets": "",
-      "highlight": "バングラデシュ、インドとの主要陸路貿易を2日間停止へ　ハシナ元首相の帰国表明で緊張",
-      "articles": [
-        {
-          "id": "2026-12-27-0306-01",
-          "title": "バングラデシュ、インドとの主要陸路貿易を2日間停止へ　ハシナ元首相の帰国表明で緊張",
-          "summary": "バングラデシュのベナポール陸路港の通関業者団体は26日、27日と28日の輸出入業務を停止すると発表しました。ハシナ元首相がインドから帰国する意向を示したことを受け、国内の政治的緊張が高まっています。BBCによると、支持者による抗議活動で道路交通が妨げられ、首都と南部・南西部との移動にも影響が出ています。\n\nハシナ氏は2024年に政権を追われ、インドに逃れた後、抗議活動の弾圧を巡り欠席裁判で死刑判決を受けました。通関業者団体は、情勢が落ち着けば29日に輸出入を再開する方針です。",
-          "publishedAt": "2026-12-26T22:25:00+09:00",
-          "sources": [
-            {
-              "name": "The Business Standard（バングラデシュ）",
-              "url": "https://www.tbsnews.net/economy/import-export-benapole-remain-suspended-two-days-1643526"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cqrkk011ggjno"
-            },
-            {
-              "name": "UNB",
-              "url": "https://www.unb.com.bd/category/Bangladesh/benapole-port-suspends-cross-border-trade-amid-prevailing-situation/203652"
-            }
-          ],
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sheikh_Hasina_Presiding_Over_Cabinet_Meeting_2023-03-28_%28PID-0016825%29.jpg",
-          "imageCredit": {
-            "author": "Press Information Department, Bangladesh",
-            "license": "Public Domain (PID Bangladesh)",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Presiding_Over_Cabinet_Meeting_2023-03-28_(PID-0016825).jpg",
-            "caption": "ハシナ元首相（資料写真、2023年3月の閣議）"
-          }
-        },
-        {
-          "id": "2026-12-27-0306-02",
-          "title": "ルノー、アルピーヌEV「A390」の緊急リコール対象は世界約2200台　発火の恐れ",
-          "summary": "フランスの自動車大手ルノーは26日、傘下ブランドのアルピーヌが販売する電気自動車「A390」の緊急リコール対象が世界で約2200台に上ると明らかにしました。後部モーター用インバーターの部品の不具合により、過熱や発火につながる恐れがあります。ルノーは対象車両の所有者に運転を直ちに中止するよう要請しています。\n\n同社によると、現時点で実際の過熱や発火は報告されていません。対象車両の利用者には代替の移動手段を確保する対応を進めています。",
-          "publishedAt": "2026-12-27T00:05:17+09:00",
-          "sources": [
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155"
-            },
-            {
-              "name": "ZeelandNet（ANP・ブルームバーグ・Belga）",
-              "url": "https://www.zeelandnet.nl/nieuws/renault-waarschuwt-voor-brandgevaar-elektrische-alpine-a390"
-            },
-            {
-              "name": "RTL（AFP）",
-              "url": "https://infos-prod.rtl.lu/news/monde/renault-immobilise-plus-de-1-100-voitures-alpine-1509040129"
-            }
-          ],
-          "topics": [
-            "mobility"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-27-0306-03",
-          "title": "ブライトン、フラムに4-0で快勝　プレミアリーグ暫定2位に浮上",
-          "summary": "イングランド・プレミアリーグの第17節が26日に行われ、ブライトンは敵地でフラムに4-0で勝利しました。ジャック・ヒンシェルウッドが2得点し、ハラランボス・コストゥラスとヤシン・アヤリもゴールを挙げました。今季10勝目を挙げたブライトンは17試合で勝ち点33となりました。\n\n首位アーセナルとは勝ち点4差で、マンチェスター・シティの試合を前に暫定2位に浮上しました。ブライトンはリーグ最少の11失点に抑えています。",
-          "publishedAt": "2026-12-27T02:00:00+09:00",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sports/soccer/brighton-go-second-with-thrashing-fulham-2026-12-26/"
-            },
-            {
-              "name": "Sofascore",
-              "url": "https://www.sofascore.com/news/hinshelwood-scores-twice-as-brighton-beat-fulham-4-0"
-            },
-            {
-              "name": "Sky Sports",
-              "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/559608"
-            }
-          ],
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Jack_Hinshelwood_24012026_%281%29.jpg",
-          "imageCredit": {
-            "author": "Timmy96",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Hinshelwood_24012026_(1).jpg",
-            "caption": "ジャック・ヒンシェルウッド（資料写真、2026年1月撮影）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6642,6 +6583,21 @@
   ],
   "stories": [
     {
+      "id": "iss-cooling-system-repair",
+      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
+      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持してきました。日本時間30日午前3時33分に3回目の船外活動が終了し、交換したポンプの起動に成功、冷却系統Bは正常運転に復帰しました。NASAは停止していた機器や実験装置への電力供給を今後数日かけて順次復旧させる方針です。",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+      "imageCredit": {
+        "author": "NASA+",
+        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
+      },
+      "articleCount": 5,
+      "updatedAt": "2026-12-30T03:49:00+09:00"
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。日本時間30日未明の国連安保理の緊急会合では、グテレス事務総長が攻撃を国際法違反と非難し、ロシアと中国も軍事行動の停止を求めた一方、米国のウォルツ国連大使は本土を守るための攻撃だったと擁護しました。日本の外務省はキューバ全土の危険情報をレベル3（渡航中止勧告）に引き上げています。",
@@ -6655,21 +6611,6 @@
       },
       "updatedAt": "2026-12-30T01:47:00+09:00",
       "articleCount": 15
-    },
-    {
-      "id": "iss-cooling-system-repair",
-      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
-      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日から28日にかけての2回目の船外活動で予備ポンプの設置と電気系統の試験に成功し、29日21時06分（日本時間）には3回目の船外活動が始まりました。最初の配管接続が完了し、残る配管接続と故障したポンプの保管作業が予定されています。冷却系統全体の復旧完了はまだ確認されていません。",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
-      "imageCredit": {
-        "author": "NASA+",
-        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
-      },
-      "articleCount": 4,
-      "updatedAt": "2026-12-29T21:06:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
