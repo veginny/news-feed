@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:40:00+09:00",
+  "updatedAt": "2026-12-30T05:03:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,102 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0503",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T05:03:16+09:00",
+      "markets": "",
+      "highlight": "スターライナー無人試験機の燃料搭載を開始　1月20日打ち上げ目標",
+      "articles": [
+        {
+          "id": "2026-12-30-0503-01",
+          "title": "スターライナー無人試験機の燃料搭載を開始　1月20日打ち上げ目標",
+          "summary": "NASAは日本時間30日、ボーイングの宇宙船「スターライナー1」の打ち上げに向けた燃料搭載作業が今週始まったと発表しました。打ち上げは最短で2027年1月20日午前4時35分（日本時間）を予定しており、今回は飛行士を乗せない技術評価ミッションです。\n\n地球低軌道で推進系などの性能データを取得し、前回の有人試験飛行後に施した改修の効果を検証します。試験飛行の終了後、宇宙船は米国西部に着陸する予定です。NASAとボーイングは、早ければ2028年の有人交代飛行実現に向けて認証作業を進めています。",
+          "publishedAt": "2026-12-30T04:30:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
+            },
+            {
+              "name": "NASA ミッション概要",
+              "url": "https://www.nasa.gov/mission/nasas-boeing-starliner-1/"
+            }
+          ],
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2024/06/blog_iss071e171074.jpg",
+          "imageCredit": {
+            "author": "NASA",
+            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+            "sourceUrl": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "caption": "資料写真：2024年6月6日の有人試験飛行でISSに接近するスターライナー（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0503-02",
+          "title": "J&J、タルク訴訟の約55億ドル和解を進める方針　来年1～3月に30億ドル支払いへ",
+          "summary": "米医薬品大手ジョンソン・エンド・ジョンソン（J&J）は29日、タルクを含むベビーパウダーなどが卵巣がんを引き起こしたとする訴訟の和解を進めると発表しました。同社は原告側から幅広い支持が得られたとして、初回支払いの30億ドルを2027年1～3月に実施する方針です。\n\n7月に提示した和解案には当時約7万6000件の請求の95％以上の参加という条件があり、原告側弁護士によると今回の和解対象は約7万人です。同社は支払総額を約55億ドル、原告側弁護士は約58億ドルと見込んでおり、最終額は参加者数などで変動します。J&Jは製品が安全であると主張しており、和解は既存の請求のみを対象とします。",
+          "publishedAt": "2026-12-30T01:20:07+09:00",
+          "topics": [
+            "health",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Johnson & Johnson",
+              "url": "https://www.factsabouttalc.com/johnson-johnson-statement-on-talc-ovarian-resolution"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/JohnsonJohnson_HQ_building.jpg",
+          "imageCredit": {
+            "author": "Ekem",
+            "license": "Public domain（権利者による放棄）",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JohnsonJohnson_HQ_building.jpg",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:JohnsonJohnson_HQ_building.jpg",
+            "caption": "資料写真：米ニュージャージー州のJ&J本社（2006年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0503-03",
+          "title": "米FDA、医療用品大手メドラインに品質管理の警告　医薬品検査施設の不備を指摘",
+          "summary": "米食品医薬品局（FDA）は29日、医療用品大手メドラインの医薬品検査施設に対し、製造・品質管理基準への重大な違反を指摘した警告書を公開しました。18日付の警告書は、7月にイリノイ州マンデラインの施設を立ち入り検査した結果に基づいています。\n\nFDAは微生物検査の手順や検査情報を管理するコンピューターシステムの検証が不十分だったと指摘しました。FDAは同社の改善策に不足があるとして、過去3年間の重要な調査結果を独立した立場から見直すことなどを求めました。警告書の受領から5日以内に当局へ連絡し、改善措置を協議するよう要請しています。",
+          "publishedAt": "2026-12-30T02:48:56+09:00",
+          "topics": [
+            "health",
+            "us"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "米FDA",
+              "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medline-inc-739630-12182026"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/legal/litigation/us-fda-issues-third-warning-medline-over-manufacturing-quality-violations-2026-12-29/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/FDA_Bldgs_1_and_21_-_Exterior_with_Flag_Pole_%285160771909%29.jpg",
+          "imageCredit": {
+            "author": "U.S. Food and Drug Administration",
+            "license": "Public domain（米国政府の公式撮影）",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:FDA_Bldgs_1_and_21_-_Exterior_with_Flag_Pole_(5160771909).jpg",
+            "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
+            "caption": "資料写真：FDA本部と医薬品評価研究センターの建物（2009年、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0440",
       "edition": "update",
@@ -6290,123 +6386,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Regional_Center.jpg",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "caption": "オーランド・リージョナル・メディカル・センター（2016年撮影の資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-0500",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T05:00:00+09:00",
-      "markets": "",
-      "highlight": "ナイジェリアでクリスマスの慈善行事中に再び群衆事故　北東部バウチ州で少なくとも21人死亡",
-      "articles": [
-        {
-          "id": "2026-12-27-0500-01",
-          "title": "ナイジェリアでクリスマスの慈善行事中に再び群衆事故　北東部バウチ州で少なくとも21人死亡",
-          "summary": "ナイジェリア北東部バウチ州の州政府庁舎で現地時間26日、クリスマスの食料や贈り物を受け取るために集まった人々が押し合う事故が発生し、警察によると少なくとも21人が死亡、複数の人が負傷しました。当時は数千人が集まっており、犠牲者には女性や子どもが含まれます。州政府は行事を中止し、警察は事故の経緯や被害状況を調べています。\n\n前日にも南部カラバルで同様の群衆事故が発生しており、ティヌブ大統領は犠牲者の遺族に弔意を表しました。物価上昇が続くなか、慈善行事での安全確保が課題となっています。",
-          "publishedAt": "2026-12-27T01:51:00+09:00",
-          "topics": [
-            "society",
-            "disaster"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
-            },
-            {
-              "name": "TRT World",
-              "url": "https://www.trtworld.com/article/4a3db92825b3"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-27-0500-02",
-          "title": "レバノンでヒズボラ支持者の抗議再開　ベイルート空港への道路が6時間以上封鎖",
-          "summary": "レバノンの武装組織ヒズボラの支持者は26日、クリスマス期間の2日間中断していた政府への抗議活動を再開し、首都ベイルートの国際空港に通じる道路を封鎖しました。ロイターによると道路封鎖は少なくとも6時間に及び、一連の抗議活動で最も長い座り込みとなりました。年末の帰省・旅行シーズンと重なり、利用客が徒歩で荷物を運ぶなどの影響が出ました。\n\n背景には政府が進めるヒズボラの武装解除を巡る対立があります。ヒズボラは政府の決定の撤回を求める一方、アウン大統領は憲法の枠内での無条件の対話を呼びかけています。",
-          "publishedAt": "2026-12-27T01:51:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/c6y44ped40gzo"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-27-0500-03",
-          "title": "ブラジルのルラ大統領、20年ぶりにダボス会議出席へ　多国間協調を訴える方針",
-          "summary": "ブラジルのルラ大統領は26日、2027年1月にスイスで開催される世界経済フォーラムの年次総会（ダボス会議）に出席すると明らかにしました。ルラ氏が同会議に出席するのは2007年以来で、2010年にも参加を予定していましたが健康上の理由で見送っていました。各地の戦争が貧困層に与える影響や和平に向けた国際協調、ブラジル経済について発言する考えです。\n\n4期目の就任は1月5日で、ダボス会議は同月18日から22日まで開かれます。ブラジルの2026年7〜9月期のGDPは前期比0.4%減少しており、ルラ氏は経済成長と投資拡大にも意欲を示しました。",
-          "publishedAt": "2026-12-27T00:31:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/davos/brazils-lula-return-davos-after-20-years-push-multilateralism-2026-12-26/"
-            },
-            {
-              "name": "ANSA通信",
-              "url": "https://ansabrasil.com.br/brasil/noticias/economia/2026/12/26/lula-confirma-retorno-ao-forum-de-davos-apos-20-anos_6f1d3c43-0fc2-4957-b51b-e88ca897411d.html"
-            },
-            {
-              "name": "Folha de S.Paulo",
-              "url": "https://www1.folha.uol.com.br/mercado/2026/12/lula-diz-que-vai-voltar-a-davos-apos-ausencia-no-terceiro-mandato.shtml"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%282023%E2%80%932027%29.jpg",
-          "imageCredit": {
-            "author": "Ricardo Stuckert / Palácio do Planalto",
-            "license": "CC BY 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(2023%E2%80%932027).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "caption": "ブラジルのルラ大統領（2023年公式肖像・資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-0500-04",
-          "title": "リバプール、ハル・シティと1-1の引き分け　マク・アリスター先制も勝ち切れず",
-          "summary": "サッカーのイングランド・プレミアリーグ第17節が日本時間27日未明に行われ、リバプールは敵地でハル・シティと1-1で引き分けました。前半終了間際にアレクシス・マク・アリスターがコーナーキックからヘディングで先制点を挙げましたが、後半15分にジョン・イーガンに同点ゴールを許しました。リバプールはその後も勝ち越し点を奪えませんでした。\n\nリバプールは勝ち点30で暫定4位、ハル・シティは勝ち点25で暫定8位です。次節、リバプールはアストン・ヴィラ、ハル・シティはリーズと対戦します。",
-          "publishedAt": "2026-12-27T04:32:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "BBC Sport",
-              "url": "https://www.bbc.com/sport/football/articles/cm7886yxy2qpo"
-            },
-            {
-              "name": "UOL",
-              "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/26/liverpool-hull-city-como-foi-o-jogo-premier-league.ghtm"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Alexis_Mac_Allister_WC_2022.jpg",
-          "imageCredit": {
-            "author": "Hossein Zohrevand / Tasnim News Agency",
-            "license": "CC BY 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexis_Mac_Allister_WC_2022.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "caption": "アレクシス・マク・アリスター（2022年W杯、アルゼンチン代表の資料写真）"
           }
         }
       ]
