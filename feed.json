@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:58:40+09:00",
+  "updatedAt": "2026-12-29T09:05:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,89 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-0905",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T09:05:36+09:00",
+      "markets": "NY円は1ドル＝162円70～80銭",
+      "highlight": "印刷管理ソフトPaperCut NG/MF、悪用確認の脆弱性に修正版を公開",
+      "articles": [
+        {
+          "id": "2026-12-29-0905-01",
+          "title": "印刷管理ソフトPaperCut NG/MF、悪用確認の脆弱性に修正版を公開",
+          "summary": "印刷管理ソフトを手がけるPaperCutは29日、NG/MFのセキュリティー更新版26.0.8と25.0.15を公開しました。AIを利用した複雑な攻撃が報告され、インターネットからアクセスできるサーバーが標的となったことを受け、複数の脆弱性を修正しました。同社によると、Anthropicの研究チームなども脆弱性の調査に協力しています。\n\nWindows、Linux、macOS向けのNG/MFが対象で、24系以前は修正済みの26系へ移行する必要があります。同社は公開アクセスを制限した状態で速やかに更新し、侵害の有無も確認するよう利用組織に求めています。",
+          "publishedAt": "2026-12-29T08:00:00+09:00",
+          "topics": [
+            "software",
+            "ai"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "PaperCut（セキュリティー情報）",
+              "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+            },
+            {
+              "name": "PaperCut（NGリリース履歴）",
+              "url": "https://www.papercut.com/products/ng/release-history.atom"
+            },
+            {
+              "name": "BleepingComputer",
+              "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-0905-02",
+          "title": "NY円、162円70～80銭に下落　リスク回避でドル買い",
+          "summary": "28日のニューヨーク外国為替市場で、円相場は午後5時時点で1ドル＝162円70～80銭となりました。連休前の24日の同時刻に比べ、75銭の円安・ドル高です。米国のキューバへの軍事攻撃や対中半導体輸出規制法案を巡り、リスク回避のドル買いが進みました。\n\nユーロは1ユーロ＝173円57～67銭でした。年末の薄商いのなか、国際情勢や日米の金融政策の動向が引き続き注目されます。",
+          "publishedAt": "2026-12-29T07:33:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15448764.html"
+            },
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122900232&g=int"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/American_dollar_in_stacks_Tokyo_area_-_Jan_2020.jpeg",
+          "imageCredit": {
+            "author": "Nesnad",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_dollar_in_stacks_Tokyo_area_-_Jan_2020.jpeg",
+            "caption": "資料写真：米ドル紙幣（2020年1月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-0905-03",
+          "title": "千葉市の住宅で子ども2人を含む4人死亡　県警が経緯を捜査",
+          "summary": "28日夜、千葉市中央区の住宅で、子ども2人を含む男女4人が死亡しているのが見つかりました。親族から連絡が取れないとの相談を受け、消防隊員らが住宅内で4人を発見しました。千葉県警によると、4人はこの住宅に住む家族とみられます。警察は身元や死亡に至った経緯を詳しく調べています。",
+          "publishedAt": "2026-12-29T06:11:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15448743.html"
+            },
+            {
+              "name": "千葉日報",
+              "url": "https://www.47news.jp/15448578.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2026-12-29-0758",
       "edition": "update",
@@ -5225,69 +5308,6 @@
       ]
     },
     {
-      "id": "2026-12-26-0900",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T09:00:21+09:00",
-      "markets": "",
-      "highlight": "兵庫・岡山に大雪警報　近畿では24時間に最大80センチの降雪予想",
-      "articles": [
-        {
-          "id": "2026-12-26-0900-01",
-          "title": "兵庫・岡山に大雪警報　近畿では24時間に最大80センチの降雪予想",
-          "summary": "気象台は26日午前8時10分に、兵庫県の豊岡市、養父市、宍粟市、香美町、新温泉町に大雪警報を発表しました。午前8時12分には岡山県の真庭市、新庄村、鏡野町にも大雪警報が出ました。\n\n強い冬型の気圧配置が27日にかけて続き、26日午前6時からの24時間降雪量は多い所で近畿80センチ、中国70センチ、北陸60センチと予想されています。普段雪の少ない太平洋側でも大雪になる所がある見込みで、気象庁は積雪や路面凍結による交通障害への警戒を呼びかけています。",
-          "publishedAt": "2026-12-26T08:10:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "神戸地方気象台",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225231031_0_VPWW53_280000.xml"
-            },
-            {
-              "name": "岡山地方気象台",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261225231204_0_VPWW60_330000.xml"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3185948"
-            }
-          ],
-          "storyId": "japan-yearend-snow-2026"
-        },
-        {
-          "id": "2026-12-26-0900-02",
-          "title": "NBA、セルティックスがヒートに46点差で快勝　11連勝で東地区首位を維持",
-          "summary": "米プロバスケットボールNBAは日本時間26日、ボストン・セルティックスがマイアミ・ヒートに131対85で勝利しました。ジェイソン・テイタムは第4クオーターに出場せず、30得点、9アシスト、4スティールを記録しました。\n\nテイタムはクリスマスに30得点以上を挙げるのが通算3度目となり、セルティックスの選手として最多を更新しました。セルティックスはレギュラーシーズン11連勝で23勝8敗とし、東地区2位のヒートは20勝11敗となりました。",
-          "publishedAt": "2026-12-26T07:05:22+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "CelticsBlog（SB Nation）",
-              "url": "https://www.celticsblog.com/boston-celtics-news/153232/celtics-jayson-tatum-heat-in-christmas-day-matchup"
-            },
-            {
-              "name": "NBA公式",
-              "url": "https://www.youtube.com/watch?v=SF4YYhbAcrE"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jayson_Tatum_%2851839569977%29.jpg",
-          "imageCredit": {
-            "author": "All-Pro Reels",
-            "license": "CC BY-SA 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum_(51839569977).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "caption": "ジェイソン・テイタム（2022年1月23日の資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5509,7 +5529,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 12
+      "articleCount": 11
     },
     {
       "id": "iss-cooling-system-repair",
