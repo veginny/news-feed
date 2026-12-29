@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T15:06:00+09:00",
+  "updatedAt": "2026-12-29T16:05:31+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,73 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1605",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T16:05:31+09:00",
+      "markets": "",
+      "highlight": "中国AGIBOT、人間に近い表情と動作を備えたAIロボット「NORA」を発表",
+      "articles": [
+        {
+          "id": "2026-12-29-1605-01",
+          "title": "中国AGIBOT、人間に近い表情と動作を備えたAIロボット「NORA」を発表",
+          "summary": "中国のロボットメーカーAGIBOT（智元ロボット）は29日、エンターテインメントや小売向けの人型AIロボット「NORA」のコンセプトモデルを公開しました。身長174センチ、体重49キロで、同社によると全身に最大103の自由度を備え、バレエやワルツなど30種類以上のダンスを披露できます。\n\n頭部には40組以上の人工表情筋を配置し、30種類以上の細かな表情を表現できるとしています。同社のマルチモーダルAIモデル「WITA-Omni」を初めて搭載し、会話に合わせて視線や身ぶり、表情を変えるほか、過去の会話の内容も記憶する設計です。イベントでの司会、店舗での接客や案内などを想定しており、商用版は2027年の投入を予定しています。",
+          "sources": [
+            {
+              "name": "AGIBOT",
+              "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
+            },
+            {
+              "name": "証券時報",
+              "url": "https://www.stcn.com/article/detail/4399826.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/102.htm"
+            }
+          ],
+          "publishedAt": "2026-12-29T15:21:14+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-29-1605-02",
+          "title": "野球代理人経営ゲーム『ザ・エージェント』、日本語のFA契約交渉体験をブラウザで公開",
+          "summary": "The Rookie Labは29日までに、スマートフォン向け経営シミュレーション『ザ・エージェント｜野球エージェンシータイクーン』の日本語の契約交渉体験を公式サイトで公開しました。体験版では架空の29歳の投手を担当し、先発の機会を狙える2年契約と、中継ぎとしての3年契約を比較します。\n\nプレイヤーは選手の希望や球団の予算を確認して一度だけ条件の上積みを求めることができ、交渉の結果を踏まえて選手自身が契約するかを判断します。開発中の本編では日本、台湾、韓国、米国で代理人事務所を立ち上げることができます。日本語のウェブ体験はインストール不要で、本編はiOSとAndroid向けに2027年3月上旬の世界同時配信を予定しています。",
+          "sources": [
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437350"
+            },
+            {
+              "name": "The Agent公式サイト",
+              "url": "https://theagentbaseball.com/ja/jp/#deal"
+            },
+            {
+              "name": "公式プレスリリース",
+              "url": "https://theagentbaseball.com/ja/jp/press/"
+            }
+          ],
+          "publishedAt": "2026-12-29T14:43:00+09:00",
+          "topics": [
+            "games",
+            "baseball"
+          ],
+          "importance": 1,
+          "imageUrl": "https://theagentbaseball.com/ja/jp/press/the-agent-jp-comparison.jpg",
+          "imageCredit": {
+            "author": "The Agent Baseball",
+            "license": "公式報道用素材（プレスキット）",
+            "licenseUrl": "https://theagentbaseball.com/ja/jp/press/",
+            "sourceUrl": "https://theagentbaseball.com/ja/jp/press/",
+            "caption": "公式ウェブ版の契約比較画面（報道用素材）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1506",
       "edition": "update",
@@ -5510,60 +5577,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
             "caption": "ニコラ・ヨキッチ（2020年1月4日撮影・資料写真）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-1604",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T16:04:03+09:00",
-      "markets": "",
-      "highlight": "『グランブルーファンタジー』、十二神将に代わる新年キャラクターシリーズを発表",
-      "articles": [
-        {
-          "id": "2026-12-26-1604-01",
-          "title": "『グランブルーファンタジー』、十二神将に代わる新年キャラクターシリーズを発表",
-          "summary": "Cygamesは26日、イベント「グラブルフェス2026」の初日の生放送で、『グランブルーファンタジー』の新キャラクターシリーズを発表しました。これまで年末に追加してきた十二神将に代わる「ニューイヤーシリーズ」を展開し、第1弾としてマカラのイラストを公開しました。\n\n新シリーズでは十二神将のように1年間の出現停止期間を設けない方針で、従来の十二神将にも別の形で登場する機会を設ける予定です。あわせて新たなリミテッドキャラクターのベルメルヴォルクも披露されました。",
-          "publishedAt": "2026-12-26T14:46:00+09:00",
-          "sources": [
-            {
-              "name": "電ファミニコゲーマー",
-              "url": "https://news.denfaminicogamer.jp/news/261226j"
-            },
-            {
-              "name": "電撃オンライン",
-              "url": "https://dengekionline.com/article/202612/98674"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-26-1604-02",
-          "title": "『ワールドダイスター 夢のステラリウム』のオフライン版配信が決定　2027年1月26日から",
-          "summary": "『ワールドダイスター 夢のステラリウム』の公式サイトは26日、サービス終了後も作品の一部を楽しめるオフライン版を配信すると発表しました。iOSとAndroidに対応し、2027年1月26日正午から2月9日正午までの期間限定でダウンロードできます。\n\nオフライン版では他作品とのコラボを除き、キャラクターカードやポスター、各シナリオを閲覧できます。必要な空き容量は約3GBで、配信期間を過ぎるとダウンロードできないため、希望する利用者は期間内に自身で更新する必要があります。",
-          "publishedAt": "2026-12-26T13:27:00+09:00",
-          "sources": [
-            {
-              "name": "ワールドダイスター公式サイト",
-              "url": "https://world-dai-star.com/news/4219"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612260011/"
-            },
-            {
-              "name": "電撃オンライン",
-              "url": "https://dengekionline.com/article/202612/98673"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 2
         }
       ]
     },
