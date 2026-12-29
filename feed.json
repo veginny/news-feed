@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T00:41:00+09:00",
+  "updatedAt": "2026-12-30T01:02:36+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,100 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0102",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T01:02:36+09:00",
+      "markets": "",
+      "highlight": "国連安保理、キューバ情勢で緊急会合　事務総長が緊張緩和の具体策を要請",
+      "articles": [
+        {
+          "id": "2026-12-30-0102-01",
+          "title": "国連安保理、キューバ情勢で緊急会合　事務総長が緊張緩和の具体策を要請",
+          "summary": "国連安全保障理事会は29日午前（日本時間30日午前）、米国によるキューバへの軍事攻撃を受けて緊急会合を開きました。グテレス事務総長は攻撃が国際法に違反するとの見解を改めて示し、両国に外交を通じて緊張を緩和する具体的な措置を取るよう求めました。\n\nグテレス氏は両国間の長年の対立は軍事行動では解決できないと指摘しました。31日に退任する予定の同氏は、この発言が安保理での最後の演説になる可能性にも言及しました。",
+          "publishedAt": "2026-12-30T00:17:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15451508.html"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/u-n-secretary-general-condemns-u-s-strikes-in-emergency-session-3PHCs2q8LHr7njHosIEZ"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "us",
+            "politics"
+          ],
+          "storyId": "us-cuba-tensions-2026",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/United_Nations_Security_Council.jpg",
+          "imageCredit": {
+            "author": "Patrick Gruban",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council.jpg",
+            "caption": "資料写真：ニューヨークの国連安保理議場（2006年12月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0102-02",
+          "title": "Epic Games Store、『The Survivalists』を24時間限定で無料配布",
+          "summary": "Epic Games Storeは30日午前1時（日本時間）から、PC向けサバイバルゲーム『The Survivalists』の本編を無料配布しています。配布期限は31日午前1時で、日本のストアでも無料で入手できます。\n\nTeam17が開発・販売する同作は、無人島で資源を集めて道具や拠点を作り、島を探索するゲームです。最大4人での協力プレイやサルを訓練して作業を任せる仕組みがあり、日本語のテキストにも対応しています。",
+          "publishedAt": "2026-12-30T01:00:00+09:00",
+          "sources": [
+            {
+              "name": "Epic Games Store",
+              "url": "https://store.epicgames.com/ja/p/the-survivalists-a43bfc"
+            },
+            {
+              "name": "Team17",
+              "url": "https://www.team17.com/games/the-survivalists/"
+            }
+          ],
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-30-0102-03",
+          "title": "インド議会委、暗号資産の包括規制は時期尚早　投資家保護策を提言",
+          "summary": "インド議会の財務常任委員会は29日、暗号資産を包括的に規制する制度の導入にはまだ十分な準備が整っていないとする報告書をまとめました。国境を越える取引による金融の安定性への影響などを理由に挙げる一方、詐欺やサイバー攻撃から投資家を守る対策を政府に求めました。\n\n委員会は取引所が顧客資産を自社資産と分別管理する制度の不備を指摘し、18歳未満の取引口座開設・利用の禁止も提言しました。インドでは現在、関連事業者にマネーロンダリング対策上の登録義務などが課されていますが、包括的な規制制度はなく、今回の提言に政府への法的拘束力はありません。",
+          "publishedAt": "2026-12-29T20:25:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-2026-12-29/"
+            },
+            {
+              "name": "PTI（Rediff掲載）",
+              "url": "https://money.rediff.com/news/market/india-not-ready-for-comprehensive-crypto-regulation-panel/61028320261229"
+            },
+            {
+              "name": "ThePrint",
+              "url": "https://theprint.in/tech/house-panel-calls-attention-to-fema-gap-reveals-ed-named-coinswitch-in-rs-47000-cr-crypto-case/3139216/"
+            }
+          ],
+          "topics": [
+            "crypto",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/New_Parliament_Building%2C_New_Delhi.jpg",
+          "imageCredit": {
+            "author": "Ministry of Parliamentary Affairs, Government of India",
+            "license": "Government Open Data License – India",
+            "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Parliament_Building,_New_Delhi.jpg",
+            "caption": "資料写真：ニューデリーのインド新国会議事堂（2023年5月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0041",
       "edition": "update",
@@ -6363,7 +6457,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理は日本時間30日午前0時に緊急会合を開く予定で、英国は攻撃を支持しないと表明しました。日本の外務省は滞在邦人約40人全員の無事を確認したうえで、キューバ全土の危険情報をレベル3（渡航中止勧告）に引き上げ、双方に外交による緊張緩和を求めています。",
+      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理は日本時間30日午前に緊急会合を開き、グテレス事務総長は両国に外交による具体的な緊張緩和策を求めました。英国は攻撃を支持しないと表明し、日本の外務省はキューバ全土の危険情報をレベル3（渡航中止勧告）に引き上げています。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -6372,8 +6466,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-29T23:44:00+09:00",
-      "articleCount": 13
+      "updatedAt": "2026-12-30T00:17:00+09:00",
+      "articleCount": 14
     },
     {
       "id": "iss-cooling-system-repair",
