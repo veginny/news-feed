@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T11:03:55+09:00",
+  "updatedAt": "2026-12-29T12:00:32+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,105 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T12:00:32+09:00",
+      "markets": "",
+      "highlight": "中国Moore Threads、新型AI向けGPU「MTT S6000」「T1000」を発表",
+      "articles": [
+        {
+          "id": "2026-12-29-1200-01",
+          "title": "中国Moore Threads、新型AI向けGPU「MTT S6000」「T1000」を発表",
+          "summary": "中国のGPUメーカー摩爾線程（Moore Threads）は29日、北京で開催中のMUSA開発者会議で、AI学習・推論向けの旗艦GPU「MTT S6000」とデータセンター推論向けの「MTT T1000」を発表したと中国メディアのIT之家が現地から報じました。同社はS6000のAI演算性能が従来のS5000の3倍で、T1000は192GBのメモリーを搭載すると説明しました。両製品に対応したサーバーや、複数のGPUを接続するシステムも発表しています。\n\n同社は前日の開示で、これらの新製品は顧客との技術調整や受注需要の協議段階にあり、まだ売上を計上していないと説明していました。公表された性能は同社の発表値であり、第三者による実測結果は今後の確認が必要です。",
+          "publishedAt": "2026-12-29T11:51:36+09:00",
+          "topics": [
+            "semiconductors",
+            "ai",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家（S6000発表会現地取材）",
+              "url": "https://www.ithome.com/1/048/908.htm"
+            },
+            {
+              "name": "IT之家（T1000発表会現地取材）",
+              "url": "https://www.ithome.com/1/048/915.htm"
+            },
+            {
+              "name": "Moore Threads（適時開示）",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-29-1200-02",
+          "title": "上海市、2028年のAI産業規模8500億元超を目標　ロボット2万台の実用化も",
+          "summary": "中国・上海市政府がAIを活用した経済発展に向けた新たな実施計画を公表したと、29日に第一財経などが報じました。計画では2028年までに主要分野でAIエージェントの普及率85%を目指し、AI産業規模を8500億元超に拡大する目標を掲げています。実際の利用環境へのロボット2万台の導入や、AI関連の新興企業3000社以上の育成も盛り込みました。\n\n自動運転車の量産・実用化を加速させるほか、AI半導体、ロボット向けソフトウェアや部品の開発も推進します。これらはいずれも今後の政策目標であり、導入・達成済みの数値ではありません。",
+          "publishedAt": "2026-12-29T11:02:00+09:00",
+          "topics": [
+            "ai",
+            "mobility",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "第一財経",
+              "url": "https://www.yicai.com/brief/103511083.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/048/888.htm"
+            },
+            {
+              "name": "格隆匯",
+              "url": "https://www.gelonghui.com/live/2833087"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Shanghai%2C_China_skyline.jpg",
+          "imageCredit": {
+            "author": "Quintin Soloviev",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shanghai,_China_skyline.jpg",
+            "caption": "資料写真：上海・浦東の金融街（2024年4月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1200-03",
+          "title": "中国当局、個人情報収集などで41件のアプリ・SDKに是正要求",
+          "summary": "中国の工業情報化省は29日、利用者の権利を侵害する行為が確認された41件のアプリやSDK（ソフトウェア開発キット）の一覧を公表しました。第三者機関による抜き取り調査で、規定に反した個人情報の収集や意図しない広告画面への遷移などが確認されたとしています。同省は対象事業者に改善を求め、対応が不十分な場合は法令に基づき措置を取る方針です。\n\nまた、前回公表した34件のうち、再検査でも問題が残った8件についてはアプリ配信プラットフォームが配信を停止したと発表しました。",
+          "publishedAt": "2026-12-29T10:05:00+09:00",
+          "topics": [
+            "software",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "中国工業情報化省",
+              "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_c7329e6f0c4f4613b963885d22481d73.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/048/872.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E5%B7%A5%E4%B8%9A%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.JPG",
+          "imageCredit": {
+            "author": "Walter Grassroot",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B7%A5%E4%B8%9A%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.JPG",
+            "caption": "資料写真：中国工業情報化省（2016年2月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1103",
       "edition": "update",
@@ -5330,127 +5429,6 @@
       ]
     },
     {
-      "id": "2026-12-26-1107",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T11:07:27+09:00",
-      "markets": "",
-      "highlight": "島根・隠岐の島町にも大雪警報　北海道の十勝では路線バス終日運休",
-      "articles": [
-        {
-          "id": "2026-12-26-1107-01",
-          "title": "島根・隠岐の島町にも大雪警報　北海道の十勝では路線バス終日運休",
-          "summary": "気象台は26日午前10時25分、島根県隠岐の島町に大雪警報を発表しました。松江市や出雲市、安来市、雲南市、奥出雲町、飯南町にも警報が出ており、県東部と隠岐で大雪への警戒を呼びかけています。\n\n北海道では、十勝バスが降雪の影響で一般路線バスと帯広・札幌間の高速バスを終日運休としました。帯広・旭川間の高速バスと帯広空港連絡バスは通常運行の予定です。運行状況は気象や道路の状況により変わる可能性があります。",
-          "publishedAt": "2026-12-26T10:25:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186014?display=1"
-            },
-            {
-              "name": "気象庁",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261226012527_0_VPWW60_320000.xml"
-            },
-            {
-              "name": "十勝バス",
-              "url": "https://www.tokachibus.jp/"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-1107-02",
-          "title": "京成押上線、八広・青砥間で運転再開　押上・八広間は補修続く",
-          "summary": "京成電鉄は26日午前7時、脱線事故により全線で運転を見合わせていた押上線の八広駅から青砥駅までの区間で運転を再開しました。23日に発生した事故では乗客5人が重軽傷を負い、脱線した車両の撤去作業が続いていました。\n\n京成電鉄は全車両の搬出を終えたと発表しています。残る押上・八広間では橋梁の補修に時間を要しており、全線の運転再開時刻は決まっていません。同社は26日中の再開を目指しています。",
-          "publishedAt": "2026-12-26T09:03:00+09:00",
-          "topics": [
-            "society",
-            "mobility"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3185952?display=1"
-            },
-            {
-              "name": "京成電鉄",
-              "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/ppouHmsz.pdf"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073277"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-1107-03",
-          "title": "NBA、レブロンとブロニーが史上初の親子対決　76ersがレイカーズに勝利",
-          "summary": "米プロバスケットボールNBAのクリスマスゲームで、フィラデルフィア・76ersがロサンゼルス・レイカーズに126対104で勝利しました。レブロン・ジェームズは昨季まで所属したレイカーズを相手に24得点、12リバウンド、6アシストを記録しました。\n\n終盤には息子のブロニー・ジェームズと対戦し、NBAで親子が敵チームの選手として同じ試合に出場した初の事例となりました。76ersはタイリース・マクシーが29得点を挙げ、連敗を2で止めました。レイカーズは負傷したルカ・ドンチッチを欠いていました。",
-          "publishedAt": "2026-12-26T09:46:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "NBA公式",
-              "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
-            },
-            {
-              "name": "ロイター（Field Level Media）",
-              "url": "https://www.reuters.com/sports/basketball/lebron-james-powers-sixers-past-luka-less-lakers-la-return--flm-2026-12-26/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/LeBron_James_Lakers.jpg",
-          "imageCredit": {
-            "author": "All-Pro Reels",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:LeBron_James_Lakers.jpg",
-            "caption": "レブロン・ジェームズ（レイカーズ所属時の2018年12月16日の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-1107-04",
-          "title": "NFL、ビルズがブロンコスに逆転勝利　球団最多タイの13勝に到達",
-          "summary": "米プロフットボールNFLのクリスマスゲームで、バッファロー・ビルズがデンバー・ブロンコスに24対20で逆転勝利しました。第4クオーター終盤にクオーターバックのジョシュ・アレンからDJムーアへのタッチダウンパスが決勝点となりました。\n\nビルズは13勝2敗とし、球団のレギュラーシーズン最多勝記録に並びました。ブロンコスは11勝4敗となり、1ポゼッション差の試合での連勝記録が18で途切れました。ビルズは同週のジャガーズ対カウボーイズ戦でジャガーズが敗れるか引き分ければ、AFCの第1シードが確定します。",
-          "publishedAt": "2026-12-26T09:55:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター（Field Level Media）",
-              "url": "https://www.reuters.com/sports/nfl/bills-beat-broncos-dramatic-fashion-close-afcs-no1-seed--flm-2026-12-26/"
-            },
-            {
-              "name": "SB Nation",
-              "url": "https://www.sbnation.com/nfl/1140703/bills-playoff-picture-clinching-scenarios-tiebreakers-week-16"
-            },
-            {
-              "name": "Buffalo Rumblings",
-              "url": "https://www.buffalorumblings.com/buffalo-bills-history/148686/buffalo-bills-tie-franchise-record-with-13th-win"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Washington_Football_Team_at_Buffalo_Bills_%2826_September_2021%29_JMG_2031_%2851530114465%29.jpg",
-          "imageCredit": {
-            "author": "Joe Glorioso / All-Pro Reels",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_Football_Team_at_Buffalo_Bills_(26_September_2021)_JMG_2031_(51530114465).jpg",
-            "caption": "ジョシュ・アレン（2021年9月26日の資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5672,7 +5650,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 11
+      "articleCount": 10
     },
     {
       "id": "iss-cooling-system-repair",
