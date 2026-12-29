@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:07:44+09:00",
+  "updatedAt": "2026-12-29T22:07:52+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,94 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-2207",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T22:07:52+09:00",
+      "markets": "",
+      "highlight": "中国ディスプレー大手BOE、メキシコ工場火災で最大6500万ドルの直接損失を見込む",
+      "articles": [
+        {
+          "id": "2026-12-29-2207-01",
+          "title": "中国ディスプレー大手BOE、メキシコ工場火災で最大6500万ドルの直接損失を見込む",
+          "summary": "中国のディスプレー大手、京東方科技集団（BOE）は29日、メキシコの完全子会社の製品組み立て工場で発生した火災について、直接的な財産損失の暫定評価が6500万ドル以下になったと発表しました。火災は現地時間28日にバハ・カリフォルニア州ロサリトの工業団地で発生し、すでに消火され、人的被害はないとしています。\n\n現地当局と連携して原因を調査しており、被災資産の損害保険の補償範囲や支払割合は現時点では確定していません。同社は製品の納入計画について顧客との調整を進め、受注への影響の抑制を図っています。最終的な損失額は今後の調査で確定する見通しです。",
+          "sources": [
+            {
+              "name": "京東方科技集団（適時開示）",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756119.PDF"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/402.htm"
+            }
+          ],
+          "publishedAt": "2026-12-29T22:02:51+09:00",
+          "topics": [
+            "tech",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/BOE_Technology_headquarters_%2820221017164028%29.jpg",
+          "imageCredit": {
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:BOE_Technology_headquarters_(20221017164028).jpg",
+            "caption": "資料写真：BOE本社（北京、2022年10月、改変なし。火災現場ではありません）"
+          }
+        },
+        {
+          "id": "2026-12-29-2207-02",
+          "title": "『まどドラ』新春祭が開始　元日に新章と限定キャラクターを追加へ",
+          "summary": "アニプレックスは29日夜、ゲーム『魔法少女まどか☆マギカ Magia Exedra』の新春企画を発表し、一部の復刻限定キオクが登場するガチャを同日21時30分に開始しました。2027年1月1日には晴着の暁美ほむらと巫女姿の環いろはが新たな限定★5キオクとして登場します。\n\n同日から、主人公ナマエを中心とするフルボイスのメインストーリー「灯台劇場編 エクセドラクエスト」2章前編も配信されます。期間中には1日1回の無料10連を最大100連まで利用できる企画や、ログインとミッションなどでマギカストーンを獲得できるキャンペーンも実施する予定です。ゲームはiOS、Android、PC向けに配信されています。",
+          "sources": [
+            {
+              "name": "アニプレックス",
+              "url": "https://www.aniplex.co.jp/lineup/madoka_ex/news/detail/?id=72017"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612290028/"
+            }
+          ],
+          "publishedAt": "2026-12-29T21:30:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-29-2207-03",
+          "title": "ISSの冷却系修理、3回目の船外活動を開始　予備ポンプの配管接続へ",
+          "summary": "NASAのアニル・メノン飛行士とカナダ宇宙庁のジョシュア・クトリク飛行士は29日21時06分（日本時間）、国際宇宙ステーション（ISS）で冷却装置修理のための3回目の船外活動を始めました。27日の作業で設置した予備ポンプに残る配管4本を接続する予定です。\n\n宇宙専門メディアのSpaceflight Nowによると、21時59分に最初の配管の接続が完了し、地上管制チームは22時01分にポンプ内部の圧力が想定どおり上昇していることを確認しました。今回の作業では、故障したポンプを恒久的な保管場所に移すことも予定されています。停止した冷却系統の復旧完了はまだ発表されていません。",
+          "sources": [
+            {
+              "name": "NASA",
+              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/"
+            },
+            {
+              "name": "Spaceflight Now",
+              "url": "https://spaceflightnow.com/live/"
+            }
+          ],
+          "publishedAt": "2026-12-29T21:06:00+09:00",
+          "topics": [
+            "space"
+          ],
+          "storyId": "iss-cooling-system-repair",
+          "importance": 2,
+          "imageUrl": "https://images-assets.nasa.gov/image/iss075e0330117/iss075e0330117~large.jpg",
+          "imageCredit": {
+            "author": "NASA/Anil Menon",
+            "license": "Public domain (NASA)",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
+            "caption": "12月27日の2回目の船外活動で撮影されたクトリク飛行士。ヘルメットに撮影者のメノン飛行士が映っています。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-2107",
       "edition": "update",
@@ -6049,6 +6137,21 @@
   ],
   "stories": [
     {
+      "id": "iss-cooling-system-repair",
+      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
+      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日から28日にかけての2回目の船外活動で予備ポンプの設置と電気系統の試験に成功し、29日21時06分（日本時間）には3回目の船外活動が始まりました。最初の配管接続が完了し、残る配管接続と故障したポンプの保管作業が予定されています。冷却系統全体の復旧完了はまだ確認されていません。",
+      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
+      "imageCredit": {
+        "author": "NASA+",
+        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
+        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
+        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
+      },
+      "articleCount": 4,
+      "updatedAt": "2026-12-29T21:06:00+09:00"
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理は日本時間30日午前0時に緊急会合を開く予定で、英国は攻撃を支持しないと表明しました。日本の外務省は滞在邦人約40人全員の無事を確認したうえで、キューバ全土の危険情報をレベル3（渡航中止勧告）に引き上げ、双方に外交による緊張緩和を求めています。",
@@ -6069,21 +6172,6 @@
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
       "articleCount": 6
-    },
-    {
-      "id": "iss-cooling-system-repair",
-      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
-      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持しています。27日から28日にかけての2回目の船外活動で故障したポンプの取り外しと予備ポンプの設置、電気系統の試験に成功しました。NASAは早ければ29日に3回目の船外活動を行い、残る配管の接続と故障したポンプの恒久的な保管を進める予定です。",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
-      "imageCredit": {
-        "author": "NASA+",
-        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
-      },
-      "articleCount": 3,
-      "updatedAt": "2026-12-28T03:33:45+09:00"
     },
     {
       "id": "gsdf-matsumoto-private-training",
