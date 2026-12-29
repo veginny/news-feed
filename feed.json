@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T13:05:20+09:00",
+  "updatedAt": "2026-12-29T14:06:34+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,94 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1406",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T14:06:34+09:00",
+      "markets": "",
+      "highlight": "テンセントのAI音声アシスタント「Chatterfly」、HarmonyOS版の提供開始",
+      "articles": [
+        {
+          "id": "2026-12-29-1406-01",
+          "title": "テンセントのAI音声アシスタント「Chatterfly」、HarmonyOS版の提供開始",
+          "summary": "中国のファーウェイのHarmonyOS開発者向け公式アカウントは29日、テンセントが開発するAI音声アシスタント「Chatterfly」のHarmonyOS版が同社のアプリストアに登場したと発表しました。音声を文字に変換するだけでなく、文脈を認識して発言内容を整理できるアプリです。音声による検索や文章の生成・修正、翻訳にも対応します。\n\n会議の議事録や業務報告など、用途に応じた文章の整形機能も備えています。Chatterflyは11月末にWindows、macOS、Android、iOS向けに発表されており、今回の追加でHarmonyOSにも対応範囲が広がりました。",
+          "sources": [
+            {
+              "name": "IT之家（HarmonyOS開発者の発表を掲載）",
+              "url": "https://www.ithome.com/1/049/009.htm"
+            },
+            {
+              "name": "ITBEAR",
+              "url": "https://m.itbear.com.cn/html/2026-12/1647647.html"
+            },
+            {
+              "name": "テンセント（製品公式サイト）",
+              "url": "https://chatterfly.tencent.com/"
+            }
+          ],
+          "publishedAt": "2026-12-29T11:30:06+09:00",
+          "topics": [
+            "ai",
+            "software",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TencentHQ2020.jpg",
+          "imageCredit": {
+            "author": "Josephua",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TencentHQ2020.jpg",
+            "caption": "資料写真：テンセント本社（中国・深圳、2020年4月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1406-02",
+          "title": "新作MMORPG『ODIN Q』、日本・韓国・台湾で事前登録開始　1月26日リリース予定",
+          "summary": "カカオゲームズは29日、新作MMORPG『ODIN Q: VALKYRIE’S CALL』の事前登録を日本、韓国、台湾で同時に開始しました。開発はLIONHEART STUDIOが担当し、『オーディン：ヴァルハラ・ライジング』の世界観を受け継ぎながら、北欧神話を題材に新たな物語を描きます。\n\n公式サイトでは種族やクラス、ギルド戦などのゲーム情報を公開し、2027年1月14日から21日にはキャラクター名を先行取得できるイベントも予定しています。正式サービスは1月26日に3地域で同時開始する予定です。",
+          "sources": [
+            {
+              "name": "カカオゲームズ（公式事前登録ページ）",
+              "url": "https://odinq.kakaogames.com/ja"
+            },
+            {
+              "name": "gamebiz",
+              "url": "https://gamebiz.jp/news/437341"
+            },
+            {
+              "name": "Gamer",
+              "url": "https://www.gamer.ne.jp/news/202612290024/"
+            }
+          ],
+          "publishedAt": "2026-12-29T11:28:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        },
+        {
+          "id": "2026-12-29-1406-03",
+          "title": "中国の新作心理ホラー『叫魂 JIAOHUN』、Steamで体験版の配信開始",
+          "summary": "中国のゲーム開発スタジオ12AM BLACKOUTは29日正午、PC向けの心理ホラーゲーム『叫魂 JIAOHUN』の体験版をSteamで公開しました。作品は1999年12月31日の中国の架空の小さな町を舞台に、一人称視点で謎を解き明かす内容です。体験版では第2章の一部として古い翡翠ホテルを探索できます。\n\nプレイヤーは色の異なる光で手がかりを探すなど、探索を通じて物語を進めます。製品版はPCとPlayStation 5向けに2027年の発売を予定しており、日本語の表示と字幕にも対応する予定です。",
+          "sources": [
+            {
+              "name": "Steam（開発元の体験版配信ページ）",
+              "url": "https://store.steampowered.com/app/5464520/JIAOHUN_Demo/"
+            },
+            {
+              "name": "AUTOMATON（試遊取材）",
+              "url": "https://automaton-media.com/articles/reportjp/jiaohun-20261229-487688/"
+            }
+          ],
+          "publishedAt": "2026-12-29T12:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1305",
       "edition": "update",
@@ -5428,45 +5516,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shai_Gilgeous-Alexander_(51815871018)_(cropped).jpg",
             "caption": "シェイ・ギルジャス・アレクサンダー（2022年1月撮影・資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-1401",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T14:01:09+09:00",
-      "markets": "",
-      "highlight": "中国工業情報化省、2027年の重点方針を発表　6Gの開発と大規模AI計算基盤整備を推進",
-      "articles": [
-        {
-          "id": "2026-12-26-1401-01",
-          "title": "中国工業情報化省、2027年の重点方針を発表　6Gの開発と大規模AI計算基盤整備を推進",
-          "summary": "中国の工業情報化省は25～26日に北京で開いた全国の工業・情報化に関する会議で、2027年の産業・情報通信政策の重点項目を示しました。次世代通信網の整備を加速し、第6世代移動通信システム（6G）の技術革新や大規模なAI向け計算基盤の構築を進める方針です。\n\n製造業でのAI活用や質の高いデータセットの整備、AIを利用した消費者向け端末の普及も重点に掲げました。また、通信料金体系の見直しや迷惑電話対策、通信を利用した詐欺への対応強化を進めるとしています。",
-          "publishedAt": "2026-12-26T12:07:00+09:00",
-          "sources": [
-            {
-              "name": "中国工業情報化省",
-              "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/047/818.htm"
-            }
-          ],
-          "topics": [
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.jpg",
-          "imageCredit": {
-            "author": "維基小霸王",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.jpg",
-            "caption": "中国工業情報化省（2021年6月撮影・資料写真）"
           }
         }
       ]
