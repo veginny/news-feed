@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T12:00:32+09:00",
+  "updatedAt": "2026-12-29T13:05:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,164 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1305",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T13:05:20+09:00",
+      "markets": "",
+      "highlight": "台湾野党、トランプ氏の「台湾は中国の一部」発言巡り政権に説明要求",
+      "articles": [
+        {
+          "id": "2026-12-29-1305-01",
+          "title": "台湾野党、トランプ氏の「台湾は中国の一部」発言巡り政権に説明要求",
+          "summary": "台湾の最大野党・国民党は29日、トランプ米大統領が台湾を中国の一部と表現したことを受け、頼清徳総統と林佳龍外交部長に米国の方針に関する認識と具体的対応の説明を求めました。トランプ氏は対中AI半導体輸出規制法案を批判する中で、この発言をしていました。\n\n卓栄泰行政院長は同日、台湾の立場や世界での役割は地理だけで決まるものではないと述べ、民主主義を共有する国々との協力を重視する考えを示しました。与党・民進党の王定宇立法委員も、台湾が中国の一部だとする見方に反論しました。米国は従来、台湾の主権について公式な立場を示さない政策を取っており、政策変更が正式に発表されたわけではありません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/"
+            },
+            {
+              "name": "NOWnews",
+              "url": "https://www.nownews.com/news/6904439"
+            }
+          ],
+          "publishedAt": "2026-12-29T11:24:01+09:00",
+          "topics": [
+            "diplomacy",
+            "china",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+          "imageCredit": {
+            "author": "Molly Riley / The White House",
+            "license": "Public domain（米国政府の公式撮影）",
+            "licenseUrl": "https://www.whitehouse.gov/copyright/",
+            "sourceUrl": "https://www.whitehouse.gov/gallery/",
+            "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1305-02",
+          "title": "中国のロボットAI企業RobbyAnt、60億元（8.4億ドル）を調達",
+          "summary": "中国の金融技術大手アント・グループが設立したロボットAI企業RobbyAntは29日、シリーズAで60億元（約8億4000万ドル）を調達したと発表しました。事業会社や金融投資家など20を超える機関が参加しており、企業評価額は公表していません。調達資金はロボット向け基盤モデルの研究開発と商用化に充てます。\n\n2024年12月に設立された同社は、ロボットが周囲を認識し、物体を扱うための汎用的なAI技術を開発しています。すでにロボットメーカーやシステム開発企業と連携しており、今後は物流や工場、生活サービスなどでの実用化を進める方針です。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-2026-12-29/"
+            },
+            {
+              "name": "界面新聞",
+              "url": "https://www.jiemian.com/article/15498796.html"
+            },
+            {
+              "name": "財聞（CEO書簡掲載）",
+              "url": "https://www.caiwennews.com/article/1768865.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-29T11:04:00+09:00",
+          "topics": [
+            "ai",
+            "startups",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg",
+          "imageCredit": {
+            "author": "Siyuwj",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ant_A_Space,_Hangzhou,_2021-12-02.jpg",
+            "caption": "資料写真：設立母体のアント・グループの杭州の施設（2021年12月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1305-03",
+          "title": "Moore Threads、個人向け96GB・業務向け192GBの新型グラフィックスカードを発表",
+          "summary": "中国の半導体メーカーMoore Threadsは29日、北京で開催した開発者大会で、個人向けグラフィックスカード「MTT S180」と業務向け「MTT X500」を発表しました。S180は96GBのビデオメモリーを搭載し、PCゲームやローカルAI、設計作業を想定した製品です。X500は192GBを搭載するワークステーション向けで、工業設計やシミュレーションなどに対応します。\n\n発表会ではS180を用いた複数のゲームの動作映像や、X500で16台の4K画面を接続する実演が紹介されました。価格や販売開始日は確認されておらず、同社は前日の開示で新製品による売上高はまだ計上していないと説明しています。",
+          "sources": [
+            {
+              "name": "IT之家（S180現地取材）",
+              "url": "https://www.ithome.com/1/048/936.htm"
+            },
+            {
+              "name": "IT之家（X500現地取材）",
+              "url": "https://www.ithome.com/1/048/942.htm"
+            },
+            {
+              "name": "Moore Threads（適時開示）",
+              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
+            }
+          ],
+          "publishedAt": "2026-12-29T12:33:49+09:00",
+          "topics": [
+            "semiconductors",
+            "games",
+            "ai"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-29-1305-04",
+          "title": "JR予讃線、特急とトラックが衝突　高松―坂出間で運転見合わせ続く",
+          "summary": "29日午前、高松市鬼無町のJR予讃線の踏切で、特急列車いしづち8号とトラックが衝突しました。NHKによると運転士が搬送され、トラックは大破しました。\n\nJR四国は12時35分時点で高松―坂出間の上下線の運転を見合わせており、快速マリンライナーや特急いしづちなどに運休が出ています。高松―琴平間では高松琴平電気鉄道による代替輸送を行っています。年末の帰省ラッシュに影響が出ており、運転再開の時刻は未定です。",
+          "sources": [
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99179"
+            },
+            {
+              "name": "JR四国（運行情報）",
+              "url": "https://www.jr-shikoku.co.jp/info/"
+            },
+            {
+              "name": "RSK山陽放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3189241?display=1"
+            }
+          ],
+          "publishedAt": "2026-12-29T10:07:00+09:00",
+          "topics": [
+            "society",
+            "mobility"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-29-1305-05",
+          "title": "年末の帰省ラッシュがピーク　東海道新幹線下り午前はほぼ満席",
+          "summary": "29日、年末年始をふるさとや行楽地で過ごす人で東京駅の新幹線ホームが混雑しています。東海道新幹線は午前中に東京駅を出発する下り列車がほぼ満席となり、午後の便も空席が少なくなっています。JR各社では29日と30日が帰省ラッシュの下りのピークとなる見込みです。\n\nJR東日本は特に30日の下りで混雑が大きくなると予想しており、東北・上越・北陸方面の新幹線でも夕方や夜間を除く時間帯で予約が集中しています。利用者は最新の空席状況を確認する必要があります。",
+          "sources": [
+            {
+              "name": "TBSテレビ",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3189350?display=1"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99202"
+            },
+            {
+              "name": "JR東日本（指定席予約状況）",
+              "url": "https://www.jreast.co.jp/press/2026/20261210_ho01.pdf"
+            }
+          ],
+          "publishedAt": "2026-12-29T11:23:00+09:00",
+          "topics": [
+            "mobility",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Shinkansen_platform_at_Tokyo_Station_22.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinkansen_platform_at_Tokyo_Station_22.jpg",
+            "caption": "資料写真：東京駅18番線のN700S新幹線（2022年1月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1200",
       "edition": "update",
@@ -5314,121 +5472,6 @@
       ]
     },
     {
-      "id": "2026-12-26-1304",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T13:04:36+09:00",
-      "markets": "",
-      "highlight": "北海道の大雪、JR212本運休　新千歳空港でも国内線20便欠航",
-      "articles": [
-        {
-          "id": "2026-12-26-1304-01",
-          "title": "北海道の大雪、JR212本運休　新千歳空港でも国内線20便欠航",
-          "summary": "26日午前、発達した低気圧の影響で北海道の広い範囲で雪や風が強まり、JR北海道では快速エアポート43本を含む計212本が運休しました。室蘭線、釧網線、石北線など5路線で一部または全線の運転を見合わせ、新千歳空港でも国内線20便が欠航しました。\n\n午前11時までの24時間降雪量は大樹町で48センチ、小樽市で42センチ、札幌市で37センチに達しています。札幌駅や空港では年末の移動客が混雑しており、引き続き交通障害や猛吹雪への警戒が必要です。",
-          "publishedAt": "2026-12-26T12:19:00+09:00",
-          "sources": [
-            {
-              "name": "FNN（北海道文化放送）",
-              "url": "https://www.fnn.jp/articles/-/1179370"
-            },
-            {
-              "name": "TBS NEWS DIG（北海道放送）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186165"
-            }
-          ],
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026"
-        },
-        {
-          "id": "2026-12-26-1304-02",
-          "title": "「majica」の不正ポイント利用で9人逮捕　ドン・キホーテなどで約1800万円の被害",
-          "summary": "警視庁は26日までに、ドン・キホーテなどで使える電子マネー「majica」の不正に取得されたポイントを利用し、商品をだまし取った疑いなどで男女9人を逮捕しました。捜査関係者によると、今年10月にシステムへの不正アクセスがあり、約4500万円相当のポイントが不正に付与されたとみられています。\n\n約30店舗で約1800万円の被害が確認されています。警視庁は容疑者らの認否を明らかにしておらず、組織的な犯行の可能性も含めて調べる方針です。",
-          "publishedAt": "2026-12-26T12:45:00+09:00",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186246"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/society/07bc2a42a7b447f685e0eeb1a9edc56f"
-            }
-          ],
-          "topics": [
-            "society",
-            "tech"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-26-1304-03",
-          "title": "年末年始の帰省・出国ラッシュが本格化　成田空港は26日に約5万7000人が出国予定",
-          "summary": "26日、年末年始の帰省や旅行に向かう人で全国の主要駅や空港が混雑しました。成田国際空港では出国がピークを迎え、空港会社によると26日だけで約5万7000人が出国する予定です。\n\nJR各社の9日時点の集計では、新幹線と在来線の指定席予約数は前年比2%増でした。全国の列車の予約は下りで29日、上りで2027年1月3日がピークとなる見通しで、交通各社は日程をずらした利用を呼びかけています。",
-          "publishedAt": "2026-12-26T10:49:00+09:00",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073270"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179351"
-            }
-          ],
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Tokyo_Station_Shinkansen_platforms_2023-07-04.jpg",
-          "imageCredit": {
-            "author": "LMP 2001",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Station_Shinkansen_platforms_2023-07-04.jpg",
-            "caption": "東京駅の新幹線ホーム（2023年7月撮影・資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-1203",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T12:03:40+09:00",
-      "markets": "",
-      "highlight": "OPPO、1万2000mAhの大容量電池搭載スマホを中国で発売　A7 Ultra",
-      "articles": [
-        {
-          "id": "2026-12-26-1203-01",
-          "title": "OPPO、1万2000mAhの大容量電池搭載スマホを中国で発売　A7 Ultra",
-          "summary": "中国のスマートフォンメーカーOPPOは26日、同社のスマートフォンで最大となる1万2000mAhの電池を搭載した「A7 Ultra」の販売を中国で開始しました。6GBメモリと256GBストレージのモデルは3099元からです。\n\n電池にはシリコン・カーボン系の負極材料を採用し、最大80Wの有線充電と27Wのリバース充電に対応します。端末には6.78インチのディスプレイとMediaTekのDimensity 7400 Maxを搭載し、防水・防じん性能はIP68、IP69、IP69Kに対応しています。OPPOは長時間の利用と低温環境での電力供給の安定性を重視した製品としています。",
-          "publishedAt": "2026-12-26T11:19:04+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/047/807.htm"
-            },
-            {
-              "name": "OPPO公式",
-              "url": "https://www.oppo.com/cn/smartphones/series-a/a7-ultra/"
-            },
-            {
-              "name": "OPPO公式製品仕様",
-              "url": "https://www.oppo.com/cn/smartphones/series-a/a7-ultra/specs/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5650,7 +5693,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 10
+      "articleCount": 9
     },
     {
       "id": "iss-cooling-system-repair",
