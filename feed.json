@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T16:05:31+09:00",
+  "updatedAt": "2026-12-29T17:00:33+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,131 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1700",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T17:00:33+09:00",
+      "markets": "",
+      "highlight": "シャープ公式通販で19万8466人の顧客情報流出　復旧までサイト停止",
+      "articles": [
+        {
+          "id": "2026-12-29-1700-01",
+          "title": "シャープ公式通販で19万8466人の顧客情報流出　復旧までサイト停止",
+          "summary": "シャープは29日、公式通販サイト「COCORO STORE」の応募・アンケートフォームが不正アクセスを受け、19万8466人分の情報が流出したと明らかにしました。内訳は会員19万7279人、非会員1187人で、氏名や住所、電話番号、注文金額などが含まれます。クレジットカード情報やパスワードの流出は確認されていません。\n\nサイトは27日から停止しており、安全を確認したうえで再開する方針です。同社は原因と影響範囲を調査し、シャープを装う不審なメールなどにも注意するよう呼びかけています。",
+          "publishedAt": "2026-12-29T16:29:00+09:00",
+          "sources": [
+            {
+              "name": "シャープ（公式発表）",
+              "url": "https://corporate.jp.sharp/info/notices/261229-a.html"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15450460.html"
+            }
+          ],
+          "topics": [
+            "software",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/SHARP_Corporation_headquarters_on_16th_March_2026.jpg",
+          "imageCredit": {
+            "author": "Tokumeigakarinoaoshima",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SHARP_Corporation_headquarters_on_16th_March_2026.jpg",
+            "caption": "資料写真：シャープ本社（2026年3月16日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1700-02",
+          "title": "日経平均808円高、6万円台回復　半導体銘柄に買い戻し",
+          "summary": "29日の東京株式市場では日経平均株価が3営業日ぶりに反発し、前日比808円54銭（1.35％）高の6万0755円81銭で取引を終えました。前日の米国の半導体株の上昇を受け、日本でも半導体・AI関連株が買われました。東証株価指数（TOPIX）は40.05ポイント高の3956.62でした。\n\n東証プライム市場では1091銘柄が上昇し、413銘柄が下落しました。アドバンテストと東京エレクトロンが日経平均を大きく押し上げました。",
+          "publishedAt": "2026-12-29T15:30:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15450342.html"
+            },
+            {
+              "name": "株探（松井証券）",
+              "url": "https://finance.matsui.co.jp/news/654074/index"
+            }
+          ],
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Outside_Tokyo_Stock_Exchange_%2859463%29.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
+            "caption": "資料写真：東京証券取引所（2025年12月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1700-03",
+          "title": "JR予讃線、高松―坂出間の運転再開　複数路線で遅れや運休",
+          "summary": "29日午前の踏切事故で運行を停止していたJR予讃線の高松―坂出間は、午後3時15分ごろから列車の運転を順次再開しました。JR四国は、安全確認を終えたと発表しました。事故後は上下線が運転できず、年末の帰省客にも影響が出ていました。\n\n運転再開後も瀬戸大橋線、予讃線、高徳線の一部区間で遅れが発生しています。JR四国は一部列車の運休や、予定していた乗り継ぎができない場合があると案内しています。",
+          "publishedAt": "2026-12-29T15:24:00+09:00",
+          "sources": [
+            {
+              "name": "RSK山陽放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3189770?display=1"
+            },
+            {
+              "name": "JR四国（運行情報）",
+              "url": "https://www.jr-shikoku.co.jp/info/"
+            }
+          ],
+          "topics": [
+            "society",
+            "mobility"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/JRS_Takamatsu-STA_Platform1-3.jpg",
+          "imageCredit": {
+            "author": "MaedaAkihiko",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRS_Takamatsu-STA_Platform1-3.jpg",
+            "caption": "資料写真：JR高松駅のホーム（2023年6月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1700-04",
+          "title": "韓国最高裁長官の弾劾審判始まる　憲法裁が初の準備手続き",
+          "summary": "韓国の憲法裁判所は29日、曺喜大（チョ・ヒデ）最高裁長官の罷免を判断する弾劾審判で初めての弁論準備手続きを開きました。国会側と長官側の代理人が出席し、審理の争点や証拠、日程の整理に入りました。与党「共に民主党」が主導した国会側は、李在明大統領が大統領候補だった時の公職選挙法違反事件の判決などを問題視しています。\n\nこれに対し長官側は、弾劾訴追は司法の独立を侵害すると主張し、本格的な審理の前に却下するよう求めています。今後は証人の採否や正式な弁論の日程が焦点になります。",
+          "publishedAt": "2026-12-29T15:02:00+09:00",
+          "sources": [
+            {
+              "name": "時事通信",
+              "url": "https://www.jiji.com/jc/article?k=2026122900533&g=int"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261229125200004"
+            }
+          ],
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Court_building_of_Constitutional_Court_of_Korea.jpg",
+          "imageCredit": {
+            "author": "Pauloleong2002",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Court_building_of_Constitutional_Court_of_Korea.jpg",
+            "caption": "資料写真：韓国憲法裁判所（2014年10月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1605",
       "edition": "update",
