@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T14:06:34+09:00",
+  "updatedAt": "2026-12-29T15:06:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,144 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1506",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T15:06:00+09:00",
+      "markets": "",
+      "highlight": "韓国、所得税の低税率区分を拡大へ　物価上昇に対応し2027年から減税方針",
+      "articles": [
+        {
+          "id": "2026-12-29-1506-01",
+          "title": "韓国、所得税の低税率区分を拡大へ　物価上昇に対応し2027年から減税方針",
+          "summary": "韓国大統領府は29日、物価上昇に対応するため、所得税の低い2つの税率区分の適用範囲を広げる方針を発表しました。税率6％の課税所得上限を1400万ウォンから1500万ウォンに、15％の区分の上限を5000万ウォンから5300万ウォンに引き上げる案です。職場で食事が提供されない従業員向けの食事手当の非課税限度額も、月20万ウォンから25万ウォンに増やします。\n\n大統領府は前回の区分見直しが行われた2023年から消費者物価が7.3％上昇したと説明し、今後は物価に応じて2年ごとに税率区分を調整する制度を導入する考えです。法改正には国会の承認が必要で、政府は2027年の所得からの適用を目指しています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-plans-income-tax-relief-address-cost-of-living-pressure-2026-12-29/"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261229005500315?section=national/politics"
+            },
+            {
+              "name": "朝鮮ビズ",
+              "url": "https://biz.chosun.com/en/en-policy/2026/12/29/JSIO36HBSVAVJICATLEJ2DIU2Y/"
+            }
+          ],
+          "publishedAt": "2026-12-29T14:03:00+09:00",
+          "topics": [
+            "politics",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/20240720_cheongwadae_main_building_01.jpg",
+          "imageCredit": {
+            "author": "*Youngjin",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240720_cheongwadae_main_building_01.jpg",
+            "caption": "資料写真：ソウルの青瓦台本館（2024年7月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1506-02",
+          "title": "台湾の頼清徳総統「台湾は台湾」、訪台中の米共和党議員も関係維持を強調",
+          "summary": "台湾の頼清徳総統は29日、米下院外交委員会のアジア太平洋小委員長を務める共和党のヤング・キム議員との会談で、台湾は台湾だと述べました。台湾の民主主義と自由が世界の先端技術やAI産業の安定した発展に重要であり、台湾海峡の平和と現状維持を重視する考えを示しました。\n\nキム氏は米台の関係が台湾関係法などの制度と約50年間の超党派の支持に基づくもので、個々の発言で変わるものではないと述べました。頼氏は米台関係の深化への貢献をたたえ、同議員に勲章を授与しました。トランプ米大統領が台湾を中国の一部と表現したと報じられる中での発言です。",
+          "sources": [
+            {
+              "name": "台湾総統府",
+              "url": "https://www.president.gov.tw/NEWS/40559"
+            },
+            {
+              "name": "中央通信社",
+              "url": "https://focustaiwan.tw/politics/202612290005"
+            },
+            {
+              "name": "聯合報",
+              "url": "https://udn.com/news/story/6656/9968141"
+            }
+          ],
+          "publishedAt": "2026-12-29T12:52:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.president.gov.tw/img/Image/c59eaeb7-284d-46ee-ac0e-92a4b6d52406.jpg",
+          "imageCredit": {
+            "author": "中華民国総統府",
+            "license": "政府資料開放授權條款 第1版",
+            "licenseUrl": "https://www.president.gov.tw/Page/18",
+            "sourceUrl": "https://www.president.gov.tw/NEWS/40559",
+            "caption": "頼清徳総統とヤング・キム米下院議員（12月29日、台湾総統府）"
+          }
+        },
+        {
+          "id": "2026-12-29-1506-03",
+          "title": "台湾株、2.39％上昇して3万8774ポイント　電子部品や半導体も買われる",
+          "summary": "29日の台湾株式市場は加権指数が前日比904.10ポイント高の3万8774.44で終了しました。上昇率は2.39％で、売買代金は5271億7000万台湾ドルでした。前営業日の28日は同指数が0.45％下落していました。\n\n台湾証券取引所の集計では電子部品関連の指数が6.39％高となり、半導体関連指数も1.88％上昇しました。金融・保険関連指数も1.50％高となるなど、複数の業種で上昇が見られました。",
+          "sources": [
+            {
+              "name": "中央通信社",
+              "url": "https://focustaiwan.tw/business/202612290008"
+            },
+            {
+              "name": "台湾証券取引所",
+              "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261229&response=html&type=IND"
+            }
+          ],
+          "publishedAt": "2026-12-29T14:42:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg",
+          "imageCredit": {
+            "author": "玄史生",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor,_Taipei_101_20160422.jpg",
+            "caption": "資料写真：台北101の台湾証券取引所投資家閲覧室（2016年撮影）"
+          }
+        },
+        {
+          "id": "2026-12-29-1506-04",
+          "title": "高校バスケ男子、開志国際が4年ぶり優勝　中部大第一に97対71",
+          "summary": "全国高校バスケットボール選手権（ウインターカップ）は29日、東京体育館で男子決勝が行われ、開志国際（新潟）が中部大第一（愛知）に97対71で勝利しました。開志国際は4年ぶり2度目の優勝です。\n\n大会公式の試合結果では、開志国際は第1クオーターを25対18で終え、第2クオーターも27点を挙げて前半で52対30としました。中部大第一は準決勝で前回王者の福岡大大濠を破り、初優勝を狙って決勝に臨んでいました。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15450163.html"
+            },
+            {
+              "name": "日本バスケットボール協会",
+              "url": "https://wintercup2026.japanbasketball.jp/schedule/"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/sports/news/202612290000628.html"
+            }
+          ],
+          "publishedAt": "2026-12-29T14:39:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
+          "imageCredit": {
+            "author": "MaedaAkihiko",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
+            "caption": "資料写真：会場の東京体育館（2024年4月撮影）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1406",
       "edition": "update",
@@ -5430,97 +5568,6 @@
       ]
     },
     {
-      "id": "2026-12-26-1503",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T15:03:02+09:00",
-      "markets": "",
-      "highlight": "京成押上線、全線で運転再開　都営浅草線も再開",
-      "articles": [
-        {
-          "id": "2026-12-26-1503-01",
-          "title": "京成押上線、全線で運転再開　都営浅草線も再開",
-          "summary": "京成電鉄は26日、東京・墨田区で起きた脱線事故の影響で運転を見合わせていた押上線について、午後3時ごろから全線の運転を再開しました。同日午前7時に八広駅と青砥駅の間で先に運転を再開し、残る押上駅と八広駅の間も安全確認を終えました。\n\n都営浅草線の浅草橋―押上間も午後3時に運転を再開しました。23日の事故では乗客5人が負傷し、再開後も京成押上線は通常より本数を減らして運行する予定です。運輸安全委員会などが事故原因の調査を進めています。",
-          "publishedAt": "2026-12-26T14:29:00+09:00",
-          "sources": [
-            {
-              "name": "日テレNEWS",
-              "url": "https://news.ntv.co.jp/category/society/43d5ba627f2f4083b98b9b32c61f12ae"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073284"
-            },
-            {
-              "name": "京成電鉄",
-              "url": "https://www.keisei.co.jp/cms/files/keisei/MASTER/0110/FlqpvR6Z.pdf"
-            }
-          ],
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Keisei-railway-KS49-Keisei-tateishi-station-platform-1-20260102-143500.jpg",
-          "imageCredit": {
-            "author": "LERK",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keisei-railway-KS49-Keisei-tateishi-station-platform-1-20260102-143500.jpg",
-            "caption": "京成押上線・京成立石駅のホーム（2026年1月撮影・資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-1503-02",
-          "title": "鳥取・大山で6時間に40センチの雪　気象台が大規模な交通障害に警戒呼びかけ",
-          "summary": "鳥取地方気象台は26日午後1時22分、県中・西部に短時間大雪に関する気象防災速報を発表しました。大山町大山では午後1時までの6時間に40センチの降雪を観測しました。\n\n気象台は強い雪が27日明け方にかけて続くと見込んでいます。米子地区の山地では除雪が追い付かず、車両の立ち往生など大規模な交通障害が起きるおそれが高まっているとして、警戒を呼びかけています。",
-          "publishedAt": "2026-12-26T13:22:00+09:00",
-          "sources": [
-            {
-              "name": "鳥取地方気象台",
-              "url": "https://www.data.jma.go.jp/developer/xml/data/20261226042210_0_VPBS50_310000.xml"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/weather/327755123af74889bf9aec375767d910"
-            }
-          ],
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026"
-        },
-        {
-          "id": "2026-12-26-1503-03",
-          "title": "NBA、サンダーがウルブズに114-107で勝利　ギルジャス・アレクサンダーが球団新記録",
-          "summary": "NBAのクリスマスゲームが日本時間26日に行われ、オクラホマシティ・サンダーがミネソタ・ティンバーウルブズを114対107で破りました。シェイ・ギルジャス・アレクサンダーが38得点7アシスト、ジャレッド・マケインが今季最多の31得点を挙げました。\n\nギルジャス・アレクサンダーはサンダーでの30得点以上の試合を240に伸ばし、ケビン・デュラントが持っていた球団記録を上回りました。ウルブズではアキレス腱のけがで長期離脱していたドンテ・ディビンチェンゾが約8カ月ぶりに復帰し、13得点を記録しました。",
-          "publishedAt": "2026-12-26T12:51:00+09:00",
-          "sources": [
-            {
-              "name": "ESPN（AP）",
-              "url": "https://www.espn.com/nba/recap/_/gameId/401909100"
-            },
-            {
-              "name": "ロイター（Field Level Media）",
-              "url": "https://www.reuters.com/sports/shai-gilgeous-alexander-38-thunder-keep-rolling-vs-wolves--flm-2026-12-26/"
-            }
-          ],
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Shai_Gilgeous-Alexander_%2851815871018%29_%28cropped%29.jpg",
-          "imageCredit": {
-            "author": "All-Pro Reels",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shai_Gilgeous-Alexander_(51815871018)_(cropped).jpg",
-            "caption": "シェイ・ギルジャス・アレクサンダー（2022年1月撮影・資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5742,7 +5789,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "iss-cooling-system-repair",
