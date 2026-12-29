@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T07:00:34+09:00",
+  "updatedAt": "2026-12-30T08:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,83 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0845",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T08:45:00+09:00",
+      "markets": "29日のNY市場はダウが25.98ドル安の5万455.94ドル、ナスダックが0.62％安で続落しました。米10年債利回りは5.06％に上がり、ドル円はNY午後3時に1ドル＝162円72銭近辺でした（ロイター・AP）。",
+      "highlight": "ウクライナ外相、防空用迎撃ミサイルの追加供給で複数国と合意と表明",
+      "articles": [
+        {
+          "title": "ウクライナ外相、防空用迎撃ミサイルの追加供給で複数国と合意と表明　パトリオット用も",
+          "summary": "ウクライナのシビハ外相は29日、首都キーウで記者団に対し、ゼレンスキー大統領が「いくつかの国の首都と一定の合意」に達し、防空用の迎撃ミサイルを追加で確保したと明らかにしました。相手国は明らかにしていません。ウクライナのニュースサイト「ua.news」によると、シビハ氏は地対空ミサイルシステム「パトリオット」用のミサイルも追加で受け取ると述べましたが、数や届く時期は示していません。\n\nロイターによると、ゼレンスキー氏は28日、特に米国からの迎撃ミサイルの供給が遅れていると述べていました。同氏はロシアが数十発のミサイルを使う攻撃を準備しているとも警告しています。シビハ氏は、新年に向けた3回の休戦のうち2回目を前に、ロシアがインフラへの大規模攻撃を計画していると西側に伝えたと説明し、プーチン大統領が休戦の合間を「ミサイルの備蓄に使っている」と述べました。",
+          "publishedAt": "2026-12-30T03:12:00+09:00",
+          "topics": [
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Yahoo News UK（ロイター）",
+              "url": "https://uk.news.yahoo.com/ukrainian-foreign-minister-says-agreement-181243432.html"
+            },
+            {
+              "name": "ua.news",
+              "url": "https://ua.news/en/ukraine/zelenskii-domovivsia-z-partnerami-pro-novi-postavki-raket-dlia-ppo"
+            }
+          ],
+          "imageUrl": "https://s.yimg.com/lo/mysterio/api/d64d417c3eac3313ff4ddbce3ed9127b24502426a3821f058a762750d43b5157/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F7bf73b7ec488ab876d3547c7e241b653.jpg_up.jpg",
+          "id": "2026-12-30-0845-01"
+        },
+        {
+          "title": "マンC、エバートンと0－0で引き分け　首位アーセナルとの差は3、リーズは5発大勝",
+          "summary": "サッカーのイングランド・プレミアリーグは29日（日本時間30日）に第18節の3試合があり、2位のマンチェスター・シティはアウェーでエバートンと0－0で引き分けました。シティの勝ち点は35で、首位アーセナル（38）との差は3に縮まりました。ESPNによると、シティのハーランド選手の連続得点は止まりました。今季リーグ戦初出場のGKルリ選手が好セーブで無失点に抑え、エバートンはデューズベリーホール選手のシュートがクロスバーに当たるなど好機を生かせず、リーグ戦8試合勝ちなしとなりました。\n\nリーズはアウェーでハルに5－0で大勝しました。キャルバートルーウィン選手のPKで5分に先制し、ジャスティン選手、エルヴェディ選手が加点、途中出場のシュタッハ選手が2得点しました。田中碧選手は先発し、後半16分に交代しました。クラブによると、リーズは4位以内で2026年を終えました。トッテナムとブライトンは1－1で引き分け、アーセナルは30日にフラムと対戦します。",
+          "publishedAt": "2026-12-30T07:23:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401879192"
+            },
+            {
+              "name": "GOAL",
+              "url": "https://www.goal.com/en/news/donnarumma-s-replacement-the-only-positive-as-manchester-city-go-missing-and-escape-with-a-point-against-everton/blt27cfc063013f83d7"
+            },
+            {
+              "name": "リーズ・ユナイテッド",
+              "url": "https://www.leedsunited.com/en/news/five-star-whites-finish-2026-with-ruthless-win-over-hull-city"
+            }
+          ],
+          "imageUrl": "https://assets.goal.com/images/v3/getty-2311251941/crop/MM5DKMBQGQ5DEOBRGU5G433XMU5DAORSGYYQ====/GettyImages-2311251941.jpg",
+          "id": "2026-12-30-0845-02"
+        },
+        {
+          "title": "尼崎駅前で現金約4500万円入りの紙袋盗まれる　時計買い取りの商談中、男2人逃走",
+          "summary": "29日午後1時半ごろ、兵庫県尼崎市の阪神尼崎駅前のロータリーで、腕時計の買い取り販売業を営む40代の男性が、車の助手席に置いていた現金約4500万円入りの紙袋を男2人に持ち去られました。警察は窃盗事件として捜査しています。\n\nKSB瀬戸内海放送（ANN）によると、男性は高級腕時計の買い取りの商談のため運転席に座り、助手席のドアを開けて売り手側の仲介役と話していたところ、車の後方から近づいた男2人が紙袋をつかんで逃げました。現金は直前に金融機関から引き出したものでした。男2人はいずれも20代から30代くらいで、黒っぽい服装だったということです。",
+          "publishedAt": "2026-12-30T05:52:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17172635"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99337"
+            }
+          ],
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261230de99337/20261230de99337_E0000322863_1_l.jpg",
+          "id": "2026-12-30-0845-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0700",
       "edition": "update",
@@ -6422,95 +6499,6 @@
       ]
     },
     {
-      "id": "2026-12-27-0705",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T07:05:31+09:00",
-      "markets": "",
-      "highlight": "イスラエル軍、ヒズボラの参謀長を標的に攻撃　6月の停戦後で首都ベイルートに最も近く",
-      "articles": [
-        {
-          "id": "2026-12-27-0705-01",
-          "title": "イスラエル軍、ヒズボラの参謀長を標的に攻撃　6月の停戦後で首都ベイルートに最も近く",
-          "summary": "イスラエル軍はレバノンでヒズボラの参謀長ビラル・アブイッサ氏を標的に攻撃したと発表しました。同氏の死亡は確認されておらず、ヒズボラ側からも直ちに声明は出ていません。イスラエル軍は差し迫った脅威を排除するためだったと説明しました。\n\nロイターによると、今年6月の停戦合意後、首都ベイルートに最も近い場所でのイスラエル軍の攻撃です。12月10日に発足したアイゼンコット政権下で、ヒズボラの高位幹部を標的とした初の攻撃となります。",
-          "publishedAt": "2026-12-27T04:37:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186740"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-27-0705-02",
-          "title": "マンチェスター・シティ、ニューカッスルに2-1　暫定2位に浮上",
-          "summary": "イングランド・プレミアリーグでマンチェスター・シティはニューカッスルに敵地で2-1で勝利しました。17分にアーリング・ハーランドが先制し、41分にジェイコブ・マーフィーに同点とされましたが、その直後にジェレミー・ドクが勝ち越し点を挙げました。\n\nシティはリーグ戦2連勝で暫定2位に浮上し、首位アーセナルとの勝ち点差を3に縮めました。ニューカッスルは9位にとどまっています。",
-          "publishedAt": "2026-12-27T06:58:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "BBC Sport",
-              "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t"
-            },
-            {
-              "name": "The Sun（スポーツ）",
-              "url": "https://www.thesun.co.uk/sport/41523351/newcastle-1-man-city-2-doku-donnarumma-title-race/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/ManCity20240722-033.jpg",
-          "imageCredit": {
-            "author": "Hameltion",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ManCity20240722-033.jpg",
-            "caption": "2024年のマンチェスター・シティ公開練習でのハーランド（資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-0705-03",
-          "title": "岐阜県4市町村に大雪警報　北陸・東海で28日朝まで最大60センチの降雪予想",
-          "summary": "気象台は27日午前6時44分、岐阜県の高山市、郡上市、揖斐川町、白川村に大雪警報を発表しました。冬型の気圧配置により日本海側を中心に雪が強まり、28日朝にかけて北陸・東海では多い所で60センチの降雪が予想されています。\n\n太平洋側でも一部で雪が降る見通しで、北日本では最高気温が0度未満となる所もあります。年末の移動時期と重なり、交通機関の運行状況や積雪、路面の凍結に注意が必要です。",
-          "publishedAt": "2026-12-27T06:45:43+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186751"
-            },
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179629"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186747"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6747,7 +6735,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 5
+      "articleCount": 4
     },
     {
       "id": "gsdf-matsumoto-private-training",
