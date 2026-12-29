@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T02:45:00+09:00",
+  "updatedAt": "2026-12-30T03:04:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,106 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0304",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T03:04:09+09:00",
+      "markets": "",
+      "highlight": "Steam、2026年の年間ランキングを公開　売上上位に『バイオハザード レクイエム』など",
+      "articles": [
+        {
+          "id": "2026-12-30-0304-01",
+          "title": "Steam、2026年の年間ランキングを公開　売上上位に『バイオハザード レクイエム』など",
+          "summary": "Valveは29日（米国時間）、PCゲーム配信サービスSteamの2026年年間ランキングを公開しました。年間売上高の上位12作品には『Counter-Strike 2』『Dota 2』『Forza Horizon 6』『バイオハザード レクイエム』などが入っています。\n\n新作部門では『Slay the Spire 2』『Subnautica 2』なども上位に並び、プレイ人数やSteam Deckでの利用状況など、複数の部門別ランキングを確認できます。現時点の年間売上高は12月1日時点、新作部門は12月15日時点の集計で、最終結果はそれぞれ2027年1月1日、15日に更新される予定です。",
+          "publishedAt": "2026-12-30T03:00:00+09:00",
+          "sources": [
+            {
+              "name": "Steam公式年間チャート",
+              "url": "https://store.steampowered.com/charts/bestofyear/2026?l=japanese"
+            },
+            {
+              "name": "Steam公式告知",
+              "url": "https://steamcommunity.com/games/593110/announcements/detail/685272339021037993"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
+            }
+          ],
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Steam_Deck_%28front%29.jpg",
+          "imageCredit": {
+            "author": "Liam Dawe / GamingOnLinux",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).jpg",
+            "caption": "資料写真：Steam Deck本体（2022年2月、掲載時の改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0304-02",
+          "title": "モデルナ、米ワクチン特許訴訟の控訴審で勝訴　追加13億ドルの支払い回避へ",
+          "summary": "米連邦巡回区控訴裁判所は29日、米製薬会社モデルナの新型コロナウイルスワクチンに関する特許訴訟で、政府の契約業者を保護する連邦法が適用されるとの判断を示しました。モデルナに追加の特許侵害責任があるとしたデラウェア州連邦地裁の判断を覆したものです。\n\n原告のArbutus BiopharmaとGenevant Sciencesには、2026年3月に公表された和解に基づきモデルナが9億5000万ドルを支払っており、控訴審で敗れた場合には追加で13億ドルを支払う条件がありました。今回の判決は、原告が救済を求める場合には米政府に対して連邦請求裁判所で訴訟を起こすべきだとしています。",
+          "publishedAt": "2026-12-30T00:56:00+09:00",
+          "sources": [
+            {
+              "name": "米連邦巡回区控訴裁判所（判決PDF）",
+              "url": "https://www.cafc.uscourts.gov/opinions-orders/26-1581.OPINION.12-29-2026_2807241.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/"
+            }
+          ],
+          "topics": [
+            "health",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Moderna_COVID-19_vaccine.jpg",
+          "imageCredit": {
+            "author": "Anna Nolte / U.S. Air Force; Zacharie Grossen",
+            "license": "Public domain（米空軍の撮影）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Moderna_COVID-19_vaccine.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moderna_COVID-19_vaccine.jpg",
+            "caption": "資料写真：嘉手納基地で撮影されたモデルナ製ワクチン（2021年1月、掲載時の改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0304-03",
+          "title": "米国のはしか感染、2026年は9934人　関連死23人に",
+          "summary": "米疾病対策センター（CDC）が29日に更新した統計によると、2026年の米国内のはしかの確認症例は28日時点で9934人に達しました。昨年通年の2289人の4倍を超え、はしかに関連する死者数は18日に公表された22人から23人に増加しました。\n\nCDCは今年、新たな集団感染が44件報告されたとしています。同機関によると、米国の幼稚園児の麻疹・おたふくかぜ・風疹の混合ワクチン接種率は2025～26年度に92.4％となり、感染拡大防止に必要とされる95％を下回っています。",
+          "publishedAt": "2026-12-29T23:56:00+09:00",
+          "sources": [
+            {
+              "name": "米疾病対策センター（CDC）",
+              "url": "https://www.cdc.gov/measles/data-research/index.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/"
+            }
+          ],
+          "topics": [
+            "health",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Measles_virus.JPG",
+          "imageCredit": {
+            "author": "CDC / Cynthia S. Goldsmith; William Bellini, Ph.D.",
+            "license": "Public domain（CDC公式撮影）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Measles_virus.JPG",
+            "sourceUrl": "https://phil.cdc.gov/Details.aspx?pid=8429",
+            "caption": "資料写真：麻疹ウイルスの透過型電子顕微鏡写真（CDC、掲載時の改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0245",
       "edition": "update",
