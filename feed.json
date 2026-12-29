@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:02:36+09:00",
+  "updatedAt": "2026-12-30T02:00:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,135 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T02:00:12+09:00",
+      "markets": "",
+      "highlight": "米下院、AI大手5社のトップが出席する公聴会を2月9日に開催へ",
+      "articles": [
+        {
+          "id": "2026-12-30-0200-01",
+          "title": "米下院、AI大手5社のトップが出席する公聴会を2月9日に開催へ",
+          "summary": "米下院エネルギー・商業委員会の次期委員長フランク・パローン氏は29日、2027年2月9日にAIの安全性や規制に関する公聴会を開くと発表しました。出席予定者はOpenAIのサム・アルトマン氏、Anthropicのダリオ・アモデイ氏、Google・Alphabetのスンダー・ピチャイ氏、Metaのマーク・ザッカーバーグ氏、SpaceXのイーロン・マスク氏です。\n\nパローン氏は、AIに関する実効性のあるルールを設ける必要があると述べ、企業側との議論に期待を示しました。民主党が1月に下院の主導権を握る予定で、AI産業への監督や新たな規制のあり方が今後の焦点となります。",
+          "publishedAt": "2026-12-30T00:31:00+09:00",
+          "sources": [
+            {
+              "name": "米下院エネルギー・商業委員会（民主党）",
+              "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
+            },
+            {
+              "name": "TIME",
+              "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/"
+            }
+          ],
+          "topics": [
+            "ai",
+            "politics",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/United_States_Capitol_west_front_edit2.jpg",
+          "imageCredit": {
+            "author": "Architect of the Capitol / O.J.",
+            "license": "Public domain（米国政府著作物）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+            "caption": "資料写真：米連邦議会議事堂（1997年、掲載時の改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0200-02",
+          "title": "SpaceX、月面通信網「Lunarlink」構築へ米FCCに申請　衛星605機を計画",
+          "summary": "米宇宙企業SpaceXの子会社は28日、月面と月へ向かう宇宙船向けの衛星通信網「Lunarlink」の打ち上げ・運用許可を米連邦通信委員会（FCC）に申請しました。計画では月面向けの288機と地球・月間の宇宙船向けの317機、計605機の衛星で通信網を構築します。\n\n同社は既存のStarlink衛星網との接続を想定し、月探査を行う政府機関や企業、研究機関への通信サービスの提供を目指しています。今回の手続きは許可申請の段階で、運用開始時期は確定していません。",
+          "publishedAt": "2026-12-29T22:53:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/"
+            },
+            {
+              "name": "WESH 2 News",
+              "url": "https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323"
+            },
+            {
+              "name": "The Defiant",
+              "url": "https://thedefiant.io/frontier/infrastructure/spacex-seeks-fcc-approval-for-lunarlink-moon-network"
+            }
+          ],
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://images-assets.nasa.gov/image/art002e009288/art002e009288~large.jpg",
+          "imageCredit": {
+            "author": "NASA / Artemis II crew",
+            "license": "Public domain（NASAの公式撮影）",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://www.nasa.gov/image-article/earthset/",
+            "caption": "資料写真：アルテミスII号が月の裏側を飛行中に撮影した月面と地球（2026年4月6日、Lunarlinkの実機写真ではありません）"
+          }
+        },
+        {
+          "id": "2026-12-30-0200-03",
+          "title": "PlayStationの個人情報、AI学習に利用可能と規約に明記　26日付の通知を確認",
+          "summary": "米テックメディアThe Vergeは29日、ソニー・インタラクティブエンタテインメントがPlayStation利用者にプライバシーポリシーの変更を通知していると報じました。同メディアが確認した26日付の通知によると、改定は9月29日付で発効し、地域別の規約を共通化したものです。\n\n日本向けの規約にも、AIや機械学習モデルの開発・学習などに個人情報を利用する場合があることが記されています。ただし、実際にどの個人情報がAI学習に使用されたかは明らかになっておらず、同メディアはAI学習を拒否する方法についてソニーに問い合わせています。",
+          "publishedAt": "2026-12-29T22:57:00+09:00",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+            },
+            {
+              "name": "PlayStation公式（日本）",
+              "url": "https://www.playstation.com/ja-jp/legal/privacy-policy/"
+            },
+            {
+              "name": "PlayStation公式（米国）",
+              "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
+            }
+          ],
+          "topics": [
+            "ai",
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/InclusiveGameLab_Person-with-PS5-Controller_01_CC-BY-SA.jpg",
+          "imageCredit": {
+            "author": "InclusiveGameLab",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-with-PS5-Controller_01_CC-BY-SA.jpg",
+            "caption": "資料写真：PlayStation 5のコントローラーを手にする利用者（2026年2月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0200-04",
+          "title": "『Warhammer 40,000: Dark Heresy』発売延期　2027年2月25日に",
+          "summary": "ゲーム開発会社Owlcat Gamesは29日、RPG『Warhammer 40,000: Dark Heresy』の発売日を2027年1月28日から2月25日に変更すると発表しました。ゲームシステムなどをさらに調整するために開発期間を延ばすと説明しています。\n\n本作はPC、PlayStation 5、Xbox Series X|S向けに発売され、Nintendo Switch 2版は後日発売予定です。延期に伴い、先行購入者向けのベータテストは2月11日まで延長されます。",
+          "publishedAt": "2026-12-29T23:55:00+09:00",
+          "sources": [
+            {
+              "name": "Owlcat Games（Steam公式告知）",
+              "url": "https://steamcommunity.com/app/3710600/allnews"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
+            }
+          ],
+          "topics": [
+            "games"
+          ],
+          "importance": 1
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0102",
       "edition": "update",
@@ -6170,85 +6299,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jack_Hinshelwood_24012026_(1).jpg",
             "caption": "ジャック・ヒンシェルウッド（資料写真、2026年1月撮影）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-0105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T01:05:51+09:00",
-      "markets": "",
-      "highlight": "米国の冬の嵐、週末は一時小康状態に　週明けに再び東西の沿岸で悪天候の見通し",
-      "articles": [
-        {
-          "id": "2026-12-27-0105-01",
-          "title": "米国の冬の嵐、週末は一時小康状態に　週明けに再び東西の沿岸で悪天候の見通し",
-          "summary": "クリスマス前後の嵐に見舞われた米国では26日、悪天候が一時的に弱まり、復旧が進められています。APによると、ワシントン州で約7万5000件、メーン州で4万5000件超の停電が残っています。ニュージャージー州では非常事態宣言が25日に解除されましたが、洪水への警戒は続いています。\n\n米国立気象局は、27日夜以降に東海岸で雨や強風が強まり、北東部では雪なども降る可能性があるとしています。西海岸でも週明けに強い雨が再び予想され、帰省客らの移動への影響が懸念されています。",
-          "publishedAt": "2026-12-27T00:08:06+09:00",
-          "sources": [
-            {
-              "name": "AP",
-              "url": "https://apnews.com/article/holiday-travel-storms-629c52aedba8488833bcb722da8a9239"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/ck055pjm7gyno"
-            }
-          ],
-          "topics": [
-            "disaster",
-            "us"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-27-0105-02",
-          "title": "鈴木彩艶が3試合連続無失点　アストン・ヴィラがリーズに2-0で勝利",
-          "summary": "イングランド・プレミアリーグ第17節が日本時間26日に行われ、アストン・ヴィラが本拠地でリーズを2-0で下しました。アストン・ヴィラのGK鈴木彩艶とリーズのMF田中碧がともに先発し、日本代表選手同士の対戦となりました。アストン・ヴィラはニコラス・ジャクソンの先制点と相手のオウンゴールで2点を奪いました。\n\n鈴木は3試合連続、今季6度目の無失点試合を記録しました。チームはリーグ戦13試合無敗で勝ち点28となり、リーズを抜いて暫定5位に上がりました。",
-          "publishedAt": "2026-12-26T23:22:00+09:00",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186708"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sports/soccer/villas-deadly-duo-strike-again-2-0-win-over-leeds-2026-12-26/"
-            }
-          ],
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/ZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg",
-          "imageCredit": {
-            "author": "RuinDig/Yuki Uchida",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZION_SUZUKI_-_JPN_vs_THA_-_Friendly_Match_-_2024.01.01.jpg",
-            "caption": "鈴木彩艶（資料写真、2024年1月の日本代表戦、元写真を切り抜いた画像）"
-          }
-        },
-        {
-          "id": "2026-12-27-0105-03",
-          "title": "Epic Games Store、『UNBEATABLE』を無料配布　12月28日午前1時まで",
-          "summary": "Epic Games Storeは27日、リズムアドベンチャーゲーム『UNBEATABLE』のWindows版を24時間限定で無料配布し始めました。通常価格は3200円で、日本時間28日午前1時までにライブラリへ追加すれば、配布終了後も遊べます。本作はD-CELL GAMESが開発し、Playstackが販売する2025年12月発売の作品です。\n\n音楽を禁止された世界でバンドの仲間と冒険するストーリーと、2つのボタンで操作するリズムゲームを組み合わせています。日本語表示に対応し、ストーリーとは別にアーケードモードも用意されています。",
-          "publishedAt": "2026-12-27T01:00:00+09:00",
-          "sources": [
-            {
-              "name": "Epic Games Store",
-              "url": "https://store.epicgames.com/ja/p/unbeatable-e0ea49"
-            },
-            {
-              "name": "AUTOMATON",
-              "url": "https://automaton-media.com/articles/newsjp/20261227-487324/"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 1
         }
       ]
     },
