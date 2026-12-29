@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T23:02:22+09:00",
+  "updatedAt": "2026-12-30T00:06:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,106 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0006",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T00:06:27+09:00",
+      "markets": "",
+      "highlight": "Google、Gemini 4の2モデルのコード流出を公表　テスト環境に不正アクセス",
+      "articles": [
+        {
+          "id": "2026-12-30-0006-01",
+          "title": "Google、Gemini 4の2モデルのコード流出を公表　テスト環境に不正アクセス",
+          "summary": "Googleは29日、12月24日から25日にかけてGeminiの独立したクラウドテスト環境が不正アクセスを受けたと発表しました。攻撃者は従業員の認証情報に関係する脆弱性を悪用し、公開済みのGemini 4 HydrogenとGemini 4 Carbonの一部バージョンのコードの複製を取得したということです。流出したコードの具体的な範囲は明らかにしていません。\n\nGoogleは不正アクセスを遮断し、モデルの改変や顧客・利用者・学習データへの不正アクセス、未発表の次世代モデルへのアクセスを示す兆候は確認していないと説明しています。製品やサービスは通常通り稼働しており、捜査当局と協力して調査を進めています。",
+          "publishedAt": "2026-12-29T23:00:00+09:00",
+          "topics": [
+            "ai",
+            "security"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Google（公式発表）",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
+          "imageCredit": {
+            "author": "Steven Arnold",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
+            "caption": "資料写真：米カリフォルニア州のGoogle本社（2009年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0006-02",
+          "title": "ByteDance、世界モデル「SeedWorld」の詳細を公開　物体やカメラの動きを細かく制御",
+          "summary": "中国のByteDanceは29日、時間と空間の変化を生成する世界モデル「SeedWorld 1.0 Preview」の詳細を公式サイトで公開しました。画像や映像、スケッチ、テキストなどを組み合わせて一貫した場面を構築し、物の動きやカメラの経路、指定した条件で起こるイベントを制御できます。時間を止めたまま別の視点から場面を描く機能や、キーボードとマウスによる操作もデモで示しました。\n\n同社は物理現象の予測や長時間の場面の整合性などで他の世界モデルを上回ったとする独自評価も公表しました。ゲームやデザインのほか、ロボットの訓練用シミュレーションへの活用を想定しています。12月16日に発表されたプレビュー版に続く詳細の公開で、一般提供の開始時期は示されていません。",
+          "publishedAt": "2026-12-29T23:53:00+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ByteDance Seed（公式）",
+              "url": "https://seed.bytedance.com/en/seedworld"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/429.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/AVIC_Plaza_A2_%2820220411155409%29.jpg",
+          "imageCredit": {
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AVIC_Plaza_A2_(20220411155409).jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：北京のByteDanceオフィスビル（2022年、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-0006-03",
+          "title": "シンガポールの本人確認システムに不正アクセス　国営宝くじ運営会社の49万4000人分に影響",
+          "summary": "シンガポールの国営宝くじ運営会社Singapore Poolsは29日、顧客の本人確認に使うシステムへの不正アクセスによって約49万4000人の個人情報が影響を受けたと発表しました。26日に検知した事案で、氏名や身分証明書番号、住所、生年月日、国籍のほか、本人確認書類約500件にもアクセスされたということです。店舗またはオンラインのビデオ通話で本人確認を行った利用者が対象となり、政府の電子認証Singpassを使った利用者は対象外です。\n\n同社は対象システムを停止し、口座や残高、パスワードへの影響、不正な金融取引を示す証拠は確認されていないと説明しています。対象者には30日に通知する予定です。",
+          "publishedAt": "2026-12-29T20:45:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Bloomberg（The Edge Singapore）",
+              "url": "https://www.theedgesingapore.com/news/cybersecurity/singapore-gaming-operator-latest-be-hit-cyber-hack"
+            },
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Singapore_Pools_Head_Office_20210503_125649.jpg",
+          "imageCredit": {
+            "author": "ZKang123",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Pools_Head_Office_20210503_125649.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：Singapore Pools本社（2021年、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-29-2302",
       "edition": "update",
