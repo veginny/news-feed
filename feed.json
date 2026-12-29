@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T05:03:16+09:00",
+  "updatedAt": "2026-12-30T06:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,38 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-0640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T06:40:00+09:00",
+      "markets": "29日のNY市場はダウが25.98ドル安の5万455.94ドル、ナスダックが0.62％安。ドル円はNY午後3時に1ドル＝162円72銭近辺、ユーロは対ドルで22カ月ぶり安値の1.06ドル台、北海ブレント原油は1％安の1バレル87.15ドル（ロイター・AP）。",
+      "highlight": "米国株が続落　半導体・大型テック株に売り、ナスダック0.62％安",
+      "articles": [
+        {
+          "title": "米国株が続落　半導体・大型テック株に売り、ナスダック0.62％安",
+          "summary": "29日の米株式市場は続落し、ダウ工業株30種平均は前日比25.98ドル安（0.05％安）の5万455.94ドル、S&P500は25.57ポイント安（0.34％安）の7393.40、ナスダック総合指数は154.30ポイント安（0.62％安）の2万4936.33で取引を終えました。フィラデルフィア半導体株指数は1.94％下がり、AP通信によるとエヌビディアは1.2％安で終えました。\n\nロイターによると、グーグルが公開中のAIモデル「Gemini」2種類のコードをハッキングで盗まれたと明らかにしたことを受け、親会社アルファベットの株が下がりました（APによると1.6％安）。APは、中国による先端半導体の入手を制限する米国の法律が1月1日に施行されるのを前に、半導体株が下がったと伝えています。米10年債利回りは前日夕の5.03％から5.06％に上がり、一時は約4週間ぶりの高さとなる5.10％をつけました。米国のキューバ攻撃を受けて航空株やクルーズ株も売られました。今後は、30日に公表される12月の連邦公開市場委員会（FOMC）の議事要旨が注目されます。",
+          "publishedAt": "2026-12-30T06:21:00+09:00",
+          "topics": [
+            "stocks",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344736"
+            },
+            {
+              "name": "WPTF（AP）",
+              "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+            }
+          ],
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/8/1200x/img_58b3125032d3131b05df447715ff974873115.jpg",
+          "id": "2026-12-30-0640-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-0503",
       "edition": "update",
@@ -6348,45 +6380,6 @@
               "url": "https://newsdig.tbs.co.jp/articles/-/3186747"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-0605",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T06:05:27+09:00",
-      "markets": "",
-      "highlight": "米医療大手オーランド・ヘルス、AIを使ったサイバー攻撃を封じ込めたとの見方　復旧計画の策定へ",
-      "articles": [
-        {
-          "id": "2026-12-27-0605-01",
-          "title": "米医療大手オーランド・ヘルス、AIを使ったサイバー攻撃を封じ込めたとの見方　復旧計画の策定へ",
-          "summary": "米フロリダ州を中心に医療施設を運営するオーランド・ヘルスは26日、AIを利用する攻撃ツールによるサイバー攻撃を封じ込めたとみられると発表しました。外部の専門家による安全性の確認を経て、電子カルテのエピックなどシステム提供企業と復旧計画の策定に進みます。同社は20日に患者や職員を保護するため、複数のITシステムを停止していました。\n\n患者向けのオンラインサービスでは診療情報の一部が再び閲覧可能となり、フロリダ州内の救急部門は稼働を続けています。全面復旧の時期や、患者・職員の個人情報が流出したかどうかは明らかにされていません。",
-          "publishedAt": "2026-12-27T02:31:00+09:00",
-          "topics": [
-            "ai",
-            "health"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Orlando Health（公式発表）",
-              "url": "https://www.orlandohealth.com/updates"
-            },
-            {
-              "name": "TMC Insight",
-              "url": "https://insight.tmcnet.com/insight/artex-cyberattack-appears-contained-orlando-health-says-c34ac4"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Orlando_Regional_Center.jpg",
-          "imageCredit": {
-            "author": "Miosotis Jade",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orlando_Regional_Center.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "オーランド・リージョナル・メディカル・センター（2016年撮影の資料写真）"
-          }
         }
       ]
     },
