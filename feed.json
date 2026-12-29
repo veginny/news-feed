@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:00:33+09:00",
+  "updatedAt": "2026-12-29T18:08:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,92 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-29-1808",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T18:08:13+09:00",
+      "markets": "",
+      "highlight": "DeepSeekで1日に2度の障害　チャットとAPIの性能低下、復旧作業中",
+      "articles": [
+        {
+          "id": "2026-12-29-1808-01",
+          "title": "DeepSeekで1日に2度の障害　チャットとAPIの性能低下、復旧作業中",
+          "summary": "中国の生成AIサービスDeepSeekで29日、ウェブ版とAPIの性能低下が相次ぎました。午後4時25分（日本時間）から34分間にわたりチャットサービスとV4 Pro、V4.1 FlashのAPIに影響し、午後4時59分に一度復旧しました。\n\nしかし午後5時41分に再び問題が発生し、公式ステータスページは同5時43分に原因を特定して修復を進めていると発表しました。同時点でV4 ProのAPIは正常に戻りましたが、チャットとV4.1 FlashのAPIには影響が残っています。障害の具体的な原因や影響を受けた利用者数は公表されていません。",
+          "publishedAt": "2026-12-29T17:41:00+09:00",
+          "sources": [
+            {
+              "name": "DeepSeek（公式稼働状況）",
+              "url": "https://status.deepseek.com/incidents/7449690973320"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/229.htm"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://m.thepaper.cn/expressNews?contId=34527884"
+            }
+          ],
+          "topics": [
+            "ai"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-29-1808-02",
+          "title": "中国の宇宙打ち上げ、2026年は過去最多99回　商業分野が3分の2",
+          "summary": "中国国家航天局は29日、2026年の宇宙打ち上げが過去最多の99回に達したと発表しました。このうち商業宇宙分野の打ち上げは66回で、全体の3分の2を占めました。国家航天局は、商業宇宙産業が研究開発や実証から衛星の量産と運用拡大へ移行していると説明しています。\n\n同局は2026年に商業宇宙事業者が利用できる7つの共用施設を整備したとしています。2027年は全体の打ち上げが100回を超えると見込んでおり、商業宇宙事業の市場拡大や法制度の整備を進める方針です。",
+          "publishedAt": "2026-12-29T16:01:22+09:00",
+          "sources": [
+            {
+              "name": "中国国家航天局",
+              "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10830860/content.html"
+            },
+            {
+              "name": "新華社",
+              "url": "https://www.xinhuanet.com/20261229/b7e7ca577caf4391b6ff145270ecbd57/c.html"
+            }
+          ],
+          "topics": [
+            "space"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ceres-1_Yao-4_carrier_rocket_launch.png",
+          "imageCredit": {
+            "author": "中国新聞社（China News Service）",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ceres-1_Yao-4_carrier_rocket_launch.png",
+            "caption": "資料写真：2022年11月の商業リモートセンシング衛星打ち上げ（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1808-03",
+          "title": "韓国政府、クラウド各社に緊急セキュリティー点検要請　相次ぐ不正アクセス受け",
+          "summary": "韓国科学技術情報通信部は29日、国内の主要クラウド事業者で情報流出が相次いでいることを受け、事業者のセキュリティー責任者を集めて緊急会合を開きました。韓国インターネット振興院（KISA）と各社が参加し、セキュリティー点検の計画や実施に当たっての課題を協議しました。\n\n政府は点検項目を示し、事業者に自主点検を求める方針です。情報保護管理体制の認証を受けている企業については、来年の点検時などに対応状況を改めて確認するとしています。クラウド事業者の障害が利用企業や行政機関へ波及する可能性があることから、年末年始の対策強化も要請しました。",
+          "publishedAt": "2026-12-29T15:19:23+09:00",
+          "sources": [
+            {
+              "name": "ニューシス",
+              "url": "https://files.newsis.com/view/NISX20261229_0003927848"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261229073351017?section=issue%2Findex"
+            },
+            {
+              "name": "イートゥデイ",
+              "url": "https://www.etoday.co.kr/news/view/2666414"
+            }
+          ],
+          "topics": [
+            "software"
+          ],
+          "importance": 2
+        }
+      ]
+    },
     {
       "id": "2026-12-29-1700",
       "edition": "update",
@@ -5591,121 +5677,6 @@
       ]
     },
     {
-      "id": "2026-12-26-1806",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T18:06:58+09:00",
-      "markets": "",
-      "highlight": "『Escape from Tarkov』シーズン2への大型更新を開始　新マップや操作性の改善も",
-      "articles": [
-        {
-          "id": "2026-12-26-1806-01",
-          "title": "『Escape from Tarkov』シーズン2への大型更新を開始　新マップや操作性の改善も",
-          "summary": "Battlestate Gamesは26日、PC向けゲーム『Escape from Tarkov』の新シーズン「UNTAR Control」に向け、大型アップデート1.4.0.0を発表しました。新シーズンでは独自のクエストや物資の入手制限などが導入され、PvP・PvE・Seasonの各モードで遊べる新マップも追加されます。\n\nアイテム管理画面では複数アイテムの一括選択に対応し、シーズン終了後もバトルパスの進行状況を保存する仕組みが導入されます。開発元は同日午後4時ごろ、更新作業に7〜9時間を要する見込みと案内しています。",
-          "publishedAt": "2026-12-26T16:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "4Gamer.net",
-              "url": "https://www.4gamer.net/games/375/G037564/20261225017/"
-            },
-            {
-              "name": "Game*Spark",
-              "url": "https://www.gamespark.jp/article/2026/12/26/176566.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-1704",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T17:04:06+09:00",
-      "markets": "",
-      "highlight": "北海道の大雪、JRの運休488本に拡大　ANA・JALも計117便欠航へ",
-      "articles": [
-        {
-          "id": "2026-12-26-1704-01",
-          "title": "北海道の大雪、JRの運休488本に拡大　ANA・JALも計117便欠航へ",
-          "summary": "JR北海道は26日午後4時時点で、降雪の影響により特急54本、快速エアポート102本、普通・快速列車332本の計488本が運休すると発表しました。札幌圏では線路のポイントが切り替わらないケースが相次いでおり、除雪などをしながら運転を続けています。\n\n函館線の小樽―長万部間や釧網線の全線などでは終日運転を見合わせます。全日空と日本航空も午後3時までに北海道や山陰地方発着便を中心に計117便の欠航を決めており、年末年始の帰省客らへの影響が広がっています。",
-          "publishedAt": "2026-12-26T16:00:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026",
-          "sources": [
-            {
-              "name": "日テレNEWS（STV）",
-              "url": "https://news.ntv.co.jp/category/society/steed974bbe571428b9b77ac418a48262c"
-            },
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073314"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186581"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-1704-02",
-          "title": "中国・蘇州に8インチのシリコンフォトニクス製造ライン　2027年初めの量産目指す",
-          "summary": "中国の星鑰光子は26日、江蘇省蘇州市で8インチウエハーを使うシリコンフォトニクスの製造ラインの立ち上げに向けた設備の接続を終えました。中国国内初の8インチ専用製造ラインで、90ナノメートルのプロセス技術を採用しています。\n\nシリコンフォトニクスは光によるデータ伝送を集積回路で実現する技術で、AI向けデータセンターなどの高速通信への応用が見込まれています。同社は2027年初めの生産開始を予定し、年間6万枚の生産能力を見込んでいます。",
-          "publishedAt": "2026-12-26T14:28:00+09:00",
-          "topics": [
-            "semiconductors",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/047/891.htm"
-            },
-            {
-              "name": "東方財富網（人民財訊・新華日報）",
-              "url": "https://finance.eastmoney.com/a/202612263964926160.html"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-1704-03",
-          "title": "NBA、ナゲッツがウォリアーズに116-108で勝利　ヨキッチが通算205回目のトリプルダブル",
-          "summary": "米プロバスケットボールNBAのナゲッツは日本時間26日、敵地でウォリアーズに116-108で勝ちました。ニコラ・ヨキッチは22得点、14リバウンド、14アシストを記録し、レギュラーシーズン通算205回目のトリプルダブルを達成しました。\n\nジャマール・マレーは27得点、ウォリアーズのステフィン・カリーは23得点を挙げました。ナゲッツは3連勝となり、今季3度目の対戦で初めてウォリアーズに勝利しました。",
-          "publishedAt": "2026-12-26T15:15:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ESPN（AP通信）",
-              "url": "https://www.espn.com/nba/recap/_/gameId/401909101"
-            },
-            {
-              "name": "ロイター（Field Level Media）",
-              "url": "https://www.reuters.com/sports/basketball/nikola-jokics-triple-double-powers-nuggets-to-victory-over-warriors--flm-2026-12-26/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nikola_Jokic_free_throw_%28cropped%29.jpg",
-          "imageCredit": {
-            "author": "All-Pro Reels",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg",
-            "caption": "ニコラ・ヨキッチ（2020年1月4日撮影・資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5927,7 +5898,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "iss-cooling-system-repair",
