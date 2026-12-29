@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:08:13+09:00",
+  "updatedAt": "2026-12-29T19:07:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -135,17 +135,140 @@
   ],
   "editions": [
     {
+      "id": "2026-12-29-1907",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-29T19:07:00+09:00",
+      "markets": "",
+      "highlight": "外務省、キューバ全土に渡航中止勧告　危険レベルを1から3へ引き上げ",
+      "articles": [
+        {
+          "id": "2026-12-29-1907-01",
+          "title": "外務省、キューバ全土に渡航中止勧告　危険レベルを1から3へ引き上げ",
+          "summary": "外務省は29日、米国によるキューバへの軍事攻撃を受け、キューバ全土の危険情報をレベル1からレベル3（渡航中止勧告）に引き上げました。今後の情勢が見通せないとして、現地に滞在する日本人にも安全な出国が可能な場合は出国を検討するよう求めています。やむを得ず滞在を続ける場合は、日本大使館と連絡を取り安全対策を講じるよう呼びかけています。\n\n茂木敏充外相は同日、米国とキューバの双方に外交を通じた緊張緩和を求める談話を発表しました。政府は関係各国と連携し、邦人の安全確保と外交努力を続ける方針です。",
+          "publishedAt": "2026-12-29T18:45:00+09:00",
+          "sources": [
+            {
+              "name": "外務省（危険情報）",
+              "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T109.html"
+            },
+            {
+              "name": "外務省（外務大臣談話）",
+              "url": "https://www.mofa.go.jp/mofaj/press/danwa/pageit_000001_03427.html"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99290"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "storyId": "us-cuba-tensions-2026",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
+          "imageCredit": {
+            "author": "Kakidai",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
+            "caption": "資料写真：東京・霞が関の外務省庁舎（2018年10月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1907-02",
+          "title": "英外相、米国によるキューバ攻撃を支持せず　国際法上の根拠を確認できないと説明",
+          "summary": "英国のエド・ミリバンド外相は29日、米国によるキューバ攻撃について、国際法上正当化する根拠を確認できていないとして、英国政府は支持しないと明らかにしました。英国政府は前日、情勢への懸念と国際法の尊重を表明していました。\n\nミリバンド氏はルビオ米国務長官と協議し、軍事的緊張を激化させない解決策を探る考えを伝えたと説明しました。キューバでの政治・経済改革の必要性にも触れましたが、軍事力では問題を解決できないとの見解を示しました。英国は今回の攻撃に関与していないとしています。",
+          "publishedAt": "2026-12-29T17:29:00+09:00",
+          "sources": [
+            {
+              "name": "LBC",
+              "url": "https://www.lbc.co.uk/article/uk-cuba-ed-miliband-trump-5Hjdpzr_2/"
+            },
+            {
+              "name": "PA通信（Express & Star掲載）",
+              "url": "https://www.expressandstar.com/uk-news/miliband-says-uk-government-cannot-support-trumps-strike-against-cuba-9529708"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15450867.html"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "storyId": "us-cuba-tensions-2026",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Official_portrait_of_Rt_Hon_Edward_Miliband_MP.jpg",
+          "imageCredit": {
+            "author": "Richard Townshend / UK Parliament",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Rt_Hon_Edward_Miliband_MP.jpg",
+            "caption": "資料写真：英国のエド・ミリバンド氏（2020年1月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-29-1907-03",
+          "title": "北海道岩内町の住宅火災、5人目の遺体を発見　警察が身元確認へ",
+          "summary": "北海道岩内町で27日に新聞販売店兼住宅など6棟が焼けた火災で、29日に新たに1人の遺体が見つかりました。遺体は火元の住宅から発見され、この火災で確認された死者は5人となりました。\n\n住宅には6人が住んでおり、1人が避難した一方、残る5人と連絡が取れなくなっていました。27日までに4人の遺体が見つかり、消防と警察が残る1人の捜索を続けていました。発見された遺体の身元確認が進められています。",
+          "publishedAt": "2026-12-29T17:55:00+09:00",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15450731.html"
+            },
+            {
+              "name": "北海道テレビ放送",
+              "url": "https://www.htb.co.jp/news/archives_41134.html"
+            }
+          ],
+          "topics": [
+            "society",
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-29-1907-04",
+          "title": "韓国コールセンター委託先から電話番号約2万4000件流出　美容ブランドにも影響の可能性",
+          "summary": "韓国のコールセンター向けサービス事業者Matrix Cloudは29日、外部からの不正アクセスにより、取引先10社の電話番号約2万4000件が流出したと明らかにしました。流出したのは電話番号や通話日などの情報で、食品企業の東遠F&Bやオットギ、パルドも影響を報告しています。\n\n美容関連企業APRも29日、外部サービスの認証情報流出に伴い、メディキューブなど6ブランドの公式通販で顧客情報が流出した可能性を告知しました。APRは不正なアクセスを遮断し、実際に顧客情報が流出したかどうかを調査しています。Matrix Cloudは侵入経路の遮断と認証情報の交換を終えたとしています。",
+          "publishedAt": "2026-12-29T17:48:00+09:00",
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/amp/view/AKR20261229151900030"
+            },
+            {
+              "name": "ニューシス",
+              "url": "https://files.newsis.com/view/NISX20261229_0003927857"
+            },
+            {
+              "name": "亜洲経済",
+              "url": "https://www.ajunews.com/view/20261229172401835"
+            }
+          ],
+          "topics": [
+            "software"
+          ],
+          "importance": 2
+        }
+      ]
+    },
+    {
       "id": "2026-12-29-1808",
       "edition": "update",
       "title": "ニュース更新",
       "publishedAt": "2026-12-29T18:08:13+09:00",
       "markets": "",
-      "highlight": "DeepSeekで1日に2度の障害　チャットとAPIの性能低下、復旧作業中",
+      "highlight": "DeepSeekで1日に2度の障害　チャットとAPI、18時09分に復旧",
       "articles": [
         {
           "id": "2026-12-29-1808-01",
-          "title": "DeepSeekで1日に2度の障害　チャットとAPIの性能低下、復旧作業中",
-          "summary": "中国の生成AIサービスDeepSeekで29日、ウェブ版とAPIの性能低下が相次ぎました。午後4時25分（日本時間）から34分間にわたりチャットサービスとV4 Pro、V4.1 FlashのAPIに影響し、午後4時59分に一度復旧しました。\n\nしかし午後5時41分に再び問題が発生し、公式ステータスページは同5時43分に原因を特定して修復を進めていると発表しました。同時点でV4 ProのAPIは正常に戻りましたが、チャットとV4.1 FlashのAPIには影響が残っています。障害の具体的な原因や影響を受けた利用者数は公表されていません。",
+          "title": "DeepSeekで1日に2度の障害　チャットとAPI、18時09分に復旧",
+          "summary": "中国の生成AIサービスDeepSeekで29日、ウェブ版とAPIの性能低下が相次ぎました。午後4時25分（日本時間）から34分間にわたりチャットサービスとV4 Pro、V4.1 FlashのAPIに影響し、午後4時59分に一度復旧しました。\n\nしかし午後5時41分に再び問題が発生し、公式ステータスページは同5時43分に原因を特定したと発表しました。同6時09分に残るチャットサービスとV4.1 FlashのAPIも復旧し、2度目の障害は28分間で解消しました。原因の詳細や影響を受けた利用者数は公表されていません。",
           "publishedAt": "2026-12-29T17:41:00+09:00",
           "sources": [
             {
@@ -5560,123 +5683,6 @@
       ]
     },
     {
-      "id": "2026-12-26-1906",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-26T19:06:16+09:00",
-      "markets": "",
-      "highlight": "コンゴ民主共和国、エボラ出血熱の死者7000人超　感染確認は1万3946人",
-      "articles": [
-        {
-          "id": "2026-12-26-1906-01",
-          "title": "コンゴ民主共和国、エボラ出血熱の死者7000人超　感染確認は1万3946人",
-          "summary": "コンゴ民主共和国の保健省は26日、5月に始まったエボラ出血熱の流行による死者が7021人、感染確認者が1万3946人となったと発表しました。感染は同国の8州に広がり、確認された患者に占める死者の割合は50％を超えています。\n\n今回の流行はブンディブギョ型のエボラウイルスによるもので、同型に対する承認済みのワクチンや治療薬はありません。アフリカ疾病予防管理センターの今月のデータによると、死者の6割超はエボラ治療施設の外で亡くなっており、医療へのアクセスが課題になっています。",
-          "publishedAt": "2026-12-26T17:49:00+09:00",
-          "topics": [
-            "health"
-          ],
-          "importance": 3,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/congo-ebola-death-toll-surpasses-7000-government-data-shows-2026-12-26/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/d5c75fa14b524ec7af9db9d58806757c"
-            },
-            {
-              "name": "WHO",
-              "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-1906-02",
-          "title": "新千歳空港、到着便の受け入れを一部制限　大雪で鉄道運休、午後8時ごろまで",
-          "summary": "北海道エアポートは26日、大雪で鉄道の運休が相次いだことを受け、新千歳空港の到着便の受け入れを午後8時ごろまで一部制限しました。JR北海道から、空港に到着した乗客を継続的に輸送できないおそれがあるとして要請を受けたものです。\n\nすでに出発していた30便や、航空会社が空港からの移動手段を確保できる便は受け入れる予定です。午後4時時点で新千歳空港発着の81便が欠航し、札幌方面への空港連絡バスも運休しています。",
-          "publishedAt": "2026-12-26T18:28:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026",
-          "sources": [
-            {
-              "name": "熊本日日新聞（共同通信）",
-              "url": "https://www.kumanichi.com/articles/2073359"
-            },
-            {
-              "name": "札幌テレビ",
-              "url": "https://www.stv.jp/news/stvnews/kiji/st2b274b07e5764b15b0172a9636b3f0c1.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/New_Chitose_Airport_Terminal_from_the_airplane%3B_July_2018.jpg",
-          "imageCredit": {
-            "author": "MIKI Yoshihito",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Chitose_Airport_Terminal_from_the_airplane;_July_2018.jpg",
-            "caption": "新千歳空港ターミナル（2018年7月撮影・資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-26-1906-03",
-          "title": "クリスマス停戦終了後のキーウで死傷者　停電・断水も発生",
-          "summary": "ウクライナの当局は26日、クリスマスに合わせた一時停戦の終了後、首都キーウがロシアの攻撃を受け、1人が死亡し13人が負傷したと発表しました。市長によると、市内の一部で水道の供給が止まり、電力網にも被害が出ています。\n\nウクライナの電力事業者は安全を確保できる地域から復旧作業を進めていると説明しました。米国が仲介した一時停戦は年末年始と正教会のクリスマスにも実施される予定です。",
-          "publishedAt": "2026-12-26T16:21:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/europe/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-2026-12-25/"
-            },
-            {
-              "name": "Sky News",
-              "url": "https://news.sky.com/story/ukraine-war-latest-ceasefire-putin-moscow-zelenskyy-live-kyiv-12541713?postid=13097100"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-26-1906-04",
-          "title": "J1セレッソ大阪、渡邉晋氏の新監督就任を発表　残留争いから巻き返しへ",
-          "summary": "サッカーJ1のセレッソ大阪は26日、渡邉晋氏が新監督に就任すると発表しました。現在53歳の渡邉氏はベガルタ仙台やレノファ山口、モンテディオ山形で監督を務め、2026年から韓国の蔚山HDでコーチを務めていました。\n\nセレッソ大阪は成績不振で今月15日に前監督が退任し、J2降格圏と勝ち点差1の17位で中断期間に入っています。渡邉氏は最後まで戦い抜くチームを作る考えを表明しており、ライセンス審査と登録手続き完了後に正式就任する予定です。",
-          "publishedAt": "2026-12-26T17:00:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "セレッソ大阪",
-              "url": "https://www.cerezo.jp/news/2026-1226-1700/"
-            },
-            {
-              "name": "サッカーキング",
-              "url": "https://www.soccer-king.jp/news/japan/jl/20261226/2242005.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/NagaiBallField220226.jpg",
-          "imageCredit": {
-            "author": "Kanko3131",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NagaiBallField220226.jpg",
-            "caption": "セレッソ大阪の本拠地・ヨドコウ桜スタジアム（2022年2月撮影・資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -5881,7 +5887,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理は29日午前10時（日本時間30日午前0時）に緊急会合を開催し、国連事務総長は緊張緩和を求めています。米議会民主党が大統領の軍事権限を制限する方針を示す一方、日本の外務省はキューバ滞在の邦人約40人全員の無事を確認しました。",
+      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理は日本時間30日午前0時に緊急会合を開く予定で、英国は攻撃を支持しないと表明しました。日本の外務省は滞在邦人約40人全員の無事を確認したうえで、キューバ全土の危険情報をレベル3（渡航中止勧告）に引き上げ、双方に外交による緊張緩和を求めています。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -5890,15 +5896,15 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-29T09:45:00+09:00",
-      "articleCount": 9
+      "updatedAt": "2026-12-29T18:45:00+09:00",
+      "articleCount": 11
     },
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 7
+      "articleCount": 6
     },
     {
       "id": "iss-cooling-system-repair",
