@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:06:44+09:00",
+  "updatedAt": "2026-12-31T03:08:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,132 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0308",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T03:08:20+09:00",
+      "markets": "WTI原油先物は31日01:29 JST、前日比2.69%安の1バレル76.81ドル。",
+      "highlight": "米原油在庫、予想に反して約500万バレル増　原油先物は2%超下落",
+      "articles": [
+        {
+          "id": "2026-12-31-0308-01",
+          "title": "米原油在庫、予想に反して約500万バレル増　原油先物は2%超下落",
+          "summary": "米エネルギー情報局（EIA）が30日に発表した週間統計によると、12月25日までの1週間で商業原油在庫は約500万バレル増え、4億2830万バレルとなりました。ロイターの市場予想は210万バレルの減少でした。製油所の原油処理量が減ったことなどが背景にあります。\n\nガソリン在庫は約46万バレル減少した一方、軽油や暖房油などの留出油在庫は440万バレル増えました。30日のニューヨーク市場では供給への懸念が和らぎ、米WTI原油先物は日本時間31日午前1時29分時点で前日比2.69%安の1バレル76.81ドルとなりました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://www.investing.com/news/economy-news/eia-us-crude-stocks-rise-gasoline-inventories-fall-5107576"
+            }
+          ],
+          "publishedAt": "2026-12-31T00:30:00+09:00",
+          "topics": [
+            "energy",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Enbridge_tank_farm%2C_Cushing_OK.jpg",
+          "imageCredit": {
+            "author": "Roy Luck",
+            "license": "CC BY 2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enbridge_tank_farm,_Cushing_OK.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "caption": "資料写真：米オクラホマ州クッシングの原油貯蔵タンク（2010年4月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0308-02",
+          "title": "シンガポールのMaybank不正送金、認証システムの不備が原因　当局が調査結果公表",
+          "summary": "シンガポール金融管理局（MAS）とサイバーセキュリティ庁（CSA）は30日、Maybank Singaporeで発生した不正送金の原因が個人向けインターネットバンキングの認証に関する不備だったと発表しました。同行によると、12月24日に不審な取引を検知し、約1160人の顧客に影響が及び、うち138人に計22万7000シンガポールドルの不正送金被害が発生しました。\n\n当局は同行が問題を修正し、被害者への補償を済ませたと説明しています。現在はオンラインバンキングの再開に向けた安全性の確認を進めています。他の主要銀行のインターネット・モバイルバンキングでは同様の不備は確認されていません。",
+          "sources": [
+            {
+              "name": "CNA",
+              "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-31T00:25:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Maybank_Singapore.jpg",
+          "imageCredit": {
+            "author": "MikeLynch",
+            "license": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maybank_Singapore.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "資料写真：シンガポールのMaybank（2011年公開、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0308-03",
+          "title": "アングロ・アメリカン、チリ銅鉱山の排水被害に1億ドルの緊急支援　操業停止続く",
+          "summary": "英資源大手アングロ・アメリカンは30日、チリのロスブロンセス銅鉱山からの排水流出で直接被害を受けた住民や農家、企業に対し、1億ドルの緊急支援を行うと発表しました。同鉱山では周辺河川への排水流出を受け、12月19日から操業が停止しています。流出先の河川は首都サンティアゴの飲料水供給にも関わっています。\n\n同社はチリ政府と支援金の迅速な分配方法を協議し、環境・社会・経済面の影響を調べたうえで追加支援を検討します。チリのマス鉱業相は30日、浄水場のマンガン濃度が4日間にわたり基準値を下回り、状況が安定してきたと説明しました。",
+          "sources": [
+            {
+              "name": "アングロ・アメリカン（RNS発表）",
+              "url": "https://www.lse.co.uk/rns/AAL/anglo-american-announces-relief-funding-in-chile-j2d5uogcah1jc9f.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/anglo-american-provide-100-million-relief-funding-after-chile-mine-discharges-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-30T23:30:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Campamento_minero.JPG",
+          "imageCredit": {
+            "author": "ErwinWoenckhaus",
+            "license": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campamento_minero.JPG",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "資料写真：ロスブロンセス鉱山の作業員施設（2014年4月、今回の流出現場ではない、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0308-04",
+          "title": "伊Eniの蓄電池工場、3億8500万ユーロの公的支援審査完了　年間8GWhの生産能力目指す",
+          "summary": "イタリアのエネルギー大手EniとSeri Industrial系企業の合弁会社Eni Storage Systemsは30日、南部ブリンディジで建設する蓄電池工場について、政府投資機関Invitaliaの審査が完了したと発表しました。正式な手続きなどを条件に、公的支援は総額3億8500万ユーロで、うち2億8570万ユーロが補助金、9930万ユーロが低利融資となります。\n\nプロジェクト全体の投資額は8億1200万ユーロで、同工場はリチウムイオン電池のセルやモジュール、定置型蓄電システムを生産する計画です。7月に建設を開始しており、セルの年間生産能力は約8ギガワット時を目指します。",
+          "sources": [
+            {
+              "name": "Eni（公式発表）",
+              "url": "https://www.eni.com/it-IT/media/comunicati-stampa/2026/12/eni-storage-systems-ita.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/energy/eni-jv-secures-385-million-state-incentives-italy-battery-plant-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-31T00:45:00+09:00",
+          "topics": [
+            "energy",
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/IV_Palazzo_Uffici_dell%27ENI_in_via_Martiri_di_Cefalonia_a_San_Donato_Milanese_%28dicembre_2022%29.jpg",
+          "imageCredit": {
+            "author": "Marcuscalabresus",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:IV_Palazzo_Uffici_dell%27ENI_in_via_Martiri_di_Cefalonia_a_San_Donato_Milanese_(dicembre_2022).jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：イタリアのサンドナート・ミラネーゼにあるEniのオフィス（2022年12月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0206",
       "edition": "update",
@@ -7429,100 +7555,6 @@
             "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
             "caption": "故障したポンプを仮置きした後、ロボットアームに乗るアニル・メノン飛行士"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-0300",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T03:00:28+09:00",
-      "markets": "",
-      "highlight": "宮崎県知事選の開票結果確定　東国原氏が31万票超、現職に12万票差",
-      "articles": [
-        {
-          "id": "2026-12-28-0300-01",
-          "title": "宮崎県知事選の開票結果確定　東国原氏が31万票超、現職に12万票差",
-          "summary": "宮崎県知事選で27日夜に開票が終了し、元知事の東国原英夫氏が31万2870票を獲得して当選しました。5期目を目指した現職の河野俊嗣氏は19万2400票、右松隆央氏は9759票で、東国原氏は河野氏に12万470票の差をつけました。投票率は60.52%で、前回の56.69%を上回りました。\n\n東国原氏は県内26市町村のうち19市町村で得票が最多となり、宮崎市、都城市、延岡市などでも河野氏を上回りました。2027年1月21日から新たな任期に入り、16年ぶりに知事に復帰します。",
-          "sources": [
-            {
-              "name": "MRT宮崎放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3187403?display=1"
-            },
-            {
-              "name": "宮崎県選挙管理委員会",
-              "url": "https://www.pref.miyazaki.lg.jp/documents/113304/113304_20261228003234-1.pdf"
-            },
-            {
-              "name": "FNN（テレビ宮崎）",
-              "url": "https://www.fnn.jp/articles/-/1179919"
-            }
-          ],
-          "publishedAt": "2026-12-27T23:15:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hideo_Higashikokubaru_2007_1216.jpg",
-          "imageCredit": {
-            "author": "Sanjo",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hideo_Higashikokubaru_2007_1216.jpg",
-            "caption": "東国原英夫氏（2007年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0300-02",
-          "title": "チェルシー、コベントリーに3-1で勝利　ジョアン・ペドロが先発復帰戦で3得点",
-          "summary": "サッカーのイングランド・プレミアリーグで27日、チェルシーが敵地でコベントリー・シティを3-1で破りました。負傷から復帰し10月以来の先発出場となったブラジル出身のFWジョアン・ペドロが、前半7分、後半56分と62分に得点してハットトリックを達成しました。ペドロはその後、負傷で治療を受け交代しました。\n\nフランク・ランパード監督の率いるコベントリーは76分に1点を返しましたが、追い上げは及びませんでした。チェルシーは暫定8位に浮上し、コベントリーは16位となりました。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sports/soccer/joao-pedro-treble-lampard-suffers-unhappy-chelsea-reunion-2026-12-27/"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report"
-            }
-          ],
-          "publishedAt": "2026-12-28T00:55:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ricoh_Arena_-_geograph.org.uk_-_901396.jpg",
-          "imageCredit": {
-            "author": "Julieanne Savage",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ricoh_Arena_-_geograph.org.uk_-_901396.jpg",
-            "caption": "試合会場のコベントリー・ビルディング・ソサエティ・アリーナ（2008年の資料写真、旧称リコー・アリーナ）"
-          }
-        },
-        {
-          "id": "2026-12-28-0300-03",
-          "title": "『Monument Valley 3』PC版をEpic Games Storeが無料配布　29日午前1時まで",
-          "summary": "Epic Games Storeは28日午前1時（日本時間）から、パズルアドベンチャーゲーム『Monument Valley 3』のWindows版を24時間限定で無料配布しています。年末年始のホリデーセールにおける日替わり無料配布の第12弾です。期間中にアカウントのライブラリに追加すると、配布終了後もプレイできます。\n\n本作はustwo gamesが開発したシリーズ第3作で、視点や建築物を変化させながら謎を解くゲームです。日本語のテキストにも対応し、無料の拡張コンテンツ「生命の庭」も利用できます。",
-          "sources": [
-            {
-              "name": "Epic Games Store",
-              "url": "https://store.epicgames.com/p/monument-valley-3-e8f642"
-            },
-            {
-              "name": "Game*Spark",
-              "url": "https://www.gamespark.jp/article/2026/12/28/176589.html"
-            }
-          ],
-          "publishedAt": "2026-12-28T01:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1
         }
       ]
     },
