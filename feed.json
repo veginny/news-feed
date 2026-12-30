@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:45:00+09:00",
+  "updatedAt": "2026-12-30T13:02:03+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,180 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1302",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T13:02:03+09:00",
+      "markets": "",
+      "highlight": "中国Moonshot AI、生命科学の研究支援機能をKimiで提供　約20の専門ツールを統合",
+      "articles": [
+        {
+          "id": "2026-12-30-1302-01",
+          "title": "中国Moonshot AI、生命科学の研究支援機能をKimiで提供　約20の専門ツールを統合",
+          "summary": "中国のAI開発企業Moonshot AI（月之暗面）は30日、生命科学の研究者向け機能「Kimi生命科学」を公開しました。Kimi Workとウェブ版Kimiで利用でき、約20種類の研究向け機能と10以上の生物医学データベースを統合しています。文献の検索や検証、研究データの解析、論文用の図表作成などを支援します。\n\n同社は研究機関が独自の計算環境で公開モデルを活用する選択肢も提供しており、研究の効率化を目指しています。今回の機能は初期版であり、研究者からの意見を踏まえて改良や機能の追加を進めるとしています。",
+          "sources": [
+            {
+              "name": "Moonshot AI",
+              "url": "https://www.kimi.com/news/open-model-for-science"
+            },
+            {
+              "name": "第一財経",
+              "url": "https://www.yicai.com/news/103513134.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/575.htm"
+            }
+          ],
+          "publishedAt": "2026-12-30T11:25:23+09:00",
+          "topics": [
+            "ai",
+            "science",
+            "china"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-30-1302-02",
+          "title": "Linuxディストリビューション「deepin 27」正式版公開　AIアシスタントをOSに統合",
+          "summary": "中国発のLinuxディストリビューションdeepinの開発チームは30日、正式版「deepin 27.0.0」を公開しました。内蔵AIアシスタントの機能を拡張し、ウェブページの操作や会話をまたいだ記憶、作業手順の再利用などに対応しています。\n\nデスクトップは3分割のフローティング型タスクバーが復活し、ウィンドウ管理や複数画面利用も改善されました。音声入力や画像内の表の認識をオフラインでも利用できるようにしています。x86-64、ARM64、Loong64、RISC-V 64の各アーキテクチャー向けにシステムの対応を拡充しています。",
+          "sources": [
+            {
+              "name": "deepin公式サイト",
+              "url": "https://www.deepin.org.cn/"
+            },
+            {
+              "name": "deepinダウンロード",
+              "url": "https://www.deepin.org/en/download/"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/594.htm"
+            }
+          ],
+          "publishedAt": "2026-12-30T12:40:44+09:00",
+          "topics": [
+            "software",
+            "ai",
+            "china"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-30-1302-03",
+          "title": "富士山女子駅伝、名城大が3年ぶり7度目の優勝　全日本と2冠",
+          "summary": "全日本大学女子選抜駅伝が30日、静岡県富士宮市から富士市までの7区間43.4キロで行われ、名城大学が3年ぶり7度目の優勝を飾りました。10月の全日本大学女子駅伝に続いて、3年ぶりの2冠を達成しました。1区で2位につけた名城大は、2区の1年生・真柴愛里選手が区間新記録の走りで首位に立ちました。\n\n3区以降も先頭を守り、最終区の村岡美玖選手がゴールしました。大東文化大は2位、東北福祉大は3位となりました。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15453087.html"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/sports/athletics/news/202612240001215.html"
+            }
+          ],
+          "publishedAt": "2026-12-30T12:32:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Fujisogo_Stadium_1.JPG",
+          "imageCredit": {
+            "author": "Waka77",
+            "license": "Public domain（権利者による放棄）",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujisogo_Stadium_1.JPG",
+            "caption": "ゴール会場の富士総合運動公園陸上競技場（2014年5月、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1302-04",
+          "title": "大納会の日経平均、午前は229円高の6万985円　朝方の下落から持ち直す",
+          "summary": "30日の東京株式市場で、日経平均株価は前日終値比229円55銭高の6万985円36銭で午前の取引を終えました。東証株価指数（TOPIX）は31.66ポイント高の3988.28でした。朝方は前日の米国株安を受けて下落する場面もありましたが、原油価格の下落などを背景に買いが入りました。\n\n中東からの原油輸出が続いていることへの安心感もあり、日経平均は一時300円を超える上昇となりました。30日は2026年最後の取引日で、午後の取引を経て年間の終値が確定します。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000487/"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99429"
+            }
+          ],
+          "publishedAt": "2026-12-30T11:37:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Outside_Tokyo_Stock_Exchange_%2859463%29.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
+            "caption": "東京証券取引所（2025年12月、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1302-05",
+          "title": "韓国の主要小売業者、11月売上高2.1%増　オンラインは6.7%増",
+          "summary": "韓国産業通商部が30日発表した主要小売業者26社の11月売上高は、前年同月比2.1%増加しました。オンライン販売は6.7%増え、全体の売上高に占める割合は62%となりました。前年より気温が低かったことなどから食品の宅配需要が増えたと分析しています。\n\n一方、実店舗の売上高は4.7%減少しました。大型家電や高級品などの需要が弱く、百貨店は4.5%減、大型スーパーは15.9%減となった一方、コンビニエンスストアは1.7%増加しました。",
+          "sources": [
+            {
+              "name": "韓国産業通商部",
+              "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172601/view?mno=&pageIndex=1"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261230002600320"
+            }
+          ],
+          "publishedAt": "2026-12-30T11:00:00+09:00",
+          "topics": [],
+          "importance": 1,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lotte_Department_Main_Store.JPG",
+          "imageCredit": {
+            "author": "Abasaa",
+            "license": "Public domain（権利者による放棄）",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG",
+            "caption": "韓国ソウルのロッテ百貨店本店（2016年2月、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1302-06",
+          "title": "青森県津軽北部でM4.9の地震　青森市と藤崎町で震度4",
+          "summary": "30日午前11時14分ごろ、青森県津軽北部を震源とする地震があり、青森市と藤崎町で震度4を観測しました。気象庁によると地震の規模はマグニチュード4.9、震源の深さは約10キロと推定されます。この地震による津波の心配はありません。黒石市、平川市、田舎館村、板柳町、野辺地町では震度3を観測しました。",
+          "sources": [
+            {
+              "name": "青森県防災ポータル",
+              "url": "https://bousai.pref.aomori.lg.jp/P_PUB_VF_EmergencyInfoDetails?oid=a0yfC00000KgiM5QAJ"
+            },
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/eew/data/nc/fc_hist/index.html"
+            },
+            {
+              "name": "日本テレビ",
+              "url": "https://bosai.news.ntv.co.jp/earthquake/detail/20261230111411"
+            }
+          ],
+          "publishedAt": "2026-12-30T11:17:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Aomori_City_Hall.jpg",
+          "imageCredit": {
+            "author": "Mccunicano",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aomori_City_Hall.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "震度4を観測した青森市の市役所（2020年6月、資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1245",
       "edition": "update",
@@ -6640,117 +6814,6 @@
       ]
     },
     {
-      "id": "2026-12-27-1300",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T13:00:53+09:00",
-      "markets": "",
-      "highlight": "グーグル、Antigravityからクラウドにアプリ公開可能に　対象の有料会員は最大10個を追加料金なしで運用",
-      "articles": [
-        {
-          "id": "2026-12-27-1300-01",
-          "title": "グーグル、Antigravityからクラウドにアプリ公開可能に　対象の有料会員は最大10個を追加料金なしで運用",
-          "summary": "グーグルのAI開発ツール「Antigravity」の責任者は27日、リモートエージェントを介したGoogle Cloudへのアプリのデプロイ機能を開放したと明らかにしました。サーバーの設定を個別に行わなくても、チャットで指示することでウェブアプリやサイト、APIを公開できる仕組みです。公式文書によると、Cloud Runでのホスティング、Firestoreによるデータ保存、Firebase AuthenticationによるGoogleログインにも対応します。\n\n対象となる個人のGoogle AI Pro・Ultra会員は、地域やアカウントなどの条件を満たせばクレジットカードの登録なしで最大10個のアプリを追加料金なしで稼働させられます。無料枠の対象外の場合や規模の拡大が必要な場合には、通常の課金付きGoogle Cloudプロジェクトを利用する形となります。",
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/048/042.htm"
-            },
-            {
-              "name": "Google Antigravity 公式ドキュメント",
-              "url": "https://antigravity.google/docs/apps/"
-            }
-          ],
-          "publishedAt": "2026-12-27T12:32:56+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
-          "imageCredit": {
-            "author": "Steven Arnold",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
-            "caption": "米カリフォルニア州のGoogle本社（2009年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-1300-02",
-          "title": "北海道岩内町の火災、焼け跡から2人の遺体　なお3人の安否不明",
-          "summary": "北海道岩内町万代の新聞販売店兼住宅で27日未明に発生した火災で、消防は焼け跡から2人の遺体を発見しました。現場の建物には6人がいたとみられており、50代の男性1人は病院に搬送され、命に別条はないということです。残る3人の安否は確認できていません。\n\n火は周囲に広がり、北海道放送によると建物5棟が全焼し、別の1棟も焼けました。警察と消防が引き続き安否の確認などを進めています。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15441410.html"
-            },
-            {
-              "name": "北海道放送（JNN）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186972?display=1"
-            },
-            {
-              "name": "北海道文化放送（FNN）",
-              "url": "https://www.fnn.jp/articles/-/1179670"
-            }
-          ],
-          "publishedAt": "2026-12-27T11:10:00+09:00",
-          "topics": [
-            "society",
-            "disaster"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-27-1300-03",
-          "title": "神戸市のマンションに路線バスが衝突　15人が負傷、全員命に別条なし",
-          "summary": "27日午前9時50分ごろ、神戸市垂水区乙木の住宅街で路線バスがマンションに衝突しました。兵庫県警と消防によると、乗客ら15人がけがをしましたが、いずれも命に別条はないということです。バスを運行していたのは山陽バスです。現場は山陽電鉄滝の茶屋駅から北へ約1キロの場所で、警察などが事故の経緯を調べています。",
-          "sources": [
-            {
-              "name": "共同通信（47NEWS）",
-              "url": "https://www.47news.jp/15441577.html"
-            },
-            {
-              "name": "KBC九州朝日放送（ANN）",
-              "url": "https://kbc.co.jp/news/detail.php?cat=society&id=202612271156_0006"
-            }
-          ],
-          "publishedAt": "2026-12-27T11:22:00+09:00",
-          "topics": [
-            "society",
-            "mobility"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-27-1300-04",
-          "title": "北海道の大雪、JR217本が27日も運休　陸別町では氷点下32.1度",
-          "summary": "北海道では前日からの大雪の影響が27日も続き、午前10時半の時点でJRの特急など37本と快速・普通列車など180本が運休しました。新千歳空港では26日に156便が欠航し、振り替えができず空港内で夜を明かした利用客もいました。\n\n強い寒波の影響で気温も下がり、十勝地方の陸別町では27日午前7時5分に氷点下32.1度を記録しました。同町で12月に氷点下30度を下回るのは観測史上初めてです。年末の帰省シーズンに重なるなか、交通への影響が続いています。",
-          "sources": [
-            {
-              "name": "北海道放送（JNN）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3187004?display=1"
-            },
-            {
-              "name": "KBC九州朝日放送（ANN）",
-              "url": "https://kbc.co.jp/news/detail.php?cat=society&id=202612271213_0003"
-            },
-            {
-              "name": "札幌管区気象台",
-              "url": "https://www.jma-net.go.jp/sapporo/tenki/kansoku/amedasrank/indexmndesc.html"
-            }
-          ],
-          "publishedAt": "2026-12-27T12:13:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "storyId": "japan-yearend-snow-2026",
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -6987,7 +7050,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
       "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 4
+      "articleCount": 3
     },
     {
       "id": "gsdf-matsumoto-private-training",
