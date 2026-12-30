@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T01:06:15+09:00",
+  "updatedAt": "2026-12-31T02:06:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,105 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0206",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T02:06:44+09:00",
+      "markets": "",
+      "highlight": "Snap、米国の未成年SNS被害訴訟で最大5億ドルの和解　年齢確認や利用時間制限を強化へ",
+      "articles": [
+        {
+          "id": "2026-12-31-0206-01",
+          "title": "Snap、米国の未成年SNS被害訴訟で最大5億ドルの和解　年齢確認や利用時間制限を強化へ",
+          "summary": "SNS「Snapchat」を運営する米Snapは30日、未成年の利用を巡る訴訟について、米国の州・準州などの司法長官38人と和解に合意したと発表しました。現在の参加地域に基づく支払予定額は約3億5000万ドルで、他の地域も加われば最大5億ドルとなります。訴訟では子どもの依存を促す設計や、安全性について誤解を招く説明が問題として提起されていました。\n\nSnapは13〜17歳の利用者を対象に年齢確認を強化し、利用時間の上限や深夜の利用制限、学校の授業時間帯の通知削減、保護者向けの管理機能の拡充などを進めます。違法行為を認めたわけではなく、和解には裁判所の承認が必要です。",
+          "sources": [
+            {
+              "name": "Snap（SEC提出資料）",
+              "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-30T23:06:00+09:00",
+          "topics": [
+            "tech",
+            "society",
+            "us"
+          ],
+          "importance": 3,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Snap_on_smart_phone_20170624.jpg",
+          "imageCredit": {
+            "author": "Santeri Viinamäki",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snap_on_smart_phone_20170624.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：スマートフォン上のSnapchat（2017年6月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0206-02",
+          "title": "米NRG、AIデータセンター向けに15年間の電力供給契約　32億ドルでガス発電所新設へ",
+          "summary": "米電力大手NRG Energyは30日、大手クラウド・AI事業者向けに約100万キロワットの電力を供給する長期契約を締結したと発表しました。契約期間は商業運転開始から15年間で、顧客名は公表していません。テキサス州ドニー近郊に総出力120万キロワットの天然ガス発電所を新設する計画で、投資額は約32億ドルを見込んでいます。\n\n発電所の残り約20万キロワットは州内の電力網に供給できるようにします。手続きなどが順調に進めば、2029年末に最初の設備を稼働させ、2030年初めに契約容量の全量を供給する予定です。",
+          "sources": [
+            {
+              "name": "Wedbush掲載のNRG公式発表（Business Wire）",
+              "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-30-nrg-announces-power-purchase-agreement-and-development-of-12-gw-of-new-natural-gas-generation-in-texas"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-30T21:30:00+09:00",
+          "topics": [
+            "ai",
+            "energy",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Fulbright_Tower.jpg",
+          "imageCredit": {
+            "author": "Michael Heisel",
+            "license": "CC BY 2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulbright_Tower.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "caption": "資料写真：NRGの現本社が入る米ヒューストンのフルブライト・タワー（2004年撮影、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0206-03",
+          "title": "マルタ最大手銀行、サイバー攻撃後に決済を再開　預金の損失はないと説明",
+          "summary": "マルタ最大手の銀行Bank of Valletta（BOV）は30日、サイバー攻撃が疑われる事案に伴うサービス停止を受け、一部の決済処理を再開したと明らかにしました。経営陣は顧客の預金に損失はなく、給与支払いや学生向け給付金などの処理を進めたと説明しています。一方、インターネットバンキングとモバイルバンキングは停止が続いています。\n\n銀行は28日に一部機能を停止し、顧客情報の一部が影響を受けたことを公表していました。現在は94台のATMや店舗での対応を続け、一部店舗の営業時間を延長して、オンラインサービスの完全復旧を目指しています。",
+          "sources": [
+            {
+              "name": "MaltaToday",
+              "url": "https://www.maltatoday.com.mt/news/national/146593/watch__bov_bosses_say_no_customer_deposits_lost_payment_systems_restored"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-30T23:51:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/BOV_headquarters_in_Santa_Venera_1.jpg",
+          "imageCredit": {
+            "author": "Continentaleurope",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:BOV_headquarters_in_Santa_Venera_1.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：マルタ・サンタヴェネラのBOV本部（2016年12月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0106",
       "edition": "update",
@@ -7424,67 +7523,6 @@
             "games"
           ],
           "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-0203",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T02:03:05+09:00",
-      "markets": "",
-      "highlight": "グーグル、Geminiに暗号解読の悪用を防ぐ安全対策　CarbonとNeonから導入",
-      "articles": [
-        {
-          "id": "2026-12-28-0203-01",
-          "title": "グーグル、Geminiに暗号解読の悪用を防ぐ安全対策　CarbonとNeonから導入",
-          "summary": "グーグル・ディープマインドは27日、広く利用されている暗号方式の安全性を損なう目的で生成AI「Gemini」が使われることを防ぐ新たな安全対策の導入を始めたと発表しました。対象は最新モデルのCarbonとNeonで、生成AIの禁止利用方針も更新する予定です。背景には、AIを活用した暗号解析が進展し、通信や金融などを支える暗号技術の安全性に懸念が高まっていることがあります。\n\n同社は耐量子暗号への移行やセキュリティーの点検、暗号学の教育、数学的証明などの正当な利用は引き続き支援するとしています。必要な研究まで拒否してしまう可能性があることも認め、誤判定を減らすため対策を改善していく方針です。",
-          "sources": [
-            {
-              "name": "Google DeepMind",
-              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/048/262.htm"
-            }
-          ],
-          "publishedAt": "2026-12-27T23:50:31+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
-          "imageCredit": {
-            "author": "Steven Arnold",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
-            "caption": "米カリフォルニア州のGoogle本社（2009年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0203-02",
-          "title": "中国の複数の決済機関、サイバー攻撃を受けたと確認　AI悪用の可能性",
-          "summary": "中国の経済紙「毎日経済新聞」は27日、複数の決済機関が最近サイバー攻撃を受けたことを同紙の取材に対して認めたと報じました。別の経済メディア「財新」は26日、50社を超える第三者決済機関の企業向け銀行接続サービスに関連する口座がAIを悪用した攻撃の対象となり、ある企業で数百万元の資金が不正に移されたと伝えていました。一方、取材に応じた機関の一つは、システムによる防御と認証により資金や情報の安全を確保したと説明しています。\n\n企業向け経営管理ソフトを提供する金蝶は顧客に、送金時の追加承認や取引額の上限設定などの対策を促しました。金融機関や企業のシステムをつなぐサービスの安全性が課題となっています。",
-          "sources": [
-            {
-              "name": "毎日経済新聞（中国）",
-              "url": "https://www.nbd.com.cn/articles/2026-12-27/4688388.html"
-            },
-            {
-              "name": "外為オンライン（ロイター）",
-              "url": "https://www.gaitameonline.com/reuters/outdir/20261227nRTROPT20261227061302KBN3XW04K.html"
-            }
-          ],
-          "publishedAt": "2026-12-27T20:05:32+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "china"
-          ],
-          "importance": 2
         }
       ]
     },
