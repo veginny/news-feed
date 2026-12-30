@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:38:33+09:00",
+  "updatedAt": "2026-12-30T17:00:41+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,139 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1700",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T17:00:41+09:00",
+      "markets": "韓国KOSPIは5177.80（前日比1.16%安）で年内取引終了。",
+      "highlight": "小米、ロボット基盤モデル「Xiaomi-Robotics-2」発表　工場で20時間連続作業",
+      "articles": [
+        {
+          "id": "2026-12-30-1700-01",
+          "title": "小米、ロボット基盤モデル「Xiaomi-Robotics-2」発表　工場で20時間連続作業",
+          "summary": "中国の小米（シャオミ）は30日、汎用ロボット向けの新しい基盤モデル「Xiaomi-Robotics-2」を発表しました。同社によると、学習時に経験していない環境でも、自然言語の指示に従って200種類以上の作業を追加学習なしで実行できたといいます。\n\n自動車工場では2台のロボットが20時間にわたって箱の折り畳みを続け、計3294個を処理しました。家庭環境でも洗濯物の処理を25分以上にわたり自律的に実行したとしています。小米は今後、モデルのオープンソース公開とAPI提供を予定しています。",
+          "publishedAt": "2026-12-30T15:02:00+09:00",
+          "topics": [
+            "ai",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "小米 Robotics（公式）",
+              "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/685.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Xiaomi_Headquarters.jpg",
+          "imageCredit": {
+            "author": "Justin Sijbolts",
+            "license": "CC BY 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaomi_Headquarters.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "caption": "北京の小米本社（2024年撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1700-02",
+          "title": "韓国株、年内最終取引は1.16%安　KOSPIは年間22.9%上昇",
+          "summary": "韓国の総合株価指数（KOSPI）は30日、前日比60.64ポイント（1.16%）安の5177.80で2026年最後の取引を終えました。米国による対中AI半導体輸出規制や地政学的な情勢への懸念が株価の重荷となりました。\n\n年間では前年末の4214.17から22.9%上昇しました。一方、新興企業中心のKOSDAQは30日に2.27%高の779.11で取引を終えたものの、年間では15.8%下落しました。韓国の株式市場は31日と1月1日に休場し、年明けの取引は1月4日に始まります。",
+          "publishedAt": "2026-12-30T15:35:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261230005100320"
+            },
+            {
+              "name": "大田日報",
+              "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2324195"
+            },
+            {
+              "name": "釜山日報",
+              "url": "https://www.busan.com/view/busan/view.php?code=2026123015391121006"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Korea_exchange.JPG",
+          "imageCredit": {
+            "author": "hyolee2",
+            "license": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "釜山の韓国取引所（2012年撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1700-03",
+          "title": "韓国の李大統領、検察総長候補にイ・ジョンヒョン氏　約1年半の空席解消へ",
+          "summary": "韓国の李在明（イ・ジェミョン）大統領は30日、検察総長候補に総長職務代行のイ・ジョンヒョン氏を指名しました。大統領府報道官によれば、法相の推薦を受けた人事で、国会の人事聴聞会を経て正式任命される見通しです。\n\n韓国では検察改革に伴い、今年10月に捜査権を持たず起訴・公訴維持を担う公訴庁が発足しました。正式に任命されれば、イ氏は新組織の初代トップとなり、2025年7月から続く検察総長の空席が解消されます。",
+          "publishedAt": "2026-12-30T15:02:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261230005400315"
+            },
+            {
+              "name": "韓国経済新聞",
+              "url": "https://www.hankyung.com/article/2026123011687"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/President_Lee_Jae-myung_2025_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "大韓民国政府合同取材団 / Korea.net（KOCIS）",
+            "license": "CC BY-SA 2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae-myung_2025_(cropped).jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "李在明大統領（2025年6月撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1700-04",
+          "title": "ZTE、端末事業子会社のCEOに倪飛氏　AIスマホとゲーム端末を強化",
+          "summary": "中国の通信機器大手ZTE（中興通訊）の端末事業子会社、申啓紀元は30日、登記変更を完了し、倪飛氏が最高経営責任者（CEO）に就任しました。同社はZTE、nubia、REDMAGICの3ブランドを統括し、独立した経営体制で端末事業を展開します。\n\n倪氏は従業員向けの書簡で、AIエージェント搭載スマートフォンを軸にパソコンや眼鏡型端末などへ製品領域を広げる方針を示しました。中国ではByteDanceの「豆包」搭載端末の新製品開発を進め、海外ではGoogleとのAI分野の連携を深めるとしています。ゲーミング端末事業も引き続き強化する方針です。",
+          "publishedAt": "2026-12-30T14:59:59+09:00",
+          "topics": [
+            "ai",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "第一財経",
+              "url": "https://www.yicai.com/news/103513545.html"
+            },
+            {
+              "name": "飛象網",
+              "url": "https://www.cctime.com/html/2026-12-30/1749394.htm"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/710.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/ZTE_in_Nanshan_District_Shenzhen.jpg",
+          "imageCredit": {
+            "author": "Charlie fong",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZTE_in_Nanshan_District_Shenzhen.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "深圳のZTE施設（2018年撮影、資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1638",
       "edition": "update",
@@ -7244,6 +7377,14 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
+      "articleCount": 2,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2026-12-30T15:35:00+09:00"
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合ではグテレス事務総長やロシア、中国が攻撃を非難し、米国のウォルツ国連大使は本土を守るためだったと擁護しました。トランプ大統領は、ルビオ国務長官がキューバ側と連日協議していると明らかにし、米国の忍耐は無限ではないと述べています。",
@@ -7287,14 +7428,6 @@
       "updatedAt": "2026-12-10T07:00:00+09:00",
       "articleCount": 1,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Ministry_of_Defense_Ichigaya_Building.jpg"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
-      "articleCount": 1,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-10T07:00:00+09:00"
     }
   ]
 }
