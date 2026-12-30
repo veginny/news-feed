@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:04:17+09:00",
+  "updatedAt": "2026-12-31T08:03:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,45 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0803",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T08:03:38+09:00",
+      "markets": "",
+      "highlight": "韓国の産業技術人材175万人、5年連続増加　半導体分野は4.7%増",
+      "articles": [
+        {
+          "id": "2026-12-31-0803-01",
+          "title": "韓国の産業技術人材175万人、5年連続増加　半導体分野は4.7%増",
+          "summary": "韓国産業通商部が31日に公表した調査によると、2025年末の産業技術人材は175万1417人で、前年末から0.9%増えた。13の主力産業では半導体分野の増加率が4.7%と最も高く、バイオ・ヘルス分野が4.1%で続いた。ソフトウェアやITビジネス分野でも人材が増えた一方、ディスプレー分野は4年連続で減少した。\n\n企業が必要とする人材の不足数は3万8464人で、前年比3.4%減少した。主力産業の不足人材の66.2%はソフトウェア、電子、化学、機械の4分野に集中しており、政府は半導体などの専門人材育成や産学連携を強化している。",
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261230169500003?section=industry%2Fall"
+            },
+            {
+              "name": "ニューシス",
+              "url": "https://mobile.newsis.com/view/NISX20261230_0003929994"
+            }
+          ],
+          "publishedAt": "2026-12-31T06:00:00+09:00",
+          "topics": [
+            "semiconductors",
+            "software"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Semiconductor_Packaging_Trend_Forum_in_Suwon_Convention_Center_20240828_%2804%29.jpg/1280px-Semiconductor_Packaging_Trend_Forum_in_Suwon_Convention_Center_20240828_%2804%29.jpg",
+          "imageCredit": {
+            "author": "GTV경기도청방송국",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semiconductor_Packaging_Trend_Forum_in_Suwon_Convention_Center_20240828_(04).jpg",
+            "caption": "資料写真：韓国・水原で開かれた次世代半導体パッケージング産業展（2024年8月28日、縮小版）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0704",
       "edition": "update",
