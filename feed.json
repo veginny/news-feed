@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T04:03:33+09:00",
+  "updatedAt": "2026-12-31T05:05:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0505",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T05:05:12+09:00",
+      "markets": "",
+      "highlight": "FRB議事要旨、ほぼ全員が追加利上げを想定　インフレ鈍化の停滞に警戒",
+      "articles": [
+        {
+          "id": "2026-12-31-0505-01",
+          "title": "FRB議事要旨、ほぼ全員が追加利上げを想定　インフレ鈍化の停滞に警戒",
+          "summary": "米連邦準備制度理事会（FRB）が30日に公表した12月8〜9日の連邦公開市場委員会（FOMC）議事要旨によると、ほぼすべての会合参加者が標準的な経済見通しの下で追加利上げが必要になると判断していた。12月会合では政策金利を0.25ポイント引き上げ、4.00〜4.25%とすることを全会一致で決定した。\n\n多くの参加者はインフレ率を2%に戻す過程が停滞し、金融環境の引き締まりも総需要を抑えるには不十分だと指摘した。AI関連のデータセンター投資による需要の強さや幅広い分野での物価上昇がリスクとして挙がり、一部は物価の改善が見られなければ0.25ポイントを超える利上げもあり得るとした。次回会合は2027年1月26〜27日に開かれ、今後の政策は経済指標やリスクの変化を踏まえて判断する。",
+          "sources": [
+            {
+              "name": "FRB（議事要旨）",
+              "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5"
+            }
+          ],
+          "publishedAt": "2026-12-31T04:00:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Eccles_Building_%2826088200676%29.jpg",
+          "imageCredit": {
+            "author": "Federal Reserve Board",
+            "license": "Public domain（米連邦準備制度理事会公式写真）",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
+            "caption": "資料写真：ワシントンのFRB本部、2011年3月29日撮影。無加工。"
+          }
+        },
+        {
+          "id": "2026-12-31-0505-02",
+          "title": "イタリアの金融機関約30社、共通のIT委託先で顧客データ流出か",
+          "summary": "イタリアの金融機関約30社が、共通のITサービス提供会社Xchanging Italyへのサイバー攻撃の影響を受けた可能性があるとロイターが30日、関係者や企業文書に基づいて報じた。ドイツ銀行のイタリア事業やインテーザ・サンパオロ傘下の資産運用会社Eurizonも対象に含まれているという。\n\n証券会社Saxo SIMは21日、同委託先で9月30日から10月2日にかけて個人情報を含むファイルが不正にコピーされたと顧客に通知している。同社は顧客口座やログイン情報への直接的な影響はなく、21日時点で流出情報が公開されたり不正利用されたりした証拠も確認していないと説明した。ロイターによると、Xchanging Italyの親会社DXC Technologyは取材に回答していない。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
+            },
+            {
+              "name": "Saxo SIM（顧客向け告知）",
+              "url": "https://www.home.saxo/it-it/legal/privacy-policy/notices"
+            }
+          ],
+          "publishedAt": "2026-12-31T03:20:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Torino_-_Grattacielo_Intesa_Sanpaolo.jpg/960px-Torino_-_Grattacielo_Intesa_Sanpaolo.jpg",
+          "imageCredit": {
+            "author": "Fred Romero",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torino_-_Grattacielo_Intesa_Sanpaolo.jpg",
+            "caption": "資料写真：トリノのインテーザ・サンパオロ本部（2017年8月18日撮影、縮小版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-0505-03",
+          "title": "ナイジェリア中銀、2027年の成長率5.13%と予測　物価上昇率は12.64%へ鈍化見通し",
+          "summary": "ナイジェリア中央銀行は30日公表した経済見通しで、2027年の実質経済成長率を5.13%と予測した。2026年の推計4.63%を上回り、原油生産の拡大や石油精製、経済改革に加えて情報通信・金融などの非石油部門の成長が支えになるとみている。\n\n2027年の平均インフレ率は、2026年の推計15.25%から12.64%へ低下するとの見通しを示した。金融政策や為替相場の安定が物価抑制につながると予想する一方、選挙関連の支出増加や気象条件、国際原油価格の変動などがリスクだと指摘した。",
+          "sources": [
+            {
+              "name": "ナイジェリア中央銀行（経済見通し）",
+              "url": "https://www.cbn.gov.ng/Out/2026/CCD/CBN%20Macroeconomic%20Outlook%20for%20Nigeria%20Report%202027_27122026_.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/africa/nigeria-central-bank-sees-faster-growth-lower-inflation-2027-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-31T01:54:00+09:00",
+          "topics": [
+            "rates_fx",
+            "energy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Central_Bank_of_Nigeria.jpg",
+          "imageCredit": {
+            "author": "GodwinPaya（Wikimedia CommonsでLantusが調整）",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria.jpg",
+            "caption": "資料写真：アブジャのナイジェリア中央銀行本部（2017年9月21日、掲載元で色調調整済み）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0403",
       "edition": "update",
@@ -7456,151 +7558,6 @@
       ]
     },
     {
-      "id": "2026-12-28-0502",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T05:02:54+09:00",
-      "markets": "",
-      "highlight": "トランプ米大統領、ソマリアへの送金を禁止する方針　大統領令を近く発出へ",
-      "articles": [
-        {
-          "id": "2026-12-28-0502-01",
-          "title": "トランプ米大統領、ソマリアへの送金を禁止する方針　大統領令を近く発出へ",
-          "summary": "トランプ米大統領は27日、米国からソマリアへの送金を禁止する大統領令を近く出す方針を表明しました。大統領は安全保障上の理由を挙げ、ソマリアに向けた送金の一部が犯罪組織などに流れていると主張しましたが、具体的な証拠は示していません。\n\nロイターによると、移民支援団体などは一部の不正事件を理由に移民社会全体を対象にしていると批判しています。現時点で大統領令の詳細や施行時期は明らかにされていません。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/finance/trump-seeks-ban-somalis-sending-money-us-somalia-2026-12-27/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/trump-somali-immigrants-remittances-786f0b8001c10e7ad2d720772d0fa32f"
-            }
-          ],
-          "publishedAt": "2026-12-28T02:26:00+09:00",
-          "topics": [
-            "us",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-          "imageCredit": {
-            "author": "Daniel Torok / White House",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-            "caption": "トランプ米大統領の公式肖像（2025年6月撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0502-02",
-          "title": "マンチェスターU、ノッティンガムに2-0で勝利　ラッシュフォードが約2年ぶりの得点",
-          "summary": "イングランド・プレミアリーグで27日、マンチェスター・ユナイテッドが本拠地でノッティンガム・フォレストを2-0で下しました。後半2分にユーリ・ティーレマンスが先制し、後半6分にマーカス・ラッシュフォードが追加点を挙げました。ラッシュフォードが同クラブで得点するのは2024年12月以来で、他クラブへの期限付き移籍を経て756日ぶりです。\n\nマンチェスターUは今季リーグ戦3勝目で勝ち点14とし、試合終了時点で最下位から17位に浮上しました。次戦は30日にホームでサンダーランドと対戦します。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sports/soccer/rashford-ends-two-year-goal-drought-man-united-escape-relegation-zone-2026-12-27/"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live?page=with%3Ablock-6b3157928f0804d7830167ec#block-6b3157928f0804d7830167ec"
-            },
-            {
-              "name": "マンチェスター・ユナイテッド",
-              "url": "https://www.manutd.com/en/news/report-manchester-united-2-nottingham-forest-0-dec-2026"
-            }
-          ],
-          "publishedAt": "2026-12-28T03:24:41+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Marcus_Rashford.jpg",
-          "imageCredit": {
-            "author": "Egghead06",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marcus_Rashford.jpg",
-            "caption": "マンチェスター・ユナイテッドのラッシュフォード選手（2016年5月の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0502-03",
-          "title": "インドのアクシス銀行、サイバーセキュリティー事案を確認　銀行サービスは継続",
-          "summary": "インドの大手民間銀行アクシス銀行は27日、サイバーセキュリティー上の事案を検知したと証券取引所への届け出で明らかにしました。同行は検知後、予防措置と是正措置を速やかに開始したと説明しています。初期調査では業務や事業継続への影響はなく、オンラインバンキングや決済を含むサービスも通常どおり提供されています。\n\nインドでは今月、複数の金融機関が同様のセキュリティー事案を公表しており、アクシス銀行は今回の事案について詳細な調査を進めています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/india/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-2026-12-27/"
-            },
-            {
-              "name": "Business Standard",
-              "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html"
-            },
-            {
-              "name": "Business Upturn",
-              "url": "https://businessupturn.com/business/axis-bank-reports-cyber-security-incident-with-no-impact-on-operations/"
-            }
-          ],
-          "publishedAt": "2026-12-28T02:35:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Axis_Bank%2C_Neyyattinkara_Tvm_Kl_Branch.jpg",
-          "imageCredit": {
-            "author": "Athulvis",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Axis_Bank,_Neyyattinkara_Tvm_Kl_Branch.jpg",
-            "caption": "インド・ケーララ州にあるアクシス銀行の支店（2024年の資料写真。今回の事案との直接の関係は確認されていない）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-0403",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T04:03:48+09:00",
-      "markets": "",
-      "highlight": "ISSの2回目の船外活動終了　予備ポンプの設置と電気系統の試験に成功",
-      "articles": [
-        {
-          "id": "2026-12-28-0403-01",
-          "title": "ISSの2回目の船外活動終了　予備ポンプの設置と電気系統の試験に成功",
-          "summary": "米航空宇宙局（NASA）とカナダ宇宙庁の宇宙飛行士2人は、日本時間28日午前3時23分、国際宇宙ステーション（ISS）の冷却装置を修理する2回目の船外活動を6時間9分で終えました。故障したポンプの取り外しに続いて予備ポンプを固定し、5本の電気ケーブルの接続を完了しました。地上管制チームは予備ポンプのモーターを短時間動かす試験に成功しました。\n\nただし、冷却系統の復旧に必要な4本の配管の接続は残っています。NASAは早ければ29日に3回目の船外活動を実施し、配管の接続や故障したポンプの恒久的な保管を行う計画です。",
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/live/cm36600nk301t?post=asset:aca8e42f-d622-47d0-b39e-44d4453ea59f"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/live/cm36600nk301t?post=asset:3a8dceb4-6290-4e6d-86b2-d257e34bc2dc"
-            }
-          ],
-          "publishedAt": "2026-12-28T03:33:45+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "storyId": "iss-cooling-system-repair",
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-103-122726b.jpg",
-          "imageCredit": {
-            "author": "NASA+",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/",
-            "caption": "故障したポンプを仮置きした後、ロボットアームに乗るアニル・メノン飛行士"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7803,6 +7760,14 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連投資の資金調達や収益見通し、米国の金融引き締めが株式市場に影響しています。FRBが30日に公表した12月会合の議事要旨では、ほぼすべての参加者が追加利上げを想定し、物価上昇の持続やデータセンター投資による需要をリスクに挙げました。次回の政策決定会合は1月26〜27日です。",
+      "articleCount": 3,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2026-12-31T04:00:00+09:00"
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合では米国が自国への脅威を防ぐためだったと主張する一方、事務総長や中国、ロシアなどが非難しました。30日には国連の独立専門家10人が追加の武力行使を停止し、燃料封鎖や制裁を解除するよう米国に求めました。米国務長官はキューバ側と協議を続けています。",
@@ -7825,14 +7790,6 @@
       "articleCount": 4
     },
     {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
-      "articleCount": 2,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-30T15:35:00+09:00"
-    },
-    {
       "id": "iss-cooling-system-repair",
       "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
       "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持してきました。日本時間30日午前3時33分に3回目の船外活動が終了し、交換したポンプの起動に成功、冷却系統Bは正常運転に復帰しました。NASAは停止していた機器や実験装置への電力供給を今後数日かけて順次復旧させる方針です。",
@@ -7844,7 +7801,7 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 3,
+      "articleCount": 2,
       "updatedAt": "2026-12-30T03:49:00+09:00"
     },
     {
