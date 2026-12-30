@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T15:04:08+09:00",
+  "updatedAt": "2026-12-30T15:52:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1552",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T15:52:00+09:00",
+      "markets": "大納会の日経平均は304円65銭高の6万1060円46銭、TOPIXは24.83ポイント高の3981.45で取引を終えました。ドル円は午後3時時点で162円半ばでした（共同、ロイター）。",
+      "highlight": "米国防総省、中国の軍事力に関する年次報告書を公表　台湾への武力行使の選択肢を準備と指摘",
+      "articles": [
+        {
+          "title": "米国防総省、中国の軍事力に関する年次報告書を公表　台湾への武力行使の選択肢を準備と指摘",
+          "summary": "米国防総省は米国時間29日、中国の軍事力に関する2026年版の年次報告書を議会に提出し、公表しました。報告書は、中国が軍事能力の拡大を続け、台湾に対して武力を行使する選択肢を準備していると指摘しています。人民解放軍は台湾の支配に向けて、統合火力攻撃、統合封鎖、統合島しょ上陸作戦の3つの選択肢を開発し続けているとしています。\n\n報告書によると、2025年に台湾の防空識別圏に入った中国軍機は約3800機で、2024年の約3075機から22％増えました。中国の実際の軍事支出は3240億〜4020億ドル（国内総生産の1.7〜2.1％）と推計し、公表された国防予算の2480億ドルを上回るとしています。核弾頭の保有数は2025年を通じて600発台にとどまったとしています。",
+          "sources": [
+            {
+              "name": "Taiwan News",
+              "url": "https://www.taiwannews.com.tw/news/6494450"
+            },
+            {
+              "name": "Arab Times",
+              "url": "https://www.arabtimesonline.com/news/china-boosts-military-spending-as-pentagon-warns-of-rising-regional-risks/"
+            }
+          ],
+          "publishedAt": "2026-12-30T11:51:00+09:00",
+          "topics": [
+            "security",
+            "china",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://image.taiwannews.com.tw/2026%2F01%2F29%2F0ce648a368314bb2a155f809c3af7897.jpeg",
+          "id": "2026-12-30-1552-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1504",
       "edition": "update",
@@ -7004,91 +7037,6 @@
               "url": "https://labs.invenglobal.com/articles/30497/isnt-safe-without-it-researcher-asks-nikke-pc-players-to-check-one-launcher-file"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-1505",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T15:05:11+09:00",
-      "markets": "",
-      "highlight": "カメルーンのコンサート会場で群衆事故　国営放送は9人死亡と報道",
-      "articles": [
-        {
-          "id": "2026-12-27-1505-01",
-          "title": "ヒズボラ、軍事部門トップの死亡を確認　イスラエルの攻撃を受け",
-          "summary": "レバノンのイスラム教シーア派組織ヒズボラは27日、軍事部門トップのアブイッサ氏がイスラエルの攻撃で死亡したと発表しました。イスラエル軍は同氏を攻撃したと発表していましたが、死亡したかどうかは当初確認できていませんでした。\n\nイスラエルのアイゼンコット首相が今月就任してから、ヒズボラの上級幹部が攻撃で死亡したのは初めてです。6月にイスラエルとレバノンが停戦で合意しましたが、ヒズボラは合意を受け入れておらず、イスラエル軍はレバノン南部の一部地域に駐留を続けています。",
-          "publishedAt": "2026-12-27T13:00:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Sky News",
-              "url": "https://news.sky.com/story/hezbollah-chief-killed-after-israeli-strike-near-beirut-in-lebanon-militant-group-says-13627768"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-27-1505-02",
-          "title": "カメルーンのコンサート会場で群衆事故　国営放送は9人死亡と報道",
-          "summary": "カメルーンの首都ヤウンデで日本時間27日、フランスのラッパー、ティアコラさんのコンサート会場の入り口に観客が殺到する事故が起きました。国営放送CRTVによると、市内の病院には若い女性9人の遺体が運ばれました。政府の担当閣僚は緊急会見で群衆事故が発生したことを認めましたが、死傷者数は正式に発表していません。\n\nティアコラさんはアフリカ各地を巡るツアーの途中で、事故の後、ステージに立ちませんでした。",
-          "publishedAt": "2026-12-27T13:58:00+09:00",
-          "topics": [
-            "disaster",
-            "culture"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "AFP",
-              "url": "https://www.afp.com/en/nine-women-killed-crowd-crush-french-rappers-show-cameroon"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/cv5yye85lrrro"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-27-1505-03",
-          "title": "J2モンテディオ山形が横内監督との契約解除　後任に樹森大介氏",
-          "summary": "サッカーJ2のモンテディオ山形は27日、横内昭展監督との契約を解除し、樹森大介氏が新監督に就任すると発表しました。山形は今季前半戦を7勝2分け13敗の16位で終え、成績が低迷していました。\n\n樹森氏は今季10月まで水戸ホーリーホックを率いており、山形では来年2月の宮崎戦から指揮を執る予定です。樹森氏はチームの再建に向け、選手やスタッフと力を合わせて勝利を目指す考えを示しました。",
-          "publishedAt": "2026-12-27T13:59:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179707"
-            },
-            {
-              "name": "フットボールチャンネル",
-              "url": "https://www.footballchannel.jp/2026/12/27/post1064524/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/NDsoftstadium20090628.JPG",
-          "imageCredit": {
-            "author": "Waka77",
-            "license": "Public domain (PD-self)",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NDsoftstadium20090628.JPG",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:NDsoftstadium20090628.JPG#Licensing",
-            "caption": "モンテディオ山形のホームスタジアム（2009年撮影の資料写真）"
-          }
         }
       ]
     },
