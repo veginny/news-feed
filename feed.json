@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T22:02:43+09:00",
+  "updatedAt": "2026-12-30T23:05:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,174 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-2305",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T23:05:01+09:00",
+      "markets": "",
+      "highlight": "ロシアとウクライナ、350人ずつの捕虜交換を実施　年末の合意に基づく",
+      "articles": [
+        {
+          "id": "2026-12-30-2305-01",
+          "title": "ロシアとウクライナ、350人ずつの捕虜交換を実施　年末の合意に基づく",
+          "summary": "ロシア国防省は30日、ロシアとウクライナが350人ずつ、計700人の捕虜を交換したと発表しました。AP通信によると、交換はベラルーシで行われ、米国とアラブ首長国連邦（UAE）が仲介したとロシア側は説明しています。\n\n両国は30日から31日にそれぞれ700人、計1400人を交換することで合意していました。12月中旬の交換と合わせ、今回の取り組み全体では3400人超が帰還する見通しです。捕虜交換は米国主導の和平協議の一環ですが、長期的な停戦を巡る双方の隔たりはなお残っています。",
+          "publishedAt": "2026-12-30T22:39:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2074430"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Exchange_of_prisoners_event_with_people_welcoming_them_home_in_Ukraine_on_23_May_2025_-_34.jpg",
+          "imageCredit": {
+            "author": "ウクライナ大統領府",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exchange_of_prisoners_event_with_people_welcoming_them_home_in_Ukraine_on_23_May_2025_-_34.jpg",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "caption": "資料写真：捕虜交換で帰還した人々を迎える様子（2025年5月23日、今回の交換とは異なります、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2305-02",
+          "title": "Mrs. GREEN APPLE、日本レコード大賞で史上初の4連覇　「Brand New」で受賞",
+          "summary": "第68回日本レコード大賞の最終審査会が30日、東京都渋谷区の新国立劇場で開かれ、Mrs. GREEN APPLEの「Brand New」が大賞に選ばれました。2023年から4年連続の受賞となり、同賞で初の4連覇を達成しました。\n\n最優秀新人賞は、4月にデビューした4人組のモナキが受賞しました。Mrs. GREEN APPLEはアルバム「POPS」で特別アルバム賞も受賞しています。最優秀歌唱賞にはアイナ・ジ・エンドが選ばれました。",
+          "publishedAt": "2026-12-30T22:25:00+09:00",
+          "topics": [
+            "culture"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "TBS公式",
+              "url": "https://www.tbs.co.jp/recordaward/"
+            },
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2074428"
+            },
+            {
+              "name": "MANTANWEB",
+              "url": "https://mantan-web.jp/article/20261230dog00m200057000a.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mrs._Green_Apple_%E3%83%9F%E3%82%BB%E3%82%B9%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_in_Seoul%2C_Korea_2025_05.jpg",
+          "imageCredit": {
+            "author": "K-POPIT 케이팝잇",
+            "license": "CC BY 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Green_Apple_%E3%83%9F%E3%82%BB%E3%82%B9%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_in_Seoul%2C_Korea_2025_05.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "caption": "資料写真：ソウルで記者会見するMrs. GREEN APPLE（2025年2月16日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2305-03",
+          "title": "国連の独立専門家10人、米国の対キューバ攻撃を非難　武力行使の停止を要求",
+          "summary": "国連人権理事会が任命した独立専門家10人は30日、米国によるキューバへの軍事攻撃を国連憲章に反する行為だとする声明を発表しました。専門家らは、米政府が主張する攻撃の根拠について、武器を保有していること自体は武力攻撃や脅威を意味しないと指摘しました。\n\n追加の軍事行動を控え、燃料の封鎖と制裁を解除するよう米国に求め、人道面への影響にも懸念を示しました。米政府は攻撃について自国への脅威を防ぐためだったと説明しています。専門家らはキューバの将来は外部からの介入ではなく同国の国民が決めるべきだと訴えました。",
+          "publishedAt": "2026-12-30T21:02:47+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "sources": [
+            {
+              "name": "国連人権高等弁務官事務所（OHCHR）",
+              "url": "https://www.ohchr.org/en/press-releases/2026/12/un-experts-deplore-united-states-military-strikes-against-cuba-demand"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg",
+          "imageCredit": {
+            "author": "Juan Sanchez Gil / MediaSociety",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：ジュネーブの国連欧州本部パレ・デ・ナシオン（2023年8月18日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2305-04",
+          "title": "米国の入門価格帯住宅、9〜11月の販売件数6.9%減　価格上昇率は0.3%に低下",
+          "summary": "米不動産仲介会社Redfinは30日、2026年9〜11月の入門価格帯の住宅販売件数が前年同期比6.9%減少したと発表しました。同社の定義では、各地域の販売価格分布の下位5〜35%に当たる住宅が対象です。同期間の価格中央値は26万908ドルと前年比0.3%上昇にとどまり、2014年以降で最も小幅な伸びとなりました。\n\n売買契約件数も10.2%減少した一方、売り出されている対象住宅の総数は4.4%増え、11月としては2015年以来の高水準となりました。地域別ではテキサス州オースティンの対象住宅価格が5.8%下落し、販売件数は3.6%増加しました。",
+          "publishedAt": "2026-12-30T22:00:00+09:00",
+          "topics": [
+            "real_estate",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Redfin",
+              "url": "https://www.redfin.com/news/starter-home-report-november-2026"
+            },
+            {
+              "name": "PR Newswire（Redfin発表）",
+              "url": "https://www.prnewswire.com/news-releases/starter-home-market-cools-as-sales-decline-price-growth-stalls-302976169.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/House_Tanglewood_Forest_Austin_Texas_2022.jpg",
+          "imageCredit": {
+            "author": "Larry D. Moore",
+            "license": "CC BY 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_Tanglewood_Forest_Austin_Texas_2022.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "caption": "資料写真：米テキサス州オースティンの住宅（2022年7月25日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2305-05",
+          "title": "中国のPudu Robotics、約1.5億ドルを新規調達　企業価値20億ドル超に",
+          "summary": "中国・深圳の業務用ロボットメーカーPudu Roboticsは30日、約1億5000万ドルの新たな資金調達を行い、調達後の企業価値が20億ドルを超えたと発表しました。同社は調達資金を新製品開発や生産能力拡大、研究開発、供給網と世界での運営体制の強化に充てます。\n\n同社は配膳や清掃、工場・倉庫での搬送、芝刈りなどに対応する6つの製品分野を展開しています。累計出荷台数は15万台を超え、事業は100以上の国・地域に広がったとしています。4月にも約1億5000万ドルを調達しており、その際の調達後企業価値は15億ドル超でした。",
+          "publishedAt": "2026-12-30T23:00:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Pudu Robotics（PR Newswire）",
+              "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
+            },
+            {
+              "name": "经理人網（新浪財経）",
+              "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxfah0793393.shtml"
+            },
+            {
+              "name": "Pudu Robotics（4月発表）",
+              "url": "https://www.pudurobotics.com/en/news/pudu-robotics-raises-150-million-exceeds-1-5-billion-valuation"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Moscow%2C_PUDU_CC1_cleaning_bot_at_Perekryostok_shop%2C_June_2025_01.jpg",
+          "imageCredit": {
+            "author": "Retired electrician",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow%2C_PUDU_CC1_cleaning_bot_at_Perekryostok_shop%2C_June_2025_01.jpg",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "caption": "資料写真：小売店で稼働するPUDUの業務用清掃ロボットCC1（2025年6月12日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-2202",
       "edition": "update",
@@ -7294,205 +7462,6 @@
       ]
     },
     {
-      "id": "2026-12-27-2300",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T23:00:28+09:00",
-      "markets": "",
-      "highlight": "フィギュア指導者のタチアナ・タラソワさん死去　浅田真央さんらを指導",
-      "articles": [
-        {
-          "id": "2026-12-27-2300-01",
-          "title": "ISSの冷却装置修理、固着部品の取り外しに成功　2回目の船外活動で前進",
-          "summary": "国際宇宙ステーション（ISS）の故障した外部冷却装置を修理するため、NASAのアニル・メノン飛行士とカナダ宇宙庁のジョシュア・クトリック飛行士は27日、2回目の船外活動を始めました。BBCはNASAの中継を基に、24日の作業で外せなかった固着部品の取り外しに成功したと報じました。\n\n故障したポンプに接続されている残りの配管を外し、予備のポンプへの交換を進める計画です。ISSでは21日から外部冷却系統の一つが停止していますが、もう一つの系統が稼働しており、NASAは施設が安定した状態にあると説明しています。現時点ではポンプ交換と冷却機能の復旧は完了していません。",
-          "publishedAt": "2026-12-27T22:17:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "storyId": "iss-cooling-system-repair",
-          "sources": [
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/live/cm36600nk301t"
-            },
-            {
-              "name": "NASA（船外活動の公式発表）",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
-            }
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-kutryk-useva-102-122726c.jpg",
-          "imageCredit": {
-            "author": "NASA+",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/",
-            "caption": "12月24日の初回船外活動中のジョシュア・クトリック飛行士"
-          }
-        },
-        {
-          "id": "2026-12-27-2300-02",
-          "title": "フィギュア指導者のタチアナ・タラソワさん死去　浅田真央さんらを指導",
-          "summary": "ロシア・フィギュアスケート連盟は27日、コーチのタチアナ・タラソワさんが病気のため亡くなったと発表しました。79歳でした。現役時代はペアの選手で、けがで18歳で引退した後、指導者に転身しました。\n\n長野五輪のイリヤ・クーリック選手やソルトレークシティー五輪のアレクセイ・ヤグディン選手らを金メダルに導いたほか、日本の荒川静香さん、浅田真央さんの指導にも携わりました。2008年には世界フィギュアスケートの殿堂入りを果たしており、ロシア連盟が追悼の意を表しました。",
-          "publishedAt": "2026-12-27T21:18:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "sources": [
-            {
-              "name": "インターファクス通信",
-              "url": "https://m.interfax.ru/1139213"
-            },
-            {
-              "name": "スポニチ",
-              "url": "https://www.sponichi.co.jp/sports/news/2026/12/27/kiji/20261227s00079000388000c.html"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15443246.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Mao_Asada_with_Tatiana_Tarasova_and_Shanetta_Folle_kiss_%26_cry_2008-2009_GPF.jpg",
-          "imageCredit": {
-            "author": "David W. Carmichael",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mao_Asada_with_Tatiana_Tarasova_and_Shanetta_Folle_kiss_%26_cry_2008-2009_GPF.jpg",
-            "caption": "2008年グランプリファイナルで浅田真央選手とタラソワコーチら（資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-2300-03",
-          "title": "イスラエル中銀のヤロン総裁が辞任表明　後任任命まで最長3月末在任へ",
-          "summary": "イスラエル銀行のアミール・ヤロン総裁は27日、ガディ・アイゼンコット首相宛ての書簡で辞任する意向を明らかにしました。政府が後任を任命するまで、必要に応じて2027年3月末まで職務を続けるとしています。ヤロン氏は2018年12月から8年間、中央銀行を率いてきました。\n\n書簡では、新型コロナウイルスの流行や地域紛争、インフレなどへの政策対応を振り返りました。現在の政策金利は3.25%で、ヤロン氏は中央銀行の独立性を守ることが国の利益だと強調しました。",
-          "publishedAt": "2026-12-27T22:05:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/"
-            },
-            {
-              "name": "イスラエル銀行総裁の書簡（Calcalist掲載）",
-              "url": "https://z.calcalist.co.il/assets/pickerul/6be333a1-4d12-4d96-b7cd-db7dd656e786.pdf"
-            },
-            {
-              "name": "タイムズ・オブ・インディア",
-              "url": "https://timesofindia.indiatimes.com/world/middle-east/israels-central-bank-governor-amir-yaron-announces-resignation-to-stay-on-until-march-2027/articleshow/137083292.cms"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bank_of_Israel.jpg",
-          "imageCredit": {
-            "author": "אורי פרקש",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Israel.jpg",
-            "caption": "エルサレムのイスラエル銀行（2023年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-2300-04",
-          "title": "世界フィギュアの日本代表発表　三浦佳生、中井亜美、島田麻央らが選出",
-          "summary": "日本スケート連盟は27日、2027年3月にフィンランドのタンペレで行われる世界フィギュアスケート選手権の代表を発表しました。男子シングルは三浦佳生、中田璃士、佐藤駿の3選手、女子シングルは中井亜美、島田麻央、住吉りをんの3選手が選出されました。\n\nペアは長岡柚奈・森口澄士組、アイスダンスは紀平梨花・西山真瑚組が代表に入りました。紀平・西山組には出場に必要な最低技術点の取得が条件となります。連盟は同時に四大陸選手権の代表も発表し、友野一希、千葉百音、青木祐奈らが選ばれました。",
-          "publishedAt": "2026-12-27T22:24:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "日本スケート連盟",
-              "url": "https://www.skatingjapan.or.jp/figure/news/detail.php?id=319"
-            },
-            {
-              "name": "スポニチ",
-              "url": "https://www.sponichi.co.jp/sports/news/2026/12/27/kiji/20261227s00079000398000c.html"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15443385.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ami_Nakai_following_her_short_program_at_the_2024%E2%80%9325_Grand_Prix_Final.jpg",
-          "imageCredit": {
-            "author": "Phantom Kabocha",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ami_Nakai_following_her_short_program_at_the_2024%E2%80%9325_Grand_Prix_Final.jpg",
-            "caption": "中井亜美選手（2024年グランプリファイナルの資料写真）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-2206",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T22:06:43+09:00",
-      "markets": "",
-      "highlight": "中国BYD、廉価モデルにも市街地の運転支援を拡大　300万人に無償提供",
-      "articles": [
-        {
-          "id": "2026-12-27-2206-01",
-          "title": "中国BYD、廉価モデルにも市街地の運転支援を拡大　300万人に無償提供",
-          "summary": "中国の電気自動車大手BYDは27日、市街地での運転支援機能「天神之眼C」の視覚センサー版を発表し、車載ソフトの無線更新による段階的な提供を開始しました。対象は約300万人の利用者で、同機能を継続して無料で利用できると説明しています。\n\n初回は「漢」「宋Pro」「海豚（Dolphin）」などが対象となり、2027年1月末から小型EV「海鷗（Seagull）」など、2月末からはさらに対象車種を広げます。BYDによると、100以上の都市で累計350万キロメートルを超える実車試験を行いました。機能はレベル2の運転支援にとどまり、運転者は常に道路状況を監視し、必要に応じて操作を引き継ぐ必要があります。",
-          "publishedAt": "2026-12-27T20:44:50+09:00",
-          "topics": [
-            "mobility",
-            "ai"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "第一財経",
-              "url": "https://www.yicai.com/news/103508524.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/048/226.htm"
-            },
-            {
-              "name": "CnEVPost",
-              "url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E7%9A%87%E5%BA%AD%E5%BB%A3%E5%A0%B4_Wongtee_Plaza_shop_BYD_Automobile_showroom_September_2025_N13P_01.jpg",
-          "imageCredit": {
-            "author": "WCPCLM 2002258",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E7%9A%87%E5%BA%AD%E5%BB%A3%E5%A0%B4_Wongtee_Plaza_shop_BYD_Automobile_showroom_September_2025_N13P_01.jpg",
-            "caption": "中国・深圳のBYDショールーム（2025年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-2206-02",
-          "title": "『グランブルーファンタジー』、13周年記念イベントを発表　四騎士の物語が佳境へ",
-          "summary": "Cygamesは27日、東京ビッグサイトで開催した「グラブルフェス2026」の終盤で、『グランブルーファンタジー』の13周年記念シナリオイベントを発表しました。イベントの名称は「救克の四騎士」で、2027年2月26日から開催される予定です。\n\n過去のイベント「救国の忠騎士」から続く物語のクライマックスを描きます。公開された予告映像にはランスロットら四騎士やアーサー、コスモスなどのキャラクターが登場しました。",
-          "publishedAt": "2026-12-27T21:02:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "電撃オンライン",
-              "url": "https://dengekionline.com/article/202612/98740"
-            },
-            {
-              "name": "ファミ通.com",
-              "url": "https://www.famitsu.com/article/202612/98741"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7695,6 +7664,21 @@
   ],
   "stories": [
     {
+      "id": "us-cuba-tensions-2026",
+      "title": "米国とキューバの軍事的緊張",
+      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合では米国が自国への脅威を防ぐためだったと主張する一方、事務総長や中国、ロシアなどが非難しました。30日には国連の独立専門家10人が追加の武力行使を停止し、燃料封鎖や制裁を解除するよう米国に求めました。米国務長官はキューバ側と協議を続けています。",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+      "imageCredit": {
+        "author": "Molly Riley / The White House",
+        "license": "Public domain（米国政府の公式撮影）",
+        "licenseUrl": "https://www.whitehouse.gov/copyright/",
+        "sourceUrl": "https://www.whitehouse.gov/gallery/",
+        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
+      },
+      "updatedAt": "2026-12-30T21:02:47+09:00",
+      "articleCount": 19
+    },
+    {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達や強い冬型の気圧配置により、北日本から西日本の日本海側で大雪や強風のおそれがあります。JR北海道は31日から1月2日まで特急などを計画運休し、札幌圏の運行本数を通常の約6割に減らします。JR東日本は新年1～2日に東北、上越、北陸、山形、秋田の各新幹線で遅延や運休が生じる可能性があると発表しました。",
@@ -7710,21 +7694,6 @@
       "updatedAt": "2026-12-30T15:35:00+09:00"
     },
     {
-      "id": "us-cuba-tensions-2026",
-      "title": "米国とキューバの軍事的緊張",
-      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合ではグテレス事務総長やロシア、中国が攻撃を非難し、米国のウォルツ国連大使は本土を守るためだったと擁護しました。トランプ大統領は、ルビオ国務長官がキューバ側と連日協議していると明らかにし、米国の忍耐は無限ではないと述べています。",
-      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
-      "imageCredit": {
-        "author": "Molly Riley / The White House",
-        "license": "Public domain（米国政府の公式撮影）",
-        "licenseUrl": "https://www.whitehouse.gov/copyright/",
-        "sourceUrl": "https://www.whitehouse.gov/gallery/",
-        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
-      },
-      "updatedAt": "2026-12-30T09:53:00+09:00",
-      "articleCount": 18
-    },
-    {
       "id": "iss-cooling-system-repair",
       "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
       "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持してきました。日本時間30日午前3時33分に3回目の船外活動が終了し、交換したポンプの起動に成功、冷却系統Bは正常運転に復帰しました。NASAは停止していた機器や実験装置への電力供給を今後数日かけて順次復旧させる方針です。",
@@ -7736,7 +7705,7 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 5,
+      "articleCount": 4,
       "updatedAt": "2026-12-30T03:49:00+09:00"
     },
     {
