@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T06:40:15+09:00",
+  "updatedAt": "2026-12-31T07:04:17+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,147 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0704",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T07:04:17+09:00",
+      "markets": "NYダウ493.43ドル安、S&P500・ナスダックも下落",
+      "highlight": "NYダウ493ドル安、5万ドル割れ　米株3日続落、AI投資と利上げへの警戒",
+      "articles": [
+        {
+          "id": "2026-12-31-0704-01",
+          "title": "NYダウ493ドル安、5万ドル割れ　米株3日続落、AI投資と利上げへの警戒",
+          "summary": "30日のニューヨーク株式市場でダウ工業株30種平均は前日比493.43ドル（0.98%）安の4万9962.51ドルで取引を終え、5万ドルを下回った。S&P500は0.84%安の7331.44、ナスダック総合指数は0.83%安の2万4729.82と、いずれも下落し、S&P500は3営業日続落した。\n\nAI投資の収益性を巡る懸念やFRBの追加利上げ観測が重荷となり、NVIDIAは2.5%、Alphabetは1.2%下落した。一方、サイバーセキュリティ企業のCrowdStrikeは3.4%、Palo Alto Networksは3.0%上昇した。年末の薄商いの中、S&P500は12月に入って0.2%下落しており、4カ月連続の月間下落となる可能性がある。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/452fc0f1432ad4cb4c2f33d1ca5b34a4"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/wall-st-futures-subdued-ai-jitters-persist-fed-minutes-tap-2026-12-30/"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/finance/investing/u-s-stocks-extend-losses-as-hopes-of-year-end-rally-fade-b7d1531b"
+            }
+          ],
+          "publishedAt": "2026-12-31T06:00:00+09:00",
+          "topics": [
+            "stocks",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
+          "imageCredit": {
+            "author": "Ryan Schwark",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
+            "caption": "資料写真：ニューヨーク証券取引所の正面装飾（2024年6月14日）。無加工。"
+          }
+        },
+        {
+          "id": "2026-12-31-0704-02",
+          "title": "EUのAI大規模計算拠点整備、独・伊・西・ポルトガルから5件の応募",
+          "summary": "欧州連合（EU）の大規模AI計算施設「AIギガファクトリー」の整備計画に、ドイツ、イタリア、スペイン、ポルトガルの産業連合から計5件の応募があったと欧州委員会の報道官が30日、ロイターに明らかにした。欧州委員会は7月に計7施設の設置に向けた公募を開始し、民間資金を含め300億ユーロ超の投資を呼び込む計画を掲げている。\n\nポルトガル政府も30日、単独の設置提案を提出したことを明らかにした。イタリアについては、AI企業Domynが応募を主導したとロイターが関係者の話として伝えたが、同社による正式発表は確認されていない。施設の採択は今後、欧州のスーパーコンピューター共同事業体EuroHPCの公募手続きで審査される。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/"
+            },
+            {
+              "name": "Lusa通信",
+              "url": "https://www.noticiasaominuto.com/tech/3106821/portugal-apresenta-candidatura-individual-a-gigafabrica-de-ia"
+            },
+            {
+              "name": "EuroHPC（公募資料）",
+              "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en?trk=article-ssr-frontend-pulse_little-text-block"
+            }
+          ],
+          "publishedAt": "2026-12-31T05:32:55+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Berlaymont_building_2022.jpg/1280px-Berlaymont_building_2022.jpg",
+          "imageCredit": {
+            "author": "Euro Pictures",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2022.jpg",
+            "caption": "資料写真：ブリュッセルの欧州委員会本部（2022年10月15日、縮小版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-0704-03",
+          "title": "米カリフォルニア州で大雨・洪水、山岳部では雪崩の危険　元日にかけ警戒",
+          "summary": "米カリフォルニア州では30日、太平洋から大量の水蒸気を運ぶ大気の川の影響で北部に洪水が発生し、シエラネバダ山脈では大雪と雪崩の危険が高まっている。ロイターによると、同州北部のマリン郡の一部で避難命令が出され、30日のサンフランシスコ国際空港では到着便に平均1時間40分の遅れが生じた。\n\n米国立気象局の気象予報センターは、1月1日から2日にかけてロサンゼルス郡など南部の一部に最高段階の過剰降雨リスクを設定した。州当局は1000人超の対応要員を配置しており、北部のスキー場では営業を見合わせる動きも出ている。ロサンゼルス中心部で31日に予定されていた年越しイベントも悪天候を理由に中止された。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/flash-floods-avalanches-possible-california-braces-multi-day-storm-system-2026-12-30/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/ffe48bea22cfd558ddaefb13eaa188ce"
+            },
+            {
+              "name": "米国立気象局（WPC）",
+              "url": "https://www.wpc.ncep.noaa.gov/discussions/nfdscc4.html"
+            }
+          ],
+          "publishedAt": "2026-12-31T05:06:00+09:00",
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Atmospheric_River_Begins_for_California_%28CIRA_2026-12-29%29.png",
+          "imageCredit": {
+            "author": "CSU/CIRA & NOAA（GOES-18）",
+            "license": "Public domain（米NOAA衛星観測）",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://satlib.cira.colostate.edu/weather_media/atmospheric-river-begins-for-california",
+            "caption": "2026年12月29日、カリフォルニアに接近する大気の川を捉えた衛星の水蒸気観測画像。無加工。"
+          }
+        },
+        {
+          "id": "2026-12-31-0704-04",
+          "title": "ブラジル最高裁判事がボルソナロ氏の減刑請求を却下　弁護側は不服申立てへ",
+          "summary": "ブラジル連邦最高裁のアレシャンドレ・デ・モラエス判事は30日、クーデター未遂などの罪で禁錮27年3カ月の判決を受けたボルソナロ元大統領の減刑請求を退けた。弁護側は、最高裁が合憲と認めた刑期算定に関する新法に基づき、禁錮22年への減刑を求めていた。\n\nモラエス氏は、法が想定する集団での行為とボルソナロ氏の指導的な役割は異なり、減刑要件を満たさないと判断した。弁護側は同日、同氏も新法の適用対象になると主張し、決定に対して不服申立てを行う方針を発表した。ボルソナロ氏は2022年の大統領選挙でルラ氏に敗れた後のクーデター未遂などを巡り、2025年に有罪判決を受けていた。",
+          "sources": [
+            {
+              "name": "Agência Brasil",
+              "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro"
+            },
+            {
+              "name": "UOL",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/30/defesa-bolsonaro-diz-que-vai-recorrer-decisao-que-descarta-dosimetria.ghtm"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/americas/brazils-supreme-court-justice-denies-request-lower-ex-president-bolsonaros-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-31T04:38:00+09:00",
+          "topics": [
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Jair_Bolsonaro_2022_%28cropped%29.jpg",
+          "imageCredit": {
+            "author": "Alan Santos / Palácio do Planalto",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_2022_(cropped).jpg",
+            "caption": "資料写真：2022年9月7日のボルソナロ氏（掲載元でトリミング・回転済み）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0640",
       "edition": "update",
@@ -7418,111 +7559,6 @@
       ]
     },
     {
-      "id": "2026-12-28-0702",
-      "edition": "update",
-      "title": "速報",
-      "publishedAt": "2026-12-28T07:02:50+09:00",
-      "markets": "",
-      "highlight": "セルビア大統領選、学生運動が擁立したサイチッチ氏が勝利宣言　得票率83.7%の予測",
-      "articles": [
-        {
-          "id": "2026-12-28-0702-01",
-          "title": "セルビア大統領選、学生運動が擁立したサイチッチ氏が勝利宣言　得票率83.7%の予測",
-          "summary": "セルビアで27日に行われた大統領選挙で、学生運動が擁立した化学者のラドミル・サイチッチ氏（65）が勝利を宣言しました。独立した選挙監視団体CRTAの集計に基づく予測で、同氏は83.7%を得票し、過半数に達する見通しです。CRTAによる投票率の推計は33.2%で、10月の議会選挙の69%を大きく下回りました。\n\n9月に辞任したブチッチ前大統領が率いるセルビア進歩党は今回の選挙をボイコットしました。学生運動が議会選挙に続いて大統領選でも勝利する見通しとなり、正式な開票結果と1月に予定される新政権の発足が注目されます。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/serbias-saicic-set-win-presidential-vote-pollster-2026-12-27/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
-            },
-            {
-              "name": "Radio Slobodna Evropa",
-              "url": "https://www.slobodnaevropa.org/a/predsednicki-izbori-srbija-glasanje-biralista/33927888.html?lbis=477867"
-            }
-          ],
-          "publishedAt": "2026-12-28T05:05:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg",
-          "imageCredit": {
-            "author": "Sholjash",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Radomir_Sai%C4%8Di%C4%87_RIK_1.12.2026.jpg",
-            "caption": "セルビア大統領選のサイチッチ候補（2026年12月1日、選挙管理委員会での資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0702-02",
-          "title": "アーセナル、クリスタル・パレスと1-1　鎌田大地が同点ゴールをアシスト",
-          "summary": "イングランド・プレミアリーグで27日、首位のアーセナルは敵地でクリスタル・パレスと1-1で引き分けました。71分にカイ・ハフェルツが先制しましたが、80分に鎌田大地のフリーキックをアクセル・ディサシが頭で合わせ、同点に追いつきました。\n\nアーセナルは勝ち点38となり、2位マンチェスター・シティとの差は4に縮まりました。クリスタル・パレスは勝ち点13で降格圏内ながら、リーグ戦4試合連続で負けなしとなりました。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sports/soccer/rashford-helps-fire-man-utd-out-drop-zone-joao-pedro-treble-lifts-chelsea-2026-12-27/"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report"
-            },
-            {
-              "name": "The Guardian",
-              "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live"
-            }
-          ],
-          "publishedAt": "2026-12-28T05:53:46+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Selhurst_Park_Stadium.jpg",
-          "imageCredit": {
-            "author": "Ashley Martin",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selhurst_Park_Stadium.jpg",
-            "caption": "試合会場のセルハースト・パーク（資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0702-03",
-          "title": "スーダン、駐エチオピア大使を召還　国境付近での戦闘を巡り緊張",
-          "summary": "スーダンのモヒエルディン・サレム外相は27日、エチオピアの首都アディスアベバに駐在する大使を協議のため召還すると明らかにしました。スーダン軍と準軍事組織「即応支援部隊（RSF）」の戦闘がエチオピア国境付近に及ぶ中、スーダンの軍主導政府はエチオピアがRSFを支援していると非難しています。エチオピア側はこの主張を否定しています。\n\nスーダンでは2023年4月に始まった内戦による住民の避難が続いています。国境の緊張を巡り、スーダン政府の要請で国連安全保障理事会が28日に緊急会合を開く予定です。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/africa/sudan-says-it-recalled-ambassador-ethiopias-addis-ababa-after-border-conflict-2026-12-27/"
-            },
-            {
-              "name": "The Sudan Times",
-              "url": "https://thesudantimes.com/sudan/saf-government-recalls-ambassador-ethiopia/"
-            }
-          ],
-          "publishedAt": "2026-12-28T04:38:18+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Embassy_Of_Republic_Of_Sudan_In_Ethiopia.jpg",
-          "imageCredit": {
-            "author": "Sajda Abdelrahim",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embassy_Of_Republic_Of_Sudan_In_Ethiopia.jpg",
-            "caption": "エチオピアのスーダン大使館（2026年11月撮影、資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7727,10 +7763,10 @@
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の資金調達や収益見通し、米国の金融引き締めが株式市場に影響しています。FRBが30日に公表した12月会合の議事要旨では、ほぼすべての参加者が追加利上げを想定し、物価上昇の持続やデータセンター投資による需要をリスクに挙げました。次回の政策決定会合は1月26〜27日です。",
-      "articleCount": 3,
+      "summary": "AI関連投資の資金調達や収益見通し、米国の金融引き締めが株式市場に影響しています。FRBが30日に公表した12月会合議事要旨では、ほぼすべての参加者が今後の追加利上げを想定していました。同日の米株式市場はS&P500が3営業日続落し、ダウ平均は493.43ドル安の4万9962.51ドルで取引を終了しました。次回FOMCは1月26〜27日です。",
+      "articleCount": 4,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T04:00:00+09:00"
+      "updatedAt": "2026-12-31T06:00:00+09:00"
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
