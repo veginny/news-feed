@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:45:00+09:00",
+  "updatedAt": "2026-12-30T11:06:47+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,140 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1106",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T11:06:47+09:00",
+      "markets": "",
+      "highlight": "大阪・生野区の住宅火災で男女2人の死亡確認　残る住人の安否を確認中",
+      "articles": [
+        {
+          "id": "2026-12-30-1106-01",
+          "title": "大阪・生野区の住宅火災で男女2人の死亡確認　残る住人の安否を確認中",
+          "summary": "大阪市生野区で30日に発生した住宅火災で、焼け跡から男女2人が見つかり、死亡が確認されました。大阪府警によると、出火した住宅には70代の夫婦と40代の女性が住んでいるとの情報があり、出火後に3人と連絡が取れていません。\n\n近隣の住宅にも火が燃え広がり、市消防局によると約500平方メートルが焼けました。煙を吸った近くの3歳の男児も病院へ搬送されましたが、意識はあるということです。警察は亡くなった2人の身元と、安否が分からない住人の確認を進めています。",
+          "sources": [
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15452786.html"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15451806.html"
+            },
+            {
+              "name": "読売新聞（ライブドア掲載）",
+              "url": "https://news.livedoor.com/article/detail/33185179/"
+            }
+          ],
+          "publishedAt": "2026-12-30T09:21:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2026-12-30-1106-02",
+          "title": "Samsung、CES 2027でゲーミングモニター6機種を公開へ　49型OLEDは最大720Hz",
+          "summary": "Samsung Electronicsは30日、米ラスベガスで1月4日（現地時間）に開く発表会で、2027年型Odysseyゲーミングモニター6機種を披露すると発表しました。49型Odyssey OLED G9は5120×1440の解像度で360Hz、2560×720に切り替えると最大720Hzでの表示に対応します。57型Odyssey Neo G9は7680×2160・240Hzに加えて3840×1080・最大360Hzのモードを備えます。\n\n32型OLED G8は解像度とリフレッシュレートの3つの組み合わせを選択でき、45型OLED G9の2機種ではRazerと協業しました。42型の湾曲OLED G7を含む各モデルの詳細や発売予定は今後明らかになります。",
+          "sources": [
+            {
+              "name": "Samsung Newsroom",
+              "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-ces-2027%EC%84%9C-%EC%B0%A8%EC%84%B8%EB%8C%80-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%AA%A8%EB%8B%88%ED%84%B0-%EC%8B%A0%EC%A0%9C"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/471.htm"
+            },
+            {
+              "name": "Global Economic",
+              "url": "https://m.g-enews.com/article/Economy/2026/12/20261230082951262b90aa72290_1"
+            }
+          ],
+          "publishedAt": "2026-12-30T08:46:00+09:00",
+          "topics": [
+            "tech",
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://img.kr.news.samsung.com/kr/wp-content/uploads/2026/12/29182338/1-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-TV-%EB%AA%A8%EB%8B%88%ED%84%B0-CES-2027-%EC%B0%A8%EC%84%B8%EB%8C%80-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4-%EC%8B%A0%EC%A0%9C%ED%92%88-DL.jpg",
+          "imageCredit": {
+            "author": "Samsung Electronics",
+            "license": "公式ニュースルーム提供素材・改変なしで利用可",
+            "sourceUrl": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-ces-2027%EC%84%9C-%EC%B0%A8%EC%84%B8%EB%8C%80-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%AA%A8%EB%8B%88%ED%84%B0-%EC%8B%A0%EC%A0%9C",
+            "licenseUrl": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EB%89%B4%EC%8A%A4%EB%A3%B8-%EC%BD%98%ED%85%90%EC%B8%A0-%EC%9D%B4%EC%9A%A9%EC%97%90-%EB%8C%80%ED%95%9C-%EC%95%88%EB%82%B4",
+            "caption": "Samsungが公開した57型Odyssey Neo G9（公式製品画像・改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-1106-03",
+          "title": "JR西日本、広島・山口の在来線6路線で運転再開　システム障害で一時見合わせ",
+          "summary": "JR西日本は30日朝、運行管理システムのトラブルで広島県と山口県の在来線6路線の一部区間で運転を見合わせました。山陽線、呉線、可部線、岩徳線、宇部線、山陰線が対象となりました。\n\nシステムが復旧したため、午前8時45分から順次運転を再開しました。年末の帰省時期に重なり、一部の列車に遅れや運休が出ています。JR西日本は最新の運行状況をウェブサイトなどで案内しています。",
+          "sources": [
+            {
+              "name": "JR西日本",
+              "url": "https://dsosc.jriss.jp/signage/traffic.php?area=h_shinkansen&lang=ja"
+            },
+            {
+              "name": "NHK",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99379"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1180836"
+            }
+          ],
+          "publishedAt": "2026-12-30T08:50:00+09:00",
+          "topics": [
+            "mobility",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/JRW_Series227-0_A48.jpg",
+          "imageCredit": {
+            "author": "MaedaAkihiko",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRW_Series227-0_A48.jpg",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "caption": "資料写真：山陽本線を走るJR西日本227系電車（2025年11月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-1106-04",
+          "title": "アジア株、半導体関連が軟調　大納会の日経平均も朝方下落",
+          "summary": "30日午前のアジア株式市場では、前日の米国株の下落を受け、半導体を中心に売りが出ました。ロイターが日本時間10時半ごろに報じた時点で、日本を除くMSCIアジア太平洋株指数は0.55％安、日経平均株価は0.23％安、韓国の総合株価指数は1.3％安でした。GoogleのAIモデルをめぐる情報流出や米国の対中半導体規制の動きが投資家の警戒材料となっています。\n\n外国為替市場ではドルが1ドル＝162円67銭付近で推移しました。米連邦準備制度理事会（FRB）の12月会合の議事要旨公表を控え、米国の金利見通しにも関心が集まっています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://en.yna.co.kr/view/AEN20261230001551320"
+            },
+            {
+              "name": "共同通信",
+              "url": "https://www.47news.jp/15452242.html"
+            }
+          ],
+          "publishedAt": "2026-12-30T10:30:00+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Outside_Tokyo_Stock_Exchange_%2859463%29.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
+            "caption": "資料写真：東京証券取引所（2025年12月、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1045",
       "edition": "update",
@@ -6492,85 +6626,6 @@
           ],
           "storyId": "japan-yearend-snow-2026",
           "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-1100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T11:00:15+09:00",
-      "markets": "",
-      "highlight": "北海道岩内町の新聞販売店兼住宅で火災　5人と連絡取れず、周辺にも延焼",
-      "articles": [
-        {
-          "id": "2026-12-27-1100-01",
-          "title": "北海道岩内町の新聞販売店兼住宅で火災　5人と連絡取れず、周辺にも延焼",
-          "summary": "27日未明、北海道岩内町万代の新聞販売店兼住宅で火災が起きました。消防によると、建物内にいたとみられる6人のうち50代の男性1人が救助されて病院に運ばれ、残る5人とは連絡が取れていません。\n\n火元を含む5棟が全焼し、別の1棟にも燃え移りました。火は出火から約8時間後にほぼ消し止められ、警察と消防が安否確認と現場の調査を進めています。",
-          "publishedAt": "2026-12-27T09:39:00+09:00",
-          "sources": [
-            {
-              "name": "47NEWS（共同通信）",
-              "url": "https://www.47news.jp/15441075.html"
-            },
-            {
-              "name": "北海道放送（TBS NEWS DIG）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3186757?display=1"
-            }
-          ],
-          "topics": [
-            "society",
-            "disaster"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-27-1100-02",
-          "title": "中国・吉利の通信衛星12機が軌道投入に成功　年内最後の海上打ち上げ",
-          "summary": "中国は27日、山東省沖から吉利汽車グループの低軌道通信衛星12機を打ち上げ、予定の軌道への投入に成功しました。中国中央テレビの報道によると、衛星は日本時間の同日午前9時51分に打ち上げられました。\n\n今回の衛星は吉利による衛星通信網の第7グループで、自動運転や車両間通信の実証などに活用される予定です。海洋観測用の機器も搭載しています。今回の発射は、山東省海陽の宇宙港にとって2026年最後の海上打ち上げとなりました。",
-          "publishedAt": "2026-12-27T10:24:09+09:00",
-          "sources": [
-            {
-              "name": "IT之家（中国中央テレビなど）",
-              "url": "https://www.ithome.com/1/048/020.htm"
-            },
-            {
-              "name": "The Space Devs",
-              "url": "https://ll.thespacedevs.com/2.3.0/launches/fa12ae06-9a43-447b-836b-977e5a3fdc97/"
-            }
-          ],
-          "topics": [
-            "space"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-27-1100-03",
-          "title": "NBA、ペイサーズがジャズに118-114で勝利　シアカムが20得点・8アシスト",
-          "summary": "NBAのインディアナ・ペイサーズは日本時間27日、敵地でユタ・ジャズに118-114で勝利しました。パスカル・シアカムが20得点、5リバウンド、8アシストを記録しました。\n\nペイサーズは第4クオーターに18点のリードを奪いましたが、ジャズの追い上げで終盤に1点差まで詰め寄られました。フリースローなどで逃げ切り、今回の遠征の成績を3勝1敗としました。",
-          "publishedAt": "2026-12-27T10:10:49+09:00",
-          "sources": [
-            {
-              "name": "NBA・ペイサーズ公式",
-              "url": "https://www.nba.com/pacers/news/game-rewind-pacers-118-jazz-114"
-            },
-            {
-              "name": "ロイター（Field Level Media）",
-              "url": "https://www.reuters.com/sports/basketball/furious-4th-quarter-jazz-rally-comes-up-just-short-pacers-prevail--flm-2026-12-27/"
-            }
-          ],
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/1_pascal_siakam_2025_%28cropped%29.jpg",
-          "imageCredit": {
-            "author": "Chensiyuan",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1_pascal_siakam_2025_(cropped).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "パスカル・シアカム（2025年の資料写真、トリミング版）"
-          }
         }
       ]
     },
