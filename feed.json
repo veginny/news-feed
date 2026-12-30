@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:00:41+09:00",
+  "updatedAt": "2026-12-30T18:03:39+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,108 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1803",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T18:03:39+09:00",
+      "markets": "",
+      "highlight": "アリババ、画像生成・編集AI「Qwen-Image-3.5」発表　透明背景にも対応",
+      "articles": [
+        {
+          "id": "2026-12-30-1803-01",
+          "title": "アリババ、画像生成・編集AI「Qwen-Image-3.5」発表　透明背景にも対応",
+          "summary": "中国のアリババは30日、画像生成と編集を一体化した新モデル「Qwen-Image-3.5」を発表しました。公式のモデル説明によると、テキストや画像からの生成に対応し、最大10枚の参考画像を1回の入力に使用できます。\n\n100回を超える連続編集で変更対象以外の画素を維持できるとしており、透明背景を持つRGBA形式の画像も直接生成できます。数十言語の文字描画にも対応し、商品画像や広告などでの活用を想定しています。公式AIプラットフォームではAPIの提供も開始しています。",
+          "publishedAt": "2026-12-30T17:04:43+09:00",
+          "topics": [
+            "ai",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Qwen AI（公式）",
+              "url": "https://www.qianwenai.com/models/qwen-image-3.5"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/815.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Alibaba_Binjiang_Park.jpg",
+          "imageCredit": {
+            "author": "Danielinblue（建築設計：HASSELL）",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alibaba_Binjiang_Park.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "杭州のアリババ施設（2014年撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1803-02",
+          "title": "SKハイニックス、ASMLから65.3億ユーロの露光装置を購入へ　2028年までに導入",
+          "summary": "韓国のSKハイニックスは30日、オランダの半導体製造装置メーカーASMLから深紫外線（DUV）露光装置を購入する計画を開示しました。契約額は65億3000万ユーロで、設置や改造費用も含みます。2025年末時点のSKハイニックスの総資産の約5.3%に相当します。\n\n同社は中長期のメモリー半導体需要に対応するため、2028年末までに段階的に装置を導入する方針です。今年3月にもASMLから約12兆ウォン規模の極端紫外線（EUV）露光装置を購入する計画を公表していました。",
+          "publishedAt": "2026-12-30T17:03:00+09:00",
+          "topics": [
+            "semiconductors"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261230154200003"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
+            },
+            {
+              "name": "データ投資ニュース",
+              "url": "https://www.datatooza.com/article/20261230170314124052ef3dd964_80"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ASML_headquarters_Veldhoven.jpg",
+          "imageCredit": {
+            "author": "A ansems",
+            "license": "Public domain",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
+            "caption": "オランダ・フェルトホーフェンのASML本社（2008年撮影、資料写真）"
+          }
+        },
+        {
+          "id": "2026-12-30-1803-03",
+          "title": "『NARAKA: BLADEPOINT』、Epic Games版の提供終了　Steamなどへの移行は継続",
+          "summary": "NetEaseのオンラインゲーム『NARAKA: BLADEPOINT（永劫無間）』は30日、Epic Games Store版の提供を終了しました。同ストアでは7月から新規購入とダウンロードが停止されており、この日をもってEpic版の利用も終了します。\n\n運営元によれば、プレイヤーは中国国内版の場合はNetEaseの公式アカウント、中国国外版の場合はSteamへゲームの進行状況とデータを移行できます。提供終了後も専用の移行登録ページは引き続き利用できると案内しています。",
+          "publishedAt": "2026-12-30T17:59:03+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/875.htm"
+            },
+            {
+              "name": "NARAKA 公式",
+              "url": "https://www.yjwujian.cn/news/update/20260626/33456_1305739.html"
+            },
+            {
+              "name": "Epic Games（公式）",
+              "url": "https://www.epicgames.com/help/c-32735058/c-41306195/a11209888?lang=zh-CN"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/NetEase_Beijing_Office_%2820210417110011%29.jpg",
+          "imageCredit": {
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NetEase_Beijing_Office_(20210417110011).jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "北京のNetEaseオフィス（2022年撮影、資料写真）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1700",
       "edition": "update",
@@ -7051,126 +7153,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_Rafic_Hariri_Intl_Airport_(11264225256).jpg",
             "caption": "ベイルート国際空港の資料写真（2013年撮影）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-1800",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T18:00:06+09:00",
-      "markets": "",
-      "highlight": "『グランブルーファンタジー』に新キャラ「マプラ」　1月に『シャーマンキング』コラボ開催へ",
-      "articles": [
-        {
-          "id": "2026-12-27-1800-01",
-          "title": "『グランブルーファンタジー』に新キャラ「マプラ」　1月に『シャーマンキング』コラボ開催へ",
-          "summary": "Cygamesは27日の「グラブルフェス2026」2日目の生放送で、『グランブルーファンタジー』の新たなリミテッドキャラクター「マプラ」を28日に実装すると発表しました。声優は内山昂輝さんで、大橋彩香さんが演じる新キャラクター「ミアミント」のイラストも公開しました。\n\nまた、TVアニメ『SHAMAN KING』とのコラボイベントを2027年1月15日から28日まで開催する予定です。麻倉葉と恐山アンナがプレイアブルキャラクターとして登場し、梅宮竜之介とファウストVIII世の召喚石も用意されます。",
-          "publishedAt": "2026-12-27T17:37:45+09:00",
-          "sources": [
-            {
-              "name": "電ファミニコゲーマー",
-              "url": "https://news.denfaminicogamer.jp/news/261227e"
-            },
-            {
-              "name": "GameWith",
-              "url": "https://xn--bck3aza1a2if6kra4ee0hf.gamewith.jp/article/show/596899"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-1705",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T17:05:05+09:00",
-      "markets": "",
-      "highlight": "有馬記念、クロワデュノールが優勝　C・デムーロ騎手は2連覇",
-      "articles": [
-        {
-          "id": "2026-12-27-1705-01",
-          "title": "有馬記念、クロワデュノールが優勝　C・デムーロ騎手は2連覇",
-          "summary": "中央競馬の第71回有馬記念（G1）が27日、中山競馬場の芝2500メートルで行われ、クリスチャン・デムーロ騎手が騎乗するクロワデュノールが優勝しました。最後の直線で抜け出し、G1で通算5勝目を挙げました。\n\n昨年の日本ダービーを制した同馬は今年の大阪杯と天皇賞（春）にも勝利しています。2着はバステール、3着はダノンデサイルで、デムーロ騎手は昨年のミュージアムマイルに続く有馬記念連覇となりました。",
-          "publishedAt": "2026-12-27T15:45:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179718"
-            },
-            {
-              "name": "netkeiba（スポニチ）",
-              "url": "https://news.netkeiba.com/?no=353699&pid=news_view"
-            },
-            {
-              "name": "47NEWS（共同通信）",
-              "url": "https://www.47news.jp/15442131.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Cristian_Demuro_2025_at_Tokyo_Racecourse.jpg",
-          "imageCredit": {
-            "author": "nakashi",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristian_Demuro_2025_at_Tokyo_Racecourse.jpg",
-            "caption": "クリスチャン・デムーロ騎手（2025年、東京競馬場での資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-1705-02",
-          "title": "全日本フィギュア、紀平・西山組がアイスダンス初優勝　紀平は女子初の2種目制覇",
-          "summary": "フィギュアスケート全日本選手権のアイスダンスで27日、紀平梨花・西山真瑚組が合計172.59点を記録して初優勝しました。結成2季目の2人は26日のリズムダンスで首位に立ち、27日のフリーダンスでも102.96点を挙げました。\n\n女子シングルで全日本2連覇の経験がある紀平は、女子選手として初めてシングルとアイスダンスの両種目で全日本の頂点に立ちました。2位は吉田唄菜・森田真沙也組、3位は櫛田育良・島田高志郎組で、本田真凜・宇野昌磨組は4位でした。",
-          "publishedAt": "2026-12-27T15:39:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "47NEWS（共同通信）",
-              "url": "https://www.47news.jp/15442183.html"
-            },
-            {
-              "name": "THE DIGEST",
-              "url": "https://thedigestweb.com/topics_detail13/id=124514"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Rika_KIHIRA-GPFrance_2018-Ladies_FS-IMG_0561.jpeg",
-          "imageCredit": {
-            "author": "Rama",
-            "license": "CC BY-SA 3.0 France",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rika_KIHIRA-GPFrance_2018-Ladies_FS-IMG_0561.jpeg",
-            "caption": "女子シングル時代の紀平梨花選手（2018年フランス杯の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-1705-03",
-          "title": "宮城・柴田町の給食で22人食中毒　ノロウイルス検出、施設を2日間営業停止",
-          "summary": "宮城県は27日、柴田町の事業所の給食施設で食事をした30代から90代の男女22人がノロウイルスによる食中毒を発症したと発表しました。23日の昼食後に嘔吐や下痢などの症状を訴え、患者や調理従事者の便からノロウイルスが検出されました。\n\n仙南保健所はシダックスフードサービスが調理を受託する給食施設を27日から2日間の営業停止処分としました。重症者はおらず、全員が快方に向かっているということです。県は十分な加熱や調理器具の洗浄・消毒を徹底するよう呼びかけています。",
-          "publishedAt": "2026-12-27T16:09:00+09:00",
-          "topics": [
-            "health"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "FNNプライムオンライン",
-              "url": "https://www.fnn.jp/articles/-/1179722"
-            },
-            {
-              "name": "河北新報",
-              "url": "https://kahoku.news/articles/JY77X2N47GKHN.html"
-            }
-          ]
         }
       ]
     },
