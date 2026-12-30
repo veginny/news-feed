@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:50:00+09:00",
+  "updatedAt": "2026-12-30T19:01:09+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,142 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1901",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T19:01:09+09:00",
+      "markets": "",
+      "highlight": "JR北海道、暴風雪予報で年末年始に計画運休　札幌圏は通常の6割程度に",
+      "articles": [
+        {
+          "id": "2026-12-30-1901-01",
+          "title": "JR北海道、暴風雪予報で年末年始に計画運休　札幌圏は通常の6割程度に",
+          "summary": "JR北海道は30日、発達する低気圧による暴風雪が予想されるため、31日から1月2日まで各地の列車を計画運休すると発表しました。札幌圏の快速エアポートや普通列車は通常の約6割の運行本数に減らし、元日は最終列車の時刻を繰り上げます。\n\n旭川、釧路、函館、稚内方面の特急でも複数の運休が決まりました。元日の札幌発新千歳空港行きの最終列車は21時49分とする計画です。気象庁は北海道宗谷地方などで31日から元日にかけて暴風雪を予想しています。",
+          "publishedAt": "2026-12-30T17:00:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "sources": [
+            {
+              "name": "JR北海道",
+              "url": "https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20261230_KO_snow.pdf"
+            },
+            {
+              "name": "気象庁",
+              "url": "https://www.data.jma.go.jp/multi/yoho/yoho_detail.html?code=011000&lang=jp"
+            }
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/JR_Hokkaido_721_series_EMU_006.JPG",
+          "imageCredit": {
+            "author": "Tennen-Gas",
+            "license": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_Hokkaido_721_series_EMU_006.JPG",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "資料写真：雪の中を走るJR北海道の快速エアポート（2009年1月26日、改変なし）"
+          },
+          "storyId": "japan-yearend-snow-2026"
+        },
+        {
+          "id": "2026-12-30-1901-02",
+          "title": "スペインの12月消費者物価、前年比3.5%上昇　燃料価格低下で伸び鈍化",
+          "summary": "スペイン国立統計局が30日に公表した12月の消費者物価指数（CPI）速報値は前年同月比3.5%上昇し、11月の4.0%から伸びが縮小しました。自動車用燃料などの価格低下が主な要因で、前月比では0.2%下落しました。\n\nエネルギーと未加工食品を除くコア指数は前年比2.6%上昇で、11月と同じでした。EU統一基準のHICPは前年比3.4%上昇となり、前月の4.1%を下回りました。欧州中央銀行が今月利上げしたなか、ユーロ圏の今後の物価動向が注目されます。",
+          "publishedAt": "2026-12-30T17:00:00+09:00",
+          "topics": [
+            "rates_fx",
+            "energy"
+          ],
+          "sources": [
+            {
+              "name": "スペイン国立統計局",
+              "url": "https://www.ine.es/dyngs/Prensa/adIPC1226.htm"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/economy/global/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices-8b856d5b"
+            },
+            {
+              "name": "トレーダーズ・ウェブFX",
+              "url": "https://www.traderswebfx.jp/news/article/1248517"
+            }
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Spain_Gas_Station.jpg",
+          "imageCredit": {
+            "author": "DgOlsen",
+            "license": "CC BY 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spain_Gas_Station.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "caption": "資料写真：スペインの給油所（2024年4月7日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-1901-03",
+          "title": "中国の北京・上海当局、食品配達大手3社に是正要求　加盟店の自主性を保護",
+          "summary": "中国の北京市と上海市の市場監督管理当局は30日、美団、淘宝閃購、京東外売の食品配達大手3社を29日に呼び出し、加盟店への不当な経営上の制約を改めるよう求めたことを公表しました。これに先立ち、美団と淘宝閃購の関連会社は電子商取引法違反でそれぞれ200万元の罰金を科されました。\n\n3社は価格設定や販促活動への参加を加盟店自身が決められるようにすることなど、12項目の対策を実施すると約束しました。店舗の許可を得ずに売上高などの営業データを第三者に開示しないことや、手数料の透明性を高めることも含まれます。当局は今後、両市の連携を強化し是正状況を監督する方針です。",
+          "publishedAt": "2026-12-30T17:19:59+09:00",
+          "topics": [
+            "software",
+            "china",
+            "society"
+          ],
+          "sources": [
+            {
+              "name": "界面新聞",
+              "url": "https://www.jiemian.com/article/15505891.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/824.htm"
+            },
+            {
+              "name": "IT之家（処分の詳細）",
+              "url": "https://www.ithome.com/1/049/812.htm"
+            }
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Two_Meituan_and_Eleme_food_delivery_workers_in_Yanji_20240428161440.jpg",
+          "imageCredit": {
+            "author": "TurnOnTheNight",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Two_Meituan_and_Eleme_food_delivery_workers_in_Yanji_20240428161440.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：中国・延吉の美団と餓了麼の配達員（2024年4月28日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-1901-04",
+          "title": "英国の12月住宅価格、前年同月比0.1%下落　2024年1月以来のマイナス",
+          "summary": "英国の住宅金融機関ネーションワイドが30日に発表した12月の住宅価格指数は前年同月比0.1%下落し、2024年1月以来のマイナスとなりました。季節調整済み前月比では0.4%下がり、平均住宅価格は27万693ポンドでした。\n\n中東情勢に伴うエネルギー価格上昇や金利上昇が住宅ローンの負担を増やし、家計の購入意欲に影響しています。2026年第4四半期の住宅価格はイングランド北部で前年同期比5.4%上昇した一方、ロンドンでは1.2%下落しました。同社は2027年の住宅価格が1%程度上昇すると予測しています。",
+          "publishedAt": "2026-12-30T16:00:00+09:00",
+          "topics": [
+            "real_estate",
+            "rates_fx"
+          ],
+          "sources": [
+            {
+              "name": "ネーションワイド",
+              "url": "https://www.nationwide.co.uk/media/hpi/reports/annual-house-price-growth-grinds-to-a-halt-in-2026"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/uk/uk-house-prices-fell-annual-terms-during-december-nationwide-says-2026-12-30/"
+            }
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Terraced_houses_on_Halton_Street_-_geograph.org.uk_-_8430578.jpg",
+          "imageCredit": {
+            "author": "Graham Hogg",
+            "license": "CC BY-SA 2.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terraced_houses_on_Halton_Street_-_geograph.org.uk_-_8430578.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "caption": "資料写真：英国グレーター・マンチェスターの連棟住宅（2026年10月15日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1850",
       "edition": "update",
@@ -7434,6 +7570,13 @@
   ],
   "stories": [
     {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "年末年始は低気圧の発達や強い冬型の気圧配置により、北日本から西日本の日本海側で大雪や強風のおそれがあります。JR北海道は30日、31日から1月2日まで各地の特急列車を計画運休し、札幌圏の運行本数を通常の約6割に減らすと発表しました。元日は最終列車の時刻も繰り上げます。",
+      "updatedAt": "2026-12-30T17:00:00+09:00",
+      "articleCount": 4
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI関連株の先行きと米国の金利を巡る動きで、株式市場が大きく動いている。18日の米国株はダウ平均が600.84ドル高で3日続伸し、S&P500とナスダックの3営業日の上昇率は2025年4月下旬以来の大きさになった。18日の日経平均は前日比716円39銭高の6万0482円35銭で終わり、終値で6万円台を回復した。",
@@ -7470,13 +7613,6 @@
       },
       "articleCount": 5,
       "updatedAt": "2026-12-30T03:49:00+09:00"
-    },
-    {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末年始は低気圧の発達と強い冬型の気圧配置により、北日本から西日本の日本海側を中心に大雪や強風のおそれがあります。気象庁は1月3日頃から5日間の降雪量が10年に1度程度となる可能性を指摘し、国土交通省とともにUターン時の道路・公共交通への影響に注意を呼びかけています。",
-      "updatedAt": "2026-12-28T14:30:00+09:00",
-      "articleCount": 3
     },
     {
       "id": "gsdf-matsumoto-private-training",
