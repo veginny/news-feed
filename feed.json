@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:45:00+09:00",
+  "updatedAt": "2026-12-30T21:00:10+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,144 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-2100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T21:00:10+09:00",
+      "markets": "",
+      "highlight": "ByteDance、動画生成AI「Seedance」の年換算収益45億ドル報道を否定",
+      "articles": [
+        {
+          "id": "2026-12-30-2100-01",
+          "title": "ByteDance、動画生成AI「Seedance」の年換算収益45億ドル報道を否定",
+          "summary": "中国のByteDanceは30日、動画生成AI「Seedance」の年換算経常収益（ARR）が45億ドル近くに達したとする報道について、実際の数値とは大きく異なると否定しました。中国の経済メディア「晚点 LatePost」は、2026年後半にARRが一時その水準に達した後、減少したと報じていました。\n\nByteDanceはまた、最近調達した中国製の計算資源をSeedanceの推論には使っておらず、主に旧世代の半導体を活用していると説明しました。同社は12月16日のイベントでも、以前に検索・推薦向けに設計した半導体を動画生成に再活用していることを明らかにしています。今回の回答では実際のSeedanceのARRは示されませんでした。",
+          "publishedAt": "2026-12-30T19:31:00+09:00",
+          "topics": [
+            "ai",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "第一財経",
+              "url": "https://www.yicai.com/brief/103514028.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/001.htm"
+            },
+            {
+              "name": "AASTOCKS",
+              "url": "https://www.aastocks.com/en/(Z('ontesting='zzzzz%600784983948%60'))/mobile/News.aspx?NewsID=NOW.1561565&NewsSource=HK6&NewsType="
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/In%C2%B7Do_Mansion_%2820220411152216%29.jpg",
+          "imageCredit": {
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:In%C2%B7Do_Mansion_%2820220411152216%29.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：北京のByteDance旧本社ビル（2022年4月11日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2100-02",
+          "title": "東北新幹線、異音で一時運転見合わせ　45本が遅れ約2万6000人に影響",
+          "summary": "30日、東北新幹線の仙台発東京行き「やまびこ146号」が白石蔵王―福島間で異音を確認し、停車しました。JR東日本は東京―盛岡間の上下線で運転を一時見合わせ、車両の点検を行いました。\n\n点検では異常が確認されず、午後5時5分に全線で運転を再開しました。JR東日本によると、45本の列車が最大75分遅れ、帰省客など約2万6000人に影響が出ました。同社は異音の原因を調べています。",
+          "publishedAt": "2026-12-30T19:01:00+09:00",
+          "topics": [
+            "mobility",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://kumanichi.com/articles/2074388"
+            },
+            {
+              "name": "テレビ朝日（KAB）",
+              "url": "https://www.kab.co.jp/news/article/17173405"
+            },
+            {
+              "name": "福島テレビ（FNN）",
+              "url": "https://www.fnn.jp/articles/-/1180994"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Series-E5-U6_Yamabiko-Tsubasa-124.jpg",
+          "imageCredit": {
+            "author": "MaedaAkihiko",
+            "license": "CC0 1.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Series-E5-U6_Yamabiko-Tsubasa-124.jpg",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "caption": "資料写真：大宮駅に進入する東北新幹線「やまびこ124号」（2025年5月7日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2100-03",
+          "title": "ユーロ圏の企業向け銀行融資、11月の新規貸出増加　M3の伸びは2.9%に鈍化",
+          "summary": "欧州中央銀行（ECB）が30日公表した11月の金融統計によると、ユーロ圏の非金融企業向け融資残高は前年同月比4.8%増と、10月の4.5%増から伸びが加速しました。ウォール・ストリート・ジャーナルによれば、企業向けの新規貸出額は10月の170億ユーロから310億ユーロに増えました。\n\n一方、家計向け融資残高は前年比3.0%増と、前月の3.1%増から小幅に減速しました。現金や預金などを含む広義のマネーサプライ（M3）の伸び率も3.6%から2.9%に低下しました。ECBがインフレ抑制のため利上げを進めるなか、企業向けと家計向けの融資で異なる動きが見られます。",
+          "publishedAt": "2026-12-30T19:06:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "欧州中央銀行（ECB）",
+              "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html"
+            },
+            {
+              "name": "ウォール・ストリート・ジャーナル",
+              "url": "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/EZB-Geb%C3%A4ude_in_Frankfurt_%28Main%29.jpg",
+          "imageCredit": {
+            "author": "Sfintu1（画像補正：Dontworry）",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:EZB-Geb%C3%A4ude_in_Frankfurt_%28Main%29.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：フランクフルトの欧州中央銀行本部（2015年6月14日、掲載画像に追加の改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2100-04",
+          "title": "JR東日本、年始の強風・大雪で新幹線5路線に運休や遅れの可能性",
+          "summary": "JR東日本は30日、年始の強風や大雪の予報を受け、1月1日から2日にかけて東北、上越、北陸、山形、秋田の各新幹線で遅れや運休が発生する可能性があると明らかにしました。各路線で昼ごろから終日にかけて影響が出るおそれがあります。\n\n奥羽本線や磐越西線など在来線についても運行への影響が見込まれています。気象庁は、日本付近で強い冬型の気圧配置となり、三が日には北日本から西日本にかけて大雪や暴風となるおそれがあるとしています。年始の帰省先からの移動に際しては、最新の気象情報や運行情報の確認が必要です。",
+          "publishedAt": "2026-12-30T18:46:00+09:00",
+          "topics": [
+            "disaster",
+            "mobility"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "TBS",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3190814?display=1"
+            },
+            {
+              "name": "JR東日本（東北エリア）",
+              "url": "https://traininfo.jreast.co.jp/train_info/tohoku.aspx?wptouch_preview_theme=enabled"
+            },
+            {
+              "name": "共同通信（埼玉新聞）",
+              "url": "https://www.saitama-np.co.jp/index.php/articles/230034"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/E5_series_U34_train_set_at_Shin-Hakodate-Hokuto_20260120.jpg",
+          "imageCredit": {
+            "author": "掬茶",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:E5_series_U34_train_set_at_Shin-Hakodate-Hokuto_20260120.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：冬の新函館北斗駅に到着した「はやて93号」（2026年1月18日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-2045",
       "edition": "update",
@@ -1433,20 +1571,20 @@
       "articles": [
         {
           "id": "2026-12-30-1106-01",
-          "title": "大阪・生野区の住宅火災で男女2人の死亡確認　残る住人の安否を確認中",
-          "summary": "大阪市生野区で30日に発生した住宅火災で、焼け跡から男女2人が見つかり、死亡が確認されました。大阪府警によると、出火した住宅には70代の夫婦と40代の女性が住んでいるとの情報があり、出火後に3人と連絡が取れていません。\n\n近隣の住宅にも火が燃え広がり、市消防局によると約500平方メートルが焼けました。煙を吸った近くの3歳の男児も病院へ搬送されましたが、意識はあるということです。警察は亡くなった2人の身元と、安否が分からない住人の確認を進めています。",
+          "title": "大阪・生野区の住宅火災で男女2人死亡　もう1人の住人は無事と判明",
+          "summary": "大阪市生野区で30日未明に起きた住宅火災で、火元の住宅から搬送された男女2人の死亡が確認されました。大阪府警は亡くなった2人がこの家に住む70代の夫婦とみて、身元を確認しています。\n\n安否が分からなかった40代の女性は、出火時に外出していたため無事でした。住宅8棟、約500平方メートルが焼け、近所の3歳の男児が煙を吸って病院へ搬送されましたが軽症でした。警察と消防は出火原因を調べています。",
           "sources": [
             {
               "name": "共同通信",
               "url": "https://www.47news.jp/15452786.html"
             },
             {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15451806.html"
+              "name": "共同通信（チバテレ）",
+              "url": "https://www.chiba-tv.com/plus/detail/2026122370640"
             },
             {
-              "name": "読売新聞（ライブドア掲載）",
-              "url": "https://news.livedoor.com/article/detail/33185179/"
+              "name": "テレビ朝日系（KFB）",
+              "url": "https://www.kfb.co.jp/news/article/17173490"
             }
           ],
           "publishedAt": "2026-12-30T09:21:00+09:00",
@@ -7555,9 +7693,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末年始は低気圧の発達や強い冬型の気圧配置により、北日本から西日本の日本海側で大雪や強風のおそれがあります。JR北海道は30日、31日から1月2日まで各地の特急列車を計画運休し、札幌圏の運行本数を通常の約6割に減らすと発表しました。元日は最終列車の時刻も繰り上げます。",
-      "updatedAt": "2026-12-30T17:00:00+09:00",
-      "articleCount": 3
+      "summary": "年末年始は低気圧の発達や強い冬型の気圧配置により、北日本から西日本の日本海側で大雪や強風のおそれがあります。JR北海道は31日から1月2日まで特急などを計画運休し、札幌圏の運行本数を通常の約6割に減らします。JR東日本は新年1～2日に東北、上越、北陸、山形、秋田の各新幹線で遅延や運休が生じる可能性があると発表しました。",
+      "updatedAt": "2026-12-30T18:46:00+09:00",
+      "articleCount": 4
     },
     {
       "id": "markets-ai-funding-fed-hikes",
