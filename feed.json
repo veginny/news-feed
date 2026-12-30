@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T05:05:12+09:00",
+  "updatedAt": "2026-12-31T06:40:15+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,43 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0640",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T06:40:00+09:00",
+      "markets": "30日のNY外為市場は、FOMC議事要旨を受けてドルが堅調で、ドル円はNY午後4時に162円37〜42銭、ドル指数は106.92（ロイター）。",
+      "highlight": "ロシアとウクライナ、年末年始の停戦を前に攻撃の応酬　クルスク州で15人死亡",
+      "articles": [
+        {
+          "title": "ロシアとウクライナ、年末年始の停戦を前に攻撃の応酬　クルスク州で15人死亡",
+          "summary": "ロシアのヒンシュテイン・クルスク州知事は30日、同州南西部の町リゴフがウクライナの攻撃を受け、少なくとも15人が死亡、40人がけがをしたと発表しました。モスクワ・タイムズによると、食料品店や警察署が被害を受け、州内では約3万5000人が停電しています。ウクライナ側では同じ30日、ロシアがミサイルと無人機による波状攻撃を行い、首都キーウなど各地で停電が起き、キーウで少なくとも1人が死亡しました。\n\n両国は米国の仲介で、年末年始と1月7日の正教のクリスマスにそれぞれ48時間の停戦を行うことで合意しています。30日には大規模な捕虜交換の第3段階として350人ずつが交換され、ウクライナの和平交渉担当のアルハミア氏は、1月上旬に500人ずつを交換することで合意したと明らかにしました。ロシアのウシャコフ大統領補佐官は、早ければ1月にもアブダビで新たな和平協議を開くよう米側が調整していると述べています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344793"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344788"
+            },
+            {
+              "name": "The Moscow Times",
+              "url": "https://www.themoscowtimes.com/2026/12/30/at-least-15-killed-in-ukrainian-strike-on-kursk-region-a812641"
+            }
+          ],
+          "publishedAt": "2026-12-31T03:23:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "ukraine-yearend-ceasefire-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg",
+          "id": "2026-12-31-0640-01"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0505",
       "edition": "update",
@@ -7486,78 +7523,6 @@
       ]
     },
     {
-      "id": "2026-12-28-0606",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T06:06:25+09:00",
-      "markets": "",
-      "highlight": "仏Mistral AI、不正アクセスを公表　Vibeの一部作業環境に影響",
-      "articles": [
-        {
-          "id": "2026-12-28-0606-01",
-          "title": "仏Mistral AI、不正アクセスを公表　Vibeの一部作業環境に影響",
-          "summary": "フランスのAI企業Mistral AIは27日、11月に発生した不正アクセスについて、数時間で封じ込めたとAFP通信に説明しました。対象は11月3日または4日に作成され、侵入時に稼働していたAIアシスタント「Vibe」の一部のクラウド作業環境です。ソースコードやアップロードされたファイル、会話履歴などにアクセスされた可能性がありますが、実際に取得されたデータは特定されていません。\n\n同社は盗まれたシステム認証情報を無効化し、対象の作業環境を廃止したと説明しています。影響を受けた利用者には直接通知し、流出の可能性がある認証情報を変更するよう求めています。",
-          "sources": [
-            {
-              "name": "Fortuneo（AFP通信）",
-              "url": "https://bourse.fortuneo.fr/actualites/-incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-2113219"
-            },
-            {
-              "name": "Frandroid",
-              "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3378151_mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copie"
-            }
-          ],
-          "publishedAt": "2026-12-28T03:15:59+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Arthur_Mensch.png",
-          "imageCredit": {
-            "author": "Jan2342342423",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arthur_Mensch.png",
-            "caption": "Mistral AIのアルチュール・メンシュCEO（2026年2月、Techarenaでの資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0606-02",
-          "title": "教育プラットフォームBlackboard、不正アクセスを確認　復旧に24～36時間の見通し",
-          "summary": "世界の教育機関で利用される学習管理システム「Blackboard LMS」の運営会社は日本時間28日、不正アクセスを受けた調査の初期段階が完了し、サービス復旧に向けた対処が最終段階に入ったと発表しました。26日からシステムが世界的に停止しており、授業資料の閲覧などに影響が出ています。復旧作業の開始後、大半の利用機関で24～36時間かけてサービスが利用可能になる見込みです。\n\n一部の利用機関では再接続の前に設定変更が必要になるとしています。運営会社は影響を受けた利用機関に通知を進めていますが、学生の個人情報が流出したかどうかは明らかにしていません。",
-          "sources": [
-            {
-              "name": "Blackboard（公式発表）",
-              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
-            },
-            {
-              "name": "Hacked.com",
-              "url": "https://hacked.com/news/blackboard-lms-global-outage-security-incident/"
-            },
-            {
-              "name": "アントワープ大学",
-              "url": "https://www.uantwerpen.be/nl/overuantwerpen/pers/persberichten-nieuws/2026/blackboard-update/"
-            }
-          ],
-          "publishedAt": "2026-12-28T03:06:06+09:00",
-          "topics": [
-            "software",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Blackboard_Inc..JPG",
-          "imageCredit": {
-            "author": "AgnosticPreachersKid",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackboard_Inc..JPG",
-            "caption": "米ワシントンのBlackboard旧本社（2008年撮影の資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7766,6 +7731,14 @@
       "articleCount": 3,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
       "updatedAt": "2026-12-31T04:00:00+09:00"
+    },
+    {
+      "id": "ukraine-yearend-ceasefire-2026",
+      "title": "ロシア・ウクライナの年末年始停戦と和平協議",
+      "summary": "米国の仲介で、ロシアとウクライナは年末年始と1月7日の正教のクリスマスにそれぞれ48時間の停戦を行うことで合意しています。停戦を前にも双方の攻撃が続き、30日にはロシア・クルスク州で15人が死亡したと同州知事が発表しました。捕虜交換は30日に350人ずつ行われ、1月上旬に500人ずつの交換と、アブダビでの新たな和平協議が調整されています。",
+      "updatedAt": "2026-12-31T03:23:00+09:00",
+      "articleCount": 1,
+      "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
     },
     {
       "id": "us-cuba-tensions-2026",
