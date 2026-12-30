@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T00:06:37+09:00",
+  "updatedAt": "2026-12-31T01:06:15+09:00",
   "topics": [
     {
       "id": "ai",
@@ -135,6 +135,142 @@
   ],
   "editions": [
     {
+      "id": "2026-12-31-0106",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T01:06:15+09:00",
+      "markets": "",
+      "highlight": "米露首脳が電話会談　ロシア側は1月にUAEでの米露ウクライナ協議に合意と発表",
+      "articles": [
+        {
+          "id": "2026-12-31-0106-01",
+          "title": "米露首脳が電話会談　ロシア側は1月にUAEでの米露ウクライナ協議に合意と発表",
+          "summary": "米国のトランプ大統領は30日、ロシアのプーチン大統領とウクライナ情勢や捕虜交換について電話で協議したと明らかにしました。ロシア大統領府のウシャコフ外交補佐官は、両首脳が2027年1月にアラブ首長国連邦（UAE）で米国・ロシア・ウクライナの3者協議を行うことで合意したと説明しました。\n\n両国は年末年始の一時停戦を控え、30日に捕虜交換を実施しています。トランプ氏は追加の捕虜交換も予定されていると述べ、ウクライナ大統領府のブダノフ長官も大規模交換の最終段階が年明けに完了することへの期待を示しました。恒久的な和平に向けた交渉の進展が今後の焦点です。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/europe/trump-says-he-speaks-putin-about-prisoner-swap-russia-pounds-ukraine-2026-12-30/"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire"
+            },
+            {
+              "name": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_7f53ef1e-10d6-4ad3-9788-656e35a7de3d.html"
+            }
+          ],
+          "publishedAt": "2026-12-31T00:16:36+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg",
+          "imageCredit": {
+            "author": "Daniel Torok / The White House",
+            "license": "Public domain (U.S. government work)",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage,_Alaska.jpg",
+            "licenseUrl": "https://www.whitehouse.gov/copyright/",
+            "caption": "資料写真：2025年8月15日の米露首脳会談（米アラスカ州、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0106-02",
+          "title": "イタリア、10〜12月のサイバー被害1422件　前年同期の10倍超に",
+          "summary": "イタリア政府は30日、10月1日から12月28日までに影響が確認されたサイバー攻撃が1422件に上ったと発表しました。前年同期の137件から10倍以上に増え、12月23〜28日だけでも101件が確認されました。銀行・保険、エネルギー、通信、金融機関向けITサービスなどが主な標的になっています。\n\n政府は首相府で国家サイバーセキュリティ庁や情報機関の幹部と対応を協議し、年末年始の予防措置を強化する方針です。また、同国の個人情報保護当局はロイターに対し、11月初め以降に2500件を超えるデータ侵害の届け出を受けたと説明しました。",
+          "sources": [
+            {
+              "name": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_1de82307-74c1-4acd-ae99-fed3686307de.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-30T23:33:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Palazzo_Chigi_Roma_giugno_2024.jpg",
+          "imageCredit": {
+            "author": "Sergio D’Afflitto",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_Roma_giugno_2024.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "資料写真：イタリア首相府のキジ宮殿（2024年6月23日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0106-03",
+          "title": "Epic Games Storeで『Another Crab’s Treasure』無料配布　1月1日午前1時まで",
+          "summary": "Epic Games Storeは31日午前1時（日本時間）、PC向けアクションゲーム『Another Crab’s Treasure』の期間限定無料配布を開始しました。配布期間は1月1日午前1時までの24時間です。開発元Aggro Crabによる同作は、海底世界を舞台にヤドカリの主人公が冒険するソウルライク作品です。\n\nプレイヤーは周囲のごみを貝殻のように身につけて敵と戦い、奪われた貝殻を取り戻すために探索します。年末のホリデーセールに伴う日替わり無料配布の一環で、次の無料タイトルは1月1日午前1時に公開予定です。",
+          "sources": [
+            {
+              "name": "Epic Games Store（公式配布データ）",
+              "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=ja&country=JP&allowCountries=JP"
+            },
+            {
+              "name": "Aggro Crab（開発元）",
+              "url": "https://aggrocrab.com/ACT/"
+            },
+            {
+              "name": "Game Freebies",
+              "url": "https://gamefreebies.today/epic-games-store-free-game-december-30-2026-today-giveaway"
+            }
+          ],
+          "publishedAt": "2026-12-31T01:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://freight.cargo.site/t/original/i/457f09b9bc86699e5f0d5257760a2df7d7139a164e5f0a50c84186ad32439822/Screenshot_01.png",
+          "imageCredit": {
+            "author": "Aggro Crab",
+            "license": "開発元の公式広報用ゲーム画面",
+            "sourceUrl": "https://aggrocrab.com/ACT/",
+            "licenseUrl": "https://aggrocrab.com/ACT/",
+            "caption": "公式ゲーム画面（改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-0106-04",
+          "title": "ブラジル・サントスのGKジオジェネス選手が死去　ボート事故で25歳",
+          "summary": "ブラジルのサッカークラブ、サントスのGKジオジェネス・ヴィニシウス選手が30日、リオデジャネイロ州ブジオス沖のボート事故で死亡したことが確認されました。25歳で、29日の事故後に行方不明となり、消防当局が30日に発見しました。事故では同選手の息子や母親らも死亡し、警察が原因を調べています。\n\n同選手は2020年にサントスの下部組織に加入し、2021年にトップチームへ昇格しました。クラブは3日間の公式服喪を発表し、遺族への支援を表明しました。",
+          "sources": [
+            {
+              "name": "Globo（ge）",
+              "url": "https://ge.globo.com/google/amp/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/morre-diogenes-vinicius-goleiro-do-santos-apos-acidente-com-lancha-em-buzios-no-rio-de-janeiro.ghtml"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/santos-goalkeeper-diogenes-found-dead-after-speedboat-accident-2026-12-30/"
+            },
+            {
+              "name": "Record Patriot（AP通信）",
+              "url": "https://www.recordpatriot.com/sports/article/santos-goalkeeper-di-genes-vinicius-missing-22602570.php"
+            }
+          ],
+          "publishedAt": "2026-12-30T21:27:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Diogenes_Santos_2023.png",
+          "imageCredit": {
+            "author": "TV Franca - Canal 23",
+            "license": "CC BY 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diogenes_Santos_2023.png",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "caption": "資料写真：2023年の練習中のジオジェネス選手（動画の静止画、掲載画像は改変なし）"
+          }
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-0006",
       "edition": "update",
       "title": "ニュース更新",
@@ -162,8 +298,7 @@
           ],
           "publishedAt": "2026-12-30T20:33:00+09:00",
           "topics": [
-            "ai",
-            "tech"
+            "ai"
           ],
           "importance": 2,
           "imageUrl": "https://mmx.prnewswire.com/media/MS2059355/20261230052914EST_image_1.jpg",
@@ -7354,126 +7489,6 @@
       ]
     },
     {
-      "id": "2026-12-28-0102",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T01:02:24+09:00",
-      "markets": "",
-      "highlight": "三井住友FG、インドのイエス銀行の子会社化を検討　出資総額1兆円超の可能性",
-      "articles": [
-        {
-          "id": "2026-12-28-0102-01",
-          "title": "英ボーダフォン、サイバー攻撃で一部顧客情報に不正アクセス　通信サービスに影響なし",
-          "summary": "英国の通信大手ボーダフォンは27日、サイバー攻撃で一部の顧客情報に不正アクセスがあったと発表しました。同社は22日にデジタルシステムの一部への不正アクセスを検知し、影響を受けたシステムを停止したと説明しています。\n\n対象になった顧客には個別に連絡し、流出した可能性がある情報や対処方法を伝えています。英当局や規制機関にも報告済みで、同社によると通信サービスへの影響はなく、その後の不審な活動も確認されていません。",
-          "publishedAt": "2026-12-28T00:18:02+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/cc2facd4cbe91853f9dfa14572ae3614"
-            },
-            {
-              "name": "インディペンデント",
-              "url": "https://www.the-independent.com/tech/vodafone-new-look-lakeland-cds-ico-b3108825.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Vodafone_shop%2C_Montague_Street%2C_Worthing%2C_West_Sussex_-_July_2025.jpg",
-          "imageCredit": {
-            "author": "Mutney",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vodafone_shop%2C_Montague_Street%2C_Worthing%2C_West_Sussex_-_July_2025.jpg",
-            "caption": "英国ワージングのボーダフォン店舗（2025年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0102-02",
-          "title": "三井住友FG、インドのイエス銀行の子会社化を検討　出資総額1兆円超の可能性",
-          "summary": "三井住友フィナンシャルグループ（FG）が、インドの大手民間銀行イエス銀行を追加出資によって子会社化する方向で検討していると27日、共同通信やロイター、ブルームバーグが報じました。三井住友銀行は既にイエス銀行の株式の約25%を保有しています。関係者によると、増資の引き受けや公開買い付けなどを検討しており、出資総額は既存分を含め1兆円を超える可能性があります。\n\nイエス銀行は30日の取締役会で資金調達案を議論すると発表しました。ブルームバーグによると、最終的な取得比率や追加出資額はまだ確定しておらず、三井住友FGはコメントを控えています。",
-          "publishedAt": "2026-12-27T22:02:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15443245.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/india/japans-smfg-plans-buy-indias-yes-bank-sources-say-2026-12-27/"
-            },
-            {
-              "name": "TBS CROSS DIG（ブルームバーグ）",
-              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3187409?display=1"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/SMBC_Head_Office_Building_2024.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SMBC_Head_Office_Building_2024.jpg",
-            "caption": "東京都千代田区の三井住友銀行本店（2024年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0102-03",
-          "title": "ISSの故障ポンプを取り外し　予備ポンプの設置に向け前進",
-          "summary": "国際宇宙ステーション（ISS）で進められている外部冷却装置の修理で、米国とカナダの宇宙飛行士2人が故障したポンプ本体の取り外しに成功したと、BBCが28日未明にNASAの中継を基に報じました。27日に始まった2回目の船外活動では、残っていた冷却液の配管2本を外した後、ロボットアームの支援を受けて本体を撤去しました。\n\n故障したポンプは2006年に設置されたもので、ISS外部の一時保管場所に移す予定です。その後、予備ポンプを設置して冷却液の配管や電気系統を接続する計画です。冷却系統が正常に復旧したとの発表はまだありません。",
-          "publishedAt": "2026-12-28T00:54:13+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "storyId": "iss-cooling-system-repair",
-          "sources": [
-            {
-              "name": "BBC（00:54更新）",
-              "url": "https://www.bbc.com/news/live/cm36600nk301t?post=asset:60bf32f3-82e9-412a-89d5-15996a593241"
-            },
-            {
-              "name": "NASA（船外活動の公式発表）",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/second-spacewalk-begins-to-replace-failed-pump-module/"
-            }
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/10/preview-menon-kutryk-102926a.jpg",
-          "imageCredit": {
-            "author": "NASA",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/27/astronauts-prep-for-spacewalk-to-continue-thermal-repairs/",
-            "caption": "アニル・メノン飛行士（左）とジョシュア・クトリック飛行士（資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0102-04",
-          "title": "カメルーンのコンサート群衆事故、死者少なくとも21人　首相府が発表",
-          "summary": "カメルーンの首相府は27日、首都ヤウンデの競技場で起きた群衆事故で少なくとも21人が死亡し、31人が負傷したと発表しました。首相府によると、人数は暫定的なもので、負傷者に重体の人はおらず、一部は既に退院したということです。\n\n会場ではフランスのラッパー、ティアコラさんのコンサートが予定されており、入場を待っていた観客が巻き込まれました。政府は犠牲者の遺族に哀悼の意を表し、事故についての詳しい情報を改めて公表する方針です。",
-          "publishedAt": "2026-12-27T23:43:00+09:00",
-          "topics": [
-            "disaster",
-            "culture"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
-            },
-            {
-              "name": "BBC（21人死亡確認の続報）",
-              "url": "https://www.bbc.com/news/articles/cv5yye85lrrro"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7717,7 +7732,7 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 4,
+      "articleCount": 3,
       "updatedAt": "2026-12-30T03:49:00+09:00"
     },
     {
