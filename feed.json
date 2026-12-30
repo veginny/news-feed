@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T11:06:47+09:00",
+  "updatedAt": "2026-12-30T12:05:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,46 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1205",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T12:05:01+09:00",
+      "markets": "",
+      "highlight": "Apple、米カリフォルニア州で新規アカウントの年齢確認を導入　18歳以上向けアプリが対象",
+      "articles": [
+        {
+          "id": "2026-12-30-1205-01",
+          "title": "Apple、米カリフォルニア州で新規アカウントの年齢確認を導入　18歳以上向けアプリが対象",
+          "summary": "Appleは米カリフォルニア州で12月29日以降に作成されたApple Accountを対象に、年齢確認に関する新たな要件を導入しました。成人は18歳以上向けアプリをダウンロード・購入する際に、18歳以上であることの確認が必要になります。確認しなくても、その他の端末利用は続けられます。\n\n18歳未満で新規アカウントを作成する場合は、成人であることを確認済みの人が生年月日を確認する必要があり、18歳以上向けアプリの利用にはファミリー共有への参加も求められます。13歳未満は保護者が作成・管理する子ども用アカウントが必要です。現地法令への対応のため開発者が年齢層の情報を求めた場合、利用者はその共有を無効にできないとAppleは説明しています。",
+          "sources": [
+            {
+              "name": "Apple Support",
+              "url": "https://support.apple.com/en-us/149442"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
+            }
+          ],
+          "publishedAt": "2026-12-30T09:14:24+09:00",
+          "topics": [
+            "tech",
+            "software",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apple_Park.jpg",
+          "imageCredit": {
+            "author": "IPhone01",
+            "license": "CC BY-SA 4.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_Park.jpg",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "caption": "米カリフォルニア州のApple Park（参考写真、2025年1月）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1106",
       "edition": "update",
