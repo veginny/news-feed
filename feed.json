@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T19:01:09+09:00",
+  "updatedAt": "2026-12-30T20:03:19+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,78 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-2003",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T20:03:19+09:00",
+      "markets": "",
+      "highlight": "韓国、官民で9兆ウォン超を投じ最先端AI開発へ　10兆パラメーター規模を目標",
+      "articles": [
+        {
+          "id": "2026-12-30-2003-01",
+          "title": "中国、12月のゲーム販売認可233本を公表　miHoYo・テンセント・NetEase新作も",
+          "summary": "中国国家新聞出版署は30日、12月分のオンラインゲームの認可結果を公表しました。国内開発作品226本と海外作品7本の計233本が新たに認可され、いずれも承認日は29日です。\n\n国内作品にはmiHoYoの『雨之城』、テンセントの『遺落灯塔』、NetEase傘下のスタジオによる『風華決戦』が含まれています。海外作品では『Astroneer（異星探険家）』などが認可されました。今回のリストでは中国市場での各社の新作展開に必要な認可の取得が確認できます。",
+          "publishedAt": "2026-12-30T18:10:00+09:00",
+          "topics": [
+            "games",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "中国国家新聞出版署（国内作品）",
+              "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/202612/t20261230_1022065.html"
+            },
+            {
+              "name": "中国国家新聞出版署（海外作品）",
+              "url": "https://www.nppa.gov.cn/bsfw/jggs/yxspjg/jkwlyxspxx/202601/t20260126_947910.html"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/049/902.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%E5%8F%8A%E9%AD%94%E6%96%B9%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%80%BB%E9%83%A8.jpg",
+          "imageCredit": {
+            "author": "Lhzss8",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%85%BE%E8%AE%AF%E6%B8%B8%E6%88%8F%E5%8F%8A%E9%AD%94%E6%96%B9%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%80%BB%E9%83%A8.jpg",
+            "caption": "資料写真：テンセントゲームズの拠点（2026年6月19日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-30-2003-02",
+          "title": "韓国、官民で9兆ウォン超を投じ最先端AI開発へ　10兆パラメーター規模を目標",
+          "summary": "韓国の裴慶勲（ペ・ギョンフン）科学技術情報通信相は30日、官民で9兆ウォン以上を投じ、独自の最先端AIモデル開発に取り組む計画を明らかにしました。政府は2027年に4兆6450億ウォンを出資し、民間資金を加えた合弁企業を同年7月に発足させる方針です。\n\n初期モデルは2兆～4兆パラメーター規模を想定しており、長期的には10兆パラメーター規模を目指します。最初の成果は早ければ2027年末、または2028年上半期に得られる見通しとしています。従来の独自AI基盤モデル事業は、産業や公共分野での実用化に重点を移します。",
+          "publishedAt": "2026-12-30T16:55:19+09:00",
+          "topics": [
+            "ai",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261230140500017?section=industry/all"
+            },
+            {
+              "name": "ニューシス",
+              "url": "https://mobile.newsis.com/view/NISX20261230_0003929985"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Visit_of_Henna_Virkkunen%2C_to_South_Korea_%28P-068305-00-23%29.jpg",
+          "imageCredit": {
+            "author": "© European Union, 2025 / Lee Jae-Won",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Visit_of_Henna_Virkkunen,_to_South_Korea_(P-068305-00-23).jpg",
+            "caption": "資料写真：韓国・EUデジタルパートナーシップ会合に出席した裴慶勲氏（左から4人目、2025年11月28日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1901",
       "edition": "update",
@@ -7184,190 +7256,6 @@
       ]
     },
     {
-      "id": "2026-12-27-2000",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T20:00:00+09:00",
-      "markets": "",
-      "highlight": "中国ホライゾン・ロボティクスとBYD、5年間の戦略提携　車載半導体・ロボットで協力",
-      "articles": [
-        {
-          "id": "2026-12-27-2000-01",
-          "title": "中国ホライゾン・ロボティクスとBYD、5年間の戦略提携　車載半導体・ロボットで協力",
-          "summary": "中国の自動車向け半導体・運転支援技術を手掛けるホライゾン・ロボティクスは27日、BYDと25日付で5年間の戦略提携に関する枠組み契約を結んだと香港証券取引所を通じて発表しました。運転支援、車内の情報システム、先端の車載半導体における協力を深め、ロボットなどのフィジカルAI分野にも連携を広げる方針です。両社は供給網の安定化や海外市場での協力も検討します。\n\nホライゾンは同日、BYD傘下の企業に約3億9000万香港ドルの新株を発行する計画も公表しました。併せて発行する新株予約権がすべて行使された場合、さらに約3億9000万香港ドルを調達する見込みで、いずれも株主の承認などが条件です。",
-          "publishedAt": "2026-12-27T19:08:00+09:00",
-          "topics": [
-            "mobility",
-            "semiconductors",
-            "ai"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ホライゾン・ロボティクス（香港証券取引所）",
-              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700021.pdf"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/048/217.htm"
-            },
-            {
-              "name": "ホライゾン・ロボティクス（増資発表）",
-              "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700037.pdf"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Horizon_Robotics_at_IC_Park_%2820251008105836%29.jpg",
-          "imageCredit": {
-            "author": "N509FZ",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horizon_Robotics_at_IC_Park_(20251008105836).jpg",
-            "caption": "北京のホライゾン・ロボティクスの拠点（2025年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-2000-02",
-          "title": "『勝利の女神：NIKKE』、新SSR「ドロシー：ゴッデス」を発表　新春イベントも開催へ",
-          "summary": "Level InfiniteとSHIFT UPは27日の新年特別番組で、『勝利の女神：NIKKE』に新SSRキャラクター「ドロシー：ゴッデス」を追加すると発表しました。声は斎藤千和さんが担当し、支援型のキャラクターとして登場します。\n\n新コスチューム「勝利の女神」も2027年1月1日から22日まで登場する予定です。12月31日のメンテナンス後から1月21日まで、ドロシーを中心としたフルボイスの新イベント「FAIRY TALE'S END」も開催されます。",
-          "publishedAt": "2026-12-27T19:11:03+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "電ファミニコゲーマー",
-              "url": "https://news.denfaminicogamer.jp/news/261227h"
-            },
-            {
-              "name": "ファミ通.com",
-              "url": "https://www.famitsu.com/article/202612/98737"
-            },
-            {
-              "name": "電撃オンライン",
-              "url": "https://dengekionline.com/article/202612/98730"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-27-2000-03",
-          "title": "『グランブルーファンタジー』と『シャングリラ・フロンティア』がコラボ　2027年7月に開催",
-          "summary": "Cygamesは27日に開催した「グラブルフェス2026」2日目の生放送で、『グランブルーファンタジー』とテレビアニメ『シャングリラ・フロンティア』のコラボイベントを2027年7月に開催すると発表しました。開催に先駆けて、内田雄馬さんが声を担当する主人公サンラクのイラストが公開されました。\n\n同アニメはVRゲームを舞台とする作品で、2027年1月10日には第3期の放送開始が予定されています。コラボの詳しい内容は今後、ゲームの公式サイトなどで発表される予定です。",
-          "publishedAt": "2026-12-27T18:03:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "ファミ通.com",
-              "url": "https://www.famitsu.com/article/202612/98729"
-            },
-            {
-              "name": "電撃オンライン",
-              "url": "https://dengekionline.com/article/202612/98728"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437282"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-27-1905",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-27T19:05:57+09:00",
-      "markets": "",
-      "highlight": "ベイルート国際空港、航空便の運航再開　ヒズボラ支持者の道路封鎖解除を受け",
-      "articles": [
-        {
-          "id": "2026-12-27-1905-01",
-          "title": "サッカー天皇杯、元日決勝は鹿島とG大阪　ともに6度目の優勝へ",
-          "summary": "サッカーの第106回天皇杯は27日に準決勝が行われ、鹿島アントラーズとガンバ大阪が決勝に進みました。鹿島は17歳の元砂晏翔仁ウデンバ選手が後半12分に得点し、J2の横浜FCを1-0で破って7大会ぶりの決勝進出を決めました。\n\nG大阪はデニス・ヒュメット選手らの得点で柏レイソルに3-1で勝ち、2大会ぶりに決勝へ進出しました。両チームは2027年1月1日、MUFGスタジアム（国立競技場）で、ともに6度目の天皇杯優勝を目指します。",
-          "publishedAt": "2026-12-27T17:10:29+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15442052.html"
-            },
-            {
-              "name": "Jリーグ",
-              "url": "https://www.jleague.jp/match/emperor/2026/122701/"
-            },
-            {
-              "name": "共同通信（速報）",
-              "url": "https://www.47news.jp/15442312.html"
-            }
-          ],
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Japan_National_Stadium_200111a1.jpg",
-          "imageCredit": {
-            "author": "江戸村のとくぞう",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan_National_Stadium_200111a1.jpg",
-            "caption": "決勝会場の国立競技場（2020年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-27-1905-02",
-          "title": "山陰地方、大雪の交通影響続く　山陰線の浜坂・鳥取間は20時以降に再開見込み",
-          "summary": "大雪に見舞われた山陰地方では27日、雪のピークが過ぎたものの、年末の帰省客らの移動に影響が続いています。鳥取市では同日午前3時までに積雪が37センチに達し、路面の凍結にも注意が必要です。\n\n伯備線や山陰線の一部では順次運転が再開されていますが、JR西日本の18時50分時点の情報では、倒木のため山陰線の浜坂―鳥取間は運転見合わせが続き、再開は早くとも20時以降の見込みです。木次線の木次―備後落合間も終日運休となり、今後も強風などによる運行への影響が予想されています。",
-          "publishedAt": "2026-12-27T17:40:00+09:00",
-          "sources": [
-            {
-              "name": "JR西日本",
-              "url": "https://dsosc.jriss.jp/signage/traffic.php?area=kinki&lang=ja"
-            },
-            {
-              "name": "山陰放送（JNN）",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3187355?display=1"
-            }
-          ],
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "storyId": "japan-yearend-snow-2026",
-          "importance": 2
-        },
-        {
-          "id": "2026-12-27-1905-03",
-          "title": "ベイルート国際空港、航空便の運航再開　ヒズボラ支持者の道路封鎖解除を受け",
-          "summary": "レバノンの航空当局とベイルート国際空港は27日、空港に出入りする航空便の運航を再開したと発表しました。ヒズボラ支持者の抗議活動による道路封鎖で、航空会社や空港の職員が出勤できず、同空港は27日午前の運航を停止していました。\n\nヒズボラは幹部の葬儀に参列できるよう、支持者による空港周辺での座り込みを一時中断しました。レバノンの治安当局も空港への道路が再開されたと発表しましたが、抗議活動を再開する時期は示されていません。",
-          "publishedAt": "2026-12-27T17:20:00+09:00",
-          "sources": [
-            {
-              "name": "アナトリア通信",
-              "url": "https://mobile.aa.com.tr/ar/%D9%84%D8%A8%D9%86%D8%A7%D9%86/%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%8A%D8%B3%D8%AA%D8%A3%D9%86%D9%81-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-/4172261"
-            },
-            {
-              "name": "BBC",
-              "url": "https://www.bbc.com/news/articles/c6y44ped40gzo"
-            }
-          ],
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Beyrouth_-_Rafic_Hariri_Intl_Airport_%2811264225256%29.jpg",
-          "imageCredit": {
-            "author": "abdallahh",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_Rafic_Hariri_Intl_Airport_(11264225256).jpg",
-            "caption": "ベイルート国際空港の資料写真（2013年撮影）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7574,7 +7462,7 @@
       "title": "年末の寒波と広がる大雪警報",
       "summary": "年末年始は低気圧の発達や強い冬型の気圧配置により、北日本から西日本の日本海側で大雪や強風のおそれがあります。JR北海道は30日、31日から1月2日まで各地の特急列車を計画運休し、札幌圏の運行本数を通常の約6割に減らすと発表しました。元日は最終列車の時刻も繰り上げます。",
       "updatedAt": "2026-12-30T17:00:00+09:00",
-      "articleCount": 4
+      "articleCount": 3
     },
     {
       "id": "markets-ai-funding-fed-hikes",
