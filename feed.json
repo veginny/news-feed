@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:05:01+09:00",
+  "updatedAt": "2026-12-31T00:06:37+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,49 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0006",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T00:06:37+09:00",
+      "markets": "",
+      "highlight": "1台で色と奥行きを計測　RoboSenseがロボット向け新カメラ「SC1」を発表",
+      "articles": [
+        {
+          "id": "2026-12-31-0006-01",
+          "title": "1台で色と奥行きを計測　RoboSenseがロボット向け新カメラ「SC1」を発表",
+          "summary": "中国のロボット向けセンサー企業RoboSenseは30日、フィジカルAI向けの小型空間カメラ「SC1」を発表しました。カラー画像、奥行き、慣性計測のデータを1台で取得でき、複数のセンサーを組み合わせる際の調整を減らせるとしています。奥行きの代表的な測定精度は5ミリメートルです。\n\n同社はロボットの学習用データ収集から、シミュレーション環境の作成、実機の周囲認識まで同じ機器を使うことを想定しています。2027年1月6〜9日に米ラスベガスで開かれるCESで実演し、協業先も発表する予定です。",
+          "sources": [
+            {
+              "name": "RoboSense（公式発表）",
+              "url": "https://www.robosense.ai/en/news-show-2008"
+            },
+            {
+              "name": "Unite.AI",
+              "url": "https://www.unite.ai/robosense-launches-sc1-camera-for-robot-training-and-deployment/"
+            },
+            {
+              "name": "PR Newswire（同社発表）",
+              "url": "https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html"
+            }
+          ],
+          "publishedAt": "2026-12-30T20:33:00+09:00",
+          "topics": [
+            "ai",
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://mmx.prnewswire.com/media/MS2059355/20261230052914EST_image_1.jpg",
+          "imageCredit": {
+            "author": "RoboSense",
+            "license": "公式報道向け配布画像（報道利用）",
+            "sourceUrl": "https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html",
+            "licenseUrl": "https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html",
+            "caption": "RoboSenseの公式発表に掲載されたSC1の製品紹介画像（改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-30-2305",
       "edition": "update",
@@ -7425,37 +7468,6 @@
             {
               "name": "BBC（21人死亡確認の続報）",
               "url": "https://www.bbc.com/news/articles/cv5yye85lrrro"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-0001",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T00:01:52+09:00",
-      "markets": "",
-      "highlight": "『勝利の女神：NIKKE』PCランチャーのドメイン問題、修正完了　再起動を呼びかけ",
-      "articles": [
-        {
-          "id": "2026-12-28-0001-01",
-          "title": "『勝利の女神：NIKKE』PCランチャーのドメイン問題、修正完了　再起動を呼びかけ",
-          "summary": "『勝利の女神：NIKKE』の運営チームは27日、PCランチャーの一部機能に運営管理外のドメインが使われていた問題について、更新による対応を完了したと発表しました。該当するドメインを運営管理下の公式ドメインに変更し、関連するドメインの点検も終えました。\n\n追加の調査では、この問題に起因するプログラムの改ざんや実際のセキュリティ上の脅威は確認されていないと説明しています。運営は、起動中のPCランチャーを一度終了し、再起動して最新版を適用するよう利用者に呼びかけています。",
-          "publishedAt": "2026-12-27T18:29:00+09:00",
-          "topics": [
-            "games",
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Game*Spark",
-              "url": "https://www.gamespark.jp/article/2026/12/27/176584.html"
-            },
-            {
-              "name": "AUTOMATON（18:50追記）",
-              "url": "https://automaton-media.com/articles/newsjp/20261227-487361/"
             }
           ]
         }
