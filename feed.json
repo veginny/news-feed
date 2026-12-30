@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:05:01+09:00",
+  "updatedAt": "2026-12-30T12:45:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,87 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-30-1245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-30T12:45:00+09:00",
+      "markets": "大納会の日経平均は前引けで6万985円36銭（229円55銭高）、TOPIXは0.8％高の3988.28。ドル円は午前162円台後半でもみ合い（ロイター）。",
+      "highlight": "トランプ氏、対キューバで「忍耐は無限でない」　ルビオ国務長官が連日協議",
+      "articles": [
+        {
+          "title": "トランプ氏、対キューバで「忍耐は無限でない」　ルビオ国務長官が連日協議",
+          "summary": "トランプ米大統領は29日、フロリダ州パームビーチで、キューバに対する米国の忍耐は無限ではないと述べました。トランプ氏によると、ルビオ国務長官が米国の条件を伝えるため、キューバ側と毎日、さらには1時間おきに協議しているということです。\n\n発言は、米国主導の有志連合「米州の盾」に参加する中南米諸国の首脳らとの夕食会で出たもので、トランプ氏は協議を「極めて有意義」と表現し、自由なキューバを望んでいると語りました。ロイターとAFP通信が伝えました。米国の条件の中身や協議の相手は明らかになっていません。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344754"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669545"
+            }
+          ],
+          "publishedAt": "2026-12-30T09:53:00+09:00",
+          "topics": [
+            "us",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/d/6/1200x/img_d66a6f64be3997dbb5dc4539a580f35446571.jpg",
+          "id": "2026-12-30-1245-01"
+        },
+        {
+          "title": "イタリア、ウクライナ支援の政令を2027年末まで延長　武器供与は総選挙まで見送り",
+          "summary": "イタリア政府は29日の閣議で、ウクライナへの支援を2027年末まで続けられるようにする政令を承認しました。毎年更新するこの政令により、民生品や軍需品を送るたびに議会の承認を得る必要がなくなります。一方、ロイターは武器の供与を2027年の総選挙まで見送る方針だと伝え、ウクライナ国営通信ウクルインフォルムはイタリアのANSA通信の報道として、首相府のファツォラーリ次官が次の支援は2027年末より前には送られない可能性が高いと述べたと伝えました。\n\nロイターによると、この方針は支援に積極的なメローニ首相と、追加の武器供与に消極的だった連立与党「同盟」のサルビーニ党首との妥協で決まりました。サルビーニ氏は、今の議会の任期中は新たな武器を送らないと約束されたと述べています。議会の任期は2027年10月までですが、連立幹部は総選挙が5月下旬から6月ごろになる可能性があるとしています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344763"
+            },
+            {
+              "name": "ウクルインフォルム（ANSA）",
+              "url": "https://www.ukrinform.net/rubric-economy/4200054-italy-extends-authorization-for-aid-to-ukraine-through-2027.html"
+            }
+          ],
+          "publishedAt": "2026-12-30T02:10:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/f/1200x/img_5fe94f06fa5ac933dba71cefe5f399d672079.jpg",
+          "id": "2026-12-30-1245-02"
+        },
+        {
+          "title": "現代自と起亜、エンジン欠陥で米50州・首都と8000万ドルで和解　250万台超がリコール対象",
+          "summary": "韓国の現代自動車と起亜は、エンジンの欠陥をめぐり、米国の50州と首都ワシントンの司法長官と総額8000万ドルで和解しました。各州の司法長官が29日に発表しました。対象は4気筒の直噴（GDI）とポート噴射（MPI）のエンジンで、両社は2015年から2021年にかけて9回のリコールを行い、全米で250万台以上が対象になりました。\n\n司法長官側は、コネクティングロッドの軸受の欠陥や製造上の不備で、エンジンの発火や停止、焼き付きが起きたとしています。和解により両社は、エンジンの故障や火災の保証請求について、整備記録を求める前にエンジンを点検し、必要なら分解して調べることが求められ、ノックセンサー検知システムを入れていないことを理由に請求を断ることもできなくなります。ロイターによると、両社は和解に応じた一方、州側が主張する事実関係や法的責任は否定しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344762"
+            },
+            {
+              "name": "マサチューセッツ州司法長官室",
+              "url": "https://www.mass.gov/news/ag-campbell-announces-80-million-multistate-settlement-with-hyundai-kia-over-engine-fire-hazard"
+            },
+            {
+              "name": "ペンシルベニア州司法長官室",
+              "url": "https://www.attorneygeneral.gov/taking-action/ag-sunday-announces-80-million-national-settlement-with-hyundai-kia-over-engine-fire-risks-agreement-also-provides-protections-for-drivers/"
+            }
+          ],
+          "publishedAt": "2026-12-30T03:45:00+09:00",
+          "topics": [
+            "mobility",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/0/1200x/img_604501a1361aa3b11a50c29f0c61223356021.jpg",
+          "id": "2026-12-30-1245-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-1205",
       "edition": "update",
@@ -6874,7 +6955,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合ではグテレス事務総長やロシア、中国が攻撃を非難し、米国のウォルツ国連大使は本土を守るためだったと擁護しました。北朝鮮の金正恩氏も攻撃を非難し、日本の外務省はキューバ全土に渡航中止勧告を出しています。",
+      "summary": "米国の軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合ではグテレス事務総長やロシア、中国が攻撃を非難し、米国のウォルツ国連大使は本土を守るためだったと擁護しました。トランプ大統領は、ルビオ国務長官がキューバ側と連日協議していると明らかにし、米国の忍耐は無限ではないと述べています。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -6883,8 +6964,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2026-12-30T07:51:00+09:00",
-      "articleCount": 17
+      "updatedAt": "2026-12-30T09:53:00+09:00",
+      "articleCount": 18
     },
     {
       "id": "iss-cooling-system-repair",
