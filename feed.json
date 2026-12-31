@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:01:26+09:00",
+  "updatedAt": "2026-12-31T10:06:05+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,46 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1006",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T10:06:05+09:00",
+      "markets": "",
+      "highlight": "米地裁、AIによる解雇選定を巡るMeta元従業員25人の仮復職を認めず",
+      "articles": [
+        {
+          "id": "2026-12-31-1006-01",
+          "title": "米地裁、AIによる解雇選定を巡るMeta元従業員25人の仮復職を認めず",
+          "summary": "米連邦地裁は30日、Metaの元従業員25人が求めた一時的な復職の申し立てを退けた。原告は、同社が人員削減の対象を選ぶ際にAIを用いた評価システムに依存し、障害のある従業員や療養・家族の介護などで休暇を取った従業員が不利益を受けたと主張している。Metaは違法性を否定し、解雇の判断は人間が行ったと説明している。\n\nオリック判事は、業績評価ではなく休暇の取得が解雇の理由になったと原告側が十分に示せていないことなどを理由に、仮の救済措置を認めなかった。AIによる雇用上の評価を巡る訴訟の一つだが、今回の判断は一時的な復職に関するもので、差別の有無についての最終判断ではない。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/"
+            },
+            {
+              "name": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/tech-and-telecom-law/ex-meta-workers-fail-to-win-jobs-back-in-ai-layoff-bias-case"
+            }
+          ],
+          "publishedAt": "2026-12-31T07:32:00+09:00",
+          "topics": [
+            "ai",
+            "society",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1280px-Meta_HQ_2023.png",
+          "imageCredit": {
+            "author": "InvadingInvader",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+            "caption": "資料写真：米カリフォルニア州メンローパークのMeta本社（2023年1月27日、縮小版）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0901",
       "edition": "update",
