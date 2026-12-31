@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:45:12+09:00",
+  "updatedAt": "2026-12-31T21:00:41+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,146 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-2100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T21:00:41+09:00",
+      "markets": "インド株のNifty50は2026年に約3.1%下落。",
+      "highlight": "習近平氏、新年の演説で台湾との統一への参加を呼びかけ　GDPは148兆元の見通し",
+      "articles": [
+        {
+          "id": "2026-12-31-2100-01",
+          "title": "習近平氏、新年の演説で台湾との統一への参加を呼びかけ　GDPは148兆元の見通し",
+          "summary": "中国の習近平国家主席は31日夜、2027年に向けた新年の演説を行い、2026年の国内総生産（GDP）は約148兆元になるとの見通しを示しました。これに先立つ同日の会合では、年間の実質経済成長率を約4.6%と見込んでおり、政府が3月に掲げた4.5〜5%の目標の範囲内です。演説では国産AI向け計算設備の整備や大規模言語モデルの進歩などにも言及しました。\n\n台湾については、より多くの台湾の人々が両岸の平和的発展と中国の統一に参加することを望むと述べました。また、2027年に開催される中国共産党第21回大会に向け、経済・社会の取り組みを進める方針を示しました。",
+          "sources": [
+            {
+              "name": "中国外務省（演説全文）",
+              "url": "https://co.china-embassy.gov.cn/chn/zgxw/202612/t20261231_12089511.htm"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/xi-says-china-attains-years-major-economic-goals-expects-growth-about-46-2026-12-31/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/trumps-taiwan-comments-become-backdrop-annual-speech-by-chinas-xi-2026-12-31/"
+            }
+          ],
+          "publishedAt": "2026-12-31T20:00:00+09:00",
+          "topics": [
+            "china",
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Xi_Jinping_at_a_meeting_with_Vladimir_Putin_%282024%29.jpg",
+          "imageCredit": {
+            "author": "Kremlin.ru",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_at_a_meeting_with_Vladimir_Putin_(2024).jpg",
+            "caption": "資料写真：習近平国家主席（2024年10月22日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-2100-02",
+          "title": "インド株、11年ぶりの年間下落　Nifty50は3.1%安、最終日は反発",
+          "summary": "インドの株式市場は31日、2026年最後の取引を終え、主要株価指数のNifty50は前日比0.92%高の2万5309.90、SENSEXは0.86%高の8万2249.19となりました。年間ではそれぞれ約3.1%、3.5%下落し、両指数とも2015年以来11年ぶりの年間下落となりました。最終日は金融株や金属関連株が買われました。\n\nロイターは世界的なAI関連株への資金集中や年初からの外国人投資家の資金流出がインド株の重荷になったと報じています。原油の輸入に依存するインドでは、中東情勢による原油高も景気や企業業績の不確実性につながっています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/india/indian-shares-rise-last-day-2026-steady-bank-asset-outlook-2026-12-31/"
+            },
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/market/sensex-nifty-rebound-on-year-end-but-snap-10-year-winning-streak-whats-next-in-2027-4423065/"
+            },
+            {
+              "name": "Navbharat Times",
+              "url": "https://navbharattimes.indiatimes.com/business/share-market/share-news/share-market-update-bse-sensex-nse-nifty-jump-on-last-day-of-2026/articleshow/137196250.cms"
+            }
+          ],
+          "publishedAt": "2026-12-31T19:24:33+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/National_Stock_Exchange_NSE_India.jpg",
+          "imageCredit": {
+            "author": "Ganesh Dhamodkar/Wikimedia Commons",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Stock_Exchange_NSE_India.jpg",
+            "caption": "資料写真：ムンバイのインド国立証券取引所（2019年4月23日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-2100-03",
+          "title": "シンガポール首相、3年連続5%以上の経済成長を表明　サイバー被害増にも警戒",
+          "summary": "シンガポールのローレンス・ウォン首相は31日の新年メッセージで、経済成長率が3年連続で5%以上になったと述べました。2026年の具体的な成長率は明らかにしていませんが、政府は11月時点で年間約6%の成長を予想しており、2026年第4四半期の速報値は1月4日に発表される予定です。\n\n同首相は、AIの普及でサイバー攻撃の頻度や高度さが増していると指摘し、12月だけで国内のサイバー事案が直前4カ月の合計を上回ったと明らかにしました。政府は重要インフラの防御を強化し、企業や組織と連携して対策を進めるとしています。AIによる雇用環境の変化に対応するため、労働者の技能習得や新卒者の就職も支援する方針です。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/singapore-pm-says-economy-grew-faster-than-expected-despite-challenges-2026-12-31/"
+            },
+            {
+              "name": "The Straits Times",
+              "url": "https://www.straitstimes.com/singapore/politics/spore-mobilising-all-resources-against-cyberthreats-must-prepare-for-more-sophisticated-attacks-pm"
+            },
+            {
+              "name": "Mothership",
+              "url": "https://mothership.sg/2026/12/pm-wong-2027-new-year-message/"
+            }
+          ],
+          "publishedAt": "2026-12-31T19:03:23+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_%282025%29.jpg",
+          "imageCredit": {
+            "author": "Alexander Kubitza / U.S. Department of Defense",
+            "license": "Public domain（米国政府の公式撮影）",
+            "licenseUrl": "https://www.defense.gov/Legal-Administrative/Disclaimer/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Singapore_Lawrence_Wong_250530-D-PM193-4275_(2025).jpg",
+            "caption": "資料写真：ウォン首相（2025年5月30日、公開画像から改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-2100-04",
+          "title": "中国・深圳の不動産取引面積、2026年は2.4%増　新築・中古とも前年上回る",
+          "summary": "中国・深圳市の住宅都市農村建設局のデータによると、2026年の新築・中古の商品房のオンライン契約面積は合計1300万平方メートルを超え、前年比約2.4%増加しました。新築は640万平方メートル超で同2%増、中古は670万平方メートル超で同2.7%増でした。\n\n12月には不動産会社が販売を加速させ、一部の住宅開発案件では販売開始時の成約割合が85%を超えました。また、住宅積立金を利用した融資額は年間516.1億元と前年比5.91%増加し、1件当たりの融資額は21.82%増えました。",
+          "sources": [
+            {
+              "name": "財聯社",
+              "url": "https://www.cls.cn/detail/2578744"
+            },
+            {
+              "name": "観点新媒体（新浪）",
+              "url": "https://kandian.sina.cn/article_1644983660_620c756c02001zmgp.html"
+            }
+          ],
+          "publishedAt": "2026-12-31T19:13:12+09:00",
+          "topics": [
+            "real_estate",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Skyline_in_Shenzhen_%2820250327%29.jpg",
+          "imageCredit": {
+            "author": "Fumikas Sagisavas / Wikimedia Commons",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skyline_in_Shenzhen_(20250327).jpg",
+            "caption": "資料写真：深圳の建物（2025年3月27日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-2045",
       "edition": "update",
@@ -8032,19 +8172,19 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%、インドのNifty50は約3.1%下落した一方、台湾加権指数は34.1%上昇しました。",
+      "articleCount": 9,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2026-12-31T19:24:33+09:00"
+    },
+    {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
       "summary": "元日から日本海側を中心に大雪や強風のおそれがあり、気象庁は北陸で2日正午から24時間に最大100センチの降雪を予想しています。JR北海道の計画運休やJR東日本の新幹線の運行警戒に加え、31日午後4時時点では新千歳空港で34便が欠航し、快速エアポートも64本が運休しました。JALとPeachは対象航空券の手数料無料での振替や払い戻しに対応しています。",
       "updatedAt": "2026-12-31T17:21:00+09:00",
       "articleCount": 5
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%下落した一方、台湾加権指数は34.1%上昇しました。",
-      "articleCount": 8,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T16:03:02+09:00"
     },
     {
       "id": "us-cuba-tensions-2026",
