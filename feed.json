@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:07:43+09:00",
+  "updatedAt": "2026-12-31T18:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,86 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1845",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T18:45:00+09:00",
+      "markets": "東京市場は年末年始の休場。31日のアジア市場は台湾加権指数が0.62％安で終え、年間では34.1％の上昇でした。",
+      "highlight": "トランプ米大統領、中国車の販売を少なくとも2042年まで禁じる法案に署名",
+      "articles": [
+        {
+          "title": "トランプ米大統領、中国車締め出し法案に署名　少なくとも2042年まで販売禁止",
+          "summary": "トランプ米大統領は30日、中国製の自動車や、中国などの企業が出資するメーカーの車両について、米国内での販売を禁じる法案に署名し、法律が成立しました。ロイターがホワイトハウス当局者の話として伝えたもので、NHKも署名を報じました。禁止は少なくとも2042年までで、商務省は期間を無期限に延長できます。中国製の大型トラックやバスも対象です。\n\nバイデン前政権は2025年初め、運転者のデータが中国に送られるおそれがあるとして中国車を規制しており、大半の中国メーカーはすでに米国での乗用車の販売・生産を事実上禁じられていました。法案を共同でまとめた共和党のモレノ上院議員は署名後、「安価な中国製品のために米国の産業を売り渡す時代は正式に終わった」と述べました。中国側がどう対応するかが今後の焦点です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344806"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261231de99716"
+            }
+          ],
+          "publishedAt": "2026-12-31T16:57:00+09:00",
+          "topics": [
+            "us",
+            "mobility",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/4/1200x/img_e465d1b16dc1d1a98f3eefeeccb1fb25152912.jpg",
+          "id": "2026-12-31-1845-01"
+        },
+        {
+          "title": "中国、金融分野の基本法「金融法」を可決　2027年4月1日施行",
+          "summary": "中国の全国人民代表大会（全人代）常務委員会は31日、金融分野を包括的に定める基本法「金融法」を可決しました。あわせて改正銀行業監督管理法と、中国人民銀行法の改正に関する決定も可決し、3つの法律はいずれも2027年4月1日に施行されます。金融法は3回の審議を経て成立し、草案は2026年に意見募集が行われていました。\n\nロイターによると、金融法は中央銀行、金融機関、金融商品・サービス、金融リスクへの対応などについて規則を定め、違法な金融活動の取り締まりと投資家保護を強めます。海外の機関や個人が承認なしに中国国内で金融商品・サービスを提供することは認められません。人民銀行法の改正ではマクロプルーデンス（金融システム全体の安定を図る）管理の目標を明確にしました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344812"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34825189"
+            }
+          ],
+          "publishedAt": "2026-12-31T18:20:00+09:00",
+          "topics": [
+            "china",
+            "rates_fx",
+            "politics"
+          ],
+          "importance": 1,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/1/1200x/img_5168d7f57c494e8b3bdc535d71d2bc4550570.jpg",
+          "id": "2026-12-31-1845-02"
+        },
+        {
+          "title": "18歳の新成人は110万人　前年から1万人増、総務省推計",
+          "summary": "総務省統計局は31日、2027年1月1日時点の人口推計をもとに、この1年で18歳になった新成人が110万人になったと発表しました。前年より1万人増え、男性は57万人、女性は54万人です。総人口に占める割合は0.90％で、前年より0.01ポイント上がりました。NHKによると、推計を始めてから4番目の少なさです。\n\n統計局は、新成人が生まれた2008年（平成20年）の出生数が前年より多かったことなどが増加の理由とみています。新成人は1970年の246万人が最多で、1995年以降は減る傾向が続いています。また、来年の干支の未（ひつじ）年生まれの人口は987万人でした。",
+          "sources": [
+            {
+              "name": "総務省統計局",
+              "url": "https://www.stat.go.jp/data/jinsui/topics/topi1500.html"
+            },
+            {
+              "name": "総務省統計局",
+              "url": "https://www.stat.go.jp/data/jinsui/topics/topi1502.html"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261231de99620"
+            }
+          ],
+          "publishedAt": "2026-12-31T17:53:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "id": "2026-12-31-1845-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1707",
       "edition": "update",
@@ -7607,102 +7687,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gifu_City_Hall_20220503.jpg",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "caption": "岐阜市役所（資料写真、2022年5月）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-1805",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T18:05:25+09:00",
-      "markets": "",
-      "highlight": "中国の国有大手3銀行、2027年のサイバー対策費を10～15%増やす計画とロイター報道",
-      "articles": [
-        {
-          "id": "2026-12-28-1805-01",
-          "title": "中国の国有大手3銀行、2027年のサイバー対策費を10～15%増やす計画とロイター報道",
-          "summary": "中国工商銀行、中国農業銀行、中国建設銀行が2027年のサイバーセキュリティー関連予算を約10～15%増やす計画だと、ロイター通信が28日、関係者の話として報じました。AIを用いた攻撃への備えを強め、将来の量子コンピューターによる暗号解読にも対抗できる新たな暗号技術の導入試験を拡大する方針とされています。3行や中国の金融監督当局はロイターの取材に直ちには回答していません。\n\n中国の銀行向けIT事業者の宇信科技は17日、国内の大手国有商業銀行が耐量子暗号への移行に向けた予備検証を実施したと投資家に説明していました。国内の耐量子暗号の正式な規格策定はまだ完了しておらず、金融機関では順次準備が進められています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28/"
-            },
-            {
-              "name": "宇信科技（投資家向け開示・新浪財経掲載）",
-              "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80396720&gather=1&id=12768882"
-            }
-          ],
-          "publishedAt": "2026-12-28T17:50:14+09:00",
-          "topics": [
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/ICBC_ChanganAVe.jpg",
-          "imageCredit": {
-            "author": "Boubloub",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ICBC_ChanganAVe.jpg",
-            "caption": "資料写真：中国工商銀行本店（北京市、2013年4月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1805-02",
-          "title": "愛媛県のふるさと納税、1万1311人の個人情報が漏えいしたおそれ　委託先への不正アクセスで",
-          "summary": "愛媛県は28日、ふるさと納税支援業務の委託先で発生した不正アクセスを巡り、寄附者1万1311人の個人情報が漏えいしたおそれがあると発表しました。委託先のサイバーレコードの従業員が利用するChatworkのアカウントが第三者に侵入され、県とのチャットや添付ファイルが閲覧可能な状態になっていました。対象には氏名のほか一部の住所、電話番号、寄附金額などが含まれますが、マイナンバーやクレジットカード番号は含まれていません。\n\n実際に閲覧・取得されたかは確認できておらず、外部調査でも流出情報の公開や悪用の事実は確認されていません。対象者には順次連絡し、不審なメールや電話への注意を呼びかける予定です。",
-          "sources": [
-            {
-              "name": "愛媛県（調査結果）",
-              "url": "https://www.pref.ehime.jp/page/166086.html"
-            },
-            {
-              "name": "愛媛新聞",
-              "url": "https://www.47news.jp/15446377.html"
-            }
-          ],
-          "publishedAt": "2026-12-28T16:07:00+09:00",
-          "topics": [
-            "software",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ehime_prefecture_office_2016-04-30.JPG",
-          "imageCredit": {
-            "author": "Rekishi-JAPAN",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ehime_prefecture_office_2016-04-30.JPG",
-            "caption": "資料写真：愛媛県庁舎（2016年4月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1805-03",
-          "title": "東邦ガス、顧客情報261件の流出を公表　外部チャットボットに不正アクセス",
-          "summary": "東邦ガスは28日、問い合わせ用チャットボットの提供元であるTISIのクラウドサービス「Dialog Play」が不正アクセスを受け、個人情報261件が流出したと発表しました。LINE公式アカウントに関する情報259件とホームページからの問い合わせに関する2件が対象です。流出した情報には一部の顧客の氏名や住所、電話番号などが含まれますが、クレジットカード情報や公的証明書の情報は含まれていません。\n\n同社は22日に取引先から漏えいの可能性を通知され、その後の調査で対象件数を特定しました。ガスと電気の供給への影響はなく、対象者への個別連絡などを進めるとしています。",
-          "sources": [
-            {
-              "name": "東邦ガス（公式発表）",
-              "url": "https://www.tohogas.co.jp/corporate-n/press/__icsFiles/afieldfile/2026/12/28/press_20261228.pdf"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.kumanichi.com/articles/2073789"
-            }
-          ],
-          "publishedAt": "2026-12-28T16:39:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/TOHO_GAS_Co_Ltd.JPG",
-          "imageCredit": {
-            "author": "Gnsin",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TOHO_GAS_Co_Ltd.JPG",
-            "caption": "資料写真：東邦ガス本社（名古屋市、2007年4月、改変なし）"
           }
         }
       ]
