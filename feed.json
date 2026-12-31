@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T11:01:28+09:00",
+  "updatedAt": "2026-12-31T12:05:56+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,50 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1205",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T12:05:56+09:00",
+      "markets": "",
+      "highlight": "中国の半導体製造、海外装置への依存続く　米輸出規制で保守にも影響の懸念",
+      "articles": [
+        {
+          "id": "2026-12-31-1205-01",
+          "title": "中国の半導体製造、海外装置への依存続く　米輸出規制で保守にも影響の懸念",
+          "summary": "ロイターは31日、中国企業の公開資料50件以上を調査した結果、半導体メーカーが海外の製造装置や技術支援に依然として大きく依存していると報じました。中国半導体受託製造大手SMICが2月に開示した資料では、2021年に稼働を開始したオランダASML製露光装置の再調達費用が2025年8月時点で約8億2100万元と評価され、当初取得額の約5億1600万元を約6割上回りました。装置を再調達する際にメーカーから直接見積もりを取るのが難しい状況も記されています。\n\n米国で1月1日に成立する見通しの輸出規制法は、新規装置の輸出に加え、中国に設置済みの装置の保守なども規制対象としています。ASMLは22日の声明で、中国での保守業務や世界の半導体供給網への影響に懸念を示す一方、議会の採決そのものが直ちに事業運営の変更をもたらすわけではないと説明しています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/"
+            },
+            {
+              "name": "SMIC（上海証券取引所開示資料）",
+              "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202602/688981_20260225_J877.pdf#page=125"
+            },
+            {
+              "name": "ASML",
+              "url": "https://www.investor.asml.com/news-releases/news-release-details/asml-statement-match-act"
+            }
+          ],
+          "publishedAt": "2026-12-31T11:15:00+09:00",
+          "topics": [
+            "semiconductors",
+            "china",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Inside_the_Cleanroom_III.jpg/1280px-Inside_the_Cleanroom_III.jpg",
+          "imageCredit": {
+            "author": "Niftyfiftycat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Cleanroom_III.jpg",
+            "caption": "資料写真：クリーンルームでウェハーを扱う作業者（2022年11月21日、縮小版。記事中の企業の工場ではない）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1101",
       "edition": "update",
@@ -7611,78 +7655,6 @@
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yokohama_District_Public_Prosecutors_Office.jpg",
             "caption": "資料写真：横浜地方検察庁（2021年2月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-1204",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T12:04:02+09:00",
-      "markets": "",
-      "highlight": "中国、包括的な人工知能法案を初審議　AIのリスクに応じた規制を提案",
-      "articles": [
-        {
-          "id": "2026-12-28-1204-01",
-          "title": "中国、包括的な人工知能法案を初審議　AIのリスクに応じた規制を提案",
-          "summary": "中国の全国人民代表大会（全人代）常務委員会に28日、人工知能（AI）に関する包括的な法律の草案が提出され、初審議が始まりました。国営新華社によると、草案は6章81条からなり、AI技術の開発促進や安全管理、国際協力に関する制度を定めています。AIの種類やリスクに応じて規制を分類し、特に重要なAIには追加の管理規定を設ける方針です。\n\n安全上の義務に違反して危険や重大な結果を生じさせた場合などの法的責任も規定します。各国が参加する公正なAIの国際ルールづくりを推進する内容も盛り込まれました。",
-          "sources": [
-            {
-              "name": "新華社",
-              "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/"
-            }
-          ],
-          "publishedAt": "2026-12-28T11:09:09+09:00",
-          "topics": [
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/GreatHallofthePeoplepic2.jpg",
-          "imageCredit": {
-            "author": "Gilad Rom（giladr／Zaptel）",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:GreatHallofthePeoplepic2.jpg",
-            "caption": "資料写真：北京の人民大会堂（2007年公開、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1204-02",
-          "title": "シンガポールがメガスピードを起訴　AI半導体搭載サーバーの取引巡り",
-          "summary": "シンガポールの検察は28日、クラウド事業者メガスピード・インターナショナルを、犯罪収益の移転に関する2件の容疑で起訴しました。同社は別の企業と共謀し、2024年に計576台、総額約1億6180万米ドル相当のサーバーを第三の企業に移転した疑いが持たれています。メガスピードは米エヌビディアの元顧客で、米国の輸出規制を回避して先端半導体を中国に流した疑惑を巡り捜査対象となっていました。\n\n当局は2025年2月から関係企業を調べており、21日には財務省が同社など4社の事業実態を調査する検査官を任命しました。裁判所は弁護側の申し出を受け、次回審理を2027年2月22日に延期しました。",
-          "sources": [
-            {
-              "name": "CNA",
-              "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/singapore-charges-megaspeed-with-two-offences-under-law-confiscate-crime-2026-12-28/"
-            },
-            {
-              "name": "The Straits Times",
-              "url": "https://www.straitstimes.com/singapore/courts-crime/megaspeed-handed-2-charges-over-crime-benefits-involving-more-than-210-4-million"
-            }
-          ],
-          "publishedAt": "2026-12-28T11:02:00+09:00",
-          "topics": [
-            "semiconductors",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ocean_Financial_Centre_20250903.jpg",
-          "imageCredit": {
-            "author": "DvTor8303",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ocean_Financial_Centre_20250903.jpg",
-            "caption": "資料写真：メガスピードの登記上の所在地であるオーシャン・ファイナンシャル・センター（2025年9月、改変なし）"
           }
         }
       ]
