@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:45:12+09:00",
+  "updatedAt": "2027-01-01T07:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,119 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0700",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T07:00:01+09:00",
+      "markets": "",
+      "highlight": "米国の国連大使代行にゼルディン環境保護局長官、現職と兼務へ",
+      "articles": [
+        {
+          "id": "2027-01-01-0700-01",
+          "title": "米国の国連大使代行にゼルディン環境保護局長官、現職と兼務へ",
+          "summary": "トランプ米大統領は31日、環境保護局（EPA）のリー・ゼルディン長官を国連大使代行に充てると発表しました。人事は即時発効し、ゼルディン氏はEPA長官を兼務します。前任のマイク・ウォルツ氏は1月1日からホワイトハウス報道官に就任します。\n\nゼルディン氏はニューヨーク州選出の元下院議員で、2025年1月にEPA長官に就きました。大統領はゼルディン氏が国際社会で米国の政策を説明する役割を果たすとの考えを示しました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us/trump-announces-lee-zeldin-acting-us-ambassador-un-2026-12-31/"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador"
+            },
+            {
+              "name": "米環境保護局（EPA）",
+              "url": "https://www.epa.gov/aboutepa/epa-administrator"
+            }
+          ],
+          "publishedAt": "2027-01-01T06:13:31+09:00",
+          "topics": [
+            "us",
+            "diplomacy",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Lee-Zeldin-EPA-Official-Portrait.jpg",
+          "imageCredit": {
+            "author": "米環境保護局（EPA、撮影者名不詳）",
+            "license": "Public domain（米国政府の著作物）",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lee-Zeldin-EPA-Official-Portrait.jpg",
+            "caption": "資料写真：リー・ゼルディン環境保護局長官の公式肖像（2025年2月3日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0700-02",
+          "title": "コンゴ政府と反政府勢力、1カ月の人道目的の戦闘停止で合意",
+          "summary": "コンゴ民主共和国政府と反政府勢力の連合体「FRN」は31日、東部の人道支援を目的とした1カ月間の戦闘停止に合意したと共同声明で発表しました。声明では現地時間31日夜（日本時間1日朝）から適用し、双方が合意すれば延長できるとしています。米国やカタール、アフリカ連合などが仲介に関与しました。\n\n戦闘が続く北キブ州と南キブ州などでは、避難民への支援やエボラ出血熱への医療対応が妨げられています。国連の専門家はルワンダが反政府勢力を支援していると報告していますが、ルワンダ政府は支援を否定しています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/africa/congo-rwanda-backed-rebels-announce-one-month-pause-fighting-east-2026-12-31/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/congo-rebels-ceasefire-ebola-kivu-humanitarian-aid-a6f1338da970523920617e8d6f68c2c6"
+            },
+            {
+              "name": "Qatar Tribune（共同声明全文）",
+              "url": "https://www.qatar-tribune.com/article/272267/latest-news/dr-congo-government-rebel-group-agree-to-one-month-humanitarian-pause-from-dec-31"
+            }
+          ],
+          "publishedAt": "2027-01-01T04:37:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security",
+            "health"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Trump-peace-deal-25.jpg",
+          "imageCredit": {
+            "author": "Daniel Torok / The White House",
+            "license": "Public domain（米国政府公式撮影）",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trump-peace-deal-25.jpg",
+            "caption": "資料写真：2025年12月4日、米国で和平・経済協定に署名するトランプ、カガメ、チセケディ各大統領（改変なし）"
+          },
+          "storyId": "congo-humanitarian-pause-2026"
+        },
+        {
+          "id": "2027-01-01-0700-03",
+          "title": "AIを利用したサイバー攻撃で米5州が非常事態宣言　バージニア州も対応",
+          "summary": "米バージニア州のアビゲイル・スパンバーガー知事は31日、州機関へのサイバー攻撃が相次いでいることを受け、非常事態を宣言しました。ロイターによると、12月にサイバー脅威を理由に非常事態を宣言した州はメリーランド、ミズーリ、カンザス、ワイオミングに続き5州目です。知事の行政命令は45日間有効で、最大1200万ドルの緊急支出と州兵の動員を認めています。\n\nバージニア州では社会福祉部門の給付関連システムなどが被害を受けており、影響を受けた住民への連絡を進めています。州政府はAIの利用によってサイバー攻撃の速度と規模が拡大しているとして、公共サービスの復旧や防御を急いでいます。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia"
+            },
+            {
+              "name": "バージニア州政府（行政命令）",
+              "url": "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+            }
+          ],
+          "publishedAt": "2027-01-01T04:52:45+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Gov._Abigail_Spanberger%2C_2026.jpg",
+          "imageCredit": {
+            "author": "Maryland GovPics / Joe Andrucyk",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gov._Abigail_Spanberger,_2026.jpg",
+            "caption": "資料写真：2026年12月11日、会議に出席したスパンバーガー州知事（元写真から抽出された画像、追加の改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0645",
       "edition": "update",
@@ -8467,6 +8580,21 @@
       "articleCount": 12,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
       "updatedAt": "2027-01-01T06:23:00+09:00"
+    },
+    {
+      "id": "congo-humanitarian-pause-2026",
+      "title": "コンゴ東部の人道目的の戦闘停止と支援",
+      "summary": "コンゴ民主共和国政府と反政府勢力FRNは、2026年12月31日に1カ月間の戦闘停止で合意しました。戦闘の影響で避難民への支援やエボラ出血熱への医療対応が困難になっており、国際的な仲介の下、支援物資の輸送や人々の移動を確保する方針です。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Trump-peace-deal-25.jpg",
+      "imageCredit": {
+        "author": "Daniel Torok / The White House",
+        "license": "Public domain（米国政府公式撮影）",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trump-peace-deal-25.jpg",
+        "caption": "資料写真：2025年12月4日、米国で和平・経済協定に署名するトランプ、カガメ、チセケディ各大統領（改変なし）"
+      },
+      "articleCount": 1,
+      "updatedAt": "2027-01-01T04:37:00+09:00"
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
