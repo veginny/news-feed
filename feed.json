@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:08:44+09:00",
+  "updatedAt": "2027-01-01T06:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,46 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0645",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T06:45:00+09:00",
+      "markets": "NY株は3指数そろって約1%下落して2026年の取引を終え、S&P500の年間上昇率は6.1%。WTI原油は5.9%高の1バレル80.87ドル、米10年債利回りは5.2%台に上昇。東京市場は年始休場。",
+      "highlight": "米国株、2026年最後の取引も下落　S&P500の年間上昇率は6.1%で2022年以来の低さ",
+      "articles": [
+        {
+          "title": "米国株、2026年最後の取引も下落　S&P500の年間上昇率は6.1%で2022年以来の低さ",
+          "summary": "31日のニューヨーク株式市場で、ダウ工業株30種平均は約441ドル（0.9%）安の4万9520ドル前後、S&P500は0.9%安の7265前後、ナスダック総合指数は1.0%安の2万4493前後で、2026年の取引を終えました。年間の上昇率はS&P500が6.1%で2022年以来の小ささとなり、ナスダックは5.4%、ダウは3.0%でした。\n\nトランプ政権がイランへの軍事行動を検討していると伝わったことで原油価格が急騰し、WTI原油先物は5.9%高の1バレル80.87ドル、北海ブレントは6.9%高の90.17ドルとなりました。米10年債利回りは5.2%台に上昇し、FRBの12月会合の議事要旨でほぼ全員が2027年の追加利上げを適当と考えていたことも重荷となりました。S&P500は12月も下落して4カ月連続の月間下落となり、AP通信によると2011年以来の長さです。",
+          "sources": [
+            {
+              "name": "Kiplinger",
+              "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today"
+            },
+            {
+              "name": "947 QDR（AP）",
+              "url": "https://www.947qdr.com/2026/12/31/20344/"
+            }
+          ],
+          "publishedAt": "2027-01-01T06:23:00+09:00",
+          "topics": [
+            "stocks",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
+          "imageCredit": {
+            "author": "Ryan Schwark",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
+            "caption": "資料写真：ニューヨーク証券取引所の正面装飾（2024年6月14日）。無加工。"
+          },
+          "id": "2027-01-01-0645-01"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0608",
       "edition": "update",
@@ -8421,20 +8461,20 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が2027年の追加利上げを想定しました。米国株は31日も下落し、2026年の上昇率はS&P500が6.1%、ナスダックが5.4%、ダウが3.0%にとどまりました。一方、台湾加権指数は34.1%、欧州STOXX600は11.9%、英国FTSE100は10.3%上昇し、香港ハンセン指数は11%超下落しました。",
+      "articleCount": 12,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2027-01-01T06:23:00+09:00"
+    },
+    {
       "id": "ukraine-yearend-ceasefire-2026",
       "title": "ロシア・ウクライナの年末年始停戦と和平協議",
       "summary": "米国の仲介で合意したロシアとウクライナの年末年始の停戦が31日に発効し、日本時間1月2日朝まで続く予定ですが、双方が相手の停戦違反を非難しています。捕虜交換は30日と31日に350人ずつ行われ、今週の交換は計1400人になりました。最終段階の交換は1月7日を軸に調整され、正教のクリスマスに合わせた次の停戦も予定されています。",
       "updatedAt": "2027-01-01T00:01:00+09:00",
       "articleCount": 3,
       "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%、インドのNifty50は約3.1%下落した一方、台湾加権指数は34.1%、英国FTSE100は10.3%上昇しました。 欧州STOXX600も2026年は11.9%上昇して4年連続高となりました。",
-      "articleCount": 11,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T23:10:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
