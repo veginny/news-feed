@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:40:14+09:00",
+  "updatedAt": "2026-12-31T09:01:26+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,112 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-0901",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T09:01:26+09:00",
+      "markets": "",
+      "highlight": "米連邦地裁、Google・Meta・TikTokの申し立てを却下　カリフォルニア州の未成年SNS規制",
+      "articles": [
+        {
+          "id": "2026-12-31-0901-01",
+          "title": "米連邦地裁、Google・Meta・TikTokの申し立てを却下　カリフォルニア州の未成年SNS規制",
+          "summary": "米カリフォルニア州北部地区連邦地裁は30日、16歳未満の利用者を対象とする州のSNS規制法（AB 1709）の施行差し止めを求めたGoogle、Meta、TikTokの申し立てを退けた。ダビラ判事は、同法が米憲法修正第1条の言論の自由や通信品位法230条に反するという各社の主張について、認められる可能性は低いと判断した。\n\n同法は、未成年者のSNS依存を抑えるため、個人の嗜好に基づく投稿表示などの機能を制限するもので、2027年1月1日に施行される。今回の判断は暫定的な差し止めを認めないものであり、法律の合憲性に関する本案の最終判断とは異なる。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/"
+            },
+            {
+              "name": "Bloomberg Law",
+              "url": "https://news.bloomberglaw.com/product-liability-and-toxics-law/social-media-giants-cant-block-california-addictive-feeds-law-25"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/589c0eabeabced2e07b8f9138ee2df79"
+            }
+          ],
+          "publishedAt": "2026-12-31T07:52:00+09:00",
+          "topics": [
+            "tech",
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/California_Capitol_2025a.jpg/1280px-California_Capitol_2025a.jpg",
+          "imageCredit": {
+            "author": "Antony-22",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_Capitol_2025a.jpg",
+            "caption": "資料写真：カリフォルニア州議会議事堂（2025年1月27日、縮小版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-0901-02",
+          "title": "米政府、AIの暗号研究を受け耐量子暗号への移行指針を具体化　重要システムを優先",
+          "summary": "米国家安全保障局（NSA）や米国立標準技術研究所（NIST）などは30日、AI研究による従来の公開鍵暗号へのリスクを踏まえた追加の共同声明を発表した。12月2日に移行の加速を求めていたが、今回、優先的に対応すべき暗号方式を明示し、機密情報を扱うシステムではNISTの耐量子計算機暗号（PQC）標準への移行を急ぐよう呼びかけた。\n\n米政府は、脅威に関する従来の評価が変わったわけではないと説明している。今回の指針は企業などが対策の優先順位を付けられるようにするもので、長期間保護が必要なデータや重要なシステムへの対応を重視する。",
+          "sources": [
+            {
+              "name": "米国家安全保障局（NSA）",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/"
+            }
+          ],
+          "publishedAt": "2026-12-31T07:02:06+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/National_Security_Agency%2C_2013.jpg/1280px-National_Security_Agency%2C_2013.jpg",
+          "imageCredit": {
+            "author": "Trevor Paglen",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Security_Agency,_2013.jpg",
+            "caption": "資料写真：米メリーランド州のNSA本部（2013年11月14日、縮小版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-0901-03",
+          "title": "韓国の2026年消費者物価、前年比2.7%上昇　12月は2.9%に加速",
+          "summary": "韓国の国家データ処が31日に発表した2026年の消費者物価指数は、前年比2.7%上昇した。2025年の2.1%を上回り、3年ぶりの高い伸びとなった。年間で石油製品が12.6%、サービス価格が2.9%上昇したことなどが物価を押し上げた。\n\n12月の指数は前年同月比2.9%上昇し、改定後の11月の2.8%から加速した。韓国銀行の物価目標である2%を上回る状態が続く中、韓国政府は2027年の年間上昇率を2.4%と見込む一方、地政学的リスクや異常気象に注意する必要があるとしている。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-inflation-quickens-27-2026-keeps-policy-tightening-bias-alive-2026-12-30/"
+            },
+            {
+              "name": "アジア経済",
+              "url": "https://view.asiae.co.kr/article/2026123108011846350"
+            },
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20261231017500002?section=economy%2Feconomic-policy"
+            }
+          ],
+          "publishedAt": "2026-12-31T08:00:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Dongdaemun_Shopping_Complex%2C_Seoul_2.jpg/1280px-Dongdaemun_Shopping_Complex%2C_Seoul_2.jpg",
+          "imageCredit": {
+            "author": "Kallerna",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Shopping_Complex,_Seoul_2.jpg",
+            "caption": "資料写真：ソウルの広蔵市場の飲食店（2022年11月29日、縮小版）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-0840",
       "edition": "update",
@@ -7581,97 +7687,6 @@
             {
               "name": "Sebastian.gg",
               "url": "https://sebastian.gg/shop"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-0901",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T09:01:03+09:00",
-      "markets": "",
-      "highlight": "トランプ米大統領、対中半導体規制法案に署名せず　拒否権は行使せず成立を容認",
-      "articles": [
-        {
-          "id": "2026-12-28-0901-01",
-          "title": "トランプ米大統領、対中半導体規制法案に署名せず　拒否権は行使せず成立を容認",
-          "summary": "トランプ米大統領は27日、先端半導体や半導体製造装置の輸出管理を強化する法案に署名しない一方、法律の成立は容認する意向を表明しました。24日に署名する考えを示していたことから、方針を転換した形です。トランプ氏は法案が中国との関係を損なうと主張しています。\n\n法案は米議会の上下両院をすでに通過しており、拒否権を行使しなければ2027年1月1日に成立する見通しです。米国の先端半導体の輸出管理に対する議会の権限を強化するほか、日本やオランダなど半導体製造装置の供給国にも影響する内容となっています。",
-          "publishedAt": "2026-12-28T06:36:00+09:00",
-          "topics": [
-            "semiconductors",
-            "us",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800114&g=int"
-            },
-            {
-              "name": "TBSテレビ",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3187460?display=1"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-          "imageCredit": {
-            "author": "Daniel Torok / White House",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-            "caption": "トランプ米大統領の公式肖像（2025年撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0901-02",
-          "title": "サッカー豪州代表、ポポビッチ監督が退任　クラブの指導者に転身へ",
-          "summary": "オーストラリアサッカー連盟は28日、男子代表のトニー・ポポビッチ監督が退任すると発表しました。クラブチームで指導する新たな機会を求めての決断と説明しています。ポポビッチ氏は2024年9月に就任し、今年のワールドカップでは豪州を決勝トーナメント1回戦に導きました。\n\n代表監督としての成績は26試合で12勝7分けでした。連盟は2027年3月の国際試合期間に向けて、後任監督の選定を進めます。",
-          "publishedAt": "2026-12-28T08:06:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ABC（オーストラリア）",
-              "url": "https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028"
-            },
-            {
-              "name": "news.com.au",
-              "url": "https://www.news.com.au/sport/football/socceroos-on-the-hunt-for-a-new-coach-after-tony-popovic-quits/news-story/2e708731f6f4df7b8f2f4882edeeb0e3"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Tony_Popovic-2010-08-03.jpg",
-          "imageCredit": {
-            "author": "Camw",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tony_Popovic-2010-08-03.jpg",
-            "caption": "シドニーFCで指導するトニー・ポポビッチ氏（2010年の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-0901-03",
-          "title": "豪クイーンズランド州の熱帯低気圧、サイクロンへの発達見通しを撤回　大雨警戒は継続",
-          "summary": "オーストラリア気象局は28日午前、クイーンズランド州北部沖の熱帯低気圧04Uがサイクロンに発達する見通しを撤回しました。現地時間午前7時時点（日本時間午前6時）にクックタウンの北約100キロにあり、中心付近の持続風速は時速55キロでした。\n\n気象局はサイクロン警報を解除した一方、強風と局地的な激しい雨への警報を継続しています。沿岸の一部では24時間で300ミリを超える降雨が予想されており、急激な浸水や洪水に警戒が必要です。気象局は住民に自治体の防災情報を確認するよう呼びかけています。",
-          "publishedAt": "2026-12-28T07:12:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "オーストラリア気象局（公式発表）",
-              "url": "https://www.bom.gov.au/cgi-bin/wrap_fwo.pl?IDQ20023.txt"
-            },
-            {
-              "name": "ABC（オーストラリア）",
-              "url": "https://www.abc.net.au/news/2026-12-28/wild-weather-australia-last-week-of-year/107539940"
             }
           ]
         }
