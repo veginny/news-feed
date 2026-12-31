@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:06:05+09:00",
+  "updatedAt": "2026-12-31T10:40:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,61 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T10:40:00+09:00",
+      "markets": "30日のNY市場はダウが続落し、ドルは堅調でした（ロイター）。東京市場は年末年始の休みに入っています。",
+      "highlight": "トランプ政権の安保高官がイラン対応を協議、新たな攻撃も選択肢と報道",
+      "articles": [
+        {
+          "title": "トランプ政権の安保高官がイラン対応を協議　新たな攻撃も選択肢と米報道",
+          "summary": "トランプ米大統領の国家安全保障担当の高官らが30日（日本時間31日）、フロリダ州の私邸「マールアラーゴ」に集まり、イランを巡る今後の対応を協議しました。ロイターは会合を知る関係者2人の話として、軍事行動の可能性も議題になると伝え、別の関係者はキューバも議題に上る可能性があると話しています。ホワイトハウスはコメント要請に答えていません。\n\nAFP通信によると、米ニュースサイトのアクシオスと米紙ニューヨーク・タイムズも30日、トランプ氏がイランを交渉の場に戻すため新たな攻撃を検討していると報じました。アクシオスが伝えた匿名の米当局者は「まだ決定はしていない」と述べたということです。ニューヨーク・タイムズは、ホルムズ海峡での攻撃や紛争の沈静化に向けた交渉について、イラン側から回答が得られないことに米当局の不満が強まっていると伝えています。大規模な軍事作戦は数カ月止まっていますが、インド当局によると29日にはホルムズ海峡で船舶が無人機の攻撃を受け、インド人船員1人が死亡しました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344801"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669603"
+            }
+          ],
+          "publishedAt": "2026-12-31T10:26:00+09:00",
+          "topics": [
+            "us",
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/3/8/1620wm/img_38eed317fbd2af50cd884a9976403fa068572.jpg",
+          "id": "2026-12-31-1040-01"
+        },
+        {
+          "title": "アルゼンチン北西部で猛暑、37人死亡　一部で気温55度",
+          "summary": "アルゼンチン北西部のフフイ州とサルタ州の保健当局は30日、年末の猛暑に関連して少なくとも37人が死亡したと発表しました。AFP通信によると、フフイ州のマンスール保健相は34人の死亡を確認し、多くは持病があって暑さで症状が悪化したと説明、「これまで経験したことのない暑さだ」と述べました。サルタ州では3人が亡くなっています。\n\nアルゼンチンのインフォバエによると、フフイ州の救急医療機関は、34人の高齢者が12月24日から27日までの4日間に亡くなったとし、例年のこの時期の平均は6人だったと説明しています。AFPは、この地域の夏の平均気温は38〜40度ほどで、先週は55度に達した地点もあったと伝えています。隣国ボリビアでもクリスマスの週に暑さで13人が亡くなりました。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669601"
+            },
+            {
+              "name": "Infobae",
+              "url": "https://infobae.com/sociedad/2026/12/28/ola-de-calor-en-jujuy-el-same-confirmo-que-murieron-34-adultos-mayores-en-cuatro-dias-por-las-altas-temperaturas"
+            }
+          ],
+          "publishedAt": "2026-12-31T10:06:00+09:00",
+          "topics": [
+            "disaster",
+            "health"
+          ],
+          "importance": 1,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/b/3/1620wm/img_b3772e726d8141a7661a54e0e4b4c0062577533.jpg",
+          "id": "2026-12-31-1040-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1006",
       "edition": "update",
@@ -7666,69 +7721,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keizaisangyosho2.jpg",
             "caption": "資料写真：経済産業省などの庁舎（2005年12月、改変なし）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-1007",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T10:07:06+09:00",
-      "markets": "",
-      "highlight": "教育プラットフォームBlackboard、復旧作業を開始　不正アクセスの経路も公表",
-      "articles": [
-        {
-          "id": "2026-12-28-1007-01",
-          "title": "教育プラットフォームBlackboard、復旧作業を開始　不正アクセスの経路も公表",
-          "summary": "教育機関向け学習管理システム「Blackboard LMS」の運営会社は日本時間28日午前、不正アクセスを受けて停止していたサービスの復旧作業を開始したと発表しました。不正アクセスはシングルサインオンの設定に関する問題を通じ、一部の利用機関の環境で発生したと説明しました。同社は直接影響を受けたとみられる機関すべてに連絡済みで、それ以外の機関ではデータへの不正アクセスはなかったとしています。\n\nまず試験環境、続いて本番環境を復旧させ、24～36時間かけて全サービスを利用可能にする見通しです。一部の機関には再開前の設定変更が必要で、運営会社は外部の専門家と引き続き調査を進めます。",
-          "publishedAt": "2026-12-28T08:30:00+09:00",
-          "topics": [
-            "software",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Blackboard（公式発表）",
-              "url": "https://www.blackboard.com/outage-updates"
-            },
-            {
-              "name": "Blackboard（稼働状況）",
-              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Blackboard_Inc..JPG",
-          "imageCredit": {
-            "author": "AgnosticPreachersKid",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackboard_Inc..JPG",
-            "caption": "米ワシントンのBlackboard旧本社（2008年撮影の資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-28-1007-02",
-          "title": "『フォートナイト』と『ロード・オブ・ザ・リング』のコラボアイテムが登場　4キャラクターの衣装を販売",
-          "summary": "Epic Gamesの『フォートナイト』で28日午前9時から、映画『ロード・オブ・ザ・リング』とのコラボアイテムがアイテムショップに登場しました。ガンダルフ、アラゴルン、レゴラス、サウロンの4キャラクターの衣装が購入できます。\n\nゴラムのサイドキックや大鷲グワイヒアのグライダーなども登場しています。衣装や関連アイテム計19点を収録したセットの価格は4500 V-Bucksです。",
-          "publishedAt": "2026-12-28T09:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Fortnite（公式アイテムショップ）",
-              "url": "https://www.fortnite.com/item-shop/offers/lord-of-the-rings-bundle-a681fdbb?assetType=Offer&itemNotAvailable=true&title=Fallow+the+Fallen"
-            },
-            {
-              "name": "FNAtlas",
-              "url": "https://fnatlas.com/shop"
-            },
-            {
-              "name": "Sebastian.gg",
-              "url": "https://sebastian.gg/shop"
-            }
-          ]
         }
       ]
     },
