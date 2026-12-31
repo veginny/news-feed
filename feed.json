@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T12:42:12+09:00",
+  "updatedAt": "2026-12-31T13:06:20+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,112 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1306",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T13:06:20+09:00",
+      "markets": "ドル円162円30銭付近",
+      "highlight": "マスク氏、次世代AIを「Grok 5」と呼ぶ方針　限定ユーザーにベータ版を提供",
+      "articles": [
+        {
+          "id": "2026-12-31-1306-01",
+          "title": "マスク氏、次世代AIを「Grok 5」と呼ぶ方針　限定ユーザーにベータ版を提供",
+          "summary": "イーロン・マスク氏は31日、開発中の次世代AIモデルについて「Grok 5」と呼ぶのが妥当だとXに投稿し、一部のユーザーにベータ版の利用を認めたことを明らかにしました。同氏によれば、テスラとSpaceXの実際の業務に基づく一部の技術評価で、既に一般公開されている最先端AIモデルを上回ったといいます。具体的な評価項目やスコアは公開しておらず、第三者による性能検証もまだありません。\n\nマスク氏はこれまで次世代モデルの開発状況を「Grok 4.8」の名称でも説明していました。今回の限定公開は利用者の意見を集めて改善するためのもので、一般提供の開始日やAPIの利用条件は明らかにされていません。",
+          "sources": [
+            {
+              "name": "Elon Musk Archive（Xの投稿記録）",
+              "url": "https://elonmuskarchive.org/posts/2138440381725319215"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/104.htm"
+            },
+            {
+              "name": "Crypto Briefing",
+              "url": "https://cryptobriefing.com/musk-grok-5-beta-select-users/"
+            }
+          ],
+          "publishedAt": "2026-12-31T10:01:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "imageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/30200746/library-musk-says-grok-5-beta-beats-public-frontier-models-on-so.jpg",
+          "imageCredit": {
+            "author": "Ot / Wikimedia Commons / Crypto Briefing",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:GigaBerlinSept2024.jpg",
+            "caption": "資料写真：テスラのドイツ・ベルリン近郊工場（2024年9月11日、Crypto Briefingによるトリミング版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-1306-02",
+          "title": "トランプ米大統領、ソマリアへの送金禁止命令に署名　人道支援などに例外",
+          "summary": "トランプ米大統領は30日、米国から、または米国を経由するソマリアへの送金を原則禁止する大統領令に署名しました。米国の個人・法人による国外からの送金も対象となり、米政府は過激派組織への資金流入を防ぐための措置だと説明しています。一方、米政府の公務や財務長官が認める人道支援・商取引などは例外となります。\n\nソマリア外務省は29日、海外からの送金に頼る世帯の暮らしや経済復興に影響が及ぶとして、米政府に規制を見送るよう求めていました。AP通信によると、2025年の同国への個人送金は全世界から計31億3000万ドルで、国内総生産の約4分の1に当たります。",
+          "sources": [
+            {
+              "name": "米ホワイトハウス",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/somalia-us-trump-remittances-ban-555601483c7cddf8cc8d742a45481e1d"
+            }
+          ],
+          "publishedAt": "2026-12-31T11:26:00+09:00",
+          "topics": [
+            "us",
+            "diplomacy",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2013_08_05_Mogadishu_Life_Economy_001_%289454732601%29.jpg/1280px-2013_08_05_Mogadishu_Life_Economy_001_%289454732601%29.jpg",
+          "imageCredit": {
+            "author": "Stuart Price / AU-UN IST / AMISOM Public Information",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_08_05_Mogadishu_Life_Economy_001_(9454732601).jpg",
+            "caption": "資料写真：ソマリアの首都モガディシオの市場（2013年8月5日、縮小版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-1306-03",
+          "title": "年末のアジア株は軟調、円相場162円台　ドル指数は年初来約9%上昇",
+          "summary": "31日のアジア市場では、日本と韓国が休場する中、MSCIアジア太平洋株指数が取引時間中に0.4%下落しました。米連邦準備制度理事会（FRB）が公表した議事要旨で追加利上げの可能性が示されたことや、AI関連の巨額投資への懸念が市場心理に影響しています。AP通信によると、香港のハンセン指数は序盤に0.4%下落し、上海総合指数は0.1%上昇しました。\n\n外国為替市場ではロイターの日本時間12時10分時点の報道で円相場が1ドル＝162円30銭付近となり、主要6通貨に対するドル指数は106.97でした。ドル指数は年初来で約9%上昇しており、米国での金融引き締めが続くかどうかが年明けの焦点となります。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2"
+            }
+          ],
+          "publishedAt": "2026-12-31T12:10:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/HKEX_CONNECT_HALL_Interior_2018.jpg/1280px-HKEX_CONNECT_HALL_Interior_2018.jpg",
+          "imageCredit": {
+            "author": "Wikipedia user - Wpcpey",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HKEX_CONNECT_HALL_Interior_2018.jpg",
+            "caption": "資料写真：香港取引所の香港金融大会堂（2018年4月27日、縮小版）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1242",
       "edition": "update",
@@ -7893,6 +7999,14 @@
   ],
   "stories": [
     {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連投資の資金調達や収益見通し、米国の金融引き締めが株式市場に影響しています。FRBが30日に公表した12月会合議事要旨では、ほぼすべての参加者が今後の追加利上げを想定し、同日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。31日のアジア市場は一部が休場し、MSCIアジア太平洋株指数は取引時間中に0.4%下落、ドル円は162円30銭付近で推移しました。次回FOMCは1月26〜27日です。",
+      "articleCount": 5,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2026-12-31T12:10:00+09:00"
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合では米国が自国への脅威を防ぐためだったと主張する一方、事務総長や中国、ロシアなどが非難しました。30日には国連の独立専門家10人が追加の武力行使を停止し、燃料封鎖や制裁を解除するよう米国に求めました。米国務長官はキューバ側と協議を続けています。",
@@ -7914,14 +8028,6 @@
       "updatedAt": "2026-12-31T06:47:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の資金調達や収益見通し、米国の金融引き締めが株式市場に影響しています。FRBが30日に公表した12月会合議事要旨では、ほぼすべての参加者が今後の追加利上げを想定していました。同日の米株式市場はS&P500が3営業日続落し、ダウ平均は493.43ドル安の4万9962.51ドルで取引を終了しました。次回FOMCは1月26〜27日です。",
-      "articleCount": 4,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T06:00:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
