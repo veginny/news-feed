@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T16:50:12+09:00",
+  "updatedAt": "2026-12-31T17:07:43+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,117 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1707",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T17:07:43+09:00",
+      "markets": "台湾加権指数は0.62%下落、2026年は34.1%上昇。",
+      "highlight": "北海道の悪天候で空の便に欠航　JAL・Peachは対象便の変更や払い戻しを無料に",
+      "articles": [
+        {
+          "id": "2026-12-31-1707-01",
+          "title": "北海道の悪天候で空の便に欠航　JAL・Peachは対象便の変更や払い戻しを無料に",
+          "summary": "年末年始の大雪のおそれを受け、北海道を発着する航空便に影響が出ている。日本航空（JAL）は31日午後4時時点で釧路、帯広、新千歳、札幌丘珠の各空港を発着する一部便に影響が出ていると発表し、対象便の航空券は手数料なしで変更・払い戻しに応じる。TBSによると、全日空（ANA）でも同日午後1時時点で新千歳発着の午後以降の14便が欠航となっていた。\n\nPeachは新千歳発着の国内線の31日から1月2日まで、仙台発着の1月1日から2日までの全便を特別対応の対象とし、運賃タイプを問わず手数料無料で振替や払い戻しを受け付ける。対象期間や手続きは各社で異なり、旅行代理店で購入した場合は購入先への問い合わせが必要となることがある。",
+          "publishedAt": "2026-12-31T16:00:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "日本航空",
+              "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+            },
+            {
+              "name": "Peach Aviation",
+              "url": "https://www.flypeach.com/news/heavy-snow"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3191310?display=1"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/%28JPN-Hokkaido%29_Peach_Airbus_A320-214_JA10VA_%40_RJCC_2026-06-04.jpg/1280px-%28JPN-Hokkaido%29_Peach_Airbus_A320-214_JA10VA_%40_RJCC_2026-06-04.jpg",
+          "imageCredit": {
+            "author": "S5A-0043",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:(JPN-Hokkaido)_Peach_Airbus_A320-214_JA10VA_@_RJCC_2026-06-04.jpg",
+            "caption": "資料写真：新千歳空港のPeach機（2026年6月4日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-1707-02",
+          "title": "台湾株、2026年は34.1%上昇　年間上昇幅は過去最大、最終日は0.62%安",
+          "summary": "台湾株式市場は31日、2026年最後の取引を終えた。台湾加権指数は前日比240.64ポイント（0.62%）安の3万8835.27ポイントで終了した。台湾の中央通信社によると、年間では9871.67ポイント（約34.1%）上昇し、年間の上昇幅としては過去最大を記録した。\n\n最終日は前日の米国株安を受け、取引時間中に一時585ポイントを超えて下落した。半導体大手TSMCは25台湾ドル（1.15%）安の2150台湾ドルで引け、聯発科技（MediaTek）は0.54%高と、主要銘柄の値動きは分かれた。",
+          "publishedAt": "2026-12-31T14:37:31+09:00",
+          "topics": [
+            "stocks",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "sources": [
+            {
+              "name": "NOWnews",
+              "url": "https://www.nownews.com/news/6905108"
+            },
+            {
+              "name": "中央社（経済日報掲載）",
+              "url": "https://money.udn.com/money/story/5607/9973063?from=edn_search_result"
+            },
+            {
+              "name": "経済日報",
+              "url": "https://money.udn.com/money/story/5607/9973060?from=edn_search_tag_result"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg",
+          "imageCredit": {
+            "author": "玄史生",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor,_Taipei_101_20160422.jpg",
+            "caption": "資料写真：台北101の台湾証券取引所投資家閲覧室（2016年撮影）"
+          }
+        },
+        {
+          "id": "2026-12-31-1707-03",
+          "title": "NVIDIA、韓国サムスン電機の半導体基板増産に9兆ウォン投資を計画か　韓国経済新聞報道",
+          "summary": "韓国経済新聞は31日、米NVIDIAがAI半導体向けの高性能パッケージ基板を確保するため、韓国サムスン電機の生産設備に合計9兆ウォンを投じる計画だと業界関係者の情報を基に報じた。韓国・世宗市と釜山市の拠点の増産が対象で、中国のIT之家による同報道の紹介では、それぞれ7兆ウォンと2兆ウォンを投じる見通しだという。\n\nサムスン電機は11月18日、NVIDIAとの提携強化を正式に発表し、両拠点への追加資金支援を検討していることや2029年からの本格量産体制を明らかにしていた。ただし、今回報じられた9兆ウォンという金額については両社の正式発表は確認されていない。",
+          "publishedAt": "2026-12-31T14:14:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "韓国経済新聞",
+              "url": "https://www.hankyung.com/article/202612313542i"
+            },
+            {
+              "name": "サムスン電機（11月18日発表）",
+              "url": "https://www.sem.samsung.com/jp/newsroom/news/view.do?id=10704"
+            },
+            {
+              "name": "IT之家（韓国経済新聞報道）",
+              "url": "https://www.ithome.com/1/050/370.htm"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg",
+          "imageCredit": {
+            "author": "Coolcaesar / Jacek Halicki（補正）",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+            "caption": "資料写真：NVIDIA本社（2018年8月4日撮影、2020年に既存の遠近補正・トリミング済み、本記事では追加改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1650",
       "edition": "update",
@@ -7597,165 +7708,6 @@
       ]
     },
     {
-      "id": "2026-12-28-1701",
-      "edition": "update",
-      "title": "速報",
-      "publishedAt": "2026-12-28T17:01:49+09:00",
-      "markets": "日経平均 59,947.27（−0.49%）",
-      "highlight": "米国がキューバを攻撃、トランプ大統領が発表　両国の緊張が新たな局面",
-      "articles": [
-        {
-          "id": "2026-12-28-1701-01",
-          "title": "米国がキューバを攻撃、トランプ大統領が発表　両国の緊張が新たな局面",
-          "summary": "トランプ米大統領は28日、米軍がキューバに対して軍事攻撃を実施したと発表しました。大統領は米国の安全保障上の脅威を取り除く目的だったと主張し、作戦は成功したとの認識を示しました。キューバが米国に対して攻撃的な行動を取れば、さらに強い対応をすると警告しました。\n\n米政府はこれまでキューバへの経済制裁などを通じて圧力を強めてきており、今回の発表で両国間の緊張は新たな局面を迎えました。現時点で被害の全容やキューバ政府の反応は確認されていません。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800661&g=flash"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15446400.html"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3188678?display=1"
-            }
-          ],
-          "publishedAt": "2026-12-28T16:17:00+09:00",
-          "topics": [
-            "us",
-            "diplomacy",
-            "security"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "storyId": "us-cuba-tensions-2026",
-          "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
-          "imageCredit": {
-            "author": "Molly Riley / The White House",
-            "license": "Public domain（米国政府の公式撮影）",
-            "licenseUrl": "https://www.whitehouse.gov/copyright/",
-            "sourceUrl": "https://www.whitehouse.gov/gallery/",
-            "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1701-02",
-          "title": "マレーシア国王、現政権の維持を表明　全閣僚の職務再開と小幅な内閣改造を承認",
-          "summary": "マレーシア王室は28日、イブラヒム国王がアンワル首相の助言に基づく議会解散まで、現連邦政府の体制を維持する方針を示したと発表しました。国王は全閣僚と副大臣が職務を再開することを承認し、首相が提案した小幅な内閣改造にも同意しました。国王は政党間の政治的な働きかけには応じない考えも示しています。\n\n連立からの支持撤回を巡って政権内の対立が続いていましたが、統一マレー国民組織（UMNO）の幹事長は同日、国王の方針に従って党所属の政府役職者が職務を維持すると表明しました。内閣改造の具体的な内容はまだ発表されていません。",
-          "sources": [
-            {
-              "name": "ベルナマ通信",
-              "url": "https://www.bernama.com/en/news.php?id=2652591"
-            },
-            {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/28/all-umno-representatives-to-retain-govt-posts-under-kings-decree-says-party-sec-gen"
-            }
-          ],
-          "publishedAt": "2026-12-28T15:45:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Anwar_Ibrahim_%282024-05-23%29.jpg",
-          "imageCredit": {
-            "author": "首相官邸ホームページ",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_(2024-05-23).jpg",
-            "caption": "資料写真：アンワル首相（2024年5月、掲載ファイルを改変せず使用）"
-          }
-        },
-        {
-          "id": "2026-12-28-1701-03",
-          "title": "日経平均297円安、6万円割れ　米半導体輸出規制への懸念で関連株売られる",
-          "summary": "28日の東京株式市場で日経平均株価は続落し、前週末比297円77銭安の5万9947円27銭で引けました。下落率は0.49%でした。米国の対中半導体輸出規制強化への警戒から、ハイテク関連銘柄の一部に売りが出ました。\n\n一方、東証株価指数（TOPIX）は前週末比5.61ポイント高の3916.57で取引を終えました。日経平均は取引時間中に5万9787円45銭まで下落する場面もありました。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15446164.html"
-            },
-            {
-              "name": "日本経済新聞（日経平均プロフィル）",
-              "url": "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=12282026&idx=nk225"
-            }
-          ],
-          "publishedAt": "2026-12-28T15:30:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Outside_Tokyo_Stock_Exchange_%2859463%29.jpg",
-          "imageCredit": {
-            "author": "Syced",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
-            "caption": "資料写真：東京証券取引所（2025年12月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1701-04",
-          "title": "韓国政府、国産AIサービス「AI for All」の回答精度改善へ　先端AIモデル開発も視野",
-          "summary": "韓国大統領府のAI未来企画首席秘書官のイ・ヘミン氏は28日の記者会見で、政府が支援する無料AIサービス「AI for All」の誤回答への対応に全力を挙げていると説明しました。今月15日に始まった同サービスにはSKテレコム、KT、カカオが参加し、国産技術を用いたAIエージェントを広く提供することを目指しています。利用者からの指摘を受け、開発側は推論の誤りを減らすための追加学習などを進めています。\n\nイ氏によると、ボランティアによるテストと意見収集が30日まで行われます。さらに2027年前半にも最先端のAIモデル開発に着手し、年内に中国の公開モデルに匹敵する性能を目指す方針を示しました。",
-          "sources": [
-            {
-              "name": "ロイター（The Star掲載）",
-              "url": "https://www.thestar.com.my/tech/tech-news/2026/12/28/south-korea-mounts-039all-out-efforts039-to-fix-errors-in-homegrown-ai-service"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://www.yna.co.kr/view/AKR20261227046500017"
-            }
-          ],
-          "publishedAt": "2026-12-28T16:15:06+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/20240720_cheongwadae_main_building_01.jpg",
-          "imageCredit": {
-            "author": "*Youngjin",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240720_cheongwadae_main_building_01.jpg",
-            "caption": "資料写真：ソウルの青瓦台本館（2024年7月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1701-05",
-          "title": "全国高校サッカー選手権が開幕　三重が堀越をPK戦4-1で破る",
-          "summary": "第105回全国高校サッカー選手権大会が28日、東京の国立競技場で開幕しました。開幕戦で三重県代表の三重高校と東京B代表の堀越高校が対戦し、前後半を0-0で終えました。PK戦では三重が4人連続で成功し、4-1で勝利しました。\n\n三重は2回戦に進出しました。今大会には全国から48校が出場し、決勝は2027年1月11日に国立競技場で行われる予定です。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3188131?display=1"
-            },
-            {
-              "name": "日本サッカー協会（公式試合結果）",
-              "url": "https://www.jfa.jp/match/alljapan_highschool_2026/match_page/m1.html"
-            }
-          ],
-          "publishedAt": "2026-12-28T16:47:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Exterior_of_Japan_National_Stadium.jpg",
-          "imageCredit": {
-            "author": "Indiana jo",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_Japan_National_Stadium.jpg",
-            "caption": "資料写真：東京の国立競技場（2022年10月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7958,6 +7910,13 @@
   ],
   "stories": [
     {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "元日から日本海側を中心に大雪や強風のおそれがあり、気象庁は北陸で2日正午から24時間に最大100センチの降雪を予想しています。JR北海道の計画運休やJR東日本の新幹線の運行警戒に加え、31日には航空便にも欠航が発生しました。JALとPeachは対象航空券の手数料無料での振替や払い戻しに対応し、国交省は帰省先から戻る日程や経路の変更を検討するよう呼びかけています。",
+      "updatedAt": "2026-12-31T16:00:00+09:00",
+      "articleCount": 4
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。米政権は自国への脅威となる兵器を破壊したと主張していますが、米情報機関の分析ではキューバの長距離兵器の能力は確認されていなかったとロイターやCNNが報じました。在キューバ米大使館は30日、滞在する米国民に出国の検討を勧告しました。",
@@ -7970,22 +7929,15 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 22
-    },
-    {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末年始は低気圧の発達や強い冬型の気圧配置で、日本海側を中心に大雪や強風のおそれがあります。JR北海道は31日から1月2日まで特急などを計画運休し、JR東日本も新幹線5路線に影響の可能性を発表しました。31日午後の気象庁・国交省の緊急会見では、北陸で2日正午から24時間に最大100センチの降雪を予想し、Uターンの日程や経路の変更を検討するよう呼びかけました。",
-      "updatedAt": "2026-12-31T14:00:00+09:00",
-      "articleCount": 3
+      "articleCount": 21
     },
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。31日の香港ハンセン指数は年内最終取引を22,773ポイントで終え、年間で11%超、ハンセンテック指数は36%超下落しました。次回FOMCは1月26〜27日です。",
-      "articleCount": 6,
+      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。31日の香港ハンセン指数は年間で11%超、ハンセンテック指数は36%超下落した一方、台湾加権指数は年間34.1%上昇し、上昇幅は過去最大となりました。次回FOMCは1月26〜27日です。",
+      "articleCount": 7,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T13:29:00+09:00"
+      "updatedAt": "2026-12-31T14:37:31+09:00"
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
