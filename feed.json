@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T15:04:02+09:00",
+  "updatedAt": "2026-12-31T16:02:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,49 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1602",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T16:02:57+09:00",
+      "markets": "",
+      "highlight": "Huawei、大容量12100mAh電池の「nova 17 超能版」予約受付を開始",
+      "articles": [
+        {
+          "id": "2026-12-31-1602-01",
+          "title": "Huawei、大容量12100mAh電池の「nova 17 超能版」予約受付を開始",
+          "summary": "中国のファーウェイは31日、中国市場向けスマートフォン「nova 17 超能版（Super Edition）」の予約受付を現地時間12時8分に開始した。長時間駆動を重視したモデルで、同社の公式SNSによると、バッテリー容量は12100mAhに達する。\n\n中国の公式販売サイトでは256GBと512GBのストレージ容量が選択でき、赤・黒・白の3色が用意される。nova 17シリーズには通常版と横幅の広い画面の「nova 17 View」も含まれており、先行して予約受付が始まっている。シリーズの正式発表会は2027年1月5日14時30分（日本時間15時30分）に予定され、価格とその他の詳細仕様は未公表だ。",
+          "publishedAt": "2026-12-31T13:08:00+09:00",
+          "topics": [
+            "tech",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/240.htm"
+            },
+            {
+              "name": "Gizmochina",
+              "url": "https://www.gizmochina.com/2026/12/31/huawei-nova-17-nova-17-view-specs-leak/"
+            },
+            {
+              "name": "ITBear",
+              "url": "https://www.itbear.com.cn/html/2026-12/1651014.html"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Huawei_store_in_Qibao_Shanghai_May_2026.jpg/1280px-Huawei_store_in_Qibao_Shanghai_May_2026.jpg",
+          "imageCredit": {
+            "author": "4300streetcar",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huawei_store_in_Qibao_Shanghai_May_2026.jpg",
+            "caption": "資料写真：上海・七宝のファーウェイ店舗（2026年5月4日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1504",
       "edition": "update",
@@ -7655,96 +7698,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exterior_of_Japan_National_Stadium.jpg",
             "caption": "資料写真：東京の国立競技場（2022年10月、改変なし）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-1601",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T16:01:57+09:00",
-      "markets": "",
-      "highlight": "イオンネットスーパー、不正アクセスでサービス停止　影響範囲を調査",
-      "articles": [
-        {
-          "id": "2026-12-28-1601-01",
-          "title": "イオンネットスーパー、不正アクセスでサービス停止　影響範囲を調査",
-          "summary": "イオンリテールは28日、食品などを注文できる「おうちでイオン イオンネットスーパー」が不正アクセスを受けたと発表しました。同社は26日朝にシステムの異常を検知し、サイトを停止して原因の調査を進めていました。影響のある範囲は関東、中部、近畿、中国・四国地方で、新規注文やサイト上での変更などができない状態です。\n\n注文済み商品のキャンセルや配送日の変更については、店頭などで受け付けています。同社は影響範囲を調査中で、システムの安全性と復旧を確認した後に再開時期を案内するとしています。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15446179.html"
-            },
-            {
-              "name": "福島放送（ANN）",
-              "url": "https://www.kfb.co.jp/news/article/17169919"
-            }
-          ],
-          "publishedAt": "2026-12-28T14:46:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Aeon_Tower_1.jpg",
-          "imageCredit": {
-            "author": "掬茶",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeon_Tower_1.jpg",
-            "caption": "資料写真：イオングループ本社ビル（2012年2月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1601-02",
-          "title": "任天堂、2026年のダウンロード売上ランキング発表　Switch 2は『ぽこ あ ポケモン』首位",
-          "summary": "任天堂は28日、Nintendo Switch 2とNintendo Switchそれぞれの2026年年間ダウンロードランキングを発表しました。Switch 2では『ぽこ あ ポケモン』が首位となり、『スプラトゥーン レイダース』『ゼルダの伝説 時のオカリナ』が続きました。初代Switchでは『リズム天国 ミラクルスターズ』が首位、『トモダチコレクション わくわく生活』が2位でした。\n\n集計期間は1月1日から12月21日までで、ニンテンドーeショップとNintendo Storeの有料ダウンロードソフトの販売金額を基準にしています。販売本数の順位ではなく、ソフトと本体のセットなども対象に含まれます。",
-          "sources": [
-            {
-              "name": "任天堂公式 Nintendo Store",
-              "url": "https://store-jp.nintendo.com/feature/feature_year_dl_ranking_2026"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437306"
-            }
-          ],
-          "publishedAt": "2026-12-28T15:02:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Nintendo_Headquarters_in_Kyoto.jpg",
-          "imageCredit": {
-            "author": "Insightwm",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nintendo_Headquarters_in_Kyoto.jpg",
-            "caption": "資料写真：任天堂本社（2024年4月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1601-03",
-          "title": "『エリオスライジングヒーローズ』、オンライン版終了に伴う有償通貨の払戻し受付を案内",
-          "summary": "Happy Elementsは28日、オンライン版のサービス終了に伴い、『エリオスライジングヒーローズ』の未使用有償ルビーについて払戻しの手続きを公表しました。受付期間は28日午後3時から2027年3月30日午後2時59分までです。対象となるのはサービス終了時に対象アカウントが保有する未使用の有償ルビーで、無償分は含まれません。\n\n払戻しの申請はVer.9.0.0以降のオフライン版アプリで行い、申請完了までアプリを削除しないよう呼びかけています。2020年8月に始まったオンライン版は28日午後2時59分に終了する日程が公表されており、オフライン版では従来のストーリーなどを閲覧できる予定です。",
-          "sources": [
-            {
-              "name": "エリオスR公式（払戻し公告）",
-              "url": "https://helios-r.jp/refund_notice/"
-            },
-            {
-              "name": "エリオスR公式（移行案内）",
-              "url": "https://helios-r.jp/news/gHQifl2IBEs4/"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/433265"
-            }
-          ],
-          "publishedAt": "2026-12-28T16:01:57+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1
         }
       ]
     },
