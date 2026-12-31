@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T02:00:01+09:00",
+  "updatedAt": "2027-01-01T02:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,63 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T02:45:00+09:00",
+      "markets": "東京市場は年末年始の休場中です。",
+      "highlight": "フーシ派が紅海南部に機雷敷設とサウジ主導連合軍　26個を除去",
+      "articles": [
+        {
+          "title": "フーシ派が紅海南部に機雷敷設とサウジ主導連合軍　26個を除去、「海上テロ」と非難",
+          "summary": "イエメンの親イラン武装組織フーシ派と戦うサウジアラビア主導の連合軍は12月31日、フーシ派が紅海南部で浮遊機雷の敷設を始めたと発表しました。連合軍のマリキ報道官はXへの投稿で、国際航路に意図的に置かれたとみられる機雷26個を見つけて除去したと説明し、機雷の敷設は航行の安全と自由を損なう「海上テロ」だと非難しました。連合軍は探知と除去を続けるとしています。\n\nイエメン政府軍は、海軍がフーシ派の機雷4個が島の海岸に漂着しているのを見つけたと発表しましたが、連合軍の26個に含まれるかは分かっていません。UAEのザ・ナショナルによると、フーシ派は現地時間31日未明にリヤドの高層ビルからの退避を呼びかけ、連合軍はその後、リヤド方面に向けて発射された弾道ミサイルを迎撃したと発表しました。ホルムズ海峡が封鎖されるなか、紅海は中東の産油国にとって重要な輸出路になっており、商船の航行への影響が焦点です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344822"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/saudi-arabia/coalition-accuses-houthis-of-planting-naval-mines-in-southern-red-sea-3018425"
+            },
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/31/saudi-led-coalition-says-houthis-have-positioned-naval-mines-in-red-sea/"
+            }
+          ],
+          "publishedAt": "2026-12-31T23:26:52+09:00",
+          "topics": [
+            "security",
+            "energy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/f/1200x/img_ef2b39b6280aa4cfb6a873e9f6969d7737178.jpg",
+          "id": "2027-01-01-0245-01"
+        },
+        {
+          "title": "吉良大弥がWBAフライ級王座獲得　プロ6戦目で世界2階級制覇",
+          "summary": "プロボクシングのWBA世界ライトフライ級王者、吉良大弥選手（23、志成）は12月31日、東京・EBARA WAVEアリーナおおたで行われたWBA世界フライ級王座決定戦で、同級4位のジャンカルロス・バルガス選手（ベネズエラ）に9回2分23秒TKOで勝ち、世界2階級制覇を果たしました。東京スポーツによると、2回に1度、8回に3度のダウンを奪いました。バルガス選手は22戦全勝（16KO）でした。\n\nプロ6戦目での2階級制覇で、時事通信は井上尚弥選手と田中恒成選手の8戦目を抜く日本男子最速、東京スポーツはロマチェンコ選手の7戦目を上回る世界最速と伝えています。吉良選手はライトフライ級の王座を返上せずに臨み、戦績は6戦全勝（5KO）になりました。試合後は、来年中に団体内の王座を統一し、体重が許す限り4団体統一も目指すと話しました。",
+          "sources": [
+            {
+              "name": "nippon.com（時事）",
+              "url": "https://www.nippon.com/ja/articles/-/59702"
+            },
+            {
+              "name": "東スポWEB",
+              "url": "https://www.tokyo-sports.co.jp/articles/-/415039"
+            }
+          ],
+          "publishedAt": "2026-12-31T20:01:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://tokyo-sports.ismcdn.jp/mwimgs/8/6/1200w/img_86f41a59b262b95e2a8e0f991201862e261715.jpg",
+          "id": "2027-01-01-0245-02"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0200",
       "edition": "update",
@@ -7968,49 +8025,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_-_original.jpg",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
             "caption": "ワシントンの米連邦最高裁庁舎（2009年撮影）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-0202",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T02:02:51+09:00",
-      "markets": "",
-      "highlight": "Blackboard、世界の学習システムを大部分復旧　被害を受けた一部顧客は除く",
-      "articles": [
-        {
-          "id": "2026-12-29-0202-01",
-          "title": "Blackboard、世界の学習システムを大部分復旧　被害を受けた一部顧客は除く",
-          "summary": "米教育ソフト企業Blackboardは28日、サイバーセキュリティー事案に伴う世界的な学習管理システム（LMS）の停止について、直接影響を受けた一部の顧客を除いて復旧したと発表しました。公式の稼働状況ページを復旧後の監視段階に移しています。ログインできない機関に対しては、認証設定を確認し、必要に応じてサポートに連絡するよう案内しました。\n\nベルギーのアントワープ大学も同日、動作試験が完了して学生・教員向けにサービスを再開したと発表しました。同大学ではデータの窃取は確認されておらず、試験期間中は代替の学習環境を引き続き利用可能にする方針です。",
-          "publishedAt": "2026-12-28T22:35:23+09:00",
-          "sources": [
-            {
-              "name": "Blackboard（稼働状況）",
-              "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
-            },
-            {
-              "name": "アントワープ大学",
-              "url": "https://www.uantwerpen.be/nl/overuantwerpen/pers/persberichten-nieuws/2026/blackboard-update/"
-            },
-            {
-              "name": "ノースダコタ大学システム（稼働状況）",
-              "url": "https://status.ndus.edu/notices/btihdloopaffzivc-blackboard-lms-service-interruption-global-incident-report-for-blackboard-inc"
-            }
-          ],
-          "topics": [
-            "software",
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Blackboard_Inc..JPG",
-          "imageCredit": {
-            "author": "AgnosticPreachersKid",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blackboard_Inc..JPG",
-            "caption": "米ワシントンのBlackboard旧本社（2008年撮影の資料写真）"
           }
         }
       ]
