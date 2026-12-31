@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:00:01+09:00",
+  "updatedAt": "2027-01-01T08:05:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,51 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0805",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T08:05:21+09:00",
+      "markets": "",
+      "highlight": "NVIDIA株、2026年は27.7%下落　半導体株指数の上昇と対照的",
+      "articles": [
+        {
+          "id": "2027-01-01-0805-01",
+          "title": "NVIDIA株、2026年は27.7%下落　半導体株指数の上昇と対照的",
+          "summary": "米半導体大手NVIDIAの株価は31日、前日比1.3%安となり、2026年の年間下落率は27.7%となりました。10〜12月の3カ月間では約41%下落し、ロイターによると時価総額は一時の約5兆8000億ドルから約3兆2800億ドルに縮小しました。一方、フィラデルフィア半導体株指数（SOX）は年間31.9%上昇しました。\n\nNVIDIAの直近四半期の売上高は前年同期比103%増の1158億ドルで、AI向け半導体需要は依然として大きい状況です。株価の下落にはAI投資の採算への懸念に加え、同社の輸出管理をめぐる米当局の監視強化や経営上の問題が影響しているとロイターなどは報じています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/"
+            },
+            {
+              "name": "Investing.com",
+              "url": "https://ca.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5033445"
+            },
+            {
+              "name": "NVIDIA（決算発表）",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/"
+            }
+          ],
+          "publishedAt": "2027-01-01T06:10:00+09:00",
+          "topics": [
+            "semiconductors",
+            "stocks",
+            "ai"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Jensen_huang_stanford_2026-04-30_010.jpg",
+          "imageCredit": {
+            "author": "Anders Eidesvik",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_010.jpg",
+            "caption": "資料写真：スタンフォード大学で講演したNVIDIAのジェンスン・フアンCEO（2026年4月30日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0700",
       "edition": "update",
@@ -8220,158 +8265,6 @@
       ]
     },
     {
-      "id": "2026-12-29-0758",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T07:58:40+09:00",
-      "markets": "",
-      "highlight": "NASA、アルテミスIIIのロケットが発射台に到着　燃料充填試験へ",
-      "articles": [
-        {
-          "id": "2026-12-29-0758-01",
-          "title": "NASA、アルテミスIIIのロケットが発射台に到着　燃料充填試験へ",
-          "summary": "NASAは28日、有人月探査計画アルテミスIIIに使うSLSロケットの一部が米フロリダ州ケネディ宇宙センターの発射台に到着したと発表しました。移動は約10時間かかり、現地時間午後4時ごろに完了しました。今後は燃料充填試験に向けた準備を進めます。\n\nアルテミスIIIでは2027年に4人の宇宙飛行士を地球周回軌道に送り、民間企業が開発する月着陸船との接近・ドッキングを実証する計画です。2028年の有人月着陸を目指すアルテミスIVに向けた準備の一環となります。",
-          "publishedAt": "2026-12-29T07:54:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "NASA（到着発表）",
-              "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/"
-            },
-            {
-              "name": "NASA（発射台のライブ映像）",
-              "url": "https://www.youtube.com/watch?v=PhI1EBqEcmc"
-            }
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261228-mh-jls01-artemis-iii-short-stack-rollout-vab-to-lc39b-won-m28755-00-01-10-12-still002-1.png",
-          "imageCredit": {
-            "author": "NASA/Jonathan Shaban",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
-            "caption": "現地時間12月28日、ケネディ宇宙センターの発射台に到着したアルテミスIIIのロケット（NASA撮影、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-0702",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T07:02:47+09:00",
-      "markets": "米ダウ57.23ドル安、WTI79.89ドル",
-      "highlight": "国連安保理、キューバ情勢巡り緊急会合の開催決定　日本時間30日午前0時",
-      "articles": [
-        {
-          "id": "2026-12-29-0702-01",
-          "title": "国連安保理、キューバ情勢巡り緊急会合の開催決定　日本時間30日午前0時",
-          "summary": "国連安全保障理事会は28日、米国によるキューバへの軍事攻撃を受け、29日午前10時（日本時間30日午前0時）に緊急会合を開くことを決めました。今月の議長国リベリアが開催日程を明らかにしました。ロシアの国連代表部によると、ロシアと中国も会合の開催を求めています。\n\nキューバは安保理に加え、国連総会でも緊急会合を開くよう要請していました。安保理では緊張緩和に向けた国際社会の対応が焦点となります。",
-          "publishedAt": "2026-12-29T05:59:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "security"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15448522.html"
-            },
-            {
-              "name": "AFP通信（NAMPA掲載）",
-              "url": "https://www.nampa.org/text/23100484"
-            },
-            {
-              "name": "国連",
-              "url": "https://transcripts.un.org/en/asset/k1o/k1obh81lc9"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/United_Nations_Headquarters_-_Security_Council_chamber%2C_straight-on_view.jpg",
-          "imageCredit": {
-            "author": "Jdforrester",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_straight-on_view.jpg",
-            "caption": "資料写真：ニューヨークの国連安保理議場（2024年9月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-0702-02",
-          "title": "NYダウ57ドル安、3営業日ぶり反落　ナスダックも下落",
-          "summary": "28日の米株式市場で、ダウ工業株30種平均は連休前の24日比57.23ドル安（0.11%安）の50,481.92ドルで取引を終えました。S&P500は0.16%安、ナスダック総合指数は0.38%安でした。米国のキューバ攻撃に伴う地政学リスクや、対中AI半導体輸出規制を巡る懸念が投資家の心理を圧迫しました。\n\n大型テック株や旅行関連株が下落する一方、レアアース関連株の一部は上昇しました。年末休暇で米市場の売買高は直近20営業日の平均を下回りました。",
-          "publishedAt": "2026-12-29T06:00:00+09:00",
-          "topics": [
-            "stocks",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/us-stock-futures-fall-cuba-strikes-looming-chip-curbs-sap-risk-appetite-2026-12-28/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-1ddfc7c05f6a6ae4723282764044f2be"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15448590.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/NYSE_facade.jpg",
-          "imageCredit": {
-            "author": "Ryan Schwark",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NYSE_facade.jpg",
-            "caption": "資料写真：ニューヨーク証券取引所（2024年6月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-0702-03",
-          "title": "NY原油先物79.89ドル、3営業日続落　キューバ情勢の供給への影響は限定的との見方",
-          "summary": "28日のニューヨーク原油先物市場で、米国産WTIの2027年2月渡しは前営業日比1.04ドル安の1バレル79.89ドルで終了し、3営業日続落しました。北海ブレント原油も65セント安の90.15ドルとなりました。米国によるキューバへの軍事攻撃を受けて一時上昇しましたが、キューバは主要な原油供給国ではなく、供給への影響は限定的との見方が広がりました。\n\n市場では中東情勢や米国とイランの交渉の行方も引き続き注視されています。",
-          "publishedAt": "2026-12-29T04:42:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15448602.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/"
-            },
-            {
-              "name": "みんかぶ",
-              "url": "https://fu.minkabu.jp/news/741756"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pumpjacks_in_Texas.JPG",
-          "imageCredit": {
-            "author": "ErgoSum88",
-            "license": "Public domain（著作者による権利放棄）",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pumpjacks_in_Texas.JPG",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpjacks_in_Texas.JPG",
-            "caption": "資料写真：米テキサス州ミッドランド近郊の油田（2006年7月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8576,8 +8469,8 @@
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が2027年の追加利上げを想定しました。米国株は31日も下落し、2026年の上昇率はS&P500が6.1%、ナスダックが5.4%、ダウが3.0%にとどまりました。一方、台湾加権指数は34.1%、欧州STOXX600は11.9%、英国FTSE100は10.3%上昇し、香港ハンセン指数は11%超下落しました。",
-      "articleCount": 12,
+      "summary": "AI投資の採算や資金調達への懸念、米国の金融引き締めが市場に影響しています。FRBの議事要旨でほぼ全参加者が2027年の追加利上げを想定し、2026年の米S&P500の上昇率は6.1%、ナスダックは5.4%、ダウは3.0%にとどまりました。半導体株指数は31.9%上昇しましたが、NVIDIAは27.7%下落するなど、AI関連株の値動きには差が生じています。",
+      "articleCount": 13,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
       "updatedAt": "2027-01-01T06:23:00+09:00"
     },
@@ -8624,7 +8517,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 15
+      "articleCount": 14
     },
     {
       "id": "iss-cooling-system-repair",
