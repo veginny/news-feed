@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:06:22+09:00",
+  "updatedAt": "2026-12-31T20:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,60 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-2045",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T20:45:00+09:00",
+      "markets": "東京市場は年末年始の休場中。原油先物は米国の対イラン再攻撃検討の報道を受けて大きく上昇しています。",
+      "highlight": "インド・カシミールのグレズ渓谷で雪崩、約60人死亡のおそれ",
+      "articles": [
+        {
+          "title": "インド・カシミールで雪崩、約60人死亡のおそれ　数十年ぶりの大雪で村が孤立",
+          "summary": "インドのジャム・カシミール連邦直轄領のオマル・アブドラ首相は31日、グレズ渓谷のGGシェイク村で起きた雪崩による死者が約60人に上る可能性が高いと明らかにしました。ロイター通信によると、少なくとも28人の遺体が収容されています。渓谷は大雪のため1週間にわたって交通が遮断されています。\n\nアブドラ首相はXへの投稿で、死者数はまだ確定していないとしたうえで、地元選出の議員が現地で対応を調整していると説明しました。国家災害対応部隊（NDRF）が現場に向かい、インド空軍も特別部隊を編成して地元当局と調整していますが、降り続く雪で救助は難航しています。ヒマラヤ地域は数十年ぶりの大雪に見舞われており、悪天候に関連する事故などですでに少なくとも25人が死亡しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344813"
+            },
+            {
+              "name": "The Pioneer",
+              "url": "https://dailypioneer.com/india/jammu-kashmir-gurez-valley-avalanche-death-toll"
+            }
+          ],
+          "publishedAt": "2026-12-31T19:02:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 3,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/8/1200x/img_78a60024f8597267124581e4e245d03777279.jpg",
+          "id": "2026-12-31-2045-01"
+        },
+        {
+          "title": "イラン外相「戦争への準備は整っている」　米の攻撃再開検討の報道受け警告",
+          "summary": "イランのアラグチ外相は31日、米国との全面的な戦闘が再開された場合にも対応する用意があると警告し、「われわれを脅すな。戦争への備えはできている」と述べました。ロイター通信によると、アラグチ氏は児童と教員175人が死亡した南部ミナブの女子校の現場を訪れ、新たな攻撃は中東全域を脅かすと語りました。イタリアのLaPresse通信は、同氏が「これまで以上に備えている」とも述べたと伝えています。\n\nトランプ米大統領は30日、フロリダ州の私邸マールアラーゴで国家安全保障担当の高官らと、軍事行動の再開を含む対応の選択肢を協議したと関係筋が明らかにしています。イラン軍は31日、ホルムズ海峡でタンカー7隻が機雷に触れて炎上したと発表しましたが、ロイターは独自に確認できていないとしています。一方、カタール政府は、仲介役のカタールとオマーンが緊張緩和に向けた新たな協議を進めていると明らかにしました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344815"
+            },
+            {
+              "name": "LaPresse",
+              "url": "https://uk.lapresse.it/world-en/2026/12/31/iran-araghchi-we-are-more-ready-than-ever-for-war/"
+            }
+          ],
+          "publishedAt": "2026-12-31T20:31:00+09:00",
+          "topics": [
+            "us",
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/7/1200x/img_277c047a0e9e72e9383263cbae51eaf8102678.jpg",
+          "id": "2026-12-31-2045-02"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-2006",
       "edition": "update",
@@ -7771,103 +7825,6 @@
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
             "caption": "資料写真：会場の東京体育館（2024年4月撮影）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-2008",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T20:08:57+09:00",
-      "markets": "",
-      "highlight": "デジタル庁、政府職員らの個人情報約6万1千件が漏えいした可能性　ファイル共有サービスで",
-      "articles": [
-        {
-          "id": "2026-12-28-2008-01",
-          "title": "デジタル庁、政府職員らの個人情報約6万1千件が漏えいした可能性　ファイル共有サービスで",
-          "summary": "デジタル庁は28日、政府機関向けのファイル共有サービスで扱っていた個人情報約6万1千件が外部に漏えいした可能性があると発表しました。対象は利用機関の職員や業務に関わった公務員、事業者などで、氏名約4万1千件、電話番号と住所各約1万5千件などが含まれます。\n\n調査で7月30日から11月12日までに正規の共有先以外からアクセスがあったと確認し、11月12日にサービスを停止しました。現時点で個人情報の悪用による被害は確認されていません。デジタル庁は対象者を特定して個別に連絡するとともに、不審なメールや電話に注意するよう呼びかけています。",
-          "publishedAt": "2026-12-28T18:34:00+09:00",
-          "sources": [
-            {
-              "name": "デジタル庁",
-              "url": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15447058.html"
-            }
-          ],
-          "topics": [
-            "software",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tokyo_Garden_Terrace3.jpg",
-          "imageCredit": {
-            "author": "江戸村のとくぞう",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Garden_Terrace3.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "デジタル庁が入居する東京ガーデンテラス紀尾井町（資料写真、2016年撮影）"
-          }
-        },
-        {
-          "id": "2026-12-28-2008-02",
-          "title": "海洋研究開発機構、研究船3隻のサーバーから情報流出　未公開の観測データも",
-          "summary": "海洋研究開発機構（JAMSTEC）は28日、研究船「かいめい」「白鳳丸」「新青丸」と横浜研究所の情報サーバーで不正アクセスが確認され、情報が流出したと発表しました。研究船からは267人分の氏名や所属などの個人情報と、一部未公開の観測データを含む118ファイルが漏えいしました。\n\n横浜研究所では、地球シミュレータを利用した公開済み論文の著者情報が流出しましたが、研究解析データの漏えいは確認されていません。研究船の運航や地球シミュレータの運用への支障は生じていないとしています。機構は対象となるサーバーを外部ネットワークから切り離し、調査と対象者への連絡を進めます。",
-          "publishedAt": "2026-12-28T18:05:00+09:00",
-          "sources": [
-            {
-              "name": "海洋研究開発機構",
-              "url": "https://www.jamstec.go.jp/j/about/press_release/20261228/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15446937.html"
-            }
-          ],
-          "topics": [
-            "science",
-            "software"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/JAMSTEC_research_vessel_KAIMEI.jpg",
-          "imageCredit": {
-            "author": "IikaJzuchiN",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JAMSTEC_research_vessel_KAIMEI.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "東京湾を航行する海底広域研究船「かいめい」（資料写真、2019年1月）"
-          }
-        },
-        {
-          "id": "2026-12-28-2008-03",
-          "title": "岐阜市の自動運転バスが全便運休　運行事業者のサーバーに不正アクセス",
-          "summary": "岐阜市は28日、自動運転バス「GIFU HEART BUS」を26日から全便運休していると発表しました。25日に運行事業者のサーバーへの不正アクセスが確認され、安全確保を優先して運休を決めました。市によると、情報漏えいは確認されていません。\n\nこのバスは2023年11月から5年間の継続運行に取り組む事業で、市中心部などを無料で運行しています。市は不正アクセスの原因究明と再発防止、セキュリティ対策の強化を進めており、運行再開時期は改めて発表するとしています。",
-          "publishedAt": "2026-12-28T18:30:00+09:00",
-          "sources": [
-            {
-              "name": "岐阜市",
-              "url": "https://www.city.gifu.lg.jp/kurashi/douro/1002587/1023154/1023168.html"
-            },
-            {
-              "name": "中日新聞",
-              "url": "https://www.chunichi.co.jp/article/1359455?rct=gifu"
-            }
-          ],
-          "topics": [
-            "mobility",
-            "software"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Gifu_City_Hall_20220503.jpg",
-          "imageCredit": {
-            "author": "先従隗始",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gifu_City_Hall_20220503.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "岐阜市役所（資料写真、2022年5月）"
           }
         }
       ]
