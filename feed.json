@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T04:45:12+09:00",
+  "updatedAt": "2027-01-01T05:00:02+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,141 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0500",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T05:00:02+09:00",
+      "markets": "",
+      "highlight": "米NASA授権法が成立　ISS運用を2032年まで延長、恒久的な月面拠点を推進",
+      "articles": [
+        {
+          "id": "2027-01-01-0500-01",
+          "title": "米NASA授権法が成立　ISS運用を2032年まで延長、恒久的な月面拠点を推進",
+          "summary": "米上院商業・科学・運輸委員会は12月31日、トランプ大統領が2026年NASA授権法に署名し、法律が成立したと発表しました。NASAによる国際宇宙ステーション（ISS）の運用支援期限を2030年9月末から2032年9月末に延長し、民間宇宙ステーションへの移行を進めます。月面の恒久的な拠点の整備も盛り込み、2030年末までに初期設備を設置することを優先します。\n\n2027会計年度のNASAの支出を約260億7200万ドルまで認めますが、実際の予算配分には別途歳出法が必要です。また、NASAなどに対して台湾との大気研究や衛星計画など、民生宇宙分野での協力拡大を求めています。",
+          "publishedAt": "2027-01-01T03:02:00+09:00",
+          "topics": [
+            "space",
+            "us"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "米上院商業・科学・運輸委員会",
+              "url": "https://www.commerce.senate.gov/press/rep/release/president-trump-signs-chairman-cruzs-nasa-authorization-act-into-law/"
+            },
+            {
+              "name": "経済日報（中央通信社）",
+              "url": "https://money.udn.com/money/story/7307/9974251?from=edn_subcatelist_cate"
+            },
+            {
+              "name": "日本貿易振興機構（JETRO）",
+              "url": "https://www.jetro.go.jp/biznews/2026/12/6e90888046207caf.html"
+            }
+          ],
+          "imageUrl": "https://images-assets.nasa.gov/image/iss066e080360/iss066e080360~orig.jpg",
+          "imageCredit": {
+            "author": "NASA/Crew-2",
+            "license": "Public domain (NASA)",
+            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+            "sourceUrl": "https://images.nasa.gov/details-iss066e080360",
+            "caption": "資料写真：Crew Dragonから撮影された国際宇宙ステーション（2021年11月8日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0500-02",
+          "title": "米FCC、Starcloudの宇宙データセンター計画を認可　最大8万8000機の衛星運用へ",
+          "summary": "米連邦通信委員会（FCC）は12月31日、米宇宙企業Starcloudが低軌道で最大8万8000機のデータ処理用衛星を運用する計画を認可しました。宇宙データセンターの衛星群に対する認可としては、11月に最大100万機の許可を得たSpaceXに続く2例目です。同社は2033年12月30日までに配備と運用を開始し、2040年12月30日までに配備を完了する必要があります。\n\n衛星間は光通信を主体とし、補助・緊急時には無線通信を用いる計画です。FCCのブレンダン・カー委員長は、AI用の計算能力の需要拡大を背景に、宇宙での計算基盤構築を支える考えを示しました。",
+          "publishedAt": "2027-01-01T01:18:00+09:00",
+          "topics": [
+            "space",
+            "ai",
+            "startups"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "アナドル通信",
+              "url": "https://www.aa.com.tr/en/americas/us-company-gets-green-light-to-deploy-88-000-data-centers-in-space/4177411"
+            },
+            {
+              "name": "ブルームバーグ",
+              "url": "https://news.bloomberglaw.com/ip-law/starcloud-gets-fcc-approval-to-operate-data-centers-in-space"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Brendan_Carr%2C_official_portrait_2025_%283x4_cropped%29.jpg",
+          "imageCredit": {
+            "author": "Federal Communications Commission",
+            "license": "Public domain (US government)",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-FCC",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brendan_Carr,_official_portrait_2025_(3x4_cropped).jpg",
+            "caption": "資料写真：FCCのブレンダン・カー委員長（2025年1月、掲載元で切り出し）"
+          }
+        },
+        {
+          "id": "2027-01-01-0500-03",
+          "title": "ウクライナ大統領、ザルジニー前軍総司令官を駐英大使から正式に解任",
+          "summary": "ウクライナのゼレンスキー大統領は12月31日、前軍総司令官のワレリー・ザルジニー氏を駐英大使と国際海事機関（IMO）常駐代表の職から解任する大統領令を出しました。同氏は12月18日に辞表を提出し、同国のシビハ外相が21日に受理を確認していました。ザルジニー氏は2021年7月から2024年2月まで軍総司令官を務め、その後に駐英大使に就任しました。\n\n同氏は世論調査で次期大統領候補として高い支持を得ていますが、今後の政治活動については明言していません。ウクライナではロシアによる侵攻を受けて戒厳令が続き、選挙の実施は認められていません。",
+          "publishedAt": "2027-01-01T02:13:00+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ウクライナ大統領府",
+              "url": "https://www.president.gov.ua/documents/12922026-63129"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/ukraines-zelenskiy-dismisses-former-commander-zaluzhnyi-ambassador-britain-2026-12-31/"
+            },
+            {
+              "name": "ウクラインスカ・プラウダ",
+              "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070283/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/General_Valerii_Zaluzhnyi%2C_Ambassador_of_Ukraine_to_the_UK.jpg",
+          "imageCredit": {
+            "author": "Ben Dance / FCDO",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Valerii_Zaluzhnyi,_Ambassador_of_Ukraine_to_the_UK.jpg",
+            "caption": "資料写真：ザルジニー氏（2026年1月29日、掲載元で切り出し）"
+          }
+        },
+        {
+          "id": "2027-01-01-0500-04",
+          "title": "欧州安保協力機構、2030年までの議長国を正式決定　全57カ国が合意",
+          "summary": "欧州安全保障協力機構（OSCE）の議長国スイスは12月31日、2027年から2030年までの議長国を全57参加国の合意で正式に決定したと発表しました。2027年はノルウェーが務め、2028年にアゼルバイジャン、2029年にオーストリア、2030年にアルメニアへ引き継ぎます。先週末の暫定合意後、加盟国が異議を申し立てられる期間を経て決まりました。\n\nOSCEは米国、ロシア、ウクライナなどが参加し、選挙監視や紛争の監視などを担う機関です。ロシアとウクライナの戦争をめぐり加盟国間に対立が続く中、スイスのカシス外相は今後の対話を維持するための合意だと説明しました。",
+          "publishedAt": "2027-01-01T02:56:04+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "欧州安全保障協力機構（OSCE）",
+              "url": "https://www.osce.org/chairpersonship/671185"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/osce-confirms-four-year-plan-future-chairs-switzerland-says-2026-12-31/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/OSCE_-_Meeting_of_the_second_Committee%2C_Vienna%2C_23_February_2023.jpg",
+          "imageCredit": {
+            "author": "OSCE Parliamentary Assembly (oscepa)",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:OSCE_-_Meeting_of_the_second_Committee,_Vienna,_23_February_2023.jpg",
+            "caption": "資料写真：ウィーンで開かれたOSCE議会分科会（2023年2月23日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0445",
       "edition": "update",
