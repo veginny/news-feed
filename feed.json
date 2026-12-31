@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:40:12+09:00",
+  "updatedAt": "2026-12-31T11:01:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,104 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1101",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T11:01:28+09:00",
+      "markets": "中国12月製造業PMI 49.5",
+      "highlight": "中国の12月製造業PMIは49.5　3カ月連続で節目の50を下回る",
+      "articles": [
+        {
+          "id": "2026-12-31-1101-01",
+          "title": "中国の12月製造業PMIは49.5　3カ月連続で節目の50を下回る",
+          "summary": "中国国家統計局と中国物流購買連合会が31日に発表した12月の製造業購買担当者景気指数（PMI）は49.5となりました。11月の49.4から改善し、ロイターがまとめた市場予想と一致しましたが、景気拡大と縮小の境目である50を3カ月連続で下回りました。生産指数は51.2に上昇した一方、新規受注指数は49.3に低下し、企業規模別でも中小企業の指数が50未満でした。\n\n非製造業の景況感を示す指数は11月の49.7から50.0に上昇しました。サービス業は50.2に改善したものの、建設業は48.8に低下し、分野によって回復状況に差がみられます。",
+          "sources": [
+            {
+              "name": "中国国家統計局",
+              "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/chinas-factory-sector-extends-contraction-december-pmi-shows-2026-12-31/"
+            }
+          ],
+          "publishedAt": "2026-12-31T10:30:00+09:00",
+          "topics": [
+            "china",
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Geely_assembly_line_in_Beilun%2C_Ningbo.JPG/1280px-Geely_assembly_line_in_Beilun%2C_Ningbo.JPG",
+          "imageCredit": {
+            "author": "Siyuwj",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Geely_assembly_line_in_Beilun,_Ningbo.JPG",
+            "caption": "資料写真：中国・寧波の吉利汽車の組立ライン（2011年12月22日、縮小版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-1101-02",
+          "title": "米航空業界、ブラジル製旅客機への10%追加関税に反対　運賃上昇を懸念",
+          "summary": "米航空業界団体や航空会社は30日、ブラジル製の完成航空機に10%の関税を課す米政府の案に反対する意見書を米通商代表部（USTR）に提出しました。エンブラエルの地域路線向け旅客機E175の納入や運航コストに影響し、航空運賃の上昇につながるおそれがあると主張しています。業界団体の提出資料によると、同機の確定受注163機のうち155機は米国の航空会社向けです。\n\nブラジル政府も同日、USTRに関税案の撤回を求める意見を提出し、E175の価格の半分以上が米国製部品に由来すると指摘しました。米政府が11月に示した関税案に対する意見募集は30日が期限で、今後の判断が焦点になります。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/aerospace-defense/us-airlines-urge-trump-not-impose-10-tariffs-imports-brazilian-airplanes-2026-12-31/"
+            },
+            {
+              "name": "フォーリャ・デ・サンパウロ",
+              "url": "https://www1.folha.uol.com.br/mercado/2026/12/brasil-diz-a-trump-que-tarifa-sobre-avioes-da-embraer-prejudicara-industria-americana.shtml"
+            }
+          ],
+          "publishedAt": "2026-12-31T09:24:00+09:00",
+          "topics": [
+            "mobility",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/American_Eagle_Embraer_175.jpg/1280px-American_Eagle_Embraer_175.jpg",
+          "imageCredit": {
+            "author": "Sixflashphoto",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Eagle_Embraer_175.jpg",
+            "caption": "資料写真：米アメリカン・イーグルのエンブラエル175（2017年9月26日、縮小版）。"
+          }
+        },
+        {
+          "id": "2026-12-31-1101-03",
+          "title": "米カリフォルニア州のローズパレード、大雨予報で元日の開催見送り　天候による延期は初",
+          "summary": "米カリフォルニア州パサデナの新年恒例行事、ローズパレードの主催者は30日、2027年1月1日の開催を見送ると発表しました。南カリフォルニアで大雨や強風が予想され、地元当局と協議したうえで安全面から判断したとしています。1890年に始まった同パレードが天候を理由に別の日へ延期されるのは初めてです。\n\n主催者は1月2日の開催を目指していますが、日程はまだ確定していません。今後の気象予報を踏まえ、現地時間31日正午に改めて状況を発表する予定です。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34"
+            },
+            {
+              "name": "LAist",
+              "url": "https://laist.com/news/climate-environment/rose-bowl-parade-pasadena-postponement"
+            }
+          ],
+          "publishedAt": "2026-12-31T08:49:00+09:00",
+          "topics": [
+            "culture",
+            "disaster",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Rose_Parade_and_Rose_Bowl_%285014072%29.jpeg/1280px-Rose_Parade_and_Rose_Bowl_%285014072%29.jpeg",
+          "imageCredit": {
+            "author": "Van Ha / U.S. Space Force",
+            "license": "Public domain（米国政府の公式撮影）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Military-Air_Force",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_Parade_and_Rose_Bowl_(5014072).jpeg",
+            "caption": "資料写真：パサデナで開催されたローズパレード（2019年1月1日、縮小版）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1040",
       "edition": "update",
@@ -7585,141 +7683,6 @@
             "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ocean_Financial_Centre_20250903.jpg",
             "caption": "資料写真：メガスピードの登記上の所在地であるオーシャン・ファイナンシャル・センター（2025年9月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-1100",
-      "edition": "update",
-      "title": "速報",
-      "publishedAt": "2026-12-28T11:00:01+09:00",
-      "markets": "",
-      "highlight": "関文科相が辞任、高市首相が辞表受理　政治資金パーティー問題で",
-      "articles": [
-        {
-          "id": "2026-12-28-1100-01",
-          "title": "関文科相が辞任、高市首相が辞表受理　政治資金パーティー問題で",
-          "summary": "関芳弘文部科学相は28日午前、首相官邸で高市早苗首相に辞表を提出し、受理されました。関氏は2024年に開いた政治資金パーティーに経済産業省や厚生労働省の職員を講師として招き、バイオ医薬品企業の関係者らから1人9万円の会費を受け取っていたことが問題となっていました。11月末に参院で野党が提出した問責決議案は4票差で否決されましたが、その後も別のパーティーに官僚が参加していたことが明らかになりました。\n\n高市政権で閣僚が辞任するのは、10月の簗和生前農林水産相に続いて2人目です。来月には通常国会の召集が予定されています。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800189&g=pol"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1179996"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800198&g=flash"
-            }
-          ],
-          "publishedAt": "2026-12-28T09:32:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 3,
-          "breaking": true,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kantei_PM_Japan_Residence.jpg",
-          "imageCredit": {
-            "author": "内閣官房内閣広報室（首相官邸ホームページ）",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kantei_PM_Japan_Residence.jpg",
-            "caption": "資料写真：首相官邸の外観（2020年頃、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1100-02",
-          "title": "法務省、津久井やまゆり園事件の確定死刑囚ら2人の死刑執行",
-          "summary": "法務省は28日、神奈川県相模原市の障害者施設「津久井やまゆり園」の殺傷事件で死刑が確定していた植松聖死刑囚（36）ら2人の死刑を執行しました。植松死刑囚は2020年3月に横浜地裁で死刑判決を受け、本人が控訴を取り下げたことで同月に刑が確定しました。これまで2回の再審請求が退けられ、今年11月に3回目の請求をしていました。\n\n今回の執行は今年8月以来で、高市政権下では2回目です。FNNによると、今回の執行で収容されている確定死刑囚は97人となりました。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800208&g=soc"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1179998"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3187507?display=1"
-            }
-          ],
-          "publishedAt": "2026-12-28T09:54:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ministry_of_Justice_Japan02s3200.jpg",
-          "imageCredit": {
-            "author": "663highland（Artanisenによる明るさ・コントラスト調整）",
-            "license": "CC BY 2.5",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ministry_of_Justice_Japan02s3200.jpg",
-            "caption": "資料写真：法務省旧本館（2007年、掲載時の追加改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1100-03",
-          "title": "日銀12月会合の主な意見公表　円安による物価上振れへの警戒",
-          "summary": "日本銀行は28日、政策金利を1.5%程度に引き上げることを決めた12月17、18日の金融政策決定会合の主な意見を公表しました。委員からは、円安が進む中で物価上昇率がさらに高まる恐れがあり、利上げを見送るリスクが大きいとの指摘がありました。一方、個人消費の回復が確認できるまで金利を据え置くべきだとする意見も出ました。\n\n世界的なAI投資に伴うメモリー価格の上昇も、物価を押し上げる要因として挙げられました。会合では、金融環境が依然として緩和的だとの見方が示されています。",
-          "sources": [
-            {
-              "name": "日本銀行",
-              "url": "https://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800275&g=eco"
-            }
-          ],
-          "publishedAt": "2026-12-28T08:50:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Bank_of_Japan_headquarters_in_Tokyo%2C_Japan.jpg",
-          "imageCredit": {
-            "author": "Fg2",
-            "license": "Public domain",
-            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bank_of_Japan_headquarters_in_Tokyo,_Japan.jpg",
-            "caption": "資料写真：日本銀行本店（2007年以前、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1100-04",
-          "title": "11月の鉱工業生産、前月比0.2%上昇　半導体製造装置が寄与",
-          "summary": "経済産業省が28日に発表した11月の鉱工業生産指数の速報値は、2020年を100とする季節調整済み指数で102.6となり、前月から0.2%上昇しました。生産の上昇は2カ月ぶりで、15業種のうち9業種で生産が増えました。生産用機械工業は4.1%上昇し、中国や台湾向けの半導体製造装置の輸出が増加しました。\n\n一方、電気・情報通信機械工業は外部記憶装置の反動減などにより5.8%低下しました。経産省は生産の基調判断を据え置き、改善と悪化が交互にみられる状況だとしています。",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800174&g=eco"
-            },
-            {
-              "name": "共同通信（大分合同新聞）",
-              "url": "https://www.oita-press.co.jp/1002000000/2026/12/28/NP2026122801000211"
-            },
-            {
-              "name": "みんかぶ",
-              "url": "https://fx.minkabu.jp/news/388166"
-            }
-          ],
-          "publishedAt": "2026-12-28T08:50:00+09:00",
-          "topics": [
-            "semiconductors"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Keizaisangyosho2.jpg",
-          "imageCredit": {
-            "author": "っ",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keizaisangyosho2.jpg",
-            "caption": "資料写真：経済産業省などの庁舎（2005年12月、改変なし）"
           }
         }
       ]
