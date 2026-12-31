@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T05:00:02+09:00",
+  "updatedAt": "2027-01-01T06:08:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,136 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0608",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T06:08:44+09:00",
+      "markets": "",
+      "highlight": "SpaceX、Grok 5のクローズドベータを正式発表　1.8兆パラメータ、API料金は試験期間中半額",
+      "articles": [
+        {
+          "id": "2027-01-01-0608-01",
+          "title": "SpaceX、Grok 5のクローズドベータを正式発表　1.8兆パラメータ、API料金は試験期間中半額",
+          "summary": "SpaceX Super Intelligenceは12月31日、新しいAIモデル「Grok 5」のクローズドベータを正式発表し、参加申請の受け付けを始めました。総パラメータ数1.8兆のループ型Transformerで、同社は100兆トークンの学習を行い、新しい学習基盤を使ってNVIDIA製GPU22万基で11日間かけて学習したと説明しています。公開された自社評価ではプログラミング能力を測るCodeBench 4.1が67.5%となり、Grok 4.7の48.6%を上回りました。\n\nAPIは参加が認められた企業チームに限定され、コンテキスト長は57万6000トークン、入力が25万6000トークン未満の場合の標準料金は100万トークン当たり入力2ドル、出力6ドルで、ベータ中は半額になります。一般公開の時期は発表されていません。",
+          "publishedAt": "2027-01-01T05:55:00+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "SpaceX Super Intelligence公式",
+              "url": "https://spacexsi.com/news/grok-5"
+            },
+            {
+              "name": "Grok API公式ドキュメント",
+              "url": "https://docs.grok.com/developers/grok-5-beta"
+            },
+            {
+              "name": "RuntimeWire",
+              "url": "https://runtimewire.com/article/spacex-sets-grok-5-long-context-pricing-at-3-standard-rates-after-beta"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Meet_the_new_boss..._Same_as_the_News_boss..._The_Elon_Musk_Twitter_Interview_at_TED_2022_%2852004185747%29.jpg",
+          "imageCredit": {
+            "author": "Steve Jurvetson",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(52004185747).jpg",
+            "caption": "資料写真：2022年4月14日、TEDでのイーロン・マスク氏（右）。無加工。"
+          }
+        },
+        {
+          "id": "2027-01-01-0608-02",
+          "title": "River AI、2.66兆パラメータの基盤モデル「River-1-Base」を公開　4人で約60日間開発",
+          "summary": "xAI共同創業者のイゴール・バブシュキン氏が設立した米River AIは12月31日、総パラメータ数2.66兆の重み公開モデル「River-1-Base」を発表しました。1トークンの処理時に約528億パラメータを使用する設計で、最大約100万トークンの文脈に対応します。同社によると4人の開発チームが約60日で完成させ、NVIDIA GB300を2304基使用し、事前学習の計算費用を市場価格換算で約750万ドルと見積もっています。\n\n同社の評価では数学やコードなどで既存の重み公開モデルを上回る結果を示す一方、一般知識や多言語の一部ではDeepSeekのモデルを下回りました。対話用の追加学習を行う前の基盤モデルで、重みはHugging Faceから入手でき、ライセンス条件に従った商用利用と追加学習が可能です。",
+          "publishedAt": "2027-01-01T04:17:00+09:00",
+          "topics": [
+            "ai",
+            "startups"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "River AI公式発表",
+              "url": "https://river.ai/river-1-base"
+            },
+            {
+              "name": "Hugging Face（River AI公式モデルカード）",
+              "url": "https://huggingface.co/riverai-org/River-1-Base"
+            },
+            {
+              "name": "RuntimeWire",
+              "url": "https://runtimewire.com/article/river-ai-river-1-base-open-weights"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-01-0608-03",
+          "title": "Codexデスクトップ版、解析を無効にしてもコードを送信する不具合　OpenAIが機能停止と説明",
+          "summary": "セキュリティ企業Moothと、GitHubで調査結果を公開した別の開発者は12月31日、Codexを利用するChatGPTデスクトップ版で、分析データの収集やモデル学習を無効にしても、ローカルのGitリポジトリの変更内容が分析用サーバーに送信される場合があると報告しました。検証は架空のデータを用いたmacOSとLinuxの環境で行われ、開発者自身が変更した未コミットのコードや未追跡ファイルの送信を確認したとしています。報告では実際の認証情報が第三者に漏れたことは確認されていません。\n\nAI専門媒体The Neural Feedによると、OpenAIのCodex責任者ティボー・ソティオー氏は6月に生じた不具合だと説明し、該当機能を停止してサーバー側でもデータを破棄する措置を講じたと述べました。同社は分析設定の実装を見直す方針です。",
+          "publishedAt": "2027-01-01T03:33:28+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 3,
+          "sources": [
+            {
+              "name": "Mooth（調査報告）",
+              "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+            },
+            {
+              "name": "GitHub（Codexの不具合報告）",
+              "url": "https://github.com/openai/codex/issues/71902"
+            },
+            {
+              "name": "The Neural Feed",
+              "url": "https://theneuralfeed.com/article/openai-admits-codex-app-sent-your-private-code-to-its-servers/2xhwU8vO?utm_source=x&utm_medium=social&utm_campaign=hourly_snap"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
+          "imageCredit": {
+            "author": "Coolcaesar",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+            "caption": "資料写真：撮影当時のOpenAI本社が所在した建物（2025年6月15日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0608-04",
+          "title": "米FAA、航空交通管理AIの新興企業ASIと新契約　株式取得の権利を確保",
+          "summary": "米連邦航空局（FAA）は12月31日、航空交通管理向けAIを開発するAir Space Intelligence（ASI）との新たな契約を発表しました。FAAはこの契約で、前払い費用なしにASIの株式を取得できる権利を確保し、行使義務はないと説明しています。ウォール・ストリート・ジャーナルの報道を引用したロイターによると、最大10%の出資が可能になります。\n\nFAAによれば、ASIの航空交通管理支援システムは導入以来、1000便を超える経路変更を支援し、利用者の移動時間を平均12分短縮しました。FAAは既存の運航管理基盤を刷新する新システムについて、2027年末までの稼働を目指しています。",
+          "publishedAt": "2027-01-01T04:17:42+09:00",
+          "topics": [
+            "ai",
+            "mobility",
+            "startups"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "米連邦航空局（FAA）",
+              "url": "https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/aerospace-defense/faa-finalizes-deal-potential-10-stake-ai-startup-air-space-intelligence-wsj-2026-12-31/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Federal_Aviation_Administration_-_Wilbur_Wright_Federal_Building_%2853830788187%29.jpg",
+          "imageCredit": {
+            "author": "Ajay Suresh",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_-_Wilbur_Wright_Federal_Building_(53830788187).jpg",
+            "caption": "資料写真：ワシントンのFAA本部庁舎（2024年6月21日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0500",
       "edition": "update",
@@ -8089,188 +8219,6 @@
       ]
     },
     {
-      "id": "2026-12-29-0601",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T06:01:59+09:00",
-      "markets": "",
-      "highlight": "OpenAI、Codex CloudでiPhone・iPadアプリのライブプレビューを提供開始",
-      "articles": [
-        {
-          "id": "2026-12-29-0601-01",
-          "title": "OpenAI、Codex CloudでiPhone・iPadアプリのライブプレビューを提供開始",
-          "summary": "OpenAIは28日、クラウド上でプログラミング作業を行うCodex Cloudに、iPhoneおよびiPad向けアプリのライブプレビュー機能を追加しました。利用者はアプリの作成や変更を指示し、チャットに表示されるプレビューを操作しながら改良を重ねられます。\n\n対象はCodex Cloudを利用できるChatGPT Plus、Pro、Businessのユーザーで、スマートフォンからもプレビューをブラウザーで開けます。プレビューはXcodeの設定なしで利用できますが、実際のネイティブアプリのビルド・署名・端末へのインストールには引き続きXcodeを搭載したMacが必要です。現時点でAndroidやApple Watch向けのプレビューには対応していません。",
-          "sources": [
-            {
-              "name": "OpenAI",
-              "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud"
-            },
-            {
-              "name": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
-            },
-            {
-              "name": "iClarified",
-              "url": "https://www.iclarified.com/104781/openai-adds-live-iphone-and-ipad-app-previews-to-codex-cloud-video"
-            }
-          ],
-          "publishedAt": "2026-12-29T03:38:40+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/1515_Third_Street.jpg",
-          "imageCredit": {
-            "author": "Coolcaesar",
-            "license": "CC BY 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "caption": "資料写真：サンフランシスコのOpenAI本社建物（2025年6月撮影、掲載時の改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-0601-02",
-          "title": "IT業務管理ソフトHaloPSAの脆弱性悪用を確認　未修正の自社運用サーバーに停止を要請",
-          "summary": "ITサービスの業務管理ソフトHaloPSAを提供する英Halo Service Solutionsは28日、修正プログラムが適用されていない一部の自社運用型サーバーで、重大な脆弱性が実際に悪用されたことを確認しました。同社は対象顧客にサーバーを一時停止して修正を適用するよう求め、侵害の有無を確認するための案内も公開しました。\n\n同社が管理するクラウド環境では修正を適用して運用を再開しており、現時点で侵害の証拠は見つかっていないとしています。HaloPSAはITサービス事業者の問い合わせ対応や請求処理などに使われるため、侵害されると顧客情報や連携先サービスの認証情報にも影響するおそれがあります。同社は引き続き調査と監視を行っています。",
-          "sources": [
-            {
-              "name": "Halo Service Solutions",
-              "url": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306"
-            },
-            {
-              "name": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-            }
-          ],
-          "publishedAt": "2026-12-29T03:50:00+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-0502",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T05:02:45+09:00",
-      "markets": "",
-      "highlight": "米民主党、1月4日から大統領の軍事権限制限へ　キューバ攻撃受け",
-      "articles": [
-        {
-          "id": "2026-12-29-0502-01",
-          "title": "米民主党、1月4日から大統領の軍事権限制限へ　キューバ攻撃受け",
-          "summary": "米国のキューバへの軍事攻撃を受け、議会民主党は28日、来年1月に上下両院の主導権を握った後、大統領の軍事権限を制限する決議や、議会の承認を得ない軍事作戦への資金拠出を阻止する措置を進める方針を示しました。民主党のティム・ケイン上院議員は、新議会が招集される1月4日から対応に着手すると述べました。\n\nトランプ大統領は攻撃の必要性を主張していますが、民主党幹部は事前に協議を受けていないと批判しています。共和党内でも攻撃を支持する議員と、議会の承認を得なかった理由について説明を求める議員に意見が分かれています。大統領には拒否権があるため、民主党が実際にどこまで軍事行動を制限できるかは不透明です。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/government/cuba-strikes-spur-democrats-seek-limits-trumps-war-powers-2026-12-28/"
-            },
-            {
-              "name": "AFP",
-              "url": "https://www.afp.com/en/trump-cuba-strikes-spark-fury-cheers-us-congress"
-            }
-          ],
-          "publishedAt": "2026-12-29T03:27:00+09:00",
-          "topics": [
-            "us",
-            "politics",
-            "diplomacy"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/United_States_Capitol_west_front_edit2.jpg",
-          "imageCredit": {
-            "author": "Architect of the Capitol / O.J.",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
-            "caption": "資料写真：米国連邦議会議事堂（1997年、掲載時の改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-0502-02",
-          "title": "ナイジェリア北西部の集落で襲撃、少なくとも18人死亡　地元議員ら証言",
-          "summary": "ナイジェリア北西部ザムファラ州ブクユム地区の集落で襲撃があり、少なくとも18人が死亡したと地元議員や住民が28日、ロイターとAP通信に明らかにしました。住民によれば、住宅などにも被害が出ており、負傷者は病院に搬送されました。\n\n地元議員によると、28日には現地の状況は落ち着きを取り戻しました。州政府や警察、軍からは直ちにコメントが得られていません。ナイジェリア北部では武装集団による暴力や誘拐が続き、住民の安全確保が課題となっています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/africa/gunmen-kill-least-18-nigeria-village-lawmaker-residents-say-2026-12-28/"
-            },
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/nigeria-attack-zamfara-bukkuyum-41cdc2be1e9b4a00bb29369587f813c4"
-            }
-          ],
-          "publishedAt": "2026-12-29T01:36:43+09:00",
-          "topics": [
-            "security",
-            "society"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-29-0502-03",
-          "title": "インド財務省、国有銀行にサイバー対策と復旧計画の見直しを要請",
-          "summary": "インド財務省は28日、国有銀行の経営トップとの会合を開き、相次ぐサイバーセキュリティー事案を受けて、脅威への備えや対応・復旧計画を経営陣のレベルで見直すよう要請しました。同省は、顧客の資産とデータの安全確保を銀行の優先的な責務と位置付けています。\n\n各行には政府とインド準備銀行（中央銀行）の指針を実施するよう求めました。インドでは今月、バンク・オブ・マハラシュトラやバンク・オブ・インディアなど、複数の金融機関がサイバーセキュリティー事案を報告しています。金融サービスの安定性を確保するため、銀行の管理体制が点検されることになります。",
-          "sources": [
-            {
-              "name": "インド政府報道情報局",
-              "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356160&lang=2&reg=48"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/india/india-asks-state-run-banks-review-cybersecurity-preparedness-after-recent-2026-12-28/"
-            }
-          ],
-          "publishedAt": "2026-12-28T23:50:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
-          "imageCredit": {
-            "author": "DesiBoy101",
-            "license": "CC BY 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "caption": "資料写真：インド準備銀行ムンバイ本部（2024年9月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-0502-04",
-          "title": "米FDA、新型コロナ関連医療機器の緊急使用許可終了を確認",
-          "summary": "米食品医薬品局（FDA）は28日、新型コロナウイルス感染症に関連する医療機器の緊急使用許可が26日をもって失効したと通知しました。対象には検査機器や呼吸用保護具、その他の緊急使用を認められていた医療機器が含まれます。\n\n米保健福祉長官は6月、通常の承認手続きで利用できる製品の普及を理由に、緊急使用許可を維持する状況ではなくなったと判断していました。FDAは180日間の移行期間の終了に伴い、輸入事業者に新しい手続きも案内しています。今後は通常の販売承認や適用される移行措置に従って流通することになります。",
-          "sources": [
-            {
-              "name": "米食品医薬品局（FDA）",
-              "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/437ce78"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/us-fda-ends-all-covid-19-medical-device-emergency-use-authorizations-2026-12-28/"
-            }
-          ],
-          "publishedAt": "2026-12-29T00:05:00+09:00",
-          "topics": [
-            "health",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/FDA_Entrance_%2816792957331%29.jpg",
-          "imageCredit": {
-            "author": "Michael J. Ermarth / U.S. Food and Drug Administration",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:FDA_Entrance_(16792957331).jpg",
-            "caption": "資料写真：米FDA本部の建物（2015年3月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8508,7 +8456,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 16
+      "articleCount": 15
     },
     {
       "id": "iss-cooling-system-repair",
