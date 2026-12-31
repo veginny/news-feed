@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T00:45:12+09:00",
+  "updatedAt": "2027-01-01T01:00:32+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,142 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0100",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T01:00:32+09:00",
+      "markets": "欧州STOXX600、年間11.9%高。",
+      "highlight": "iPhoneの未更新端末にセキュリティ上のリスク　研究者が新たな攻撃の開発を確認",
+      "articles": [
+        {
+          "id": "2027-01-01-0100-01",
+          "title": "iPhoneの未更新端末にセキュリティ上のリスク　研究者が新たな攻撃の開発を確認",
+          "summary": "セキュリティ企業のiVerifyとReport URIは12月31日、iOSの脆弱性を悪用する不正なプログラムの開発が進んでいるとの調査結果をロイターに明らかにしました。攻撃が成功すれば、利用者の通信情報を盗み取られる可能性があるとしています。iVerifyは修正済みのiOS 27.3に更新していない端末が最大約3億5000万台に上ると推計していますが、実際の被害台数ではありません。\n\nAppleは12月14日にiOS 27.3、21日に追加のセキュリティ修正を含む27.3.1を公開しています。今回の調査結果を巡るロイターの取材に対し、Appleからの回答は得られていません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/"
+            },
+            {
+              "name": "Apple（iOS 27.3）",
+              "url": "https://support.apple.com/ja-jp/150141"
+            },
+            {
+              "name": "Apple（iOS 27.3.1）",
+              "url": "https://support.apple.com/en-us/150281"
+            }
+          ],
+          "publishedAt": "2027-01-01T00:02:47+09:00",
+          "topics": [
+            "software",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/IPhone_17_Pro_%282025-12-28%29.jpg",
+          "imageCredit": {
+            "author": "Olgierd Rudak / Wikimedia Commons",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_(2025-12-28).jpg",
+            "caption": "資料写真：iPhone 17 Pro（2025年12月28日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0100-02",
+          "title": "仏身分証明書の発行機関でデータ侵害　オンラインサービスを全面停止",
+          "summary": "フランス内務省は12月31日、身分証明書や運転免許証などを扱う国家安全証明書庁（ANTS）でデータ侵害が確認されたと発表しました。同機関は安全性を確認するため、オンラインサービスを停止しました。内務省は不正アクセスの原因や影響範囲を調査しています。\n\n同機関では4月にも個人情報の流出が発生しており、今回で年内2度目のデータ侵害となります。内務省は利用者に対し、同機関を装った不審な連絡に注意するよう呼びかけています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/frances-id-agency-suspends-services-after-data-breach-2026-12-31/"
+            },
+            {
+              "name": "ル・モンド",
+              "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+            },
+            {
+              "name": "フランス内務省（4月の侵害に関する発表）",
+              "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/point-detape-du-21-avril-2026-concernant-lincident-de-securite-relatif-au-portail-antsgouvfr"
+            }
+          ],
+          "publishedAt": "2026-12-31T23:58:00+09:00",
+          "topics": [
+            "software",
+            "security",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/H%C3%B4tel_de_Beauvau_JP2010_1.jpg",
+          "imageCredit": {
+            "author": "© Croquant / Wikimedia Commons",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Beauvau_JP2010_1.jpg",
+            "caption": "資料写真：フランス内務省（2010年9月18日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0100-03",
+          "title": "欧州株、2026年は11.9%高　STOXX600が4年連続上昇",
+          "summary": "欧州の主要株価指数STOXX600は12月31日、年内最終取引を終え、2026年の年間上昇率は11.9%となりました。ロイターによると、最終日は前日比0.05%安の662.73で取引を終えました。年間では4年連続の上昇となります。\n\nエネルギー関連株は原油高などを背景に年間40.8%上昇し、業種別で最大の上昇率を記録しました。一方、自動車関連株は電気自動車への投資負担や関税、中国メーカーとの競争などを背景に低迷しました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/markets/europe/european-stocks-muted-year-end-trade-set-yearly-gain-2026-12-31/"
+            },
+            {
+              "name": "ガーディアン",
+              "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            }
+          ],
+          "publishedAt": "2026-12-31T23:10:00+09:00",
+          "topics": [
+            "stocks",
+            "energy"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Euronext_Amsterdam.jpg",
+          "imageCredit": {
+            "author": "APK / Wikimedia Commons",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Euronext_Amsterdam.jpg",
+            "caption": "資料写真：ユーロネクスト・アムステルダム証券取引所（2023年9月15日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0100-04",
+          "title": "中国全人代、前上海市党委書記の陳吉寧氏ら6人の代表資格を取り消し",
+          "summary": "中国の全国人民代表大会（全人代）常務委員会は12月31日、前上海市党委書記で中国共産党政治局員の陳吉寧氏ら6人の代表資格が失われたと公告しました。陳氏については上海市の人民代表大会常務委員会が罷免を決定していました。陳氏は11月から党の規律検査当局の調査を受けています。\n\n前湖北省党委書記の王忠林氏も代表資格を失い、全人代の環境・資源保護委員会副主任の職務を解かれました。公告によると、現在の全人代代表は2832人です。",
+          "sources": [
+            {
+              "name": "新華社（全人代常務委員会公告）",
+              "url": "https://www.xinhuanet.com/politics/20261231/061c705bacdb453bba437e47c1825ce6/c.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/china-strips-politburo-member-under-investigation-parliamentary-post-2026-12-31/"
+            }
+          ],
+          "publishedAt": "2026-12-31T22:09:37+09:00",
+          "topics": [
+            "china",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/WIPO_Director_General_Meets_with_Secretary_of_the_CPC_Shanghai_Municipal_Committee.jpg",
+          "imageCredit": {
+            "author": "WIPO Office in China / WIPO / Wikimedia Commons",
+            "license": "CC BY 2.0（Flickr掲載時）",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:WIPO_Director_General_Meets_with_Secretary_of_the_CPC_Shanghai_Municipal_Committee.jpg",
+            "caption": "資料写真：WIPOのダレン・タン事務局長（左）と当時の上海市党委書記・陳吉寧氏（2023年12月9日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0045",
       "edition": "update",
@@ -8121,10 +8257,10 @@
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%、インドのNifty50は約3.1%下落した一方、台湾加権指数は34.1%、英国FTSE100は10.3%上昇しました。",
-      "articleCount": 10,
+      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%、インドのNifty50は約3.1%下落した一方、台湾加権指数は34.1%、英国FTSE100は10.3%上昇しました。 欧州STOXX600も2026年は11.9%上昇して4年連続高となりました。",
+      "articleCount": 11,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T21:30:00+09:00"
+      "updatedAt": "2026-12-31T23:10:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
