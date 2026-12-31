@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T18:45:12+09:00",
+  "updatedAt": "2026-12-31T19:03:50+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,127 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1903",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T19:03:50+09:00",
+      "markets": "上海総合指数は0.76%高の3610.97、北海ブレント原油は18時3分時点で5.3%高の88.80ドル。",
+      "highlight": "新千歳空港、荒天などで34便欠航　快速エアポートも64本運休",
+      "articles": [
+        {
+          "id": "2026-12-31-1903-01",
+          "title": "新千歳空港、荒天などで34便欠航　快速エアポートも64本運休",
+          "summary": "北海道エアポートによると、31日午後4時時点で新千歳空港では荒天などの影響により34便が欠航しました。北海道文化放送（UHB）によると、午後3時時点で欠航が決まった便は到着・出発が各17便で、羽田や福岡など13空港を結ぶ路線に影響が出ています。滑走路は同時点で通常どおり運用されていました。\n\nJRの快速エアポートも64本が運休し、北海道テレビ（HTB）によると空港と駅を結ぶ通路では夕方まで長い列ができました。航空便や鉄道の状況は変わる可能性があるため、利用前に各社の最新情報を確認する必要があります。",
+          "publishedAt": "2026-12-31T17:21:00+09:00",
+          "topics": [
+            "disaster",
+            "mobility",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "北海道テレビ（HTB）",
+              "url": "https://www.htb.co.jp/news/archives_41144.html"
+            },
+            {
+              "name": "北海道文化放送（UHB）",
+              "url": "https://www.uhb.jp/news/single.html?id=64584"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-1903-02",
+          "title": "原油先物が5%超上昇　米国の対イラン再攻撃検討報道で",
+          "summary": "31日の原油先物相場は、米国がイランへの新たな軍事攻撃を検討しているとの報道を受け、大幅に反発しました。ロイターによると、日本時間午後6時3分時点の北海ブレント原油は前日比5.3%高の1バレル88.80ドル、米WTI原油は5.5%高の80.59ドルでした。MarketWatchも両指標が5%台上昇したと報じています。\n\n30日は米原油在庫の増加を受けて下落していましたが、中東からの供給を巡る懸念が再び強まりました。米政権が攻撃を決定したとの発表はなく、今後の情勢が相場の焦点となっています。",
+          "publishedAt": "2026-12-31T18:03:00+09:00",
+          "topics": [
+            "energy",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/oil-prices-surge-5-on-reports-trump-considering-more-strikes-on-iran-wC78vrkSBqY1zr7dxaFU"
+            }
+          ]
+        },
+        {
+          "id": "2026-12-31-1903-03",
+          "title": "中国株、上海総合指数は年間9.02%下落　最終日は主要3指数が上昇",
+          "summary": "中国本土の株式市場は31日、2026年の最後の取引を終えました。上海総合指数は前日比0.76%高の3610.97、深セン成分指数は1.68%高の10497.77、創業板指数は1.45%高の2227.20でした。年間では上海総合指数が9.02%、深セン成分指数が22.38%、創業板指数が30.47%それぞれ下落しました。\n\n最終日はAI関連のサイバーセキュリティーや銅関連の銘柄が買われる一方、銀行株は軟調でした。韓国のニューシスによると、上海総合指数は上半期に高値を更新した後、下半期にはAI計算基盤関連銘柄などの調整が重荷となりました。",
+          "publishedAt": "2026-12-31T16:03:02+09:00",
+          "topics": [
+            "stocks",
+            "china"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "sources": [
+            {
+              "name": "澎湃新聞",
+              "url": "https://m.thepaper.cn/newsDetail_forward_34823971"
+            },
+            {
+              "name": "ニューシス",
+              "url": "https://www.newsis.com/view/NISX20261231_0003931679"
+            },
+            {
+              "name": "同花順金融研究センター",
+              "url": "https://yuanchuang.10jqka.com.cn/20261231/c683470900.shtml"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Shanghaistockexchange.jpg",
+          "imageCredit": {
+            "author": "Manuel Pajer (Heurik)",
+            "license": "CC BY-SA 2.0 DE",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shanghaistockexchange.jpg",
+            "caption": "資料写真：上海証券取引所の建物（2005年8月10日撮影、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-1903-04",
+          "title": "中国全人代、2027年3月5日の開幕を決定　政治協商会議は4日を提案",
+          "summary": "中国の全国人民代表大会（全人代）常務委員会は31日、2027年の第14期全人代第5回会議を3月5日に北京で開くことを決定しました。全国政治協商会議の主席会議も、同会議の第5回会議を3月4日に北京で開催する案をまとめました。両会議は中国で「両会」と呼ばれています。\n\n新華社が伝えた全人代常務委員会の決定では、政府活動報告や2027年の経済・社会発展計画案、中央・地方の予算案などの審議が議題として提案されています。来年の経済政策や財政運営の具体的な内容は、会議で示される見通しです。",
+          "publishedAt": "2026-12-31T16:12:31+09:00",
+          "topics": [
+            "politics",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "新華社",
+              "url": "https://www.xinhuanet.com/20261231/fc757851400845c59cf3265d1a580fc2/c.html"
+            },
+            {
+              "name": "中国新聞網（中国中央テレビ）",
+              "url": "https://www.chinanews.com/gn/2026/12-31/10757935.shtml"
+            },
+            {
+              "name": "新華社（全人代常務委員会の決定）",
+              "url": "https://www1.xinhuanet.com/politics/20261231/d62e02fd0dbf4136bcd74c57d411a118/c.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/20251026_Great_Hall_of_the_People.jpg",
+          "imageCredit": {
+            "author": "Windmemories",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251026_Great_Hall_of_the_People.jpg",
+            "caption": "資料写真：北京の人民大会堂（2025年10月26日撮影、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1845",
       "edition": "update",
@@ -7896,9 +8017,17 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日から日本海側を中心に大雪や強風のおそれがあり、気象庁は北陸で2日正午から24時間に最大100センチの降雪を予想しています。JR北海道の計画運休やJR東日本の新幹線の運行警戒に加え、31日には航空便にも欠航が発生しました。JALとPeachは対象航空券の手数料無料での振替や払い戻しに対応し、国交省は帰省先から戻る日程や経路の変更を検討するよう呼びかけています。",
-      "updatedAt": "2026-12-31T16:00:00+09:00",
-      "articleCount": 4
+      "summary": "元日から日本海側を中心に大雪や強風のおそれがあり、気象庁は北陸で2日正午から24時間に最大100センチの降雪を予想しています。JR北海道の計画運休やJR東日本の新幹線の運行警戒に加え、31日午後4時時点では新千歳空港で34便が欠航し、快速エアポートも64本が運休しました。JALとPeachは対象航空券の手数料無料での振替や払い戻しに対応しています。",
+      "updatedAt": "2026-12-31T17:21:00+09:00",
+      "articleCount": 5
+    },
+    {
+      "id": "markets-ai-funding-fed-hikes",
+      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
+      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%下落した一方、台湾加権指数は34.1%上昇しました。",
+      "articleCount": 8,
+      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
+      "updatedAt": "2026-12-31T16:03:02+09:00"
     },
     {
       "id": "us-cuba-tensions-2026",
@@ -7914,14 +8043,6 @@
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
       "articleCount": 21
-    },
-    {
-      "id": "markets-ai-funding-fed-hikes",
-      "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。31日の香港ハンセン指数は年間で11%超、ハンセンテック指数は36%超下落した一方、台湾加権指数は年間34.1%上昇し、上昇幅は過去最大となりました。次回FOMCは1月26〜27日です。",
-      "articleCount": 7,
-      "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T14:37:31+09:00"
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
