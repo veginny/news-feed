@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T21:00:41+09:00",
+  "updatedAt": "2026-12-31T22:50:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,83 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-2250",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T22:50:00+09:00",
+      "markets": "東京市場は年末年始の休場中。中国不動産大手の碧桂園が海外債務の支払い停止を発表しました。",
+      "highlight": "中国・碧桂園、海外債務の支払いを停止　元本120億ドル超、再編から1年",
+      "articles": [
+        {
+          "title": "中国・碧桂園、海外債務の支払いを停止　元本120億ドル超、再編から1年",
+          "summary": "中国の不動産開発大手、碧桂園（カントリー・ガーデン）は31日、香港取引所への届け出で、2026年12月30日から海外での借り入れ債務について、期限が来た、または来る予定の元本、償還金、利息の支払いを停止すると発表しました。ロイターによると、対象の元本は120億ドルを超え、少なくとも9件の債務が含まれます。同社は、海外での資金調達が難しいことや、販売が想定を下回っていることを理由に挙げています。\n\n東網によると、約177億ドルの海外債務の再編計画は2025年12月30日に発効しており、今回の停止はその再編で発行・締結した社債、転換社債、タームローンなどが対象です。同社は一部の債権者が期限前の返済を求めるなどの措置をとるおそれがあるとしたうえで、財務顧問に中金、法律顧問にリンクレーターズを起用し、主要な海外債権者と包括的な解決策を探るとしています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344816"
+            },
+            {
+              "name": "東網（on.cc）",
+              "url": "https://hk.on.cc/hk/bkn/cnt/finance/20261231/bkn-20261231185822668-1231_00842_001.html"
+            },
+            {
+              "name": "界面新聞",
+              "url": "https://www.jiemian.com/article/15512054.html"
+            }
+          ],
+          "publishedAt": "2026-12-31T19:58:22+09:00",
+          "topics": [
+            "real_estate",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_209fbc21f8b9e87878a7e4c6baaac516118097.jpg",
+          "id": "2026-12-31-2250-01"
+        },
+        {
+          "title": "カシミールの雪崩、死者65人以上に　当局発表、空からの救助は見送り",
+          "summary": "インド側カシミールのグレズ渓谷の村で起きた大規模な雪崩について、インド当局は31日、少なくとも65人が死亡したと発表しました。ロイターによると、雪崩は2〜3日前に起きたとみられ、村は数十年ぶりの大雪で約1週間孤立しており、生存者が通信のできる場所にたどり着いて初めて被害が伝わりました。行方不明者も多いということです。\n\nANIによると、ジテンドラ・シン連邦相は「65人を超える命が失われた」と述べ、国家災害対応部隊（NDRF）と陸軍が救助にあたっています。ロイターによると、航空機が着陸すると新たな雪崩が起きるおそれがあるため、空からの救助は見送られています。再び天候の悪化が予想されており、残る住民を安全な場所に移す作業が進められています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344817"
+            },
+            {
+              "name": "The News Mill（ANI）",
+              "url": "https://thenewsmill.com/2026/12/more-than-65-killed-in-gurez-avalanche-weather-delays-rescue-ops/"
+            }
+          ],
+          "publishedAt": "2026-12-31T21:58:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/4/1200x/img_94430e62204f0728325dbe97036fc89a74196.jpg",
+          "id": "2026-12-31-2250-02"
+        },
+        {
+          "title": "日鉄ソリューションズ、採用情報の登録者1560人分が漏えい　委託先に不正アクセス",
+          "summary": "日鉄ソリューションズは31日、採用活動のメール配信を委託しているTalentXのサービス「MyTalent CRM」が第三者の不正アクセスを受け、情報配信に登録していた人の個人情報が漏えいしたと発表しました。現時点で確認されているのは1560人分で、氏名、メールアドレス、電話番号、生年月日、性別などが含まれ、クレジットカード番号などの決済情報は含まれていないとしています。\n\n同社によると、不正アクセスは12月20日に確認され、24日にTalentXの調査で漏えいが判明しました。採用サイトの応募フォームから出された応募書類は対象外で、二次被害は確認されていないということです。同社は個人情報保護委員会に報告し、対象者に順次連絡するとしており、同社や採用関係者を名乗る不審なメールなどに注意するよう呼びかけています。",
+          "sources": [
+            {
+              "name": "日鉄ソリューションズ",
+              "url": "https://www.nssol.nipponsteel.com/press/2026/20261231_170000.html"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261231de99797"
+            }
+          ],
+          "publishedAt": "2026-12-31T21:04:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 1,
+          "id": "2026-12-31-2250-03"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-2100",
       "edition": "update",
@@ -7746,230 +7823,6 @@
       ]
     },
     {
-      "id": "2026-12-28-2208",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T22:08:44+09:00",
-      "markets": "",
-      "highlight": "欧州のVega-C、イタリアの地球観測衛星6機を軌道投入　IRIDEは計45機に",
-      "articles": [
-        {
-          "id": "2026-12-28-2208-01",
-          "title": "欧州のVega-C、イタリアの地球観測衛星6機を軌道投入　IRIDEは計45機に",
-          "summary": "欧州宇宙機関（ESA）と打ち上げ事業者Avioは28日、南米仏領ギアナから打ち上げたVega-Cロケットがイタリアの地球観測計画「IRIDE」の衛星6機を軌道に投入したと発表しました。衛星は高度約550キロの軌道に配置され、IRIDEの軌道上の衛星は計45機となりました。\n\n今回のNimbus SAR衛星は、昼夜や雲の有無にかかわらず地表の高解像度レーダー画像を取得するために設計されています。イタリア宇宙機関（ASI）によると、打ち上げ後に衛星からの最初の信号を受信し、運用開始に向けた確認作業が始まっています。今後は地盤変動や洪水などの監視、災害対応への活用が期待されています。",
-          "sources": [
-            {
-              "name": "欧州宇宙機関（ESA）",
-              "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
-            },
-            {
-              "name": "Avio",
-              "url": "https://www.avio.com/press-release/avio-successfully-launches-six-nimbus-sar-satellites-of-the-italian-iride-program-with-vega-c-"
-            },
-            {
-              "name": "イタリア宇宙機関（ASI）",
-              "url": "https://www.asi.it/2026/12/iride-lanciati-i-primi-sei-satelliti-radar-nimbus-con-vega-c/"
-            }
-          ],
-          "publishedAt": "2026-12-28T21:45:50+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "imageUrl": "https://media.esa.int/global/public/common/image/2026/12/403258/image-thumb__403258__social_share/six-iride-satellites-lift-off-on-vega-c.5fb01f0e.jpg",
-          "imageCredit": {
-            "author": "© 2026 ESA-CNES-AVIO/Optique video du CSG–T. Leduc",
-            "license": "ESA報道・編集目的利用条件",
-            "licenseUrl": "https://www.esa.int/terms-and-conditions/terms-and-conditions-for-images-and-videos",
-            "sourceUrl": "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/iride/six-iride-satellites-lift-off-on-vega-c",
-            "caption": "ESAが公表したIRIDE衛星を搭載するVega-Cの打ち上げ写真"
-          }
-        },
-        {
-          "id": "2026-12-28-2208-02",
-          "title": "NASA、アルテミスIIIのロケットを発射台へ移動開始　燃料充填試験に向け",
-          "summary": "米航空宇宙局（NASA）は28日、有人月探査計画「アルテミスIII」に使用するSLSロケットの一部を、フロリダ州のケネディ宇宙センターで発射台へ移動し始めたと発表しました。今回の移動はオリオン宇宙船を搭載していない地上試験用の構成で実施しています。\n\n発射台に到着した後は、燃料充填試験に向けた準備を進める予定です。アルテミスIIIでは宇宙飛行士4人が地球低軌道で約14日間の飛行を行い、民間企業が開発する月着陸船の試験機との接近・ドッキングを実証する計画です。2028年に予定するアルテミスIVでの有人月面着陸に向けた段階的な取り組みです。",
-          "sources": [
-            {
-              "name": "NASA（移動開始発表）",
-              "url": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/"
-            },
-            {
-              "name": "NASA（燃料充填試験計画）",
-              "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-            }
-          ],
-          "publishedAt": "2026-12-28T21:38:43+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/sls-short-stack-roll-out-dec-2026.jpg",
-          "imageCredit": {
-            "author": "NASA/Frankie Martin",
-            "license": "Public domain（米国政府の公式撮影）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-rolls-to-pad-for-tanking-test/",
-            "caption": "組立棟から移動を開始したアルテミスIIIのSLSロケット（2026年12月28日）"
-          }
-        },
-        {
-          "id": "2026-12-28-2208-03",
-          "title": "マイナポータル障害、年末年始も電話相談を受付　電子申請停止は年明けも継続",
-          "summary": "デジタル庁は28日、不正アクセスに伴いマイナポータルの一部機能を停止していることを受け、12月29日から1月3日までの年末年始も電話で問い合わせを受け付けると発表しました。受付時間は午前9時30分から午後5時30分までです。\n\n当初から計画していた年末年始のメンテナンスにより、29日午前0時から1月4日午前8時30分まではマイナポータル全般が利用できなくなります。計画停止終了後も電子申請システムや法人設立等ワンストップサービスのメンテナンスを継続し、1月中のできるだけ早い再開を目指す方針です。デジタル庁は急ぎの手続きについて、自治体窓口や郵送などの代替手段を案内しています。",
-          "sources": [
-            {
-              "name": "デジタル庁",
-              "url": "https://www.digital.go.jp/press/20261228_01"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15447878.html"
-            }
-          ],
-          "publishedAt": "2026-12-28T21:28:00+09:00",
-          "topics": [
-            "software",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Tokyo_Garden_Terrace4.jpg",
-          "imageCredit": {
-            "author": "江戸村のとくぞう",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo_Garden_Terrace4.jpg",
-            "caption": "資料写真：デジタル庁が入居する東京ガーデンテラス紀尾井町（2016年7月撮影）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-2106",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T21:06:25+09:00",
-      "markets": "",
-      "highlight": "キューバ大統領、米国の攻撃に反論　軍事的緊張の激化を避ける方針",
-      "articles": [
-        {
-          "id": "2026-12-28-2106-01",
-          "title": "キューバ大統領、米国の攻撃に反論　軍事的緊張の激化を避ける方針",
-          "summary": "キューバのディアスカネル大統領は28日、米国の軍事攻撃を非難する声明を発表し、米国を攻撃するための兵器は保有していないと主張しました。軍事的な緊張の激化を避けるために努力する一方、自衛権を行使する立場は維持すると述べました。\n\nロイター通信によると、大統領はこの攻撃で1人が負傷したと説明しています。トランプ米大統領は同日、米紙ウォールストリート・ジャーナルの取材に対し、現時点で直ちに追加攻撃を行う考えはないと述べました。",
-          "publishedAt": "2026-12-28T20:28:00+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15447588.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/americas/cubas-diaz-canel-rejects-us-justification-strike-says-military-ready-respond-2026-12-28/"
-            },
-            {
-              "name": "AFP",
-              "url": "https://www.afpbb.com/articles/-/3669436"
-            }
-          ],
-          "topics": [
-            "us",
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Miguel_D%C3%ADaz-Canel_2023.jpg",
-          "imageCredit": {
-            "author": "Ricardo Stuckert/PR・Palácio do Planalto",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2023.jpg",
-            "caption": "資料写真：ディアスカネル大統領（2023年6月、パリで撮影された写真のトリミング版）"
-          }
-        },
-        {
-          "id": "2026-12-28-2106-02",
-          "title": "ドイツの集合住宅崩壊、救助活動が続く　死者1人、負傷者4人を確認",
-          "summary": "ドイツ西部レーバークーゼンで28日、集合住宅が部分的に崩壊し、州政府によると1人が死亡、4人が負傷しました。公共放送WDRによれば、崩壊した建物のがれきには少なくとも11人が取り残されていると当局がみており、市は救助活動を続けています。\n\n消防当局はがれきの下にいる1人と連絡が取れたものの、その後途絶えたと説明しました。市は周辺住民を避難させるとともに、行方不明者に関する問い合わせ窓口を設けています。建物が崩壊した原因は調査中です。",
-          "publishedAt": "2026-12-28T20:30:00+09:00",
-          "sources": [
-            {
-              "name": "ドイツ公共放送WDR",
-              "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
-            },
-            {
-              "name": "レーバークーゼン市",
-              "url": "https://www2.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath"
-            }
-          ],
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-28-2106-03",
-          "title": "日イスラエル首脳が初の電話会談　中東情勢の安定へ対話継続で一致",
-          "summary": "高市早苗首相は28日、イスラエルのガディ・アイゼンコット首相と電話会談しました。今月11日のイスラエル新政権発足後、両首脳による会談は初めてで、イランやレバノンを含む中東情勢について意見を交わしました。\n\n外務省によると、両首脳はガザ地区とヨルダン川西岸の情勢改善に向けた進展が重要だという認識で一致しました。高市首相は入植地拡大や暴力の激化への懸念を伝え、アイゼンコット首相は新政権の立場を説明しました。両首脳は来年の外交関係樹立75周年も見据え、幅広い分野で対話を重ねることを確認しました。",
-          "publishedAt": "2026-12-28T18:28:00+09:00",
-          "sources": [
-            {
-              "name": "外務省",
-              "url": "https://www.mofa.go.jp/mofaj/me_a/me1/il/pageit_000001_03423.html"
-            },
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3188926?display=1"
-            }
-          ],
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Gadi_Eizenkot_%282016%29.jpg",
-          "imageCredit": {
-            "author": "U.S. Embassy Tel Aviv",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gadi_Eizenkot_(2016).jpg",
-            "caption": "資料写真：アイゼンコット氏（2016年8月、イスラエル軍参謀総長当時、トリミング版）"
-          }
-        },
-        {
-          "id": "2026-12-28-2106-04",
-          "title": "高校バスケ男子、決勝は中部大第一と開志国際　前回王者の福岡大大濠が敗退",
-          "summary": "全国高校バスケットボール選手権（ウインターカップ）は28日、東京体育館で男子準決勝2試合が行われました。中部大第一（愛知）は大会3連覇を狙った福岡大大濠（福岡）を70対64で下し、決勝進出を決めました。\n\nもう一方の準決勝では開志国際（新潟）が東山（京都）に101対91で勝ち、決勝に進出しました。日本バスケットボール協会の公式記録によると、開志国際の池田楓真は26得点、15アシストを記録しました。男子決勝は29日に行われます。",
-          "publishedAt": "2026-12-28T19:03:00+09:00",
-          "sources": [
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122800655&g=spo"
-            },
-            {
-              "name": "日本バスケットボール協会（準決勝第1試合）",
-              "url": "https://boxscore.japanbasketball.jp/wintercup2026/20261228_157.pdf"
-            },
-            {
-              "name": "日本バスケットボール協会（準決勝第2試合）",
-              "url": "https://boxscore.japanbasketball.jp/wintercup2026/20261228_158.pdf"
-            }
-          ],
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
-          "imageCredit": {
-            "author": "MaedaAkihiko",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
-            "caption": "資料写真：会場の東京体育館（2024年4月撮影）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8199,7 +8052,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 21
+      "articleCount": 20
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
