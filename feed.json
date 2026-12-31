@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T01:00:32+09:00",
+  "updatedAt": "2027-01-01T02:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,76 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0200",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T02:00:01+09:00",
+      "markets": "",
+      "highlight": "Epic Games Storeで『PAYDAY 3』を無料配布　1月8日午前1時まで",
+      "articles": [
+        {
+          "id": "2027-01-01-0200-01",
+          "title": "Epic Games Storeで『PAYDAY 3』を無料配布　1月8日午前1時まで",
+          "summary": "Epic Games Storeは1月1日午前1時（日本時間）から、PC向けゲーム『PAYDAY 3』の期間限定無料配布を開始しました。配布期間は1月8日午前1時までで、期間内に入手したゲーム本編は配布終了後もライブラリに残ります。\n\nStarbreeze Entertainmentが開発した同作は2023年9月に発売された、最大4人で協力するアクションゲームです。Windows向けの配布で、日本語にも対応しています。",
+          "sources": [
+            {
+              "name": "Epic Games Store",
+              "url": "https://store.epicgames.com/ja/p/payday-3"
+            },
+            {
+              "name": "ニッチなPCゲーマーの環境構築Z",
+              "url": "https://www.nichepcgamer.com/archives/post-134312.html"
+            }
+          ],
+          "publishedAt": "2027-01-01T01:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Payday_3_booth_at_Gamescom_2023_%2853186234508%29.jpg",
+          "imageCredit": {
+            "author": "Sergiy Galyonkin / Wikimedia Commons",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Payday_3_booth_at_Gamescom_2023_(53186234508).jpg",
+            "caption": "資料写真：Gamescom 2023のPAYDAY 3ブースでのコスプレ（2023年8月23日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0200-02",
+          "title": "『FGO』新章を2027年2月上旬に配信へ　蒼崎橙子が新サーヴァントに",
+          "summary": "スマートフォン向けRPG『Fate/Grand Order』の運営は12月31日の年末特番で、2027年のゲーム展開について新情報を発表しました。「運命の三女神編」の新章を2月上旬に公開し、三女神の物語を年内に配信する予定です。新章の開放には「郷愁永巡刻盤 パスト・カルデア」と3クラスの冠位認定戦をクリアする必要があります。\n\n1月1日からは、『空の境界』や『魔法使いの夜』に登場する蒼崎橙子が星5のキャスターとして実装されています。正月キャンペーンでは、最大34回の無料ストーリー召喚や、未召喚の星5サーヴァントが対象となる福袋召喚なども発表されました。",
+          "sources": [
+            {
+              "name": "Fate/Grand Order公式",
+              "url": "https://news.fate-go.jp/2027/01/2026tvsp/"
+            },
+            {
+              "name": "ファミ通",
+              "url": "https://www.famitsu.com/article/202612/99007"
+            },
+            {
+              "name": "電撃オンライン",
+              "url": "https://dengekionline.com/article/202612/99003"
+            }
+          ],
+          "publishedAt": "2026-12-31T23:32:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Fate_Grand_Order_booth%2C_Bahamut_Gamer_Party_20181215a.jpg",
+          "imageCredit": {
+            "author": "玄史生 / Wikimedia Commons",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fate_Grand_Order_booth,_Bahamut_Gamer_Party_20181215a.jpg",
+            "caption": "資料写真：台湾のBahamut Gamer PartyでのFate/Grand Orderブース（2018年12月15日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0100",
       "edition": "update",
@@ -7946,105 +8016,6 @@
       ]
     },
     {
-      "id": "2026-12-29-0105",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T01:05:03+09:00",
-      "markets": "",
-      "highlight": "キューバ、米国との外交関係断絶を表明　国連事務総長は攻撃を非難",
-      "articles": [
-        {
-          "id": "2026-12-29-0105-01",
-          "title": "キューバ、米国との外交関係断絶を表明　国連事務総長は攻撃を非難",
-          "summary": "キューバのロドリゲス外相は28日、米国による軍事攻撃を受け、米国との外交関係を断つと発表しました。外相は米国との協議が行われていたとする米側の説明も否定しました。これに対しトランプ米大統領は記者会見で、キューバの人権侵害こそ国際法違反だとの考えを示しました。\n\n国連のグテレス事務総長は同日、米国の攻撃は国際法に違反すると非難し、双方に緊張の緩和と自制を求めました。両国が対話を通じて問題を解決するよう呼び掛けています。",
-          "publishedAt": "2026-12-28T23:20:42+09:00",
-          "sources": [
-            {
-              "name": "ドイツ通信（WELT）",
-              "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/eilmeldungen/article6b327039c4219ced89dc7f21/kuba-bricht-diplomatische-beziehungen-zu-den-usa-ab.html"
-            },
-            {
-              "name": "AFP（Jamaica Observer）",
-              "url": "https://www.jamaicaobserver.com/2026/12/28/cuba-breaks-off-diplomatic-ties-us-foreign-minister/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/"
-            }
-          ],
-          "topics": [
-            "us",
-            "diplomacy",
-            "security"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bruno_Rodr%C3%ADguez_Parrilla.jpg",
-          "imageCredit": {
-            "author": "Presidencia El Salvador",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bruno_Rodr%C3%ADguez_Parrilla.jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "caption": "キューバのロドリゲス外相（2017年撮影）"
-          }
-        },
-        {
-          "id": "2026-12-29-0105-02",
-          "title": "外務省、キューバへの渡航延期も含めた再検討を呼び掛け",
-          "summary": "日本の外務省は28日、米国によるキューバへの攻撃を受け、同国の情勢変化に関する海外安全情報を発表しました。渡航を予定する人には必要性を慎重に判断し、延期も選択肢に入れるよう求めています。すでに滞在中の人には、航空便や現地情勢の最新情報を確認し、現地当局の指示に従うよう呼び掛けました。\n\n外務省は自宅待機が長引く可能性も考慮し、水や食料、医薬品などの備蓄を促しています。外務大臣の同日のメッセージによると、発表時点で日本人の被害情報は確認されていません。",
-          "publishedAt": "2026-12-28T23:46:00+09:00",
-          "sources": [
-            {
-              "name": "外務省・海外安全ホームページ",
-              "url": "https://www.anzen.mofa.go.jp/info/pcspotinfo_2026C058.html"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261228de99130"
-            },
-            {
-              "name": "外務省",
-              "url": "https://www.mofa.go.jp/mofaj/fp/nsp/pageit_000001_00006.html"
-            }
-          ],
-          "topics": [
-            "diplomacy",
-            "society"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "東京・霞が関の外務省庁舎（2018年撮影）"
-          }
-        },
-        {
-          "id": "2026-12-29-0105-03",
-          "title": "Epic Games Store、『Alien: Isolation』を24時間限定で無料配布",
-          "summary": "Epic Games Storeは29日午前1時（日本時間）、PC向けホラーゲーム『Alien: Isolation』の無料配布を開始しました。通常価格3980円のゲーム本編を、日本時間30日午前1時まで無料で受け取れます。期間中に入手手続きを完了すれば、終了後もプレイできます。\n\n2014年に発売された本作は、映画『エイリアン』の世界を舞台に、行方不明の母親を探すアマンダ・リプリーの物語を描きます。今回の配布は年末年始のホリデーセールの一環です。",
-          "publishedAt": "2026-12-29T01:00:00+09:00",
-          "sources": [
-            {
-              "name": "Epic Games Store",
-              "url": "https://store.epicgames.com/p/alien-isolation?lang=ja"
-            },
-            {
-              "name": "Game*Spark",
-              "url": "https://www.gamespark.jp/article/2026/12/29/176604.html"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8282,7 +8253,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 19
+      "articleCount": 17
     },
     {
       "id": "iss-cooling-system-repair",
