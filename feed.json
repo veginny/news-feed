@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T14:40:12+09:00",
+  "updatedAt": "2026-12-31T15:04:02+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,109 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-1504",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T15:04:02+09:00",
+      "markets": "香港ハンセン指数は年内最終取引で0.2%上昇、年間では11%超下落。",
+      "highlight": "年始の大雪、北陸は24時間で最大100センチの予想　気象庁・国交省が緊急会見",
+      "articles": [
+        {
+          "id": "2026-12-31-1504-01",
+          "title": "年始の大雪、北陸は24時間で最大100センチの予想　気象庁・国交省が緊急会見",
+          "summary": "気象庁と国土交通省は31日午後2時、年始の大雪について合同の緊急記者会見を開いた。元日から1週間程度、北日本から西日本の日本海側で断続的に雪が降り、平地でも積雪が生じる地域がある見通しだ。北陸では2日正午から3日正午までの24時間に多い所で100センチ、東北・関東甲信・東海では70センチの降雪を予想している。\n\n日本海上に発達する帯状の雪雲の影響で、北陸周辺では短時間に積雪が増える恐れもある。国交省は道路の通行止めや公共交通機関の遅延・運休が予想されるとして、帰省先から戻る日時や経路の変更も検討するよう呼びかけた。",
+          "publishedAt": "2026-12-31T14:00:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3191294?display=1"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1181234"
+            },
+            {
+              "name": "気象庁・国土交通省（12月28日発表）",
+              "url": "https://www.jma.go.jp/jma/press/2612/28a/20261228.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/20200206_Snowy_roads_in_Kawaguchi%2C_Nagaoka%2C_Niigata_37.2926%2C138.7019.jpg",
+          "imageCredit": {
+            "author": "Tyutyanya",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20200206_Snowy_roads_in_Kawaguchi,_Nagaoka,_Niigata_37.2926,138.7019.jpg",
+            "caption": "資料写真：降雪後の新潟県長岡市の国道403号（2020年2月、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-1504-02",
+          "title": "香港株、2026年は11%超下落　ハンセンテック指数は36%超下げ",
+          "summary": "香港株式市場は31日、午前のみの年内最終取引を終えた。主要株価指数のハンセン指数は前日比49ポイント（約0.2%）高の2万2773ポイントで引け、年間では11%超の下落となった。ハンセンテック指数も年間で36%超下落し、両指数とも2年連続の年間上昇が途切れた。\n\nこの日は銅関連株が米国の新たな精錬銅関税を受けて上昇を主導した。一方でAI半導体の壁仞科技（Biren Technology）やAIモデル開発のMiniMaxはともに3%超下落し、テクノロジー銘柄の年末の取引は明暗が分かれた。",
+          "publishedAt": "2026-12-31T13:29:00+09:00",
+          "topics": [
+            "stocks",
+            "china"
+          ],
+          "importance": 2,
+          "storyId": "markets-ai-funding-fed-hikes",
+          "sources": [
+            {
+              "name": "香港電台（RTHK）",
+              "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883508-20261231.htm?spTabChangeable=0"
+            },
+            {
+              "name": "香港財経時報",
+              "url": "https://www.businesstimes.com.hk/articles/368699/%E6%81%92%E7%94%9F%E6%8C%87%E6%95%B8-2026%E5%B9%B4%E5%85%A8%E5%B9%B4%E7%B4%AF%E8%B7%8C2857%E9%BB%9E-2027%E5%B9%B4%E8%B5%B0%E5%8B%A2%E5%8F%AF%E6%9C%9B%E5%85%88%E4%BD%8E%E5%BE%8C%E9%AB%98/"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Exchange_Square_%28%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A1%B2%29%2C_Hong_Kong_Stock_Exchange%2C_Hong_Kong_SAR%2C_China_%28Ank_Kumar%2C_Infosys_Limited%29_05.jpg/960px-Exchange_Square_%28%E4%BA%A4%E6%98%93%E5%BB%A3%E5%A1%B2%29%2C_Hong_Kong_Stock_Exchange%2C_Hong_Kong_SAR%2C_China_%28Ank_Kumar%2C_Infosys_Limited%29_05.jpg",
+          "imageCredit": {
+            "author": "Ank Kumar",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exchange_Square_(交易廣塲),_Hong_Kong_Stock_Exchange,_Hong_Kong_SAR,_China_(Ank_Kumar,_Infosys_Limited)_05.jpg",
+            "caption": "資料写真：香港証券取引所が入るエクスチェンジスクエア（2016年5月16日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-1504-03",
+          "title": "テンセント、全主要事業にAIを組み込む方針　経営陣が2027年の戦略を提示",
+          "summary": "中国のテンセントは31日、馬化騰会長ら経営陣が従業員向けの年末メッセージで、2027年のAI戦略を示したと新浪財経などが報じた。AI新規事業への投資を継続するとともに、既存の主要事業でも新しい市場やサービスを開拓する方針を示した。経営陣は部門間で技術、人材、資源を共有し、意思決定の階層や手続きを減らすよう求めている。\n\nIT之家が掲載した社内メールによると、同社のAIモデル「Hy」の利用量は1日100兆トークンを超えたとしている。この数値は同社の説明で、独立した測定による確認はされていない。今後は業務向けエージェントや個人向けAIサービスと、既存事業との連携も進める方針だ。",
+          "publishedAt": "2026-12-31T13:46:03+09:00",
+          "topics": [
+            "ai",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "新浪財経",
+              "url": "https://wap.cj.sina.cn/7x24/5312983"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/232.htm"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tencent_Seafront_Towers%2C_the_Tencent_HQ_in_Shenzhen_%282026%29_-_img_02.jpg/960px-Tencent_Seafront_Towers%2C_the_Tencent_HQ_in_Shenzhen_%282026%29_-_img_02.jpg",
+          "imageCredit": {
+            "author": "Chainwit.",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tencent_Seafront_Towers,_the_Tencent_HQ_in_Shenzhen_(2026)_-_img_02.jpg",
+            "caption": "資料写真：テンセント本社ビル（2026年6月13日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-1440",
       "edition": "update",
@@ -7646,102 +7749,6 @@
       ]
     },
     {
-      "id": "2026-12-28-1501",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T15:01:23+09:00",
-      "markets": "",
-      "highlight": "年明け1週間、日本海側で大雪が続くおそれ　気象庁と国交省がUターン時の交通に注意喚起",
-      "articles": [
-        {
-          "id": "2026-12-28-1501-01",
-          "title": "年明け1週間、日本海側で大雪が続くおそれ　気象庁と国交省がUターン時の交通に注意喚起",
-          "summary": "気象庁と国土交通省は28日、年明けから1週間程度、北日本から西日本の日本海側を中心に大雪となるおそれがあると注意を呼びかけました。気象庁は同日午後2時半、北海道から山陰にかけて早期天候情報を発表しました。1月3日頃から5日間の降雪量が、この時期としては10年に1度程度の多さとなる可能性があるとしています。\n\n対象には北陸、近畿の日本海側、長野・群馬の北部、岐阜県山間部も含まれます。道路の通行止めや公共交通機関の遅延、運休などが帰省先からのUターンに影響するおそれがあり、両機関は最新情報の確認を求めています。",
-          "sources": [
-            {
-              "name": "TBS NEWS DIG",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3188478?display=1"
-            },
-            {
-              "name": "南日本放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3188321?display=1"
-            }
-          ],
-          "publishedAt": "2026-12-28T14:30:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "storyId": "japan-yearend-snow-2026",
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/20200206_Snowy_roads_in_Kawaguchi%2C_Nagaoka%2C_Niigata_37.2926%2C138.7019.jpg",
-          "imageCredit": {
-            "author": "Tyutyanya",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20200206_Snowy_roads_in_Kawaguchi,_Nagaoka,_Niigata_37.2926,138.7019.jpg",
-            "caption": "資料写真：降雪後の新潟県長岡市の国道403号（2020年2月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-28-1501-02",
-          "title": "常陸宮さまが退院　脳梗塞で約2週間入院",
-          "summary": "宮内庁は28日、脳梗塞と診断され入院していた常陸宮さまが、東京都江東区のがん研有明病院を退院されたと明らかにしました。常陸宮さまは91歳で、今月14日に検査を受けた際に脳梗塞と診断され、そのまま入院していました。入院当初は手足の力が弱くなる症状がみられましたが、まひの程度は軽く、リハビリで状態が改善していたということです。\n\n常陸宮さまは上皇さまの弟で、皇位継承順位は3位です。近年は高齢のため各種行事への出席を控えていました。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.kumanichi.com/articles/2073749"
-            },
-            {
-              "name": "日テレNEWS NNN",
-              "url": "https://news.ntv.co.jp/category/society/c31087532d15496ba6d8e09998db924c"
-            }
-          ],
-          "publishedAt": "2026-12-28T14:25:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Princess_Hanako_and_Prince_Masahito_cropped_The_New_Year_Greeting_2011_at_the_Tokyo_Imperial_Palace.jpg",
-          "imageCredit": {
-            "author": "Kounosu1",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Princess_Hanako_and_Prince_Masahito_cropped_The_New_Year_Greeting_2011_at_the_Tokyo_Imperial_Palace.jpg",
-            "caption": "資料写真：常陸宮ご夫妻（2011年1月、新年一般参賀、掲載ファイルを改変せず使用）"
-          }
-        },
-        {
-          "id": "2026-12-28-1501-03",
-          "title": "マレーシア・アンワル首相が国王と面会　連立政権の混迷続く",
-          "summary": "マレーシアのアンワル首相は28日、南部ジョホールの宮殿でイブラヒム国王と約2時間面会しました。連立政権を巡る政治情勢や閣僚人事などについて国王に報告し、助言を受けることが目的とされています。国営ベルナマ通信などによると、首相は現地時間午後0時55分頃に宮殿を離れ、記者団に説明はしませんでした。\n\n連立を組む国民戦線（BN）は21日に首相への支持を撤回し、閣僚らの辞任を表明していました。その後、BNのザヒド議長は27日、国王との面会後に閣僚らが職務を続けるとの方針を示しており、28日の面会でどのような結論が出たかはまだ明らかになっていません。",
-          "sources": [
-            {
-              "name": "ベルナマ通信",
-              "url": "https://www.bernama.com/en/news.php?id=2652560"
-            },
-            {
-              "name": "The Star",
-              "url": "https://www.thestar.com.my/news/nation/2026/12/28/anwar-leaves-palace-after-audience-with-king"
-            }
-          ],
-          "publishedAt": "2026-12-28T14:18:00+09:00",
-          "topics": [
-            "politics",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Anwar_Ibrahim_%282024-05-23%29.jpg",
-          "imageCredit": {
-            "author": "首相官邸ホームページ",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anwar_Ibrahim_(2024-05-23).jpg",
-            "caption": "資料写真：アンワル首相（2024年5月、掲載ファイルを改変せず使用）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7944,6 +7951,13 @@
   ],
   "stories": [
     {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "年末年始は低気圧の発達や強い冬型の気圧配置で、日本海側を中心に大雪や強風のおそれがあります。JR北海道は31日から1月2日まで特急などを計画運休し、JR東日本も新幹線5路線に影響の可能性を発表しました。31日午後の気象庁・国交省の緊急会見では、北陸で2日正午から24時間に最大100センチの降雪を予想し、Uターンの日程や経路の変更を検討するよう呼びかけました。",
+      "updatedAt": "2026-12-31T14:00:00+09:00",
+      "articleCount": 3
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。国連安保理の緊急会合では米国が自国への脅威を防ぐためだったと主張する一方、事務総長や中国、ロシアなどが非難しました。在キューバ米大使館は30日、滞在する米国民に出国の検討を勧告しました。米国務長官はキューバ側と協議を続けています。",
@@ -7961,10 +7975,10 @@
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の資金調達や収益見通し、米国の金融引き締めが株式市場に影響しています。FRBが30日に公表した12月会合議事要旨では、ほぼすべての参加者が今後の追加利上げを想定し、同日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。31日のアジア市場は一部が休場し、MSCIアジア太平洋株指数は取引時間中に0.4%下落、ドル円は162円30銭付近で推移しました。次回FOMCは1月26〜27日です。",
-      "articleCount": 5,
+      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。31日の香港ハンセン指数は年内最終取引を22,773ポイントで終え、年間で11%超、ハンセンテック指数は36%超下落しました。次回FOMCは1月26〜27日です。",
+      "articleCount": 6,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T12:10:00+09:00"
+      "updatedAt": "2026-12-31T13:29:00+09:00"
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
@@ -7973,13 +7987,6 @@
       "updatedAt": "2026-12-31T06:47:00+09:00",
       "articleCount": 2,
       "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
-    },
-    {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末年始は低気圧の発達や強い冬型の気圧配置により、北日本から西日本の日本海側で大雪や強風のおそれがあります。JR北海道は31日から1月2日まで特急などを計画運休し、札幌圏の運行本数を通常の約6割に減らします。JR東日本は新年1～2日に東北、上越、北陸、山形、秋田の各新幹線で遅延や運休が生じる可能性があると発表しました。",
-      "updatedAt": "2026-12-30T18:46:00+09:00",
-      "articleCount": 3
     },
     {
       "id": "iss-cooling-system-repair",
