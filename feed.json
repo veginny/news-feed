@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T22:50:12+09:00",
+  "updatedAt": "2026-12-31T23:00:01+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,136 @@
     }
   ],
   "editions": [
+    {
+      "id": "2026-12-31-2300",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2026-12-31T23:00:01+09:00",
+      "markets": "英FTSE100は2026年に10.3%上昇。",
+      "highlight": "米新規失業保険申請、18万8000件に増加　市場予想は下回る",
+      "articles": [
+        {
+          "id": "2026-12-31-2300-01",
+          "title": "米新規失業保険申請、18万8000件に増加　市場予想は下回る",
+          "summary": "米労働省が31日に発表した12月26日までの週の新規失業保険申請件数は、季節調整済みで18万8000件となりました。前週の改定値から6000件増えましたが、ウォール・ストリート・ジャーナルが集計した市場予想の19万件は下回りました。4週移動平均は18万6250件で、前週比1750件増加しました。\n\n12月19日までの週の失業保険継続受給者数は163万7000人で、前週の改定値から1000人減少しました。米国の雇用情勢は、FRBが今後の金融政策を判断する上でも注目されます。",
+          "sources": [
+            {
+              "name": "米労働省",
+              "url": "https://www.dol.gov/ui/data.pdf"
+            },
+            {
+              "name": "MarketWatch",
+              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-down-hawkish-fed-bond-yields-up-oil-iran/card/u-s-stock-futures-point-to-lower-open-as-investors-weigh-latest-jobless-claims-data-DHAVQegwdZFEdChlAYvK"
+            }
+          ],
+          "publishedAt": "2026-12-31T22:30:00+09:00",
+          "topics": [
+            "rates_fx",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/US_Dept_of_Labor.jpg",
+          "imageCredit": {
+            "author": "Ed Brown / Wikimedia Commons",
+            "license": "Public domain（著作者による権利放棄）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Dept_of_Labor.jpg",
+            "caption": "資料写真：米労働省本部（2005年5月4日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-2300-02",
+          "title": "井岡一翔、再起戦で1回TKO負け　試合後の会見で現役引退を表明",
+          "summary": "プロボクシングで世界4階級を制覇した井岡一翔選手（37）は31日、東京都のEBARA WAVEアリーナおおたで行われたIBF世界バンタム級2位決定戦で、フィリピンのレイマート・ガバリョ選手にTKOで敗れました。第1ラウンドに2度ダウンを喫し、同ラウンド終了後に陣営が棄権を申し出ました。試合後の記者会見で現役引退を表明したことを、デイリースポーツと日刊スポーツが伝えました。\n\n井岡選手はミニマム級からスーパーフライ級まで4階級の世界王座を獲得し、日本男子初の世界5階級制覇を目指していました。今年5月に井上拓真選手に判定で敗れ、今回が約7カ月ぶりの再起戦でした。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3191475?display=1"
+            },
+            {
+              "name": "日刊スポーツ",
+              "url": "https://www.nikkansports.com/battle/boxing/news/202612310002282.html"
+            },
+            {
+              "name": "デイリースポーツ（ライブドアニュース）",
+              "url": "https://news.livedoor.com/article/detail/33196120/"
+            }
+          ],
+          "publishedAt": "2026-12-31T21:48:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Ota_City_General_Gymnasium_201908-1.jpg",
+          "imageCredit": {
+            "author": "Suikotei / Wikimedia Commons",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ota_City_General_Gymnasium_201908-1.jpg",
+            "caption": "資料写真：試合会場の大田区総合体育館（2019年8月3日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-2300-03",
+          "title": "英FTSE100、2026年は10.3%上昇　37年ぶり6年連続の年間上昇",
+          "summary": "ロンドン株式市場は31日、短縮取引で2026年の最終取引を終えました。主要株価指数FTSE100は約1万954ポイントで終了し、年間で10.3%上昇しました。6年連続で年間上昇するのは1984〜1989年以来です。\n\n原油価格の上昇がエネルギー関連株を押し上げたほか、米国の精錬銅輸入関税発表を受けて金属関連株も買われました。ロイターによると、ハイテク企業の構成比が比較的小さいことも、今年後半のAI関連株の下落の影響を抑える要因になりました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/finance/londons-ftse-muted-year-end-trade-heads-sixth-straight-annual-gain-2026-12-31/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+            }
+          ],
+          "publishedAt": "2026-12-31T21:30:00+09:00",
+          "topics": [
+            "stocks"
+          ],
+          "storyId": "markets-ai-funding-fed-hikes",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Paternoster_Square_-_geograph.org.uk_-_7950945.jpg",
+          "imageCredit": {
+            "author": "Paternoster Square by Dave Croker",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paternoster_Square_-_geograph.org.uk_-_7950945.jpg",
+            "caption": "資料写真：ロンドン証券取引所があるパターノスター広場（2024年12月30日、改変なし）"
+          }
+        },
+        {
+          "id": "2026-12-31-2300-04",
+          "title": "東シナ海の日中共同開発区域付近で中国が試掘か　共同通信が衛星データ分析",
+          "summary": "共同通信は31日、東シナ海の日中共同開発区域から約2キロの地点で中国が2026年2月に天然ガス田の試掘を行ったとみられることを報じました。米コロラド鉱山大学の研究所と共同で米海洋大気局（NOAA）の衛星観測データを分析した結果、ガスの燃焼に伴う炎とみられる高温の熱源を確認したとしています。日本政府が1月に移動式掘削機の設置を確認していた場所で、4月にも米商業衛星の画像に掘削機が写っていたと報じています。\n\n日中両政府は2008年に東シナ海での資源開発協力に合意しましたが、排他的経済水域と大陸棚の境界は未画定です。外務省は中国側に一方的な資源開発の停止と、2008年合意を実施するための交渉再開を求めています。",
+          "sources": [
+            {
+              "name": "共同通信（熊本日日新聞）",
+              "url": "https://www.kumanichi.com/articles/2074618"
+            },
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/area/china/higashi_shina/tachiba.html"
+            }
+          ],
+          "publishedAt": "2026-12-31T21:01:00+09:00",
+          "topics": [
+            "china",
+            "diplomacy",
+            "energy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Chunxiao_gas_field.jpg",
+          "imageCredit": {
+            "author": "防衛省・統合幕僚監部",
+            "license": "CC BY 4.0（政府標準利用規約2.0）",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunxiao_gas_field.jpg",
+            "caption": "資料写真：東シナ海の別のガス田「白樺（中国名・春暁）」の施設（2015年公表、改変なし。今回の掘削機ではありません）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-2250",
       "edition": "update",
@@ -8027,10 +8157,10 @@
     {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
-      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%、インドのNifty50は約3.1%下落した一方、台湾加権指数は34.1%上昇しました。",
-      "articleCount": 9,
+      "summary": "AI関連投資の収益見通しや資金調達、米国の金融引き締めが株式市場に影響しています。FRBの12月会合議事要旨ではほぼ全参加者が追加利上げを想定し、30日のNYダウは493.43ドル安の4万9962.51ドルで終了しました。2026年の香港ハンセン指数は11%超、上海総合指数は9.02%、インドのNifty50は約3.1%下落した一方、台湾加権指数は34.1%、英国FTSE100は10.3%上昇しました。",
+      "articleCount": 10,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
-      "updatedAt": "2026-12-31T19:24:33+09:00"
+      "updatedAt": "2026-12-31T21:30:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
