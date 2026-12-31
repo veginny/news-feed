@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T23:00:01+09:00",
+  "updatedAt": "2027-01-01T00:03:22+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,50 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0003",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T00:03:22+09:00",
+      "markets": "",
+      "highlight": "中国のディスプレー半導体メーカー集創北方、上海で50億元のIPO申請",
+      "articles": [
+        {
+          "id": "2027-01-01-0003-01",
+          "title": "中国のディスプレー半導体メーカー集創北方、上海で50億元のIPO申請",
+          "summary": "上海証券取引所は12月31日、中国の半導体設計会社、北京集創北方科技（Chipone）の科創板への新規株式公開（IPO）申請を受理しました。同社は50億元（約7億5000万ドル）の調達を計画しており、発行後の株式総数の10〜15%にあたる新株を発行する方針です。\n\n2008年に設立された同社は、スマートフォンやテレビ、車載機器などの表示用半導体を手がけています。調達資金はAI向けSoC、有機ELディスプレー駆動用、車載用などの半導体の研究開発と事業化に充てる計画です。上場に向けた審査は今後進められます。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/chinese-display-chip-designer-chipone-seeks-750-million-shanghai-ipo-2026-12-31/"
+            },
+            {
+              "name": "上海証券取引所（上場推薦書）",
+              "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202612/010111_20261231_2J1I.pdf"
+            },
+            {
+              "name": "東方財富網",
+              "url": "https://finance.eastmoney.com/a/202612313969251155.html"
+            }
+          ],
+          "publishedAt": "2026-12-31T18:18:00+09:00",
+          "topics": [
+            "semiconductors",
+            "stocks",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Shanghai_Stock_Exchange_2.jpg",
+          "imageCredit": {
+            "author": "钉钉 / Wikimedia Commons",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shanghai_Stock_Exchange_2.jpg",
+            "caption": "資料写真：上海証券取引所（2022年6月26日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-12-31-2300",
       "edition": "update",
@@ -7768,191 +7812,6 @@
       ]
     },
     {
-      "id": "2026-12-29-0002",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T00:02:36+09:00",
-      "markets": "",
-      "highlight": "米国防総省、中国のメモリー大手CXMTを中国軍関連企業リストから除外へ",
-      "articles": [
-        {
-          "id": "2026-12-29-0002-01",
-          "title": "米国防総省、中国のメモリー大手CXMTを中国軍関連企業リストから除外へ",
-          "summary": "米国防総省は28日、中国のDRAM大手、長鑫存儲科技（CXMT）を国防権限法第1260H条に基づく中国軍関連企業の一覧から外す決定を公表しました。29日付の米連邦官報に正式掲載される予定です。国防総省は、別の中国企業の指定を巡って8月18日に連邦控訴裁判所が出した判決に従った措置だと説明しました。\n\n追加の根拠があれば再指定する可能性も残しています。この一覧は米国の輸出規制対象企業を定める商務省のリストとは別の制度で、今回の措置だけで半導体の対中輸出規制が解除されるわけではありません。",
-          "publishedAt": "2026-12-28T22:45:00+09:00",
-          "sources": [
-            {
-              "name": "米連邦官報（事前公開）",
-              "url": "https://public-inspection.federalregister.gov/2026-26493.pdf"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://ca.investing.com/news/stock-market-news/memory-stocks-slide-as-pentagon-removes-chinas-cxmt-from-section-1260h-list-5029614"
-            },
-            {
-              "name": "iNews24",
-              "url": "https://www.inews24.com/view/9992751"
-            }
-          ],
-          "topics": [
-            "semiconductors",
-            "us",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_Pentagon_January_2008.jpg",
-          "imageCredit": {
-            "author": "David B. Gleason",
-            "license": "CC BY-SA 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pentagon_January_2008.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "caption": "米国防総省庁舎（2008年撮影）"
-          }
-        },
-        {
-          "id": "2026-12-29-0002-02",
-          "title": "台湾モバイル、AIデータセンター事業に15億台湾ドルを出資へ",
-          "summary": "台湾の通信大手、台湾モバイル（台湾大哥大）は28日、富邦智能運算の増資を引き受けることを取締役会で決めました。15億台湾ドルを自己資金で投じ、1億5千万株、持ち株比率5%を取得します。AI向け計算基盤の開発や運営を行う事業への投資です。\n\n富邦グループでは10月にも富邦人寿が同社への出資計画を決議していました。通信事業者も同グループのデータセンター投資に加わる形となります。",
-          "publishedAt": "2026-12-28T18:48:00+09:00",
-          "sources": [
-            {
-              "name": "台湾大哥大（適時開示）",
-              "url": "https://stock.capital.com.tw/z/zf/zufz_A2743509-6895-4CEF-A0D9-BE02EA307E80_E.djhtm"
-            },
-            {
-              "name": "経済日報",
-              "url": "https://money.udn.com/money/story/5612/9966922"
-            },
-            {
-              "name": "太報",
-              "url": "https://www.taisounds.com/news/content/77/317759"
-            }
-          ],
-          "topics": [
-            "ai"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Taiwan_Mobile_Taipei_Nangang_Service_Center_20171210.jpg",
-          "imageCredit": {
-            "author": "Solomon203",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Mobile_Taipei_Nangang_Service_Center_20171210.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "台湾モバイルの台北南港直営サービスセンター（2017年撮影）"
-          }
-        },
-        {
-          "id": "2026-12-29-0002-03",
-          "title": "アクションRPG『The Awakener: Battle Tendency』、PS5版の配信開始",
-          "summary": "Taner GamesのアクションRPG『The Awakener: Battle Tendency』が28日、PlayStation 5向けに配信されました。日本のPlayStation Storeでの販売価格は1650円です。PC版は今年5月にSteamで発売されていました。\n\nプレイヤーは複数の戦闘スタイルを持つキャラクターを操作して、多数の敵に挑みます。装備収集やキャラクター育成に加え、同じ端末で2人で遊ぶローカル協力プレイにも対応しています。",
-          "publishedAt": "2026-12-28T23:27:00+09:00",
-          "sources": [
-            {
-              "name": "Gematsu",
-              "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5"
-            },
-            {
-              "name": "PlayStation Store",
-              "url": "https://store.playstation.com/ja-jp/concept/10020099"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-2302",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-28T23:02:09+09:00",
-      "markets": "",
-      "highlight": "米国のキューバ攻撃に各国が反応　フランス、メキシコは非難、コロンビアは支持",
-      "articles": [
-        {
-          "id": "2026-12-28-2302-01",
-          "title": "米国のキューバ攻撃に各国が反応　フランス、メキシコは非難、コロンビアは支持",
-          "summary": "米国による28日のキューバへの軍事攻撃について、フランスのマクロン大統領は国際法に反する行為だと非難し、米国に自制を求めました。メキシコのシェインバウム大統領もキューバの主権尊重を求め、ロシアと中国の政府も攻撃を非難しました。\n\n一方、コロンビアのデラエスプリエジャ大統領は米国の軍事行動を支持しました。英国は事態を懸念し国際法の順守を求め、ドイツ政府は軍事介入が国際法上正当化されるか判断するのに十分な情報が得られていないと説明しました。米国の行動を巡って各国の立場が分かれています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/china/us-attack-cuba-divides-washingtons-allies-2026-12-28/"
-            },
-            {
-              "name": "BFMTV",
-              "url": "https://www.bfmtv.com/politique/elysee/frappes-americaines-sur-cuba-emmanuel-macron-denonce-une-violation-du-droit-international-et-appelle-les-etats-unis-a-faire-preuve-de-retenue_AN-202612280287.html"
-            }
-          ],
-          "publishedAt": "2026-12-28T22:24:59+09:00",
-          "topics": [
-            "us",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/President_Emmanuel_Macron_in_May_2025.jpg",
-          "imageCredit": {
-            "author": "Christophe Licoppe / European Union, 2025 / EC - Audiovisual Service",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Emmanuel_Macron_in_May_2025.jpg",
-            "caption": "資料写真：フランスのマクロン大統領（2025年5月、パリで撮影された写真のトリミング版）"
-          }
-        },
-        {
-          "id": "2026-12-28-2302-02",
-          "title": "国立成育医療研究センター、診療報酬の不適切請求で戒告　理事長ら報酬を返納へ",
-          "summary": "国立成育医療研究センターは28日、診療報酬の不正・不当な請求を巡り、23日付で戒告の行政指導を受けたと発表しました。医師が診察せず、臨床心理士が行った心理面接を通院精神療法として請求していた事案などが指摘されました。\n\nセンターによる自主検証では、2023年12月から2026年3月までの通院精神療法1万6861件のうち、691件が算定要件を満たしていないと判断されました。センターは管理体制を見直し、理事長と病院長が報酬・給与の10％を3か月間自主返納するとしています。",
-          "sources": [
-            {
-              "name": "国立成育医療研究センター",
-              "url": "https://www.ncchd.go.jp/news/2026/1228.html"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15447901.html"
-            }
-          ],
-          "publishedAt": "2026-12-28T21:55:51+09:00",
-          "topics": [
-            "health",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/National_Center_for_Child_Health_and_Development_20130720.jpg",
-          "imageCredit": {
-            "author": "Waka77",
-            "license": "Public domain（権利者による放棄）",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Center_for_Child_Health_and_Development_20130720.jpg",
-            "caption": "資料写真：国立成育医療研究センター病院（2013年7月撮影）"
-          }
-        },
-        {
-          "id": "2026-12-28-2302-03",
-          "title": "ガザ保健当局、戦闘開始以降の死者が7万5千人に達したと発表",
-          "summary": "パレスチナ自治区ガザの保健当局は28日、2023年10月に始まったイスラエルとハマスの戦闘によるガザでの死者が7万5千人に達したと発表しました。この集計は戦闘員と民間人を区別していません。2025年10月に発効した停戦後も、ガザでは死傷者が出る事態が続いています。\n\nイスラエル側は、脅威となる武装勢力への対応や停戦違反への対処を行っていると説明しています。アイゼンコット新政権は米国が示したガザ停戦計画に協力する方針を示していますが、現地では食料や医薬品などの不足が続いています。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15448061.html"
-            },
-            {
-              "name": "Vernon Matters（AP通信）",
-              "url": "https://vernonmatters.ca/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/"
-            }
-          ],
-          "publishedAt": "2026-12-28T21:04:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8182,7 +8041,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 20
+      "articleCount": 19
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
