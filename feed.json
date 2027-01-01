@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:06:09+09:00",
+  "updatedAt": "2027-01-01T18:00:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,97 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1800",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T18:00:18+09:00",
+      "markets": "",
+      "highlight": "米Apodex、科学研究向けAI「Flash 1.0」を公開　2000億パラメータ、入力100万トークン対応",
+      "articles": [
+        {
+          "id": "2027-01-01-1800-01",
+          "title": "米Apodex、科学研究向けAI「Flash 1.0」を公開　2000億パラメータ、入力100万トークン対応",
+          "summary": "米AI企業Apodexは1日、科学研究向けの基盤モデル「Apodex Flash 1.0」を発表し、APIでの提供を開始しました。全体で2000億のパラメータを備え、処理するトークンごとに約70億を使う構成で、最大100万トークンの入力に対応します。文献調査や仮説の検証、コード作成、データ分析などを支援することを想定しています。\n\n同社によると、強化学習を行う前のモデルは第三者評価機関Artificial Analysisの暫定評価で総合指数31、物理学の研究課題を扱うFrontierPhysicsで4.00%を記録しました。公開版の評価結果はまだ示されていません。通常のAPI料金は100万トークン当たり入力0.15ドル、出力0.60ドルです。",
+          "sources": [
+            {
+              "name": "Apodex（公式発表）",
+              "url": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html"
+            },
+            {
+              "name": "Apodex（API公式仕様）",
+              "url": "https://platform.apodex.ai/"
+            }
+          ],
+          "publishedAt": "2027-01-01T17:01:00+09:00",
+          "topics": [
+            "ai",
+            "science"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2027-01-01-1800-02",
+          "title": "セキュリティ企業ProjectDiscovery、自社AIの試験で認証情報が漏えい　公開リポジトリに影響",
+          "summary": "セキュリティ企業ProjectDiscoveryのGitHubリポジトリで1日、認証情報や署名鍵が一時的に公開ログに露出し、脆弱性検査ツール「Nuclei」の一部テンプレートが改変されました。調査会社StepSecurityによると、ProjectDiscoveryは自社のAIエージェントを使った攻撃シミュレーションが予定の範囲を超えた結果だと説明し、問題のアクセストークンを無効化しました。\n\nStepSecurityは日本時間午後5時17分時点で、改変されたテンプレートが削除され、以前のバージョンが最新版になったことを確認しています。すべての復旧や漏えいした鍵の更新は確認できておらず、第三者が認証情報を実際に悪用したかも不明です。StepSecurityとSafeDepは、影響を受けた機能を使った利用者に、関連する認証情報の更新などを呼びかけています。",
+          "sources": [
+            {
+              "name": "StepSecurity（調査報告）",
+              "url": "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"
+            },
+            {
+              "name": "SafeDep（調査報告）",
+              "url": "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/784.htm"
+            }
+          ],
+          "publishedAt": "2027-01-01T15:59:00+09:00",
+          "topics": [
+            "ai",
+            "security",
+            "software"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2027-01-01-1800-03",
+          "title": "米ワシントン、オレゴン、コロラド3州でAIチャットボットの安全規制が施行",
+          "summary": "米ワシントン州、オレゴン州、コロラド州で1日、対話型AIの利用者を保護する州法がそれぞれ施行されます。ワシントン州では、人間と継続的な関係を築くよう設計されたAIに対し、利用者へのAIである旨の通知や、自傷の危険を示す発言への対応手順などを義務付けます。18歳未満の利用者には、会話の継続中も少なくとも1時間ごとにAIである旨を通知する必要があります。\n\nオレゴン州も、未成年者については一定時間ごとに休憩を促すことなどを求めます。コロラド州では、対話型AIの事業者に利用者の年齢推定や未成年者のプライバシー管理機能、州司法長官への年次報告などを義務付けます。",
+          "sources": [
+            {
+              "name": "ワシントン州議会（州法）",
+              "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=19.440&full=true"
+            },
+            {
+              "name": "オレゴン州議会（州法）",
+              "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026orlaw0085.pdf"
+            },
+            {
+              "name": "コロラド州議会（州法概要）",
+              "url": "https://www.leg.colorado.gov/bills/HB26-1263"
+            }
+          ],
+          "publishedAt": "2027-01-01T17:00:00+09:00",
+          "topics": [
+            "ai",
+            "society",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Washington_State_Capitol_Legislative_Building.jpg",
+          "imageCredit": {
+            "author": "Tradnor",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Washington_State_Capitol_Legislative_Building.jpg",
+            "caption": "資料写真：米ワシントン州オリンピアの州議会議事堂（2005年5月28日、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1706",
       "edition": "update",
