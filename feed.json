@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T06:06:45+09:00",
+  "updatedAt": "2027-01-02T07:04:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,120 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0704",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T07:04:27+09:00",
+      "markets": "",
+      "highlight": "大雪でJR西日本の一部区間が終日運休　日航は北海道・東北・北陸の13空港で運航に注意",
+      "articles": [
+        {
+          "id": "2027-01-02-0704-01",
+          "title": "大雪でJR西日本の一部区間が終日運休　日航は北海道・東北・北陸の13空港で運航に注意",
+          "summary": "日本列島で強い冬型の気圧配置が続く中、日本航空は2日午前7時の運航情報で、北海道・東北・北陸の13空港を発着する一部の便に悪天候の影響が出ていると発表しました。滑走路の積雪などで急きょ遅延や欠航が発生する可能性があるとしています。JR西日本では雪のため越美北線の越前大野―九頭竜湖間が終日運休となり、大糸線の南小谷―糸魚川間も午後7時ごろまで運転を見合わせる予定です。\n\n小浜線では倒木のため小浜―東舞鶴間が終日運休です。JR東日本も山形・秋田新幹線などで運休や遅延の可能性があるとして、最新の運行情報の確認を呼びかけています。",
+          "sources": [
+            {
+              "name": "日本航空（運航情報）",
+              "url": "https://www.jal.co.jp/jp/en/other/weather_info_dom/"
+            },
+            {
+              "name": "JR西日本（運行情報）",
+              "url": "https://global.trafficinfo.westjr.co.jp/en/hokuriku"
+            },
+            {
+              "name": "JR東日本（運行情報）",
+              "url": "https://traininfo.jreast.co.jp/train_info/shinkansen.aspx"
+            }
+          ],
+          "publishedAt": "2027-01-02T07:00:00+09:00",
+          "topics": [
+            "disaster",
+            "society",
+            "mobility"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Series-E8_G7_Tsubasa-128.jpg",
+          "imageCredit": {
+            "author": "MaedaAkihiko",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Series-E8_G7_Tsubasa-128.jpg",
+            "caption": "資料写真：山形新幹線E8系つばさ（2026年10月18日、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-0704-02",
+          "title": "ロシア・ウクライナの年末年始停戦が終了　キーウで空襲警報、次は正教のクリスマス停戦",
+          "summary": "米国の仲介で合意したロシアとウクライナの年末年始の48時間停戦が終了しました。ロイター通信によると、ウクライナ当局は首都キーウなどで空襲警報を発表し、その後、多くの地域で解除しました。一方で、北部と東部の一部では警報が継続しています。\n\n停戦期間中、両国は互いに違反を主張してきましたが、長距離攻撃は確認されなかったとロイターは伝えています。次の一時停戦はロシア正教のクリスマスに合わせて6日から8日まで予定されており、恒久的な停戦に向けた交渉の行方が注目されます。",
+          "sources": [
+            {
+              "name": "ロイター（停戦終了）",
+              "url": "https://www.reuters.com/world/authorities-issue-then-lift-missile-alerts-kyiv-after-new-year-ceasefire-expires-2027-01-01/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53"
+            },
+            {
+              "name": "AFP通信",
+              "url": "https://www.afp.com/en/fragile-new-year-truce-between-ukraine-and-russia-appears-hold"
+            }
+          ],
+          "publishedAt": "2027-01-02T06:53:22+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "ukraine-yearend-ceasefire-2026",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Spot_of_light_-_Blackout_in_Kyiv.jpg/1280px-Spot_of_light_-_Blackout_in_Kyiv.jpg",
+          "imageCredit": {
+            "author": "spoilt.exile",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spot_of_light_-_Blackout_in_Kyiv.jpg",
+            "caption": "資料写真：停電時のウクライナ・キーウ（2026年2月17日撮影、縮小版、内容の改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-0704-03",
+          "title": "米カリフォルニアの嵐で約4万9000世帯停電、竜巻も確認　大学フットボールのローズボウル初延期",
+          "summary": "米カリフォルニア州では1日、大雨や暴風の影響で約4万9000世帯が停電したとロイター通信が報じました。同州オックスナードの住宅地では竜巻が確認され、山岳部ではヨセミテ国立公園などで約1.2メートルの積雪が報告されています。\n\nパサデナで開催予定だった大学アメリカンフットボールのローズボウルは、悪天候と交通の安全を考慮して2日午後1時（現地時間）に延期が決まりました。AP通信によると、試合の延期はローズボウル史上初めてです。先に延期が決まっていた新年のローズパレードも2日に開催される予定です。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/prolonged-winter-storm-drenches-california-new-years-day-2027-01-01/"
+            },
+            {
+              "name": "College Football Playoff（主催者）",
+              "url": "https://collegefootballplayoff.com/news/2027/1/1/QF-Rose-update"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/6e392f4bf79f7eae06686fb62b675eb9"
+            }
+          ],
+          "publishedAt": "2027-01-02T04:09:51+09:00",
+          "topics": [
+            "disaster",
+            "us",
+            "sports"
+          ],
+          "importance": 2,
+          "storyId": "california-newyear-storm-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Rose_Bowl_Stadium_Interior.png",
+          "imageCredit": {
+            "author": "Antecerebellum",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rose_Bowl_Stadium_Interior.png",
+            "caption": "資料写真：パサデナのローズボウル競技場（2026年10月31日、改変なし）。今回の試合・嵐ではありません。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0606",
       "edition": "update",
@@ -320,7 +434,8 @@
             "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unnamed_extratropical_cyclone_2027-01-01_0500Z.png",
             "caption": "2027年1月1日05:00 UTCにカリフォルニア沖の低気圧を観測した衛星画像（縮小版、内容の改変なし）。"
-          }
+          },
+          "storyId": "california-newyear-storm-2027"
         },
         {
           "id": "2027-01-02-0305-02",
@@ -722,7 +837,8 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flooded_Laughlin_Road_in_Windsor_California_-_January_2023_-_Sarah_Stierch.jpg",
             "caption": "資料写真：米カリフォルニア州ウィンザーで冠水した道路（2023年1月14日撮影、改変なし）。今回の被害ではありません。"
-          }
+          },
+          "storyId": "california-newyear-storm-2027"
         },
         {
           "id": "2027-01-01-2301-05",
@@ -5301,7 +5417,8 @@
             "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
             "sourceUrl": "https://satlib.cira.colostate.edu/weather_media/atmospheric-river-begins-for-california",
             "caption": "2026年12月29日、カリフォルニアに接近する大気の川を捉えた衛星の水蒸気観測画像。無加工。"
-          }
+          },
+          "storyId": "california-newyear-storm-2027"
         },
         {
           "id": "2026-12-31-0704-04",
@@ -8061,165 +8178,6 @@
       ]
     },
     {
-      "id": "2026-12-30-0700",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T07:00:34+09:00",
-      "markets": "",
-      "highlight": "大阪・生野区で住宅3棟が火災　高齢夫婦と娘の3人と連絡取れず",
-      "articles": [
-        {
-          "id": "2026-12-30-0700-01",
-          "title": "大阪・生野区で住宅3棟が火災　高齢夫婦と娘の3人と連絡取れず",
-          "summary": "30日午前3時半ごろ、大阪市生野区田島2丁目の住宅から出火し、近くの住民が消防に通報しました。火元の木造2階建て住宅から隣接する住宅2棟に火が広がりました。\n\n警察によると、火元の住宅に住む高齢夫婦とその娘の3人と連絡が取れていません。現場は大阪メトロ千日前線の北巽駅から南西に約1キロの住宅密集地です。警察と消防が安否の確認と消火活動を進めています。",
-          "publishedAt": "2026-12-30T05:57:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15451806.html"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99352"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-30-0700-02",
-          "title": "金正恩氏、米国のキューバ攻撃を非難　トランプ氏との友好維持にも言及",
-          "summary": "北朝鮮の国営メディアは30日、28日から29日にかけて平壌で開かれた最高人民会議での金正恩朝鮮労働党総書記の施政方針演説を報じました。金氏はトランプ米政権によるキューバへの軍事攻撃を非難しました。\n\n一方、金氏はトランプ大統領との友好関係を保つことには前向きな姿勢を示しました。ただし、米朝関係を改善するには、米国が北朝鮮への敵視政策と非核化要求を撤回することが前提になるとも述べました。",
-          "publishedAt": "2026-12-30T06:37:19+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "sources": [
-            {
-              "name": "聯合ニュースTV",
-              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230063718YHh"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15451845.html"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15451846.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/President_Trump_Meets_with_Chairman_Kim_Jong_Un_%2848162701617%29.jpg",
-          "imageCredit": {
-            "author": "Shealah Craighead / The White House",
-            "license": "Public domain（米国政府の公式撮影）",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Trump_Meets_with_Chairman_Kim_Jong_Un_(48162701617).jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-            "caption": "資料写真：2019年6月30日、板門店で握手するトランプ米大統領と金正恩氏（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0700-03",
-          "title": "米連邦地裁、個別株の無期限先物取引の承認を一時停止　KalshiやCoinbaseが対象",
-          "summary": "米ニューヨーク南部地区連邦地裁は29日、商品先物取引委員会（CFTC）が11月に承認した個別株の価格に連動する無期限先物取引の提供を一時停止するよう命じました。対象はKalshi、Bitnomial、Coinbaseの3社で、当局には7日以内の対応を求めています。\n\n地裁は、この商品は証券取引委員会（SEC）の管轄に属する証券関連スワップに当たり、CFTCが先物取引として承認した判断は不適切だと指摘しました。訴訟は既存の取引所などが参加する業界団体が起こしており、個人投資家の保護が主な争点です。今回の命令は訴訟中の暫定措置で、最終判断ではありません。",
-          "publishedAt": "2026-12-30T05:13:56+09:00",
-          "topics": [
-            "stocks",
-            "crypto",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/"
-            },
-            {
-              "name": "Yahoo Finance",
-              "url": "https://uk.finance.yahoo.com/news/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
-            },
-            {
-              "name": "Better Markets",
-              "url": "https://bettermarkets.org/newsroom/court-stops-cftc-from-unleashing-single-stock-perps-on-retail-investors-adopting-arguments-in-better-markets-brief/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Daniel_Patrick_Moynihan_U.S._Courthouse%2C_Manhattan%2C_New_York_%287237347688%29.jpg",
-          "imageCredit": {
-            "author": "Ken Lund",
-            "license": "CC BY-SA 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daniel_Patrick_Moynihan_U.S._Courthouse,_Manhattan,_New_York_(7237347688).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "caption": "資料写真：ニューヨーク南部地区連邦地裁の庁舎（2012年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0700-04",
-          "title": "NY原油先物が続落、78.93ドル　中東の供給懸念も年末の薄商い",
-          "summary": "29日の米原油先物市場で、WTIの期近物は前日比0.96ドル（1.2％）安の1バレル78.93ドルで取引を終えました。北海ブレント原油も0.78ドル（0.87％）下落して89.37ドルとなりました。\n\nホルムズ海峡周辺での船舶への攻撃を受けて一時は両指標とも1％以上上昇しましたが、その後は値を下げました。イランとの外交交渉は依然として不透明で、年末を控えて取引量も少なくなっています。ロイターによると、今年に入ってからの価格上昇率はブレントが約50％、WTIが約40％です。",
-          "publishedAt": "2026-12-30T05:09:52+09:00",
-          "topics": [
-            "energy"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/energy/oil-edges-up-hormuz-attacks-stoke-supply-concern-2026-12-29/"
-            },
-            {
-              "name": "MarketWatch",
-              "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-sp500-nasdaq-mixed-cautious-tech-rally-bond-yiields-jump/card/oil-prices-look-to-fall-for-the-month-gain-for-the-year-b2jFEMTNWJSs8jgweKWX"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Pumpjacks_in_Texas.JPG",
-          "imageCredit": {
-            "author": "ErgoSum88",
-            "license": "Public domain（権利者による放棄）",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumpjacks_in_Texas.JPG",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Pumpjacks_in_Texas.JPG",
-            "caption": "資料写真：米テキサス州ミッドランド近郊の油井（2006年、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-0640",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T06:40:00+09:00",
-      "markets": "29日のNY市場はダウが25.98ドル安の5万455.94ドル、ナスダックが0.62％安。ドル円はNY午後3時に1ドル＝162円72銭近辺、ユーロは対ドルで22カ月ぶり安値の1.06ドル台、北海ブレント原油は1％安の1バレル87.15ドル（ロイター・AP）。",
-      "highlight": "米国株が続落　半導体・大型テック株に売り、ナスダック0.62％安",
-      "articles": [
-        {
-          "title": "米国株が続落　半導体・大型テック株に売り、ナスダック0.62％安",
-          "summary": "29日の米株式市場は続落し、ダウ工業株30種平均は前日比25.98ドル安（0.05％安）の5万455.94ドル、S&P500は25.57ポイント安（0.34％安）の7393.40、ナスダック総合指数は154.30ポイント安（0.62％安）の2万4936.33で取引を終えました。フィラデルフィア半導体株指数は1.94％下がり、AP通信によるとエヌビディアは1.2％安で終えました。\n\nロイターによると、グーグルが公開中のAIモデル「Gemini」2種類のコードをハッキングで盗まれたと明らかにしたことを受け、親会社アルファベットの株が下がりました（APによると1.6％安）。APは、中国による先端半導体の入手を制限する米国の法律が1月1日に施行されるのを前に、半導体株が下がったと伝えています。米10年債利回りは前日夕の5.03％から5.06％に上がり、一時は約4週間ぶりの高さとなる5.10％をつけました。米国のキューバ攻撃を受けて航空株やクルーズ株も売られました。今後は、30日に公表される12月の連邦公開市場委員会（FOMC）の議事要旨が注目されます。",
-          "publishedAt": "2026-12-30T06:21:00+09:00",
-          "topics": [
-            "stocks",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344736"
-            },
-            {
-              "name": "WPTF（AP）",
-              "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
-            }
-          ],
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/8/1200x/img_58b3125032d3131b05df447715ff974873115.jpg",
-          "id": "2026-12-30-0640-01"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8422,6 +8380,44 @@
   ],
   "stories": [
     {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "年末年始の寒波で国内線の欠航やJRの運転見合わせが相次いでいます。2日朝、日本航空は北海道・東北・北陸の13空港の運航への影響を知らせ、JR西日本では大糸線・越美北線・小浜線の一部区間が運休です。大雪や暴風雪によるUターン時の交通障害に警戒が必要です。",
+      "updatedAt": "2027-01-02T07:00:00+09:00",
+      "articleCount": 13,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
+      "imageCredit": {
+        "author": "くろふね",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
+        "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
+      }
+    },
+    {
+      "id": "ukraine-yearend-ceasefire-2026",
+      "title": "ロシア・ウクライナの年末年始停戦と和平協議",
+      "summary": "米国の仲介による年末年始の一時停戦が終了し、キーウでは空襲警報が発表された後、多くの地域で解除されました。停戦中の違反について両国は互いに非難しており、次の一時停戦は正教のクリスマスに合わせて6日から8日まで予定されています。",
+      "updatedAt": "2027-01-02T06:53:22+09:00",
+      "articleCount": 6,
+      "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
+    },
+    {
+      "id": "california-newyear-storm-2027",
+      "title": "カリフォルニアの年末年始の嵐と洪水",
+      "summary": "大気の川に伴う冬の嵐で、米カリフォルニア州では豪雨、洪水、竜巻と大雪が発生し、約4万9000世帯が停電しました。ロサンゼルス周辺では洪水リスクが最高段階となり、パサデナのローズパレードとローズボウルは2日に延期されました。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Atmospheric_River_Begins_for_California_%28CIRA_2026-12-29%29.png",
+      "imageCredit": {
+        "author": "CSU/CIRA & NOAA（GOES-18）",
+        "license": "Public domain（米NOAA衛星観測）",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://satlib.cira.colostate.edu/weather_media/atmospheric-river-begins-for-california",
+        "caption": "2026年12月29日、カリフォルニアに接近する大気の川を捉えた衛星の水蒸気観測画像。無加工。"
+      },
+      "articleCount": 4,
+      "updatedAt": "2027-01-02T04:09:51+09:00"
+    },
+    {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
       "summary": "米国でイランへの軍事行動再開が検討されていると報じられる中、英国は1月1日に駐在職員を一時退避させました。イランは3日に周辺国の外相らとの協議を予定しており、緊張緩和に向けた外交の行方が焦点です。",
@@ -8449,7 +8445,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2027-01-02T01:03:00+09:00",
-      "articleCount": 11
+      "articleCount": 10
     },
     {
       "id": "kashmir-gurez-avalanches-2026",
@@ -8465,29 +8461,6 @@
       },
       "updatedAt": "2027-01-02T00:00:49+09:00",
       "articleCount": 4
-    },
-    {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日の荒天で国内線の欠航やJRの運転見合わせが相次ぎ、栃木県では一時約1万9400軒の停電が発生しました。稚内地方気象台は1日夜、宗谷北部と利尻・礼文で2日未明から数年に一度の猛吹雪になるおそれがあるとして外出を控えるよう求めました。3日も北海道のJRは札幌圏で間引き運転を予定しており、Uターン時の交通障害に警戒が必要です。",
-      "updatedAt": "2027-01-01T21:14:00+09:00",
-      "articleCount": 12,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
-      "imageCredit": {
-        "author": "くろふね",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
-        "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
-      }
-    },
-    {
-      "id": "ukraine-yearend-ceasefire-2026",
-      "title": "ロシア・ウクライナの年末年始停戦と和平協議",
-      "summary": "米国の仲介で年末年始の停戦と大規模な捕虜交換が実現しましたが、ウクライナ軍は1日、停戦違反によって民間人6人が死亡、15人が負傷したと発表しました。ロシア側は停戦を守っていると主張しており、双方の見解は対立しています。停戦は日本時間2日朝までの予定です。",
-      "updatedAt": "2027-01-01T16:02:00+09:00",
-      "articleCount": 5,
-      "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
