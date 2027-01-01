@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T15:01:19+09:00",
+  "updatedAt": "2027-01-01T16:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,103 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1645",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T16:45:00+09:00",
+      "markets": "東京市場は年始休場で、取引は1月5日の大発会から。米国市場も元日は休場です。",
+      "highlight": "中国恒大集団の中核子会社・恒大地産に破産宣告　広州の裁判所、資産不足で",
+      "articles": [
+        {
+          "title": "中国恒大集団の中核子会社・恒大地産に破産宣告　広州の裁判所、資産不足で",
+          "summary": "中国広東省広州市の中級人民法院（地裁）は2026年12月31日、中国恒大集団の中核事業会社で、中国本土の住宅開発と不動産販売を担ってきた恒大地産集団に破産を宣告しました。澎湃新聞によると、同院は2026年8月21日、債権者の広州農村商業銀行の支店による破産清算の申し立てを受理し、監査と財産調査の結果、同社は期限の来た債務を返済できず、資産も全債務の返済に足りないと判断しました。再建や和解の申し立てはなかったとしています。\n\n共同通信によると、負債総額は明らかになっていません。恒大集団は2024年に香港高等法院（高裁）から清算命令を受け、創業者の許家印被告は2026年8月、広東省深圳市の裁判所で違法な資金調達などの罪により無期懲役の判決を受けました。澎湃新聞によると、同じ一審判決で恒大地産には70億元の罰金が科されています。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074719"
+            },
+            {
+              "name": "澎湃新聞",
+              "url": "https://www.thepaper.cn/newsDetail_forward_34831150"
+            }
+          ],
+          "publishedAt": "2027-01-01T15:26:00+09:00",
+          "topics": [
+            "real_estate",
+            "china"
+          ],
+          "importance": 2,
+          "id": "2027-01-01-1645-01"
+        },
+        {
+          "title": "サッカー天皇杯、鹿島が10大会ぶり6度目の優勝　G大阪とのPK戦制す",
+          "summary": "サッカーの第106回天皇杯全日本選手権の決勝が1日、東京・MUFGスタジアム（国立競技場）で行われ、鹿島アントラーズがガンバ大阪と0―0のまま延長戦を終えた後のPK戦を4―3で制し、10大会ぶり6度目の優勝を果たしました。\n\nFOOTBALL ZONEによると、元日の決勝は6年ぶりで、観客は6万425人と天皇杯決勝では歴代2位の多さでした。鹿島は準決勝でJ2の横浜FCを、G大阪は柏レイソルを破って決勝に進んでいました。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074733"
+            },
+            {
+              "name": "FOOTBALL ZONE",
+              "url": "https://www.football-zone.net/archives/693433"
+            }
+          ],
+          "publishedAt": "2027-01-01T16:26:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.football-zone.net/wp-content/uploads/2027/01/01152951/20270101-kessho-tokuhara.jpg",
+          "id": "2027-01-01-1645-02"
+        },
+        {
+          "title": "キューバのラウル・カストロ氏、新年メッセージで国民に団結訴え　米攻撃後初の発言か",
+          "summary": "キューバの最高指導者だったラウル・カストロ氏（95）は12月31日、新年と革命勝利68周年に合わせたメッセージを出し、国民に団結を呼びかけました。EFE通信の情報を伝えたコロンビア紙エル・ティエンポによると、カストロ氏は、義務と原則のもとに団結すれば前進し、あらゆる障害に打ち勝てるとの趣旨を述べ、メッセージは国営テレビのニュース番組で読み上げられました。共同通信によると、共産党機関紙グランマの電子版にも掲載されました。\n\n米軍が12月28日にキューバを攻撃して以降、カストロ氏の発言は初めてとみられます。メッセージは米国の攻撃やトランプ政権との協議には触れず、2027年はより良い年になると確信していると述べました。カストロ氏は2021年に党トップを退いた後も政策に影響力を保っているとされます。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074731"
+            },
+            {
+              "name": "El Tiempo（EFE）",
+              "url": "https://www.eltiempo.com/mundo/latinoamerica/expresidente-raul-castro-se-pronuncia-por-primera-vez-tras-el-ataque-de-estados-unidos-a-cuba-saldremos-adelante-y-venceremos-3613096"
+            }
+          ],
+          "publishedAt": "2027-01-01T16:29:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2021/07/17/60f35981409f9.r_d.1854-1094-4000.jpeg",
+          "id": "2027-01-01-1645-03"
+        },
+        {
+          "title": "東京・明治神宮で倒木、初詣客ら複数人けが　強風の影響か",
+          "summary": "1日午後、東京都渋谷区の明治神宮の境内で木が倒れ、近くにいた複数の人がけがをしました。共同通信によると、午後1時40分ごろに「木が倒れた」と119番通報があり、けがをした人はいずれも命に別条はないとみられます。警視庁が詳しい状況を調べています。\n\nNHKは、東京消防庁の発表として複数の人がけがをしたと伝え、強風の影響とみられるとしています。現場では警察官が初詣客を誘導し、大きな混乱はみられなかったということです。1日は広島県福山市の神社でも倒木で初詣客がけがをしていました。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20270101de00045"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074724"
+            }
+          ],
+          "publishedAt": "2027-01-01T15:38:00+09:00",
+          "topics": [
+            "society",
+            "disaster"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20270101de00045/20270101de00045_E0000325575_1_l.jpg",
+          "id": "2027-01-01-1645-04"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1501",
       "edition": "update",
@@ -8473,211 +8570,6 @@
       ]
     },
     {
-      "id": "2026-12-29-1605",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T16:05:31+09:00",
-      "markets": "",
-      "highlight": "中国AGIBOT、人間に近い表情と動作を備えたAIロボット「NORA」を発表",
-      "articles": [
-        {
-          "id": "2026-12-29-1605-01",
-          "title": "中国AGIBOT、人間に近い表情と動作を備えたAIロボット「NORA」を発表",
-          "summary": "中国のロボットメーカーAGIBOT（智元ロボット）は29日、エンターテインメントや小売向けの人型AIロボット「NORA」のコンセプトモデルを公開しました。身長174センチ、体重49キロで、同社によると全身に最大103の自由度を備え、バレエやワルツなど30種類以上のダンスを披露できます。\n\n頭部には40組以上の人工表情筋を配置し、30種類以上の細かな表情を表現できるとしています。同社のマルチモーダルAIモデル「WITA-Omni」を初めて搭載し、会話に合わせて視線や身ぶり、表情を変えるほか、過去の会話の内容も記憶する設計です。イベントでの司会、店舗での接客や案内などを想定しており、商用版は2027年の投入を予定しています。",
-          "sources": [
-            {
-              "name": "AGIBOT",
-              "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
-            },
-            {
-              "name": "証券時報",
-              "url": "https://www.stcn.com/article/detail/4399826.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/102.htm"
-            }
-          ],
-          "publishedAt": "2026-12-29T15:21:14+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-29-1605-02",
-          "title": "野球代理人経営ゲーム『ザ・エージェント』、日本語のFA契約交渉体験をブラウザで公開",
-          "summary": "The Rookie Labは29日までに、スマートフォン向け経営シミュレーション『ザ・エージェント｜野球エージェンシータイクーン』の日本語の契約交渉体験を公式サイトで公開しました。体験版では架空の29歳の投手を担当し、先発の機会を狙える2年契約と、中継ぎとしての3年契約を比較します。\n\nプレイヤーは選手の希望や球団の予算を確認して一度だけ条件の上積みを求めることができ、交渉の結果を踏まえて選手自身が契約するかを判断します。開発中の本編では日本、台湾、韓国、米国で代理人事務所を立ち上げることができます。日本語のウェブ体験はインストール不要で、本編はiOSとAndroid向けに2027年3月上旬の世界同時配信を予定しています。",
-          "sources": [
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437350"
-            },
-            {
-              "name": "The Agent公式サイト",
-              "url": "https://theagentbaseball.com/ja/jp/#deal"
-            },
-            {
-              "name": "公式プレスリリース",
-              "url": "https://theagentbaseball.com/ja/jp/press/"
-            }
-          ],
-          "publishedAt": "2026-12-29T14:43:00+09:00",
-          "topics": [
-            "games",
-            "baseball"
-          ],
-          "importance": 1,
-          "imageUrl": "https://theagentbaseball.com/ja/jp/press/the-agent-jp-comparison.jpg",
-          "imageCredit": {
-            "author": "The Agent Baseball",
-            "license": "公式報道用素材（プレスキット）",
-            "licenseUrl": "https://theagentbaseball.com/ja/jp/press/",
-            "sourceUrl": "https://theagentbaseball.com/ja/jp/press/",
-            "caption": "公式ウェブ版の契約比較画面（報道用素材）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-1506",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T15:06:00+09:00",
-      "markets": "",
-      "highlight": "韓国、所得税の低税率区分を拡大へ　物価上昇に対応し2027年から減税方針",
-      "articles": [
-        {
-          "id": "2026-12-29-1506-01",
-          "title": "韓国、所得税の低税率区分を拡大へ　物価上昇に対応し2027年から減税方針",
-          "summary": "韓国大統領府は29日、物価上昇に対応するため、所得税の低い2つの税率区分の適用範囲を広げる方針を発表しました。税率6％の課税所得上限を1400万ウォンから1500万ウォンに、15％の区分の上限を5000万ウォンから5300万ウォンに引き上げる案です。職場で食事が提供されない従業員向けの食事手当の非課税限度額も、月20万ウォンから25万ウォンに増やします。\n\n大統領府は前回の区分見直しが行われた2023年から消費者物価が7.3％上昇したと説明し、今後は物価に応じて2年ごとに税率区分を調整する制度を導入する考えです。法改正には国会の承認が必要で、政府は2027年の所得からの適用を目指しています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/south-korea-plans-income-tax-relief-address-cost-of-living-pressure-2026-12-29/"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261229005500315?section=national/politics"
-            },
-            {
-              "name": "朝鮮ビズ",
-              "url": "https://biz.chosun.com/en/en-policy/2026/12/29/JSIO36HBSVAVJICATLEJ2DIU2Y/"
-            }
-          ],
-          "publishedAt": "2026-12-29T14:03:00+09:00",
-          "topics": [
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/20240720_cheongwadae_main_building_01.jpg",
-          "imageCredit": {
-            "author": "*Youngjin",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240720_cheongwadae_main_building_01.jpg",
-            "caption": "資料写真：ソウルの青瓦台本館（2024年7月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1506-02",
-          "title": "台湾の頼清徳総統「台湾は台湾」、訪台中の米共和党議員も関係維持を強調",
-          "summary": "台湾の頼清徳総統は29日、米下院外交委員会のアジア太平洋小委員長を務める共和党のヤング・キム議員との会談で、台湾は台湾だと述べました。台湾の民主主義と自由が世界の先端技術やAI産業の安定した発展に重要であり、台湾海峡の平和と現状維持を重視する考えを示しました。\n\nキム氏は米台の関係が台湾関係法などの制度と約50年間の超党派の支持に基づくもので、個々の発言で変わるものではないと述べました。頼氏は米台関係の深化への貢献をたたえ、同議員に勲章を授与しました。トランプ米大統領が台湾を中国の一部と表現したと報じられる中での発言です。",
-          "sources": [
-            {
-              "name": "台湾総統府",
-              "url": "https://www.president.gov.tw/NEWS/40559"
-            },
-            {
-              "name": "中央通信社",
-              "url": "https://focustaiwan.tw/politics/202612290005"
-            },
-            {
-              "name": "聯合報",
-              "url": "https://udn.com/news/story/6656/9968141"
-            }
-          ],
-          "publishedAt": "2026-12-29T12:52:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.president.gov.tw/img/Image/c59eaeb7-284d-46ee-ac0e-92a4b6d52406.jpg",
-          "imageCredit": {
-            "author": "中華民国総統府",
-            "license": "政府資料開放授權條款 第1版",
-            "licenseUrl": "https://www.president.gov.tw/Page/18",
-            "sourceUrl": "https://www.president.gov.tw/NEWS/40559",
-            "caption": "頼清徳総統とヤング・キム米下院議員（12月29日、台湾総統府）"
-          }
-        },
-        {
-          "id": "2026-12-29-1506-03",
-          "title": "台湾株、2.39％上昇して3万8774ポイント　電子部品や半導体も買われる",
-          "summary": "29日の台湾株式市場は加権指数が前日比904.10ポイント高の3万8774.44で終了しました。上昇率は2.39％で、売買代金は5271億7000万台湾ドルでした。前営業日の28日は同指数が0.45％下落していました。\n\n台湾証券取引所の集計では電子部品関連の指数が6.39％高となり、半導体関連指数も1.88％上昇しました。金融・保険関連指数も1.50％高となるなど、複数の業種で上昇が見られました。",
-          "sources": [
-            {
-              "name": "中央通信社",
-              "url": "https://focustaiwan.tw/business/202612290008"
-            },
-            {
-              "name": "台湾証券取引所",
-              "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261229&response=html&type=IND"
-            }
-          ],
-          "publishedAt": "2026-12-29T14:42:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor%2C_Taipei_101_20160422.jpg",
-          "imageCredit": {
-            "author": "玄史生",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Stock_Exchange_Investors_Reference_Room_in_3rd_Floor,_Taipei_101_20160422.jpg",
-            "caption": "資料写真：台北101の台湾証券取引所投資家閲覧室（2016年撮影）"
-          }
-        },
-        {
-          "id": "2026-12-29-1506-04",
-          "title": "高校バスケ男子、開志国際が4年ぶり優勝　中部大第一に97対71",
-          "summary": "全国高校バスケットボール選手権（ウインターカップ）は29日、東京体育館で男子決勝が行われ、開志国際（新潟）が中部大第一（愛知）に97対71で勝利しました。開志国際は4年ぶり2度目の優勝です。\n\n大会公式の試合結果では、開志国際は第1クオーターを25対18で終え、第2クオーターも27点を挙げて前半で52対30としました。中部大第一は準決勝で前回王者の福岡大大濠を破り、初優勝を狙って決勝に臨んでいました。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15450163.html"
-            },
-            {
-              "name": "日本バスケットボール協会",
-              "url": "https://wintercup2026.japanbasketball.jp/schedule/"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/sports/news/202612290000628.html"
-            }
-          ],
-          "publishedAt": "2026-12-29T14:39:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
-          "imageCredit": {
-            "author": "MaedaAkihiko",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tokyo-Metropolitan-Gymnasium_Entrance.jpg",
-            "caption": "資料写真：会場の東京体育館（2024年4月撮影）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8882,7 +8774,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領は12月31日、キューバへの地上部隊派遣について「あらゆる選択肢が開かれている」と排除せず、カストロ一族は国を出ていくことになるとの見方を示しました。一方、米情報機関はキューバの現体制に崩壊の兆候はないと分析していると報じられています。",
+      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領はキューバへの地上部隊派遣を排除せず、カストロ一族は国を出ていくことになるとの見方を示しています。一方、ラウル・カストロ氏は12月31日の新年メッセージで、米国には触れずに国民に団結を呼びかけました。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -8891,8 +8783,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2027-01-01T14:32:00+09:00",
-      "articleCount": 15
+      "updatedAt": "2027-01-01T16:29:00+09:00",
+      "articleCount": 16
     },
     {
       "id": "japan-yearend-snow-2026",
