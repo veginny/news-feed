@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T01:01:52+09:00",
+  "updatedAt": "2027-01-02T02:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,39 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T02:45:00+09:00",
+      "markets": "東京市場は年始休場、NY市場も元日で休場です。",
+      "highlight": "米情報機関トップら、キューバの無人機開発の評価を議会に開示　中国などへの依存も指摘",
+      "articles": [
+        {
+          "title": "米情報機関トップら、キューバの無人機開発の評価を議会に開示　中国などへの依存も指摘",
+          "summary": "米国のクレイトン国家情報長官とラトクリフ中央情報局（CIA）長官らは、12月31日付で上下両院の情報委員会の幹部にあてた書簡で、キューバの無人機（ドローン）開発について機密を解除した評価を示しました。書簡は、キューバが少なくとも2019年から無人機計画を進め、一方向の攻撃用に改造できる機体も試験しているとし、12月には北西部の造船所で無人の水上艇と水中艇を確認したと記しています。部品や訓練では中国、場合によってはロシアなどに大きく頼っていると指摘しました。\n\n書簡は、政権の安定が脅かされたと受け止めれば「米国の人や利益、財産を危険にさらす様々な手段に訴えかねない」と警告する一方、「無人機計画の状況を評価する能力は限られている」とも記しました。米軍は12月28日、ハバナで無人機などを保管していたとされる倉庫4棟を攻撃しており、議会の与野党の一部からは差し迫った脅威だったのか疑問の声が出ています。1月3日に議会の多数派となる民主党は、政権に説明を求める見通しだとCBSニュースは伝えています。",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/"
+            },
+            {
+              "name": "NewsNation",
+              "url": "https://www.newsnationnow.com/world/cuba-developing-drones-2022-intelligence-memo/"
+            }
+          ],
+          "publishedAt": "2027-01-02T01:03:00+09:00",
+          "topics": [
+            "us",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg",
+          "id": "2027-01-02-0245-01"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0101",
       "edition": "update",
@@ -8211,266 +8244,6 @@
       ]
     },
     {
-      "id": "2026-12-30-0245",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T02:45:00+09:00",
-      "markets": "29日の東京市場は日経平均株価が808円54銭高の6万0755円81銭で取引を終え、ドル円は午後3時時点で1ドル＝162円台後半でした（ロイター）。",
-      "highlight": "米国連大使、安保理でキューバ攻撃を擁護　中ロは軍事行動の停止を要求",
-      "articles": [
-        {
-          "title": "米国連大使、安保理でキューバ攻撃を擁護　中ロは軍事行動の停止を要求",
-          "summary": "米国のウォルツ国連大使は29日（日本時間30日未明）、米軍によるキューバ攻撃を受けて開かれた国連安全保障理事会の緊急会合で、攻撃を擁護しました。ウォルツ氏は、トランプ大統領は「米本土を増大する攻撃的な軍事的脅威から守るため、最高司令官としての義務を果たした」と述べ、標的はキューバの攻撃型ドローンとミサイル計画の中核となる軍事施設だったと説明しました。攻撃は民間人やキューバ軍の犠牲を避けるため夜間に行ったとし、ハバナの施設の近くを通る主要な航路や、フロリダ州の原子力発電所などにもドローンが脅威になると主張しました。\n\n同じ会合では、ロシアと中国の国連大使が攻撃を非難し、軍事行動の停止とキューバへの経済封鎖の解除を求めました。米国内では、上院民主党の議員十数人が29日、トランプ氏に書簡を送り、「キューバは米国に差し迫った脅威を与えていない」として、さらなる軍事行動の停止と、攻撃の法的根拠などについて1月4日までの回答を求めました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344726"
-            },
-            {
-              "name": "CBS News",
-              "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344724"
-            }
-          ],
-          "publishedAt": "2026-12-30T01:47:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/5/1200x/img_953fc1d51aadce8f3caa12e17ca4edda80668.jpg",
-          "id": "2026-12-30-0245-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-0200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T02:00:12+09:00",
-      "markets": "",
-      "highlight": "米下院、AI大手5社のトップが出席する公聴会を2月9日に開催へ",
-      "articles": [
-        {
-          "id": "2026-12-30-0200-01",
-          "title": "米下院、AI大手5社のトップが出席する公聴会を2月9日に開催へ",
-          "summary": "米下院エネルギー・商業委員会の次期委員長フランク・パローン氏は29日、2027年2月9日にAIの安全性や規制に関する公聴会を開くと発表しました。出席予定者はOpenAIのサム・アルトマン氏、Anthropicのダリオ・アモデイ氏、Google・Alphabetのスンダー・ピチャイ氏、Metaのマーク・ザッカーバーグ氏、SpaceXのイーロン・マスク氏です。\n\nパローン氏は、AIに関する実効性のあるルールを設ける必要があると述べ、企業側との議論に期待を示しました。民主党が1月に下院の主導権を握る予定で、AI産業への監督や新たな規制のあり方が今後の焦点となります。",
-          "publishedAt": "2026-12-30T00:31:00+09:00",
-          "sources": [
-            {
-              "name": "米下院エネルギー・商業委員会（民主党）",
-              "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/"
-            },
-            {
-              "name": "TIME",
-              "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/"
-            }
-          ],
-          "topics": [
-            "ai",
-            "politics",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/United_States_Capitol_west_front_edit2.jpg",
-          "imageCredit": {
-            "author": "Architect of the Capitol / O.J.",
-            "license": "Public domain（米国政府著作物）",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
-            "caption": "資料写真：米連邦議会議事堂（1997年、掲載時の改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0200-02",
-          "title": "SpaceX、月面通信網「Lunarlink」構築へ米FCCに申請　衛星605機を計画",
-          "summary": "米宇宙企業SpaceXの子会社は28日、月面と月へ向かう宇宙船向けの衛星通信網「Lunarlink」の打ち上げ・運用許可を米連邦通信委員会（FCC）に申請しました。計画では月面向けの288機と地球・月間の宇宙船向けの317機、計605機の衛星で通信網を構築します。\n\n同社は既存のStarlink衛星網との接続を想定し、月探査を行う政府機関や企業、研究機関への通信サービスの提供を目指しています。今回の手続きは許可申請の段階で、運用開始時期は確定していません。",
-          "publishedAt": "2026-12-29T22:53:00+09:00",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/"
-            },
-            {
-              "name": "WESH 2 News",
-              "url": "https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323"
-            },
-            {
-              "name": "The Defiant",
-              "url": "https://thedefiant.io/frontier/infrastructure/spacex-seeks-fcc-approval-for-lunarlink-moon-network"
-            }
-          ],
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "imageUrl": "https://images-assets.nasa.gov/image/art002e009288/art002e009288~large.jpg",
-          "imageCredit": {
-            "author": "NASA / Artemis II crew",
-            "license": "Public domain（NASAの公式撮影）",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/image-article/earthset/",
-            "caption": "資料写真：アルテミスII号が月の裏側を飛行中に撮影した月面と地球（2026年4月6日、Lunarlinkの実機写真ではありません）"
-          }
-        },
-        {
-          "id": "2026-12-30-0200-03",
-          "title": "PlayStationの個人情報、AI学習に利用可能と規約に明記　26日付の通知を確認",
-          "summary": "米テックメディアThe Vergeは29日、ソニー・インタラクティブエンタテインメントがPlayStation利用者にプライバシーポリシーの変更を通知していると報じました。同メディアが確認した26日付の通知によると、改定は9月29日付で発効し、地域別の規約を共通化したものです。\n\n日本向けの規約にも、AIや機械学習モデルの開発・学習などに個人情報を利用する場合があることが記されています。ただし、実際にどの個人情報がAI学習に使用されたかは明らかになっておらず、同メディアはAI学習を拒否する方法についてソニーに問い合わせています。",
-          "publishedAt": "2026-12-29T22:57:00+09:00",
-          "sources": [
-            {
-              "name": "The Verge",
-              "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-            },
-            {
-              "name": "PlayStation公式（日本）",
-              "url": "https://www.playstation.com/ja-jp/legal/privacy-policy/"
-            },
-            {
-              "name": "PlayStation公式（米国）",
-              "url": "https://www.playstation.com/en-us/legal/privacy-policy/"
-            }
-          ],
-          "topics": [
-            "ai",
-            "games"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/InclusiveGameLab_Person-with-PS5-Controller_01_CC-BY-SA.jpg",
-          "imageCredit": {
-            "author": "InclusiveGameLab",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-with-PS5-Controller_01_CC-BY-SA.jpg",
-            "caption": "資料写真：PlayStation 5のコントローラーを手にする利用者（2026年2月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0200-04",
-          "title": "『Warhammer 40,000: Dark Heresy』発売延期　2027年2月25日に",
-          "summary": "ゲーム開発会社Owlcat Gamesは29日、RPG『Warhammer 40,000: Dark Heresy』の発売日を2027年1月28日から2月25日に変更すると発表しました。ゲームシステムなどをさらに調整するために開発期間を延ばすと説明しています。\n\n本作はPC、PlayStation 5、Xbox Series X|S向けに発売され、Nintendo Switch 2版は後日発売予定です。延期に伴い、先行購入者向けのベータテストは2月11日まで延長されます。",
-          "publishedAt": "2026-12-29T23:55:00+09:00",
-          "sources": [
-            {
-              "name": "Owlcat Games（Steam公式告知）",
-              "url": "https://steamcommunity.com/app/3710600/allnews"
-            },
-            {
-              "name": "Gematsu",
-              "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-0102",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T01:02:36+09:00",
-      "markets": "",
-      "highlight": "国連安保理、キューバ情勢で緊急会合　事務総長が緊張緩和の具体策を要請",
-      "articles": [
-        {
-          "id": "2026-12-30-0102-01",
-          "title": "国連安保理、キューバ情勢で緊急会合　事務総長が緊張緩和の具体策を要請",
-          "summary": "国連安全保障理事会は29日午前（日本時間30日午前）、米国によるキューバへの軍事攻撃を受けて緊急会合を開きました。グテレス事務総長は攻撃が国際法に違反するとの見解を改めて示し、両国に外交を通じて緊張を緩和する具体的な措置を取るよう求めました。\n\nグテレス氏は両国間の長年の対立は軍事行動では解決できないと指摘しました。31日に退任する予定の同氏は、この発言が安保理での最後の演説になる可能性にも言及しました。",
-          "publishedAt": "2026-12-30T00:17:00+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15451508.html"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/u-n-secretary-general-condemns-u-s-strikes-in-emergency-session-3PHCs2q8LHr7njHosIEZ"
-            }
-          ],
-          "topics": [
-            "diplomacy",
-            "us",
-            "politics"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/United_Nations_Security_Council.jpg",
-          "imageCredit": {
-            "author": "Patrick Gruban",
-            "license": "CC BY-SA 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_Security_Council.jpg",
-            "caption": "資料写真：ニューヨークの国連安保理議場（2006年12月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0102-02",
-          "title": "Epic Games Store、『The Survivalists』を24時間限定で無料配布",
-          "summary": "Epic Games Storeは30日午前1時（日本時間）から、PC向けサバイバルゲーム『The Survivalists』の本編を無料配布しています。配布期限は31日午前1時で、日本のストアでも無料で入手できます。\n\nTeam17が開発・販売する同作は、無人島で資源を集めて道具や拠点を作り、島を探索するゲームです。最大4人での協力プレイやサルを訓練して作業を任せる仕組みがあり、日本語のテキストにも対応しています。",
-          "publishedAt": "2026-12-30T01:00:00+09:00",
-          "sources": [
-            {
-              "name": "Epic Games Store",
-              "url": "https://store.epicgames.com/ja/p/the-survivalists-a43bfc"
-            },
-            {
-              "name": "Team17",
-              "url": "https://www.team17.com/games/the-survivalists/"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-30-0102-03",
-          "title": "インド議会委、暗号資産の包括規制は時期尚早　投資家保護策を提言",
-          "summary": "インド議会の財務常任委員会は29日、暗号資産を包括的に規制する制度の導入にはまだ十分な準備が整っていないとする報告書をまとめました。国境を越える取引による金融の安定性への影響などを理由に挙げる一方、詐欺やサイバー攻撃から投資家を守る対策を政府に求めました。\n\n委員会は取引所が顧客資産を自社資産と分別管理する制度の不備を指摘し、18歳未満の取引口座開設・利用の禁止も提言しました。インドでは現在、関連事業者にマネーロンダリング対策上の登録義務などが課されていますが、包括的な規制制度はなく、今回の提言に政府への法的拘束力はありません。",
-          "publishedAt": "2026-12-29T20:25:00+09:00",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/government/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-2026-12-29/"
-            },
-            {
-              "name": "PTI（Rediff掲載）",
-              "url": "https://money.rediff.com/news/market/india-not-ready-for-comprehensive-crypto-regulation-panel/61028320261229"
-            },
-            {
-              "name": "ThePrint",
-              "url": "https://theprint.in/tech/house-panel-calls-attention-to-fema-gap-reveals-ed-named-coinswitch-in-rs-47000-cr-crypto-case/3139216/"
-            }
-          ],
-          "topics": [
-            "crypto",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/New_Parliament_Building%2C_New_Delhi.jpg",
-          "imageCredit": {
-            "author": "Ministry of Parliamentary Affairs, Government of India",
-            "license": "Government Open Data License – India",
-            "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_Parliament_Building,_New_Delhi.jpg",
-            "caption": "資料写真：ニューデリーのインド新国会議事堂（2023年5月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8673,6 +8446,21 @@
   ],
   "stories": [
     {
+      "id": "us-cuba-tensions-2026",
+      "title": "米国とキューバの軍事的緊張",
+      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領はキューバへの地上部隊派遣を排除していません。米情報機関は12月31日付の議会への書簡で、キューバが中国などの支援を受けて無人機開発を進めてきたとの評価を開示しました。",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+      "imageCredit": {
+        "author": "Molly Riley / The White House",
+        "license": "Public domain（米国政府の公式撮影）",
+        "licenseUrl": "https://www.whitehouse.gov/copyright/",
+        "sourceUrl": "https://www.whitehouse.gov/gallery/",
+        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
+      },
+      "updatedAt": "2027-01-02T01:03:00+09:00",
+      "articleCount": 11
+    },
+    {
       "id": "kashmir-gurez-avalanches-2026",
       "title": "カシミールの大雪と雪崩、救助・避難の行方",
       "summary": "インド側カシミールでは記録的な大雪によって山間部の村が孤立し、相次いで雪崩の被害が判明しています。1月1日夜、グレズとトゥライルでは死者72人、行方不明10人が確認され、同日に120人が避難しました。悪天候で捜索が中断する中、当局は救助、負傷者搬送、通信復旧を進めています。",
@@ -8701,21 +8489,6 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
         "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
       }
-    },
-    {
-      "id": "us-cuba-tensions-2026",
-      "title": "米国とキューバの軍事的緊張",
-      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領はキューバへの地上部隊派遣を排除せず、カストロ一族は国を出ていくことになるとの見方を示しています。一方、ラウル・カストロ氏は12月31日の新年メッセージで、米国には触れずに国民に団結を呼びかけました。",
-      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
-      "imageCredit": {
-        "author": "Molly Riley / The White House",
-        "license": "Public domain（米国政府の公式撮影）",
-        "licenseUrl": "https://www.whitehouse.gov/copyright/",
-        "sourceUrl": "https://www.whitehouse.gov/gallery/",
-        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
-      },
-      "updatedAt": "2027-01-01T16:29:00+09:00",
-      "articleCount": 12
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
