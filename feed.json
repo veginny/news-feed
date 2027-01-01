@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T08:45:12+09:00",
+  "updatedAt": "2027-01-01T09:02:28+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,151 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-0902",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T09:02:28+09:00",
+      "markets": "",
+      "highlight": "Grok 5、第三者評価で60点　旧モデルから25点上昇、Ultra利用者にもベータ提供",
+      "articles": [
+        {
+          "id": "2027-01-01-0902-01",
+          "title": "Grok 5、第三者評価で60点　旧モデルから25点上昇、Ultra利用者にもベータ提供",
+          "summary": "AIモデル評価機関Artificial Analysisは31日、SpaceX Super IntelligenceのGrok 5が総合的な知能評価で60点を記録したと発表しました。同機関によるとGrok 4.7を25点上回り、GoogleのGemini 4 Neonの最高推論設定とほぼ同水準です。実務能力を測るAA-Briefcaseでは最高推論設定でレーティング1822を獲得し、評価対象の中で首位となりました。\n\n推論設定のhighとmaxは総合点が同じ60点でしたが、評価にかかる費用はhighが1課題当たり2.98ドル、maxが6.97ドルでした。9to5Macによると、ベータ版はUltra加入者と招待された利用者が利用でき、それ以外は参加申請が必要で、一般提供時期は明らかにされていません。",
+          "sources": [
+            {
+              "name": "Artificial Analysis（評価報告）",
+              "url": "https://artificialanalysis.ai/articles/grok-5"
+            },
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/"
+            },
+            {
+              "name": "Frontier（The Defiant）",
+              "url": "https://thedefiant.io/frontier/ai/grok-5-scores-60-against-grok-4-7-s-34-in-independent-test"
+            }
+          ],
+          "publishedAt": "2027-01-01T05:55:58+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Elon_onstage_tonight_%2855284153690%29.jpg",
+          "imageCredit": {
+            "author": "Steve Jurvetson",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_onstage_tonight_(55284153690).jpg",
+            "caption": "資料写真：米フリーモントのテスラ工場で登壇したイーロン・マスク氏（左、2026年5月20日、改変なし）"
+          },
+          "storyId": "grok-5-beta-2026"
+        },
+        {
+          "id": "2027-01-01-0902-02",
+          "title": "ギリシャ、15歳未満のSNS利用禁止が施行　EUで初の全国規制",
+          "summary": "ギリシャで1日、15歳未満の子どもによるSNS利用を制限する法律が施行されました。AP通信によると、欧州連合（EU）加盟国で初めての全国的なSNS利用禁止措置で、FacebookやInstagram、TikTokなどが対象となります。ギリシャ政府によると、2027年は2013年以降に生まれた子どもが規制の対象です。\n\n事業者には年齢確認が求められ、新規アカウントだけでなく既存のアカウントも対象となります。政府は個人情報を事業者に過度に提供せずに年齢確認できる公的なアプリも用意しており、子どものインターネット利用全般を禁止するものではないと説明しています。",
+          "sources": [
+            {
+              "name": "ギリシャ政府（GEN·FREE）",
+              "url": "https://genfree.gov.gr/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/greece-social-media-ban-kids-teens-09d77cffc61021a46990db45742bf9c9"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+            }
+          ],
+          "publishedAt": "2027-01-01T07:00:00+09:00",
+          "topics": [
+            "tech",
+            "society",
+            "politics"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Kyriakos_Mitsotakis_2026.jpg",
+          "imageCredit": {
+            "author": "Yorgos Karahalis / © European Union, 2026",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kyriakos_Mitsotakis_2026.jpg",
+            "caption": "資料写真：ギリシャのミツォタキス首相（2026年3月12日、元写真から抽出された画像、本記事では追加の改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0902-03",
+          "title": "元日、長野県北部に大雪警報　長崎県の海上などには暴風雪警報",
+          "summary": "冬型の気圧配置が強まる中、1日朝には各地で大雪や暴風雪の警報が発表されました。長野地方気象台は午前6時54分に大町市、飯山市、白馬村など長野県北部に大雪警報を発表しました。長崎県の南部、北部、五島の海上などにも暴風雪警報が出ています。\n\n日本気象協会によると、2日午前6時までの24時間に予想される降雪量は多い所で北陸80センチ、東北70センチ、北海道60センチです。その後の24時間には北陸で最大100センチの降雪が予想されており、大雪や吹きだまりによる交通障害に警戒が呼びかけられています。",
+          "sources": [
+            {
+              "name": "TBS NEWS DIG（Cubeニュース配信）",
+              "url": "https://news.cube-soft.jp/article/4128015"
+            },
+            {
+              "name": "長崎放送（TBS NEWS DIG）",
+              "url": "https://newsdig.tbs.co.jp/articles/nbc/3191608?display=1"
+            },
+            {
+              "name": "日本気象協会（mixiニュース配信）",
+              "url": "https://news.mixi.jp/view_news.pl?from=list_news_pickup&id=9089954&media_id=174"
+            }
+          ],
+          "publishedAt": "2027-01-01T06:54:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
+          "imageCredit": {
+            "author": "くろふね",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
+            "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-0902-04",
+          "title": "リトアニア、EU理事会の議長国に就任　ウクライナ支援と次期予算を重視",
+          "summary": "リトアニアは1日、アイルランドから欧州連合（EU）理事会の議長国を引き継ぎました。任期は6月30日までの半年間で、同国がEU加盟後に議長国を務めるのは2013年に続き2回目です。リトアニア政府はEUの安全保障と経済競争力の強化を主要課題に掲げています。\n\nウクライナへの継続的な支援やEU加盟に向けた手続きの進展、2028〜2034年のEU長期予算の交渉などを重視します。議長国は加盟27カ国の閣僚間の調整を担い、7月からはギリシャが引き継ぐ予定です。",
+          "sources": [
+            {
+              "name": "EU理事会・リトアニア議長国（政策計画）",
+              "url": "https://lithuanian-presidency.consilium.europa.eu/en/programme/programme-of-the-lithuanian-presidency/"
+            },
+            {
+              "name": "EU理事会（議長国制度）",
+              "url": "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/"
+            },
+            {
+              "name": "WELT（dpa通信）",
+              "url": "https://www.welt.de/newsticker/dpa_nt/infoline_nt/politik_ausland_nt/article6b36dfc5a11b8fcd31850b68/russlands-nachbar-litauen-hat-eu-ratsvorsitz-uebernommen.html"
+            }
+          ],
+          "publishedAt": "2027-01-01T08:05:42+09:00",
+          "topics": [
+            "diplomacy",
+            "politics",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Prime_Minister_Petteri_Orpo_and_Prime_Minister_of_Lithuania_Mindaugas_Sinkevi%C4%8Dius_%2855684962017%29.jpg",
+          "imageCredit": {
+            "author": "Linda Hyttinen / FinnishGovernment",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Petteri_Orpo_and_Prime_Minister_of_Lithuania_Mindaugas_Sinkevičius_(55684962017).jpg",
+            "caption": "資料写真：フィンランドのオルポ首相（左）とリトアニアのシンケビチュス首相（右、2026年12月2日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0845",
       "edition": "update",
@@ -471,7 +616,8 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(52004185747).jpg",
             "caption": "資料写真：2022年4月14日、TEDでのイーロン・マスク氏（右）。無加工。"
-          }
+          },
+          "storyId": "grok-5-beta-2026"
         },
         {
           "id": "2027-01-01-0608-02",
@@ -2420,7 +2566,8 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:GigaBerlinSept2024.jpg",
             "caption": "資料写真：テスラのドイツ・ベルリン近郊工場（2024年9月11日、Crypto Briefingによるトリミング版）。"
-          }
+          },
+          "storyId": "grok-5-beta-2026"
         },
         {
           "id": "2026-12-31-1306-02",
@@ -8576,12 +8723,42 @@
       "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
     },
     {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "元日朝には長野県北部に大雪警報、長崎県などに暴風雪警報が発表されました。北陸では2日午前6時までの24時間に最大80センチ、その後の24時間に最大100センチの降雪が予想されており、交通への影響が懸念されています。JR各社の運行情報や航空会社の振替・払い戻し案内にも留意が必要です。",
+      "updatedAt": "2027-01-01T06:54:00+09:00",
+      "articleCount": 6,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
+      "imageCredit": {
+        "author": "くろふね",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
+        "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
+      }
+    },
+    {
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI投資の採算や資金調達への懸念、米国の金融引き締めが市場に影響しています。FRBの議事要旨でほぼ全参加者が2027年の追加利上げを想定し、2026年の米S&P500の上昇率は6.1%、ナスダックは5.4%、ダウは3.0%にとどまりました。半導体株指数は31.9%上昇しましたが、NVIDIAは27.7%下落するなど、AI関連株の値動きには差が生じています。",
       "articleCount": 13,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
       "updatedAt": "2027-01-01T06:23:00+09:00"
+    },
+    {
+      "id": "grok-5-beta-2026",
+      "title": "Grok 5のベータ提供と独立評価",
+      "summary": "SpaceX Super IntelligenceはGrok 5を発表し、限定ベータとUltra利用者向けの提供を開始しました。Artificial Analysisの総合評価は60点となり、Grok 4.7から大幅に改善しました。一般提供時期は未発表で、APIのベータ利用は選定された企業チームに限られています。",
+      "articleCount": 3,
+      "updatedAt": "2027-01-01T05:55:58+09:00",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Meet_the_new_boss..._Same_as_the_News_boss..._The_Elon_Musk_Twitter_Interview_at_TED_2022_%2852004185747%29.jpg",
+      "imageCredit": {
+        "author": "Steve Jurvetson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(52004185747).jpg",
+        "caption": "資料写真：2022年4月14日、TEDでのイーロン・マスク氏（右）。無加工。"
+      }
     },
     {
       "id": "congo-humanitarian-pause-2026",
@@ -8597,13 +8774,6 @@
       },
       "articleCount": 1,
       "updatedAt": "2027-01-01T04:37:00+09:00"
-    },
-    {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日から日本海側を中心に大雪や強風のおそれがあり、気象庁は北陸で2日正午から24時間に最大100センチの降雪を予想しています。JR北海道の計画運休やJR東日本の新幹線の運行警戒に加え、31日午後4時時点では新千歳空港で34便が欠航し、快速エアポートも64本が運休しました。JALとPeachは対象航空券の手数料無料での振替や払い戻しに対応しています。",
-      "updatedAt": "2026-12-31T17:21:00+09:00",
-      "articleCount": 5
     },
     {
       "id": "us-cuba-tensions-2026",
