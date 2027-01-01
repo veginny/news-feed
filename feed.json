@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T11:08:23+09:00",
+  "updatedAt": "2027-01-01T12:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,62 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T12:45:00+09:00",
+      "markets": "東京・ニューヨークの株式市場はともに元日で休場です。原油はイランをめぐる緊張で前日に急伸しており、年明けの取引再開後の動きが注目されます。",
+      "highlight": "台湾の頼総統、対米関係は「強固で盤石」　トランプ氏の「台湾は中国の一部」発言には反論",
+      "articles": [
+        {
+          "title": "台湾の頼総統、対米関係は「強固で盤石」　トランプ氏の「台湾は中国の一部」発言には反論",
+          "summary": "台湾の頼清徳総統は1月1日、新年の演説で米国との関係は引き続き「強固で盤石」だと述べました。AFP通信によると、頼氏はトランプ米大統領が台湾への武器売却を迅速に進める法案に署名したことを挙げて関係に変化はないと強調し、2026年5月に保留された総額140億ドルの武器売却パッケージが速やかに承認されることに期待を示しました。\n\nトランプ氏は12月27日、SNSで台湾を中国の一部として扱い、ほぼすべての半導体は中国で作られていると投稿していました。ロイター通信によると、頼氏は1日の会見でこの説明を「基本的に事実ではない」とし、台湾と中国は別の存在で台湾製と中国製は区別すべきだと述べ、TSMCの対米投資を根拠に挙げました。また、台湾海峡の平和と安定に取り組む姿勢を示し、力や威圧による現状変更は国際社会が許さないだろうと述べました。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669677"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344841"
+            }
+          ],
+          "publishedAt": "2027-01-01T10:54:00+09:00",
+          "topics": [
+            "diplomacy",
+            "us",
+            "semiconductors"
+          ],
+          "importance": 2,
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/7/a/1620wm/img_7a14afdd0ffcc35dc73cee348ceb9be287335.jpg",
+          "id": "2027-01-01-1245-01"
+        },
+        {
+          "title": "トランプ氏、キューバ政権と関係する個人・団体に冷戦期の「共産主義者取締法」適用を指示　言論団体は反発",
+          "summary": "トランプ米大統領は12月31日（日本時間1月1日朝）、1954年に成立した「共産主義者取締法」に基づき、キューバの共産主義政権と関係する個人や団体の捜査と執行を求める覚書に署名しました。ロイター通信によると、覚書は司法省、国務省、情報機関、CIAのトップ宛てで、司法長官に同法の執行を優先するよう求めていますが、特定の個人や団体は名指ししていません。アクシオスは、司法長官が対象となりうる相手を特定するよう命じられたと伝えています。\n\nトランプ氏はSNSで、米国内の過激派や扇動的な組織がキューバ政権と共謀して米国の転覆を図るのを防ぐためだと説明し、ホワイトハウスは「キューバと共謀して米国を転覆させることは言論の自由ではない」として懸念を退けました。言論の自由を擁護する団体FIRE（個人の権利と表現のための財団）は、政治運動に同法が適用されれば争う姿勢を示しています。トランプ氏が繰り返し批判してきた左派団体「米民主社会主義者（DSA）」は、今週の米国によるキューバ攻撃を非難していました。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344839"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare"
+            }
+          ],
+          "publishedAt": "2027-01-01T10:34:00+09:00",
+          "topics": [
+            "us",
+            "politics"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/e/1200x/img_1e069e9507b1ebeb016ac6e191ede29056624.jpg",
+          "id": "2027-01-01-1245-02"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1108",
       "edition": "update",
@@ -8418,105 +8474,6 @@
       ]
     },
     {
-      "id": "2026-12-29-1200",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T12:00:32+09:00",
-      "markets": "",
-      "highlight": "中国Moore Threads、新型AI向けGPU「MTT S6000」「T1000」を発表",
-      "articles": [
-        {
-          "id": "2026-12-29-1200-01",
-          "title": "中国Moore Threads、新型AI向けGPU「MTT S6000」「T1000」を発表",
-          "summary": "中国のGPUメーカー摩爾線程（Moore Threads）は29日、北京で開催中のMUSA開発者会議で、AI学習・推論向けの旗艦GPU「MTT S6000」とデータセンター推論向けの「MTT T1000」を発表したと中国メディアのIT之家が現地から報じました。同社はS6000のAI演算性能が従来のS5000の3倍で、T1000は192GBのメモリーを搭載すると説明しました。両製品に対応したサーバーや、複数のGPUを接続するシステムも発表しています。\n\n同社は前日の開示で、これらの新製品は顧客との技術調整や受注需要の協議段階にあり、まだ売上を計上していないと説明していました。公表された性能は同社の発表値であり、第三者による実測結果は今後の確認が必要です。",
-          "publishedAt": "2026-12-29T11:51:36+09:00",
-          "topics": [
-            "semiconductors",
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "IT之家（S6000発表会現地取材）",
-              "url": "https://www.ithome.com/1/048/908.htm"
-            },
-            {
-              "name": "IT之家（T1000発表会現地取材）",
-              "url": "https://www.ithome.com/1/048/915.htm"
-            },
-            {
-              "name": "Moore Threads（適時開示）",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-29-1200-02",
-          "title": "上海市、2028年のAI産業規模8500億元超を目標　ロボット2万台の実用化も",
-          "summary": "中国・上海市政府がAIを活用した経済発展に向けた新たな実施計画を公表したと、29日に第一財経などが報じました。計画では2028年までに主要分野でAIエージェントの普及率85%を目指し、AI産業規模を8500億元超に拡大する目標を掲げています。実際の利用環境へのロボット2万台の導入や、AI関連の新興企業3000社以上の育成も盛り込みました。\n\n自動運転車の量産・実用化を加速させるほか、AI半導体、ロボット向けソフトウェアや部品の開発も推進します。これらはいずれも今後の政策目標であり、導入・達成済みの数値ではありません。",
-          "publishedAt": "2026-12-29T11:02:00+09:00",
-          "topics": [
-            "ai",
-            "mobility",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "第一財経",
-              "url": "https://www.yicai.com/brief/103511083.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/048/888.htm"
-            },
-            {
-              "name": "格隆匯",
-              "url": "https://www.gelonghui.com/live/2833087"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Shanghai%2C_China_skyline.jpg",
-          "imageCredit": {
-            "author": "Quintin Soloviev",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shanghai,_China_skyline.jpg",
-            "caption": "資料写真：上海・浦東の金融街（2024年4月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1200-03",
-          "title": "中国当局、個人情報収集などで41件のアプリ・SDKに是正要求",
-          "summary": "中国の工業情報化省は29日、利用者の権利を侵害する行為が確認された41件のアプリやSDK（ソフトウェア開発キット）の一覧を公表しました。第三者機関による抜き取り調査で、規定に反した個人情報の収集や意図しない広告画面への遷移などが確認されたとしています。同省は対象事業者に改善を求め、対応が不十分な場合は法令に基づき措置を取る方針です。\n\nまた、前回公表した34件のうち、再検査でも問題が残った8件についてはアプリ配信プラットフォームが配信を停止したと発表しました。",
-          "publishedAt": "2026-12-29T10:05:00+09:00",
-          "topics": [
-            "software",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "中国工業情報化省",
-              "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_c7329e6f0c4f4613b963885d22481d73.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/048/872.htm"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/%E5%B7%A5%E4%B8%9A%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.JPG",
-          "imageCredit": {
-            "author": "Walter Grassroot",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%B7%A5%E4%B8%9A%E4%B8%8E%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8.JPG",
-            "caption": "資料写真：中国工業情報化省（2016年2月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8719,6 +8676,21 @@
   ],
   "stories": [
     {
+      "id": "us-cuba-tensions-2026",
+      "title": "米国とキューバの軍事的緊張",
+      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。米政権は自国への脅威となる兵器を破壊したと主張していますが、米情報機関の分析ではキューバの長距離兵器の能力は確認されていなかったとロイターやCNNが報じました。トランプ大統領は12月31日、キューバ政権と関係する米国内の個人や団体を冷戦期の共産主義者取締法で捜査するよう求める覚書に署名し、言論の自由を擁護する団体が反発しています。",
+      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
+      "imageCredit": {
+        "author": "Molly Riley / The White House",
+        "license": "Public domain（米国政府の公式撮影）",
+        "licenseUrl": "https://www.whitehouse.gov/copyright/",
+        "sourceUrl": "https://www.whitehouse.gov/gallery/",
+        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
+      },
+      "updatedAt": "2027-01-01T10:34:00+09:00",
+      "articleCount": 14
+    },
+    {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
       "summary": "元日朝には長野県北部、午前10時6分には群馬県の片品村とみなかみ町に大雪警報が発表されました。群馬県の両地域では12時間に最大50センチ、北陸では2日午前6時までの24時間に最大80センチ、その後の24時間に最大100センチの降雪が予想されています。年始の交通への影響や路面凍結、雪崩に警戒が必要です。",
@@ -8778,21 +8750,6 @@
       },
       "articleCount": 1,
       "updatedAt": "2027-01-01T04:37:00+09:00"
-    },
-    {
-      "id": "us-cuba-tensions-2026",
-      "title": "米国とキューバの軍事的緊張",
-      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。米政権は自国への脅威となる兵器を破壊したと主張していますが、米情報機関の分析ではキューバの長距離兵器の能力は確認されていなかったとロイターやCNNが報じました。在キューバ米大使館は30日、滞在する米国民に出国の検討を勧告しました。",
-      "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
-      "imageCredit": {
-        "author": "Molly Riley / The White House",
-        "license": "Public domain（米国政府の公式撮影）",
-        "licenseUrl": "https://www.whitehouse.gov/copyright/",
-        "sourceUrl": "https://www.whitehouse.gov/gallery/",
-        "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
-      },
-      "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 13
     },
     {
       "id": "iss-cooling-system-repair",
