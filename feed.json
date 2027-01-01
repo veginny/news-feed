@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:05:17+09:00",
+  "updatedAt": "2027-01-01T22:40:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,37 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-2240",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T22:40:00+09:00",
+      "markets": "元日のため東京市場とニューヨーク市場は休場です。",
+      "highlight": "東京・渋谷センター街の貴金属店に2人組の強盗　金のネックレス奪い逃走",
+      "articles": [
+        {
+          "title": "東京・渋谷センター街の貴金属店に2人組の強盗　金のネックレス奪い逃走",
+          "summary": "1日午後6時半すぎ、東京都渋谷区宇田川町の渋谷センター街にある貴金属の販売店に2人組が押し入り、商品のネックレスなどを奪って逃げました。警視庁は強盗事件として2人の行方を捜査しています。\n\nTBS系（JNN）によると、店は「おたからや」で、男2人がハンマーでショーケースを割り、金のネックレス13本、約1000万円相当を奪ったとみられると捜査関係者が明らかにしました。従業員から「強盗に入られた」と110番通報があり、当時店に客はおらず、従業員2人にけがはありませんでした。2人は逃走を続けています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20270101de00150"
+            },
+            {
+              "name": "Cubeニュース（TBS）",
+              "url": "https://news.cube-soft.jp/article/4128150"
+            }
+          ],
+          "publishedAt": "2027-01-01T20:23:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20270101de00150/20270101de00150_E0000325995_1_l.jpg",
+          "id": "2027-01-01-2240-01"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-2205",
       "edition": "update",
@@ -8344,176 +8375,6 @@
       ]
     },
     {
-      "id": "2026-12-29-2240",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T22:40:00+09:00",
-      "markets": "29日の東京市場は日経平均株価が808円54銭高の6万0755円81銭で取引を終え、ドル円は午後3時時点で1ドル＝162円台後半でした（ロイター）。",
-      "highlight": "小学館の「小学館ID」などに不正アクセス　約228万人分の個人情報漏えいのおそれ",
-      "articles": [
-        {
-          "title": "小学館の「小学館ID」などに不正アクセス　約228万人分の個人情報漏えいのおそれ",
-          "summary": "小学館は29日、自社が運営する「小学館ID」と一部の関連サービスのシステムが第三者による不正アクセスを受け、約228万人分の個人情報が漏えいしたおそれがあると発表しました。対象はメールアドレスや氏名などのほか、一部サービスの購入・配送に関する情報で、クレジットカード情報の漏えいはないとしています。人数は調査段階の概算で、実際に漏えいが確認された人数ではないと説明しています。\n\n同社によると、12月25日に不審なアクセスを確認して調査を始め、同日に小学館IDと一部の関連サービスを止めました。第三者が不正に入手した管理者の認証情報を使ってサーバーに侵入したとみられ、認証情報の変更やサーバーの再構築を進め、安全を確かめたうえで小学館IDのサービスを再開するとしています。現時点で二次被害は確認されておらず、個人情報保護委員会への報告や対象者へのメールでの連絡を進めるとしています。小学館は11月にも、委託先のメール配信システムへの不正アクセスで会員情報が漏えいしたおそれがあると発表していました。",
-          "sources": [
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99318"
-            },
-            {
-              "name": "小学館",
-              "url": "https://www.shogakukan.co.jp/news/477810"
-            },
-            {
-              "name": "小学館（お知らせ詳細）",
-              "url": "https://www.shogakukan.co.jp/storage/files/article/2026/security_incident_261225.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-29T21:15:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99318/20261229de99318_E0000322818_1_l.jpg",
-          "id": "2026-12-29-2240-01"
-        },
-        {
-          "title": "イトーヨーカ堂、中国・四川の現地法人株式9割を現地企業に譲渡　店舗は営業継続",
-          "summary": "大手スーパーのイトーヨーカ堂は、中国・四川省の成都市などでスーパーを展開する現地法人の株式の9割を中国企業に譲渡し、保有比率を10％に下げました。共同通信とNHKが29日に伝えました。店舗は現地法人が引き続き運営して通常どおり営業し、NHKによるとイトーヨーカ堂も店舗運営への関与を続けるということです。\n\nイトーヨーカ堂は1997年に成都市で中国1号店を開き、四川省を中心に北京市にも出店してきましたが、2022年に1号店を閉めるなど、近年は店舗の閉鎖を進めていました。同社は2025年9月にセブン＆アイ・ホールディングスから切り離され、米国の投資ファンドの傘下に入っています。NHKは、同社が今後は日本国内の事業に集中する方針だと伝えています。",
-          "sources": [
-            {
-              "name": "OANDA（共同）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026122901000845/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99313"
-            }
-          ],
-          "publishedAt": "2026-12-29T19:27:00+09:00",
-          "topics": [
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261229de99313/20261229de99313_E0000322815_1_l.jpg",
-          "id": "2026-12-29-2240-02"
-        },
-        {
-          "title": "中国公安省、企業にAIを使ったサイバー攻撃への警戒を要請　口座から資金盗まれる被害",
-          "summary": "中国公安省は29日、人工知能（AI）を使ったハッキングで企業の資金が盗まれる被害が相次いでいるとして、企業にサイバー対策の強化を呼びかけました。AFP通信によると、声明はハッカーがAIで企業の情報を分析して弱点を探し、システムを乗っ取って資金を盗むおそれがあると警告し、脆弱性の修正、送金上限の設定、ネットバンキングでの二重確認など7項目の対策を挙げました。週末や祝日、夜間が狙われやすく、その場合は盗まれた資金の回収が極めて難しくなるとしています。\n\n公安省刑事捜査局も同日、銀行と企業の財務システムを直接つなぐ「銀企直聯」の接続口が攻撃を受け、一部の企業口座から資金が盗まれたと公表し、不審な送金に気づいたら回線を切り、銀行に支払いの停止を求め、警察に通報するよう呼びかけました。新疆ウイグル自治区ウルムチ市の警察は27日、市内の企業の口座で22日夕方から23日昼にかけて数百件の異常な送金があったと発表しています。",
-          "sources": [
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3669518"
-            },
-            {
-              "name": "澎湃新聞（公安省刑事捜査局）",
-              "url": "https://www.thepaper.cn/newsDetail_forward_34810358"
-            },
-            {
-              "name": "新京報",
-              "url": "https://www.bjnews.com.cn/detail/1798456035129050.html"
-            }
-          ],
-          "publishedAt": "2026-12-29T20:15:00+09:00",
-          "topics": [
-            "security",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/9/3/1620wm/img_93cdbfad430defd65e30d16ae1b5f37c2312940.jpg",
-          "id": "2026-12-29-2240-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-2207",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T22:07:52+09:00",
-      "markets": "",
-      "highlight": "中国ディスプレー大手BOE、メキシコ工場火災で最大6500万ドルの直接損失を見込む",
-      "articles": [
-        {
-          "id": "2026-12-29-2207-01",
-          "title": "中国ディスプレー大手BOE、メキシコ工場火災で最大6500万ドルの直接損失を見込む",
-          "summary": "中国のディスプレー大手、京東方科技集団（BOE）は29日、メキシコの完全子会社の製品組み立て工場で発生した火災について、直接的な財産損失の暫定評価が6500万ドル以下になったと発表しました。火災は現地時間28日にバハ・カリフォルニア州ロサリトの工業団地で発生し、すでに消火され、人的被害はないとしています。\n\n現地当局と連携して原因を調査しており、被災資産の損害保険の補償範囲や支払割合は現時点では確定していません。同社は製品の納入計画について顧客との調整を進め、受注への影響の抑制を図っています。最終的な損失額は今後の調査で確定する見通しです。",
-          "sources": [
-            {
-              "name": "京東方科技集団（適時開示）",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-12-30/1225756119.PDF"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/402.htm"
-            }
-          ],
-          "publishedAt": "2026-12-29T22:02:51+09:00",
-          "topics": [
-            "tech",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/BOE_Technology_headquarters_%2820221017164028%29.jpg",
-          "imageCredit": {
-            "author": "N509FZ",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:BOE_Technology_headquarters_(20221017164028).jpg",
-            "caption": "資料写真：BOE本社（北京、2022年10月、改変なし。火災現場ではありません）"
-          }
-        },
-        {
-          "id": "2026-12-29-2207-02",
-          "title": "『まどドラ』新春祭が開始　元日に新章と限定キャラクターを追加へ",
-          "summary": "アニプレックスは29日夜、ゲーム『魔法少女まどか☆マギカ Magia Exedra』の新春企画を発表し、一部の復刻限定キオクが登場するガチャを同日21時30分に開始しました。2027年1月1日には晴着の暁美ほむらと巫女姿の環いろはが新たな限定★5キオクとして登場します。\n\n同日から、主人公ナマエを中心とするフルボイスのメインストーリー「灯台劇場編 エクセドラクエスト」2章前編も配信されます。期間中には1日1回の無料10連を最大100連まで利用できる企画や、ログインとミッションなどでマギカストーンを獲得できるキャンペーンも実施する予定です。ゲームはiOS、Android、PC向けに配信されています。",
-          "sources": [
-            {
-              "name": "アニプレックス",
-              "url": "https://www.aniplex.co.jp/lineup/madoka_ex/news/detail/?id=72017"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612290028/"
-            }
-          ],
-          "publishedAt": "2026-12-29T21:30:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-29-2207-03",
-          "title": "ISSの冷却系修理、3回目の船外活動を開始　予備ポンプの配管接続へ",
-          "summary": "NASAのアニル・メノン飛行士とカナダ宇宙庁のジョシュア・クトリク飛行士は29日21時06分（日本時間）、国際宇宙ステーション（ISS）で冷却装置修理のための3回目の船外活動を始めました。27日の作業で設置した予備ポンプに残る配管4本を接続する予定です。\n\n宇宙専門メディアのSpaceflight Nowによると、21時59分に最初の配管の接続が完了し、地上管制チームは22時01分にポンプ内部の圧力が想定どおり上昇していることを確認しました。今回の作業では、故障したポンプを恒久的な保管場所に移すことも予定されています。停止した冷却系統の復旧完了はまだ発表されていません。",
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/"
-            },
-            {
-              "name": "Spaceflight Now",
-              "url": "https://spaceflightnow.com/live/"
-            }
-          ],
-          "publishedAt": "2026-12-29T21:06:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "storyId": "iss-cooling-system-repair",
-          "importance": 2,
-          "imageUrl": "https://images-assets.nasa.gov/image/iss075e0330117/iss075e0330117~large.jpg",
-          "imageCredit": {
-            "author": "NASA/Anil Menon",
-            "license": "Public domain (NASA)",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
-            "caption": "12月27日の2回目の船外活動で撮影されたクトリク飛行士。ヘルメットに撮影者のメノン飛行士が映っています。"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8803,7 +8664,7 @@
         "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
         "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
       },
-      "articleCount": 2,
+      "articleCount": 1,
       "updatedAt": "2026-12-30T03:49:00+09:00"
     },
     {
