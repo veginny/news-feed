@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:02:59+09:00",
+  "updatedAt": "2027-01-01T14:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,138 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1445",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T14:45:00+09:00",
+      "markets": "東京市場は年始休場で、取引は1月5日の大発会から。米国市場も元日は休場です。",
+      "highlight": "はがき料金、10月にも85円から120円に値上げへ　封書も140円に",
+      "articles": [
+        {
+          "title": "はがき料金、10月にも85円から120円に値上げへ　封書も140円に",
+          "summary": "日本郵便は、はがきの料金を10月にも現在の85円から120円に引き上げる方針を固めました。読売新聞によると、封書などの定形郵便物も30円上げて140円とし、値上げは3年ぶりで、上げ幅はこれまでで最大の水準になります。NHKも、人件費や輸送費の上昇を受けて収支を改善し、郵便サービスを維持する狙いだと伝えています。\n\n読売新聞によると、国内の郵便物は2001年度の263億通をピークに減り続け、2025年度は118億通でした。郵便事業の営業損益は2025年度に322億円の赤字で、日本郵便は1月にも定形郵便物の新しい料金を総務相に認可申請します。年賀はがき（85円）とレターパックは据え置く方向で調整しているということです。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20270101de99989"
+            },
+            {
+              "name": "ライブドアニュース（読売新聞）",
+              "url": "https://news.livedoor.com/article/detail/33197439/"
+            }
+          ],
+          "publishedAt": "2027-01-01T13:10:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20270101de99989/20270101de99989_E0000325468_1_l.jpg",
+          "id": "2027-01-01-1445-01"
+        },
+        {
+          "title": "トランプ氏、キューバへの地上部隊派遣を排除せず　カストロ一族は「出ていくことになる」",
+          "summary": "トランプ米大統領は12月31日、フロリダ州パームビーチの私邸マールアラーゴで開いた年越しパーティーに入る際、キューバへの地上部隊の派遣について「あらゆる選択肢が開かれている」と述べ、可能性を排除しませんでした。CNNとAFP通信が伝えました。ラウル・カストロ元国家評議会議長らカストロ一族については「彼らは出ていくことになると思う」と述べ、最終目標はキューバの共産主義体制を終わらせることだとしています。\n\nCNNによると、追加攻撃を行うかどうかや時期については明言しませんでした。一方、情報筋によると、米情報機関はキューバの現体制に崩壊の兆候はないと分析しているということです。トランプ氏はイランについても「悪さをしている」と非難し、新たな攻撃について問われると「やるとしても言うわけないだろう」と答えました（AFP）。",
+          "sources": [
+            {
+              "name": "CNN.co.jp",
+              "url": "https://www.cnn.co.jp/usa/35257192.html"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669692"
+            },
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669693"
+            }
+          ],
+          "publishedAt": "2027-01-01T14:32:00+09:00",
+          "topics": [
+            "us",
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "us-cuba-tensions-2026",
+          "imageUrl": "https://www.cnn.co.jp/storage/2027/01/01/b0b4938c5844d3f63d9dbd52414c1cd8/gettyimages-2311808828.jpg",
+          "id": "2027-01-01-1445-02"
+        },
+        {
+          "title": "カリフォルニア州最高裁、死刑囚382人の減刑認めず　ニューサム知事の要請退ける",
+          "summary": "米カリフォルニア州最高裁は12月31日（日本時間1日）、死刑囚全員を仮釈放なしの終身刑に減刑したいとするニューサム知事の要請のうち、州最高裁の勧告が必要な382人について認めない判断を示しました。AP通信によると、州の死刑囚は548人で、州憲法では重罪で2度有罪となった人の減刑に判事4人の勧告が必要ですが、判事の判断は3対2と1票足りませんでした。\n\nAFP通信によると、ゲレロ長官が知事あての書簡で決定を伝えました。CNNによると、判事らは知事個人の見解に従って一律に減刑を勧告することはできないと説明しています。知事は最高裁の勧告が要らない残りの死刑囚の減刑は進める方針で、任期は1月4日に終わります（AFP）。州は2006年を最後に死刑を執行しておらず、知事は2019年に執行の一時停止を宣言しています。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669694"
+            },
+            {
+              "name": "CNN.co.jp",
+              "url": "https://www.cnn.co.jp/usa/35257191.html"
+            },
+            {
+              "name": "NewsNation（AP）",
+              "url": "https://www.newsnationnow.com/us-news/west/california-high-court-rejects-governors-request-to-commute-hundreds-of-death-row-sentences/amp/"
+            }
+          ],
+          "publishedAt": "2027-01-01T13:37:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://www.cnn.co.jp/storage/2027/01/01/774aef9627868a4409904acb5b1e717d/ap22031696604810.jpg",
+          "id": "2027-01-01-1445-03"
+        },
+        {
+          "title": "ニューイヤー駅伝、GMOインターネットグループが連覇　5区の黒田朝日が区間賞で首位に",
+          "summary": "第71回全日本実業団対抗駅伝（ニューイヤー駅伝）が1日、前橋市の群馬県庁前を発着点とする7区間100キロに37チームが参加して行われ、GMOインターネットグループが2年連続2度目の優勝を果たしました。共同通信が伝えました。スポーツコミュニケーションズによると、連覇は大会史上8チーム目です。\n\nTBSによると、GMOは1区で23位と出遅れましたが、5区で新人の黒田朝日選手が区間賞の走りでトップに立ち、6区、7区も首位を守りました。スポーツコミュニケーションズによると、2位はサンベルクス、3位はHondaでした。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074718"
+            },
+            {
+              "name": "スポーツコミュニケーションズ",
+              "url": "https://www.ninomiyasports.com/archives/142536"
+            },
+            {
+              "name": "Cubeニュース（TBS NEWS DIG）",
+              "url": "https://news.cube-soft.jp/article/4128087"
+            }
+          ],
+          "publishedAt": "2027-01-01T14:06:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://news.cube-soft.jp/assets/out/images/jnn/3191851.jpg",
+          "id": "2027-01-01-1445-04"
+        },
+        {
+          "title": "広島・福山の神社で倒木、初詣客3人けが　強風の中",
+          "summary": "1日午前、広島県福山市の草戸稲荷神社で木が倒れ、初詣に訪れていた子どもを含む3人がけがをして病院に運ばれました。NHKと広島ホームテレビが伝えました。広島ホームテレビによると、けがをしたのは60代と40代の男性、7歳の男の子で、3人とも搬送時に意識があり、命に別状はないとみられます。\n\n福山市では12月31日夜から風雪注意報が出ていて、1日午前10時21分に最大瞬間風速16.3メートルと今シーズンいちばん強い風を観測しました。元日は日本海側を中心に大雪や猛吹雪となっており、各地で強風への注意が呼びかけられています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20270101de99945"
+            },
+            {
+              "name": "広島ホームテレビ",
+              "url": "https://www.home-tv.co.jp/news/content/?news_id=20270101398057"
+            }
+          ],
+          "publishedAt": "2027-01-01T12:46:00+09:00",
+          "topics": [
+            "society",
+            "disaster"
+          ],
+          "importance": 1,
+          "imageUrl": "https://www.home-tv.co.jp/api/news/uploads/2027/01/Still0101_00002.jpg",
+          "id": "2027-01-01-1445-05"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1402",
       "edition": "update",
@@ -8440,94 +8572,6 @@
       ]
     },
     {
-      "id": "2026-12-29-1406",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T14:06:34+09:00",
-      "markets": "",
-      "highlight": "テンセントのAI音声アシスタント「Chatterfly」、HarmonyOS版の提供開始",
-      "articles": [
-        {
-          "id": "2026-12-29-1406-01",
-          "title": "テンセントのAI音声アシスタント「Chatterfly」、HarmonyOS版の提供開始",
-          "summary": "中国のファーウェイのHarmonyOS開発者向け公式アカウントは29日、テンセントが開発するAI音声アシスタント「Chatterfly」のHarmonyOS版が同社のアプリストアに登場したと発表しました。音声を文字に変換するだけでなく、文脈を認識して発言内容を整理できるアプリです。音声による検索や文章の生成・修正、翻訳にも対応します。\n\n会議の議事録や業務報告など、用途に応じた文章の整形機能も備えています。Chatterflyは11月末にWindows、macOS、Android、iOS向けに発表されており、今回の追加でHarmonyOSにも対応範囲が広がりました。",
-          "sources": [
-            {
-              "name": "IT之家（HarmonyOS開発者の発表を掲載）",
-              "url": "https://www.ithome.com/1/049/009.htm"
-            },
-            {
-              "name": "ITBEAR",
-              "url": "https://m.itbear.com.cn/html/2026-12/1647647.html"
-            },
-            {
-              "name": "テンセント（製品公式サイト）",
-              "url": "https://chatterfly.tencent.com/"
-            }
-          ],
-          "publishedAt": "2026-12-29T11:30:06+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TencentHQ2020.jpg",
-          "imageCredit": {
-            "author": "Josephua",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TencentHQ2020.jpg",
-            "caption": "資料写真：テンセント本社（中国・深圳、2020年4月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1406-02",
-          "title": "新作MMORPG『ODIN Q』、日本・韓国・台湾で事前登録開始　1月26日リリース予定",
-          "summary": "カカオゲームズは29日、新作MMORPG『ODIN Q: VALKYRIE’S CALL』の事前登録を日本、韓国、台湾で同時に開始しました。開発はLIONHEART STUDIOが担当し、『オーディン：ヴァルハラ・ライジング』の世界観を受け継ぎながら、北欧神話を題材に新たな物語を描きます。\n\n公式サイトでは種族やクラス、ギルド戦などのゲーム情報を公開し、2027年1月14日から21日にはキャラクター名を先行取得できるイベントも予定しています。正式サービスは1月26日に3地域で同時開始する予定です。",
-          "sources": [
-            {
-              "name": "カカオゲームズ（公式事前登録ページ）",
-              "url": "https://odinq.kakaogames.com/ja"
-            },
-            {
-              "name": "gamebiz",
-              "url": "https://gamebiz.jp/news/437341"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612290024/"
-            }
-          ],
-          "publishedAt": "2026-12-29T11:28:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        },
-        {
-          "id": "2026-12-29-1406-03",
-          "title": "中国の新作心理ホラー『叫魂 JIAOHUN』、Steamで体験版の配信開始",
-          "summary": "中国のゲーム開発スタジオ12AM BLACKOUTは29日正午、PC向けの心理ホラーゲーム『叫魂 JIAOHUN』の体験版をSteamで公開しました。作品は1999年12月31日の中国の架空の小さな町を舞台に、一人称視点で謎を解き明かす内容です。体験版では第2章の一部として古い翡翠ホテルを探索できます。\n\nプレイヤーは色の異なる光で手がかりを探すなど、探索を通じて物語を進めます。製品版はPCとPlayStation 5向けに2027年の発売を予定しており、日本語の表示と字幕にも対応する予定です。",
-          "sources": [
-            {
-              "name": "Steam（開発元の体験版配信ページ）",
-              "url": "https://store.steampowered.com/app/5464520/JIAOHUN_Demo/"
-            },
-            {
-              "name": "AUTOMATON（試遊取材）",
-              "url": "https://automaton-media.com/articles/reportjp/jiaohun-20261229-487688/"
-            }
-          ],
-          "publishedAt": "2026-12-29T12:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 1
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8732,7 +8776,7 @@
     {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
-      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。米政権は自国への脅威となる兵器を破壊したと主張していますが、米情報機関の分析ではキューバの長距離兵器の能力は確認されていなかったとロイターやCNNが報じました。トランプ大統領は12月31日、キューバ政権と関係する米国内の個人や団体を冷戦期の共産主義者取締法で捜査するよう求める覚書に署名し、言論の自由を擁護する団体が反発しています。",
+      "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領は12月31日、キューバへの地上部隊派遣について「あらゆる選択肢が開かれている」と排除せず、カストロ一族は国を出ていくことになるとの見方を示しました。一方、米情報機関はキューバの現体制に崩壊の兆候はないと分析していると報じられています。",
       "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
       "imageCredit": {
         "author": "Molly Riley / The White House",
@@ -8741,8 +8785,8 @@
         "sourceUrl": "https://www.whitehouse.gov/gallery/",
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
-      "updatedAt": "2027-01-01T10:34:00+09:00",
-      "articleCount": 14
+      "updatedAt": "2027-01-01T14:32:00+09:00",
+      "articleCount": 15
     },
     {
       "id": "japan-yearend-snow-2026",
