@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T21:01:13+09:00",
+  "updatedAt": "2027-01-01T22:05:17+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,45 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-2205",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T22:05:17+09:00",
+      "markets": "",
+      "highlight": "エコバックスのロボット掃除機、中国で接続障害　順次復旧、メーカーが再起動を案内",
+      "articles": [
+        {
+          "id": "2027-01-01-2205-01",
+          "title": "エコバックスのロボット掃除機、中国で接続障害　順次復旧、メーカーが再起動を案内",
+          "summary": "中国の家庭用ロボットメーカー、エコバックス（科沃斯）のロボット掃除機で1日、アプリから接続できなくなるなどの障害が相次ぎました。中国メディアによると、一部の利用者はアプリで機器がオフラインと表示され、機器本体の操作ボタンも反応しないと報告しました。同社のカスタマーサポートは対応を進めているとして謝罪しました。\n\nIT之家によると、同日夜に同社は通信状態の良い場所で掃除機の電源を入れ直し、2分ほど待ってから利用するよう案内し、一部の利用者から復旧の報告が出ています。障害の具体的な原因や対象機種、全件が復旧したかどうかは明らかになっていません。",
+          "publishedAt": "2027-01-01T21:48:57+09:00",
+          "topics": [
+            "tech",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/817.htm"
+            },
+            {
+              "name": "都市現場（東方財富網）",
+              "url": "https://finance.eastmoney.com/a/202701013969869811.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/CES_2012_-_Ecovacs_%286937589611%29.jpg",
+          "imageCredit": {
+            "author": "Doug Kline / The Conmunity - Pop Culture Geek",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:CES_2012_-_Ecovacs_(6937589611).jpg",
+            "caption": "資料写真：CESで展示されたエコバックスの掃除ロボット（2012年1月11日、改変なし）。今回の障害対象機種を示すものではありません。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-2101",
       "edition": "update",
@@ -8471,129 +8510,6 @@
             "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/",
             "caption": "12月27日の2回目の船外活動で撮影されたクトリク飛行士。ヘルメットに撮影者のメノン飛行士が映っています。"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-2107",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T21:07:44+09:00",
-      "markets": "",
-      "highlight": "テンセントの個人向けAI「小元」、Android版も配布開始　予約や配車を代行",
-      "articles": [
-        {
-          "id": "2026-12-29-2107-01",
-          "title": "テンセントの個人向けAI「小元」、Android版も配布開始　予約や配車を代行",
-          "summary": "中国テンセントのAIサービス「元宝」の開発チームが手掛ける個人向けアシスタント「小元」のAndroid版が29日、中国の主要アプリストアに登場しました。iPhone・iPad向けにも配布されており、利用には招待コードが必要です。\n\n飲食店の予約や配車、商品の価格比較、会議の管理などを会話形式で依頼できるほか、ニュースの定期配信や画面共有による操作案内にも対応します。ユーザーの好みを記憶する機能を備え、注文や電話の発信は利用者の確認を経て行う仕様です。中国の大手IT企業が生活上の具体的な作業を代行するAIサービスを相次いで投入しています。",
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/362.htm"
-            },
-            {
-              "name": "テンセント（中国App Store）",
-              "url": "https://apps.apple.com/cn/app/%E5%B0%8F%E5%85%83-%E4%BD%A0%E7%9A%84%E4%B8%AA%E4%BA%BAai/id6826061699?uo=4"
-            },
-            {
-              "name": "PANews",
-              "url": "https://www.panewslab.com/zh/articles/01a2c12d-9e89-7357-81ad-82bc8f4ea696"
-            }
-          ],
-          "publishedAt": "2026-12-29T18:35:00+09:00",
-          "topics": [
-            "ai",
-            "software",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/TencentHQ2020.jpg",
-          "imageCredit": {
-            "author": "Josephua",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TencentHQ2020.jpg",
-            "caption": "資料写真：テンセント本社（深圳、2020年4月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-2107-02",
-          "title": "米当局、テスラの電子式ドアハンドル調査を370万台に拡大",
-          "summary": "米道路交通安全局（NHTSA）が、テスラ車の電子式ドアハンドルが作動しなくなる問題について、本格的な技術分析に移行しました。2025年9月に始めた予備調査の対象をモデルYからモデルS・X・3、サイバートラックにも広げ、調査対象は推計370万台となります。\n\nNHTSAにはドアハンドルが作動しなかったとの苦情が34件寄せられ、うち29件は車内に閉じ込められたとの申告でした。低電圧バッテリーの電力が失われた際に外部からドアを開けられなくなる可能性があります。当局は安全上の影響を調べており、現時点で米国でのリコールが決まったわけではありません。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/us-expands-tesla-door-handle-probe-37-million-vehicles-2026-12-29/"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/business/autos/nhtsa-expands-tesla-door-handle-probe-eafab289"
-            }
-          ],
-          "publishedAt": "2026-12-29T18:35:00+09:00",
-          "topics": [
-            "mobility",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Tesla_Model_Y.jpg",
-          "imageCredit": {
-            "author": "Lekhaki",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y.jpg",
-            "caption": "資料写真：テスラ モデルY（2021年2月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-2107-03",
-          "title": "韓国の出入国関連3サイト、外国人の個人情報約39万8000件が流出か",
-          "summary": "韓国法務部は29日、出入国関連のウェブサイトへの不正アクセスで外国人の個人情報約39万8000件が流出したとみられると発表しました。内訳は電子渡航認証（K-ETA）の申請情報約1万2000件、査証申請情報約35万2000件、滞在管理サービスHiKoreaの情報約3万4000件です。\n\n氏名、生年月日、国籍、旅券番号、連絡先や滞在資格などが含まれる可能性があり、対象となる項目は個人によって異なります。法務部は対象者に個別通知を行い、一部の照会サービスを停止して安全対策を進めています。件数は暫定値で、個人情報保護委員会の調査などを通じて確定する予定です。",
-          "sources": [
-            {
-              "name": "韓国法務部",
-              "url": "https://www.korea.kr/briefing/actuallyView.do?newsId=148978964"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://www.yna.co.kr/view/AKR20261229170300004?section=society/all"
-            }
-          ],
-          "publishedAt": "2026-12-29T18:30:00+09:00",
-          "topics": [
-            "security",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Government_Complex_Gwacheon_5.jpg",
-          "imageCredit": {
-            "author": "최광모",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Complex_Gwacheon_5.jpg",
-            "caption": "資料写真：韓国・果川政府庁舎（2015年3月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-2107-04",
-          "title": "トレファクの通販2サイトで情報流出の恐れ、カード決済1261件が対象",
-          "summary": "トレジャー・ファクトリーは29日、運営する通販サイト「トレファクONLINE」と「TREFAC FASHION」が不正アクセスを受け、注文・決済画面の一部が改ざんされていたと発表しました。カード決済1261件とその他の決済690件の情報が流出した恐れがあり、別に顧客1人の個人情報が読み取られたことを確認しました。\n\nカード番号や有効期限、セキュリティーコード、住所などが対象となり得ますが、決済画面の情報が実際に送信されたかは不明です。両サイトの営業は継続する一方、28日からカード決済を停止し、再開時期は未定としています。同社は外部専門機関による調査を進める方針で、該当する利用者にカード明細の確認を呼び掛けています。",
-          "sources": [
-            {
-              "name": "トレジャー・ファクトリー（適時開示）",
-              "url": "https://tdnet-pdf.kabutan.jp/20261229/140120261229504936.pdf"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99311"
-            }
-          ],
-          "publishedAt": "2026-12-29T18:00:00+09:00",
-          "topics": [
-            "security",
-            "society"
-          ],
-          "importance": 2
         }
       ]
     },
