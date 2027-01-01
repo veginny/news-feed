@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:03:57+09:00",
+  "updatedAt": "2027-01-01T14:02:59+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,77 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1402",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T14:02:59+09:00",
+      "markets": "",
+      "highlight": "Anthropic、Claudeの個人情報問題でCTOが謝罪　データ収集と全委託先を監査へ",
+      "articles": [
+        {
+          "id": "2027-01-01-1402-01",
+          "title": "Anthropic、Claudeの個人情報問題でCTOが謝罪　データ収集と全委託先を監査へ",
+          "summary": "米AI企業Anthropicのラフル・パティル最高技術責任者（CTO）は米国時間12月31日、過去1週間に公表した2件のプライバシー問題について謝罪し、利用者への説明が遅れたことを認めました。同社が12月15～27日に実施した不正利用防止の試験では、一部の利用者の端末識別情報が収集されていました。\n\nまた同社の公式説明によると、2024年6月から2026年12月にかけて、Claudeのウェブ版やデスクトップ版の会話・プロジェクトなどのタイトルが、不正検知を委託するSiftに誤って送信され、一部の場合は位置情報なども共有されていました。会話全文は送信されておらず、Siftは該当データの削除を進めています。パティル氏は今後数日から数週間でプライバシー保護の原則を公表するとともに、全委託先との関係や自社のデータ収集を監査し、必要のない情報の収集を廃止する方針を示しました。",
+          "publishedAt": "2027-01-01T12:03:57+09:00",
+          "topics": [
+            "ai"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"
+            },
+            {
+              "name": "Anthropic 公式ヘルプ",
+              "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/716.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Slack_offices%2C_Howard_Street%2C_San_Francisco_%28viewed_from_the_south-west%2C_January_2020%29.jpg",
+          "imageCredit": {
+            "author": "HaeB",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Slack_offices,_Howard_Street,_San_Francisco_(viewed_from_the_south-west,_January_2020).jpg",
+            "caption": "資料写真：2020年1月3日、現在Anthropic本社が入るサンフランシスコの500 Howard Streetの建物（当時Slackのオフィス）。無加工。"
+          }
+        },
+        {
+          "id": "2027-01-01-1402-02",
+          "title": "米ニューヨーク州でAI安全法が施行　OpenAIなど大手6社が登録",
+          "summary": "米ニューヨーク州で1日、大規模な先端AIモデルの開発企業に安全対策の公開などを求める「RAISE法」が施行されました。現地紙タイムズ・ユニオンによると、OpenAI、Anthropic、SpaceX、Google、Microsoft、Metaの6社は州金融サービス局の監督部門に登録を済ませています。\n\n同法は重大な安全上の問題を認識してから72時間以内の報告を求め、大規模開発企業には重大なリスクの定期評価や安全管理の枠組みの策定も義務付けています。違反した場合は初回で最大100万ドル、再違反で最大300万ドルの制裁金が科される可能性があります。州司法長官は新設のAI安全・基準・執行・透明性部門を通じて同法などの執行を進めます。",
+          "publishedAt": "2027-01-01T14:00:00+09:00",
+          "topics": [
+            "ai",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Times Union",
+              "url": "https://www.timesunion.com/capitol/article/major-ai-companies-register-new-york-new-state-law-22604520.php"
+            },
+            {
+              "name": "ニューヨーク州司法長官",
+              "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and?_bhlid=c3c748691a2d5a1bde678e3dcdb913ff9031ef62"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/New_York_State_Capitol_Building.jpg",
+          "imageCredit": {
+            "author": "A.S. (Ascrodin)",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_York_State_Capitol_Building.jpg",
+            "caption": "資料写真：2018年10月7日、オールバニーのニューヨーク州議会議事堂。無加工。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1303",
       "edition": "update",
@@ -8453,164 +8524,6 @@
             "games"
           ],
           "importance": 1
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-1305",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T13:05:20+09:00",
-      "markets": "",
-      "highlight": "台湾野党、トランプ氏の「台湾は中国の一部」発言巡り政権に説明要求",
-      "articles": [
-        {
-          "id": "2026-12-29-1305-01",
-          "title": "台湾野党、トランプ氏の「台湾は中国の一部」発言巡り政権に説明要求",
-          "summary": "台湾の最大野党・国民党は29日、トランプ米大統領が台湾を中国の一部と表現したことを受け、頼清徳総統と林佳龍外交部長に米国の方針に関する認識と具体的対応の説明を求めました。トランプ氏は対中AI半導体輸出規制法案を批判する中で、この発言をしていました。\n\n卓栄泰行政院長は同日、台湾の立場や世界での役割は地理だけで決まるものではないと述べ、民主主義を共有する国々との協力を重視する考えを示しました。与党・民進党の王定宇立法委員も、台湾が中国の一部だとする見方に反論しました。米国は従来、台湾の主権について公式な立場を示さない政策を取っており、政策変更が正式に発表されたわけではありません。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/china/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-2026-12-29/"
-            },
-            {
-              "name": "NOWnews",
-              "url": "https://www.nownews.com/news/6904439"
-            }
-          ],
-          "publishedAt": "2026-12-29T11:24:01+09:00",
-          "topics": [
-            "diplomacy",
-            "china",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://www.whitehouse.gov/wp-content/uploads/2026/12/P20261215MR-3489.jpg",
-          "imageCredit": {
-            "author": "Molly Riley / The White House",
-            "license": "Public domain（米国政府の公式撮影）",
-            "licenseUrl": "https://www.whitehouse.gov/copyright/",
-            "sourceUrl": "https://www.whitehouse.gov/gallery/",
-            "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1305-02",
-          "title": "中国のロボットAI企業RobbyAnt、60億元（8.4億ドル）を調達",
-          "summary": "中国の金融技術大手アント・グループが設立したロボットAI企業RobbyAntは29日、シリーズAで60億元（約8億4000万ドル）を調達したと発表しました。事業会社や金融投資家など20を超える機関が参加しており、企業評価額は公表していません。調達資金はロボット向け基盤モデルの研究開発と商用化に充てます。\n\n2024年12月に設立された同社は、ロボットが周囲を認識し、物体を扱うための汎用的なAI技術を開発しています。すでにロボットメーカーやシステム開発企業と連携しており、今後は物流や工場、生活サービスなどでの実用化を進める方針です。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-2026-12-29/"
-            },
-            {
-              "name": "界面新聞",
-              "url": "https://www.jiemian.com/article/15498796.html"
-            },
-            {
-              "name": "財聞（CEO書簡掲載）",
-              "url": "https://www.caiwennews.com/article/1768865.shtml"
-            }
-          ],
-          "publishedAt": "2026-12-29T11:04:00+09:00",
-          "topics": [
-            "ai",
-            "startups",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ant_A_Space%2C_Hangzhou%2C_2021-12-02.jpg",
-          "imageCredit": {
-            "author": "Siyuwj",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ant_A_Space,_Hangzhou,_2021-12-02.jpg",
-            "caption": "資料写真：設立母体のアント・グループの杭州の施設（2021年12月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1305-03",
-          "title": "Moore Threads、個人向け96GB・業務向け192GBの新型グラフィックスカードを発表",
-          "summary": "中国の半導体メーカーMoore Threadsは29日、北京で開催した開発者大会で、個人向けグラフィックスカード「MTT S180」と業務向け「MTT X500」を発表しました。S180は96GBのビデオメモリーを搭載し、PCゲームやローカルAI、設計作業を想定した製品です。X500は192GBを搭載するワークステーション向けで、工業設計やシミュレーションなどに対応します。\n\n発表会ではS180を用いた複数のゲームの動作映像や、X500で16台の4K画面を接続する実演が紹介されました。価格や販売開始日は確認されておらず、同社は前日の開示で新製品による売上高はまだ計上していないと説明しています。",
-          "sources": [
-            {
-              "name": "IT之家（S180現地取材）",
-              "url": "https://www.ithome.com/1/048/936.htm"
-            },
-            {
-              "name": "IT之家（X500現地取材）",
-              "url": "https://www.ithome.com/1/048/942.htm"
-            },
-            {
-              "name": "Moore Threads（適時開示）",
-              "url": "https://static.cninfo.com.cn/finalpage/2026-12-29/1225752532.PDF"
-            }
-          ],
-          "publishedAt": "2026-12-29T12:33:49+09:00",
-          "topics": [
-            "semiconductors",
-            "games",
-            "ai"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-29-1305-04",
-          "title": "JR予讃線、特急とトラックが衝突　高松―坂出間で運転見合わせ続く",
-          "summary": "29日午前、高松市鬼無町のJR予讃線の踏切で、特急列車いしづち8号とトラックが衝突しました。NHKによると運転士が搬送され、トラックは大破しました。\n\nJR四国は12時35分時点で高松―坂出間の上下線の運転を見合わせており、快速マリンライナーや特急いしづちなどに運休が出ています。高松―琴平間では高松琴平電気鉄道による代替輸送を行っています。年末の帰省ラッシュに影響が出ており、運転再開の時刻は未定です。",
-          "sources": [
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99179"
-            },
-            {
-              "name": "JR四国（運行情報）",
-              "url": "https://www.jr-shikoku.co.jp/info/"
-            },
-            {
-              "name": "RSK山陽放送",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3189241?display=1"
-            }
-          ],
-          "publishedAt": "2026-12-29T10:07:00+09:00",
-          "topics": [
-            "society",
-            "mobility"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-29-1305-05",
-          "title": "年末の帰省ラッシュがピーク　東海道新幹線下り午前はほぼ満席",
-          "summary": "29日、年末年始をふるさとや行楽地で過ごす人で東京駅の新幹線ホームが混雑しています。東海道新幹線は午前中に東京駅を出発する下り列車がほぼ満席となり、午後の便も空席が少なくなっています。JR各社では29日と30日が帰省ラッシュの下りのピークとなる見込みです。\n\nJR東日本は特に30日の下りで混雑が大きくなると予想しており、東北・上越・北陸方面の新幹線でも夕方や夜間を除く時間帯で予約が集中しています。利用者は最新の空席状況を確認する必要があります。",
-          "sources": [
-            {
-              "name": "TBSテレビ",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3189350?display=1"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99202"
-            },
-            {
-              "name": "JR東日本（指定席予約状況）",
-              "url": "https://www.jreast.co.jp/press/2026/20261210_ho01.pdf"
-            }
-          ],
-          "publishedAt": "2026-12-29T11:23:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Shinkansen_platform_at_Tokyo_Station_22.jpg",
-          "imageCredit": {
-            "author": "Syced",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinkansen_platform_at_Tokyo_Station_22.jpg",
-            "caption": "資料写真：東京駅18番線のN700S新幹線（2022年1月、改変なし）"
-          }
         }
       ]
     },
