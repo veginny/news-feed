@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T09:02:28+09:00",
+  "updatedAt": "2027-01-01T10:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1045",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T10:45:00+09:00",
+      "markets": "東京市場は年始休場。EUのロシア産LNG全面禁止が1日に始まり、米国のイラン攻撃再開をめぐる警戒が続いています。",
+      "highlight": "トランプ氏、イラン攻撃再開は「まだ決めていない」　イランは3日に周辺5カ国外相と会合へ",
+      "articles": [
+        {
+          "title": "トランプ氏、イラン攻撃再開は「まだ決めていない」　イランは3日に周辺5カ国外相と会合へ",
+          "summary": "トランプ米大統領は12月31日、米ニュースサイト「アクシオス」の取材に、イランへの大規模な攻撃を再開するかについて「まだ何も決めていない」と述べました。ロイターとCNNによると、トランプ氏は30日にフロリダ州の私邸マールアラーゴで主要閣僚や国家安全保障担当の高官と対応を協議し、CNNは地下核施設とされる「ピックアックス山」も攻撃対象の候補に含まれていると伝えています。\n\nイランのアラグチ外相は「戦争への備えはできている」と述べ、新たな攻撃は中東全域を脅かすと警告しました。イラン外務省報道官は域内諸国との会合を主催する計画を明らかにし、アクシオスによると1月3日にカタール、トルコ、サウジアラビア、エジプト、パキスタンの外相が参加する予定です。カタールのタミム首長とトランプ氏は31日に電話会談し、緊張緩和や航行の自由について協議しました。イラン軍は31日、ホルムズ海峡でタンカー9隻が機雷に接触して炎上したと発表しています。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344838"
+            },
+            {
+              "name": "CNN.co.jp",
+              "url": "https://www.cnn.co.jp/usa/35257187.html"
+            }
+          ],
+          "publishedAt": "2027-01-01T09:41:00+09:00",
+          "topics": [
+            "us",
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/7/1200x/img_277c047a0e9e72e9383263cbae51eaf8102678.jpg",
+          "id": "2027-01-01-1045-01"
+        },
+        {
+          "title": "EU、ロシア産LNGの輸入を全面禁止　1月1日から、パイプラインガスは27年秋に",
+          "summary": "EU（ヨーロッパ連合）は1月1日から、ロシア産のLNG（液化天然ガス）の輸入を全面的に禁止しました。NHKが伝えました。EU加盟国が2026年1月に正式に採択した規則に基づくもので、パイプラインによるガスの輸入も2027年秋から全面禁止となります。規則に違反した企業には少なくとも4000万ユーロの罰金が科され、供給の安全が深刻に脅かされる緊急時には、欧州委員会が最長4週間、禁止を停止できます。\n\n米エネルギー専門メディアのオイルプライスによると、EUはロシア産LNGの最大の買い手で、ロシアは米国に次ぐEU 2位のLNG供給国でした。欧州のガス貯蔵率は12月27日時点で54.84％と、ブルームバーグによれば2021年以来の低さで、代わりのLNGをアジアの買い手と奪い合う必要があるとの見方が出ています。",
+          "sources": [
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20270101de99853"
+            },
+            {
+              "name": "EU代表部（EU理事会の発表）",
+              "url": "https://www.eeas.europa.eu/delegations/ukraine/russian-gas-imports-council-gives-final-greenlight-stepwise-ban_en"
+            },
+            {
+              "name": "OilPrice.com",
+              "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.amp.html"
+            }
+          ],
+          "publishedAt": "2027-01-01T09:10:00+09:00",
+          "topics": [
+            "energy",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20270101de99853/20270101de99853_E0000325054_1_l.jpg",
+          "id": "2027-01-01-1045-02"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-0902",
       "edition": "update",
@@ -8384,131 +8443,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_a_supermarket_-_Kanagawa_Japan_2026_Sept_17.jpg",
             "caption": "資料写真：神奈川県内のスーパーマーケット（2026年9月、改変なし）"
           }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-1004",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T10:04:59+09:00",
-      "markets": "",
-      "highlight": "Google、ChromeのタブやアドレスバーをRustで試作　公開コードから判明",
-      "articles": [
-        {
-          "id": "2026-12-29-1004-01",
-          "title": "Google、ChromeのタブやアドレスバーをRustで試作　公開コードから判明",
-          "summary": "Googleの開発者らが、Chromeのブラウザー上部の画面をプログラミング言語Rustで実装する複数の試作を進めていることが29日、公開コードレビューから明らかになりました。Windows Latestによると、対象にはタブ、アドレスバー、ツールバーなどが含まれます。C++への依存を減らし、メモリ安全性を高めるための取り組みの一環です。\n\n試作はまだ正式版に統合されておらず、HTMLなどのWeb技術を使う別の方式も検討されています。今回の試作は描画エンジンBlinkやJavaScriptエンジンV8を置き換えるものではなく、正式採用の時期や性能への効果も未確定です。",
-          "publishedAt": "2026-12-29T08:47:36+09:00",
-          "topics": [
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Windows Latest",
-              "url": "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui/"
-            },
-            {
-              "name": "Chromium（コードレビュー）",
-              "url": "https://chromium-review.googlesource.com/c/chromium/src/+/9053922"
-            },
-            {
-              "name": "Chromium（試作コード）",
-              "url": "https://chromium.googlesource.com/chromium/src/+/refs/changes/22/9010322/16/chrome/browser/flag_descriptions.h#4409"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
-          "imageCredit": {
-            "author": "Steven Arnold",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
-            "caption": "資料写真：米カリフォルニア州のGoogle本社（2009年、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-0905",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T09:05:36+09:00",
-      "markets": "NY円は1ドル＝162円70～80銭",
-      "highlight": "印刷管理ソフトPaperCut NG/MF、悪用確認の脆弱性に修正版を公開",
-      "articles": [
-        {
-          "id": "2026-12-29-0905-01",
-          "title": "印刷管理ソフトPaperCut NG/MF、悪用確認の脆弱性に修正版を公開",
-          "summary": "印刷管理ソフトを手がけるPaperCutは29日、NG/MFのセキュリティー更新版26.0.8と25.0.15を公開しました。AIを利用した複雑な攻撃が報告され、インターネットからアクセスできるサーバーが標的となったことを受け、複数の脆弱性を修正しました。同社によると、Anthropicの研究チームなども脆弱性の調査に協力しています。\n\nWindows、Linux、macOS向けのNG/MFが対象で、24系以前は修正済みの26系へ移行する必要があります。同社は公開アクセスを制限した状態で速やかに更新し、侵害の有無も確認するよう利用組織に求めています。",
-          "publishedAt": "2026-12-29T08:00:00+09:00",
-          "topics": [
-            "software",
-            "ai"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "PaperCut（セキュリティー情報）",
-              "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
-            },
-            {
-              "name": "PaperCut（NGリリース履歴）",
-              "url": "https://www.papercut.com/products/ng/release-history.atom"
-            },
-            {
-              "name": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-29-0905-02",
-          "title": "NY円、162円70～80銭に下落　リスク回避でドル買い",
-          "summary": "28日のニューヨーク外国為替市場で、円相場は午後5時時点で1ドル＝162円70～80銭となりました。連休前の24日の同時刻に比べ、75銭の円安・ドル高です。米国のキューバへの軍事攻撃や対中半導体輸出規制法案を巡り、リスク回避のドル買いが進みました。\n\nユーロは1ユーロ＝173円57～67銭でした。年末の薄商いのなか、国際情勢や日米の金融政策の動向が引き続き注目されます。",
-          "publishedAt": "2026-12-29T07:33:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15448764.html"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122900232&g=int"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/American_dollar_in_stacks_Tokyo_area_-_Jan_2020.jpeg",
-          "imageCredit": {
-            "author": "Nesnad",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_dollar_in_stacks_Tokyo_area_-_Jan_2020.jpeg",
-            "caption": "資料写真：米ドル紙幣（2020年1月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-0905-03",
-          "title": "千葉市の住宅で子ども2人を含む4人死亡　県警が経緯を捜査",
-          "summary": "28日夜、千葉市中央区の住宅で、子ども2人を含む男女4人が死亡しているのが見つかりました。親族から連絡が取れないとの相談を受け、消防隊員らが住宅内で4人を発見しました。千葉県警によると、4人はこの住宅に住む家族とみられます。警察は身元や死亡に至った経緯を詳しく調べています。",
-          "publishedAt": "2026-12-29T06:11:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15448743.html"
-            },
-            {
-              "name": "千葉日報",
-              "url": "https://www.47news.jp/15448578.html"
-            }
-          ]
         }
       ]
     },
