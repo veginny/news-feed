@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T23:01:44+09:00",
+  "updatedAt": "2027-01-02T00:03:49+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,45 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0003",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T00:03:49+09:00",
+      "markets": "",
+      "highlight": "仏ミシュラン、情報システムの一部でサイバーセキュリティー事案　一部サービス中断の可能性",
+      "articles": [
+        {
+          "id": "2027-01-02-0003-01",
+          "title": "仏ミシュラン、情報システムの一部でサイバーセキュリティー事案　一部サービス中断の可能性",
+          "summary": "フランスのタイヤ大手ミシュランは1日、情報システムの一部が影響を受けるサイバーセキュリティー事案が発生したと明らかにしました。同社は影響を受けたシステムの隔離と防御措置を進めています。これらの措置によって、一部のサービスが中断する可能性があるとしています。\n\n同社は顧客への影響を抑えながら、通常業務の段階的な復旧を目指しています。事案の原因やデータ流出の有無、復旧時期については現時点で明らかにされていません。",
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/839.htm"
+            },
+            {
+              "name": "MarketScreener",
+              "url": "https://ae.marketscreener.com/news/michelin-says-it-is-currently-facing-a-cybersecurity-incident-affecting-part-of-its-information-syst-ce7959d9df89fe24"
+            }
+          ],
+          "publishedAt": "2027-01-01T23:23:00+09:00",
+          "topics": [
+            "tech",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Si%C3%A8ge_de_Michelin_%C3%A0_Clermont-Ferrand_-_Panoramique.jpg",
+          "imageCredit": {
+            "author": "Cyril5C",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_de_Michelin_%C3%A0_Clermont-Ferrand_-_Panoramique.jpg",
+            "caption": "資料写真：クレルモンフェランにあるミシュラン本社（2024年7月23日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-2301",
       "edition": "update",
@@ -8429,102 +8468,6 @@
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Pools_Head_Office_20210503_125649.jpg",
             "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
             "caption": "資料写真：Singapore Pools本社（2021年、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-2302",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T23:02:22+09:00",
-      "markets": "",
-      "highlight": "リバティ・グローバル、ベルギー通信網の合弁会社株56.8％を7億1100万ユーロで売却へ",
-      "articles": [
-        {
-          "id": "2026-12-29-2302-01",
-          "title": "リバティ・グローバル、ベルギー通信網の合弁会社株56.8％を7億1100万ユーロで売却へ",
-          "summary": "通信大手リバティ・グローバルは29日、ベルギーのフランドル地方で通信網を運営する合弁会社Wyreの株式56.8％をフランスの投資会社アルディアンに売却することで合意したと発表しました。売却額は7億1100万ユーロで、傘下のテレネットが保有する33.4％とリバティ・グローバルの23.4％が対象です。取引は2027年半ばの完了を予定し、完了後はアルディアンが過半数を保有する見通しです。\n\n売却で得る資金は両社の債務削減に充てます。リバティ・グローバルはオランダとベルギーの通信事業を統合したZiggo Groupを2027年第2四半期に分離・上場させる計画です。",
-          "publishedAt": "2026-12-29T20:54:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Liberty Global（公式発表）",
-              "url": "https://www.libertyglobal.com/liberty-global-sale-stake-wyre/"
-            },
-            {
-              "name": "Dealroom",
-              "url": "https://dealroom.co/news/185409-ardian-buys-majority-of-belgium-s-wyre-from-liberty-global-for-711m/"
-            },
-            {
-              "name": "RTTNews",
-              "url": "https://www.rttnews.com/3725847/liberty-global-announces-wyre-stake-sale.aspx?type=bn"
-            }
-          ]
-        },
-        {
-          "id": "2026-12-29-2302-02",
-          "title": "ヨルダン、中国人旅行者向けにWeChat Payを導入　QR決済網と連携",
-          "summary": "ヨルダン中央銀行は29日、中国からの旅行者が国内でWeChat Payを利用できるサービスの開始を発表しました。ヨルダンの決済・清算会社JoPACC、民間銀行のBank al Etihadなどと連携し、同国の即時決済網を活用します。利用者は現地の店舗が表示するQRコードを読み取って支払えるため、事前の現金両替が不要になります。\n\n中央銀行によると、対応する国内QR規格の決済拠点は小売店や飲食店、観光施設など11万4000カ所を超えています。Bank al Etihadは9万カ所を超える拠点で利用できると説明しており、中央銀行は中国からの観光客の誘致や商取引の拡大につなげる考えです。",
-          "publishedAt": "2026-12-29T20:42:00+09:00",
-          "topics": [
-            "tech",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ヨルダン国営通信（Petra）",
-              "url": "https://www.petra.gov.jo/en/news/central-bank-launches-wechat-pay-across-114000-jordanian-points-of-sale"
-            },
-            {
-              "name": "Nabaa Jordan",
-              "url": "https://nabaajordan.com/articles/517962"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/409.htm"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A_%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A.jpg",
-          "imageCredit": {
-            "author": "Central Bank of Jordan",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A8%D9%86%D9%83_%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A_%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86%D9%8A.jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "caption": "資料写真：ヨルダン中央銀行（2021年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-2302-03",
-          "title": "宇山駐ロシア大使、外務次官と会談　北海道新聞記者の即時解放を要求",
-          "summary": "モスクワに着任した宇山秀樹駐ロシア大使は29日、ロシアのルデンコ外務次官と会談し、信任状の写しを提出しました。在ロシア日本大使館によると、ロシア当局に拘束されている北海道新聞の今井裕紀記者について、直ちに解放するよう求めました。宇山氏は日本企業の現地法人を巡る問題やウクライナの和平についても取り上げました。\n\n両国は懸案について意思疎通を続けることで一致しました。一方、ロシア外務省によると、ルデンコ氏は本格的な関係改善には日本側の現在の対ロ政策の転換が必要だと主張しました。",
-          "publishedAt": "2026-12-29T20:17:00+09:00",
-          "topics": [
-            "diplomacy",
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2074173"
-            },
-            {
-              "name": "時事通信",
-              "url": "https://www.jiji.com/jc/article?k=2026122900745&g=int"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Moscow%2C_Grokholsky_27%2C_Embassy_of_Japan_%2830288184353%29.jpg",
-          "imageCredit": {
-            "author": "Gennady Grachev",
-            "license": "CC BY 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow,_Grokholsky_27,_Embassy_of_Japan_(30288184353).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "caption": "資料写真：在ロシア日本国大使館（2016年、改変なし）"
           }
         }
       ]
