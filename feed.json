@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:45:12+09:00",
+  "updatedAt": "2027-01-02T01:01:52+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,124 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0101",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T01:01:52+09:00",
+      "markets": "",
+      "highlight": "暗号資産のクロスチェーンサービスRelay、障害後の段階的復旧を開始　バイナンスも一部経路停止",
+      "articles": [
+        {
+          "id": "2027-01-02-0101-01",
+          "title": "暗号資産のクロスチェーンサービスRelay、障害後の段階的復旧を開始　バイナンスも一部経路停止",
+          "summary": "暗号資産を異なるブロックチェーン間で移動・交換するサービスRelayは、日本時間2日午前0時28分、セキュリティー事案に伴うサービス停止から段階的な復旧を進めていると発表しました。すべてのチェーンで取引が再開したわけではなく、従来の入金用アドレスには送金しないよう呼びかけています。\n\n暗号資産取引所バイナンスのウォレットも、1日にRelayを経由するサービスを停止しました。バイナンスによると流出した資金はRelayの管理下にあったもので、同ウォレットのクロスチェーン機能を利用した顧客の資産被害は確認されていません。復旧が全体に及ぶ時期はまだ公表されていません。",
+          "sources": [
+            {
+              "name": "Relay公式稼働状況",
+              "url": "https://status.relay.link/incidents/01MB841C0G61KF82DE936YAMB6"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/finance/binance-wallet-suspends-crypto-relay-services-after-security-incident-2027-01-01/"
+            }
+          ],
+          "publishedAt": "2027-01-02T00:28:00+09:00",
+          "topics": [
+            "crypto",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_%2852492500467%29.jpg",
+          "imageCredit": {
+            "author": "Nuno Patricio / Web Summit",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_-_Partner_photography_PAV_1_WebSummit_Lisbon_2022_(52492500467).jpg",
+            "caption": "資料写真：リスボンのWeb Summitでのバイナンスの展示（2022年11月2日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-0101-02",
+          "title": "Qodo、AIコードレビューの新モード「Ultra」を試験公開　重大な不具合の検出率約84%と発表",
+          "summary": "AIコードレビューサービスのQodoは1日（日本時間2日）、複数の専門AIがプログラムの変更を独立に検証する新モード「Ultra」を研究プレビューとして公開しました。同社の試験では、36のオープンソースリポジトリにおける168件の変更を対象としたValidation Benchで重大な不具合の83.99%を検出し、指摘の82.93%が有効と評価されました。1件のレビューにかかった費用は約7.50ドルでした。\n\n競合のGreptileが公開した同じベンチマークでは、同社のv6 Apexの検出率は83.3%、従来のQodoの自動モードは27.0%でした。今回のUltraの結果はQodo自身の測定によるもので、実際の導入環境での性能を保証するものではありません。試験公開中は管理者が機能を有効にする必要があります。",
+          "sources": [
+            {
+              "name": "Qodo公式発表",
+              "url": "https://www.qodo.ai/blog/introducing-qodo-ultra-for-the-changes-that-matter-most/"
+            },
+            {
+              "name": "Greptile公式ベンチマーク",
+              "url": "https://www.greptile.com/benchmarks"
+            }
+          ],
+          "publishedAt": "2027-01-02T00:28:15+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2027-01-02-0101-03",
+          "title": "カシミールの大雪・雪崩、グレズとトゥライルで死者72人、10人不明　120人が避難",
+          "summary": "インド側カシミールのグレズとトゥライルで相次いだ雪崩について、地元警察は1日夜、72人の遺体を収容し、10人が行方不明だと明らかにしました。この日、120人の住民を安全な場所へ避難させました。救助隊は悪天候のため、1日の捜索を打ち切りました。\n\n雪崩が発生した山間部では通信や道路が途絶えていた村があり、被害状況の把握が進んでいます。ジャム・カシミール連邦直轄領のアブドラ首相は、負傷者の搬送と救助を優先し、通信の復旧などを進める方針を示しました。",
+          "sources": [
+            {
+              "name": "インディアン・エクスプレス",
+              "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-live-updates-deaths-omar-abdullah-mehbooba-mufti-11028170/"
+            },
+            {
+              "name": "News9",
+              "url": "https://www.news9live.com/india/breaking-news-live-updates-todays-news-headlines-january-1-2027-3038566/amp"
+            }
+          ],
+          "publishedAt": "2027-01-01T23:52:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gurez_Valley_01.jpg",
+          "imageCredit": {
+            "author": "Journo Mohsin",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_01.jpg",
+            "caption": "資料写真：インド側カシミールのグレズ渓谷の住宅（2022年8月14日撮影、改変なし）。今回の被災現場ではありません。"
+          },
+          "storyId": "kashmir-gurez-avalanches-2026"
+        },
+        {
+          "id": "2027-01-02-0101-04",
+          "title": "ガザでイスラエル軍の攻撃による死者増加　停戦下で子どもも犠牲に",
+          "summary": "パレスチナの保健当局は1日、ガザ地区でイスラエル軍の攻撃によって死亡した人の集計を引き上げました。犠牲者には子どもや医療関係者も含まれるとしています。イスラエル軍はタイムズ・オブ・イスラエル紙に対し、ハマスの戦闘員などを対象に攻撃したと説明し、詳細は後日明らかにするとしています。\n\nガザ地区では2025年10月に停戦が発効しましたが、イゼンコット首相が昨年12月に就任して以降も攻撃が続いています。米国が主導する和平枠組みでは、ハマスの武装解除とガザの復興に向けた協議が続いています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/israeli-strikes-kill-nine-gaza-palestinian-health-officials-say-2027-01-01/"
+            },
+            {
+              "name": "タイムズ・オブ・イスラエル",
+              "url": "https://www.timesofisrael.com/15-palestinians-said-killed-by-idf-strikes-in-gaza-including-at-least-two-children/"
+            }
+          ],
+          "publishedAt": "2027-01-01T22:53:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Destroyed_infrastructure_in_the_Gaza_Strip.jpg",
+          "imageCredit": {
+            "author": "Yousef Alnono",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Destroyed_infrastructure_in_the_Gaza_Strip.jpg",
+            "caption": "資料写真：ガザ西部の病院前の破壊された道路（2026年1月1日撮影、改変なし）。今回の攻撃現場ではありません。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0045",
       "edition": "update",
@@ -3312,7 +3430,8 @@
           ],
           "importance": 2,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/4/1200x/img_94430e62204f0728325dbe97036fc89a74196.jpg",
-          "id": "2026-12-31-2250-02"
+          "id": "2026-12-31-2250-02",
+          "storyId": "kashmir-gurez-avalanches-2026"
         },
         {
           "title": "日鉄ソリューションズ、採用情報の登録者1560人分が漏えい　委託先に不正アクセス",
@@ -3503,7 +3622,8 @@
           ],
           "importance": 3,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/7/8/1200x/img_78a60024f8597267124581e4e245d03777279.jpg",
-          "id": "2026-12-31-2045-01"
+          "id": "2026-12-31-2045-01",
+          "storyId": "kashmir-gurez-avalanches-2026"
         },
         {
           "title": "イラン外相「戦争への準備は整っている」　米の攻撃再開検討の報道受け警告",
@@ -8552,6 +8672,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "kashmir-gurez-avalanches-2026",
+      "title": "カシミールの大雪と雪崩、救助・避難の行方",
+      "summary": "インド側カシミールでは記録的な大雪によって山間部の村が孤立し、相次いで雪崩の被害が判明しています。1月1日夜、グレズとトゥライルでは死者72人、行方不明10人が確認され、同日に120人が避難しました。悪天候で捜索が中断する中、当局は救助、負傷者搬送、通信復旧を進めています。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gurez_Valley_01.jpg",
+      "imageCredit": {
+        "author": "Journo Mohsin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_01.jpg",
+        "caption": "資料写真：インド側カシミールのグレズ渓谷の住宅（2022年8月14日撮影、改変なし）。今回の被災現場ではありません。"
+      },
+      "updatedAt": "2027-01-01T23:52:00+09:00",
+      "articleCount": 3
+    },
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
