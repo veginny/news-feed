@@ -1,7 +1,540 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T17:15:11+09:00",
+  "updatedAt": "2027-01-01T13:31:03+09:00",
   "explainers": [
+    {
+      "id": "2027-01-01-roblox-kids-safety",
+      "title": "解説：番外編 Roblox 子どもの安全が問われた一年",
+      "lead": "世界で1億人以上が毎日遊ぶゲームの場「Roblox（ロブロックス）」。2026年は年齢確認の義務化で伸びが鈍り、年末には米連邦取引委員会（FTC）に訴えられました。何が問題とされ、会社はどう反論し、日本ではどうなっているのかを図で整理した番外編です。",
+      "category": "tech",
+      "topics": [
+        "tech",
+        "software",
+        "us"
+      ],
+      "publishedAt": "2027-01-01T13:30:00+09:00",
+      "readingMinutes": 11,
+      "coverImage": {
+        "url": "https://media.loom-app.com/loom/2026/12/08/72bb43d3-2b70-4a9a-bfeb-6962919d8f24/original.jpg?w=1200&h=630",
+        "credit": "ビジネスインサイダー ジャパン",
+        "sourceUrl": "https://www.businessinsider.jp/article/2612-roblox-japan-safety/"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "要点"
+        },
+        {
+          "type": "keyPoints",
+          "items": [
+            "何が起きたか: 米国の連邦取引委員会（FTC）と2州が12月22日、子ども向けの安全をうたいながら子どもを性的な被害の危険にさらしたとして、ゲームの場「Roblox（ロブロックス）」と最高経営責任者（CEO）個人を訴えました。会社は「誤った主張」だと反論しています。",
+            "和解も相次ぐ: 12月にはテキサス州と7500万ドル、アイオワ州と2000万ドルで和解しました。4月にはネバダなど3州と計3580万ドルで和解しています。",
+            "業績への影響: 2026年1月から、チャットを使うには顔の画像などによる年齢確認が必要になりました。利用の伸びが鈍り、7〜9月期の1日の利用者数（DAU）は1億3800万人と前年より9%減りました。",
+            "子ども向けの作り直し: 6月から、5〜8歳向けの「Roblox Kids」、9〜15歳向けの「Roblox Select」という年齢別のアカウントを始めました。",
+            "日本では伸びている: 日本のDAUは前年より33%増えました。世界の動きとは逆で、日本でも保護者の理解と安全対策が問われます。"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "背景：Robloxとはどんな場所か"
+        },
+        {
+          "type": "paragraph",
+          "text": "Roblox（ロブロックス）は、米国のRoblox社が運営するオンラインのゲームの場です。一つのゲームではなく、利用者や企業が作った数多くのゲームを、同じアプリの中で遊べるのが特徴です。FTCの訴状は、Robloxを「数百万のゲームがある無料のソーシャルゲームのサービス」と説明し、会社が5歳の子どもにも向けた「仮想の遊び場」と宣伝してきたとしています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "遊ぶのは無料です。お金が動くのは、アプリの中の通貨「Robux（ロバックス）」を買うときです。利用者はRobuxでアバターの服やゲームの中の道具を買い、ゲームの作り手はRobuxを現金に替えて受け取れます。11月の会社の説明では、2026年に入ってからの作り手への支払いは12億ドルに達しています（gamebiz）。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-roblox-kids-safety-flow.png?v=07de77b43d",
+          "caption": "図1　Robloxの遊びとお金の流れ（Robloxの決算資料、FTCの発表、gamebizの報道をもとに作成）"
+        },
+        {
+          "type": "paragraph",
+          "text": "Robloxの成績を見るときに大事なのが「ブッキング」という数字です。これは、その期間に利用者がRobuxなどに払ったお金の合計です。会計上の売上は、買ったアイテムが使われる期間に合わせて約27か月に分けて計上されるため、売上とブッキングは違う動きをします。2026年の決算で、売上は伸びているのにブッキングは減っている、ということが起きるのはこのためです。"
+        },
+        {
+          "type": "paragraph",
+          "text": "2025年のRobloxは記録ずくめの年でした。10代の作り手が作った農園ゲーム「Grow a Garden」は、6月に同時に遊ぶ人が2130万人に達しました。8月にはRoblox全体の同時接続が4740万人に達したと、調査会社Offpathの数字をもとに報じられています（ポケットゲーマー・ビズ）。2025年10〜12月期のDAUは1億4400万人で前年から69%増え、2025年の年間のブッキングは67億9000万ドルと55%増えました（Robloxの決算資料）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ただ、利用者が増えるのと同じころ、子どもの安全をめぐる批判も強まっていました。大人が子どもに近づき、信頼を得たあとに別のアプリへ誘い出すといった被害が報じられ、2025年には米国の州が相次いでRobloxを訴え始めました。2026年は、この安全の問題が、会社の業績と法廷の両方で中心になった一年でした。"
+        },
+        {
+          "type": "heading",
+          "text": "経緯：年齢確認の義務化から提訴まで"
+        },
+        {
+          "type": "paragraph",
+          "text": "流れを変えたのは年齢確認です。Robloxは2025年11月、チャットを使うすべての利用者に年齢確認を求めると発表しました。12月初めにオーストラリア、ニュージーランド、オランダで先に始め、2026年1月7日に世界に広げました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "確認の方法は、スマートフォンのカメラで顔を写し、AIが年齢を推定するものです（業者はPersona）。Robloxによると、画像や動画は処理のあとすぐに削除され、18歳未満での推定の誤差は平均1.4歳です。年齢がわかると、近い年齢の人どうししかチャットできなくなり、16歳未満の子どもと大人のやりとりが制限されます。確認をしない人は、チャットが使えません。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-roblox-kids-safety-timeline.png?v=4a18231c6c",
+          "caption": "図2　Robloxをめぐる主な動き（Robloxの発表、FTC、各州の発表、各社の報道から）"
+        },
+        {
+          "type": "paragraph",
+          "text": "この変更は、利用の伸びにすぐ表れました。Robloxは4月30日の決算発表で、2026年のブッキングの見通しを、当初の82億8000万〜85億5000万ドルから73億3000万〜76億ドルに引き下げました（クオーツ）。会社は決算資料で、年齢確認の導入による「予想以上の逆風」を理由に挙げています。確認をしていない人はチャットが制限され、確認をした人も話せる相手が減り、新しい利用者も集まりにくくなったという説明です。翌5月1日、株価は取引開始前に約22%下がりました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "ロシアが2025年12月3日にRobloxを遮断したことも、利用者数を押し下げました。ロシアは、子どもに有害な内容があるなどとして遮断しましたが、年齢別の仕組みを入れたことなどを理由に、2026年6月に遮断を解いたと報じられています（ポケットゲーマー・ビズ）。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-roblox-kids-safety-dau.png?v=649c7aea2d",
+          "caption": "図3　Robloxの1日の利用者数（DAU、各四半期の平均。Robloxの決算資料）"
+        },
+        {
+          "type": "paragraph",
+          "text": "数字を並べると、DAUは2025年10〜12月期の1億4400万人から、2026年1〜3月期に1億3200万人、4〜6月期に1億2300万人へと減りました。7〜9月期は1億3800万人に戻りましたが、前年の同じ時期と比べると9%少なく、遊ばれた時間は約340億時間で15%減りました。ブッキングは16億9700万ドルで12%減っています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "会社は、前年が「並外れた成長」だったため比べると減って見えると説明しています。2年前と比べれば、DAUは55%多く、ブッキングは50%以上多いとしています。10〜12月期についても、ブッキングは前年より10〜15%少ない18億9000万〜20億ドルを見込んでいます。"
+        },
+        {
+          "type": "heading",
+          "text": "仕組み：年齢で分かれる3つの入口"
+        },
+        {
+          "type": "paragraph",
+          "text": "年齢確認と並んで、Robloxは子ども向けの作り直しを進めました。4月13日にバズッキCEOが発表し、6月から世界で始めたのが、年齢別の2種類のアカウントです。"
+        },
+        {
+          "type": "paragraph",
+          "text": "5〜8歳向けの「Roblox Kids」では、評価が「Minimal」か「Mild」で、会社の3段階の選考を通ったゲームだけが遊べ、会話の機能は最初からすべてオフになっています。9〜15歳向けの「Roblox Select」では、「Moderate」までの評価で選考を通ったゲームが遊べます。自由に絵を描けるゲームや、ただ集まって話すためのゲームなどは、初めから対象外です。16歳になると通常のアカウントに移ります。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-roblox-kids-safety-tiers.png?v=b1abc12969",
+          "caption": "図4　年齢で分かれるRobloxのアカウント（Robloxの発表から。年齢や機能は地域によって違う）"
+        },
+        {
+          "type": "image",
+          "url": "https://media.loom-app.com/loom/2026/12/08/72bb43d3-2b70-4a9a-bfeb-6962919d8f24/original.jpg?w=1200&h=630",
+          "caption": "11月に東京で開かれたRobloxのイベントで示された、年齢で分かれる3種類のアカウント（5〜8歳、9〜15歳、16歳以上）",
+          "credit": "ビジネスインサイダー ジャパン",
+          "sourceUrl": "https://www.businessinsider.jp/article/2612-roblox-japan-safety/"
+        },
+        {
+          "type": "paragraph",
+          "text": "保護者は15歳までの子どもについて、特定のゲームを遊べなくしたり、チャットの設定を管理したり、本来の区分では遊べないゲームを個別に認めたりできます。KidsやSelectで遊べるゲームの作り手には、本人確認や2段階認証、有料の会員であることが求められます。"
+        },
+        {
+          "type": "paragraph",
+          "text": "年齢確認はどこまで広がったのでしょうか。Robloxによると、9月末の時点で世界のDAUの64%が年齢確認を済ませ、13〜17歳では80%を超えました。国別では、オーストラリアが80%、米国と英国が75%です。確認を済ませた人の内訳は、13歳未満が34%、13〜17歳が37%、18歳以上が29%でした。ただし会社は、これは推計で、利用者全体を表していない可能性があると断っています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "一方で、会話は以前の水準に戻っていません。Robloxは7月の決算資料で、会話を「年齢確認の前の水準より上に」戻すには「まだやることがある」と認めています。安全と、友だちと話しながら遊ぶ楽しさをどう両立させるかは、まだ答えが出ていません。"
+        },
+        {
+          "type": "heading",
+          "text": "立場：当局、州、会社、そして日本"
+        },
+        {
+          "type": "paragraph",
+          "text": "FTC: FTCは12月22日、ペンシルベニア州の司法長官、ユタ州の消費者保護部局と一緒に、RobloxとCEOのデービッド・バズッキ氏をユタ州の連邦地裁に訴えたと発表しました。発表によると、Robloxは2024年11月まで、どの年齢の利用者も初期設定のままで大人を含む誰とでもチャットできる状態にしていました。すべての文字チャットにフィルターをかけていると説明しながら、実際には多くの場所でフィルターがなく、音声チャットにもフィルターがないとしています。13歳未満の子どもの情報を保護者の同意なく集めたとして、子どものオンライン上のプライバシーを守る法律（COPPA）に違反したとも主張しています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "訴状は、大人がゲームを一緒に遊んで子どもの信頼を得たあと、個別のチャットに移り、連絡先を聞き出すという典型的な手口を挙げています。2026年2月に、Robloxでやりとりしていた未成年者への誘拐などの罪で、39歳の男が起訴された事件も例に挙げています。FTCのファーガソン委員長は、Robloxは保護者が見守る仕組みがないことを「何年も前から知っていた」と述べました。いずれも訴えの中の主張で、判断は裁判所が下します。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-roblox-kids-safety-ftc.png?v=fab7bd896c",
+          "caption": "図5　FTCの主張とRobloxの反論（FTCの発表、テッククランチ、GamesBeatの報道から）"
+        },
+        {
+          "type": "paragraph",
+          "text": "Roblox: 会社は「誤った主張」に同意しないとして争う姿勢です。FTCが認めた子どものプライバシーの認証を長年受けていること、チャットの前に年齢確認を求めた業界で最初期の会社であることを挙げています（テッククランチ）。バズッキ氏はXへの投稿で、危険の高い機能の前に年齢確認を求めることと、大人と子どものやりとりを制限することを、業界共通の基準にするよう呼びかけました。"
+        },
+        {
+          "type": "quote",
+          "text": "一つのプラットフォームを制限しても、子どもは安全にならない",
+          "cite": "デービッド・バズッキCEO（Xへの投稿、GamesBeatより）"
+        },
+        {
+          "type": "paragraph",
+          "text": "バズッキ氏は、ロシアでRobloxが遮断されたあと、競合するゲームの利用がほぼ倍になったとも主張しています。厳しくしすぎると、子どもは守りの弱い場へ移るという考えです。ただ、ロシアはその後、遮断を解いたと報じられています。これらの数字はバズッキ氏の説明で、第三者が確かめたものではありません。"
+        },
+        {
+          "type": "paragraph",
+          "text": "州: 州の動きも続いています。テッククランチによると、ルイジアナ州が2025年8月、テキサス州が11月に訴えました。テキサス州のパクストン司法長官は12月23日、Robloxが7500万ドルを払う和解を発表しました。年齢確認の強化、大人と子どもの連絡の制限、13歳未満の利用時間の上限を初期設定にすること、危険なやりとりを保護者に知らせること、第三者による監査などが条件です。アイオワ州とは12月30日に2000万ドルで和解し、うち1000万ドルは消費者への払い戻し、500万ドルはネット上の子どもへの犯罪を捜査する州の部隊に充てられると報じられています（KCRG）。4月にはネバダ州が1250万ドル、アラバマ州が1220万ドル、ウェストバージニア州が1110万ドルで和解しました（クレームズ・ジャーナル）。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-roblox-kids-safety-settle.png?v=ea524a7e7d",
+          "caption": "図6　Robloxが州と結んだ主な和解の金額（各州の発表と報道から）"
+        },
+        {
+          "type": "paragraph",
+          "text": "なお、FTCと一緒に訴えた州について、FTCの発表はペンシルベニア州とユタ州の2州としていますが、米国の地方局スペクトラム・ニュースは12月28日、「FTCと13州」が訴えたと報じています。この記事ではFTCの発表に従いました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "日本: 世界の動きとは逆に、日本では利用が伸びています。11月に東京で開かれたRobloxのイベントでは、7〜9月期の日本のDAUが前年より33%、遊ばれた時間が22%増えたと説明されました。日本の利用者1人あたりの支払いは他国の3〜4倍とされています（gamebiz）。ビジネスインサイダー ジャパンは約4倍と伝えています。タカラトミーが「BEYBLADE X」の商品でRobloxと連携するなど、日本の企業の参加も広がっています。同誌は、子どもの安全対策の実効性は引き続き問われていると指摘しています。"
+        },
+        {
+          "type": "image",
+          "url": "https://i3.gamebiz.jp/media/59c757be-fe88-4c09-9f41-ced9109215b4.jpg",
+          "caption": "「Roblox Creator Series Tokyo 2026」（11月13日、東京・虎ノ門）の登壇者",
+          "credit": "gamebiz",
+          "sourceUrl": "https://gamebiz.jp/news/435725"
+        },
+        {
+          "type": "heading",
+          "text": "見通し：裁判と利用者の戻りが焦点"
+        },
+        {
+          "type": "paragraph",
+          "text": "これからの最大の焦点は、FTCの訴えの行方です。会社だけでなくCEO個人も被告になっており、裁判所が子ども向けの作りや宣伝のしかたにどこまで踏み込むかが注目されます。州との和解では、第三者の監査で約束が守られているかを確かめることになっており、その結果も問われます。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-roblox-kids-safety-outlook.png?v=fcd669fd20",
+          "caption": "図7　これからの注目点"
+        },
+        {
+          "type": "paragraph",
+          "text": "業績の面では、年明けに発表される10〜12月期の決算が次の節目です。会社はブッキングが前年より10〜15%減ると見込んでいます。年齢確認を済ませた人が増え、友だちとの会話が戻るかどうかが、利用の回復を左右しそうです。18歳以上の利用者は、米国では年齢確認を済ませた人の37%を占め、18歳未満より50%以上多くお金を使うと会社は説明しており、大人の利用者を増やすことも課題になっています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "子どもの安全の問題は、Robloxだけのものではありません。オーストラリアでは16歳未満のSNSの利用を制限する動きが進み、ほかの国でも子どものネットの使い方を見直す議論が続いています。年齢確認を先に取り入れたRobloxの経験は、ほかのゲームやSNSがどこまで子どもを守るべきかを考える材料にもなりそうです。"
+        },
+        {
+          "type": "paragraph",
+          "text": "日本で遊ぶ子どもの保護者にとっては、年齢確認や年齢別のアカウント、保護者向けの設定が実際にどう働くかを知っておくことが大切になります。利用が伸びる日本で、安全への信頼を築けるかが、Robloxの次の成長の前提になりそうです。"
+        },
+        {
+          "type": "paragraph",
+          "text": "この記事は、ニュースの特集とは別に、いま話題のサービスを取り上げる番外編です。利用者数や年齢確認の割合は会社の発表、訴えの内容はFTCや州の主張で、編集部では確かめていません。金額は米ドルです。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "米連邦取引委員会（FTC）：FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation…（2026年12月22日）",
+          "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
+        },
+        {
+          "name": "テッククランチ（TechCrunch）：FTC sues Roblox for allegedly deceiving parents about child safety（2026年12月22日）",
+          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/"
+        },
+        {
+          "name": "GamesBeat：Roblox CEO's reply to FTC child safety lawsuit（2026年12月22日）",
+          "url": "https://gamesbeat.com/roblox-ceos-reply-to-ftc-child-safety-lawsuit-dont-push-kids-off-the-safest-platforms/"
+        },
+        {
+          "name": "テキサス州司法長官：Attorney General Paxton Secures $75 Million Settlement with Roblox（2026年12月23日）",
+          "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation"
+        },
+        {
+          "name": "テッククランチ（TechCrunch）：Roblox to pay $75M to settle Texas child safety lawsuit（2026年12月24日）",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+        },
+        {
+          "name": "KCRG：Iowa reaches $20 million settlement with Roblox（2026年12月30日）",
+          "url": "https://kcrg.com/2026/12/30/iowa-reaches-20-million-settlement-with-roblox"
+        },
+        {
+          "name": "クレームズ・ジャーナル（Claims Journal）：Roblox Settles With States for $35.8 Million Over Child Safety（2026年4月22日）",
+          "url": "https://amp.claimsjournal.com/news/national/2026/04/22/337051.htm"
+        },
+        {
+          "name": "スペクトラム・ニュース：FTC, 13 states sue Roblox over child safety（2026年12月28日）",
+          "url": "https://spectrumlocalnews.com/nc/charlotte/news/2026/12/28/roblox-lawsuit"
+        },
+        {
+          "name": "Roblox：2026年7〜9月期の決算（SEC提出の8-K、2026年10月29日）",
+          "url": "https://s27.q4cdn.com/984876518/files/doc_downloads/2026/11/RBLX-Q3-2026-8-K.pdf"
+        },
+        {
+          "name": "Roblox：2026年4〜6月期の株主への手紙（2026年7月30日）",
+          "url": "https://s27.q4cdn.com/984876518/files/doc_financials/2026/q2/Roblox-Q2-2026-Earnings-Shareholder-Letter.pdf"
+        },
+        {
+          "name": "Roblox：2026年1〜3月期の株主への手紙（2026年4月30日）",
+          "url": "https://s27.q4cdn.com/984876518/files/doc_financials/2026/q1/Q1-2026-Earnings-Shareholder-Letter.pdf"
+        },
+        {
+          "name": "Roblox：2025年10〜12月期の株主への手紙（2026年2月）",
+          "url": "https://s27.q4cdn.com/984876518/files/doc_financials/2025/q4/Q4-2025-Shareholder-Letter.pdf"
+        },
+        {
+          "name": "クオーツ（Quartz）：Roblox cuts full-year forecast as age verification slows user growth（2026年5月1日）",
+          "url": "https://qz.com/roblox-full-year-forecast-cut-age-verification-user-growth-050126"
+        },
+        {
+          "name": "Roblox：Age Checks Required to Chat（2026年1月）",
+          "url": "https://about.roblox.com/newsroom/2026/01/roblox-age-checks-required-to-chat"
+        },
+        {
+          "name": "Roblox：Introducing Roblox Kids and Select Accounts（2026年4月13日）",
+          "url": "https://about.roblox.com/newsroom/2026/04/introducing-roblox-kids-and-select-accounts"
+        },
+        {
+          "name": "ポケットゲーマー・ビズ（PocketGamer.biz）：Roblox's peak concurrent user count hits record 47.4m（2025年8月27日）",
+          "url": "https://www.pocketgamer.biz/robloxs-peak-concurrent-user-count-hits-record-474m-as-steal-a-brainrot-and-grow-a-garden-compete"
+        },
+        {
+          "name": "ポケットゲーマー・ビズ（PocketGamer.biz）：Russia lifts ban on Roblox（2026年6月11日）",
+          "url": "https://www.pocketgamer.biz/russia-lifts-ban-on-roblox/"
+        },
+        {
+          "name": "ビジネスインサイダー ジャパン：日本で成長続くロブロックス。タカラトミーとの連携拡大も「子どもの安全対策」は引き続き課題（2026年12月10日）",
+          "url": "https://www.businessinsider.jp/article/2612-roblox-japan-safety/"
+        },
+        {
+          "name": "gamebiz：ロブロックス、日本は「1ユーザーあたり収益が他国の3~4倍」の重要市場 DAU33%増の現状と成長戦略（2026年11月19日）",
+          "url": "https://gamebiz.jp/news/435725"
+        }
+      ],
+      "pages": [
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/01.png?v=c972e0ba41",
+          "width": 1080,
+          "height": 2340,
+          "alt": "ゲームの遊び場「Roblox」 子どもの安全が 問われた一年。世界で1億人以上が毎日遊ぶゲームの場「Roblox（ロブロックス）」。2026年は年齢確認の義務化で伸びが鈍り、年末には米連邦取引委員会（FTC）に訴えられました。何が問題とされ、会社はどう反論し、日本ではどうなっているのかを図で整理した番外編です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/02.png?v=8532e24d27",
+          "width": 1080,
+          "height": 1764,
+          "alt": "目次。01 要点 02 背景：Robloxとはどんな場所か 03 経緯：年齢確認の義務化から提訴まで 04 仕組み：年齢で分かれる3つの入口 05 立場：当局、州、会社、そして日本 06 見通し：裁判と利用者の戻りが焦点 07 出典",
+          "role": "toc",
+          "links": [
+            {
+              "title": "要点",
+              "rect": [
+                60,
+                446,
+                960,
+                134
+              ],
+              "target": 2,
+              "targetY": 0
+            },
+            {
+              "title": "背景：Robloxとはどんな場所か",
+              "rect": [
+                60,
+                580,
+                960,
+                180
+              ],
+              "target": 3,
+              "targetY": 72
+            },
+            {
+              "title": "経緯：年齢確認の義務化から提訴まで",
+              "rect": [
+                60,
+                760,
+                960,
+                180
+              ],
+              "target": 5,
+              "targetY": 779
+            },
+            {
+              "title": "仕組み：年齢で分かれる3つの入口",
+              "rect": [
+                60,
+                940,
+                960,
+                180
+              ],
+              "target": 8,
+              "targetY": 696
+            },
+            {
+              "title": "立場：当局、州、会社、そして日本",
+              "rect": [
+                60,
+                1120,
+                960,
+                180
+              ],
+              "target": 11,
+              "targetY": 613
+            },
+            {
+              "title": "見通し：裁判と利用者の戻りが焦点",
+              "rect": [
+                60,
+                1300,
+                960,
+                180
+              ],
+              "target": 15,
+              "targetY": 1195
+            },
+            {
+              "title": "出典",
+              "rect": [
+                60,
+                1480,
+                960,
+                134
+              ],
+              "target": 19,
+              "targetY": 0
+            }
+          ]
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/03.png?v=d62b9812d1",
+          "width": 1080,
+          "height": 2746,
+          "alt": "要点。1. 何が起きたか: 米国の連邦取引委員会（FTC）と2州が12月22日、子ども向けの安全をうたいながら子どもを性的な被害の危険にさらしたとして、ゲームの場「Roblox（ロブロックス）」と最高経営責任者（CEO）個人を訴えました。会社は「誤った主張」だと反論しています。 2. 和解も相次ぐ: 12月にはテキサス州と7500万ドル、アイオワ州と2000万ドルで和解しました。4月にはネバダなど3州と計3580万ドルで和解しています。 3. 業績への影響: 2026年1月から、チャットを使うには顔の画像などによる年齢確認が必要になりました。利用の伸びが鈍り、7〜9月期の1日の利用者数（DAU）は1億3800万人と前年より9%減りました。 4. 子ども向けの作り直し: 6月から、5〜8歳向けの「Roblox Kids」、9〜15歳向けの「Roblox Select」という年齢別のアカウントを始めました。 5. 日本では伸びている: 日本のDAUは前年より33%増えました。世界の動きとは逆で、日本でも保護者の理解と安全対策が問われます。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/04.png?v=4992b590f3",
+          "width": 1080,
+          "height": 1871,
+          "alt": "背景：Robloxとはどんな場所か\nRoblox（ロブロックス）は、米国のRoblox社が運営するオンラインのゲームの場です。一つのゲームではなく、利用者や企業が作った数多くのゲームを、同じアプリの中で遊べるのが特徴です。FTCの訴状は、Robloxを「数百万のゲームがある無料のソーシャルゲームのサービス」と説明し、会社が5歳の子どもにも向けた「仮想の遊び場」と宣伝してきたとしています。\n遊ぶのは無料です。お金が動くのは、アプリの中の通貨「Robux（ロバックス）」を買うときです。利用者はRobuxでアバターの服やゲームの中の道具を買い、ゲームの作り手はRobuxを現金に替えて受け取れます。11月の会社の説明では、2026年に入ってからの作り手への支払いは12億ドルに達しています（gamebiz）。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/05.png?v=76d7a7f597",
+          "width": 1080,
+          "height": 2820,
+          "alt": "1. 作る 利用者や企業がゲームを作って公開する 2. 遊ぶ 遊ぶのは無料。数百万のゲームがある（FTC） 3. 払う 仮想通貨Robuxでアバターの服や道具を買う。この支払いの合計が「ブッキング」 4. 受け取る 作り手はRobuxを現金に替える。2026年は12億ドル（11月の説明）　図1　Robloxの遊びとお金の流れ（Robloxの決算資料、FTCの発表、gamebizの報道をもとに作成）\nRobloxの成績を見るときに大事なのが「ブッキング」という数字です。これは、その期間に利用者がRobuxなどに払ったお金の合計です。会計上の売上は、買ったアイテムが使われる期間に合わせて約27か月に分けて計上されるため、売上とブッキングは違う動きをします。2026年の決算で、売上は伸びているのにブッキングは減っている、ということが起きるのはこのためです。\n2025年のRobloxは記録ずくめの年でした。10代の作り手が作った農園ゲーム「Grow a Garden」は、6月に同時に遊ぶ人が2130万人に達しました。8月にはRoblox全体の同時接続が4740万人に達したと、調査会社Offpathの数字をもとに報じられています（ポケットゲーマー・ビズ）。2025年10〜12月期のDAUは1億4400万人で前年から69%増え、2025年の年間のブッキングは67億9000万ドルと55%増えました（Robloxの決算資料）。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/06.png?v=e2d5195e3a",
+          "width": 1080,
+          "height": 2412,
+          "alt": "ただ、利用者が増えるのと同じころ、子どもの安全をめぐる批判も強まっていました。大人が子どもに近づき、信頼を得たあとに別のアプリへ誘い出すといった被害が報じられ、2025年には米国の州が相次いでRobloxを訴え始めました。2026年は、この安全の問題が、会社の業績と法廷の両方で中心になった一年でした。\n経緯：年齢確認の義務化から提訴まで\n流れを変えたのは年齢確認です。Robloxは2025年11月、チャットを使うすべての利用者に年齢確認を求めると発表しました。12月初めにオーストラリア、ニュージーランド、オランダで先に始め、2026年1月7日に世界に広げました。\n確認の方法は、スマートフォンのカメラで顔を写し、AIが年齢を推定するものです（業者はPersona）。Robloxによると、画像や動画は処理のあとすぐに削除され、18歳未満での推定の誤差は平均1.4歳です。年齢がわかると、近い年齢の人どうししかチャットできなくなり、16歳未満の子どもと大人のやりとりが制限されます。確認をしない人は、チャットが使えません。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/07.png?v=adf0633cf6",
+          "width": 1080,
+          "height": 2538,
+          "alt": "2025年6月 「Grow a Garden」の同時接続が2130万人 2025年8月 全体の同時接続が4740万人。ルイジアナ州が提訴 2025年11月 テキサス州が提訴。チャットの年齢確認の義務化を発表 2025年12月 ロシアが遮断。豪州などで年齢確認が先行。アイオワ州が提訴 2026年1月7日 世界で、チャットに年齢確認が必要に 2026年4月 3州と計3580万ドルで和解。Kids・Selectを発表 2026年4月30日 通年のブッキングの見通しを引き下げ 2026年6月 Kids・Selectを世界で開始。ロシアが遮断を解除 2026年10月29日 7〜9月期のDAUが前年比9%減 2026年12月22日 FTCと2州がRobloxとCEOを提訴 2026年12月 テキサス州と7500万ドル、アイオワ州と2000万ドルで和解　図2　Robloxをめぐる主な動き（Robloxの発表、FTC、各州の発表、各社の報道から）\nこの変更は、利用の伸びにすぐ表れました。Robloxは4月30日の決算発表で、2026年のブッキングの見通しを、当初の82億8000万〜85億5000万ドルから73億3000万〜76億ドルに引き下げました（クオーツ）。会社は"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/08.png?v=05772a0123",
+          "width": 1080,
+          "height": 2857,
+          "alt": "決算資料で、年齢確認の導入による「予想以上の逆風」を理由に挙げています。確認をしていない人はチャットが制限され、確認をした人も話せる相手が減り、新しい利用者も集まりにくくなったという説明です。翌5月1日、株価は取引開始前に約22%下がりました。\nロシアが2025年12月3日にRobloxを遮断したことも、利用者数を押し下げました。ロシアは、子どもに有害な内容があるなどとして遮断しましたが、年齢別の仕組みを入れたことなどを理由に、2026年6月に遮断を解いたと報じられています（ポケットゲーマー・ビズ）。\n2025年10〜12月 1.44億人億人 2026年1〜3月 1.32億人億人 2026年4〜6月 1.23億人億人 2026年7〜9月（前年比9%減） 1.38億人億人　図3　Robloxの1日の利用者数（DAU、各四半期の平均。Robloxの決算資料）\n数字を並べると、DAUは2025年10〜12月期の1億4400万人から、2026年1〜3月期に1億3200万人、4〜6月期に1億2300万人へと減りました。7〜9月期は1億3800万人に戻りましたが、前年の同じ時期と比べると9%少なく、遊ばれた時間は約340億時間で15%減りました。ブッキングは16億9700万ドルで12%減っています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/09.png?v=1e66492fa0",
+          "width": 1080,
+          "height": 2246,
+          "alt": "会社は、前年が「並外れた成長」だったため比べると減って見えると説明しています。2年前と比べれば、DAUは55%多く、ブッキングは50%以上多いとしています。10〜12月期についても、ブッキングは前年より10〜15%少ない18億9000万〜20億ドルを見込んでいます。\n仕組み：年齢で分かれる3つの入口\n年齢確認と並んで、Robloxは子ども向けの作り直しを進めました。4月13日にバズッキCEOが発表し、6月から世界で始めたのが、年齢別の2種類のアカウントです。\n5〜8歳向けの「Roblox Kids」では、評価が「Minimal」か「Mild」で、会社の3段階の選考を通ったゲームだけが遊べ、会話の機能は最初からすべてオフになっています。9〜15歳向けの「Roblox Select」では、「Moderate」までの評価で選考を通ったゲームが遊べます。自由に絵を描けるゲームや、ただ集まって話すためのゲームなどは、初めから対象外です。16歳になると通常のアカウントに移ります。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/10.png?v=6dc2a5f002",
+          "width": 1080,
+          "height": 2728,
+          "alt": "Roblox Kids（5〜8歳）：評価がMinimalかMildで、選考を通ったゲームだけ、会話の機能は最初からすべてオフ Roblox Select（9〜15歳）：評価がModerateまでで、選考を通ったゲーム、保護者がゲームやチャットの設定を管理できる 通常のアカウント（16歳以上）：16歳未満の子どもと大人のチャットは制限 年齢確認をしていない人：遊べるゲームが限られ、会話はできない　図4　年齢で分かれるRobloxのアカウント（Robloxの発表から。年齢や機能は地域によって違う）\n保護者は15歳までの子どもについて、特定のゲームを遊べなくしたり、チャットの設定を管理したり、本来の区分では遊べないゲームを個別に認めたりできます。KidsやSelectで遊べるゲームの作り手には、本人確認や2段階認証、有料の会員であることが求められます。\n年齢確認はどこまで広がったのでしょうか。Robloxによると、9月末の時点で世界のDAUの64%が年齢確認を済ませ、13〜17歳では80%を超えました。国別では、オーストラリアが80%、米国と英国が75%です。確認を済ませた人の内訳は、13歳未満が34%、13〜17歳が37%、18歳以上が29%でした。ただし会社は、これは推計で、利用者全体を表していない可能性があると断っています。"
+        },
+        {
+          "type": "photo",
+          "url": "https://media.loom-app.com/loom/2026/12/08/72bb43d3-2b70-4a9a-bfeb-6962919d8f24/original.jpg?w=1200&h=630",
+          "caption": "11月に東京で開かれたRobloxのイベントで示された、年齢で分かれる3種類のアカウント（5〜8歳、9〜15歳、16歳以上）",
+          "credit": "ビジネスインサイダー ジャパン",
+          "sourceUrl": "https://www.businessinsider.jp/article/2612-roblox-japan-safety/"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/11.png?v=0f5b276866",
+          "width": 1080,
+          "height": 2579,
+          "alt": "一方で、会話は以前の水準に戻っていません。Robloxは7月の決算資料で、会話を「年齢確認の前の水準より上に」戻すには「まだやることがある」と認めています。安全と、友だちと話しながら遊ぶ楽しさをどう両立させるかは、まだ答えが出ていません。\n立場：当局、州、会社、そして日本\nFTC：FTCは12月22日、ペンシルベニア州の司法長官、ユタ州の消費者保護部局と一緒に、RobloxとCEOのデービッド・バズッキ氏をユタ州の連邦地裁に訴えたと発表しました。発表によると、Robloxは2024年11月まで、どの年齢の利用者も初期設定のままで大人を含む誰とでもチャットできる状態にしていました。すべての文字チャットにフィルターをかけていると説明しながら、実際には多くの場所でフィルターがなく、音声チャットにもフィルターがないとしています。13歳未満の子どもの情報を保護者の同意なく集めたとして、子どものオンライン上のプライバシーを守る法律（COPPA）に違反したとも主張しています。\n訴状は、大人がゲームを一緒に遊んで子どもの信頼を得たあと、個別のチャットに移り、連絡先を聞き出すという典型的な手口を挙げ"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/12.png?v=260fed22fb",
+          "width": 1080,
+          "height": 2477,
+          "alt": "ています。2026年2月に、Robloxでやりとりしていた未成年者への誘拐などの罪で、39歳の男が起訴された事件も例に挙げています。FTCのファーガソン委員長は、Robloxは保護者が見守る仕組みがないことを「何年も前から知っていた」と述べました。いずれも訴えの中の主張で、判断は裁判所が下します。\nFTCと2州の主張：2024年11月まで、初期設定で誰とでもチャットできた、文字チャットの多くの場所にフィルターがない、音声チャットにフィルターがない、13歳未満の情報を保護者の同意なく集めた（COPPA違反） Robloxの反論：「誤った主張」で同意しない、FTCが認めた子どものプライバシーの認証を長年受けている、チャットの前に年齢確認を求めた業界で最初期の会社、一つの場を制限しても子どもは安全にならない（CEO）　図5　FTCの主張とRobloxの反論（FTCの発表、テッククランチ、GamesBeatの報道から）\nRoblox：会社は「誤った主張」に同意しないとして争う姿勢です。FTCが認めた子どものプライバシーの認証を長年受けていること、チャットの前に年齢確認を求めた業界で最初期の会社"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/13.png?v=a76457c0be",
+          "width": 1080,
+          "height": 2589,
+          "alt": "であることを挙げています（テッククランチ）。バズッキ氏はXへの投稿で、危険の高い機能の前に年齢確認を求めることと、大人と子どものやりとりを制限することを、業界共通の基準にするよう呼びかけました。\n一つのプラットフォームを制限しても、子どもは安全にならない　デービッド・バズッキCEO（Xへの投稿、GamesBeatより）\nバズッキ氏は、ロシアでRobloxが遮断されたあと、競合するゲームの利用がほぼ倍になったとも主張しています。厳しくしすぎると、子どもは守りの弱い場へ移るという考えです。ただ、ロシアはその後、遮断を解いたと報じられています。これらの数字はバズッキ氏の説明で、第三者が確かめたものではありません。\n州：州の動きも続いています。テッククランチによると、ルイジアナ州が2025年8月、テキサス州が11月に訴えました。テキサス州のパクストン司法長官は12月23日、Robloxが7500万ドルを払う和解を発表しました。年"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/14.png?v=8f0e89cb57",
+          "width": 1080,
+          "height": 2618,
+          "alt": "齢確認の強化、大人と子どもの連絡の制限、13歳未満の利用時間の上限を初期設定にすること、危険なやりとりを保護者に知らせること、第三者による監査などが条件です。アイオワ州とは12月30日に2000万ドルで和解し、うち1000万ドルは消費者への払い戻し、500万ドルはネット上の子どもへの犯罪を捜査する州の部隊に充てられると報じられています（KCRG）。4月にはネバダ州が1250万ドル、アラバマ州が1220万ドル、ウェストバージニア州が1110万ドルで和解しました（クレームズ・ジャーナル）。\nテキサス州（12月） 7500万ドル万ドル アイオワ州（12月） 2000万ドル万ドル ネバダ州（4月） 1250万ドル万ドル アラバマ州（4月） 1220万ドル万ドル ウェストバージニア州（4月） 1110万ドル万ドル　図6　Robloxが州と結んだ主な和解の金額（各州の発表と報道から）\nなお、FTCと一緒に訴えた州について、FTCの発表はペンシルベニア州とユタ州の2州としていますが、米国の地方局スペクトラム・ニュースは12月28日、「FTCと13州」が訴えたと報じています。この記事ではFTCの発表に従いました。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/15.png?v=cdecb7fdfe",
+          "width": 1080,
+          "height": 2121,
+          "alt": "日本：世界の動きとは逆に、日本では利用が伸びています。11月に東京で開かれたRobloxのイベントでは、7〜9月期の日本のDAUが前年より33%、遊ばれた時間が22%増えたと説明されました。日本の利用者1人あたりの支払いは他国の3〜4倍とされています（gamebiz）。ビジネスインサイダー ジャパンは約4倍と伝えています。タカラトミーが「BEYBLADE X」の商品でRobloxと連携するなど、日本の企業の参加も広がっています。同誌は、子どもの安全対策の実効性は引き続き問われていると指摘しています。\n見通し：裁判と利用者の戻りが焦点\nこれからの最大の焦点は、FTCの訴えの行方です。会社だけでなくCEO個人も被告になっており、裁判所が子ども向けの作りや宣伝のしかたにどこまで踏み込むかが注目されます。州との和解では、第三者の監査で約束が守られているかを確かめることになっており、その結果も問われます。"
+        },
+        {
+          "type": "photo",
+          "url": "https://i3.gamebiz.jp/media/59c757be-fe88-4c09-9f41-ced9109215b4.jpg",
+          "caption": "「Roblox Creator Series Tokyo 2026」（11月13日、東京・虎ノ門）の登壇者",
+          "credit": "gamebiz",
+          "sourceUrl": "https://gamebiz.jp/news/435725"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/16.png?v=fd1bdd5756",
+          "width": 1080,
+          "height": 2602,
+          "alt": "1. 裁判 FTCの訴えを連邦地裁がどう判断するか。CEO個人も被告 2. 和解の約束 第三者の監査で、テキサス州との約束が守られているか 3. 会話の戻り 年齢確認の前の水準まで、友だちとの会話が戻るか 4. 次の決算 10〜12月期のブッキングは前年比10〜15%減の見込み 5. 日本 DAUが33%増えた日本で、安全対策への信頼を築けるか　図7　これからの注目点\n業績の面では、年明けに発表される10〜12月期の決算が次の節目です。会社はブッキングが前年より10〜15%減ると見込んでいます。年齢確認を済ませた人が増え、友だちとの会話が戻るかどうかが、利用の回復を左右しそうです。18歳以上の利用者は、米国では年齢確認を済ませた人の37%を占め、18歳未満より50%以上多くお金を使うと会社は説明しており、大人の利用者を増やすことも課題になっています。\n子どもの安全の問題は、Robloxだけのものではありません。オーストラリアでは16歳未満のSNSの利用を制限する動きが進み、ほかの国でも子どものネットの使い方を見直す"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/17.png?v=9fdf9580e4",
+          "width": 1080,
+          "height": 1420,
+          "alt": "議論が続いています。年齢確認を先に取り入れたRobloxの経験は、ほかのゲームやSNSがどこまで子どもを守るべきかを考える材料にもなりそうです。\n日本で遊ぶ子どもの保護者にとっては、年齢確認や年齢別のアカウント、保護者向けの設定が実際にどう働くかを知っておくことが大切になります。利用が伸びる日本で、安全への信頼を築けるかが、Robloxの次の成長の前提になりそうです。\nこの記事は、ニュースの特集とは別に、いま話題のサービスを取り上げる番外編です。利用者数や年齢確認の割合は会社の発表、訴えの内容はFTCや州の主張で、編集部では確かめていません。金額は米ドルです。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/18.png?v=d4f055957f",
+          "width": 1080,
+          "height": 2242,
+          "alt": "出典。米連邦取引委員会（FTC）：FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation…（2026年12月22日）、テッククランチ（TechCrunch）：FTC sues Roblox for allegedly deceiving parents about child safety（2026年12月22日）、GamesBeat：Roblox CEO's reply to FTC child safety lawsuit（2026年12月22日）、テキサス州司法長官：Attorney General Paxton Secures $75 Million Settlement with Roblox（2026年12月23日）、テッククランチ（TechCrunch）：Roblox to pay $75M to settle Texas child safety lawsuit（2026年12月24日）、KCRG：Iowa reaches $20 million settlement with Roblox（2026年12月30日）、クレームズ・ジャーナル（Claims Journal）：Roblox Settles With States for $35.8 Million Over Child Safety（2026年4月22日）、スペクトラム・ニュース：FTC, 13 states sue Roblox over child safety（2026年12月28日）、Roblox：2026年7〜9月期の決算（SEC提出の8-K、2026年10月29日）、Roblox：2026年4〜6月期の株主への手紙（2026年7月30日）"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-roblox-kids-safety/19.png?v=b90cdd3f37",
+          "width": 1080,
+          "height": 1760,
+          "alt": "Roblox：2026年1〜3月期の株主への手紙（2026年4月30日）、Roblox：2025年10〜12月期の株主への手紙（2026年2月）、クオーツ（Quartz）：Roblox cuts full-year forecast as age verification slows user growth（2026年5月1日）、Roblox：Age Checks Required to Chat（2026年1月）、Roblox：Introducing Roblox Kids and Select Accounts（2026年4月13日）、ポケットゲーマー・ビズ（PocketGamer.biz）：Roblox's peak concurrent user count hits record 47.4m（2025年8月27日）、ポケットゲーマー・ビズ（PocketGamer.biz）：Russia lifts ban on Roblox（2026年6月11日）、ビジネスインサイダー ジャパン：日本で成長続くロブロックス。タカラトミーとの連携拡大も「子どもの安全対策」は引き続き課題（2026年12月10日）、gamebiz：ロブロックス、日本は「1ユーザーあたり収益が他国の3~4倍」の重要市場 DAU33%増の現状と成長戦略（2026年11月19日）"
+        }
+      ],
+      "cardImage": {
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2027-01-01-roblox-kids-safety.jpg?v=6604543dfe",
+        "width": 1080,
+        "height": 1440,
+        "alt": "番外編。ゲームの遊び場Roblox安全が問われた年。年齢確認の義務化と米FTCの提訴。イメージ：年齢で分かれる3つのアカウント"
+      }
+    },
     {
       "id": "2026-12-21-frenzy-friends-app",
       "title": "解説：番外編 急伸するSNS「Frenzy」 友だちだけの場はなぜ受けたのか",
