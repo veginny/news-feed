@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T12:45:12+09:00",
+  "updatedAt": "2027-01-01T13:03:57+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,147 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1303",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T13:03:57+09:00",
+      "markets": "",
+      "highlight": "中国新興自動車大手の2026年納車実績、零跑が100万台超　小鵬は過去最高の45万台",
+      "articles": [
+        {
+          "id": "2027-01-01-1303-01",
+          "title": "中国新興自動車大手の2026年納車実績、零跑が100万台超　小鵬は過去最高の45万台",
+          "summary": "中国の新興自動車メーカーが1日、2026年の納車実績を相次いで発表しました。零跑汽車（リープモーター）は前年比約68%増の100万3337台で、年間100万台の目標を上回りました。12月も11万8848台を納車し、6カ月連続で10万台を超えました。\n\n小鵬汽車（シャオペン）の年間納車は前年比約6%増の45万4897台で過去最高となり、12月単月は61%増の6万252台でした。理想汽車（リ・オート）の年間納車は40万9264台、12月は4万1553台でした。",
+          "publishedAt": "2027-01-01T11:20:00+09:00",
+          "topics": [
+            "mobility",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/695.htm"
+            },
+            {
+              "name": "第一財経",
+              "url": "https://www.yicai.com/news/103516344.html"
+            },
+            {
+              "name": "第一財経（零跑汽車）",
+              "url": "https://www.yicai.com/brief/103516317.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Leapmotor_C10_EV_01_China_2024-03-24.jpg",
+          "imageCredit": {
+            "author": "Navigator84",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leapmotor_C10_EV_01_China_2024-03-24.jpg",
+            "caption": "資料写真：中国安徽省合肥市の零跑汽車C10（2024年3月24日撮影）（改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1303-02",
+          "title": "中国の映画興行収入、2026年は34.2%減の341億元　観客数も減少",
+          "summary": "中国国家映画局は1日、2026年の国内映画興行収入が341億1000万元だったと発表しました。2025年の518億3200万元から約34.2%減少し、映画館の観客数も12億3800万人から8億6900万人へと落ち込みました。平均チケット価格は39.25元と、2021年以降で最も低い水準でした。\n\n中国製作品の興行収入は254億1600万元で全体の74.51%を占め、興行収入上位5作品はいずれも中国製作品でした。一方、国内のスクリーン数は前年から2886増え、9万6073に達しました。",
+          "publishedAt": "2027-01-01T11:17:00+09:00",
+          "topics": [
+            "culture",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "新華社（国家映画局）",
+              "url": "https://www.xinhuanet.com/fortune/20270101/733a812a67af4e778be8c80cd29c73ef/c.html"
+            },
+            {
+              "name": "中央テレビ（澎湃新聞）",
+              "url": "https://m.thepaper.cn/newsDetail_forward_34831657"
+            },
+            {
+              "name": "中国国家映画局（2025年統計）",
+              "url": "https://www.chinafilm.gov.cn/xwzx/gzdt/202601/t20260105_944809.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/%E4%B8%8A%E6%B5%B7%E5%A4%A7%E5%85%89%E6%98%8E%E7%94%B5%E5%BD%B1%E9%99%A2.jpg",
+          "imageCredit": {
+            "author": "ScareCriterion12",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:上海大光明电影院.jpg",
+            "caption": "資料写真：上海の映画館・大光明電影院（2017年12月24日撮影）（改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1303-03",
+          "title": "皇居で新年祝賀の儀　天皇陛下、国民の幸せと国の発展を願う",
+          "summary": "皇居・宮殿で1日、天皇皇后両陛下が新年のあいさつを受けられる新年祝賀の儀が行われました。天皇陛下は新年を共に祝える喜びを伝え、国民の幸せと国の発展を願われました。宮殿では秋篠宮ご夫妻、愛子さま、佳子さま、悠仁さまら皇族方が祝賀に参加されました。\n\n両陛下は高市早苗首相や閣僚、衆参両院議長、最高裁判所長官らからも新年のあいさつを受けられました。皇居では2日に国民が参加できる新年一般参賀も予定されています。",
+          "publishedAt": "2027-01-01T11:28:00+09:00",
+          "topics": [
+            "society",
+            "culture"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "宮内庁",
+              "url": "https://www.kunaicho.go.jp/news/gyouziitiran-r090101.html"
+            },
+            {
+              "name": "共同通信（日刊スポーツ）",
+              "url": "https://www.nikkansports.com/m/general/news/amp/202701010000439.html"
+            },
+            {
+              "name": "テレビ朝日（KAB）",
+              "url": "https://www.kab.co.jp/news/article/17174937"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Emperor_Naruhito%2C_Empress_Masako_and_Princess_Aiko_20221223.jpg",
+          "imageCredit": {
+            "author": "外務省",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Naruhito,_Empress_Masako_and_Princess_Aiko_20221223.jpg",
+            "caption": "資料写真：天皇皇后両陛下と愛子さま（2022年12月23日撮影）（改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1303-04",
+          "title": "マイナビ仙台、皇后杯初優勝　新潟レディースに2―1で勝利",
+          "summary": "サッカー女子の皇后杯全日本選手権決勝が1日、東京の国立競技場で行われ、マイナビ仙台がアルビレックス新潟レディースを2―1で破りました。仙台はクラブ史上初の決勝進出で初優勝を果たしました。前半11分に江崎世来選手が先制し、29分に相手のオウンゴールでリードを広げました。\n\n新潟は後半68分に白沢百合恵選手が1点を返しましたが、仙台がその後の反撃を抑えて逃げ切りました。新潟は6度目の決勝進出でしたが、初優勝には届きませんでした。JFAによると、決勝の観客数は3万493人でした。",
+          "publishedAt": "2027-01-01T11:54:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "日本サッカー協会",
+              "url": "https://jfa.jp/match/empressscup_2026/match_page/m47.html"
+            },
+            {
+              "name": "サッカーキング",
+              "url": "https://www.soccer-king.jp/news/japan/japan_other/20270101/2246661.html"
+            },
+            {
+              "name": "サッカーダイジェスト",
+              "url": "https://www.soccerdigestweb.com/news/detail/id=194395"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Japan_National_Stadium.jpg",
+          "imageCredit": {
+            "author": "Syced",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan_National_Stadium.jpg",
+            "caption": "資料写真：決勝会場の東京・国立競技場（2024年4月7日撮影）（改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1245",
       "edition": "update",
