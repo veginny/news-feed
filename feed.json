@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T14:45:12+09:00",
+  "updatedAt": "2027-01-01T15:01:19+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,112 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1501",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T15:01:19+09:00",
+      "markets": "",
+      "highlight": "中国商務省、米国の中国車販売禁止法に対抗措置を表明　内容は今後公表",
+      "articles": [
+        {
+          "id": "2027-01-01-1501-01",
+          "title": "中国商務省、米国の中国車販売禁止法に対抗措置を表明　内容は今後公表",
+          "summary": "中国商務省は1日、米国で中国製自動車などの販売を少なくとも2042年まで禁止する法律が成立したことを受け、対抗措置を取る方針を明らかにしました。報道官は米国の措置が世界貿易機関（WTO）の原則に反すると主張し、中国企業の利益を守るための具体策は今後発表すると説明しました。\n\n米国ではトランプ大統領が12月30日に法案へ署名し、米商務省には禁止期間を無期限に延長できる権限が与えられています。米自動車業界は国内の雇用などを守るとして同法を支持してきましたが、反対する立場からは安価な電気自動車（EV）を米消費者が利用できなくなるとの指摘も出ています。",
+          "publishedAt": "2027-01-01T13:00:00+09:00",
+          "topics": [
+            "china",
+            "us",
+            "mobility"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "中国商務省",
+              "url": "https://www.mofcom.gov.cn/syxwfb/art/2027/art_2a85ebda58ee4f839532a50eb5093383.html"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/china-vows-countermeasures-over-us-law-banning-chinese-cars-2027-01-01/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E7%A6%8F%E7%94%B0_Futian_%E7%9A%87%E5%BA%AD%E5%BB%A3%E5%A0%B4_Wongtee_Plaza_shop_BYD_Automobile_showroom_September_2025_N13P_02.jpg",
+          "imageCredit": {
+            "author": "WCPCLM 2002258",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:SZ_深圳_Shenzhen_福田_Futian_皇庭廣場_Wongtee_Plaza_shop_BYD_Automobile_showroom_September_2025_N13P_02.jpg",
+            "caption": "資料写真：2025年9月15日、中国・深圳のBYD自動車ショールーム。無加工。"
+          }
+        },
+        {
+          "id": "2027-01-01-1501-02",
+          "title": "元日の大雪、ANA・JALの国内線51便が欠航　約2100人に影響見込み",
+          "summary": "年始の大雪などに伴い、1日昼までに全日空（ANA）と日本航空（JAL）で計51便の国内線の欠航が決まりました。Aviation Wireによると、ANAは正午時点で29便、約1400人、JALは午前11時30分時点で22便、674人に影響が及ぶ見込みです。ANAは2日についても稚内発着便など7便の欠航を決定しています。\n\nJALは午後1時の案内で、北海道の空港に加え、東北や北陸などでも降雪や強風で運航に影響が出る可能性を示しました。対象空港を発着する航空券は手数料なしで変更や払い戻しが可能で、各社は利用便の最新情報を確認するよう呼びかけています。",
+          "publishedAt": "2027-01-01T13:52:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "Aviation Wire",
+              "url": "https://www.aviationwire.jp/archives/357666"
+            },
+            {
+              "name": "日本航空（運航情報）",
+              "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/?msockid=0f7e7e143dc86873090b68d13c1b6959"
+            },
+            {
+              "name": "全日空（運航情報）",
+              "url": "https://www.ana.co.jp/fs/dom/jp/?_klpuid=GwKq2LGpnkQhX6L36mXkc%2Fwwf%2Ftdlc%2Fcon%2Fcon%2F&iref=pc_extlink"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/December_2022_in_New_Chitose_Airport_01.jpg",
+          "imageCredit": {
+            "author": "ノボホショコロトソ",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:December_2022_in_New_Chitose_Airport_01.jpg",
+            "caption": "資料写真：2022年12月23日、雪に覆われた新千歳空港。無加工。"
+          }
+        },
+        {
+          "id": "2027-01-01-1501-03",
+          "title": "米配信者Asmongoldのゲーム開発大会が開幕　賞金総額10万ドル、AI利用は任意",
+          "summary": "米国のゲーム配信者Asmongold（ザック・ホイト氏）が主催するゲーム開発大会「AI Game Jam」は1日、開発期間に入りました。賞金総額は10万ドルで、参加者は個人またはチームで新しいゲームを制作し、米中部時間1月28日午後11時59分までに提出する形式です。\n\nAIの使用は必須ではなく、参加者は使用したAIツールを申告します。Windows PCまたはブラウザーで遊べる無料版を公開し、プレイ映像を含むトレーラーを提出する必要があります。コミュニティ投票で上位30作品を選んだ後、2月1日の決勝で最優秀作品などを決定し、1位には5万ドルが授与されます。",
+          "publishedAt": "2027-01-01T15:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "AI Game Jam公式",
+              "url": "https://joinaigamejam.com/"
+            },
+            {
+              "name": "Inven Global",
+              "url": "https://www.invenglobal.com/articles/30668/think-you-can-make-a-better-game-than-concord-asmongold-launches-100000-ai-game-jam"
+            },
+            {
+              "name": "Dexerto",
+              "url": "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Asmongold_in_2022.jpg",
+          "imageCredit": {
+            "author": "Esfand",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asmongold_in_2022.jpg",
+            "caption": "資料画像：2022年6月9日のOTK Games Expoに登場したAsmongold氏。公開映像からの抽出・トリミング版（当方での改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1445",
       "edition": "update",
@@ -8791,9 +8897,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日朝には長野県北部、午前10時6分には群馬県の片品村とみなかみ町に大雪警報が発表されました。群馬県の両地域では12時間に最大50センチ、北陸では2日午前6時までの24時間に最大80センチ、その後の24時間に最大100センチの降雪が予想されています。年始の交通への影響や路面凍結、雪崩に警戒が必要です。",
-      "updatedAt": "2027-01-01T10:06:00+09:00",
-      "articleCount": 7,
+      "summary": "元日昼までにANA・JALの国内線51便の欠航が決まり、約2100人に影響が出る見込みです。長野県北部や群馬県北部に大雪警報が発表され、北陸では2日午前6時までの24時間に最大80センチ、その後の24時間に最大100センチの降雪が予想されています。帰省先からの移動時には運航・運行情報を確認し、交通障害に警戒が必要です。",
+      "updatedAt": "2027-01-01T13:52:00+09:00",
+      "articleCount": 8,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
       "imageCredit": {
         "author": "くろふね",
