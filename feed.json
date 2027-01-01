@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T19:03:38+09:00",
+  "updatedAt": "2027-01-01T20:05:21+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,50 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-2005",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T20:05:21+09:00",
+      "markets": "",
+      "highlight": "米カリフォルニア州、生成AIモデル配布サイトにも透明性規制　大規模SNSは来歴情報の表示義務",
+      "articles": [
+        {
+          "id": "2027-01-01-2005-01",
+          "title": "米カリフォルニア州、生成AIモデル配布サイトにも透明性規制　大規模SNSは来歴情報の表示義務",
+          "summary": "米カリフォルニア州で1月1日、AI透明性法のうちモデル配布サイトや大規模オンラインサービスに関する規定が適用されました。州内の利用者に生成AIのソースコードやモデルの重みを提供するサービスは、法定の来歴情報を付与しないモデルと知りながら配布することが禁止されます。対象の生成AIでは、技術的に可能な範囲で、画像・動画・音声にモデル名や生成・編集日時などを示す情報を埋め込む必要があります。\n\n月間利用者数が200万人を超える対象のSNSなどには、標準規格に準拠した来歴情報の検出や表示なども義務付けられます。昨年9月の法改正でAI開発元に適用されていた100万人の利用者数要件が撤廃されており、小規模な開発元のモデルも影響を受ける可能性があります。",
+          "publishedAt": "2027-01-01T17:00:00+09:00",
+          "topics": [
+            "ai",
+            "politics",
+            "us"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "カリフォルニア州議会（AB853）",
+              "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853"
+            },
+            {
+              "name": "カリフォルニア州議会（SB1000）",
+              "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1000"
+            },
+            {
+              "name": "ニューヨーク大学上海校",
+              "url": "https://rits.shanghai.nyu.edu/ai/californias-ai-transparency-act-turns-to-model-hosts-on-january-1/"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/California_Capitol_2025a.jpg/1280px-California_Capitol_2025a.jpg",
+          "imageCredit": {
+            "author": "Antony-22",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:California_Capitol_2025a.jpg",
+            "caption": "資料写真：カリフォルニア州議会議事堂（2025年1月27日、縮小版）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1903",
       "edition": "update",
@@ -8493,225 +8537,6 @@
       ]
     },
     {
-      "id": "2026-12-29-2004",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T20:04:07+09:00",
-      "markets": "",
-      "highlight": "中国、2027年は家庭用清掃ロボットの購入も補助対象に　価格の15％",
-      "articles": [
-        {
-          "id": "2026-12-29-2004-01",
-          "title": "中国、2027年は家庭用清掃ロボットの購入も補助対象に　価格の15％",
-          "summary": "中国国家発展改革委員会と財政部は29日、2027年も設備更新・消費財購入の支援策を続けると発表しました。家庭用のロボット掃除機と窓拭きロボットの購入を補助対象として明示し、販売価格の15％、1台当たり最大500元を支給します。対象は1人につき各品目1台です。\n\n新エネルギー車は買い替えだけでなく新規購入も補助対象とし、条件に応じて車両価格の6〜12％を支援します。補助金の具体的な運用については、関係部門が分野別の実施細則を定め、地方政府が実施する予定です。",
-          "publishedAt": "2026-12-29T19:45:18+09:00",
-          "sources": [
-            {
-              "name": "中国国家発展改革委員会・財政部",
-              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
-            },
-            {
-              "name": "中国国家発展改革委員会（補助基準）",
-              "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261229649544948749.pdf"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/343.htm"
-            }
-          ],
-          "topics": [
-            "tech",
-            "mobility",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/XiaomiMiRobotVacuumCleanerRobot.jpg",
-          "imageCredit": {
-            "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:XiaomiMiRobotVacuumCleanerRobot.jpg",
-            "caption": "資料写真：中国メーカーのロボット掃除機（2018年6月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-2004-02",
-          "title": "『黒い砂漠MOBILE』に新地域「ウルキタ」、新装備と5人向けコンテンツを追加",
-          "summary": "Pearl Abyssは29日、iOS・Androidなどで提供するMMORPG『黒い砂漠MOBILE』をアップデートしました。新たなオープンワールド地域「ウルキタ」は戦闘力12万以上で入場でき、推奨戦闘力12万〜17万の狩場や新たなメイン依頼が追加されました。新装備の製作や強化に必要な素材も獲得できます。\n\n装備には従来の空虚等級を上回る神聖等級「原初の装備」が登場しました。戦闘力10万以上のプレイヤー5人がモンスター討伐などを競うPvEコンテンツ「黒い砂の残影」も追加されました。",
-          "publishedAt": "2026-12-29T19:30:00+09:00",
-          "sources": [
-            {
-              "name": "Pearl Abyss（公式パッチノート）",
-              "url": "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4935"
-            },
-            {
-              "name": "Gamer",
-              "url": "https://www.gamer.ne.jp/news/202612290033/"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-29-2004-03",
-          "title": "韓国・龍仁の半導体産業団地計画を変更　移転企業向け49万平方メートルを確保",
-          "summary": "韓国・龍仁市は29日、サムスン電子が半導体工場を建設する国家産業団地の計画変更が国土交通部に承認され、公示されたと発表しました。約777万平方メートルの団地内に、開発に伴い事業所の移転が必要な企業のための49万平方メートルの専用区域を確保します。生活用水を1日当たり3万2000立方メートル供給できる設備の新設も計画に盛り込みました。\n\nサムスン電子はこの産業団地に6つの半導体製造施設を建設する計画で、今年10月に最初の区域の造成工事が始まりました。龍仁市は移転企業の支援と最初の工場の建設が円滑に進むよう、関係機関と連携するとしています。",
-          "publishedAt": "2026-12-29T18:03:00+09:00",
-          "sources": [
-            {
-              "name": "龍仁日報",
-              "url": "https://www.yonginilbo.co.kr/news/articleView.html?idxno=106277"
-            },
-            {
-              "name": "ニューシス",
-              "url": "https://mobile.newsis.com/view/NISX20261229_0003928327"
-            },
-            {
-              "name": "ニュースピム",
-              "url": "https://m.newspim.com/news/view/20261229001164"
-            }
-          ],
-          "topics": [
-            "semiconductors"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Yongin_CityHall.jpg",
-          "imageCredit": {
-            "author": "HappyMidnight",
-            "license": "CC BY-SA 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yongin_CityHall.jpg",
-            "caption": "資料写真：韓国・龍仁市庁舎（2010年9月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-29-1907",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T19:07:00+09:00",
-      "markets": "",
-      "highlight": "外務省、キューバ全土に渡航中止勧告　危険レベルを1から3へ引き上げ",
-      "articles": [
-        {
-          "id": "2026-12-29-1907-01",
-          "title": "外務省、キューバ全土に渡航中止勧告　危険レベルを1から3へ引き上げ",
-          "summary": "外務省は29日、米国によるキューバへの軍事攻撃を受け、キューバ全土の危険情報をレベル1からレベル3（渡航中止勧告）に引き上げました。今後の情勢が見通せないとして、現地に滞在する日本人にも安全な出国が可能な場合は出国を検討するよう求めています。やむを得ず滞在を続ける場合は、日本大使館と連絡を取り安全対策を講じるよう呼びかけています。\n\n茂木敏充外相は同日、米国とキューバの双方に外交を通じた緊張緩和を求める談話を発表しました。政府は関係各国と連携し、邦人の安全確保と外交努力を続ける方針です。",
-          "publishedAt": "2026-12-29T18:45:00+09:00",
-          "sources": [
-            {
-              "name": "外務省（危険情報）",
-              "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T109.html"
-            },
-            {
-              "name": "外務省（外務大臣談話）",
-              "url": "https://www.mofa.go.jp/mofaj/press/danwa/pageit_000001_03427.html"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261229de99290"
-            }
-          ],
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-            "caption": "資料写真：東京・霞が関の外務省庁舎（2018年10月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1907-02",
-          "title": "英外相、米国によるキューバ攻撃を支持せず　国際法上の根拠を確認できないと説明",
-          "summary": "英国のエド・ミリバンド外相は29日、米国によるキューバ攻撃について、国際法上正当化する根拠を確認できていないとして、英国政府は支持しないと明らかにしました。英国政府は前日、情勢への懸念と国際法の尊重を表明していました。\n\nミリバンド氏はルビオ米国務長官と協議し、軍事的緊張を激化させない解決策を探る考えを伝えたと説明しました。キューバでの政治・経済改革の必要性にも触れましたが、軍事力では問題を解決できないとの見解を示しました。英国は今回の攻撃に関与していないとしています。",
-          "publishedAt": "2026-12-29T17:29:00+09:00",
-          "sources": [
-            {
-              "name": "LBC",
-              "url": "https://www.lbc.co.uk/article/uk-cuba-ed-miliband-trump-5Hjdpzr_2/"
-            },
-            {
-              "name": "PA通信（Express & Star掲載）",
-              "url": "https://www.expressandstar.com/uk-news/miliband-says-uk-government-cannot-support-trumps-strike-against-cuba-9529708"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15450867.html"
-            }
-          ],
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Official_portrait_of_Rt_Hon_Edward_Miliband_MP.jpg",
-          "imageCredit": {
-            "author": "Richard Townshend / UK Parliament",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Rt_Hon_Edward_Miliband_MP.jpg",
-            "caption": "資料写真：英国のエド・ミリバンド氏（2020年1月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1907-03",
-          "title": "北海道岩内町の住宅火災、5人目の遺体を発見　警察が身元確認へ",
-          "summary": "北海道岩内町で27日に新聞販売店兼住宅など6棟が焼けた火災で、29日に新たに1人の遺体が見つかりました。遺体は火元の住宅から発見され、この火災で確認された死者は5人となりました。\n\n住宅には6人が住んでおり、1人が避難した一方、残る5人と連絡が取れなくなっていました。27日までに4人の遺体が見つかり、消防と警察が残る1人の捜索を続けていました。発見された遺体の身元確認が進められています。",
-          "publishedAt": "2026-12-29T17:55:00+09:00",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15450731.html"
-            },
-            {
-              "name": "北海道テレビ放送",
-              "url": "https://www.htb.co.jp/news/archives_41134.html"
-            }
-          ],
-          "topics": [
-            "society",
-            "disaster"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-29-1907-04",
-          "title": "韓国コールセンター委託先から電話番号約2万4000件流出　美容ブランドにも影響の可能性",
-          "summary": "韓国のコールセンター向けサービス事業者Matrix Cloudは29日、外部からの不正アクセスにより、取引先10社の電話番号約2万4000件が流出したと明らかにしました。流出したのは電話番号や通話日などの情報で、食品企業の東遠F&Bやオットギ、パルドも影響を報告しています。\n\n美容関連企業APRも29日、外部サービスの認証情報流出に伴い、メディキューブなど6ブランドの公式通販で顧客情報が流出した可能性を告知しました。APRは不正なアクセスを遮断し、実際に顧客情報が流出したかどうかを調査しています。Matrix Cloudは侵入経路の遮断と認証情報の交換を終えたとしています。",
-          "publishedAt": "2026-12-29T17:48:00+09:00",
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://www.yna.co.kr/amp/view/AKR20261229151900030"
-            },
-            {
-              "name": "ニューシス",
-              "url": "https://files.newsis.com/view/NISX20261229_0003927857"
-            },
-            {
-              "name": "亜洲経済",
-              "url": "https://www.ajunews.com/view/20261229172401835"
-            }
-          ],
-          "topics": [
-            "software"
-          ],
-          "importance": 2
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8941,7 +8766,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2027-01-01T16:29:00+09:00",
-      "articleCount": 16
+      "articleCount": 14
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
