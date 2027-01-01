@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:45:12+09:00",
+  "updatedAt": "2027-01-01T11:08:23+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,177 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1108",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T11:08:23+09:00",
+      "markets": "",
+      "highlight": "韓国の2026年輸出額、68.2%増の1.19兆ドル　半導体がけん引し世界4位の見通し",
+      "articles": [
+        {
+          "id": "2027-01-01-1108-01",
+          "title": "韓国の2026年輸出額、68.2%増の1.19兆ドル　半導体がけん引し世界4位の見通し",
+          "summary": "韓国産業通商部が1日発表した貿易統計によると、2026年の輸出額は前年比68.2%増の1兆1931億ドルと過去最高を記録しました。年間の伸びは1973年以来53年ぶりの大きさで、同省は韓国が中国、米国、ドイツに続く世界4位の輸出国となる見通しを示しています。半導体輸出は前年比208%増の5342億ドルでした。\n\n12月単月の輸出額も前年同月比103.3%増の1413億ドルとなり、19カ月連続で増加しました。AI向けインフラ投資やメモリー価格の上昇を背景に、12月の半導体輸出は258.5%増の744億5000万ドルに達しました。2026年の貿易黒字は4048億ドルで過去最高となりました。",
+          "publishedAt": "2027-01-01T09:17:00+09:00",
+          "topics": [
+            "semiconductors",
+            "ai"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "聯合ニュース",
+              "url": "https://www.yna.co.kr/view/AKR20270101023951003?section=economy%2Fall"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
+            },
+            {
+              "name": "ニューシス",
+              "url": "https://www.fnnews.com/news/202701010918330410"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Busan_Container_Terminal_2006.jpg",
+          "imageCredit": {
+            "author": "Niels Johannes",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Busan_Container_Terminal_2006.jpg",
+            "caption": "資料写真：韓国・釜山港のコンテナターミナル（2006年3月29日撮影）（改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1108-02",
+          "title": "小米の自動車、2026年の納車43万台超　年間目標55万台には届かず",
+          "summary": "中国の小米（シャオミ）の雷軍CEOは1日、2026年の自動車納車台数が43万台を超えたと公表しました。前年から2年連続で40万台を超えた一方、年初に掲げた55万台の目標には届きませんでした。10月と11月は2カ月連続で月間納車が5万台を超え、年後半に納車が伸びました。\n\n同社は従来の電気自動車SU7やYU7に加え、2026年9月に航続距離延長型のSUV「N70」「N90」を投入しました。11月にはこの2車種で3万台超を販売したと中国メディアは伝えており、製品構成の拡大が販売動向に影響しています。",
+          "publishedAt": "2027-01-01T09:09:00+09:00",
+          "topics": [
+            "mobility",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "新浪財経",
+              "url": "https://finance.sina.com.cn/7x24/2027-01-01/doc-inkhawan4376064.shtml"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/683.htm"
+            },
+            {
+              "name": "鳳凰網",
+              "url": "https://i.ifeng.com/c/8zK9OSqiqUq"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/20241007_Xiaomi_SU7_Max.jpg",
+          "imageCredit": {
+            "author": "Liauzh",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241007_Xiaomi_SU7_Max.jpg",
+            "caption": "資料写真：上海の小米店舗に展示されたSU7 Max（2024年10月7日撮影）（改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1108-03",
+          "title": "元日の年賀状配達、初めて3億通割れ　前年比約2割減の2億8843万通",
+          "summary": "全国の郵便局で1日、年賀状の配達が始まりました。日本郵便による元日の配達数の速報値は2億8843万通で、前年から約2割減り、初めて3億通を下回りました。東京の新宿郵便局では出発式が行われ、配達員がバイクなどで郵便物を届けに出発しました。\n\nSNSの普及や年賀状のやり取りをやめる動き、はがきの料金引き上げなどで利用者が減少しています。2027年用年賀はがきの発行枚数も前年より約25%少ない約5億6000万枚となりました。",
+          "publishedAt": "2027-01-01T10:02:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "テレビ朝日（NCC長崎文化放送）",
+              "url": "https://www.ncctv.co.jp/news/article/17174748"
+            },
+            {
+              "name": "TBS NEWS DIG",
+              "url": "https://news.livedoor.com/article/detail/33198689/"
+            },
+            {
+              "name": "日本郵便",
+              "url": "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/d409509014bb48a0804f4963e1e459bf/20261225_07_01.pdf"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/JAPANPOST-DSC00250.JPG",
+          "imageCredit": {
+            "author": "Ryouta0411",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JAPANPOST-DSC00250.JPG",
+            "caption": "資料写真：佐賀県大町町での郵便配達（2009年1月31日撮影）（改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1108-04",
+          "title": "群馬県の片品村・みなかみ町に大雪警報　山地で12時間に50センチ予想",
+          "summary": "前橋地方気象台は1日午前10時6分、群馬県北部の片品村とみなかみ町に大雪警報を発表しました。発達した雪雲が流れ込む影響で、両地域では12時間に最大50センチの降雪が予想されています。県北部では同日昼過ぎから夜遅くにかけて大雪による交通障害への警戒が必要です。\n\n2日夕方から3日午前中にかけても、北部の山地では大雪となるおそれがあります。気象台は路面の凍結や雪崩にも注意を呼びかけています。",
+          "publishedAt": "2027-01-01T10:06:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "sources": [
+            {
+              "name": "前橋地方気象台（気象警報データ）",
+              "url": "https://98tenki.sub.jp/_jma/yss2/yss2_tkeiho.cgi?kansyo=JPTB&url=VPWW53_JPTB_20270101100615.xml&view=4"
+            },
+            {
+              "name": "テレビ朝日（NCC長崎文化放送）",
+              "url": "https://www.ncctv.co.jp/news/article/17174777"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Minakami_Station%3B_February_2016.jpg",
+          "imageCredit": {
+            "author": "foooomio",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minakami_Station;_February_2016.jpg",
+            "caption": "資料写真：積雪のある群馬県みなかみ町の水上駅（2016年2月12日撮影）（改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1108-05",
+          "title": "ロンドン、約10万人が花火で2027年を祝う　欧州各地でも新年行事",
+          "summary": "英国ロンドンでは現地時間1日午前0時、日本時間同日午前9時に新年を迎え、テムズ川沿いで恒例の花火大会が開かれました。英Sky Newsによると、約10万人が川沿いに集まり、約12分間に1万2000発を超える花火が打ち上げられました。演出では2026年の陸上競技やサッカーでの英国選手らの活躍も紹介されました。\n\nスコットランドのエディンバラでも城の周辺で花火が上がり、数千人が新年を祝いました。欧州に続き、ブラジルや米国なども順次2027年を迎えます。",
+          "publishedAt": "2027-01-01T09:14:00+09:00",
+          "topics": [
+            "culture",
+            "society"
+          ],
+          "importance": 1,
+          "sources": [
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/new-years-eve-latest-first-country-to-enter-2027-at-10am-as-thousands-queue-for-record-breaking-fireworks-13610194?postid=13132529"
+            },
+            {
+              "name": "London Standard",
+              "url": "https://www.standard.co.uk/news/london/new-years-eve-2027-london-fireworks-celebrations-b1310751.html?page=4"
+            },
+            {
+              "name": "ロンドン市",
+              "url": "https://www.london.gov.uk/mayor-announces-release-final-tickets-see-londons-spectacular-new-years-eve-celebrations"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/London_Eye_-_New_Year_2020_Fireworks.jpg",
+          "imageCredit": {
+            "author": "sergejf",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Eye_-_New_Year_2020_Fireworks.jpg",
+            "caption": "資料写真：ロンドン・アイと2020年を迎える新年花火大会（2019年12月31日撮影）（改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1045",
       "edition": "update",
@@ -8346,107 +8517,6 @@
       ]
     },
     {
-      "id": "2026-12-29-1103",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-29T11:03:55+09:00",
-      "markets": "",
-      "highlight": "Anthropic、Claudeの端末情報収集テストを終了　対象データ削除へ、スマホ版も",
-      "articles": [
-        {
-          "id": "2026-12-29-1103-01",
-          "title": "Anthropic、Claudeの端末情報収集テストを終了　対象データ削除へ、スマホ版も",
-          "summary": "Anthropicは29日、Claudeの不正利用防止テストを全利用者向けに停止し、法令上保管が必要な例外を除き、収集したデータを削除していることを公式ヘルプで明らかにしました。デスクトップ版では12月15日から27日まで個人向けプランの利用アカウントの10%未満を対象に、端末識別子やハードウェア、ネットワーク・セキュリティー設定などの情報を収集したと説明しています。同社によると、企業向けTeam・EnterpriseやAPI、ターミナル版Claude Codeは対象外で、会話や文書の内容も読み取っていません。\n\niOS・Android版にも同様のテスト用コードが含まれていましたが、現在は停止済みで、今後の更新で削除される予定です。デスクトップ版は安定版20.3155.2などの更新で関連コードを削除でき、同社は今後のテストで透明性を高める方針です。",
-          "publishedAt": "2026-12-29T09:52:55+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Claude公式ヘルプ",
-              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-            },
-            {
-              "name": "BleepingComputer",
-              "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Dario_Amodei_in_2023.jpg",
-          "imageCredit": {
-            "author": "Simon Walker / No 10 Downing Street",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_in_2023.jpg",
-            "caption": "資料写真：Anthropicのダリオ・アモデイCEO（2023年5月、掲載元で切り出された画像）"
-          }
-        },
-        {
-          "id": "2026-12-29-1103-02",
-          "title": "外務省、キューバ滞在の日本人約40人全員の安全を確認",
-          "summary": "外務省は29日、米国のキューバへの軍事攻撃を受けて進めていた邦人の安否確認が完了したと発表しました。茂木敏充外相によると、現地に滞在する日本人約40人全員の安全を確認しました。同省は中南米局に連絡室、在キューバ日本大使館に対策本部を設置し、所在の確認を進めていました。\n\n高市早苗首相は安全確認に協力したキューバ当局などの関係者に謝意を表明しました。外務省は今後も現地情勢を注視し、邦人保護に取り組む方針です。",
-          "publishedAt": "2026-12-29T09:45:00+09:00",
-          "topics": [
-            "diplomacy",
-            "society"
-          ],
-          "storyId": "us-cuba-tensions-2026",
-          "importance": 2,
-          "sources": [
-            {
-              "name": "外務省",
-              "url": "https://www.mofa.go.jp/mofaj/fp/nsp/pageit_000001_00009.html"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15449166.html"
-            },
-            {
-              "name": "共同通信（首相の発言）",
-              "url": "https://www.47news.jp/15449290.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-          "imageCredit": {
-            "author": "Kakidai",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ministry_of_Foreign_Affairs_of_Japan_Main_Building.jpg",
-            "caption": "資料写真：東京・霞が関の外務省庁舎（2018年10月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-29-1103-03",
-          "title": "2027年1～4月の食品値上げ4919品目　前年同時期の見通しを約4割上回る",
-          "summary": "帝国データバンクは29日、主要食品メーカー195社が2027年1～4月に予定している飲食料品の値上げが4919品目に上るとの調査結果を発表しました。前年の同じ時期に判明していた3593品目を約4割上回り、特に2月は2376品目に集中します。品目別では加工食品が1497品目、パンが1140品目と多くなっています。\n\n2026年通年の値上げは2万368品目で、2年続けて2万品目を超えました。原材料やエネルギー、人件費、物流費の上昇が続いており、同社は2027年4月以降も断続的に価格改定が続くと見ています。",
-          "publishedAt": "2026-12-29T09:16:00+09:00",
-          "topics": [
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "帝国データバンク",
-              "url": "https://www.tdb.co.jp/report/economic/20261229-neage26y-all/"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15449041.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Inside_a_supermarket_-_Kanagawa_Japan_2026_Sept_17.jpg",
-          "imageCredit": {
-            "author": "Nesnad",
-            "license": "CC BY 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_a_supermarket_-_Kanagawa_Japan_2026_Sept_17.jpg",
-            "caption": "資料写真：神奈川県内のスーパーマーケット（2026年9月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8649,19 +8719,11 @@
   ],
   "stories": [
     {
-      "id": "ukraine-yearend-ceasefire-2026",
-      "title": "ロシア・ウクライナの年末年始停戦と和平協議",
-      "summary": "米国の仲介で12月31日に発効したロシアとウクライナの年末年始の停戦は、双方が違反を非難しながらもおおむね維持され、日本時間1月2日朝まで続く予定です。プーチン大統領は新年演説で停戦や和平協議に触れず、ゼレンスキー大統領は戦時下の成果を強調しました。捕虜交換は30日と31日に計1400人が行われ、最終段階は1月7日を軸に調整されています。",
-      "updatedAt": "2027-01-01T08:03:00+09:00",
-      "articleCount": 4,
-      "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
-    },
-    {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日朝には長野県北部に大雪警報、長崎県などに暴風雪警報が発表されました。北陸では2日午前6時までの24時間に最大80センチ、その後の24時間に最大100センチの降雪が予想されており、交通への影響が懸念されています。JR各社の運行情報や航空会社の振替・払い戻し案内にも留意が必要です。",
-      "updatedAt": "2027-01-01T06:54:00+09:00",
-      "articleCount": 6,
+      "summary": "元日朝には長野県北部、午前10時6分には群馬県の片品村とみなかみ町に大雪警報が発表されました。群馬県の両地域では12時間に最大50センチ、北陸では2日午前6時までの24時間に最大80センチ、その後の24時間に最大100センチの降雪が予想されています。年始の交通への影響や路面凍結、雪崩に警戒が必要です。",
+      "updatedAt": "2027-01-01T10:06:00+09:00",
+      "articleCount": 7,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
       "imageCredit": {
         "author": "くろふね",
@@ -8670,6 +8732,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
         "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
       }
+    },
+    {
+      "id": "ukraine-yearend-ceasefire-2026",
+      "title": "ロシア・ウクライナの年末年始停戦と和平協議",
+      "summary": "米国の仲介で12月31日に発効したロシアとウクライナの年末年始の停戦は、双方が違反を非難しながらもおおむね維持され、日本時間1月2日朝まで続く予定です。プーチン大統領は新年演説で停戦や和平協議に触れず、ゼレンスキー大統領は戦時下の成果を強調しました。捕虜交換は30日と31日に計1400人が行われ、最終段階は1月7日を軸に調整されています。",
+      "updatedAt": "2027-01-01T08:03:00+09:00",
+      "articleCount": 4,
+      "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
     },
     {
       "id": "markets-ai-funding-fed-hikes",
@@ -8722,7 +8792,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2026-12-31T14:57:00+09:00",
-      "articleCount": 14
+      "articleCount": 13
     },
     {
       "id": "iss-cooling-system-repair",
