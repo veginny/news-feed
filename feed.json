@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T22:40:12+09:00",
+  "updatedAt": "2027-01-01T23:01:44+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,161 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-2301",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T23:01:44+09:00",
+      "markets": "",
+      "highlight": "レバノン首都の抗議活動で治安要員24人が負傷　軍が発表、2人を拘束",
+      "articles": [
+        {
+          "id": "2027-01-01-2301-01",
+          "title": "レバノン首都の抗議活動で治安要員24人が負傷　軍が発表、2人を拘束",
+          "summary": "レバノン軍は1日、首都ベイルート周辺で起きた反政府抗議活動に関連し、兵士と治安要員計24人が負傷し、うち2人が重傷だと発表しました。軍によると、抗議活動に関連して2人を拘束し、治安要員への攻撃に関与した人物の捜査を進めています。\n\nヒズボラの支持者は、政府が同組織の軍事活動を制限し、爆発物に関する事件を司法手続きに付した決定に抗議しています。同組織の指導者ナイム・カセム氏は抗議活動を続ける方針を示す一方、国内での対立は望まないと述べています。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/lebanon-says-24-security-personnel-were-wounded-new-years-eve-protests-2027-01-01/"
+            },
+            {
+              "name": "アナドル通信",
+              "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-roads-in-beirut-s-southern-suburbs/4177549"
+            }
+          ],
+          "publishedAt": "2027-01-01T21:41:00+09:00",
+          "topics": [
+            "politics",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Beirut_skyline.jpg",
+          "imageCredit": {
+            "author": "Laura C Ellis",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beirut_skyline.jpg",
+            "caption": "資料写真：レバノンの首都ベイルート（2019年撮影、改変なし）。今回の抗議現場ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-01-2301-02",
+          "title": "北海道北部、2日未明から数年に一度の猛吹雪のおそれ　気象台が外出控えるよう呼びかけ",
+          "summary": "稚内地方気象台は1日午後9時14分、宗谷北部と利尻・礼文で2日未明から数年に一度の猛吹雪になるおそれがあると発表しました。外出を控えるよう呼びかけています。札幌管区気象台は、道内の日本海側北部で2日未明から朝にかけて視界がほとんどなくなるほどの吹雪を予想しています。\n\n北海道では3日にかけて大雪や暴風、高波が続く見込みです。車の立ち往生や道路の通行障害などが懸念され、正月休みの帰省先からの移動にも影響する可能性があります。",
+          "sources": [
+            {
+              "name": "稚内地方気象台（国立情報学研究所・防災情報XML）",
+              "url": "https://agora.ex.nii.ac.jp/cgi-bin/cps/report_each.pl?id=20270101121420_0_VPFJ50_011000"
+            },
+            {
+              "name": "北海道文化放送",
+              "url": "https://www.uhb.jp/news/single.html?id=64602&img_name="
+            }
+          ],
+          "publishedAt": "2027-01-01T21:14:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Snow_in_Chuo%2C_Wakkanai%2C_Hokkaido_-_Feb_27%2C_2025.jpg",
+          "imageCredit": {
+            "author": "Ryo FUKAsawa",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snow_in_Chuo,_Wakkanai,_Hokkaido_-_Feb_27,_2025.jpg",
+            "caption": "資料写真：北海道稚内市中央の積雪（2025年2月27日撮影、改変なし）。今回の降雪を写したものではありません。"
+          }
+        },
+        {
+          "id": "2027-01-01-2301-03",
+          "title": "ノルウェーの2026年新車登録、過去最多19万1842台　EV比率98.2%、中国勢は2割",
+          "summary": "ノルウェー道路連盟（OFV）は1日、2026年の新規乗用車登録が前年比6.8%増の19万1842台と過去最多になったと発表しました。うち電気自動車（EV）の割合は95.9%から98.2%に上昇しました。中国系自動車メーカーのシェアも13.8%から20.1%に拡大したとロイターは報じています。\n\n12月の新車登録は4万252台で、月間の過去最高を更新しました。1月からEVの付加価値税免税の上限が30万クローネから15万クローネに引き下げられるため、年末に駆け込み需要が増えたとOFVは分析しています。",
+          "sources": [
+            {
+              "name": "ノルウェー道路連盟（OFV）",
+              "url": "https://ofv.no/aktuelt/fra-brastopp-til-rekordrush-2026-ble-tidenes-bilar"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/sales-chinese-cars-norway-rise-2026-2027-01-01/"
+            }
+          ],
+          "publishedAt": "2027-01-01T21:14:00+09:00",
+          "topics": [
+            "mobility",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/EV_parking_lot_Oslo_10_2018_3793.jpg",
+          "imageCredit": {
+            "author": "Mariordo (Mario Roberto Durán Ortiz)",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:EV_parking_lot_Oslo_10_2018_3793.jpg",
+            "caption": "資料写真：ノルウェー・オスロのEV専用駐車場（2018年10月5日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-01-2301-04",
+          "title": "カリフォルニア州で大雨と大雪、沿岸道路が全面通行止め　ローズパレードは2日に延期",
+          "summary": "米カリフォルニア州で続く冬の嵐は、現地時間1日に最も強まる見通しです。州中部のビッグサー沿岸を通る州道1号線では土砂などの影響で全面通行止めとなり、道路の状況確認が予定されています。シエラネバダ山脈のカークウッド・スキー場では約60センチの降雪が観測されました。\n\nロサンゼルス郡の一部では累積雨量が約400ミリに達する可能性があると米国立気象局は予測しています。パサデナの新年恒例行事ローズパレードは悪天候のため、1月2日に延期することが決まりました。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/environment/prolonged-winter-storm-drenches-california-new-years-day-2027-01-01/"
+            },
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/9c0922154af5e0830910a7c9fe31dd13"
+            }
+          ],
+          "publishedAt": "2027-01-01T20:59:00+09:00",
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Flooded_Laughlin_Road_in_Windsor_California_-_January_2023_-_Sarah_Stierch.jpg",
+          "imageCredit": {
+            "author": "Sarah Stierch",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flooded_Laughlin_Road_in_Windsor_California_-_January_2023_-_Sarah_Stierch.jpg",
+            "caption": "資料写真：米カリフォルニア州ウィンザーで冠水した道路（2023年1月14日撮影、改変なし）。今回の被害ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-01-2301-05",
+          "title": "インド中銀、優遇為替スワップ制度で1669億ドルの外貨流入　ルピー下支え策",
+          "summary": "インド準備銀行（RBI）は1日、2026年6月に導入したドル・ルピーの特別為替スワップ制度による外貨流入が12月末までに1668億8300万ドルに達したと発表しました。内訳は非居住者向け外貨預金が1329億8000万ドル、対外商業借入が224億2700万ドル、海外外貨借入が114億7600万ドルです。\n\n同制度は、銀行や企業による外貨調達の為替ヘッジ費用を抑え、ルピーを下支えする狙いで導入されました。12月末までの対象借入に関するスワップの受付は1月15日まで続き、最終的な外貨流入額はその後公表される予定です。",
+          "sources": [
+            {
+              "name": "インド準備銀行（RBI）",
+              "url": "https://media.rbi.org.in/press-releases/2027-01/press-release-fed_01-01-2027.pdf"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/india/india-rbi-receives-16688-billion-under-concessional-forex-swap-schemes-2027-01-01/"
+            }
+          ],
+          "publishedAt": "2027-01-01T20:29:00+09:00",
+          "topics": [
+            "rates_fx"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
+          "imageCredit": {
+            "author": "DesiBoy101",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+            "caption": "資料写真：インド準備銀行のムンバイ本部（2024年9月22日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-2240",
       "edition": "update",
@@ -8579,9 +8734,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日の荒天でJALの国内線36便が欠航し、JR北海道は3日も札幌圏の間引き運転を予定しています。首都圏のJRでも運転見合わせが相次ぎ、栃木県では一時約1万9400軒の停電が発生した後、午後8時54分には約40軒まで減りました。北日本から西日本にかけて大雪や強風が予想され、Uターン時の交通障害に警戒が必要です。",
-      "updatedAt": "2027-01-01T20:54:00+09:00",
-      "articleCount": 11,
+      "summary": "元日の荒天で国内線の欠航やJRの運転見合わせが相次ぎ、栃木県では一時約1万9400軒の停電が発生しました。稚内地方気象台は1日夜、宗谷北部と利尻・礼文で2日未明から数年に一度の猛吹雪になるおそれがあるとして外出を控えるよう求めました。3日も北海道のJRは札幌圏で間引き運転を予定しており、Uターン時の交通障害に警戒が必要です。",
+      "updatedAt": "2027-01-01T21:14:00+09:00",
+      "articleCount": 12,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
       "imageCredit": {
         "author": "くろふね",
