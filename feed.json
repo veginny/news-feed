@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T02:45:12+09:00",
+  "updatedAt": "2027-01-02T03:05:59+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,98 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0305",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T03:05:59+09:00",
+      "markets": "",
+      "highlight": "米ロサンゼルス市、洪水リスク最高段階に　竜巻の注意情報は約21年ぶり、オックスナードで被害調査",
+      "articles": [
+        {
+          "id": "2027-01-02-0305-01",
+          "title": "米ロサンゼルス市、洪水リスク最高段階に　竜巻の注意情報は約21年ぶり、オックスナードで被害調査",
+          "summary": "米カリフォルニア州ロサンゼルスのラマン市長は1月1日、米国立気象局が同市の洪水リスクを4段階で最も高いレベル4に引き上げたと明らかにしました。すでに地盤が大量の雨を含んでおり、1時間に約25〜50ミリの雨が降る可能性があるとして、不要不急の外出を控えるよう呼びかけました。\n\n南カリフォルニアの約1000万人が対象となる竜巻注意情報が発表され、ロサンゼルス郡を含む地域では2005年以来の発表となりました。気象局はオックスナードの住宅地で強風被害が報告されたことを受け、竜巻が発生したか調査しています。ロサンゼルス市は緊急避難所6カ所を設け、350人以上を受け入れています。",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613"
+            },
+            {
+              "name": "FOX 11 Los Angeles",
+              "url": "https://www.foxla.com/news/oxnard-california-possible-tornado"
+            },
+            {
+              "name": "米国立気象局",
+              "url": "https://beta.weather.gov/forecast/county/06037/"
+            }
+          ],
+          "publishedAt": "2027-01-02T02:34:00+09:00",
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Unnamed_extratropical_cyclone_2027-01-01_0500Z.png/1280px-Unnamed_extratropical_cyclone_2027-01-01_0500Z.png",
+          "imageCredit": {
+            "author": "GOES-West / NOAA",
+            "license": "Public domain（米NOAA衛星観測）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-NOAA",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unnamed_extratropical_cyclone_2027-01-01_0500Z.png",
+            "caption": "2027年1月1日05:00 UTCにカリフォルニア沖の低気圧を観測した衛星画像（縮小版、内容の改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-0305-02",
+          "title": "インドネシア・スラウェシ島の洪水、現地当局が災害対策本部設置　孤立地域への物資輸送急ぐ",
+          "summary": "インドネシア中部スラウェシ州パリギ・モウトン県の災害対策当局は1月1日、洪水への対応を一元化するため、指揮・情報収集拠点となる対策本部を設置したと明らかにしました。県は14日までの緊急対応期間を設定し、救援物資の配布や食事の提供、仮設橋の整備を進めています。\n\n国家防災庁によると、12月31日の洪水で4人が死亡し、1日時点で12人が行方不明とされています。現地当局の別の集計では14人が行方不明とされ、被害状況の確認が続いています。洪水が引いた後も橋が壊れて孤立した村があり、当局は行方不明者の捜索と住民への食料輸送を優先しています。",
+          "sources": [
+            {
+              "name": "ANTARA",
+              "url": "https://www.antaranews.com/berita/5946703/bpbd-parigi-moutong-dirikan-posko-induk-sebagai-pusat-informasi"
+            },
+            {
+              "name": "インドネシア国家防災庁（BNPB）",
+              "url": "https://bnpb.go.id/berita/banjir-di-parigi-moutong-empat-orang-meninggal-dunia-dan-12-masih-dalam-pencarian"
+            }
+          ],
+          "publishedAt": "2027-01-02T01:59:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2027-01-02-0305-03",
+          "title": "雪崩被害のカシミール、3日と7日に再び降雪の見通し　インド気象局が7地区に寒波注意情報",
+          "summary": "インド気象局（IMD）は1月1日、雪崩被害が続くジャム・カシミールとラダックで3日と7日に再び広い範囲で雨や雪が降るとの予報を発表しました。西からの低気圧などの影響で、3日はジャム・カシミールやヒマチャルプラデシュ州の一部で大雪となるおそれがあります。\n\nクプワラなど7地区には3日の寒波に関するオレンジ色の警戒情報が出されています。グレズ渓谷では天候回復を受けて雪崩の救助活動が進められていますが、新たな降雪が見込まれています。気象局は北インドの平地でも濃霧が続くと予測しています。",
+          "sources": [
+            {
+              "name": "The Indian Express",
+              "url": "https://indianexpress.com/article/india/amid-gurez-avalance-rescue-imd-issues-orange-alert-for-7-jk-districts-warns-of-fresh-snowfall-via-back-to-back-western-disturbances-11029879/"
+            },
+            {
+              "name": "Hindustan Times",
+              "url": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-likely-to-see-heavy-snowfall-on-january-3-due-to-western-disturbances-temp-to-rise-in-nct-delhi-imd-101798795041671-amp.html"
+            }
+          ],
+          "publishedAt": "2027-01-02T00:00:49+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "storyId": "kashmir-gurez-avalanches-2026",
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Snowfall_in_srinagar.jpg",
+          "imageCredit": {
+            "author": "Owais Khursheed",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snowfall_in_srinagar.jpg",
+            "caption": "資料写真：インド側カシミールのスリナガルでの降雪（2015年2月3日撮影、改変なし）。今回の降雪ではありません。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0245",
       "edition": "update",
@@ -8144,106 +8236,6 @@
       ]
     },
     {
-      "id": "2026-12-30-0304",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T03:04:09+09:00",
-      "markets": "",
-      "highlight": "Steam、2026年の年間ランキングを公開　売上上位に『バイオハザード レクイエム』など",
-      "articles": [
-        {
-          "id": "2026-12-30-0304-01",
-          "title": "Steam、2026年の年間ランキングを公開　売上上位に『バイオハザード レクイエム』など",
-          "summary": "Valveは29日（米国時間）、PCゲーム配信サービスSteamの2026年年間ランキングを公開しました。年間売上高の上位12作品には『Counter-Strike 2』『Dota 2』『Forza Horizon 6』『バイオハザード レクイエム』などが入っています。\n\n新作部門では『Slay the Spire 2』『Subnautica 2』なども上位に並び、プレイ人数やSteam Deckでの利用状況など、複数の部門別ランキングを確認できます。現時点の年間売上高は12月1日時点、新作部門は12月15日時点の集計で、最終結果はそれぞれ2027年1月1日、15日に更新される予定です。",
-          "publishedAt": "2026-12-30T03:00:00+09:00",
-          "sources": [
-            {
-              "name": "Steam公式年間チャート",
-              "url": "https://store.steampowered.com/charts/bestofyear/2026?l=japanese"
-            },
-            {
-              "name": "Steam公式告知",
-              "url": "https://steamcommunity.com/games/593110/announcements/detail/685272339021037993"
-            },
-            {
-              "name": "PC Gamer",
-              "url": "https://www.pcgamer.com/games/steam-winter-sale-2026-live/"
-            }
-          ],
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Steam_Deck_%28front%29.jpg",
-          "imageCredit": {
-            "author": "Liam Dawe / GamingOnLinux",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Steam_Deck_(front).jpg",
-            "caption": "資料写真：Steam Deck本体（2022年2月、掲載時の改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0304-02",
-          "title": "モデルナ、米ワクチン特許訴訟の控訴審で勝訴　追加13億ドルの支払い回避へ",
-          "summary": "米連邦巡回区控訴裁判所は29日、米製薬会社モデルナの新型コロナウイルスワクチンに関する特許訴訟で、政府の契約業者を保護する連邦法が適用されるとの判断を示しました。モデルナに追加の特許侵害責任があるとしたデラウェア州連邦地裁の判断を覆したものです。\n\n原告のArbutus BiopharmaとGenevant Sciencesには、2026年3月に公表された和解に基づきモデルナが9億5000万ドルを支払っており、控訴審で敗れた場合には追加で13億ドルを支払う条件がありました。今回の判決は、原告が救済を求める場合には米政府に対して連邦請求裁判所で訴訟を起こすべきだとしています。",
-          "publishedAt": "2026-12-30T00:56:00+09:00",
-          "sources": [
-            {
-              "name": "米連邦巡回区控訴裁判所（判決PDF）",
-              "url": "https://www.cafc.uscourts.gov/opinions-orders/26-1581.OPINION.12-29-2026_2807241.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/moderna-wins-us-appeal-avoids-13-billion-payment-arbutus-patent-settlement-2026-12-29/"
-            }
-          ],
-          "topics": [
-            "health",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Moderna_COVID-19_vaccine.jpg",
-          "imageCredit": {
-            "author": "Anna Nolte / U.S. Air Force; Zacharie Grossen",
-            "license": "Public domain（米空軍の撮影）",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Moderna_COVID-19_vaccine.jpg",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moderna_COVID-19_vaccine.jpg",
-            "caption": "資料写真：嘉手納基地で撮影されたモデルナ製ワクチン（2021年1月、掲載時の改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0304-03",
-          "title": "米国のはしか感染、2026年は9934人　関連死23人に",
-          "summary": "米疾病対策センター（CDC）が29日に更新した統計によると、2026年の米国内のはしかの確認症例は28日時点で9934人に達しました。昨年通年の2289人の4倍を超え、はしかに関連する死者数は18日に公表された22人から23人に増加しました。\n\nCDCは今年、新たな集団感染が44件報告されたとしています。同機関によると、米国の幼稚園児の麻疹・おたふくかぜ・風疹の混合ワクチン接種率は2025～26年度に92.4％となり、感染拡大防止に必要とされる95％を下回っています。",
-          "publishedAt": "2026-12-29T23:56:00+09:00",
-          "sources": [
-            {
-              "name": "米疾病対策センター（CDC）",
-              "url": "https://www.cdc.gov/measles/data-research/index.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/us-cdc-reports-23-measles-related-deaths-2026-2026-12-29/"
-            }
-          ],
-          "topics": [
-            "health",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Measles_virus.JPG",
-          "imageCredit": {
-            "author": "CDC / Cynthia S. Goldsmith; William Bellini, Ph.D.",
-            "license": "Public domain（CDC公式撮影）",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:Measles_virus.JPG",
-            "sourceUrl": "https://phil.cdc.gov/Details.aspx?pid=8429",
-            "caption": "資料写真：麻疹ウイルスの透過型電子顕微鏡写真（CDC、掲載時の改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8463,7 +8455,7 @@
     {
       "id": "kashmir-gurez-avalanches-2026",
       "title": "カシミールの大雪と雪崩、救助・避難の行方",
-      "summary": "インド側カシミールでは記録的な大雪によって山間部の村が孤立し、相次いで雪崩の被害が判明しています。1月1日夜、グレズとトゥライルでは死者72人、行方不明10人が確認され、同日に120人が避難しました。悪天候で捜索が中断する中、当局は救助、負傷者搬送、通信復旧を進めています。",
+      "summary": "インド側カシミールでは大雪に伴う雪崩で、グレズとトゥライルの集落で72人の死亡が確認され、10人が行方不明となっています。救助と避難支援が続く一方、インド気象局は1月3日と7日に再び降雪が見込まれると発表しました。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Gurez_Valley_01.jpg",
       "imageCredit": {
         "author": "Journo Mohsin",
@@ -8472,8 +8464,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gurez_Valley_01.jpg",
         "caption": "資料写真：インド側カシミールのグレズ渓谷の住宅（2022年8月14日撮影、改変なし）。今回の被災現場ではありません。"
       },
-      "updatedAt": "2027-01-01T23:52:00+09:00",
-      "articleCount": 3
+      "updatedAt": "2027-01-02T00:00:49+09:00",
+      "articleCount": 4
     },
     {
       "id": "japan-yearend-snow-2026",
