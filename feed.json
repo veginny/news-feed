@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T20:45:12+09:00",
+  "updatedAt": "2027-01-01T21:01:13+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,113 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-2101",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T21:01:13+09:00",
+      "markets": "インドNifty50は0.14%安、SENSEXは0.12%安。",
+      "highlight": "栃木県で一時約1万9400軒が停電　午後9時前には約40軒まで減少",
+      "articles": [
+        {
+          "id": "2027-01-01-2101-01",
+          "title": "栃木県で一時約1万9400軒が停電　午後9時前には約40軒まで減少",
+          "summary": "東京電力パワーグリッドによると、1日午後7時14分頃、栃木県矢板市や塩谷町などを中心に約1万9390軒で停電が発生しました。JX通信社によると、矢板市で約1万4050軒、塩谷町で約5010軒に影響がありました。午後8時54分時点では、県内の停電は約40軒まで減少しました。\n\n同時刻に東京電力パワーグリッドの管内全域では約970軒で停電が続き、千葉県で約910軒、埼玉県で約20軒に影響が残っています。同社は、周囲で電力供給が復旧しても自宅だけ停電している場合は同社に連絡するよう案内しています。",
+          "publishedAt": "2027-01-01T20:54:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "storyId": "japan-yearend-snow-2026",
+          "importance": 2,
+          "sources": [
+            {
+              "name": "東京電力パワーグリッド（停電情報）",
+              "url": "https://teideninfo.tepco.co.jp/index-j.html"
+            },
+            {
+              "name": "JX通信社（NewsDigest）",
+              "url": "https://newsdigest.jp/news/e4febbcb-37dd-40f1-8863-fc0033c6888d"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Minami-Iwaki_Trunk_Line_01.jpg",
+          "imageCredit": {
+            "author": "Σ64",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minami-Iwaki_Trunk_Line_01.jpg",
+            "caption": "資料写真：栃木県矢板市の送電線（2015年11月5日撮影、改変なし）。今回の停電設備を示すものではありません。"
+          }
+        },
+        {
+          "id": "2027-01-01-2101-02",
+          "title": "BYD、2026年の世界販売460万台でほぼ横ばい　海外は76.5%増、国内競争激化",
+          "summary": "中国の電気自動車大手BYDは1日、2026年の新エネルギー車の世界販売が460万5774台で、前年比0.07%増だったと明らかにしました。12月の販売は48万3860台と前年同月比15.1%増加したものの、年間の伸び率は6年ぶりの低水準となりました。乗用車とピックアップトラックの海外販売は185万2552台で、前年比76.5%増えています。\n\n中国国内での競争が激しくなる中、BYDは海外販売を拡大し、2027年にはハンガリーでの生産開始を予定しています。一方、米国では中国車の販売を制限する新法が成立しており、海外進出をめぐる通商政策の影響が注目されます。",
+          "publishedAt": "2027-01-01T18:17:28+09:00",
+          "topics": [
+            "mobility",
+            "china"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/"
+            },
+            {
+              "name": "CnEVPost",
+              "url": "https://cnevpost.com/2027/01/01/byd-sales-dec-2026/"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://m.ithome.com/html/1050791.htm"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/BYD_Haishi_07_%28%E6%B5%B7%E7%8B%AE07_-_Sealion_07%29_EV_01_China_2025-03-28.jpg",
+          "imageCredit": {
+            "author": "Navigator84",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:BYD_Haishi_07_(海狮07_-_Sealion_07)_EV_01_China_2025-03-28.jpg",
+            "caption": "資料写真：中国・成都で撮影されたBYDの電気自動車（2025年3月28日、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-2101-03",
+          "title": "インド株、新年初の取引を小幅安で終了　原油高で石油関連株に売り",
+          "summary": "インド株式市場は2027年最初の取引となった1日、主要株価指数Nifty50が前日比0.14%安の2万5275.50、SENSEXが0.12%安の8万2154.55で取引を終えました。中東情勢をめぐる不透明感から北海ブレント原油が1バレル90ドルを超え、原油への輸入依存度が高いインドの物価や貿易収支への懸念が重荷となりました。石油販売大手各社の株価は1.7～2.3%下落しました。\n\n一方、二輪車メーカーのアイシャー・モーターズは12月の販売増加を受け、株価が約4.3%上昇しました。ルピーは対ドルで前日比0.1%安の1ドル＝93.55ルピーとなりました。",
+          "publishedAt": "2027-01-01T19:00:00+09:00",
+          "topics": [
+            "stocks",
+            "rates_fx",
+            "energy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター（株式）",
+              "url": "https://www.reuters.com/world/india/indian-shares-open-lower-mideast-worries-push-oil-above-90-2027-01-01/"
+            },
+            {
+              "name": "Financial Express",
+              "url": "https://www.financialexpress.com/market/sensex-nifty-live-updates-gift-nifty-asian-us-markets-nikkei-kospi-nasdaq-dow-jones-crude-oil-rupee-fii-dii-stock-market-outlook-stocks-to-watch-4423493/lite/"
+            },
+            {
+              "name": "ロイター（為替）",
+              "url": "https://www.reuters.com/world/india/rupee-poised-muted-kickoff-2027-94-support-tipped-draw-rbi-defence-2027-01-01/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/National_Stock_Exchange.jpg",
+          "imageCredit": {
+            "author": "312user",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Stock_Exchange.jpg",
+            "caption": "資料写真：ムンバイのインド国立証券取引所（2021年4月10日撮影、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-2045",
       "edition": "update",
@@ -8695,9 +8802,9 @@
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日の荒天でJALの国内線36便が欠航し、JR北海道は3日も札幌圏で間引き運転する方針です。首都圏でも強風でJRの運転見合わせが相次ぎ、1日夕方も宇都宮線・高崎線などで影響が続いています。北日本から西日本にかけて大雪や強風が予想され、Uターン時の交通障害に警戒が必要です。",
-      "updatedAt": "2027-01-01T18:58:00+09:00",
-      "articleCount": 10,
+      "summary": "元日の荒天でJALの国内線36便が欠航し、JR北海道は3日も札幌圏の間引き運転を予定しています。首都圏のJRでも運転見合わせが相次ぎ、栃木県では一時約1万9400軒の停電が発生した後、午後8時54分には約40軒まで減りました。北日本から西日本にかけて大雪や強風が予想され、Uターン時の交通障害に警戒が必要です。",
+      "updatedAt": "2027-01-01T20:54:00+09:00",
+      "articleCount": 11,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
       "imageCredit": {
         "author": "くろふね",
