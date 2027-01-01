@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T18:45:12+09:00",
+  "updatedAt": "2027-01-01T19:03:38+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,113 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-01-1903",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-01T19:03:38+09:00",
+      "markets": "",
+      "highlight": "首都圏のJR、強風で運転見合わせ相次ぐ　埼京線など再開、宇都宮線・高崎線は見合わせ続く",
+      "articles": [
+        {
+          "id": "2027-01-01-1903-01",
+          "title": "首都圏のJR、強風で運転見合わせ相次ぐ　埼京線など再開、宇都宮線・高崎線は見合わせ続く",
+          "summary": "元日の強風で運転を見合わせていた首都圏のJR各線のうち、東海道線や京浜東北線、埼京線、京葉線、武蔵野線では午後4時半までに運転が再開されました。JR東日本によると、午後6時58分時点で宇都宮線の東京―宇都宮間と高崎線の東京―高崎間では、ダイヤの乱れに伴う運行調整のため見合わせが続いています。\n\n湘南新宿ラインも新宿駅以北の宇都宮線・高崎線方面で運転を見合わせています。東海道線や京浜東北線などでは遅れや運休が残っており、利用者は最新の運行情報を確認する必要があります。",
+          "publishedAt": "2027-01-01T18:58:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "storyId": "japan-yearend-snow-2026",
+          "importance": 2,
+          "sources": [
+            {
+              "name": "JR東日本",
+              "url": "https://traininfo.jreast.co.jp/train_info/kanto.aspx"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1181657"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/JRE_Series_E233-7000_124.jpg",
+          "imageCredit": {
+            "author": "MaedaAkihiko",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRE_Series_E233-7000_124.jpg",
+            "caption": "資料写真：JR埼京線を走る列車（2025年9月6日撮影、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1903-02",
+          "title": "能登半島地震から3年、輪島市で犠牲者追悼式　県知事は復興への決意示す",
+          "summary": "能登半島地震の発生から3年となった1日、石川県輪島市で震災と2024年9月の奥能登豪雨の犠牲者を追悼する式典が開かれました。遺族や関係者が出席し、地震が起きた午後4時10分に黙とうをささげました。山野之義知事は、県内では2つの災害で777人が亡くなったと述べました。\n\n山野知事は被災者に寄り添い、災害の記憶と教訓を次世代に伝えながら復興を進める決意を示しました。石川県内では能登6市町と県庁にも献花台が設けられ、式典の様子が中継されました。",
+          "publishedAt": "2027-01-01T16:34:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "共同通信（大分合同新聞）",
+              "url": "https://www.oita-press.co.jp/1002000000/2027/01/01/NP2027010101000543"
+            },
+            {
+              "name": "石川テレビ（FNN）",
+              "url": "https://www.fnn.jp/articles/-/1181654"
+            },
+            {
+              "name": "石川県",
+              "url": "https://www.pref.ishikawa.lg.jp/fukkyuufukkou/souzoutekifukkousuishin/r9-tuitoushikikaisai.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/R6_noto_earthquake_wajima_burned-out-asaichi-area_2024-02-17_10.jpg",
+          "imageCredit": {
+            "author": "Hurohukidaikon",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:R6_noto_earthquake_wajima_burned-out-asaichi-area_2024-02-17_10.jpg",
+            "caption": "資料写真：能登半島地震で火災被害を受けた輪島朝市通り（2024年2月17日撮影、改変なし）"
+          }
+        },
+        {
+          "id": "2027-01-01-1903-03",
+          "title": "ウクライナ軍、年末年始の停戦違反で民間人6人死亡と発表　ロシア側は順守を主張",
+          "summary": "ウクライナ軍参謀本部は1日、年末年始の一時停戦が始まって以降、ロシア側による停戦違反で民間人6人が死亡、15人が負傷したと発表しました。参謀本部の集計では、現地時間1日午前8時までに5726件の違反があったとしています。ロシア側は前日の発表で停戦を守っているとし、逆にウクライナ側の違反を非難しました。\n\n停戦と捕虜交換は米国の仲介による協議の成果ですが、双方の見解は対立しており、被害や違反の数を独立に確認できていません。年末年始の停戦は日本時間2日午前6時1分までの予定です。",
+          "publishedAt": "2027-01-01T16:02:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "storyId": "ukraine-yearend-ceasefire-2026",
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/europe/russia-kills-six-violation-ceasefire-ukraine-says-2027-01-01/"
+            },
+            {
+              "name": "ウクルインフォルム",
+              "url": "https://www.ukrinform.net/rubric-ato/4200861-afu-general-staff-reports-5726-ceasefire-violations-by-russian-forces-including-55-assaults.html"
+            },
+            {
+              "name": "RBCウクライナ",
+              "url": "https://newsukraine.rbc.ua/news/russia-repeatedly-breaks-new-year-s-ceasefire-1798792908.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Destructions_in_Kharkiv_after_Russian_attack%2C_2024-05-14_%2801%29.jpg",
+          "imageCredit": {
+            "author": "ウクライナ国家非常事態庁ハルキウ州本部（kh.dsns.gov.ua）",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Destructions_in_Kharkiv_after_Russian_attack,_2024-05-14_(01).jpg",
+            "caption": "資料写真：ロシアの攻撃で損壊したハルキウの住宅（2024年5月14日撮影、改変なし）。今回の停戦中の被害ではありません。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-01-1845",
       "edition": "update",
@@ -8807,6 +8914,21 @@
   ],
   "stories": [
     {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "元日の荒天でJALの国内線36便が欠航し、JR北海道は3日も札幌圏で間引き運転する方針です。首都圏でも強風でJRの運転見合わせが相次ぎ、1日夕方も宇都宮線・高崎線などで影響が続いています。北日本から西日本にかけて大雪や強風が予想され、Uターン時の交通障害に警戒が必要です。",
+      "updatedAt": "2027-01-01T18:58:00+09:00",
+      "articleCount": 10,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
+      "imageCredit": {
+        "author": "くろふね",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
+        "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
+      }
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領はキューバへの地上部隊派遣を排除せず、カストロ一族は国を出ていくことになるとの見方を示しています。一方、ラウル・カストロ氏は12月31日の新年メッセージで、米国には触れずに国民に団結を呼びかけました。",
@@ -8822,26 +8944,11 @@
       "articleCount": 16
     },
     {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "元日の大雪でJALの国内線欠航は午後3時時点で36便、1428人に拡大し、JR北海道は3日も札幌圏の列車を間引き運転する方針です。長野県北部や群馬県北部に大雪警報が出るなど、北日本から西日本にかけて荒天が続く見通しです。Uターン時の交通障害に警戒が必要です。",
-      "updatedAt": "2027-01-01T15:30:00+09:00",
-      "articleCount": 9,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
-      "imageCredit": {
-        "author": "くろふね",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
-        "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
-      }
-    },
-    {
       "id": "ukraine-yearend-ceasefire-2026",
       "title": "ロシア・ウクライナの年末年始停戦と和平協議",
-      "summary": "米国の仲介で12月31日に発効したロシアとウクライナの年末年始の停戦は、双方が違反を非難しながらもおおむね維持され、日本時間1月2日朝まで続く予定です。プーチン大統領は新年演説で停戦や和平協議に触れず、ゼレンスキー大統領は戦時下の成果を強調しました。捕虜交換は30日と31日に計1400人が行われ、最終段階は1月7日を軸に調整されています。",
-      "updatedAt": "2027-01-01T08:03:00+09:00",
-      "articleCount": 4,
+      "summary": "米国の仲介で年末年始の停戦と大規模な捕虜交換が実現しましたが、ウクライナ軍は1日、停戦違反によって民間人6人が死亡、15人が負傷したと発表しました。ロシア側は停戦を守っていると主張しており、双方の見解は対立しています。停戦は日本時間2日朝までの予定です。",
+      "updatedAt": "2027-01-01T16:02:00+09:00",
+      "articleCount": 5,
       "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
     },
     {
