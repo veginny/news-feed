@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:03:49+09:00",
+  "updatedAt": "2027-01-02T00:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,42 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0045",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T00:45:00+09:00",
+      "markets": "東京市場は年始休場、NY市場も元日で休場です。",
+      "highlight": "ローマ教皇、モザンビーク北部のキリスト教徒襲撃に「深い悲しみ」　当局に信教の自由の保護訴え",
+      "articles": [
+        {
+          "title": "ローマ教皇、モザンビーク北部のキリスト教徒襲撃に「深い悲しみ」　当局に信教の自由の保護訴え",
+          "summary": "ローマ教皇レオ14世は1月1日正午（日本時間同日20時）、バチカンのサン・ピエトロ広場に面した窓からの「お告げの祈り」の後、モザンビーク北部で相次ぐキリスト教共同体への襲撃に「深い悲しみ」を表明しました。教皇は犠牲者と拘束されている人々のために祈ったと述べ、「すべての人の命と信教の自由を守るよう、当局に心から訴えます」と呼びかけました。\n\nバチカン・ニュースによると、12月20日にニアサ州ニペペ郡の共同体が襲われ、現地の大司教は34人のキリスト教徒が殺害されたと非難しています。CBSニュース（AP）は、支援団体「エイド・トゥ・ザ・チャーチ・イン・ニード」の話として、礼拝中の教会から男性約50人が連れ去られ、34人の遺体が見つかり16人の行方が分かっていないと伝えています。犯行は過激派組織「イスラム国」（IS）に忠誠を誓う武装勢力によるものとされています。教皇は同日のミサの説教で、世界の救いは権力への崇拝や技術進歩の加速では保証されないと述べ、第60回「世界平和の日」のメッセージでは軍事利用されるAIへの警戒を呼びかけました。",
+          "sources": [
+            {
+              "name": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html"
+            },
+            {
+              "name": "CBS News（AP）",
+              "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/"
+            },
+            {
+              "name": "Vatican News",
+              "url": "https://www.vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html"
+            }
+          ],
+          "publishedAt": "2027-01-01T21:17:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/655e96c8-4c65-4887-b881-cebe06506da8/thumbnail/1200x630g8/26c69336a9e97fe20a7ba1a15ba6078b/gettyimages-2311848614.jpg",
+          "id": "2027-01-02-0045-01"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0003",
       "edition": "update",
@@ -8315,164 +8351,6 @@
       ]
     },
     {
-      "id": "2026-12-30-0041",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T00:41:00+09:00",
-      "markets": "29日の東京市場は日経平均株価が808円54銭高の6万0755円81銭で取引を終え、ドル円は午後3時時点で1ドル＝162円台後半でした（ロイター）。",
-      "highlight": "ロシアとウクライナ、30～31日に捕虜1400人を交換へ　トランプ氏が発表",
-      "articles": [
-        {
-          "title": "ロシアとウクライナ、30～31日に捕虜1400人を交換へ　トランプ氏が発表",
-          "summary": "トランプ米大統領は29日、自身のSNSで、ロシアとウクライナが30日と31日にベラルーシで双方700人ずつ、計1400人の捕虜を交換すると明らかにしました。米国の仲介でアブダビで合意した枠組みに基づく最後の交換で、捕虜は新年までに帰国できる見通しだとしています。トランプ氏は、ベラルーシのルカシェンコ大統領、ロシアのプーチン大統領、ウクライナのゼレンスキー大統領に謝意を示しました。\n\nトランプ氏はまた、新年の停戦がモスクワ時間31日午前0時1分（日本時間31日午前6時1分）に始まるとし、双方が約束を完全に守ることを期待すると述べました。インタファクス・ウクライナ通信によると、停戦は日本時間1月2日午前6時1分までの予定です。同じ枠組みでは12月15～16日に双方1002人ずつ、計2004人の交換が行われており、今回の交換が予定どおり進むかが焦点です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344721"
-            },
-            {
-              "name": "Kyiv Post（AFP）",
-              "url": "https://www.kyivpost.com/post/94185"
-            },
-            {
-              "name": "インタファクス・ウクライナ",
-              "url": "https://en.interfax.com.ua/news/general/1259411.html"
-            }
-          ],
-          "publishedAt": "2026-12-29T23:59:00+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/e/f/1200x/img_ef85b7dd347bce4a44ddb29012187dfa61934.jpg",
-          "id": "2026-12-30-0041-01"
-        },
-        {
-          "title": "プーチン大統領、キューバ大統領と電話会談　米国の攻撃を「国際法違反」と批判",
-          "summary": "ロシアのプーチン大統領は29日、キューバのディアスカネル大統領と電話で会談しました。ロシア大統領府によると、プーチン氏は、米国が28日にキューバに対して行った攻撃は国際法に違反するとの見解を伝え、キューバ政府と国民への連帯を表明しました。\n\nロシア大統領府は28日にも米国の攻撃を非難していました。国連安全保障理事会は、日本時間30日午前0時からの予定でキューバ情勢をめぐる緊急会合を開くことになっており、各国の主張が注目されます。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344722"
-            },
-            {
-              "name": "コメルサント",
-              "url": "https://www.kommersant.ru/doc/9226710"
-            }
-          ],
-          "publishedAt": "2026-12-29T23:44:00+09:00",
-          "topics": [
-            "diplomacy"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/3/1200x/img_b39d42bd5e246629fd50f69c09d48a0c64380.jpg",
-          "id": "2026-12-30-0041-02"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-0006",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T00:06:27+09:00",
-      "markets": "",
-      "highlight": "Google、Gemini 4の2モデルのコード流出を公表　テスト環境に不正アクセス",
-      "articles": [
-        {
-          "id": "2026-12-30-0006-01",
-          "title": "Google、Gemini 4の2モデルのコード流出を公表　テスト環境に不正アクセス",
-          "summary": "Googleは29日、12月24日から25日にかけてGeminiの独立したクラウドテスト環境が不正アクセスを受けたと発表しました。攻撃者は従業員の認証情報に関係する脆弱性を悪用し、公開済みのGemini 4 HydrogenとGemini 4 Carbonの一部バージョンのコードの複製を取得したということです。流出したコードの具体的な範囲は明らかにしていません。\n\nGoogleは不正アクセスを遮断し、モデルの改変や顧客・利用者・学習データへの不正アクセス、未発表の次世代モデルへのアクセスを示す兆候は確認していないと説明しています。製品やサービスは通常通り稼働しており、捜査当局と協力して調査を進めています。",
-          "publishedAt": "2026-12-29T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "security"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Google（公式発表）",
-              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Google-headquarters.jpg",
-          "imageCredit": {
-            "author": "Steven Arnold",
-            "license": "CC BY 3.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google-headquarters.jpg",
-            "caption": "資料写真：米カリフォルニア州のGoogle本社（2009年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0006-02",
-          "title": "ByteDance、世界モデル「SeedWorld」の詳細を公開　物体やカメラの動きを細かく制御",
-          "summary": "中国のByteDanceは29日、時間と空間の変化を生成する世界モデル「SeedWorld 1.0 Preview」の詳細を公式サイトで公開しました。画像や映像、スケッチ、テキストなどを組み合わせて一貫した場面を構築し、物の動きやカメラの経路、指定した条件で起こるイベントを制御できます。時間を止めたまま別の視点から場面を描く機能や、キーボードとマウスによる操作もデモで示しました。\n\n同社は物理現象の予測や長時間の場面の整合性などで他の世界モデルを上回ったとする独自評価も公表しました。ゲームやデザインのほか、ロボットの訓練用シミュレーションへの活用を想定しています。12月16日に発表されたプレビュー版に続く詳細の公開で、一般提供の開始時期は示されていません。",
-          "publishedAt": "2026-12-29T23:53:00+09:00",
-          "topics": [
-            "ai",
-            "software"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "ByteDance Seed（公式）",
-              "url": "https://seed.bytedance.com/en/seedworld"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/429.htm"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/AVIC_Plaza_A2_%2820220411155409%29.jpg",
-          "imageCredit": {
-            "author": "N509FZ",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AVIC_Plaza_A2_(20220411155409).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：北京のByteDanceオフィスビル（2022年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0006-03",
-          "title": "シンガポールの本人確認システムに不正アクセス　国営宝くじ運営会社の49万4000人分に影響",
-          "summary": "シンガポールの国営宝くじ運営会社Singapore Poolsは29日、顧客の本人確認に使うシステムへの不正アクセスによって約49万4000人の個人情報が影響を受けたと発表しました。26日に検知した事案で、氏名や身分証明書番号、住所、生年月日、国籍のほか、本人確認書類約500件にもアクセスされたということです。店舗またはオンラインのビデオ通話で本人確認を行った利用者が対象となり、政府の電子認証Singpassを使った利用者は対象外です。\n\n同社は対象システムを停止し、口座や残高、パスワードへの影響、不正な金融取引を示す証拠は確認されていないと説明しています。対象者には30日に通知する予定です。",
-          "publishedAt": "2026-12-29T20:45:00+09:00",
-          "topics": [
-            "security"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Bloomberg（The Edge Singapore）",
-              "url": "https://www.theedgesingapore.com/news/cybersecurity/singapore-gaming-operator-latest-be-hit-cyber-hack"
-            },
-            {
-              "name": "CNA",
-              "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/singapore-pools-advancer-global-join-growing-list-cyberattack-targets-city-state-2026-12-29/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Singapore_Pools_Head_Office_20210503_125649.jpg",
-          "imageCredit": {
-            "author": "ZKang123",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Pools_Head_Office_20210503_125649.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：Singapore Pools本社（2021年、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8702,7 +8580,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2027-01-01T16:29:00+09:00",
-      "articleCount": 13
+      "articleCount": 12
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
