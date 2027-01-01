@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T03:05:59+09:00",
+  "updatedAt": "2027-01-02T05:05:55+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,109 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0505",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T05:05:55+09:00",
+      "markets": "",
+      "highlight": "米ニューヨークのマンハッタンでトラックが爆発、8人負傷　当局は事故として調査",
+      "articles": [
+        {
+          "id": "2027-01-02-0505-01",
+          "title": "米ニューヨークのマンハッタンでトラックが爆発、8人負傷　当局は事故として調査",
+          "summary": "米ニューヨーク市マンハッタンのイーストビレッジで1日、小型トラックが爆発し、市消防局によると少なくとも8人が負傷しました。負傷者のうち2人は重傷、2人は中程度のけが、4人は軽傷です。周辺の建物では窓が割れるなどの被害が確認され、消防隊が現場で捜索を続けました。\n\nAP通信によると、当局は事故として調査しています。爆発の詳しい原因はまだ明らかになっていません。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/truck-explosion-injuries-0a7cdb1bb419814f713b3f6b04cfbd3f"
+            },
+            {
+              "name": "FOX 5 New York",
+              "url": "https://www.fox5ny.com/news/vehicle-explosion-in-manhattans-east-village-sends-8-to-hospital-street-covered-in-debris"
+            },
+            {
+              "name": "Patch",
+              "url": "https://patch.com/new-york/east-village/explosion-under-investigation-east-village-reports"
+            }
+          ],
+          "publishedAt": "2027-01-02T02:14:00+09:00",
+          "topics": [
+            "us",
+            "society"
+          ],
+          "importance": 2
+        },
+        {
+          "id": "2027-01-02-0505-02",
+          "title": "英国、イラン駐在の職員を一時退避　大使館は遠隔業務を継続",
+          "summary": "英国外務省は1日、イランの治安情勢を理由に、同国に駐在する英国職員を予防的措置として一時退避させたと発表しました。テヘランの英国大使館は遠隔で業務を継続します。同省はイランへの渡航を全面的に控えるよう勧告しており、緊急時の対面での領事支援もできないとしています。\n\n米国で対イラン軍事行動再開の可能性が報じられる中、トランプ大統領は12月31日に現時点で差し迫った行動は予定していないと述べました。英国政府は、中東で情勢が急激に悪化するおそれがあるとして、現地にいる自国民に安全情報を確認するよう求めています。",
+          "sources": [
+            {
+              "name": "英国外務省",
+              "url": "https://www.gov.uk/foreign-travel-advice/iran"
+            },
+            {
+              "name": "Sky News",
+              "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110"
+            },
+            {
+              "name": "ITV News",
+              "url": "https://www.itv.com/news/2027-01-01/foreign-office-staff-withdrawn-from-iran-amid-fears-about-security-situation"
+            }
+          ],
+          "publishedAt": "2027-01-02T02:05:51+09:00",
+          "topics": [
+            "diplomacy",
+            "security",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
+          "imageCredit": {
+            "author": "Government of the United Kingdom",
+            "license": "Open Government Licence v1.0",
+            "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
+            "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-0505-03",
+          "title": "ベネズエラ野党のマチャド氏、1月23日の集会呼びかけ　大統領選の日程明示を要求",
+          "summary": "ベネズエラの野党指導者マリア・コリナ・マチャド氏は1日、新年のメッセージで、23日に国内外で集会を開き、2027年の大統領選挙の日程を明示するよう求める考えを表明しました。同日は1958年にペレス・ヒメネス政権が崩壊した記念日に当たります。マチャド氏は昨年10月に国外から帰国して以来、選挙に向けた政治活動を進めています。\n\nマドゥロ前大統領が米国に拘束された後、デルシー・ロドリゲス氏が暫定大統領を務めています。AFP通信によると政府と野党の一部は第5回の交渉を進めていますが、選挙日程はまだ決まっておらず、マチャド氏の政党はこの交渉には参加していません。",
+          "sources": [
+            {
+              "name": "AFP通信（Unitel掲載）",
+              "url": "https://unitel.bo/noticias/agencias/lider-opositora-de-venezuela-llama-a-manifestarse-para-elecciones-en-2027-IJ25861678"
+            },
+            {
+              "name": "2001 Online",
+              "url": "https://2001online.com/nacionales/maria-corina-machado-convoca-actividad-de-calle-para-exigir-elecciones-presidenciales-1-de-enero-20270101125900"
+            },
+            {
+              "name": "TN",
+              "url": "https://artear-tn-prod.web.arc-cdn.net/internacional/2027/01/01/maria-corina-machado-convoco-a-una-movilizacion-internacional-para-exigir-la-fecha-de-las-elecciones-en-venezuela/"
+            }
+          ],
+          "publishedAt": "2027-01-02T02:05:36+09:00",
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Maria_Corina_Machado_en_Carabobo%2C_2026.jpg",
+          "imageCredit": {
+            "author": "SantanaZ",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maria_Corina_Machado_en_Carabobo,_2026.jpg",
+            "caption": "資料写真：帰国後、ベネズエラのカラボボ州で支持者に手を振るマチャド氏（2026年10月25日、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0305",
       "edition": "update",
@@ -2020,7 +2123,8 @@
           ],
           "importance": 2,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/7/1200x/img_277c047a0e9e72e9383263cbae51eaf8102678.jpg",
-          "id": "2027-01-01-1045-01"
+          "id": "2027-01-01-1045-01",
+          "storyId": "iran-us-tensions-2027"
         },
         {
           "title": "EU、ロシア産LNGの輸入を全面禁止　1月1日から、パイプラインガスは27年秋に",
@@ -3771,7 +3875,8 @@
           ],
           "importance": 2,
           "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/7/1200x/img_277c047a0e9e72e9383263cbae51eaf8102678.jpg",
-          "id": "2026-12-31-2045-02"
+          "id": "2026-12-31-2045-02",
+          "storyId": "iran-us-tensions-2027"
         }
       ]
     },
@@ -4755,7 +4860,8 @@
           ],
           "importance": 2,
           "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/3/8/1620wm/img_38eed317fbd2af50cd884a9976403fa068572.jpg",
-          "id": "2026-12-31-1040-01"
+          "id": "2026-12-31-1040-01",
+          "storyId": "iran-us-tensions-2027"
         },
         {
           "title": "アルゼンチン北西部で猛暑、37人死亡　一部で気温55度",
@@ -8070,172 +8176,6 @@
       ]
     },
     {
-      "id": "2026-12-30-0503",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T05:03:16+09:00",
-      "markets": "",
-      "highlight": "スターライナー無人試験機の燃料搭載を開始　1月20日打ち上げ目標",
-      "articles": [
-        {
-          "id": "2026-12-30-0503-01",
-          "title": "スターライナー無人試験機の燃料搭載を開始　1月20日打ち上げ目標",
-          "summary": "NASAは日本時間30日、ボーイングの宇宙船「スターライナー1」の打ち上げに向けた燃料搭載作業が今週始まったと発表しました。打ち上げは最短で2027年1月20日午前4時35分（日本時間）を予定しており、今回は飛行士を乗せない技術評価ミッションです。\n\n地球低軌道で推進系などの性能データを取得し、前回の有人試験飛行後に施した改修の効果を検証します。試験飛行の終了後、宇宙船は米国西部に着陸する予定です。NASAとボーイングは、早ければ2028年の有人交代飛行実現に向けて認証作業を進めています。",
-          "publishedAt": "2026-12-30T04:30:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/"
-            },
-            {
-              "name": "NASA ミッション概要",
-              "url": "https://www.nasa.gov/mission/nasas-boeing-starliner-1/"
-            }
-          ],
-          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2024/06/blog_iss071e171074.jpg",
-          "imageCredit": {
-            "author": "NASA",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "sourceUrl": "https://www.nasa.gov/blogs/commercialcrew/2026/12/29/nasas-boeing-starliner-1-spacecraft-fueling-begins/",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "caption": "資料写真：2024年6月6日の有人試験飛行でISSに接近するスターライナー（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0503-02",
-          "title": "J&J、タルク訴訟の約55億ドル和解を進める方針　来年1～3月に30億ドル支払いへ",
-          "summary": "米医薬品大手ジョンソン・エンド・ジョンソン（J&J）は29日、タルクを含むベビーパウダーなどが卵巣がんを引き起こしたとする訴訟の和解を進めると発表しました。同社は原告側から幅広い支持が得られたとして、初回支払いの30億ドルを2027年1～3月に実施する方針です。\n\n7月に提示した和解案には当時約7万6000件の請求の95％以上の参加という条件があり、原告側弁護士によると今回の和解対象は約7万人です。同社は支払総額を約55億ドル、原告側弁護士は約58億ドルと見込んでおり、最終額は参加者数などで変動します。J&Jは製品が安全であると主張しており、和解は既存の請求のみを対象とします。",
-          "publishedAt": "2026-12-30T01:20:07+09:00",
-          "topics": [
-            "health",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Johnson & Johnson",
-              "url": "https://www.factsabouttalc.com/johnson-johnson-statement-on-talc-ovarian-resolution"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/JohnsonJohnson_HQ_building.jpg",
-          "imageCredit": {
-            "author": "Ekem",
-            "license": "Public domain（権利者による放棄）",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JohnsonJohnson_HQ_building.jpg",
-            "licenseUrl": "https://commons.wikimedia.org/wiki/File:JohnsonJohnson_HQ_building.jpg",
-            "caption": "資料写真：米ニュージャージー州のJ&J本社（2006年、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-0503-03",
-          "title": "米FDA、医療用品大手メドラインに品質管理の警告　医薬品検査施設の不備を指摘",
-          "summary": "米食品医薬品局（FDA）は29日、医療用品大手メドラインの医薬品検査施設に対し、製造・品質管理基準への重大な違反を指摘した警告書を公開しました。18日付の警告書は、7月にイリノイ州マンデラインの施設を立ち入り検査した結果に基づいています。\n\nFDAは微生物検査の手順や検査情報を管理するコンピューターシステムの検証が不十分だったと指摘しました。FDAは同社の改善策に不足があるとして、過去3年間の重要な調査結果を独立した立場から見直すことなどを求めました。警告書の受領から5日以内に当局へ連絡し、改善措置を協議するよう要請しています。",
-          "publishedAt": "2026-12-30T02:48:56+09:00",
-          "topics": [
-            "health",
-            "us"
-          ],
-          "importance": 1,
-          "sources": [
-            {
-              "name": "米FDA",
-              "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/medline-inc-739630-12182026"
-            },
-            {
-              "name": "Reuters",
-              "url": "https://www.reuters.com/legal/litigation/us-fda-issues-third-warning-medline-over-manufacturing-quality-violations-2026-12-29/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/FDA_Bldgs_1_and_21_-_Exterior_with_Flag_Pole_%285160771909%29.jpg",
-          "imageCredit": {
-            "author": "U.S. Food and Drug Administration",
-            "license": "Public domain（米国政府の公式撮影）",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:FDA_Bldgs_1_and_21_-_Exterior_with_Flag_Pole_(5160771909).jpg",
-            "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies",
-            "caption": "資料写真：FDA本部と医薬品評価研究センターの建物（2009年、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-0440",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T04:40:00+09:00",
-      "markets": "29日の東京市場は日経平均株価が808円54銭高の6万0755円81銭で取引を終え、ドル円は午後3時時点で1ドル＝162円台後半でした（ロイター）。",
-      "highlight": "スペイン国王、国民党のフェイホー党首を首相候補に指名　1月中旬に信任投票へ",
-      "articles": [
-        {
-          "title": "スペイン国王、国民党のフェイホー党首を首相候補に指名　1月中旬に信任投票へ",
-          "summary": "スペインのフェリペ国王は29日、11月29日の総選挙で第1党となった国民党（PP）のアルベルト・ヌニェスフェイホー党首を首相候補に指名しました。ロイター通信によると、各党との協議を終えた国王の決定を下院議長が発表しました。AP通信は、議会での信任投票は1月中旬ごろになる見通しだと伝えています。\n\n国民党は下院（定数350）で過半数に届かず、52議席を持つVox（AP通信とロイター通信は極右政党と表記）の支持が必要です。AP通信によると両党の議席は合わせて184で、Voxはフェイホー氏を支持するとしていますが、連立に向けた協議は続いています。総選挙では8年余り続いたサンチェス首相の社会労働党政権が敗れ、サンチェス氏は後任が就任するまで暫定的に首相を務めます。",
-          "sources": [
-            {
-              "name": "Yahoo News（ロイター）",
-              "url": "https://www.yahoo.com/news/articles/spanish-king-nominates-conservative-feijoo-133456859.html"
-            },
-            {
-              "name": "ABC News（AP）",
-              "url": "https://abcnews.com/International/wireStory/spains-king-nominates-feijo-prime-minister-after-wrapping-139235952"
-            }
-          ],
-          "publishedAt": "2026-12-29T22:34:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://s.yimg.com/lo/mysterio/api/2fc6eaf75ec48b396dd67cb81bd31bbf1628daa78c016bef4e1d625396f887b1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fd21a1b3c3087d0ff65a81b46a645ff8c.jpg_up.jpg",
-          "id": "2026-12-30-0440-01"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-0405",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T04:05:12+09:00",
-      "markets": "",
-      "highlight": "ISSの外部冷却系統が正常運転に復帰　3回目の船外活動を完了",
-      "articles": [
-        {
-          "id": "2026-12-30-0405-01",
-          "title": "ISSの外部冷却系統が正常運転に復帰　3回目の船外活動を完了",
-          "summary": "NASAは、国際宇宙ステーション（ISS）の外部冷却装置を修理する3回目の船外活動が日本時間30日午前3時33分に終了したと発表しました。約6時間27分の活動で、アニル・メノン飛行士とジョシュア・カトリク飛行士が予備ポンプの配管接続を完了し、故障したポンプを外部の保管場所へ移しました。\n\n地上管制チームは新しいポンプの起動に成功し、冷却系統Bは正常に稼働しています。この系統は21日に停止しており、一部の機器への電力供給が停止されていました。NASAは今後数日かけて、それらの機器や実験装置を順次復旧させる方針です。",
-          "publishedAt": "2026-12-30T03:49:00+09:00",
-          "topics": [
-            "space"
-          ],
-          "importance": 2,
-          "storyId": "iss-cooling-system-repair",
-          "sources": [
-            {
-              "name": "NASA",
-              "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
-            },
-            {
-              "name": "Spaceflight Now",
-              "url": "https://spaceflightnow.com/live/"
-            }
-          ],
-          "imageUrl": "https://images-assets.nasa.gov/image/iss075e0330129/iss075e0330129~large.jpg",
-          "imageCredit": {
-            "author": "NASA / Anil Menon",
-            "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-            "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
-            "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-            "caption": "資料写真：12月27日の冷却装置修理の船外活動中、自撮りするアニル・メノン飛行士（改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8438,6 +8378,21 @@
   ],
   "stories": [
     {
+      "id": "iran-us-tensions-2027",
+      "title": "米国とイランの緊張、外交協議の行方",
+      "summary": "米国でイランへの軍事行動再開が検討されていると報じられる中、英国は1月1日に駐在職員を一時退避させました。イランは3日に周辺国の外相らとの協議を予定しており、緊張緩和に向けた外交の行方が焦点です。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
+      "imageCredit": {
+        "author": "Government of the United Kingdom",
+        "license": "Open Government Licence v1.0",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
+        "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
+      },
+      "articleCount": 4,
+      "updatedAt": "2027-01-02T02:05:51+09:00"
+    },
+    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領はキューバへの地上部隊派遣を排除していません。米情報機関は12月31日付の議会への書簡で、キューバが中国などの支援を受けて無人機開発を進めてきたとの評価を開示しました。",
@@ -8527,21 +8482,6 @@
       },
       "articleCount": 1,
       "updatedAt": "2027-01-01T04:37:00+09:00"
-    },
-    {
-      "id": "iss-cooling-system-repair",
-      "title": "国際宇宙ステーションの外部冷却装置の故障と修理",
-      "summary": "ISSの外部冷却系統の一つが12月21日に停止し、別の系統で冷却を維持してきました。日本時間30日午前3時33分に3回目の船外活動が終了し、交換したポンプの起動に成功、冷却系統Bは正常運転に復帰しました。NASAは停止していた機器や実験装置への電力供給を今後数日かけて順次復旧させる方針です。",
-      "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/blog-menon-useva-102-122426.jpg",
-      "imageCredit": {
-        "author": "NASA+",
-        "license": "NASA Media Usage Guidelines（情報・報道目的の利用可）",
-        "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/24/astronauts-complete-first-spacewalk-for-thermal-repairs/",
-        "caption": "12月24日、船外活動を終えエアロックへ向かうアニル・メノン飛行士"
-      },
-      "articleCount": 1,
-      "updatedAt": "2026-12-30T03:49:00+09:00"
     },
     {
       "id": "gsdf-matsumoto-private-training",
