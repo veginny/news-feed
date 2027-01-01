@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T05:05:55+09:00",
+  "updatedAt": "2027-01-02T06:06:45+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,50 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-0606",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T06:06:45+09:00",
+      "markets": "",
+      "highlight": "米次期下院議長ジェフリーズ氏、先端AIの開発一時停止を主張　安全性の確保が条件",
+      "articles": [
+        {
+          "id": "2027-01-02-0606-01",
+          "title": "米次期下院議長ジェフリーズ氏、先端AIの開発一時停止を主張　安全性の確保が条件",
+          "summary": "米民主党のハキーム・ジェフリーズ次期下院議長は、1日に報じられた英紙フィナンシャル・タイムズのインタビューで、人々の安全が確保されるまで先端AIモデルの開発を減速し、一時停止する必要があるとの考えを示しました。ロイター通信によると、AI投資を巡る市場の過熱についても注視していると述べました。\n\n米民主党は3日に発足する新議会で上下両院の多数派となり、昨年12月にはAIの安全性や市民の権利を保護するための政策方針を公表しています。2月には下院のエネルギー・商業委員会で、主要AI企業の経営者らが証言する予定です。今回の発言は次期議長の政策上の主張であり、開発停止を義務付ける措置が決定したわけではありません。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+            },
+            {
+              "name": "ジェフリーズ議員事務所（AI政策方針）",
+              "url": "https://jeffries.house.gov/2026/12/16/speaker-designate-jeffries-house-democratic-commission-on-ai-and-the-innovation-economy-release-ai-bill-of-rights/"
+            },
+            {
+              "name": "Omni",
+              "url": "https://omni.se/jeffries-utvecklingen-av-ai-maste-sattas-pa-paus/a/mM1Xkp"
+            }
+          ],
+          "publishedAt": "2027-01-02T00:45:08+09:00",
+          "topics": [
+            "ai",
+            "politics",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rep-Hakeem-Jeffries-Official-Portrait.jpg",
+          "imageCredit": {
+            "author": "Office of Representative Hakeem Jeffries",
+            "license": "Public domain（米連邦議会公式写真）",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Congress",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rep-Hakeem-Jeffries-Official-Portrait.jpg",
+            "caption": "資料写真：ハキーム・ジェフリーズ米下院議員の公式写真（2021年1月1日、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0505",
       "edition": "update",
