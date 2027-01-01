@@ -1,7 +1,519 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T13:31:03+09:00",
+  "updatedAt": "2027-01-01T13:31:36+09:00",
   "explainers": [
+    {
+      "id": "2027-01-01-airbuds-music-app",
+      "title": "解説：番外編 友だちと曲を見せ合う「Airbuds」 音楽のSNSは根づくか",
+      "lead": "米国の高校生や大学生を中心に使われ、日本の高校生も紹介する音楽アプリ「Airbuds（エアバッズ）」。友だちの再生中の曲がホーム画面に並ぶこのアプリは、どんな仕組みで、誰が作ったのか。新しい名前「Tunesimo」、Spotifyの追い上げ、データの扱いまで図で整理した番外編です。",
+      "category": "tech",
+      "topics": [
+        "tech",
+        "software",
+        "startups",
+        "us",
+        "culture"
+      ],
+      "publishedAt": "2027-01-01T13:30:00+09:00",
+      "readingMinutes": 11,
+      "coverImage": {
+        "url": "https://techcrunch.com/wp-content/uploads/2025/09/cover.jpg?resize=1200,788",
+        "credit": "Airbuds（テッククランチ）",
+        "sourceUrl": "https://techcrunch.com/2025/09/17/airbuds-is-the-music-social-network-apple-and-spotify-wish-they-had-built/"
+      },
+      "blocks": [
+        {
+          "type": "heading",
+          "text": "要点"
+        },
+        {
+          "type": "keyPoints",
+          "items": [
+            "何のアプリか: 友だちがいま聴いている曲を、スマートフォンのホーム画面のウィジェットで見せ合うアプリです。SpotifyやApple Musicなどの配信サービスとつなぐと、聴いた曲が自動で友だちに届き、スタンプや写真で反応できます。",
+            "名前が変わった: 正式な名前は「Airbuds Widget」でしたが、2026年10月末から「Tunesimo（チューンシモ）」に変わりました。開発元は米サンフランシスコのCapp Inc.で、運営は同じです。",
+            "どれほど使われているか: 会社によると、2025年9月の時点でダウンロードは1500万回を超え、月に500万人、毎日150万人が使っています。米国の高校生と大学生が中心で、日本でも高校生が紹介しています。",
+            "作り手は: 音楽のブックマークや声の日記のアプリを作ってきたジル・プパルダン氏らです。もう一人の共同創業者は、友だちの居場所を地図で見せ合うアプリZenlyで働いていました。",
+            "心配な点と見通し: 聴いている曲は気分や私生活も映します。位置情報や連絡先の扱い、友だちを招く仕組みにも目を向ける必要があります。Spotifyも2026年に同じような機能を始め、独立したアプリとして残れるかが問われます。"
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "背景：Airbudsとはどんなアプリか"
+        },
+        {
+          "type": "paragraph",
+          "text": "「Airbuds（エアバッズ）」は、友だち同士で「いま何を聴いているか」を見せ合う音楽のSNSアプリです。ワイヤレスイヤホンを指す「エアバッズ」と同じ読み方ですが、イヤホンの製品ではありません。2019年に米国で話題になった、スポーツ選手のプレイリストを聴ける「Earbuds」という別のアプリとも関係はありません。App Storeでの正式な名前は「Airbuds Widget」で、日本のApp Storeでは「友達の音楽」という副題がついています。"
+        },
+        {
+          "type": "paragraph",
+          "text": "使い方の中心は、iPhoneやAndroidのホーム画面に置く小さな窓、ウィジェットです。Spotify、Apple Music、YouTube Music、Amazon Music、SoundCloud、Audiomack、Deezerのどれかとつなぐと、友だちが聴いた曲のジャケットと顔写真がウィジェットに並びます。アプリを開かなくても、ホーム画面を見るだけで友だちの様子がわかる作りです（App Store、Google Playの説明）。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-airbuds-music-app-features.png?v=17ad4c05d4",
+          "caption": "図1　Airbudsでできること（App Store、テッククランチ、アプリのヘルプをもとに作成）"
+        },
+        {
+          "type": "image",
+          "url": "https://techcrunch.com/wp-content/uploads/2025/09/cover.jpg?resize=1200,788",
+          "caption": "Airbudsのウィジェットを並べたiPhoneのホーム画面。友だちがいま聴いている曲のジャケットと顔写真が並び、1週間のまとめ（weekly recap）や、同じ曲を聴いた友だちを知らせる表示もある",
+          "credit": "Airbuds（テッククランチ）",
+          "sourceUrl": "https://techcrunch.com/2025/09/17/airbuds-is-the-music-social-network-apple-and-spotify-wish-they-had-built/"
+        },
+        {
+          "type": "paragraph",
+          "text": "曲には絵文字やステッカー、背景を切り抜いた自撮り写真で反応でき、アプリの中で曲の一部を再生したり、友だちとメッセージを交わしたりもできます。毎週日曜日には、その週によく聴いたアーティストや曲をまとめた「Weekly Recap（週のまとめ）」が届き、画像にしてほかのSNSに載せられます。プロフィールの「Space」には、好きなアーティストや歌詞、写真を並べて自分らしさを見せられます（テッククランチ）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "遊びの要素も多くあります。友だちと同じ曲をほぼ同じ時間に聴くと知らせる「Tune Twins」、好みの近さを示す相性の点数、聴いた曲が平均で何年前に出た曲かを示す「Music Age」などです（ゲーム業界の分析サイトDeconstructor of Fun、アプリのヘルプ）。聴いていることを知られたくないときは「Ghost Mode」を使うと、1時間だけ再生の記録を隠せます。"
+        },
+        {
+          "type": "paragraph",
+          "text": "日本の高校生新聞は2025年12月、東京の高校1年生の記者による紹介記事を載せました。記者は留学先で現地の友だちから教わり、その土地で人気の曲を知ったり、コメントやスタンプで会話したりしたといいます。記事はこのアプリを「BeRealの音楽版」と表現し、「離れた場所にいても同じ音楽を楽しんでいる感覚になれる」と書いています。"
+        },
+        {
+          "type": "image",
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/koukouseisinbun/20251219/20251219121533.jpg",
+          "caption": "高校生記者がAirbudsで音楽を楽しむ画面。友だちが聴いた曲のジャケットの下に、Spotifyで再生するボタンとリアクションのボタンが並ぶ",
+          "credit": "高校生新聞社",
+          "sourceUrl": "https://www.koukouseishinbun.jp/articles/-/2025/12/24/150000_1"
+        },
+        {
+          "type": "heading",
+          "text": "仕組み：聴いた曲はどうやって届くのか"
+        },
+        {
+          "type": "paragraph",
+          "text": "Airbudsそのものは音楽を配信していません。利用者が使っている配信サービスの再生の記録を読み取り、それを友だちに見せています。最初に自分の配信サービスのアカウントとつなぐと、その後は何もしなくても、聴いた曲が自動で友だちのウィジェットに届きます。共同創業者のプパルダン氏は、この手軽さを「要するに、手間がかからない」と説明しています（テッククランチ）。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-airbuds-music-app-flow.png?v=89a406812d",
+          "caption": "図2　聴いた曲が友だちに届くまで（アプリのヘルプ、テッククランチ、解説サイトadigitalboomをもとに作成）"
+        },
+        {
+          "type": "paragraph",
+          "text": "ただし、何でもそのまま映るわけではありません。アプリのヘルプによると、Spotifyでは曲を最後まで聴くと記録されますが、終わりの15秒より前で止めた曲は載りません。Apple Musicでは、いま再生中の曲が出ないことや、同じ曲を繰り返しても1回にしか数えないことがあると案内しています。解説サイトのadigitalboomによると、iPhoneのウィジェットが新しくなるのはおよそ15分ごとです。"
+        },
+        {
+          "type": "paragraph",
+          "text": "この手軽さは、広がり方とも結びついています。テッククランチによると、友だちを招かないと使えない機能があり、たとえば週のまとめは、友だちを招くまで上位3人のアーティストしか見られません。プパルダン氏は、このアプリは友だちを加えて初めて成り立つと話しています。友だちが一人増えるたびにウィジェットに並ぶ曲が増え、開く理由が増えるという作りです。"
+        },
+        {
+          "type": "heading",
+          "text": "経緯：作り手と、ここまでの歩み"
+        },
+        {
+          "type": "paragraph",
+          "text": "共同創業者のジル・プパルダン氏は、学生のころから消費者向けの製品を作ってきました。音楽をブックマークして集めるサービス「Whyd」、声で操作するスマートスピーカー、友だちのグループで短い声の日記を毎朝届ける「Cappuccino」（2021年にテッククランチが紹介）です。もう一人の共同創業者のガウェン・アラブ氏は、WhydでCTO（技術の責任者）を務め、その後、友だちの居場所を地図で見せ合うアプリ「Zenly」で働きました（テッククランチ）。Zenlyは2017年にSnapに買収され、2022年には月に3500万人が使っていましたが、2023年2月に終了しました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cappuccinoのチームは、アプリと技術を別の会社に売ったあと、ウィジェットを使うアプリに移りました。プパルダン氏は、iPhoneのウィジェットが10代に人気なのを見て、友だちが聴いている曲を映すウィジェットを考えたといいます（テッククランチ）。解説サイトadigitalboomがAppleの公開データから示したところでは、App Storeでの最初の配信は2022年10月21日です。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-airbuds-music-app-timeline.png?v=e625dcd5f4",
+          "caption": "図3　Airbudsの歩み（テッククランチ、App Store、公式X、各社の記事をもとに作成）"
+        },
+        {
+          "type": "paragraph",
+          "text": "利用は米国の若い世代を中心に伸びました。2025年9月、テッククランチは、Redditの共同創業者アレクシス・オハニアン氏のベンチャーキャピタル「Seven Seven Six」から500万ドルを調達し、調達の総額は1000万ドルになったと報じました。それまでに、米大手のアンドリーセン・ホロウィッツ（a16z）やSV Angelなども出資しています。同じ記事で会社は、ダウンロードが1500万回を超え、月に500万人、毎日150万人が使っていると説明しました。"
+        },
+        {
+          "type": "paragraph",
+          "text": "App Storeの評価の件数からも、広がりがうかがえます。米国のApp Storeでは、2024年5月に約4万8000件だった評価が、2026年6月には15万4000件を超え、12月末には約16万5000件になりました。平均は5点満点の4.8です。一方、日本のApp Storeの評価は2026年11月の時点で約1300件で、日本ではまだ広く使われているとはいえません。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-airbuds-music-app-ratings.png?v=a74215308c",
+          "caption": "図4　米国App Storeでの評価の件数（マリスト大学の学生新聞、Techweez、App Storeをもとに作成）"
+        },
+        {
+          "type": "paragraph",
+          "text": "2026年10月末、アプリは「Tunesimo」に名前を変えました。公式のXは「進化しました」と告げ、「Airbudsで好きな機能はすべてそのままに、音楽のコミュニティのページを加えた」と説明しています。改名の時期は、どこを見るかで少しずつ違います。公式Xの投稿は10月29日で、日本のApp Storeでも11月6日には名前が変わっていました。App Storeの更新の説明に「Airbuds WidgetはTunesimoに進化した」という文が出てくるのは11月17日の版からで、adigitalboomは12月9日の更新で変わったと書いています。公式サイトもtunesimo.comになりました。それでもApp Storeの名前には「旧Airbuds Widget」と添えられ、有料プランの項目にも「Airbuds Plus」の名前が残っています。"
+        },
+        {
+          "type": "quote",
+          "text": "配信サービスは1億曲を聴けるようにしてくれた。でも、その人らしさを表す部分は、まだ誰も解いていない",
+          "cite": "ジル・プパルダン氏（テッククランチより）"
+        },
+        {
+          "type": "heading",
+          "text": "立場：運営、利用者、音楽配信の大手、保護者"
+        },
+        {
+          "type": "paragraph",
+          "text": "運営: 会社は、音楽を通じた自己表現の場を目指すとしています。売り上げは公表していませんが、有料のプランを設けています。米国のApp Storeには、週0.99ドルの「Tunesimo Star」や、「Tunesimo Plus」「Airbuds Plus」の項目が並びます。Techweezによると、有料版では週のまとめが上位10位まで見られ、月のまとめも届きます。今後は配信サービスを増やし、アーティストとファンをつなぐ機能や、上の世代にも使ってもらえる機能を考えているといいます（テッククランチ）。"
+        },
+        {
+          "type": "paragraph",
+          "text": "利用者: テッククランチによると、利用者の多くは米国の高校生と大学生で、英国、オーストラリア、ブラジル、メキシコでも使われています。米国の大学の学生新聞（マリスト大学）は、遠くに住む友だちとつながれる、友だちから新しい曲を知れるという利用者の声を紹介しています。一方で、同じ曲を何度も繰り返していたら、友だちから「大丈夫？」と連絡が来たという話も紹介されています。聴いている曲は、その人の気分を映すからです。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-airbuds-music-app-actors.png?v=23fdf865b8",
+          "caption": "図5　Airbudsをめぐる主な当事者（各社の記事、App Store、Spotifyの発表をもとに作成）"
+        },
+        {
+          "type": "paragraph",
+          "text": "音楽配信の大手: Appleは2010年代の初めに音楽のSNS「Ping」を閉じ、その後の「Connect」という機能もやめています。Spotifyも、友だちのフォローや共同のプレイリストなど、交流の機能を少しずつ足してきました（テッククランチ）。そのSpotifyは2025年8月にアプリ内のメッセージ機能を始め、2026年1月には、友だちがいま聴いている曲をメッセージの画面に映す「リスニングアクティビティ」を加えました。自分で設定を入れた人だけが対象で、使えるのは16歳以上です。6月にはグループでの会話にも広げました（Spotifyの発表）。Airbudsが得意にしてきた「友だちの再生中の曲」を、配信の大手が自分のアプリの中で見せ始めたことになります。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-airbuds-music-app-compare.png?v=2eda6a52e4",
+          "caption": "図6　AirbudsとSpotifyの「友だちの再生中の曲」の比べ方（App Store、アプリのヘルプ、Spotifyの発表をもとに作成）"
+        },
+        {
+          "type": "paragraph",
+          "text": "保護者: App Storeの年齢の区分は13歳以上、Google Playでは12歳以上で「保護者の指導を推奨」とされています。会社がApp Storeに出している説明では、電話番号と名前、連絡先、ユーザーIDなどが利用者に結びつけて集められます。プライバシーポリシーは、聴いた曲の記録のほか、GPSなどの位置情報も集めるとし、分析のために外部の会社にデータを渡すことが、米カリフォルニア州の法律でいう「販売・共有」にあたる場合があると書いています。設定から外部への提供を止められ、13歳未満の人のデータは知りながら集めることはしないとしています。"
+        },
+        {
+          "type": "heading",
+          "text": "今後の見通し：定着できるか"
+        },
+        {
+          "type": "paragraph",
+          "text": "話題になった若者向けのアプリは、すぐに失速した例も少なくありません。Airbudsが長く使われるかどうかは、次の四つの点にかかっています。"
+        },
+        {
+          "type": "figure",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/images/2027-01-01-airbuds-music-app-outlook.png?v=bb400bd387",
+          "caption": "図7　これからの注目点"
+        },
+        {
+          "type": "paragraph",
+          "text": "一つ目は、新しい名前が根づくかです。Tunesimoへの改名で、会社は友だちの輪の外にも広がる音楽のコミュニティのページを加えました。友だちだけで気軽に見せ合う心地よさと、知らない人ともつながる場を、どう両立させるかが問われます。"
+        },
+        {
+          "type": "paragraph",
+          "text": "二つ目は、配信の大手との違いを保てるかです。Spotifyが同じような機能を始めたことで、Spotifyだけを使う人にとっては、別のアプリを入れる理由が薄れるかもしれません。複数の配信サービスをまたいで使えること、ホーム画面で見られること、週のまとめや相性の点数などの遊びが、強みとして残るかが焦点です。一方で、曲の記録は各社の仕組みから読み取っているため、SpotifyやAppleが読み取りの方法を変えれば、使い心地が大きく変わるおそれもあります。"
+        },
+        {
+          "type": "paragraph",
+          "text": "三つ目は稼ぎ方です。有料のプランを設けていますが、売り上げは公表していません。利用者の多くは10代や20代前半で、課金だけで運営を支えられるのか、広告などほかの方法に広げるのかが見えてくるはずです。"
+        },
+        {
+          "type": "paragraph",
+          "text": "四つ目はデータと安全です。聴いた曲の記録は、その日の気分や生活のリズムまで映します。位置情報や連絡先も集めるアプリだけに、何を誰に見せるかを利用者が選べる仕組みや、10代の利用者を守る備えが続くかが大切になります。"
+        },
+        {
+          "type": "paragraph",
+          "text": "この記事は、ニュースの特集とは別に、いま若い世代で使われているアプリを取り上げる番外編です。ダウンロード数や利用者数は会社の説明で、編集部では確かめていません。App Storeの順位や評価の件数は、記事の作成時点の表示です。"
+        }
+      ],
+      "sources": [
+        {
+          "name": "テッククランチ（TechCrunch）：Airbuds is the music social network Apple and Spotify wish they had built（2025年9月17日）",
+          "url": "https://techcrunch.com/2025/09/17/airbuds-is-the-music-social-network-apple-and-spotify-wish-they-had-built/"
+        },
+        {
+          "name": "高校生新聞：友達が再生中の音楽を確認できるアプリ「Airbuds」曲を通じて交流できるよ（2025年12月24日）",
+          "url": "https://www.koukouseishinbun.jp/articles/-/2025/12/24/150000_1"
+        },
+        {
+          "name": "App Store（米国）：Tunesimo（旧Airbuds Widget）",
+          "url": "https://apps.apple.com/us/app/tunesimo/id1638906106"
+        },
+        {
+          "name": "App Store（日本）：Tunesimo（旧Airbuds Widget）",
+          "url": "https://apps.apple.com/jp/app/airbuds-widget/id1638906106"
+        },
+        {
+          "name": "Google Play：Tunesimo",
+          "url": "https://play.google.com/store/apps/details?id=com.capp.poplive&hl=en_US"
+        },
+        {
+          "name": "Tunesimo 公式サイト",
+          "url": "https://tunesimo.com/home"
+        },
+        {
+          "name": "Tunesimo プライバシーポリシー（2025年4月30日施行）",
+          "url": "https://tunesimo.com/legal/policy"
+        },
+        {
+          "name": "Tunesimo ヘルプ：Ghost Mode",
+          "url": "https://help.tunesimo.com/en/articles/41-ghost-mode"
+        },
+        {
+          "name": "Tunesimo ヘルプ：When Does a Song Appear in My History?",
+          "url": "https://help.tunesimo.com/en/articles/15-when-does-a-song-appear-in-my-history"
+        },
+        {
+          "name": "Tunesimo ヘルプ：Music Age",
+          "url": "https://help.tunesimo.com/en/articles/37-music-age"
+        },
+        {
+          "name": "Tunesimo ヘルプ：Apple Music",
+          "url": "https://help.tunesimo.com/en/collections/1-apple-music"
+        },
+        {
+          "name": "Tunesimo 公式X：改名のお知らせ",
+          "url": "https://x.com/tunesimo/status/2115801373338120320"
+        },
+        {
+          "name": "adigitalboom：Airbuds App Is Now Tunesimo: What Changed and How It Works（2026年12月18日）",
+          "url": "https://adigitalboom.com/guides/airbuds-app/"
+        },
+        {
+          "name": "Techweez：Airbuds: The App That Turns Your Music Into a Social Feed（2026年6月12日）",
+          "url": "https://techweez.com/2026/06/12/airbuds-the-app-that-turns-your-music-into-a-social-feed/"
+        },
+        {
+          "name": "Deconstructor of Fun：Golden Mechanics: Airbuds",
+          "url": "https://www.deconstructoroffun.com/blog/golden-mechanics-airbuds"
+        },
+        {
+          "name": "Marist Circle（マリスト大学の学生新聞）：What Are Your Friends Listening To? AirBuds Can Tell You（2024年5月2日）",
+          "url": "https://www.maristcircle.com/arts-entertainment/2024/5/2/what-are-your-friends-listening-to-airbuds-can-tell-you"
+        },
+        {
+          "name": "テッククランチ：Cappuccino lets you share short, intimate audio stories with your friends（2021年3月1日）",
+          "url": "https://techcrunch.com/2021/03/01/cappuccino-lets-you-share-short-intimate-audio-stories-with-your-friends"
+        },
+        {
+          "name": "テッククランチ：Zenly was the best social app and it will sadly shut down on February 3rd（2022年12月5日）",
+          "url": "https://techcrunch.com/2022/12/05/zenly-was-the-best-social-app-and-it-will-sadly-shut-down-on-february-3rd/"
+        },
+        {
+          "name": "Spotify：Introducing Listening Activity and Request to Jam in Messages on Spotify（2026年1月7日、6月・9月に追記）",
+          "url": "https://newsroom.spotify.com/2026-01-07/listening-activity-request-to-jam-messages-updates/"
+        },
+        {
+          "name": "テッククランチ：Earbuds lets audiences stream the playlists of athletes, entertainers and each other（2019年8月7日、別のアプリ）",
+          "url": "https://techcrunch.com/2019/08/07/earbuds-lets-audiences-stream-the-playlists-of-athletes-entertainers-and-each-other"
+        }
+      ],
+      "pages": [
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/01.png?v=eb2fdd688e",
+          "width": 1080,
+          "height": 2340,
+          "alt": "友だちと曲を見せ合う「Airbuds」 音楽のSNSは 根づくか。米国の高校生や大学生を中心に使われ、日本の高校生も紹介する音楽アプリ「Airbuds（エアバッズ）」。友だちの再生中の曲がホーム画面に並ぶこのアプリは、どんな仕組みで、誰が作ったのか。新しい名前「Tunesimo」、Spotifyの追い上げ、データの扱いまで図で整理した番外編です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/02.png?v=86a76046c4",
+          "width": 1080,
+          "height": 1826,
+          "alt": "目次。01 要点 02 背景：Airbudsとはどんなアプリか 03 仕組み：聴いた曲はどうやって届くのか 04 経緯：作り手と、ここまでの歩み 05 立場：運営、利用者、音楽配信の大手、保護者 06 今後の見通し：定着できるか 07 出典",
+          "role": "toc",
+          "links": [
+            {
+              "title": "要点",
+              "rect": [
+                60,
+                446,
+                960,
+                134
+              ],
+              "target": 2,
+              "targetY": 0
+            },
+            {
+              "title": "背景：Airbudsとはどんなアプリか",
+              "rect": [
+                60,
+                580,
+                960,
+                180
+              ],
+              "target": 3,
+              "targetY": 72
+            },
+            {
+              "title": "仕組み：聴いた曲はどうやって届くのか",
+              "rect": [
+                60,
+                760,
+                960,
+                180
+              ],
+              "target": 6,
+              "targetY": 1569
+            },
+            {
+              "title": "経緯：作り手と、ここまでの歩み",
+              "rect": [
+                60,
+                940,
+                960,
+                180
+              ],
+              "target": 9,
+              "targetY": 72
+            },
+            {
+              "title": "立場：運営、利用者、音楽配信の大手、保護者",
+              "rect": [
+                60,
+                1120,
+                960,
+                242
+              ],
+              "target": 12,
+              "targetY": 974
+            },
+            {
+              "title": "今後の見通し：定着できるか",
+              "rect": [
+                60,
+                1362,
+                960,
+                180
+              ],
+              "target": 15,
+              "targetY": 1278
+            },
+            {
+              "title": "出典",
+              "rect": [
+                60,
+                1542,
+                960,
+                134
+              ],
+              "target": 18,
+              "targetY": 0
+            }
+          ]
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/03.png?v=fab6dc38b3",
+          "width": 1080,
+          "height": 2902,
+          "alt": "要点。1. 何のアプリか: 友だちがいま聴いている曲を、スマートフォンのホーム画面のウィジェットで見せ合うアプリです。SpotifyやApple Musicなどの配信サービスとつなぐと、聴いた曲が自動で友だちに届き、スタンプや写真で反応できます。 2. 名前が変わった: 正式な名前は「Airbuds Widget」でしたが、2026年10月末から「Tunesimo（チューンシモ）」に変わりました。開発元は米サンフランシスコのCapp Inc.で、運営は同じです。 3. どれほど使われているか: 会社によると、2025年9月の時点でダウンロードは1500万回を超え、月に500万人、毎日150万人が使っています。米国の高校生と大学生が中心で、日本でも高校生が紹介しています。 4. 作り手は: 音楽のブックマークや声の日記のアプリを作ってきたジル・プパルダン氏らです。もう一人の共同創業者は、友だちの居場所を地図で見せ合うアプリZenlyで働いていました。 5. 心配な点と見通し: 聴いている曲は気分や私生活も映します。位置情報や連絡先の扱い、友だちを招く仕組みにも目を向ける必要があります。Spotifyも2026年に同じような機能を始め、独立したアプリとして残れるかが問われます。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/04.png?v=172dc902b3",
+          "width": 1080,
+          "height": 2120,
+          "alt": "背景：Airbudsとはどんなアプリか\n「Airbuds（エアバッズ）」は、友だち同士で「いま何を聴いているか」を見せ合う音楽のSNSアプリです。ワイヤレスイヤホンを指す「エアバッズ」と同じ読み方ですが、イヤホンの製品ではありません。2019年に米国で話題になった、スポーツ選手のプレイリストを聴ける「Earbuds」という別のアプリとも関係はありません。App Storeでの正式な名前は「Airbuds Widget」で、日本のApp Storeでは「友達の音楽」という副題がついています。\n使い方の中心は、iPhoneやAndroidのホーム画面に置く小さな窓、ウィジェットです。Spotify、Apple Music、YouTube Music、Amazon Music、SoundCloud、Audiomack、Deezerのどれかとつなぐと、友だちが聴いた曲のジャケットと顔写真がウィジェットに並びます。アプリを開かなくても、ホーム画面を見るだけで友だちの様子がわかる作りです（App Store、Google Playの説明）。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/05.png?v=83cafdf2a0",
+          "width": 1080,
+          "height": 2507,
+          "alt": "Airbuds。ウィジェット：友だちが聴いている曲をホーム画面に並べる 反応と会話：絵文字やステッカー、自撮り写真で反応。メッセージも 週のまとめ：毎週日曜に、よく聴いた曲やアーティストが届く 遊び：Tune Twins、相性の点数、Music Age Space：好きなアーティストや歌詞、写真を並べるプロフィール Ghost Mode：1時間だけ再生の記録を隠す Spotify、Apple Music、YouTube Musicなど7つの配信サービスとつなげる　図1　Airbudsでできること（App Store、テッククランチ、アプリのヘルプをもとに作成）\n曲には絵文字やステッカー、背景を切り抜いた自撮り写真で反応でき、アプリの中で曲の一部を再生したり、友だちとメッセージを交わしたりもできます。毎週日曜日には、その週によく聴いたアーティストや曲をまとめた「Weekly Recap（週のまとめ）」が届き、画像にしてほかのSNSに載せられます。プロフィールの「Space」には、好きなアーティストや歌詞、写真を並べて自分らしさを見せられます（テッククランチ）。"
+        },
+        {
+          "type": "photo",
+          "url": "https://techcrunch.com/wp-content/uploads/2025/09/cover.jpg?resize=1200,788",
+          "caption": "Airbudsのウィジェットを並べたiPhoneのホーム画面。友だちがいま聴いている曲のジャケットと顔写真が並び、1週間のまとめ（weekly recap）や、同じ曲を聴いた友だちを知らせる表示もある",
+          "credit": "Airbuds（テッククランチ）",
+          "sourceUrl": "https://techcrunch.com/2025/09/17/airbuds-is-the-music-social-network-apple-and-spotify-wish-they-had-built/"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/06.png?v=03d9063e76",
+          "width": 1080,
+          "height": 2661,
+          "alt": "遊びの要素も多くあります。友だちと同じ曲をほぼ同じ時間に聴くと知らせる「Tune Twins」、好みの近さを示す相性の点数、聴いた曲が平均で何年前に出た曲かを示す「Music Age」などです（ゲーム業界の分析サイトDeconstructor of Fun、アプリのヘルプ）。聴いていることを知られたくないときは「Ghost Mode」を使うと、1時間だけ再生の記録を隠せます。\n日本の高校生新聞は2025年12月、東京の高校1年生の記者による紹介記事を載せました。記者は留学先で現地の友だちから教わり、その土地で人気の曲を知ったり、コメントやスタンプで会話したりしたといいます。記事はこのアプリを「BeRealの音楽版」と表現し、「離れた場所にいても同じ音楽を楽しんでいる感覚になれる」と書いています。\n仕組み：聴いた曲はどうやって届くのか\nAirbudsそのものは音楽を配信していません。利用者が使っている配信サービスの再生の記録を読み取り、それを友だちに見せています。最初に自分の配信サービスのアカウントとつなぐと、その後は何もしなくても、聴いた曲が自動で友だちのウィジェットに届きます。共同創業者のプパルダン氏は、この手軽さを「要するに、手間がかからない」と説明しています（テッククランチ）。"
+        },
+        {
+          "type": "photo",
+          "url": "https://cdn-ak.f.st-hatena.com/images/fotolife/k/koukouseisinbun/20251219/20251219121533.jpg",
+          "caption": "高校生記者がAirbudsで音楽を楽しむ画面。友だちが聴いた曲のジャケットの下に、Spotifyで再生するボタンとリアクションのボタンが並ぶ",
+          "credit": "高校生新聞社",
+          "sourceUrl": "https://www.koukouseishinbun.jp/articles/-/2025/12/24/150000_1"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/07.png?v=97f3738ff3",
+          "width": 1080,
+          "height": 2737,
+          "alt": "1. 配信サービスとつなぐ SpotifyやApple Musicなどのアカウントを一度つなぐ 2. 再生の記録を読み取る Spotifyでは終わりの15秒より前で止めた曲は載らない 3. 友だちのウィジェットに届く iPhoneではおよそ15分ごとに新しくなる 4. 反応が返ってくる スタンプや写真、メッセージで会話が始まる　図2　聴いた曲が友だちに届くまで（アプリのヘルプ、テッククランチ、解説サイトadigitalboomをもとに作成）\nただし、何でもそのまま映るわけではありません。アプリのヘルプによると、Spotifyでは曲を最後まで聴くと記録されますが、終わりの15秒より前で止めた曲は載りません。Apple Musicでは、いま再生中の曲が出ないことや、同じ曲を繰り返しても1回にしか数えないことがあると案内しています。解説サイトのadigitalboomによると、iPhoneのウィジェットが新しくなるのはおよそ15分ごとです。\nこの手軽さは、広がり方とも結びついています。テッククランチによると、友だちを招かないと使えない機能があり、たとえば週のまとめは、友だちを招くまで上位3人のアーティストしか見られません。プパルダン氏は、このアプリは友だちを加えて初めて成り立つと話しています。友だちが一人増えるたびにウィジェットに並ぶ曲が増え、開く理由が増えるという作りです。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/08.png?v=7f64cbf6ea",
+          "width": 1080,
+          "height": 2369,
+          "alt": "経緯：作り手と、ここまでの歩み\n共同創業者のジル・プパルダン氏は、学生のころから消費者向けの製品を作ってきました。音楽をブックマークして集めるサービス「Whyd」、声で操作するスマートスピーカー、友だちのグループで短い声の日記を毎朝届ける「Cappuccino」（2021年にテッククランチが紹介）です。もう一人の共同創業者のガウェン・アラブ氏は、WhydでCTO（技術の責任者）を務め、その後、友だちの居場所を地図で見せ合うアプリ「Zenly」で働きました（テッククランチ）。Zenlyは2017年にSnapに買収され、2022年には月に3500万人が使っていましたが、2023年2月に終了しました。\nCappuccinoのチームは、アプリと技術を別の会社に売ったあと、ウィジェットを使うアプリに移りました。プパルダン氏は、iPhoneのウィジェットが10代に人気なのを見て、友だちが聴いている曲を映すウィジェットを考えたといいます（テッククランチ）。解説サイトadigitalboomがAppleの公開データから示したところでは、App Storeでの最初の配信は2022年10月21日です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/09.png?v=3a7e8809b9",
+          "width": 1080,
+          "height": 2764,
+          "alt": "2021年 声の日記アプリCappuccinoをテッククランチが紹介 2022年10月21日 App Storeで最初の配信 2023年2月 共同創業者が働いたZenlyが終了 2024年5月 米国のApp Storeの評価が約4万8000件に 2025年9月 500万ドルを調達。月500万人が利用（会社の説明） 2025年12月 日本の高校生新聞が紹介 2026年1月 Spotifyが友だちの再生中の曲を見せる機能を始める 2026年10月29日 公式Xで「Tunesimo」への改名を告げる 2026年11月17日 App Storeの更新の説明に改名が載る　図3　Airbudsの歩み（テッククランチ、App Store、公式X、各社の記事をもとに作成）\n利用は米国の若い世代を中心に伸びました。2025年9月、テッククランチは、Redditの共同創業者アレクシス・オハニアン氏のベンチャーキャピタル「Seven Seven Six」から500万ドルを調達し、調達の総額は1000万ドルになったと報じました。それまでに、米大手のアンドリーセン・ホロウィッツ（a16z）やSV Angelなども出資しています。同じ記事で会社は、ダウンロードが1500万回を超え、月に500万人、毎日150万人が使っていると説明しました。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/10.png?v=3861b28224",
+          "width": 1080,
+          "height": 2844,
+          "alt": "App Storeの評価の件数からも、広がりがうかがえます。米国のApp Storeでは、2024年5月に約4万8000件だった評価が、2026年6月には15万4000件を超え、12月末には約16万5000件になりました。平均は5点満点の4.8です。一方、日本のApp Storeの評価は2026年11月の時点で約1300件で、日本ではまだ広く使われているとはいえません。\n2024年5月 約4.8万件万件 2026年6月 15.4万件超万件 2026年12月 約16.5万件万件　図4　米国App Storeでの評価の件数（マリスト大学の学生新聞、Techweez、App Storeをもとに作成）\n2026年10月末、アプリは「Tunesimo」に名前を変えました。公式のXは「進化しました」と告げ、「Airbudsで好きな機能はすべてそのままに、音楽のコミュニティのページを加えた」と説明しています。改名の時期は、どこを見るかで少しずつ違います。公式Xの投稿は10月29日で、日本のApp Storeでも11月6日には名前が変わっていました。App Storeの更新の説明に「Airbuds WidgetはTunesimoに進化した」という文が出てくるのは11月17日の版からで、adigitalboomは12月9日の更新で変わったと書いています。公式サイトもtunesimo.comになりました。それでもApp Storeの名前には「旧Airbuds Widget」と添えられ、有料プランの項目にも「Airbuds Plus」の名前が残っています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/11.png?v=a3b4a84ce2",
+          "width": 1080,
+          "height": 2489,
+          "alt": "配信サービスは1億曲を聴けるようにしてくれた。でも、その人らしさを表す部分は、まだ誰も解いていない　ジル・プパルダン氏（テッククランチより）\n立場：運営、利用者、音楽配信の大手、保護者\n運営：会社は、音楽を通じた自己表現の場を目指すとしています。売り上げは公表していませんが、有料のプランを設けています。米国のApp Storeには、週0.99ドルの「Tunesimo Star」や、「Tunesimo Plus」「Airbuds Plus」の項目が並びます。Techweezによると、有料版では週のまとめが上位10位まで見られ、月のまとめも届きます。今後は配信サービスを増やし、アーティストとファンをつなぐ機能や、上の世代にも使ってもらえる機能を考えているといいます（テッククランチ）。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/12.png?v=ce0e78b681",
+          "width": 1080,
+          "height": 2351,
+          "alt": "利用者：テッククランチによると、利用者の多くは米国の高校生と大学生で、英国、オーストラリア、ブラジル、メキシコでも使われています。米国の大学の学生新聞（マリスト大学）は、遠くに住む友だちとつながれる、友だちから新しい曲を知れるという利用者の声を紹介しています。一方で、同じ曲を何度も繰り返していたら、友だちから「大丈夫？」と連絡が来たという話も紹介されています。聴いている曲は、その人の気分を映すからです。\nAirbuds。運営：Capp Inc.（サンフランシスコ）。有料プランあり。売り上げは未公表 利用者：米国の高校生と大学生が中心。友だちと曲でつながる 配信の大手：Spotifyが2026年1月に友だちの再生中の曲を見せる機能 保護者：App Storeは13歳以上（Google Playは12歳以上）。位置情報や連絡先の扱い 利用者数などは会社の説明で、外部では確かめられていない　図5　Airbudsをめぐる主な当事者（各社の記事、App Store、Spotifyの発表をもとに作成）"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/13.png?v=4a549cad8a",
+          "width": 1080,
+          "height": 2486,
+          "alt": "音楽配信の大手：Appleは2010年代の初めに音楽のSNS「Ping」を閉じ、その後の「Connect」という機能もやめています。Spotifyも、友だちのフォローや共同のプレイリストなど、交流の機能を少しずつ足してきました（テッククランチ）。そのSpotifyは2025年8月にアプリ内のメッセージ機能を始め、2026年1月には、友だちがいま聴いている曲をメッセージの画面に映す「リスニングアクティビティ」を加えました。自分で設定を入れた人だけが対象で、使えるのは16歳以上です。6月にはグループでの会話にも広げました（Spotifyの発表）。Airbudsが得意にしてきた「友だちの再生中の曲」を、配信の大手が自分のアプリの中で見せ始めたことになります。\nAirbuds（Tunesimo）：7つの配信サービスとつなげる、ホーム画面のウィジェットで見る、App Storeは13歳以上、週のまとめや相性の点数などの遊び Spotifyのリスニングアクティビティ：Spotifyで聴いた曲だけ、アプリのメッセージの画面で見る、16歳以上。自分で設定を入れた人だけ、2026年6月からグループの会話でも　図6　AirbudsとSpotifyの「友だちの再生中の曲」の比べ方（App Store、アプリのヘルプ、Spotifyの発表をもとに作成）"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/14.png?v=41a3fd5c91",
+          "width": 1080,
+          "height": 1955,
+          "alt": "保護者：App Storeの年齢の区分は13歳以上、Google Playでは12歳以上で「保護者の指導を推奨」とされています。会社がApp Storeに出している説明では、電話番号と名前、連絡先、ユーザーIDなどが利用者に結びつけて集められます。プライバシーポリシーは、聴いた曲の記録のほか、GPSなどの位置情報も集めるとし、分析のために外部の会社にデータを渡すことが、米カリフォルニア州の法律でいう「販売・共有」にあたる場合があると書いています。設定から外部への提供を止められ、13歳未満の人のデータは知りながら集めることはしないとしています。\n今後の見通し：定着できるか\n話題になった若者向けのアプリは、すぐに失速した例も少なくありません。Airbudsが長く使われるかどうかは、次の四つの点にかかっています。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/15.png?v=baad76c0aa",
+          "width": 1080,
+          "height": 2637,
+          "alt": "1. 新しい名前が根づくか 友だちだけの気軽さと、音楽のコミュニティをどう両立させるか 2. 配信の大手との違い Spotifyが同じような機能。複数のサービスをまたげる強みが残るか 3. 稼ぎ方 有料のプランはあるが、売り上げは公表していない 4. データと安全 聴いた曲や位置情報は私生活に近い。10代の利用者を守る備え　図7　これからの注目点\n一つ目は、新しい名前が根づくかです。Tunesimoへの改名で、会社は友だちの輪の外にも広がる音楽のコミュニティのページを加えました。友だちだけで気軽に見せ合う心地よさと、知らない人ともつながる場を、どう両立させるかが問われます。\n二つ目は、配信の大手との違いを保てるかです。Spotifyが同じような機能を始めたことで、Spotifyだけを使う人にとっては、別のアプリを入れる理由が薄れるかもしれません。複数の配信サービスをまたいで使えること、ホーム画面で見られること、週のまとめや相性の点数などの遊びが、強みとして残るかが焦点です。一方で、曲の記録は各社の仕組みから読み取っているため、SpotifyやAppleが読み取りの方法を変えれば、使い心地が大きく変わるおそれもあります。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/16.png?v=d929969d0b",
+          "width": 1080,
+          "height": 1559,
+          "alt": "三つ目は稼ぎ方です。有料のプランを設けていますが、売り上げは公表していません。利用者の多くは10代や20代前半で、課金だけで運営を支えられるのか、広告などほかの方法に広げるのかが見えてくるはずです。\n四つ目はデータと安全です。聴いた曲の記録は、その日の気分や生活のリズムまで映します。位置情報や連絡先も集めるアプリだけに、何を誰に見せるかを利用者が選べる仕組みや、10代の利用者を守る備えが続くかが大切になります。\nこの記事は、ニュースの特集とは別に、いま若い世代で使われているアプリを取り上げる番外編です。ダウンロード数や利用者数は会社の説明で、編集部では確かめていません。App Storeの順位や評価の件数は、記事の作成時点の表示です。"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/17.png?v=b03b66140a",
+          "width": 1080,
+          "height": 2244,
+          "alt": "出典。テッククランチ（TechCrunch）：Airbuds is the music social network Apple and Spotify wish they had built（2025年9月17日）、高校生新聞：友達が再生中の音楽を確認できるアプリ「Airbuds」曲を通じて交流できるよ（2025年12月24日）、App Store（米国）：Tunesimo（旧Airbuds Widget）、App Store（日本）：Tunesimo（旧Airbuds Widget）、Google Play：Tunesimo、Tunesimo 公式サイト、Tunesimo プライバシーポリシー（2025年4月30日施行）、Tunesimo ヘルプ：Ghost Mode、Tunesimo ヘルプ：When Does a Song Appear in My History?、Tunesimo ヘルプ：Music Age、Tunesimo ヘルプ：Apple Music、Tunesimo 公式X：改名のお知らせ、adigitalboom：Airbuds App Is Now Tunesimo: What Changed and How It Works（2026年12月18日）"
+        },
+        {
+          "type": "page",
+          "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/pages/2027-01-01-airbuds-music-app/18.png?v=40f1eac3e6",
+          "width": 1080,
+          "height": 1516,
+          "alt": "Techweez：Airbuds: The App That Turns Your Music Into a Social Feed（2026年6月12日）、Deconstructor of Fun：Golden Mechanics: Airbuds、Marist Circle（マリスト大学の学生新聞）：What Are Your Friends Listening To? AirBuds Can Tell You（2024年5月2日）、テッククランチ：Cappuccino lets you share short, intimate audio stories with your friends（2021年3月1日）、テッククランチ：Zenly was the best social app and it will sadly shut down on February 3rd（2022年12月5日）、Spotify：Introducing Listening Activity and Request to Jam in Messages on Spotify（2026年1月7日、6月・9月に追記）、テッククランチ：Earbuds lets audiences stream the playlists of athletes, entertainers and each other（2019年8月7日、別のアプリ）"
+        }
+      ],
+      "cardImage": {
+        "url": "https://raw.githubusercontent.com/veginny/news-feed/main/explainers/cards/2027-01-01-airbuds-music-app.jpg?v=625fd00086",
+        "width": 1080,
+        "height": 1440,
+        "alt": "番外編。友だちと曲を見せ合うAirbudsいまはTunesimo。米国の高校生や大学生に広がる音楽のSNS。イメージ：友だちの曲がつながる"
+      }
+    },
     {
       "id": "2027-01-01-roblox-kids-safety",
       "title": "解説：番外編 Roblox 子どもの安全が問われた一年",
