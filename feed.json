@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-03T01:04:06+09:00",
+  "updatedAt": "2027-01-03T02:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,65 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-03-0240",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-03T02:40:00+09:00",
+      "markets": "東京市場は年始休場中で、ニューヨーク市場も週末のため取引がありません。",
+      "highlight": "イラン革命防衛隊、警告を無視したタンカーなど8隻を攻撃と発表　オマーン湾で3隻、ペルシャ湾の石油ターミナル付近で5隻",
+      "articles": [
+        {
+          "title": "イラン革命防衛隊、警告を無視したタンカーなど8隻を攻撃と発表　オマーン湾で3隻、ペルシャ湾の石油ターミナル付近で5隻",
+          "summary": "イラン革命防衛隊の海軍部門は2日夜（日本時間3日未明）、ペルシャ湾とオマーン湾の石油ターミナルから離れるよう求めた警告を無視したとして、石油タンカー6隻と液化ガス運搬船2隻の計8隻を攻撃したと発表しました。イラン国営メディアによると、オマーン湾でタンカー3隻、ペルシャ湾の石油ターミナル付近で5隻を攻撃したとしています。革命防衛隊は、ほかのタンカーにも石油ターミナル周辺から直ちに離れなければ標的にすると警告しました。\n\n革命防衛隊は2日、両湾の石油ターミナルへのタンカーの接岸を禁止し、違反すれば攻撃対象にすると表明していました。ロイター通信は、発表の内容をすぐには確認できなかったとしています。湾岸からの原油や液化天然ガスの輸送への影響が注目されます。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074940"
+            },
+            {
+              "name": "Devdiscourse（ロイター）",
+              "url": "https://www.devdiscourse.com/article/international/4027906-irans-revolutionary-guards-say-eight-oil-and-gas-tankers-targeted-in-gulf-and-sea-of-oman"
+            }
+          ],
+          "publishedAt": "2027-01-03T01:06:00+09:00",
+          "topics": [
+            "energy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "id": "2027-01-03-0240-01"
+        },
+        {
+          "title": "イランの死者161人・負傷765人に　外相は最高指導者の「無事を確信」、米報道官「米側に死傷者なし」",
+          "summary": "イランの緊急医療当局は2日、米国とイスラエルによる攻撃での国内の死者が161人、負傷者が765人になったと明らかにし、イラン国営テレビが伝えました。保健省がそれまでに示していた死者約100人、負傷者389人からほぼ倍増しました。ロイター通信によると、死者には複数の政府高官が含まれています。\n\n最高指導者モジタバ・ハメネイ師の安否について、アラグチ外相は米CNNテレビの取材に「連絡は取っていないが無事だと確信している」と述べました。革命防衛隊のアハマド・バヒディ司令官も国営テレビのインタビューで、モジタバ師らの死亡は「虚偽の誇示」だと述べました。一方、ウォルツ米大統領報道官は2日の記者会見で、今回の攻撃で「米側に死傷者は出ていない」と述べました。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074931"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344874"
+            }
+          ],
+          "publishedAt": "2027-01-03T00:29:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/8/6/1200x/img_86215115a20f2cc2c76dd040e06df2d287501.jpg",
+          "id": "2027-01-03-0240-02"
+        }
+      ]
+    },
     {
       "id": "2027-01-03-0104",
       "edition": "update",
@@ -7412,241 +7471,6 @@
       ]
     },
     {
-      "id": "2026-12-31-0206",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-31T02:06:44+09:00",
-      "markets": "",
-      "highlight": "Snap、米国の未成年SNS被害訴訟で最大5億ドルの和解　年齢確認や利用時間制限を強化へ",
-      "articles": [
-        {
-          "id": "2026-12-31-0206-01",
-          "title": "Snap、米国の未成年SNS被害訴訟で最大5億ドルの和解　年齢確認や利用時間制限を強化へ",
-          "summary": "SNS「Snapchat」を運営する米Snapは30日、未成年の利用を巡る訴訟について、米国の州・準州などの司法長官38人と和解に合意したと発表しました。現在の参加地域に基づく支払予定額は約3億5000万ドルで、他の地域も加われば最大5億ドルとなります。訴訟では子どもの依存を促す設計や、安全性について誤解を招く説明が問題として提起されていました。\n\nSnapは13〜17歳の利用者を対象に年齢確認を強化し、利用時間の上限や深夜の利用制限、学校の授業時間帯の通知削減、保護者向けの管理機能の拡充などを進めます。違法行為を認めたわけではなく、和解には裁判所の承認が必要です。",
-          "sources": [
-            {
-              "name": "Snap（SEC提出資料）",
-              "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/snapchat-parent-settles-with-states-over-claims-harm-teen-mental-health-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-30T23:06:00+09:00",
-          "topics": [
-            "tech",
-            "society",
-            "us"
-          ],
-          "importance": 3,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Snap_on_smart_phone_20170624.jpg",
-          "imageCredit": {
-            "author": "Santeri Viinamäki",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Snap_on_smart_phone_20170624.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：スマートフォン上のSnapchat（2017年6月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0206-02",
-          "title": "米NRG、AIデータセンター向けに15年間の電力供給契約　32億ドルでガス発電所新設へ",
-          "summary": "米電力大手NRG Energyは30日、大手クラウド・AI事業者向けに約100万キロワットの電力を供給する長期契約を締結したと発表しました。契約期間は商業運転開始から15年間で、顧客名は公表していません。テキサス州ドニー近郊に総出力120万キロワットの天然ガス発電所を新設する計画で、投資額は約32億ドルを見込んでいます。\n\n発電所の残り約20万キロワットは州内の電力網に供給できるようにします。手続きなどが順調に進めば、2029年末に最初の設備を稼働させ、2030年初めに契約容量の全量を供給する予定です。",
-          "sources": [
-            {
-              "name": "Wedbush掲載のNRG公式発表（Business Wire）",
-              "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-12-30-nrg-announces-power-purchase-agreement-and-development-of-12-gw-of-new-natural-gas-generation-in-texas"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-30T21:30:00+09:00",
-          "topics": [
-            "ai",
-            "energy",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Fulbright_Tower.jpg",
-          "imageCredit": {
-            "author": "Michael Heisel",
-            "license": "CC BY 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fulbright_Tower.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "caption": "資料写真：NRGの現本社が入る米ヒューストンのフルブライト・タワー（2004年撮影、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0206-03",
-          "title": "マルタ最大手銀行、サイバー攻撃後に決済を再開　預金の損失はないと説明",
-          "summary": "マルタ最大手の銀行Bank of Valletta（BOV）は30日、サイバー攻撃が疑われる事案に伴うサービス停止を受け、一部の決済処理を再開したと明らかにしました。経営陣は顧客の預金に損失はなく、給与支払いや学生向け給付金などの処理を進めたと説明しています。一方、インターネットバンキングとモバイルバンキングは停止が続いています。\n\n銀行は28日に一部機能を停止し、顧客情報の一部が影響を受けたことを公表していました。現在は94台のATMや店舗での対応を続け、一部店舗の営業時間を延長して、オンラインサービスの完全復旧を目指しています。",
-          "sources": [
-            {
-              "name": "MaltaToday",
-              "url": "https://www.maltatoday.com.mt/news/national/146593/watch__bov_bosses_say_no_customer_deposits_lost_payment_systems_restored"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/technology/maltas-biggest-bank-keeps-online-services-suspended-third-day-over-cyber-fears-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-30T23:51:00+09:00",
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/BOV_headquarters_in_Santa_Venera_1.jpg",
-          "imageCredit": {
-            "author": "Continentaleurope",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:BOV_headquarters_in_Santa_Venera_1.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：マルタ・サンタヴェネラのBOV本部（2016年12月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-0106",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-31T01:06:15+09:00",
-      "markets": "",
-      "highlight": "米露首脳が電話会談　ロシア側は1月にUAEでの米露ウクライナ協議に合意と発表",
-      "articles": [
-        {
-          "id": "2026-12-31-0106-01",
-          "title": "米露首脳が電話会談　ロシア側は1月にUAEでの米露ウクライナ協議に合意と発表",
-          "summary": "米国のトランプ大統領は30日、ロシアのプーチン大統領とウクライナ情勢や捕虜交換について電話で協議したと明らかにしました。ロシア大統領府のウシャコフ外交補佐官は、両首脳が2027年1月にアラブ首長国連邦（UAE）で米国・ロシア・ウクライナの3者協議を行うことで合意したと説明しました。\n\n両国は年末年始の一時停戦を控え、30日に捕虜交換を実施しています。トランプ氏は追加の捕虜交換も予定されていると述べ、ウクライナ大統領府のブダノフ長官も大規模交換の最終段階が年明けに完了することへの期待を示しました。恒久的な和平に向けた交渉の進展が今後の焦点です。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/europe/trump-says-he-speaks-putin-about-prisoner-swap-russia-pounds-ukraine-2026-12-30/"
-            },
-            {
-              "name": "Axios",
-              "url": "https://www.axios.com/2026/12/30/trump-putin-prisoner-exchange-ceasefire"
-            },
-            {
-              "name": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_7f53ef1e-10d6-4ad3-9788-656e35a7de3d.html"
-            }
-          ],
-          "publishedAt": "2026-12-31T00:16:36+09:00",
-          "topics": [
-            "diplomacy",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage%2C_Alaska.jpg",
-          "imageCredit": {
-            "author": "Daniel Torok / The White House",
-            "license": "Public domain (U.S. government work)",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:P20250815DT-0831_President_Donald_Trump_meets_with_Russian_President_Vladimir_Putin_at_Joint_Base_Elmendorf_Richardson_in_Anchorage,_Alaska.jpg",
-            "licenseUrl": "https://www.whitehouse.gov/copyright/",
-            "caption": "資料写真：2025年8月15日の米露首脳会談（米アラスカ州、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0106-02",
-          "title": "イタリア、10〜12月のサイバー被害1422件　前年同期の10倍超に",
-          "summary": "イタリア政府は30日、10月1日から12月28日までに影響が確認されたサイバー攻撃が1422件に上ったと発表しました。前年同期の137件から10倍以上に増え、12月23〜28日だけでも101件が確認されました。銀行・保険、エネルギー、通信、金融機関向けITサービスなどが主な標的になっています。\n\n政府は首相府で国家サイバーセキュリティ庁や情報機関の幹部と対応を協議し、年末年始の予防措置を強化する方針です。また、同国の個人情報保護当局はロイターに対し、11月初め以降に2500件を超えるデータ侵害の届け出を受けたと説明しました。",
-          "sources": [
-            {
-              "name": "ANSA",
-              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/30/p.chigi-quadro-aggravato-degli-attacchi-cyber-101-solo-nella-settimana_1de82307-74c1-4acd-ae99-fed3686307de.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/italy-reports-surge-cyberattacks-banks-energy-it-firms-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-30T23:33:00+09:00",
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Palazzo_Chigi_Roma_giugno_2024.jpg",
-          "imageCredit": {
-            "author": "Sergio D’Afflitto",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Chigi_Roma_giugno_2024.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：イタリア首相府のキジ宮殿（2024年6月23日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0106-03",
-          "title": "Epic Games Storeで『Another Crab’s Treasure』無料配布　1月1日午前1時まで",
-          "summary": "Epic Games Storeは31日午前1時（日本時間）、PC向けアクションゲーム『Another Crab’s Treasure』の期間限定無料配布を開始しました。配布期間は1月1日午前1時までの24時間です。開発元Aggro Crabによる同作は、海底世界を舞台にヤドカリの主人公が冒険するソウルライク作品です。\n\nプレイヤーは周囲のごみを貝殻のように身につけて敵と戦い、奪われた貝殻を取り戻すために探索します。年末のホリデーセールに伴う日替わり無料配布の一環で、次の無料タイトルは1月1日午前1時に公開予定です。",
-          "sources": [
-            {
-              "name": "Epic Games Store（公式配布データ）",
-              "url": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions?locale=ja&country=JP&allowCountries=JP"
-            },
-            {
-              "name": "Aggro Crab（開発元）",
-              "url": "https://aggrocrab.com/ACT/"
-            },
-            {
-              "name": "Game Freebies",
-              "url": "https://gamefreebies.today/epic-games-store-free-game-december-30-2026-today-giveaway"
-            }
-          ],
-          "publishedAt": "2026-12-31T01:00:00+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "imageUrl": "https://freight.cargo.site/t/original/i/457f09b9bc86699e5f0d5257760a2df7d7139a164e5f0a50c84186ad32439822/Screenshot_01.png",
-          "imageCredit": {
-            "author": "Aggro Crab",
-            "license": "開発元の公式広報用ゲーム画面",
-            "sourceUrl": "https://aggrocrab.com/ACT/",
-            "licenseUrl": "https://aggrocrab.com/ACT/",
-            "caption": "公式ゲーム画面（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0106-04",
-          "title": "ブラジル・サントスのGKジオジェネス選手が死去　ボート事故で25歳",
-          "summary": "ブラジルのサッカークラブ、サントスのGKジオジェネス・ヴィニシウス選手が30日、リオデジャネイロ州ブジオス沖のボート事故で死亡したことが確認されました。25歳で、29日の事故後に行方不明となり、消防当局が30日に発見しました。事故では同選手の息子や母親らも死亡し、警察が原因を調べています。\n\n同選手は2020年にサントスの下部組織に加入し、2021年にトップチームへ昇格しました。クラブは3日間の公式服喪を発表し、遺族への支援を表明しました。",
-          "sources": [
-            {
-              "name": "Globo（ge）",
-              "url": "https://ge.globo.com/google/amp/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/morre-diogenes-vinicius-goleiro-do-santos-apos-acidente-com-lancha-em-buzios-no-rio-de-janeiro.ghtml"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/sports/soccer/santos-goalkeeper-diogenes-found-dead-after-speedboat-accident-2026-12-30/"
-            },
-            {
-              "name": "Record Patriot（AP通信）",
-              "url": "https://www.recordpatriot.com/sports/article/santos-goalkeeper-di-genes-vinicius-missing-22602570.php"
-            }
-          ],
-          "publishedAt": "2026-12-30T21:27:00+09:00",
-          "topics": [
-            "soccer"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Diogenes_Santos_2023.png",
-          "imageCredit": {
-            "author": "TV Franca - Canal 23",
-            "license": "CC BY 3.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diogenes_Santos_2023.png",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "caption": "資料写真：2023年の練習中のジオジェネス選手（動画の静止画、掲載画像は改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7851,7 +7675,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルは1月2日、イランへの大規模攻撃を再開し、イランによる報復で湾岸諸国にも影響が広がっています。トランプ大統領は軍事目標が達成されるまで作戦を続けると表明し、3日発足の米議会では民主党が攻撃の停止を求める構えです。日本政府は中東8カ国の危険情報を引き上げ、カタールなどでは港湾業務が停止し、教育施設への被害も報告されています。",
+      "summary": "米国とイスラエルは1月2日、イランへの大規模攻撃を再開し、イラン当局の発表では国内の死者は161人に達しました。イラン革命防衛隊は湾岸の石油ターミナル付近などでタンカー8隻を攻撃したと発表し、湾岸諸国でも死傷者や港湾の停止が相次いでいます。トランプ大統領は軍事目標が達成されるまで作戦を続けると表明し、3日発足の米議会では民主党が攻撃の停止を求める構えです。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7860,8 +7684,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 25,
-      "updatedAt": "2027-01-02T23:54:00+09:00"
+      "articleCount": 27,
+      "updatedAt": "2027-01-03T01:06:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
