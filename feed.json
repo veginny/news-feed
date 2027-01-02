@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T14:55:12+09:00",
+  "updatedAt": "2027-01-02T15:06:31+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,170 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1506",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T15:06:31+09:00",
+      "markets": "",
+      "highlight": "米国の対中半導体輸出規制強化法が成立　トランプ大統領は署名せず",
+      "articles": [
+        {
+          "id": "2027-01-02-1506-01",
+          "title": "米国の対中半導体輸出規制強化法が成立　トランプ大統領は署名せず",
+          "summary": "米国の2026年輸出管理近代化法（S.6088）が2日、トランプ大統領による署名なしで成立したとロイターが報じました。大統領は1日までの期限内に法案へ署名も拒否権の行使もせず、議会が昨年12月に全会一致で可決した法案が成立することを容認しました。中国などへの先端半導体の輸出には個別の許可が必要となり、規制対象の半導体の転用を防ぐ仕組みや、同盟国の半導体製造装置に対する輸出管理も強化されます。\n\n中国政府はこれまでに対抗措置を講じる考えを示していました。米中が昨年12月に合意した貿易休戦の延長は輸出管理を対象としておらず、今後の実施規則や日本を含む装置供給国の対応が焦点です。",
+          "publishedAt": "2027-01-02T14:00:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+            },
+            {
+              "name": "米政府出版局・法案本文",
+              "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm"
+            }
+          ],
+          "topics": [
+            "semiconductors",
+            "china",
+            "us"
+          ],
+          "importance": 2,
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Inside_the_Cleanroom_III.jpg/1280px-Inside_the_Cleanroom_III.jpg",
+          "imageCredit": {
+            "author": "Niftyfiftycat",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Cleanroom_III.jpg",
+            "caption": "資料写真：クリーンルームでウェハーを扱う作業者（2022年11月21日、縮小版。記事中の企業の工場ではない）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1506-02",
+          "title": "イラン革命防衛隊、ペルシャ湾・オマーン湾で石油タンカーの接岸禁止を表明",
+          "summary": "イラン革命防衛隊は2日、ペルシャ湾とオマーン湾の石油積み出し施設へのタンカーの接岸を禁止すると表明したと、イラン国営メディアが伝えました。米国とイスラエルによるイランへの大規模な攻撃再開を受けた動きです。イラン周辺では米国による海上封鎖やイラン側の航行制限によって、すでに海上輸送への影響が長期化しています。\n\n今回の発表について関係国や海運企業の対応、実際にどの程度輸送が止まるかは明らかになっていません。中東産原油の供給や国際的なエネルギー価格への影響が注目されます。",
+          "publishedAt": "2027-01-02T14:07:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/"
+            },
+            {
+              "name": "Video Agency",
+              "url": "https://video-agencyia.iq/EN/Detail/137352/iran-guards-ban-oil-tankers-docking-gulf-ports"
+            }
+          ],
+          "topics": [
+            "energy",
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/US_DoD_ABOT_-_hrs_090827-A-9884M-007.jpg",
+          "imageCredit": {
+            "author": "Darryl L. Montgomery / U.S. Army",
+            "license": "Public domain (US government)",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_DoD_ABOT_-_hrs_090827-A-9884M-007.jpg",
+            "caption": "資料写真：ペルシャ湾のイラク・バスラ沖石油積み出し施設に接岸するタンカー（2009年8月27日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1506-03",
+          "title": "高市首相、中東の邦人と日本関係船舶の安全確保を指示　外務省は邦人被害情報なし",
+          "summary": "米国とイスラエルによるイランへの攻撃再開を受け、高市早苗首相は2日、中東に滞在する日本人の保護や日本関係船舶の安全確保に万全を期すよう、関係省庁に指示しました。現地の日本大使館などは日本人に注意を呼びかけており、政府は関連情報の収集と分析を徹底するとしています。外務省は同日のメッセージで、現時点で日本人の被害情報は入っていないと明らかにしました。\n\n高市首相は、中東の安定は日本のエネルギー安全保障にとっても重要だと指摘しました。政府は関係国と連携し、事態を早く沈静化させるための外交努力を進める方針です。",
+          "publishedAt": "2027-01-02T14:48:00+09:00",
+          "sources": [
+            {
+              "name": "外務省",
+              "url": "https://www.mofa.go.jp/mofaj/me_a/me2/pageit_000001_03430.html"
+            },
+            {
+              "name": "テレビ朝日系",
+              "url": "https://www.kab.co.jp/news/article/17175955"
+            }
+          ],
+          "topics": [
+            "politics",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/President_Donald_Trump_participates_in_a_bilateral_meeting_with_Japanese_Prime_Minister_Sanae_Takaichi_%2854888898880%29.jpg",
+          "imageCredit": {
+            "author": "Daniel Torok / The White House",
+            "license": "Public domain (US government)",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-POTUS",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_participates_in_a_bilateral_meeting_with_Japanese_Prime_Minister_Sanae_Takaichi_(54888898880).jpg",
+            "caption": "資料写真：トランプ米大統領を迎える高市首相（2025年10月28日、東京・迎賓館、改変なし）。今回の指示時の写真ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-02-1506-04",
+          "title": "羽田空港の日航手荷物搬送システムで不具合　国内線に欠航・遅延",
+          "summary": "日本航空は2日、羽田空港で預け入れ手荷物を搬送するシステムに不具合が生じていると発表しました。日本航空によると午前10時過ぎにトラブルが発生し、13時時点の運航案内では国内線の羽田発着便に遅延と欠航が出ているとしています。原因については調査中です。\n\n年始のUターンと重なり、北海道などの悪天候による運航への影響も続いています。日本航空は出発前に公式サイトで最新の便ごとの運航情報を確認するよう呼びかけています。",
+          "publishedAt": "2027-01-02T13:00:00+09:00",
+          "sources": [
+            {
+              "name": "日本航空",
+              "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/?msockid=187f0eee985b6e4b290f182c99936fc9"
+            },
+            {
+              "name": "テレビ朝日系",
+              "url": "https://www.kab.co.jp/news/article/17175937"
+            }
+          ],
+          "topics": [
+            "society",
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-8_JA846J_%40_RJTT_2026-06-10.jpg",
+          "imageCredit": {
+            "author": "S5A-0043",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:(JPN-Tokyo)_Japan_Airlines_Boeing_787-8_JA846J_@_RJTT_2026-06-10.jpg",
+            "caption": "資料写真：羽田空港の日本航空ボーイング787-8（2026年6月10日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1506-05",
+          "title": "北海道の暴風雪、JR400本超運休　函館市電も全線で運転見合わせ続く",
+          "summary": "北海道では2日、暴風雪によりJR北海道の特急など403本が運休し、帰省先から戻る利用客など約6万人に影響が出る見通しとなりました。旭川市では今季最も多い71センチの積雪が観測され、稚内市でも大きな吹きだまりが発生しています。札幌圏の快速エアポートも本数を減らして運行しています。\n\n函館市電では試運転中の脱線事故が発生しましたが、けが人はいませんでした。激しい降雪で全線の運転を見合わせ、2日午後2時時点でも再開のめどは立っておらず、3日にかけて交通への影響が続くおそれがあります。",
+          "publishedAt": "2027-01-02T14:00:00+09:00",
+          "sources": [
+            {
+              "name": "北海道放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3192670?display=1"
+            },
+            {
+              "name": "北海道放送",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3192676?display=1"
+            },
+            {
+              "name": "テレビ朝日系",
+              "url": "https://www.kab.co.jp/news/article/17175796"
+            }
+          ],
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/JR_Hokkaido_721_series_EMU_006.JPG",
+          "imageCredit": {
+            "author": "Tennen-Gas",
+            "license": "CC BY-SA 3.0",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JR_Hokkaido_721_series_EMU_006.JPG",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "caption": "資料写真：雪の中を走るJR北海道の快速エアポート（2009年1月26日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-1455",
       "edition": "update",
@@ -7705,183 +7869,6 @@
       ]
     },
     {
-      "id": "2026-12-30-1504",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T15:04:08+09:00",
-      "markets": "",
-      "highlight": "韓国政府、AIエージェントの行政機関への電話に対応基準　繰り返しの問い合わせは終了可能に",
-      "articles": [
-        {
-          "id": "2026-12-30-1504-01",
-          "title": "韓国政府、AIエージェントの行政機関への電話に対応基準　繰り返しの問い合わせは終了可能に",
-          "summary": "韓国の行政安全部など関係省庁は30日、利用者に代わって電話するAIエージェントへの緊急対応指針を公表しました。主要な個人向けAIエージェントサービスの週間利用者が10月の約2万3000人から12月に約117万人へ増加し、行政機関の相談員の負担や個人情報の取り扱いが課題となっています。同じ利用者から同内容の電話が3回以上繰り返される場合や、長時間の通話が続く場合には、別の問い合わせ手段を案内した上で通話を終了できるとしました。\n\n一般的な制度や手続きの質問には応じる一方、本人確認が必要な問い合わせは原則として本人に対応を求め、生命・身体に関わる緊急通報は受け付けます。政府はAI事業者に、通話相手にAIであることを知らせ、相手が終了を求めた場合は通話を終えるよう推奨しており、2027年1月初めまでに指針の配布と実施を進める方針です。",
-          "sources": [
-            {
-              "name": "韓国行政安全部",
-              "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132214"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://www.yna.co.kr/view/AKR20261230087600530?section=industry%2Fall"
-            },
-            {
-              "name": "朝鮮Biz",
-              "url": "https://biz.chosun.com/it-science/ict/2026/12/30/434BUSKMDVDEHBWLGZR3RY3PEE/"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:00:00+09:00",
-          "topics": [
-            "ai",
-            "politics",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Government_Complex_Sejong.jpg",
-          "imageCredit": {
-            "author": "Minseong Kim",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Government_Complex_Sejong.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "韓国の政府世宗庁舎（2014年11月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1504-02",
-          "title": "香港金融管理局、金融機関のAIサイバー対策指針を公開　2027年に実証試験へ",
-          "summary": "香港金融管理局（HKMA）が主導するAIサイバーリスク対策の作業部会は30日、金融機関向けの実務指針とAIを活用した防御事例集を公表しました。AI技術の進展によってサイバー攻撃への対応や金融機関自身のAI利用に伴うリスク管理が重要になっていることを踏まえた措置です。指針ではAI資産の把握、生成AIの管理、自律型エージェントの安全性、監視、事故対応、サービスへの依存や復旧対策の6分野を取り上げています。\n\n有望な防御事例は既存の生成AI実証制度に設ける新たなサイバー対策枠で2027年に試験することを検討します。HKMAは今後も金融業界の情報共有とサイバー防御能力の向上を促す方針です。",
-          "sources": [
-            {
-              "name": "香港金融管理局",
-              "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/12/20261230-3/"
-            },
-            {
-              "name": "実務指針（HKMA）",
-              "url": "https://www.hkma.gov.hk/media/eng/doc/key-information/press-release/2026/20261230e3a1.pdf"
-            },
-            {
-              "name": "GMT EIGHT",
-              "url": "https://www.gmt8press.com/flash/detail/1682757"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:14:00+09:00",
-          "topics": [
-            "ai",
-            "security",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Hong_Kong_Monetary_Authority.jpg",
-          "imageCredit": {
-            "author": "Alan Mak",
-            "license": "CC BY-SA 3.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Monetary_Authority.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "caption": "香港金融管理局本部（2009年5月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1504-03",
-          "title": "名古屋高速で路面凍結による事故15件以上　一宮線・小牧線の通行止め解除",
-          "summary": "30日、名古屋高速道路の一宮線などで、路面凍結によるスリップとみられる事故が相次ぎました。愛知県警によると、一宮線の上下線で車が壁や中央分離帯に衝突するなど、少なくとも15件の事故が起きました。けが人も確認され、名古屋高速の一宮線と小牧線は一時通行止めとなりました。\n\n道路公社は午後1時55分に最後の通行止め区間の規制が解除されたと発表しました。年末年始の移動では、凍結しやすい道路の走行や交通情報の確認に注意が必要です。",
-          "sources": [
-            {
-              "name": "CBCテレビ",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3190349?display=1"
-            },
-            {
-              "name": "メ～テレ",
-              "url": "https://www.nagoyatv.com/news/?id=038613"
-            },
-            {
-              "name": "名古屋高速道路公社",
-              "url": "https://www.nagoya-expressway.or.jp/"
-            }
-          ],
-          "publishedAt": "2026-12-30T13:55:00+09:00",
-          "topics": [
-            "disaster",
-            "mobility"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nagoya_Expwy._No.16_Ichinomiya_Route_20160412A.JPG",
-          "imageCredit": {
-            "author": "Oka21000",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagoya_Expwy._No.16_Ichinomiya_Route_20160412A.JPG",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "名古屋高速16号一宮線（2016年3月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1504-04",
-          "title": "シンガポール、2027年1〜3月の家庭向け電気料金7.3%引き上げ　ガスも4.1%",
-          "summary": "シンガポールの送配電事業者SPグループは30日、2027年1〜3月の家庭向け電気料金を前期より7.3%引き上げると発表しました。税抜きの単価は1キロワット時当たり2.09シンガポールセント上昇し、30.68セントになります。標準的な4部屋タイプの公営住宅世帯では、月額料金が平均7.86シンガポールドル増える見通しです。\n\n都市ガス料金も同期間に4.1%引き上げられます。両事業者は燃料費の上昇を理由に挙げており、エネルギー市場庁は中東情勢などを背景とする国際燃料価格の変動が今後も料金に影響する可能性を指摘しています。",
-          "sources": [
-            {
-              "name": "SP Group",
-              "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027"
-            },
-            {
-              "name": "CNA",
-              "url": "https://www.channelnewsasia.com/singapore/electricity-gas-tariff-q1-2027-jan-march-6742426"
-            },
-            {
-              "name": "The Straits Times（Stomp掲載）",
-              "url": "https://www.stomp.sg/trending-now/electricity-tariff-singapore-households-increase-7-3-first-quarter-2027"
-            }
-          ],
-          "publishedAt": "2026-12-30T13:32:00+09:00",
-          "topics": [
-            "energy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/HDB_at_night_%288144994286%29.jpg",
-          "imageCredit": {
-            "author": "Erwin Soo",
-            "license": "CC BY 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HDB_at_night_(8144994286).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "caption": "シンガポールの公営住宅（2012年10月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1504-05",
-          "title": "中国、2027年の買い替え補助金に第1弾400億元　設備更新にも490億元",
-          "summary": "中国国家発展改革委員会は30日、2027年の消費財買い替え支援策の第1弾として400億元を地方に配分したと明らかにしました。超長期特別国債を財源として、地方政府が年明けから支援策を開始できるようにし、春節などの消費需要を支える狙いです。\n\n老朽化したエレベーターや産業・交通・教育・医療などの設備更新では、約2500件の事業に約490億元を充てます。2027年の消費財支援策では新エネルギー車や家庭用清掃ロボットなどが対象となっています。政府は今後、配分された資金の利用状況を監督するとしています。",
-          "sources": [
-            {
-              "name": "新華網（国家発展改革委発表）",
-              "url": "https://www.xinhuanet.com/fortune/20261230/9a0048b343aa482b9fb1f1474b4f7ebb/c.html"
-            },
-            {
-              "name": "界面新聞",
-              "url": "https://www.jiemian.com/article/15504212.html"
-            },
-            {
-              "name": "国家発展改革委・財政部",
-              "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261229_1410919.html"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:00:53+09:00",
-          "topics": [
-            "china",
-            "mobility",
-            "politics"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/National_Development_and_Reform_Commission_%2820200921163307%29.jpg",
-          "imageCredit": {
-            "author": "N509FZ",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:National_Development_and_Reform_Commission_(20200921163307).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "中国国家発展改革委員会（2020年9月、資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8084,6 +8071,36 @@
   ],
   "stories": [
     {
+      "id": "iran-us-tensions-2027",
+      "title": "米国とイランの緊張、外交協議の行方",
+      "summary": "米国とイスラエルによるイランへの大規模攻撃再開を受け、イランは報復とペルシャ湾などでの石油タンカーの接岸禁止を表明しました。サウジアラビアは自国への攻撃を非難し、日本政府も邦人保護・関係船舶の安全確保に向けた対応を進めています。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
+      "imageCredit": {
+        "author": "Government of the United Kingdom",
+        "license": "Open Government Licence v1.0",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
+        "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
+      },
+      "articleCount": 11,
+      "updatedAt": "2027-01-02T14:48:00+09:00"
+    },
+    {
+      "id": "japan-yearend-snow-2026",
+      "title": "年末の寒波と広がる大雪警報",
+      "summary": "強い冬型の気圧配置で北日本から東日本の日本海側を中心に大雪が続いています。福島県では磐越道と国道49号の通行止めが解除されましたが、北海道はJR400本超が運休し、函館市電は全線運転を見合わせるなどUターンの交通に影響が広がっています。",
+      "updatedAt": "2027-01-02T14:00:00+09:00",
+      "articleCount": 17,
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
+      "imageCredit": {
+        "author": "くろふね",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
+        "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
+      }
+    },
+    {
       "id": "hakone-ekiden-2027",
       "title": "第103回箱根駅伝、往路と復路の行方",
       "summary": "第103回箱根駅伝の往路は、5区で逆転した早稲田大が19年ぶりに優勝し、中央大が1分15秒差の2位、國學院大が3位、4連覇を狙う青山学院大は2分39秒差の5位でした。3日の復路で、早大の学生駅伝3冠と総合優勝がかかります。",
@@ -8097,36 +8114,6 @@
       },
       "articleCount": 4,
       "updatedAt": "2027-01-02T13:30:15+09:00"
-    },
-    {
-      "id": "iran-us-tensions-2027",
-      "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルがイランへの大規模攻撃を再開し、イラン側は報復を発表しました。イラン国営メディアは元核交渉責任者ジャリリ氏の死亡を伝え、サウジアラビアは自国への攻撃を非難して対抗措置の権利を留保すると表明し、外交的解決を求める動きも続いています。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
-      "imageCredit": {
-        "author": "Government of the United Kingdom",
-        "license": "Open Government Licence v1.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
-        "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
-      },
-      "articleCount": 9,
-      "updatedAt": "2027-01-02T12:24:00+09:00"
-    },
-    {
-      "id": "japan-yearend-snow-2026",
-      "title": "年末の寒波と広がる大雪警報",
-      "summary": "強い冬型の気圧配置で北日本から東日本の日本海側を中心に大雪となり、福島県会津では短時間の大雪に関する情報が初めて発表されました。磐越道と国道49号の一部では集中除雪が完了して2日11時に通行止めを解除したものの、空路や鉄道にも影響が続いています。",
-      "updatedAt": "2027-01-02T11:00:00+09:00",
-      "articleCount": 16,
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
-      "imageCredit": {
-        "author": "くろふね",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
-        "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
-      }
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
