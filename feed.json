@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T17:05:19+09:00",
+  "updatedAt": "2027-01-02T18:41:49+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1841",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T18:41:00+09:00",
+      "markets": "東京市場は年始休場です。ロイターによると、米WTI先物は米イスラエルのイラン攻撃再開を受け、IGの週末取引で8%近く上昇しました。",
+      "highlight": "高市首相、湾岸諸国など周辺国に渡航中止勧告を出す方針　全当事者に国際法の尊重を要求",
+      "articles": [
+        {
+          "title": "高市首相、湾岸諸国など周辺国に渡航中止勧告を出す方針　全当事者に国際法の尊重を要求",
+          "summary": "高市早苗首相は2日夕方、首相公邸で記者団に対し、米国とイスラエルによるイラン攻撃の再開を受けて「イランを含め一部の国にはすでに退避勧告が出されていますが、まもなく湾岸諸国等の周辺諸国に対しても渡航中止勧告を出す予定でございます」と述べました。関係省庁には日本関係船舶の安全確保を含め、中東での邦人保護に万全を期すよう指示したと説明し、現時点で日本人の被害情報はないとしています。\n\n首相は「米国・イスラエル・イランを含む当事者が、いかなる状況のもとでも国連憲章をはじめとする国際法の諸原則を尊重するよう求める」と述べました。米国の攻撃を支持するかとの質問には直接の評価を避け、イランの核兵器開発は「決して許されない」、イランによる民間船舶やインフラへの攻撃は「直ちに停止されるべきだ」と語りました。原油価格については「価格動向を注視、分析し、補助や支援など必要な対応を機動的に行う」とし、ロイターによると燃料油の補助や電気・ガス代の支援を挙げました。",
+          "sources": [
+            {
+              "name": "KSB瀬戸内海放送（ANN）",
+              "url": "https://news.ksb.co.jp/ann/article/17176044"
+            },
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344869"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074880"
+            }
+          ],
+          "publishedAt": "2027-01-02T17:28:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/b/1200x/img_bbc486693a88f3e06d5c4c4eec64fe9153471.jpg",
+          "id": "2027-01-02-1841-01"
+        },
+        {
+          "title": "ラグビー全国大学選手権、決勝は明大―帝京大　明大が京産大に57―12で大勝",
+          "summary": "ラグビーの全国大学選手権は2日、東京・MUFGスタジアム（国立競技場）で準決勝が行われ、2連覇を狙う明大（関東対抗戦1位）と帝京大（同2位）が決勝に進みました。明大は京産大（関西2位）を57―12で退け、フランカー古沢選手とCTB白井選手が2トライずつを挙げるなど計8トライで圧倒しました。京産大は6大会連続の4強止まりとなりました。\n\n帝京大は前回準優勝の早大を31―8で破っています。決勝は10日に同じMUFGスタジアムで行われ、明大は15度目、帝京大は2大会ぶり14度目の大学日本一を目指します。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074840"
+            },
+            {
+              "name": "NHKニュース",
+              "url": "https://news.web.nhk/newsweb/na/nd-20270102de00472"
+            }
+          ],
+          "publishedAt": "2027-01-02T17:52:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "id": "2027-01-02-1841-02"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-1705",
       "edition": "update",
@@ -7759,108 +7817,6 @@
       ]
     },
     {
-      "id": "2026-12-30-1803",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T18:03:39+09:00",
-      "markets": "",
-      "highlight": "アリババ、画像生成・編集AI「Qwen-Image-3.5」発表　透明背景にも対応",
-      "articles": [
-        {
-          "id": "2026-12-30-1803-01",
-          "title": "アリババ、画像生成・編集AI「Qwen-Image-3.5」発表　透明背景にも対応",
-          "summary": "中国のアリババは30日、画像生成と編集を一体化した新モデル「Qwen-Image-3.5」を発表しました。公式のモデル説明によると、テキストや画像からの生成に対応し、最大10枚の参考画像を1回の入力に使用できます。\n\n100回を超える連続編集で変更対象以外の画素を維持できるとしており、透明背景を持つRGBA形式の画像も直接生成できます。数十言語の文字描画にも対応し、商品画像や広告などでの活用を想定しています。公式AIプラットフォームではAPIの提供も開始しています。",
-          "publishedAt": "2026-12-30T17:04:43+09:00",
-          "topics": [
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Qwen AI（公式）",
-              "url": "https://www.qianwenai.com/models/qwen-image-3.5"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/815.htm"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Alibaba_Binjiang_Park.jpg",
-          "imageCredit": {
-            "author": "Danielinblue（建築設計：HASSELL）",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alibaba_Binjiang_Park.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "杭州のアリババ施設（2014年撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1803-02",
-          "title": "SKハイニックス、ASMLから65.3億ユーロの露光装置を購入へ　2028年までに導入",
-          "summary": "韓国のSKハイニックスは30日、オランダの半導体製造装置メーカーASMLから深紫外線（DUV）露光装置を購入する計画を開示しました。契約額は65億3000万ユーロで、設置や改造費用も含みます。2025年末時点のSKハイニックスの総資産の約5.3%に相当します。\n\n同社は中長期のメモリー半導体需要に対応するため、2028年末までに段階的に装置を導入する方針です。今年3月にもASMLから約12兆ウォン規模の極端紫外線（EUV）露光装置を購入する計画を公表していました。",
-          "publishedAt": "2026-12-30T17:03:00+09:00",
-          "topics": [
-            "semiconductors"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://www.yna.co.kr/view/AKR20261230154200003"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/asia-pacific/south-koreas-sk-hynix-acquire-duv-scanners-asml-69-billion-2026-12-30/"
-            },
-            {
-              "name": "データ投資ニュース",
-              "url": "https://www.datatooza.com/article/20261230170314124052ef3dd964_80"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/ASML_headquarters_Veldhoven.jpg",
-          "imageCredit": {
-            "author": "A ansems",
-            "license": "Public domain",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg",
-            "caption": "オランダ・フェルトホーフェンのASML本社（2008年撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1803-03",
-          "title": "『NARAKA: BLADEPOINT』、Epic Games版の提供終了　Steamなどへの移行は継続",
-          "summary": "NetEaseのオンラインゲーム『NARAKA: BLADEPOINT（永劫無間）』は30日、Epic Games Store版の提供を終了しました。同ストアでは7月から新規購入とダウンロードが停止されており、この日をもってEpic版の利用も終了します。\n\n運営元によれば、プレイヤーは中国国内版の場合はNetEaseの公式アカウント、中国国外版の場合はSteamへゲームの進行状況とデータを移行できます。提供終了後も専用の移行登録ページは引き続き利用できると案内しています。",
-          "publishedAt": "2026-12-30T17:59:03+09:00",
-          "topics": [
-            "games"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/875.htm"
-            },
-            {
-              "name": "NARAKA 公式",
-              "url": "https://www.yjwujian.cn/news/update/20260626/33456_1305739.html"
-            },
-            {
-              "name": "Epic Games（公式）",
-              "url": "https://www.epicgames.com/help/c-32735058/c-41306195/a11209888?lang=zh-CN"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/NetEase_Beijing_Office_%2820210417110011%29.jpg",
-          "imageCredit": {
-            "author": "N509FZ",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NetEase_Beijing_Office_(20210417110011).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "北京のNetEaseオフィス（2022年撮影、資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8074,8 +8030,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 13,
-      "updatedAt": "2027-01-02T16:04:00+09:00"
+      "articleCount": 14,
+      "updatedAt": "2027-01-02T17:28:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
