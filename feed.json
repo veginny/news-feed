@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-03T00:40:30+09:00",
+  "updatedAt": "2027-01-03T01:04:06+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,111 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-03-0104",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-03T01:04:06+09:00",
+      "markets": "",
+      "highlight": "ブライトン、マンチェスターUに4-2で勝利　プレミアリーグ暫定2位へ",
+      "articles": [
+        {
+          "id": "2027-01-03-0104-01",
+          "title": "ブライトン、マンチェスターUに4-2で勝利　プレミアリーグ暫定2位へ",
+          "summary": "サッカーのイングランド・プレミアリーグで2日、ブライトンが本拠地でマンチェスター・ユナイテッドを4-2で破りました。マキシム・デ・カイペルの得点で先制し、後半には両チームが得点を重ねて2-2となりました。\n\nブライトンはディエゴ・ゴメスが勝ち越し点を挙げ、パスカル・グロスが4点目を奪いました。これで19試合を終えて勝ち点37となり、首位アーセナルに4ポイント差の暫定2位に浮上しました。マンチェスター・ユナイテッドはリーグ戦のアウェーで6連敗となり、勝ち点17にとどまっています。",
+          "publishedAt": "2027-01-02T23:43:07+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/brighton-end-manchester-utd-revival-with-thumping-home-win-move-second-2027-01-02/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/football/2027/jan/02/brighton-manchester-united-premier-league-match-report"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Pascal_Gro%C3%9F_24012026_%281%29.jpg",
+          "imageCredit": {
+            "author": "Timmy96",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pascal_Gro%C3%9F_24012026_(1).jpg",
+            "caption": "資料写真：ブライトンのパスカル・グロス選手（2026年1月24日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-03-0104-02",
+          "title": "カタール、学習に困難のある児童の学校への攻撃を非難　イランに外交復帰要求",
+          "summary": "カタール外務省は2日、首都ドーハにある学習に困難のある児童を支援する教育施設がイランによる攻撃を受けたとして、強く非難しました。教育施設への攻撃は国際人道法に反すると主張し、いかなる理由でも正当化されないとの立場を示しました。\n\n学校を運営するカタール財団も声明を発表し、関係当局と連携して児童や職員の安全確保に取り組んでいると説明しました。カタール外務省は同国が戦争の当事者ではないと強調した上で、国民や居住者を守るため必要な措置を取る方針を示しました。イランには周辺国への攻撃を直ちに停止し、外交交渉に戻るよう求めています。",
+          "publishedAt": "2027-01-02T21:47:03+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "sources": [
+            {
+              "name": "Qatar News Agency",
+              "url": "https://qna.org.qa/en/News-Area/News/2027-1/2/qf-condemns-in-strongest-terms-drone-attack-on-awsaj-academy"
+            },
+            {
+              "name": "The Peninsula",
+              "url": "https://thepeninsulaqatar.com/article/02/01/2027/qatar-strongly-condemns-iranian-drone-attack-on-qfs-awsaj-academy"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Doha_Corniche_Skyline_View_1.jpg",
+          "imageCredit": {
+            "author": "Zairon",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doha_Corniche_Skyline_View_1.jpg",
+            "caption": "資料写真：カタールの首都ドーハ（2023年1月15日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-03-0104-03",
+          "title": "フランス、暴風雨エリックでなお29万世帯が停電　復旧に約2000人を動員",
+          "summary": "フランスを襲った暴風雨エリックの影響で、現地時間2日正午現在、約29万世帯で停電が続いていると電力配電事業者エネディスが発表しました。1日夜には約55万世帯が停電していましたが、夜間から続く復旧作業で約26万世帯の電力供給が再開しました。\n\n2日午前に比べても停電は約6万世帯減少した一方、東部のブルゴーニュ・フランシュ・コンテ地域圏では約6万8000世帯が影響を受けています。エネディスは全国から約2000人の技術者などを動員し、倒木や降雪などに対応しながら復旧を進めています。南西部のジロンド県では大雨により約300人が避難するなど、停電以外の被害も出ています。",
+          "publishedAt": "2027-01-02T21:00:00+09:00",
+          "topics": [
+            "disaster",
+            "energy"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Le Figaro",
+              "url": "https://www.lefigaro.fr/conjoncture/tempete-eric-350-000-foyers-toujours-prives-d-electricite-samedi-matin-20270102"
+            },
+            {
+              "name": "Ouest-France",
+              "url": "https://www.ouest-france.fr/meteo/tempete/en-images-des-blesses-un-disparu-des-inondations-et-des-coupures-delectricite-apres-la-tempete-eric-2d7e671e-06b1-11f2-8d15-f9bf5d599aa3"
+            },
+            {
+              "name": "Les Infos du Pays Gallo",
+              "url": "https://www.lesinfosdupaysgallo.com/2027/01/02/morbihan-tempete-eric-encore-7-500-clients-prives-delectricite-a-midi/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/ENEDIS_travaux_sur_ligne_03.jpg",
+          "imageCredit": {
+            "author": "Classiccardinal",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ENEDIS_travaux_sur_ligne_03.jpg",
+            "caption": "資料写真：エネディスによるフランスの配電線作業（2017年3月20日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-03-0040",
       "edition": "update",
@@ -7746,7 +7851,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルは1月2日、イランへの大規模攻撃を再開し、イランによる報復で湾岸諸国にも影響が広がっています。トランプ大統領は2日の記者会見で、軍事目標が達成されるまで作戦を続けると表明し、3日発足の米議会では民主党が攻撃の停止を求める構えです。日本政府は中東8カ国の危険情報を引き上げ、カタールなどでは港湾業務が停止しています。",
+      "summary": "米国とイスラエルは1月2日、イランへの大規模攻撃を再開し、イランによる報復で湾岸諸国にも影響が広がっています。トランプ大統領は軍事目標が達成されるまで作戦を続けると表明し、3日発足の米議会では民主党が攻撃の停止を求める構えです。日本政府は中東8カ国の危険情報を引き上げ、カタールなどでは港湾業務が停止し、教育施設への被害も報告されています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7755,7 +7860,7 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 24,
+      "articleCount": 25,
       "updatedAt": "2027-01-02T23:54:00+09:00"
     },
     {
