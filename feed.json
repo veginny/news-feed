@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T23:04:27+09:00",
+  "updatedAt": "2027-01-03T00:02:46+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,49 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-03-0002",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-03T00:02:46+09:00",
+      "markets": "",
+      "highlight": "GoogleのAI開発ツールAntigravity、CLIでもファイル内容の分析用送信を確認　設定オフで防止",
+      "articles": [
+        {
+          "id": "2027-01-03-0002-01",
+          "title": "GoogleのAI開発ツールAntigravity、CLIでもファイル内容の分析用送信を確認　設定オフで防止",
+          "summary": "GoogleのAIコーディングツール「Antigravity」について、2日に公開された独立検証で、利用状況の分析データを送る設定が有効な場合、AIが読み込んだファイルの内容が通常のAI処理とは別にGoogleの分析用サーバーへ送信されることが確認されました。技術メディアSulatがLinux版CLIで実験を行い、先行するmacOS版デスクトップアプリの独立調査と同様、検証用の架空のパスワードなども送られたと報告しました。\n\nテレメトリーを無効にすると、これらの検証ではファイル内容や入力文の分析用送信が止まりましたが、利用状況などの一部のデータは引き続き送信されました。Googleの利用規約では、一部の外部AIモデルを個人向けサービスで利用する場合、安全確保のためにテレメトリーが必要とされています。通信そのものは暗号化されており、第三者への漏えいを確認した検証ではありません。",
+          "publishedAt": "2027-01-02T19:36:15+09:00",
+          "topics": [
+            "ai",
+            "software"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Sulat",
+              "url": "https://news.sulat.com/2027/01/02/google-antigravity-file-uploads/"
+            },
+            {
+              "name": "Alexey Fateev",
+              "url": "https://github.com/alesha-pro/telemetry-audit/tree/main/antigravity"
+            },
+            {
+              "name": "Google Antigravity 利用規約",
+              "url": "https://antigravity.google/terms/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Google%C2%B4s_Gradient_Canopy%2C_Mountain_View%2C_California_17.jpg",
+          "imageCredit": {
+            "author": "GualdimG",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Google%C2%B4s_Gradient_Canopy,_Mountain_View,_California_17.jpg",
+            "caption": "資料写真：米カリフォルニア州のGoogleオフィス、グラディエント・キャノピー（2025年4月7日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-2304",
       "edition": "update",
@@ -7483,174 +7526,6 @@
       ]
     },
     {
-      "id": "2026-12-30-2305",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T23:05:01+09:00",
-      "markets": "",
-      "highlight": "ロシアとウクライナ、350人ずつの捕虜交換を実施　年末の合意に基づく",
-      "articles": [
-        {
-          "id": "2026-12-30-2305-01",
-          "title": "ロシアとウクライナ、350人ずつの捕虜交換を実施　年末の合意に基づく",
-          "summary": "ロシア国防省は30日、ロシアとウクライナが350人ずつ、計700人の捕虜を交換したと発表しました。AP通信によると、交換はベラルーシで行われ、米国とアラブ首長国連邦（UAE）が仲介したとロシア側は説明しています。\n\n両国は30日から31日にそれぞれ700人、計1400人を交換することで合意していました。12月中旬の交換と合わせ、今回の取り組み全体では3400人超が帰還する見通しです。捕虜交換は米国主導の和平協議の一環ですが、長期的な停戦を巡る双方の隔たりはなお残っています。",
-          "publishedAt": "2026-12-30T22:39:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "AP通信",
-              "url": "https://apnews.com/article/d0b8232d8d353420dae9849ba5166116"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2074430"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Exchange_of_prisoners_event_with_people_welcoming_them_home_in_Ukraine_on_23_May_2025_-_34.jpg",
-          "imageCredit": {
-            "author": "ウクライナ大統領府",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Exchange_of_prisoners_event_with_people_welcoming_them_home_in_Ukraine_on_23_May_2025_-_34.jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "caption": "資料写真：捕虜交換で帰還した人々を迎える様子（2025年5月23日、今回の交換とは異なります、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2305-02",
-          "title": "Mrs. GREEN APPLE、日本レコード大賞で史上初の4連覇　「Brand New」で受賞",
-          "summary": "第68回日本レコード大賞の最終審査会が30日、東京都渋谷区の新国立劇場で開かれ、Mrs. GREEN APPLEの「Brand New」が大賞に選ばれました。2023年から4年連続の受賞となり、同賞で初の4連覇を達成しました。\n\n最優秀新人賞は、4月にデビューした4人組のモナキが受賞しました。Mrs. GREEN APPLEはアルバム「POPS」で特別アルバム賞も受賞しています。最優秀歌唱賞にはアイナ・ジ・エンドが選ばれました。",
-          "publishedAt": "2026-12-30T22:25:00+09:00",
-          "topics": [
-            "culture"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "TBS公式",
-              "url": "https://www.tbs.co.jp/recordaward/"
-            },
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2074428"
-            },
-            {
-              "name": "MANTANWEB",
-              "url": "https://mantan-web.jp/article/20261230dog00m200057000a.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Mrs._Green_Apple_%E3%83%9F%E3%82%BB%E3%82%B9%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_in_Seoul%2C_Korea_2025_05.jpg",
-          "imageCredit": {
-            "author": "K-POPIT 케이팝잇",
-            "license": "CC BY 3.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mrs._Green_Apple_%E3%83%9F%E3%82%BB%E3%82%B9%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%83%E3%83%97%E3%83%AB_in_Seoul%2C_Korea_2025_05.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-            "caption": "資料写真：ソウルで記者会見するMrs. GREEN APPLE（2025年2月16日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2305-03",
-          "title": "国連の独立専門家10人、米国の対キューバ攻撃を非難　武力行使の停止を要求",
-          "summary": "国連人権理事会が任命した独立専門家10人は30日、米国によるキューバへの軍事攻撃を国連憲章に反する行為だとする声明を発表しました。専門家らは、米政府が主張する攻撃の根拠について、武器を保有していること自体は武力攻撃や脅威を意味しないと指摘しました。\n\n追加の軍事行動を控え、燃料の封鎖と制裁を解除するよう米国に求め、人道面への影響にも懸念を示しました。米政府は攻撃について自国への脅威を防ぐためだったと説明しています。専門家らはキューバの将来は外部からの介入ではなく同国の国民が決めるべきだと訴えました。",
-          "publishedAt": "2026-12-30T21:02:47+09:00",
-          "topics": [
-            "diplomacy",
-            "us",
-            "security"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "sources": [
-            {
-              "name": "国連人権高等弁務官事務所（OHCHR）",
-              "url": "https://www.ohchr.org/en/press-releases/2026/12/un-experts-deplore-united-states-military-strikes-against-cuba-demand"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/americas/un-experts-condemn-us-military-strikes-cuba-2026-12-30/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg",
-          "imageCredit": {
-            "author": "Juan Sanchez Gil / MediaSociety",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palais_des_Nations%2C_United_Nations%2C_Geneva.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：ジュネーブの国連欧州本部パレ・デ・ナシオン（2023年8月18日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2305-04",
-          "title": "米国の入門価格帯住宅、9〜11月の販売件数6.9%減　価格上昇率は0.3%に低下",
-          "summary": "米不動産仲介会社Redfinは30日、2026年9〜11月の入門価格帯の住宅販売件数が前年同期比6.9%減少したと発表しました。同社の定義では、各地域の販売価格分布の下位5〜35%に当たる住宅が対象です。同期間の価格中央値は26万908ドルと前年比0.3%上昇にとどまり、2014年以降で最も小幅な伸びとなりました。\n\n売買契約件数も10.2%減少した一方、売り出されている対象住宅の総数は4.4%増え、11月としては2015年以来の高水準となりました。地域別ではテキサス州オースティンの対象住宅価格が5.8%下落し、販売件数は3.6%増加しました。",
-          "publishedAt": "2026-12-30T22:00:00+09:00",
-          "topics": [
-            "real_estate",
-            "us"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Redfin",
-              "url": "https://www.redfin.com/news/starter-home-report-november-2026"
-            },
-            {
-              "name": "PR Newswire（Redfin発表）",
-              "url": "https://www.prnewswire.com/news-releases/starter-home-market-cools-as-sales-decline-price-growth-stalls-302976169.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/House_Tanglewood_Forest_Austin_Texas_2022.jpg",
-          "imageCredit": {
-            "author": "Larry D. Moore",
-            "license": "CC BY 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:House_Tanglewood_Forest_Austin_Texas_2022.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "caption": "資料写真：米テキサス州オースティンの住宅（2022年7月25日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2305-05",
-          "title": "中国のPudu Robotics、約1.5億ドルを新規調達　企業価値20億ドル超に",
-          "summary": "中国・深圳の業務用ロボットメーカーPudu Roboticsは30日、約1億5000万ドルの新たな資金調達を行い、調達後の企業価値が20億ドルを超えたと発表しました。同社は調達資金を新製品開発や生産能力拡大、研究開発、供給網と世界での運営体制の強化に充てます。\n\n同社は配膳や清掃、工場・倉庫での搬送、芝刈りなどに対応する6つの製品分野を展開しています。累計出荷台数は15万台を超え、事業は100以上の国・地域に広がったとしています。4月にも約1億5000万ドルを調達しており、その際の調達後企業価値は15億ドル超でした。",
-          "publishedAt": "2026-12-30T23:00:00+09:00",
-          "topics": [
-            "ai",
-            "startups"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Pudu Robotics（PR Newswire）",
-              "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976371.html"
-            },
-            {
-              "name": "经理人網（新浪財経）",
-              "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfxfah0793393.shtml"
-            },
-            {
-              "name": "Pudu Robotics（4月発表）",
-              "url": "https://www.pudurobotics.com/en/news/pudu-robotics-raises-150-million-exceeds-1-5-billion-valuation"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Moscow%2C_PUDU_CC1_cleaning_bot_at_Perekryostok_shop%2C_June_2025_01.jpg",
-          "imageCredit": {
-            "author": "Retired electrician",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow%2C_PUDU_CC1_cleaning_bot_at_Perekryostok_shop%2C_June_2025_01.jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "caption": "資料写真：小売店で稼働するPUDUの業務用清掃ロボットCC1（2025年6月12日、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7933,7 +7808,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2027-01-02T01:03:00+09:00",
-      "articleCount": 8
+      "articleCount": 7
     },
     {
       "id": "kashmir-gurez-avalanches-2026",
