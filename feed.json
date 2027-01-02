@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T21:06:18+09:00",
+  "updatedAt": "2027-01-02T22:40:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,91 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-2240",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T22:40:00+09:00",
+      "markets": "東京市場は年始休場で、4日に取引が始まります。ロイターによると、カタールエナジーがラスラファンなどの港湾業務を止めており、原油やガスの輸送への影響が焦点です。",
+      "highlight": "サウジ・リヤドで迎撃ミサイルの破片が落下し12人死亡　イラン保健省は国内の死者97人と発表",
+      "articles": [
+        {
+          "title": "サウジ・リヤドで迎撃ミサイルの破片が落下し12人死亡　イラン保健省は国内の死者97人と発表",
+          "summary": "サウジアラビアの民間防衛当局は2日、イランから首都リヤド方面に発射された弾道ミサイルを迎撃した際に破片が落下し、12人が死亡、13人がけがをしたと明らかにしました。サウジ・ガゼットによると、迎撃したのは2発の弾道ミサイルで、破片はリヤド南部の家具や室内装飾品の工房などに落ちました。\n\nAP通信によると、イラン保健省は同日、米国とイスラエルによる攻撃で国内の少なくとも97人が死亡、389人がけがをしたと発表し、報道官は入院中の215人に女性91人と18歳未満25人が含まれると述べました。カタール内務省は、ドーハの米大使館が無人機の攻撃を受けて物的な被害が出たものの、けが人はいないとしています。攻撃の応酬で湾岸諸国の市民にも被害が広がっており、双方の次の動きが焦点です。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074927"
+            },
+            {
+              "name": "Saudi Gazette",
+              "url": "https://saudigazette.com.sa/article/667401/saudi-arabia/12-killed-13-injured-by-debris-from-intercepted-iranian-missiles-in-riyadh"
+            },
+            {
+              "name": "ABC7 Chicago（AP）",
+              "url": "https://abc7chicago.com/post/us-iran-news-today-embassy-doha-damaged-drone-attack-conflict-spreads-gulf-region/20222028/"
+            }
+          ],
+          "publishedAt": "2027-01-02T22:20:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "id": "2027-01-02-2240-01"
+        },
+        {
+          "title": "外務省、中東8カ国の危険情報を引き上げ　UAEやカタールなど全土に渡航中止勧告",
+          "summary": "外務省は2日、米国とイスラエルによるイラン攻撃を受けて、中東の8カ国の危険情報を引き上げました。アラブ首長国連邦（UAE）、カタール、クウェート、バーレーン、オマーン、ヨルダンは全土をレベル3（渡航は止めてください＝渡航中止勧告）とし、サウジアラビアは北部国境州など5州を、イスラエルはこれまでレベル2だった地域を、それぞれレベル3に引き上げました。共同通信によると、これで8カ国がレベル3以上になりました。\n\n外務省は、イランが米国やイスラエルなどに関連する目標への反撃を主張しており、中東情勢がさらに急速に悪化する可能性があると説明しています。やむを得ず滞在する場合は危険な施設や地域に近づかず大使館などと緊密に連絡を取るよう求め、軍事関連施設やエネルギー関連施設の攻撃被害を遠くからでも撮影しないよう呼びかけています。高市首相は同日夕方、湾岸諸国などの周辺国に渡航中止勧告を出す予定だと述べていました。",
+          "sources": [
+            {
+              "name": "外務省 海外安全ホームページ（アラブ首長国連邦）",
+              "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T007.html"
+            },
+            {
+              "name": "外務省 海外安全ホームページ（サウジアラビア）",
+              "url": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2027T003.html"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074920"
+            }
+          ],
+          "publishedAt": "2027-01-02T21:38:00+09:00",
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "id": "2027-01-02-2240-02"
+        },
+        {
+          "title": "カタールエナジー、ラスラファンなどの港湾業務を停止　全船舶に退避指示、オマーンのソハール港も",
+          "summary": "カタールの国営エネルギー企業カタールエナジーは2日、ラスラファンとメサイード工業都市の港湾業務を停止し、石油・ガス運搬船を含むすべての船舶に直ちに退避するよう指示しました。ロイター通信によると、オマーンのソハール港も、関係者2人の話として船舶に公海へ移るよう求めました。共同通信も、カタールエナジーが全港湾での作業を一時停止したと伝えています。\n\nイラン革命防衛隊は、日本時間2日午後10時30分からペルシャ湾とオマーン湾の石油ターミナルへのタンカーの接岸を禁じ、従わないターミナルは攻撃対象とみなすと表明していました。ロイター通信によると、海運関係者は、米軍がホルムズ海峡を通る船舶への安全確保の支援を停止すると海運各社に伝えたと話しています。湾岸の主要港の停止が長引くかどうかと、エネルギー輸送への影響が焦点です。",
+          "sources": [
+            {
+              "name": "ニューズウィーク日本版（ロイター）",
+              "url": "https://www.newsweekjapan.jp/articles/-/344872"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074918"
+            }
+          ],
+          "publishedAt": "2027-01-02T21:46:00+09:00",
+          "topics": [
+            "energy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/a/5/1200x/img_a58011b19ef7afbbc0a7e0b5fd732d9e42803.jpg",
+          "id": "2027-01-02-2240-03"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-2106",
       "edition": "update",
@@ -7497,109 +7582,6 @@
       ]
     },
     {
-      "id": "2026-12-30-2202",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T22:02:43+09:00",
-      "markets": "",
-      "highlight": "Sharon AI、9.2億ドルのGPU利用契約を締結　豪州のAI拠点向けに3.3億ドル調達へ",
-      "articles": [
-        {
-          "id": "2026-12-30-2202-01",
-          "title": "Sharon AI、9.2億ドルのGPU利用契約を締結　豪州のAI拠点向けに3.3億ドル調達へ",
-          "summary": "オーストラリアとニュージーランドでAI向けクラウド事業を展開するSharon AIは30日、米国のAI企業に対し約10.6MW分のGPU計算資源を4.75年間提供する契約を締結したと発表しました。総契約額は約9億2000万ドルで、顧客はその25%に当たる2億3000万ドルを前払いする条件です。同社は前払金を関連設備の借り入れ返済に充てる予定です。\n\n同日、豪州オルベリーに計画するデータセンターの初期80MW分の整備に向け、3億3000万ドルの資金調達契約も発表しました。施設は開発会社Barry AIが2027年後半の稼働を目指しており、Sharon AIは長期契約に基づき計算設備を運用する予定です。",
-          "publishedAt": "2026-12-30T21:00:00+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Sharon AI（GPU契約）",
-              "url": "https://sharonai.com/press-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years/"
-            },
-            {
-              "name": "Sharon AI（資金調達）",
-              "url": "https://sharonai.com/press-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park/"
-            },
-            {
-              "name": "PR Newswire",
-              "url": "https://www.prnewswire.com/news-releases/sharon-ai-signs-us920-million-gpu-contract-for-10-6-mw-over-4-75-years-302976349.html"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Albury_from_Monument_Hill_1.JPG",
-          "imageCredit": {
-            "author": "Thennicke",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albury_from_Monument_Hill_1.JPG",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：データセンター建設予定地のある豪ニューサウスウェールズ州オルベリーの市街地（2014年10月18日、施設そのものではありません、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2202-02",
-          "title": "Frore Systems、新型固体冷却チップ「AirJet Mini G3」発表　排熱能力を10Wに向上",
-          "summary": "米冷却技術企業Frore Systemsは30日、薄型ノートPCなど向けの第3世代の固体冷却チップ「AirJet Mini G3」を発表しました。回転式のファンではなく、内部の薄膜を超音波の周波数で振動させて空気を移動させ、機器を冷却する仕組みです。\n\n従来のG2と同じ厚さ2.75mmの筐体で、排熱能力を7.5Wから10Wへ引き上げました。また、複数のチップを組み合わせた60W級の冷却モジュール「AirJet PAK 5C-G3」も発表しました。同社は2027年1月6日から開催されるCESで、新型チップを採用する薄型ノートPCの設計を公開する予定です。",
-          "publishedAt": "2026-12-30T20:26:00+09:00",
-          "topics": [
-            "tech"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "Frore Systems",
-              "url": "https://www.frore.com/media-room/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/050/015.htm"
-            },
-            {
-              "name": "PR Newswire",
-              "url": "https://www.prnewswire.com/news-releases/frore-systems-unveils-airjet-mini-g3-unleashing-performance-for-ultra-thin-silent-ai-notebooks-302976190.html"
-            }
-          ],
-          "imageUrl": "https://20626185.21yb.app/_ybwebflow/6387c57559192a038d78385f/6b34502a3d71f588264dde4d_AirJet%20Mini%20Generic%20G3%20Oct%2026.png",
-          "imageCredit": {
-            "author": "Frore Systems",
-            "license": "公式メディア向け配布画像（報道利用）",
-            "sourceUrl": "https://www.frore.com/media",
-            "licenseUrl": "https://www.frore.com/media",
-            "caption": "公式メディア資料：AirJet Mini G3の製品画像（改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2202-03",
-          "title": "Huawei、HarmonyOS 7でタブレットとスマートフォンのマウス・キーボード共有を強化",
-          "summary": "中国のHuaweiは30日、HarmonyOS 7を搭載したタブレットのキーボード・マウス共有機能を拡張したと発表しました。対応するスマートフォンをタブレットと連携させることで、同じマウスやキーボードを両方の端末で利用できるようになります。\n\n画面間でマウスのポインターを移動したり、テキストや画像、文書をドラッグして別の端末に渡したりできます。タブレット側はHarmonyOS 7.0.0.130SP12、スマートフォン側はHarmonyOS 5以降の対応端末が必要だとIT之家は報じています。Huaweiの公式サポートによると、キーボードとマウスを接続したタブレットやPCを親機とし、最大3台の端末を連携できる仕組みです。",
-          "publishedAt": "2026-12-30T21:57:00+09:00",
-          "topics": [
-            "software",
-            "tech"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/050/021.htm"
-            },
-            {
-              "name": "Huawei公式サポート",
-              "url": "https://consumer.huawei.com/cn/support/content/zh-cn16050145/"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Huawei_tablets_%2854261763084%29.jpg",
-          "imageCredit": {
-            "author": "メイド理世",
-            "license": "CC BY-SA 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Huawei_tablets_%2854261763084%29.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "caption": "資料写真：キーボードを装着したHuaweiのタブレット（2025年1月12日、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7804,7 +7786,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルによるイランへの攻撃が再開し、イランは湾岸各国への反撃と石油タンカーの接岸禁止を発表しました。国際原子力機関はフォルドゥとイスファハンの核施設に関する被害の通知を受け、施設外の放射線量の上昇は報告されていません。日本とインドは自国民保護やエネルギー供給への備えを進めています。",
+      "summary": "米国とイスラエルによるイランへの攻撃が再開し、イランは湾岸各国への反撃と石油タンカーの接岸禁止を発表しました。サウジアラビアのリヤドでは迎撃したミサイルの破片で12人が死亡し、イラン保健省は国内の死者を少なくとも97人としています。カタールエナジーは港湾業務を止め、日本の外務省は中東8カ国の危険情報を引き上げました。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7813,8 +7795,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 19,
-      "updatedAt": "2027-01-02T20:27:00+09:00"
+      "articleCount": 22,
+      "updatedAt": "2027-01-02T22:20:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
