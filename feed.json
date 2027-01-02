@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-03T00:02:46+09:00",
+  "updatedAt": "2027-01-03T00:40:30+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,64 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-03-0040",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-03T00:40:30+09:00",
+      "markets": "東京市場は年始休場中で、ニューヨーク市場も週末のため取引がありません。",
+      "highlight": "トランプ米大統領が会見、軍事目標の達成まで対イラン攻撃を継続　「イランに核兵器を持たせない」",
+      "articles": [
+        {
+          "title": "トランプ米大統領が会見、軍事目標の達成まで対イラン攻撃を継続　「イランに核兵器を持たせない」",
+          "summary": "トランプ米大統領は2日午前（日本時間2日夜）、フロリダ州の私邸マールアラーゴで記者会見し、イランへの攻撃を「すべての軍事目標が達成されるまで」続けると述べました。勝利の条件については「イランが核兵器を決して持たないことだ」と説明しました。会見にはルビオ国務長官、ヘグセス国防長官、ケイン統合参謀本部議長、ラトクリフCIA長官、クレイトン国家情報長官が同席しました。\n\nトランプ氏は、イランが米当局者らの暗殺を計画していたなどと主張し、イランは前回より強い打撃を受けたと述べました。また「民主党と一致していれば、この戦争は1週間で終わる」と語りました。これに対し、3日発足の新議会で上院多数党院内総務となるシューマー氏は攻撃を非難し、大統領を抑えるため「あらゆる憲法上の手段」を使うとしています。イランの最高指導者モジタバ・ハメネイ師の安否は分かっていません。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074780"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            },
+            {
+              "name": "WUNC（NPR）",
+              "url": "https://www.wunc.org/news/2027-01-02/trump-holds-news-conference-on-renewed-attacks-on-iran"
+            }
+          ],
+          "publishedAt": "2027-01-02T23:54:00+09:00",
+          "topics": [
+            "us",
+            "security",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/02/187bbde9-3f2a-4f53-84a9-6e564b17bd16/thumbnail/1200x630g2/4c1eb8a1d70c49db1de6a78aa4b6412a/iran-us-strikes-2311947315.jpg",
+          "id": "2027-01-03-0040-01"
+        },
+        {
+          "title": "テスラ、2026年の世界販売が過去最高の183万台　10〜12月期も最高の51万台",
+          "summary": "米電気自動車（EV）大手テスラは2日、2026年の世界の販売台数（納車台数）が183万5718台だったと発表しました。共同通信によると前年比12%増で、過去最高を更新しました。10〜12月期の販売台数は51万1037台、生産台数は50万6455台で、いずれも四半期として過去最高でした。\n\n内訳は主力の「モデル3」と「モデルY」が年間179万1199台で、自動運転タクシー用の「サイバーキャブ」や大型トラック「セミ」を含むその他の車種が4万4519台でした。蓄電池の設置量も10〜12月期に20.7ギガワット時と最高を記録しています。共同通信は、中国のEV大手比亜迪（BYD）を2年連続で下回ったと伝えています。テスラは1月21日に10〜12月期決算を発表する予定です。",
+          "sources": [
+            {
+              "name": "テスラ（発表資料）",
+              "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2026-production-deliveries-deployments"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074933"
+            }
+          ],
+          "publishedAt": "2027-01-02T23:08:00+09:00",
+          "topics": [
+            "mobility"
+          ],
+          "importance": 2,
+          "id": "2027-01-03-0040-02"
+        }
+      ]
+    },
     {
       "id": "2027-01-03-0002",
       "edition": "update",
@@ -7484,48 +7542,6 @@
       ]
     },
     {
-      "id": "2026-12-31-0006",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-31T00:06:37+09:00",
-      "markets": "",
-      "highlight": "1台で色と奥行きを計測　RoboSenseがロボット向け新カメラ「SC1」を発表",
-      "articles": [
-        {
-          "id": "2026-12-31-0006-01",
-          "title": "1台で色と奥行きを計測　RoboSenseがロボット向け新カメラ「SC1」を発表",
-          "summary": "中国のロボット向けセンサー企業RoboSenseは30日、フィジカルAI向けの小型空間カメラ「SC1」を発表しました。カラー画像、奥行き、慣性計測のデータを1台で取得でき、複数のセンサーを組み合わせる際の調整を減らせるとしています。奥行きの代表的な測定精度は5ミリメートルです。\n\n同社はロボットの学習用データ収集から、シミュレーション環境の作成、実機の周囲認識まで同じ機器を使うことを想定しています。2027年1月6〜9日に米ラスベガスで開かれるCESで実演し、協業先も発表する予定です。",
-          "sources": [
-            {
-              "name": "RoboSense（公式発表）",
-              "url": "https://www.robosense.ai/en/news-show-2008"
-            },
-            {
-              "name": "Unite.AI",
-              "url": "https://www.unite.ai/robosense-launches-sc1-camera-for-robot-training-and-deployment/"
-            },
-            {
-              "name": "PR Newswire（同社発表）",
-              "url": "https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html"
-            }
-          ],
-          "publishedAt": "2026-12-30T20:33:00+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "imageUrl": "https://mmx.prnewswire.com/media/MS2059355/20261230052914EST_image_1.jpg",
-          "imageCredit": {
-            "author": "RoboSense",
-            "license": "公式報道向け配布画像（報道利用）",
-            "sourceUrl": "https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html",
-            "licenseUrl": "https://www.prnewswire.com/news-releases/robosense-launches-space-camera-a-unified-perception-gateway-for-physical-ai-302976346.html",
-            "caption": "RoboSenseの公式発表に掲載されたSC1の製品紹介画像（改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7730,7 +7746,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルは1月2日、イランへの大規模攻撃を再開し、イランによる報復で湾岸諸国にも影響が広がっています。日本政府は中東8カ国の危険情報を引き上げ、カタールなどでは港湾業務が停止し、エネルギー供給や民間航空への影響が懸念されています。英国は攻撃への不関与と不支持を表明し、中国や湾岸諸国なども外交による解決を求めています。",
+      "summary": "米国とイスラエルは1月2日、イランへの大規模攻撃を再開し、イランによる報復で湾岸諸国にも影響が広がっています。トランプ大統領は2日の記者会見で、軍事目標が達成されるまで作戦を続けると表明し、3日発足の米議会では民主党が攻撃の停止を求める構えです。日本政府は中東8カ国の危険情報を引き上げ、カタールなどでは港湾業務が停止しています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7739,8 +7755,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 23,
-      "updatedAt": "2027-01-02T22:44:00+09:00"
+      "articleCount": 24,
+      "updatedAt": "2027-01-02T23:54:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
