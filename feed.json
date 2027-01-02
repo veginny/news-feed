@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T09:02:44+09:00",
+  "updatedAt": "2027-01-02T10:00:24+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,48 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1000",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T10:00:24+09:00",
+      "markets": "",
+      "highlight": "Steamの12月調査、RTX 3060がGPU首位に返り咲く　Linux利用率は4.4%に",
+      "articles": [
+        {
+          "id": "2027-01-02-1000-01",
+          "title": "Steamの12月調査、RTX 3060がGPU首位に返り咲く　Linux利用率は4.4%に",
+          "summary": "Valveは2026年12月のSteamハードウェア・ソフトウェア調査の結果を公表しました。全対象のGPUではNVIDIA GeForce RTX 3060が3.55%で首位となり、前月首位だったRTX 5070は3.46%で2位、RTX 4060は3.23%でした。OS別ではWindows 11が73.24%、Windows 10が19.81%を占めました。\n\nLinuxの利用率は前月から0.22ポイント上昇して4.40%となり、macOSは2.40%でした。メインメモリは16GBが41.71%で最も多く、32GBが36.83%で続きました。調査は任意・匿名で行われており、数値はSteamの調査参加者の構成を示すものです。",
+          "sources": [
+            {
+              "name": "Valve（Steam公式）",
+              "url": "https://store.steampowered.com/hwsurvey/"
+            },
+            {
+              "name": "IT之家",
+              "url": "https://www.ithome.com/1/050/855.htm"
+            },
+            {
+              "name": "Phoronix",
+              "url": "https://www.phoronix.com/news/Steam-Survey-December-2026"
+            }
+          ],
+          "publishedAt": "2027-01-02T09:02:40+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Zotac_GeForce_RTX_3060_12GB_VRAM_LHR_video_card.jpg",
+          "imageCredit": {
+            "author": "Qurren",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zotac_GeForce_RTX_3060_12GB_VRAM_LHR_video_card.jpg",
+            "caption": "資料写真：ZOTAC製GeForce RTX 3060搭載グラフィックスカード（2024年3月2日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-0902",
       "edition": "update",
