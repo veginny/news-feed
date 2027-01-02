@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T12:45:12+09:00",
+  "updatedAt": "2027-01-02T13:05:25+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,138 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1305",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T13:05:25+09:00",
+      "markets": "",
+      "highlight": "サウジアラビア、イランからの攻撃を非難　自衛と対抗措置の権利を主張",
+      "articles": [
+        {
+          "id": "2027-01-02-1305-01",
+          "title": "サウジアラビア、イランからの攻撃を非難　自衛と対抗措置の権利を主張",
+          "summary": "サウジアラビア国防省は2日、イランから自国に向けられた攻撃を阻止したと発表しました。同省の報道官は、イランの行動は国際法と善隣関係の原則に対する重大な違反だと非難しました。サウジは自国の安全や市民を守るための措置を講じ、対抗する権利を留保するとしています。\n\nアラブ首長国連邦、クウェート、カタール、バーレーンでも警戒情報が出されています。サウジ外務省はこれに先立ち、カタールとパキスタンの仲介を通じた外交的解決を呼びかけており、中東全体への対立の拡大が懸念されます。",
+          "publishedAt": "2027-01-02T11:18:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/saudi-arabia/gulf-states-deal-with-missile-threats-after-us-and-israel-attack-iran-3018543"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Riyadh_skyline.jpg",
+          "imageCredit": {
+            "author": "Thesadcactus",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riyadh_skyline.jpg",
+            "caption": "資料写真：サウジアラビアの首都リヤド（2022年4月20日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1305-02",
+          "title": "箱根駅伝4区は中央大が首位維持　青山学院大2位、早大4位で山上りへ",
+          "summary": "第103回箱根駅伝の往路4区で、中央大の岡田開成選手が首位を守り、4時間17分40秒で小田原中継所を通過しました。青山学院大は平松享祐選手が早稲田大と帝京大を抜いて2位となり、公式速報では中央大との差は1分12秒でした。帝京大が1分18秒差の3位、早稲田大が1分26秒差の4位につけています。\n\n4区の区間賞は、1時間02分47秒で走った創価大の山口翔輝選手が獲得しました。最終5区は中央大が長谷川大翔選手、青山学院大が松田祐真選手にたすきを託し、往路の優勝争いは箱根の山上りに移りました。",
+          "publishedAt": "2027-01-02T12:18:00+09:00",
+          "sources": [
+            {
+              "name": "箱根駅伝公式・4区記録",
+              "url": "https://www.hakone-ekiden.jp/recordPdf/2026/4%E5%8C%BA%E5%8C%BA%E9%96%93%E8%A8%98%E9%8C%B2.PDF"
+            },
+            {
+              "name": "日テレNEWS NNN",
+              "url": "https://news.ntv.co.jp/category/sports/db35c94afe1c4b14b0db7dcf72776990/"
+            }
+          ],
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "storyId": "hakone-ekiden-2027",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hakone_Ekiden_2023_%2853080595752%29.jpg/1280px-Hakone_Ekiden_2023_%2853080595752%29.jpg",
+          "imageCredit": {
+            "author": "Dick Thomas Johnson",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2023_(53080595752).jpg",
+            "caption": "資料写真：第99回箱根駅伝の走者たち（2023年1月2日撮影、縮小のみ）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1305-03",
+          "title": "福島の磐越道・国道49号、予防的通行止めを解除　集中的な除雪が完了",
+          "summary": "国土交通省とNEXCO東日本は2日午前11時、大雪のため予防的に通行止めとしていた福島県内の磐越自動車道と国道49号の一部区間を開放しました。磐越道は磐梯熱海ICから会津若松ICまでの37.7キロ、国道49号は郡山市熱海町から会津若松市一箕町までの41.6キロが対象です。午前6時から実施していた集中的な除雪作業が完了しました。\n\n北日本から東日本の日本海側では引き続き大雪となっており、3日朝までの24時間の降雪量は関東甲信で最大90センチ、東北・北陸で80センチと予想されています。当局は通行止め解除後も最新の気象・交通情報を確認するよう求めています。",
+          "publishedAt": "2027-01-02T11:00:00+09:00",
+          "sources": [
+            {
+              "name": "国土交通省・NEXCO東日本",
+              "url": "https://www.thr.mlit.go.jp/bumon/kisya/kisyah/images/109825_1.pdf"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1181792"
+            }
+          ],
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Route121_Otoge_Road_Fukushima_Pref_Kitakata_City_1.jpg/1280px-Route121_Otoge_Road_Fukushima_Pref_Kitakata_City_1.jpg",
+          "imageCredit": {
+            "author": "Ebiebi2",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Route121_Otoge_Road_Fukushima_Pref_Kitakata_City_1.jpg",
+            "caption": "資料写真：福島県喜多方市の国道121号・大峠道路（2018年3月4日撮影、縮小のみ）。今回の通行止め区間ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-02-1305-04",
+          "title": "台湾の蕭美琴副総統がオーストリアを訪問し帰台　就任後3度目の欧州訪問",
+          "summary": "台湾の蕭美琴副総統が林佳龍外交部長とオーストリアを訪問し、2日朝に台北へ戻ったと台湾当局者が明らかにしました。中国が台湾を自国領土と主張するなか、正式な外交関係がない欧州諸国を台湾の副総統が訪ねるのは異例で、蕭氏の就任後3回目の欧州訪問となります。台湾メディアによると、昨年12月のウィーンの楽団による台湾公演を契機に文化交流を進めていたということです。\n\n台湾総統府は2日午後に訪問の詳細を説明するとしています。中国外交部などからは、ロイターの取材に対する回答はまだ得られていません。",
+          "publishedAt": "2027-01-02T10:13:00+09:00",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/china/taiwan-vice-president-made-rare-visit-austria-senior-official-2027-01-02/"
+            },
+            {
+              "name": "民視新聞",
+              "url": "https://www.ftvnews.com.tw/news/detail/2027102W0133"
+            },
+            {
+              "name": "聯合報",
+              "url": "https://udn.com/news/story/6656/9975764"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Vice_President_Bi-khim_Hsiao_2024-09-16.jpg",
+          "imageCredit": {
+            "author": "Simon Liu / Office of the President",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vice_President_Bi-khim_Hsiao_2024-09-16.jpg",
+            "caption": "資料写真：台湾の蕭美琴副総統（2024年9月16日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-1245",
       "edition": "update",
@@ -7814,180 +7946,6 @@
       ]
     },
     {
-      "id": "2026-12-30-1302",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T13:02:03+09:00",
-      "markets": "",
-      "highlight": "中国Moonshot AI、生命科学の研究支援機能をKimiで提供　約20の専門ツールを統合",
-      "articles": [
-        {
-          "id": "2026-12-30-1302-01",
-          "title": "中国Moonshot AI、生命科学の研究支援機能をKimiで提供　約20の専門ツールを統合",
-          "summary": "中国のAI開発企業Moonshot AI（月之暗面）は30日、生命科学の研究者向け機能「Kimi生命科学」を公開しました。Kimi Workとウェブ版Kimiで利用でき、約20種類の研究向け機能と10以上の生物医学データベースを統合しています。文献の検索や検証、研究データの解析、論文用の図表作成などを支援します。\n\n同社は研究機関が独自の計算環境で公開モデルを活用する選択肢も提供しており、研究の効率化を目指しています。今回の機能は初期版であり、研究者からの意見を踏まえて改良や機能の追加を進めるとしています。",
-          "sources": [
-            {
-              "name": "Moonshot AI",
-              "url": "https://www.kimi.com/news/open-model-for-science"
-            },
-            {
-              "name": "第一財経",
-              "url": "https://www.yicai.com/news/103513134.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/575.htm"
-            }
-          ],
-          "publishedAt": "2026-12-30T11:25:23+09:00",
-          "topics": [
-            "ai",
-            "science",
-            "china"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-30-1302-02",
-          "title": "Linuxディストリビューション「deepin 27」正式版公開　AIアシスタントをOSに統合",
-          "summary": "中国発のLinuxディストリビューションdeepinの開発チームは30日、正式版「deepin 27.0.0」を公開しました。内蔵AIアシスタントの機能を拡張し、ウェブページの操作や会話をまたいだ記憶、作業手順の再利用などに対応しています。\n\nデスクトップは3分割のフローティング型タスクバーが復活し、ウィンドウ管理や複数画面利用も改善されました。音声入力や画像内の表の認識をオフラインでも利用できるようにしています。x86-64、ARM64、Loong64、RISC-V 64の各アーキテクチャー向けにシステムの対応を拡充しています。",
-          "sources": [
-            {
-              "name": "deepin公式サイト",
-              "url": "https://www.deepin.org.cn/"
-            },
-            {
-              "name": "deepinダウンロード",
-              "url": "https://www.deepin.org/en/download/"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/594.htm"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:40:44+09:00",
-          "topics": [
-            "software",
-            "ai",
-            "china"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-30-1302-03",
-          "title": "富士山女子駅伝、名城大が3年ぶり7度目の優勝　全日本と2冠",
-          "summary": "全日本大学女子選抜駅伝が30日、静岡県富士宮市から富士市までの7区間43.4キロで行われ、名城大学が3年ぶり7度目の優勝を飾りました。10月の全日本大学女子駅伝に続いて、3年ぶりの2冠を達成しました。1区で2位につけた名城大は、2区の1年生・真柴愛里選手が区間新記録の走りで首位に立ちました。\n\n3区以降も先頭を守り、最終区の村岡美玖選手がゴールしました。大東文化大は2位、東北福祉大は3位となりました。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15453087.html"
-            },
-            {
-              "name": "日刊スポーツ",
-              "url": "https://www.nikkansports.com/sports/athletics/news/202612240001215.html"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:32:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Fujisogo_Stadium_1.JPG",
-          "imageCredit": {
-            "author": "Waka77",
-            "license": "Public domain（権利者による放棄）",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fujisogo_Stadium_1.JPG",
-            "caption": "ゴール会場の富士総合運動公園陸上競技場（2014年5月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1302-04",
-          "title": "大納会の日経平均、午前は229円高の6万985円　朝方の下落から持ち直す",
-          "summary": "30日の東京株式市場で、日経平均株価は前日終値比229円55銭高の6万985円36銭で午前の取引を終えました。東証株価指数（TOPIX）は31.66ポイント高の3988.28でした。朝方は前日の米国株安を受けて下落する場面もありましたが、原油価格の下落などを背景に買いが入りました。\n\n中東からの原油輸出が続いていることへの安心感もあり、日経平均は一時300円を超える上昇となりました。30日は2026年最後の取引日で、午後の取引を経て年間の終値が確定します。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000487/"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99429"
-            }
-          ],
-          "publishedAt": "2026-12-30T11:37:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Outside_Tokyo_Stock_Exchange_%2859463%29.jpg",
-          "imageCredit": {
-            "author": "Syced",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
-            "caption": "東京証券取引所（2025年12月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1302-05",
-          "title": "韓国の主要小売業者、11月売上高2.1%増　オンラインは6.7%増",
-          "summary": "韓国産業通商部が30日発表した主要小売業者26社の11月売上高は、前年同月比2.1%増加しました。オンライン販売は6.7%増え、全体の売上高に占める割合は62%となりました。前年より気温が低かったことなどから食品の宅配需要が増えたと分析しています。\n\n一方、実店舗の売上高は4.7%減少しました。大型家電や高級品などの需要が弱く、百貨店は4.5%減、大型スーパーは15.9%減となった一方、コンビニエンスストアは1.7%増加しました。",
-          "sources": [
-            {
-              "name": "韓国産業通商部",
-              "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172601/view?mno=&pageIndex=1"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261230002600320"
-            }
-          ],
-          "publishedAt": "2026-12-30T11:00:00+09:00",
-          "topics": [],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Lotte_Department_Main_Store.JPG",
-          "imageCredit": {
-            "author": "Abasaa",
-            "license": "Public domain（権利者による放棄）",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG",
-            "caption": "韓国ソウルのロッテ百貨店本店（2016年2月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1302-06",
-          "title": "青森県津軽北部でM4.9の地震　青森市と藤崎町で震度4",
-          "summary": "30日午前11時14分ごろ、青森県津軽北部を震源とする地震があり、青森市と藤崎町で震度4を観測しました。気象庁によると地震の規模はマグニチュード4.9、震源の深さは約10キロと推定されます。この地震による津波の心配はありません。黒石市、平川市、田舎館村、板柳町、野辺地町では震度3を観測しました。",
-          "sources": [
-            {
-              "name": "青森県防災ポータル",
-              "url": "https://bousai.pref.aomori.lg.jp/P_PUB_VF_EmergencyInfoDetails?oid=a0yfC00000KgiM5QAJ"
-            },
-            {
-              "name": "気象庁",
-              "url": "https://www.data.jma.go.jp/eew/data/nc/fc_hist/index.html"
-            },
-            {
-              "name": "日本テレビ",
-              "url": "https://bosai.news.ntv.co.jp/earthquake/detail/20261230111411"
-            }
-          ],
-          "publishedAt": "2026-12-30T11:17:00+09:00",
-          "topics": [
-            "disaster"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Aomori_City_Hall.jpg",
-          "imageCredit": {
-            "author": "Mccunicano",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aomori_City_Hall.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "震度4を観測した青森市の市役所（2020年6月、資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8192,7 +8150,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルがイランへの大規模攻撃を再開し、イランは報復攻撃を続けています。イラン国営テレビはジャリリ元核交渉責任者の死亡を伝え、最高指導者モジタバ・ハメネイ師の安否は不明です。米国では3日発足の民主党主導の議会が戦争終結に向けた法案を進める構えです。",
+      "summary": "米国とイスラエルがイランへの大規模攻撃を再開し、イラン側は報復を発表しました。イラン国営メディアは元核交渉責任者ジャリリ氏の死亡を伝え、サウジアラビアは自国への攻撃を非難して対抗措置の権利を留保すると表明し、外交的解決を求める動きも続いています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -8201,13 +8159,13 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 8,
+      "articleCount": 9,
       "updatedAt": "2027-01-02T12:24:00+09:00"
     },
     {
       "id": "hakone-ekiden-2027",
       "title": "第103回箱根駅伝、往路と復路の行方",
-      "summary": "第103回箱根駅伝が1月2日に始まりました。1区は城西大が首位、2区では早稲田大が鈴木琉胤選手の13人抜きで首位に浮上し、帝京大が3秒差で続きました。往路と3日の復路を通じ、早稲田大の大学駅伝三冠と青山学院大の4連覇が注目されています。",
+      "summary": "第103回箱根駅伝が2日に開幕し、往路4区終了時点では中央大が首位、青山学院大が1分12秒差の2位、帝京大と早稲田大が続きます。往路最終5区の山上りと3日の復路で、早大の大学駅伝三冠や青学大の4連覇が焦点です。",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hakone_Ekiden_2023_%2853080595752%29.jpg/1280px-Hakone_Ekiden_2023_%2853080595752%29.jpg",
       "imageCredit": {
         "author": "Dick Thomas Johnson",
@@ -8216,15 +8174,15 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2023_(53080595752).jpg",
         "caption": "資料写真：第99回箱根駅伝の走者たち（2023年1月2日撮影、縮小のみ）。"
       },
-      "articleCount": 2,
-      "updatedAt": "2027-01-02T10:19:37+09:00"
+      "articleCount": 3,
+      "updatedAt": "2027-01-02T12:18:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末年始の寒波で大雪や暴風雪が続き、列車の運休や航空便の欠航が相次いでいます。福島地方気象台は2日、会津の短時間大雪について初の気象防災速報を発表し、金山町で6時間に39センチの降雪を観測しました。3日朝にかけて大規模な交通障害に警戒が必要です。",
-      "updatedAt": "2027-01-02T09:58:00+09:00",
-      "articleCount": 15,
+      "summary": "強い冬型の気圧配置で北日本から東日本の日本海側を中心に大雪となり、福島県会津では短時間の大雪に関する情報が初めて発表されました。磐越道と国道49号の一部では集中除雪が完了して2日11時に通行止めを解除したものの、空路や鉄道にも影響が続いています。",
+      "updatedAt": "2027-01-02T11:00:00+09:00",
+      "articleCount": 16,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
       "imageCredit": {
         "author": "くろふね",
