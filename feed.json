@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T16:40:46+09:00",
+  "updatedAt": "2027-01-02T17:05:19+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,112 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1705",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T17:05:19+09:00",
+      "markets": "",
+      "highlight": "日航の羽田空港システム障害で12便欠航、3100人余りに影響　サイバー攻撃は否定",
+      "articles": [
+        {
+          "id": "2027-01-02-1705-01",
+          "title": "日航の羽田空港システム障害で12便欠航、3100人余りに影響　サイバー攻撃は否定",
+          "summary": "日本航空は2日、羽田空港の受託手荷物搬送システムで起きた不具合により、国内線12便が欠航し、3100人余りに影響が出たと明らかにしました。テレビ朝日系の報道によると、29便にも遅れが生じています。\n\n日本航空は原因を調査しており、サイバー攻撃によるものではないと説明しています。同社は16時時点の公式案内でも遅延や欠航が続いているとして、利用者に出発前の運航情報の確認を呼びかけています。",
+          "publishedAt": "2027-01-02T16:01:00+09:00",
+          "sources": [
+            {
+              "name": "ANN（瀬戸内海放送）",
+              "url": "https://news.ksb.co.jp/ann/article/17175984"
+            },
+            {
+              "name": "日本航空",
+              "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+            }
+          ],
+          "topics": [
+            "society",
+            "tech"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/%28JPN-Tokyo%29_Japan_Airlines_Boeing_787-8_JA846J_%40_RJTT_2026-06-10.jpg",
+          "imageCredit": {
+            "author": "S5A-0043",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:(JPN-Tokyo)_Japan_Airlines_Boeing_787-8_JA846J_@_RJTT_2026-06-10.jpg",
+            "caption": "資料写真：羽田空港の日本航空ボーイング787-8（2026年6月10日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1705-02",
+          "title": "エミレーツ航空、ドバイ発着58便を欠航　中東情勢の悪化で運航に影響",
+          "summary": "エミレーツ航空は2日、中東情勢の悪化に伴い、ドバイを発着する計58便の欠航を発表しました。アラブ首長国連邦（UAE）が安全確保のため領空を一時的に部分閉鎖し、ドバイ国際空港とアル・マクトゥーム国際空港の運航に影響が出ました。\n\n同社は現地時間9時50分（日本時間14時50分）の案内で、当局と連携してドバイからの出発便を段階的に再開する方針を示しました。欠航した便の利用者には予約変更や払い戻しの方法を案内しています。台湾の聯合報によると、スターラックス航空の欧州行きの便も中東情勢を受けて航路を変更しました。",
+          "publishedAt": "2027-01-02T14:50:00+09:00",
+          "sources": [
+            {
+              "name": "エミレーツ航空",
+              "url": "https://www.emirates.com/uk/english/help/travel-updates/"
+            },
+            {
+              "name": "ドバイ空港",
+              "url": "https://media.dubaiairports.ae/operational-updates---dxb-and-dwc/"
+            },
+            {
+              "name": "聯合報",
+              "url": "https://udn.com/news/story/7266/9976282?from=redpush"
+            }
+          ],
+          "topics": [
+            "society",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dubai_International_Airport_-_2024-10-24_-_Andy_Mabbett_-_51.jpg",
+          "imageCredit": {
+            "author": "Andy Mabbett",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_-_2024-10-24_-_Andy_Mabbett_-_51.jpg",
+            "caption": "資料写真：ドバイ国際空港のエミレーツ航空機（2024年10月24日撮影、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1705-03",
+          "title": "台湾・蕭美琴副総統、オーストリア議会訪問を明らかに　文化外交の深化を強調",
+          "summary": "台湾の蕭美琴副総統は2日午後、台北で記者団に対し、オーストリア訪問の日程と成果を説明しました。オーストリアの台湾友好協会の招待で、ウィーン・フィルの年越しコンサートに出席し、オーストリア議会や文化施設などを訪問したと明らかにしました。政界や学術、宗教関係者とも交流したということです。\n\n蕭氏は、文化を通じた交流によって台湾とオーストリアの関係を深めたい考えを示しました。また、台湾の選挙で選ばれた指導者の海外訪問に中国が圧力をかけるのは不合理だと述べ、国際社会との関係を広げていく方針を強調しました。",
+          "publishedAt": "2027-01-02T15:32:38+09:00",
+          "sources": [
+            {
+              "name": "太報",
+              "url": "https://www.taisounds.com/news/content/71/318649"
+            },
+            {
+              "name": "聯合報",
+              "url": "https://udn.com/news/story/6656/9976240"
+            },
+            {
+              "name": "中央社（経済日報掲載）",
+              "url": "https://money.udn.com/money/story/7307/9976242"
+            }
+          ],
+          "topics": [
+            "diplomacy",
+            "china"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Vice_President_Bi-khim_Hsiao_2024-09-16.jpg",
+          "imageCredit": {
+            "author": "Simon Liu / Office of the President",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vice_President_Bi-khim_Hsiao_2024-09-16.jpg",
+            "caption": "資料写真：台湾の蕭美琴副総統（2024年9月16日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-1640",
       "edition": "update",
@@ -7755,139 +7861,6 @@
       ]
     },
     {
-      "id": "2026-12-30-1700",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T17:00:41+09:00",
-      "markets": "韓国KOSPIは5177.80（前日比1.16%安）で年内取引終了。",
-      "highlight": "小米、ロボット基盤モデル「Xiaomi-Robotics-2」発表　工場で20時間連続作業",
-      "articles": [
-        {
-          "id": "2026-12-30-1700-01",
-          "title": "小米、ロボット基盤モデル「Xiaomi-Robotics-2」発表　工場で20時間連続作業",
-          "summary": "中国の小米（シャオミ）は30日、汎用ロボット向けの新しい基盤モデル「Xiaomi-Robotics-2」を発表しました。同社によると、学習時に経験していない環境でも、自然言語の指示に従って200種類以上の作業を追加学習なしで実行できたといいます。\n\n自動車工場では2台のロボットが20時間にわたって箱の折り畳みを続け、計3294個を処理しました。家庭環境でも洗濯物の処理を25分以上にわたり自律的に実行したとしています。小米は今後、モデルのオープンソース公開とAPI提供を予定しています。",
-          "publishedAt": "2026-12-30T15:02:00+09:00",
-          "topics": [
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "小米 Robotics（公式）",
-              "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/685.htm"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Xiaomi_Headquarters.jpg",
-          "imageCredit": {
-            "author": "Justin Sijbolts",
-            "license": "CC BY 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaomi_Headquarters.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "caption": "北京の小米本社（2024年撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1700-02",
-          "title": "韓国株、年内最終取引は1.16%安　KOSPIは年間22.9%上昇",
-          "summary": "韓国の総合株価指数（KOSPI）は30日、前日比60.64ポイント（1.16%）安の5177.80で2026年最後の取引を終えました。米国による対中AI半導体輸出規制や地政学的な情勢への懸念が株価の重荷となりました。\n\n年間では前年末の4214.17から22.9%上昇しました。一方、新興企業中心のKOSDAQは30日に2.27%高の779.11で取引を終えたものの、年間では15.8%下落しました。韓国の株式市場は31日と1月1日に休場し、年明けの取引は1月4日に始まります。",
-          "publishedAt": "2026-12-30T15:35:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 2,
-          "storyId": "markets-ai-funding-fed-hikes",
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261230005100320"
-            },
-            {
-              "name": "大田日報",
-              "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2324195"
-            },
-            {
-              "name": "釜山日報",
-              "url": "https://www.busan.com/view/busan/view.php?code=2026123015391121006"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Korea_exchange.JPG",
-          "imageCredit": {
-            "author": "hyolee2",
-            "license": "CC BY-SA 3.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea_exchange.JPG",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "caption": "釜山の韓国取引所（2012年撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1700-03",
-          "title": "韓国の李大統領、検察総長候補にイ・ジョンヒョン氏　約1年半の空席解消へ",
-          "summary": "韓国の李在明（イ・ジェミョン）大統領は30日、検察総長候補に総長職務代行のイ・ジョンヒョン氏を指名しました。大統領府報道官によれば、法相の推薦を受けた人事で、国会の人事聴聞会を経て正式任命される見通しです。\n\n韓国では検察改革に伴い、今年10月に捜査権を持たず起訴・公訴維持を担う公訴庁が発足しました。正式に任命されれば、イ氏は新組織の初代トップとなり、2025年7月から続く検察総長の空席が解消されます。",
-          "publishedAt": "2026-12-30T15:02:00+09:00",
-          "topics": [
-            "politics"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261230005400315"
-            },
-            {
-              "name": "韓国経済新聞",
-              "url": "https://www.hankyung.com/article/2026123011687"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/President_Lee_Jae-myung_2025_%28cropped%29.jpg",
-          "imageCredit": {
-            "author": "大韓民国政府合同取材団 / Korea.net（KOCIS）",
-            "license": "CC BY-SA 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae-myung_2025_(cropped).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-            "caption": "李在明大統領（2025年6月撮影、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1700-04",
-          "title": "ZTE、端末事業子会社のCEOに倪飛氏　AIスマホとゲーム端末を強化",
-          "summary": "中国の通信機器大手ZTE（中興通訊）の端末事業子会社、申啓紀元は30日、登記変更を完了し、倪飛氏が最高経営責任者（CEO）に就任しました。同社はZTE、nubia、REDMAGICの3ブランドを統括し、独立した経営体制で端末事業を展開します。\n\n倪氏は従業員向けの書簡で、AIエージェント搭載スマートフォンを軸にパソコンや眼鏡型端末などへ製品領域を広げる方針を示しました。中国ではByteDanceの「豆包」搭載端末の新製品開発を進め、海外ではGoogleとのAI分野の連携を深めるとしています。ゲーミング端末事業も引き続き強化する方針です。",
-          "publishedAt": "2026-12-30T14:59:59+09:00",
-          "topics": [
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "第一財経",
-              "url": "https://www.yicai.com/news/103513545.html"
-            },
-            {
-              "name": "飛象網",
-              "url": "https://www.cctime.com/html/2026-12-30/1749394.htm"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/710.htm"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/ZTE_in_Nanshan_District_Shenzhen.jpg",
-          "imageCredit": {
-            "author": "Charlie fong",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:ZTE_in_Nanshan_District_Shenzhen.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "深圳のZTE施設（2018年撮影、資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8092,7 +8065,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルによるイランへの大規模攻撃再開を受け、イランは報復とペルシャ湾などでの石油タンカーの接岸禁止を表明しました。サウジアラビアは自国への攻撃を非難し、日本政府も邦人保護・関係船舶の安全確保に向けた対応を進めています。",
+      "summary": "米国とイスラエルによるイランへの攻撃再開を受け、イランのペゼシュキアン大統領は反撃を表明し、石油タンカーの接岸禁止も発表されました。湾岸諸国では航空便の欠航などが発生し、日本政府は邦人保護と関係船舶の安全確保に向けた対応を進めています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -8101,7 +8074,7 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 12,
+      "articleCount": 13,
       "updatedAt": "2027-01-02T16:04:00+09:00"
     },
     {
@@ -8191,7 +8164,7 @@
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI投資の採算や資金調達への懸念、米国の金融引き締めが市場に影響しています。FRBの議事要旨でほぼ全参加者が2027年の追加利上げを想定し、2026年の米S&P500の上昇率は6.1%、ナスダックは5.4%、ダウは3.0%にとどまりました。半導体株指数は31.9%上昇しましたが、NVIDIAは27.7%下落するなど、AI関連株の値動きには差が生じています。",
-      "articleCount": 13,
+      "articleCount": 12,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
       "updatedAt": "2027-01-01T06:23:00+09:00"
     },
