@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T11:08:16+09:00",
+  "updatedAt": "2027-01-02T12:45:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1245",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T12:45:00+09:00",
+      "markets": "東京市場は年始休場で、4日に大発会を迎えます。",
+      "highlight": "イラン国営テレビ、ジャリリ元核交渉責任者の死亡を報道　トランプ氏「攻撃はまだ終わっていない」",
+      "articles": [
+        {
+          "title": "イラン国営テレビ、ジャリリ元核交渉責任者の死亡を報道　トランプ氏「攻撃はまだ終わっていない」",
+          "summary": "イラン国営テレビは2日、米国とイスラエルによる攻撃で、過去に米欧との核交渉の責任者を務めた保守強硬派のサイード・ジャリリ氏が死亡したと報じました。国営通信IRNAによると、ジャリリ氏は最高安全保障委員会で最高指導者の代表を務めており、妻と子どもとともに死亡したということです。国営テレビは少なくとも27州が攻撃を受け、南部バンダルアバスで民間人4人が死亡したほか、中部フォルドゥの核施設も攻撃されたと伝えました。放射性物質による汚染の危険はないとしています。\n\n米当局者によると、標的には核関連施設やミサイル・無人機の拠点に加え、最高指導者モジタバ・ハメネイ師も含まれていましたが、安否は分かっていません。トランプ大統領はニューヨーク・タイムズに、ハメネイ師と革命防衛隊の司令官が死亡した可能性は「五分五分、もしかすると7対3」だと述べました。米中央軍は革命防衛隊が拠点とするホルムズ海峡の島に大規模爆風爆弾（MOAB）を投下したと発表し、トランプ氏は攻撃は「まだまったく終わっていない」として、地下に核施設があるとされる「ピックアックス山」も攻撃する可能性が高いと述べました。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074822"
+            },
+            {
+              "name": "Arab News（AFP）",
+              "url": "https://www.arabnews.com/middle-east/iran-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes-state-media-3018547"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            }
+          ],
+          "publishedAt": "2027-01-02T12:24:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/00eb4acb-9071-47d3-aa67-0a67bf86f0d0/thumbnail/1200x630/26db54599578d28e1b74a60b8b006637/gettyimages-2311918934.jpg",
+          "id": "2027-01-02-1245-01"
+        },
+        {
+          "title": "米民主党、イラン攻撃の停止へ法案を来週提出へ　3日発足の新議会でトランプ氏と対立",
+          "summary": "トランプ大統領がイランへの大規模攻撃を再開したことを受け、1月3日に発足する民主党主導の新議会との対立が避けられない見通しになりました。3日に下院議長に就く予定の民主党のジェフリーズ下院院内総務は、イランでの戦争を終わらせる拘束力のある法案を来週初めに進めると表明し、キューバへのさらなる攻撃を阻む戦争権限決議案も来週進める考えを示しました。次期上院多数党院内総務となる民主党のシューマー氏は「憲法上のあらゆる手段を使って抑える」とし、攻撃の即時停止を求めました。\n\n上院情報委員会の委員長に就く民主党のウォーナー上院議員は、戦争を終わらせる明確な戦略がないまま攻撃に踏み切ったと批判しました。一方、現在の上院多数党院内総務で共和党のスーン氏は攻撃を支持すると表明しています。トランプ氏は、イランがここ数か月で大胆な行動を取ってきたとして攻撃を正当化しており、AFP通信によると民主党議員の中には弾劾決議案の提出を表明する人もいます。",
+          "sources": [
+            {
+              "name": "AFPBB News",
+              "url": "https://www.afpbb.com/articles/-/3669729"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            }
+          ],
+          "publishedAt": "2027-01-02T11:12:00+09:00",
+          "topics": [
+            "us",
+            "politics",
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/6/1/1620wm/img_61467876dc43f5b27a88df23954d39ad79905.jpg",
+          "id": "2027-01-02-1245-02"
+        },
+        {
+          "title": "米ジェットブルー機、前輪出ず機首で着陸　フロリダの空港、乗客5人搬送",
+          "summary": "米フロリダ州のフォートローダーデール・ハリウッド国際空港で1日午後4時50分ごろ（日本時間2日午前6時50分ごろ）、ジェットブルー航空の旅客機が前輪を出せないまま着陸し、機首を滑走路にこすりながら停止しました。機体はコロンビア北部カルタヘナ発のエアバスA320で、乗客135人と乗員6人が脱出スライドで避難し、乗客5人が病院に運ばれました。\n\nジェットブルーは原因を「前輪の機械的な問題」と説明しており、連邦航空局（FAA）が詳しく調べています。AP通信によると、この機体は2005年にロサンゼルス国際空港で前輪の不具合による緊急着陸をして生中継された機体と同じでした。事故を受けて空港は一時閉鎖されました。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074821"
+            },
+            {
+              "name": "Local 10（AP）",
+              "url": "https://www.local10.com/news/florida/2027/01/01/5-taken-to-hospital-after-jetblue-plane-slides-off-florida-runway-after-landing-gear-failure/"
+            }
+          ],
+          "publishedAt": "2027-01-02T12:01:00+09:00",
+          "topics": [
+            "mobility",
+            "society"
+          ],
+          "importance": 1,
+          "imageUrl": "https://kumanichi.com/sites/default/files/styles/sns_share/public/images/newspack/2027-01PN2027010201000437.-.-.CI0003.jpg?itok=b9K6NHoo",
+          "id": "2027-01-02-1245-03"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-1108",
       "edition": "update",
@@ -7904,127 +7988,6 @@
       ]
     },
     {
-      "id": "2026-12-30-1245",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T12:45:00+09:00",
-      "markets": "大納会の日経平均は前引けで6万985円36銭（229円55銭高）、TOPIXは0.8％高の3988.28。ドル円は午前162円台後半でもみ合い（ロイター）。",
-      "highlight": "トランプ氏、対キューバで「忍耐は無限でない」　ルビオ国務長官が連日協議",
-      "articles": [
-        {
-          "title": "トランプ氏、対キューバで「忍耐は無限でない」　ルビオ国務長官が連日協議",
-          "summary": "トランプ米大統領は29日、フロリダ州パームビーチで、キューバに対する米国の忍耐は無限ではないと述べました。トランプ氏によると、ルビオ国務長官が米国の条件を伝えるため、キューバ側と毎日、さらには1時間おきに協議しているということです。\n\n発言は、米国主導の有志連合「米州の盾」に参加する中南米諸国の首脳らとの夕食会で出たもので、トランプ氏は協議を「極めて有意義」と表現し、自由なキューバを望んでいると語りました。ロイターとAFP通信が伝えました。米国の条件の中身や協議の相手は明らかになっていません。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344754"
-            },
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3669545"
-            }
-          ],
-          "publishedAt": "2026-12-30T09:53:00+09:00",
-          "topics": [
-            "us",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/d/6/1200x/img_d66a6f64be3997dbb5dc4539a580f35446571.jpg",
-          "id": "2026-12-30-1245-01"
-        },
-        {
-          "title": "イタリア、ウクライナ支援の政令を2027年末まで延長　武器供与は総選挙まで見送り",
-          "summary": "イタリア政府は29日の閣議で、ウクライナへの支援を2027年末まで続けられるようにする政令を承認しました。毎年更新するこの政令により、民生品や軍需品を送るたびに議会の承認を得る必要がなくなります。一方、ロイターは武器の供与を2027年の総選挙まで見送る方針だと伝え、ウクライナ国営通信ウクルインフォルムはイタリアのANSA通信の報道として、首相府のファツォラーリ次官が次の支援は2027年末より前には送られない可能性が高いと述べたと伝えました。\n\nロイターによると、この方針は支援に積極的なメローニ首相と、追加の武器供与に消極的だった連立与党「同盟」のサルビーニ党首との妥協で決まりました。サルビーニ氏は、今の議会の任期中は新たな武器を送らないと約束されたと述べています。議会の任期は2027年10月までですが、連立幹部は総選挙が5月下旬から6月ごろになる可能性があるとしています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344763"
-            },
-            {
-              "name": "ウクルインフォルム（ANSA）",
-              "url": "https://www.ukrinform.net/rubric-economy/4200054-italy-extends-authorization-for-aid-to-ukraine-through-2027.html"
-            }
-          ],
-          "publishedAt": "2026-12-30T02:10:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/5/f/1200x/img_5fe94f06fa5ac933dba71cefe5f399d672079.jpg",
-          "id": "2026-12-30-1245-02"
-        },
-        {
-          "title": "現代自と起亜、エンジン欠陥で米50州・首都と8000万ドルで和解　250万台超がリコール対象",
-          "summary": "韓国の現代自動車と起亜は、エンジンの欠陥をめぐり、米国の50州と首都ワシントンの司法長官と総額8000万ドルで和解しました。各州の司法長官が29日に発表しました。対象は4気筒の直噴（GDI）とポート噴射（MPI）のエンジンで、両社は2015年から2021年にかけて9回のリコールを行い、全米で250万台以上が対象になりました。\n\n司法長官側は、コネクティングロッドの軸受の欠陥や製造上の不備で、エンジンの発火や停止、焼き付きが起きたとしています。和解により両社は、エンジンの故障や火災の保証請求について、整備記録を求める前にエンジンを点検し、必要なら分解して調べることが求められ、ノックセンサー検知システムを入れていないことを理由に請求を断ることもできなくなります。ロイターによると、両社は和解に応じた一方、州側が主張する事実関係や法的責任は否定しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344762"
-            },
-            {
-              "name": "マサチューセッツ州司法長官室",
-              "url": "https://www.mass.gov/news/ag-campbell-announces-80-million-multistate-settlement-with-hyundai-kia-over-engine-fire-hazard"
-            },
-            {
-              "name": "ペンシルベニア州司法長官室",
-              "url": "https://www.attorneygeneral.gov/taking-action/ag-sunday-announces-80-million-national-settlement-with-hyundai-kia-over-engine-fire-risks-agreement-also-provides-protections-for-drivers/"
-            }
-          ],
-          "publishedAt": "2026-12-30T03:45:00+09:00",
-          "topics": [
-            "mobility",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/6/0/1200x/img_604501a1361aa3b11a50c29f0c61223356021.jpg",
-          "id": "2026-12-30-1245-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-1205",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T12:05:01+09:00",
-      "markets": "",
-      "highlight": "Apple、米カリフォルニア州で新規アカウントの年齢確認を導入　18歳以上向けアプリが対象",
-      "articles": [
-        {
-          "id": "2026-12-30-1205-01",
-          "title": "Apple、米カリフォルニア州で新規アカウントの年齢確認を導入　18歳以上向けアプリが対象",
-          "summary": "Appleは米カリフォルニア州で12月29日以降に作成されたApple Accountを対象に、年齢確認に関する新たな要件を導入しました。成人は18歳以上向けアプリをダウンロード・購入する際に、18歳以上であることの確認が必要になります。確認しなくても、その他の端末利用は続けられます。\n\n18歳未満で新規アカウントを作成する場合は、成人であることを確認済みの人が生年月日を確認する必要があり、18歳以上向けアプリの利用にはファミリー共有への参加も求められます。13歳未満は保護者が作成・管理する子ども用アカウントが必要です。現地法令への対応のため開発者が年齢層の情報を求めた場合、利用者はその共有を無効にできないとAppleは説明しています。",
-          "sources": [
-            {
-              "name": "Apple Support",
-              "url": "https://support.apple.com/en-us/149442"
-            },
-            {
-              "name": "9to5Mac",
-              "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/"
-            }
-          ],
-          "publishedAt": "2026-12-30T09:14:24+09:00",
-          "topics": [
-            "tech",
-            "software",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Apple_Park.jpg",
-          "imageCredit": {
-            "author": "IPhone01",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Apple_Park.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "米カリフォルニア州のApple Park（参考写真、2025年1月）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8227,6 +8190,21 @@
   ],
   "stories": [
     {
+      "id": "iran-us-tensions-2027",
+      "title": "米国とイランの緊張、外交協議の行方",
+      "summary": "米国とイスラエルがイランへの大規模攻撃を再開し、イランは報復攻撃を続けています。イラン国営テレビはジャリリ元核交渉責任者の死亡を伝え、最高指導者モジタバ・ハメネイ師の安否は不明です。米国では3日発足の民主党主導の議会が戦争終結に向けた法案を進める構えです。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
+      "imageCredit": {
+        "author": "Government of the United Kingdom",
+        "license": "Open Government Licence v1.0",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
+        "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
+      },
+      "articleCount": 8,
+      "updatedAt": "2027-01-02T12:24:00+09:00"
+    },
+    {
       "id": "hakone-ekiden-2027",
       "title": "第103回箱根駅伝、往路と復路の行方",
       "summary": "第103回箱根駅伝が1月2日に始まりました。1区は城西大が首位、2区では早稲田大が鈴木琉胤選手の13人抜きで首位に浮上し、帝京大が3秒差で続きました。往路と3日の復路を通じ、早稲田大の大学駅伝三冠と青山学院大の4連覇が注目されています。",
@@ -8255,21 +8233,6 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
         "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
       }
-    },
-    {
-      "id": "iran-us-tensions-2027",
-      "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルがイランへの軍事行動を再開し、イラン側も報復を発表しました。中東各地で警戒が広がる中、サウジアラビアは緊張緩和と外交交渉の再開を求めています。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
-      "imageCredit": {
-        "author": "Government of the United Kingdom",
-        "license": "Open Government Licence v1.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
-        "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
-      },
-      "articleCount": 6,
-      "updatedAt": "2027-01-02T09:19:00+09:00"
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
@@ -8307,7 +8270,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2027-01-02T01:03:00+09:00",
-      "articleCount": 9
+      "articleCount": 8
     },
     {
       "id": "kashmir-gurez-avalanches-2026",
