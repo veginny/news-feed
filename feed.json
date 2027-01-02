@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-03T04:40:00+09:00",
+  "updatedAt": "2027-01-03T05:08:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,136 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-03-0508",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-03T05:08:00+09:00",
+      "markets": "",
+      "highlight": "米カリフォルニア州、冬の嵐で25郡に非常事態宣言　復旧・道路修復を支援",
+      "articles": [
+        {
+          "id": "2027-01-03-0508-01",
+          "title": "米カリフォルニア州、冬の嵐で25郡に非常事態宣言　復旧・道路修復を支援",
+          "summary": "米カリフォルニア州のニューサム知事は2日、年末年始の嵐による洪水や停電、インフラ被害を受け、ロサンゼルス郡など州内25郡に非常事態を宣言しました。被災自治体への州の復旧支援や、損傷した道路の修復に必要な連邦資金の申請を可能にします。\n\n州政府は33郡で消防車166台や救助要員1300人以上を配置してきました。ロサンゼルス市内では2日朝、嵐に伴う避難命令と避難警告が解除されました。一方で州は、降雨が弱まった後も地盤の緩みや増水、インフラの損傷に注意するよう呼びかけています。",
+          "publishedAt": "2027-01-03T03:34:00+09:00",
+          "topics": [
+            "disaster",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "california-newyear-storm-2027",
+          "sources": [
+            {
+              "name": "カリフォルニア州知事室",
+              "url": "https://www.gov.ca.gov/2027/01/02/governor-newsom-proclaims-state-of-emergency-in-25-counties-following-powerful-winter-storms/"
+            },
+            {
+              "name": "ABC7",
+              "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/"
+            },
+            {
+              "name": "カリフォルニア州緊急事態管理局",
+              "url": "https://www.news.caloes.ca.gov/governor-newsom-proclaims-state-of-emergency-in-25-counties-following-powerful-winter-storms/"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/January_2027_West_Coast_storm_2027-01-01_2103Z.png/1280px-January_2027_West_Coast_storm_2027-01-01_2103Z.png",
+          "imageCredit": {
+            "author": "NOAA（NOAA-21 / VIIRS）",
+            "license": "Public domain（米国政府）",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:January_2027_West_Coast_storm_2027-01-01_2103Z.png",
+            "caption": "2027年1月1日、米西海岸の嵐を捉えた衛星観測画像（縮小のみ）。"
+          }
+        },
+        {
+          "id": "2027-01-03-0508-02",
+          "title": "富山市で住宅火災、住人3人と連絡取れず　警察と消防が原因調査",
+          "summary": "富山市上千俵町で2日夕方、木造2階建ての住宅から出火しました。地元消防が消火に当たり、約4時間半後に鎮火しました。\n\n富山南警察署によると、住宅には7人が同居しており、2人は避難し、2人は外出中でしたが、残る3人と連絡が取れていません。警察は安否や被害状況を調べています。3日には消防と合同で現場の実況見分を行う予定です。",
+          "publishedAt": "2027-01-03T02:19:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "朝日新聞",
+              "url": "https://www.asahi.com/articles/ASW125QNJW12POMB001M.html"
+            },
+            {
+              "name": "チューリップテレビ（TBS NEWS DIG）",
+              "url": "https://newsdig.tbs.co.jp/articles/tut/3193034?display=1"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Toyama_Fire_Department_pumper_at_Yatsuo_Fire_Station.jpg/1280px-Toyama_Fire_Department_pumper_at_Yatsuo_Fire_Station.jpg",
+          "imageCredit": {
+            "author": "Steve Shattuck",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyama_Fire_Department_pumper_at_Yatsuo_Fire_Station.jpg",
+            "caption": "資料写真：富山市消防局の消防車（2019年10月11日撮影、縮小のみ）。今回の火災現場ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-03-0508-03",
+          "title": "サウジアラビア、石油・ガス施設への攻撃を確認　被害の程度を調査",
+          "summary": "サウジアラビアのエネルギー省関係者は現地時間2日、国内の製油所とガス処理施設が攻撃を受けたと明らかにしました。国防省はイランによる攻撃と説明しています。\n\n関係当局が被害の程度を調査しており、操業や輸出への影響は明らかになっていません。米国とイスラエルの対イラン攻撃再開を受けて湾岸地域でも緊張が高まる中、エネルギー供給への影響が注目されています。",
+          "publishedAt": "2027-01-03T01:15:00+09:00",
+          "topics": [
+            "energy",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "sources": [
+            {
+              "name": "Saudi Gazette",
+              "url": "https://saudigazette.com.sa/article/667407/saudi-arabia/ras-tanura-refinery-tanajib-gas-plant-come-under-attack"
+            },
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/middle-east-ports-order-vessels-leave-after-iran-threats-2027-01-02/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/AramcoCoreArea.jpg",
+          "imageCredit": {
+            "author": "Eagleamn",
+            "license": "Public domain（撮影者による権利放棄）",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:AramcoCoreArea.jpg",
+            "caption": "資料写真：サウジアラムコ本社地区（2005年2月公開、改変なし）。今回の被害現場ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-03-0508-04",
+          "title": "フランスの暴風雨エリックによる停電、15万世帯まで減少　40万世帯で復旧",
+          "summary": "フランスの送配電事業者エネディスは現地時間2日午後5時、暴風雨エリックによる停電が約15万件まで減ったと発表しました。前日には最大55万件が停電し、2日正午時点でも29万件に影響が残っていました。\n\nブルゴーニュ・フランシュ・コンテ地域で約3万5500件、ブルターニュ地域で約2万500件、ノルマンディー地域で約1万8500件の停電が続いています。エネディスと協力企業の従業員2000人以上が復旧に当たっています。同社は切れた電線に触れないよう住民に注意を呼びかけています。",
+          "publishedAt": "2027-01-03T01:00:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Enedis（公式発表）",
+              "url": "https://www.enedis.fr/presse/tempete-eric-point-de-situation-samedi-2-janvier-17h"
+            },
+            {
+              "name": "macommune.info",
+              "url": "https://www.macommune.info/tempete-eric-23-000-clients-toujours-prives-delectricite-en-franche-comte-ce-samedi-soir/"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2027-01-01_21-17-50_grelonsEric-Belfort.jpg/1280px-2027-01-01_21-17-50_grelonsEric-Belfort.jpg",
+          "imageCredit": {
+            "author": "Photo: Thomas Bresson",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2027-01-01_21-17-50_grelonsEric-Belfort.jpg",
+            "caption": "暴風雨エリックの際にフランス東部ベルフォールに降ったひょう（2027年1月1日撮影、縮小のみ）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-03-0440",
       "edition": "update",
@@ -7462,108 +7592,6 @@
       ]
     },
     {
-      "id": "2026-12-31-0505",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-31T05:05:12+09:00",
-      "markets": "",
-      "highlight": "FRB議事要旨、ほぼ全員が追加利上げを想定　インフレ鈍化の停滞に警戒",
-      "articles": [
-        {
-          "id": "2026-12-31-0505-01",
-          "title": "FRB議事要旨、ほぼ全員が追加利上げを想定　インフレ鈍化の停滞に警戒",
-          "summary": "米連邦準備制度理事会（FRB）が30日に公表した12月8〜9日の連邦公開市場委員会（FOMC）議事要旨によると、ほぼすべての会合参加者が標準的な経済見通しの下で追加利上げが必要になると判断していた。12月会合では政策金利を0.25ポイント引き上げ、4.00〜4.25%とすることを全会一致で決定した。\n\n多くの参加者はインフレ率を2%に戻す過程が停滞し、金融環境の引き締まりも総需要を抑えるには不十分だと指摘した。AI関連のデータセンター投資による需要の強さや幅広い分野での物価上昇がリスクとして挙がり、一部は物価の改善が見られなければ0.25ポイントを超える利上げもあり得るとした。次回会合は2027年1月26〜27日に開かれ、今後の政策は経済指標やリスクの変化を踏まえて判断する。",
-          "sources": [
-            {
-              "name": "FRB（議事要旨）",
-              "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20261209.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
-            },
-            {
-              "name": "MarketWatch",
-              "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5"
-            }
-          ],
-          "publishedAt": "2026-12-31T04:00:00+09:00",
-          "topics": [
-            "rates_fx",
-            "us"
-          ],
-          "importance": 2,
-          "storyId": "markets-ai-funding-fed-hikes",
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Eccles_Building_%2826088200676%29.jpg",
-          "imageCredit": {
-            "author": "Federal Reserve Board",
-            "license": "Public domain（米連邦準備制度理事会公式写真）",
-            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg",
-            "caption": "資料写真：ワシントンのFRB本部、2011年3月29日撮影。無加工。"
-          }
-        },
-        {
-          "id": "2026-12-31-0505-02",
-          "title": "イタリアの金融機関約30社、共通のIT委託先で顧客データ流出か",
-          "summary": "イタリアの金融機関約30社が、共通のITサービス提供会社Xchanging Italyへのサイバー攻撃の影響を受けた可能性があるとロイターが30日、関係者や企業文書に基づいて報じた。ドイツ銀行のイタリア事業やインテーザ・サンパオロ傘下の資産運用会社Eurizonも対象に含まれているという。\n\n証券会社Saxo SIMは21日、同委託先で9月30日から10月2日にかけて個人情報を含むファイルが不正にコピーされたと顧客に通知している。同社は顧客口座やログイン情報への直接的な影響はなく、21日時点で流出情報が公開されたり不正利用されたりした証拠も確認していないと説明した。ロイターによると、Xchanging Italyの親会社DXC Technologyは取材に回答していない。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-2026-12-30/"
-            },
-            {
-              "name": "Saxo SIM（顧客向け告知）",
-              "url": "https://www.home.saxo/it-it/legal/privacy-policy/notices"
-            }
-          ],
-          "publishedAt": "2026-12-31T03:20:00+09:00",
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Torino_-_Grattacielo_Intesa_Sanpaolo.jpg/960px-Torino_-_Grattacielo_Intesa_Sanpaolo.jpg",
-          "imageCredit": {
-            "author": "Fred Romero",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torino_-_Grattacielo_Intesa_Sanpaolo.jpg",
-            "caption": "資料写真：トリノのインテーザ・サンパオロ本部（2017年8月18日撮影、縮小版）。"
-          }
-        },
-        {
-          "id": "2026-12-31-0505-03",
-          "title": "ナイジェリア中銀、2027年の成長率5.13%と予測　物価上昇率は12.64%へ鈍化見通し",
-          "summary": "ナイジェリア中央銀行は30日公表した経済見通しで、2027年の実質経済成長率を5.13%と予測した。2026年の推計4.63%を上回り、原油生産の拡大や石油精製、経済改革に加えて情報通信・金融などの非石油部門の成長が支えになるとみている。\n\n2027年の平均インフレ率は、2026年の推計15.25%から12.64%へ低下するとの見通しを示した。金融政策や為替相場の安定が物価抑制につながると予想する一方、選挙関連の支出増加や気象条件、国際原油価格の変動などがリスクだと指摘した。",
-          "sources": [
-            {
-              "name": "ナイジェリア中央銀行（経済見通し）",
-              "url": "https://www.cbn.gov.ng/Out/2026/CCD/CBN%20Macroeconomic%20Outlook%20for%20Nigeria%20Report%202027_27122026_.pdf"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/africa/nigeria-central-bank-sees-faster-growth-lower-inflation-2027-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-31T01:54:00+09:00",
-          "topics": [
-            "rates_fx",
-            "energy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Central_Bank_of_Nigeria.jpg",
-          "imageCredit": {
-            "author": "GodwinPaya（Wikimedia CommonsでLantusが調整）",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_Nigeria.jpg",
-            "caption": "資料写真：アブジャのナイジェリア中央銀行本部（2017年9月21日、掲載元で色調調整済み）。"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7768,7 +7796,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルによる対イラン攻撃の再開を受け、イランと湾岸諸国で被害や交通・港湾業務の混乱が生じています。トランプ米大統領とイスラエル首相府は2日、イラン最高指導者モジタバ・ハメネイ師を殺害したと表明しましたが、イラン側は確認していません。イスラエル軍はナタンズの核施設を含むイラン全土への新たな攻撃を始め、イラン保健省は国内の死者が216人になったと発表しました。",
+      "summary": "米国とイスラエルによる対イラン攻撃の再開を受け、イランと湾岸諸国で被害や交通・港湾業務の混乱が生じています。米大統領とイスラエル首相府はイラン最高指導者モジタバ・ハメネイ師の死亡を表明しましたが、イラン側は確認していません。サウジアラビアでは石油・ガス施設への攻撃が確認され、関係当局が被害の程度を調査しています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7777,8 +7805,23 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 31,
+      "articleCount": 32,
       "updatedAt": "2027-01-03T04:14:00+09:00"
+    },
+    {
+      "id": "california-newyear-storm-2027",
+      "title": "カリフォルニアの年末年始の嵐と洪水",
+      "summary": "年末年始の冬の嵐による豪雨、洪水や停電を受け、米カリフォルニア州のニューサム知事は2日、25郡に非常事態を宣言しました。州による復旧支援と道路修復への連邦資金の申請を進めます。ロサンゼルス市内では避難命令と警告が解除され、パサデナで延期されていたローズパレードが開催されました。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Atmospheric_River_Begins_for_California_%28CIRA_2026-12-29%29.png",
+      "imageCredit": {
+        "author": "CSU/CIRA & NOAA（GOES-18）",
+        "license": "Public domain（米NOAA衛星観測）",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://satlib.cira.colostate.edu/weather_media/atmospheric-river-begins-for-california",
+        "caption": "2026年12月29日、カリフォルニアに接近する大気の川を捉えた衛星の水蒸気観測画像。無加工。"
+      },
+      "articleCount": 5,
+      "updatedAt": "2027-01-03T03:34:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
@@ -7819,21 +7862,6 @@
       "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/2/0/1200x/img_20510cbdc74f636c454c367c6bdc113f106813.jpg"
     },
     {
-      "id": "california-newyear-storm-2027",
-      "title": "カリフォルニアの年末年始の嵐と洪水",
-      "summary": "大気の川に伴う冬の嵐で、米カリフォルニア州では豪雨、洪水、竜巻と大雪が発生し、約4万9000世帯が停電しました。ロサンゼルス周辺では洪水リスクが最高段階となり、パサデナのローズパレードとローズボウルは2日に延期されました。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Atmospheric_River_Begins_for_California_%28CIRA_2026-12-29%29.png",
-      "imageCredit": {
-        "author": "CSU/CIRA & NOAA（GOES-18）",
-        "license": "Public domain（米NOAA衛星観測）",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "sourceUrl": "https://satlib.cira.colostate.edu/weather_media/atmospheric-river-begins-for-california",
-        "caption": "2026年12月29日、カリフォルニアに接近する大気の川を捉えた衛星の水蒸気観測画像。無加工。"
-      },
-      "articleCount": 4,
-      "updatedAt": "2027-01-02T04:09:51+09:00"
-    },
-    {
       "id": "us-cuba-tensions-2026",
       "title": "米国とキューバの軍事的緊張",
       "summary": "米国による軍事攻撃を受け、キューバ政府は米国との外交関係を断絶しました。トランプ大統領はキューバへの地上部隊派遣を排除していません。米情報機関は12月31日付の議会への書簡で、キューバが中国などの支援を受けて無人機開発を進めてきたとの評価を開示しました。",
@@ -7867,7 +7895,7 @@
       "id": "markets-ai-funding-fed-hikes",
       "title": "AI投資の資金懸念とFRB利上げ観測：世界株の動き",
       "summary": "AI投資の採算や資金調達への懸念、米国の金融引き締めが市場に影響しています。FRBの議事要旨でほぼ全参加者が2027年の追加利上げを想定し、2026年の米S&P500の上昇率は6.1%、ナスダックは5.4%、ダウは3.0%にとどまりました。半導体株指数は31.9%上昇しましたが、NVIDIAは27.7%下落するなど、AI関連株の値動きには差が生じています。",
-      "articleCount": 12,
+      "articleCount": 11,
       "imageUrl": "https://image.cnbcfm.com/api/v1/image/108569555-1797016347413-gettyimages-2309366405-anotherday50816526_ykjr2sxt.jpeg?v=1797016377&w=1920&h=1080",
       "updatedAt": "2027-01-01T06:23:00+09:00"
     },
