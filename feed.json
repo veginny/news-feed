@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-03T04:00:49+09:00",
+  "updatedAt": "2027-01-03T04:40:00+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,90 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-03-0440",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-03T04:40:00+09:00",
+      "markets": "東京市場は年始休場中で、ニューヨーク市場も週末のため取引がありません。",
+      "highlight": "イスラエル首相府、モジタバ師の殺害をトランプ氏に伝えたと発表　イラン側は死亡を確認せず",
+      "articles": [
+        {
+          "title": "イスラエル首相府、モジタバ師の殺害をトランプ氏に伝えたと発表　イラン側は死亡を確認せず",
+          "summary": "イスラエル首相府は2日（日本時間3日未明）、アイゼンコット首相がトランプ米大統領と電話で会談し、イランへの攻撃で最高指導者モジタバ・ハメネイ師を殺害したと伝えたと発表しました。CBSニュースによると、首相府は同師が米国とイスラエルの共同作戦の「最初の攻撃」で死亡したと説明し、ホワイトハウス当局者も、首相が電話で同師の死亡を伝えたことを認めました。トランプ氏はこれに先立ち、SNSで同師の死亡を発表し、大きな軍事的勝利だと位置付けていました。\n\nイラン側は同師の死亡を確認しておらず、アラグチ外相はそれまで、同師は無事だと確信していると述べていました。共同通信によると、モジタバ師は2026年2月末に始まった米国とイスラエルの攻撃で父の前最高指導者アリ・ハメネイ師を失い、同年3月に第3代最高指導者に選ばれましたが、公の場に姿を見せていませんでした。今後はイラン側の発表と、戦闘の行方が焦点となります。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074947"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074946"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            }
+          ],
+          "publishedAt": "2027-01-03T02:53:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy",
+            "us"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/10/31/94d61895-596a-45a5-af78-212e61e3f814/thumbnail/1200x630/0322e7df0d6fbd26a83fbeb977bd8897/gettyimages-2299327090.jpg",
+          "id": "2027-01-03-0440-01"
+        },
+        {
+          "title": "イスラエル軍、イラン全土に新たな攻撃　ナタンズの地下濃縮施設も、イランの死者216人に",
+          "summary": "イスラエル軍の報道官は2日（日本時間3日未明）、イラン全土に対する新たな攻撃を開始したと表明し、中部ナタンズの核施設の地下にあるウラン濃縮施設を攻撃したと発表しました。イスラエル軍は、この施設にイランが保有する濃縮ウランの大部分が保管されていたと説明しています。CBSニュースによると、イスラエル軍は米国とともに作戦を再開してから450の標的を攻撃し、過去1日で約1000発の弾薬を投下したとしています。\n\nイラン保健省のケルマンプール報道官は2日、米国とイスラエルの攻撃による国内の死者が216人、負傷者が1029人になったと明らかにしました。CBSによると、負傷者のうち570人が入院中で、死者には自動車メーカーの工場で働く作業員25人が含まれています。イランの国営通信は首都テヘラン中部で対空防衛システムが作動したと伝えており、今後の攻撃の広がりと被害の拡大が注目されます。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074951"
+            },
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074953"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+            }
+          ],
+          "publishedAt": "2027-01-03T04:14:00+09:00",
+          "topics": [
+            "security"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "id": "2027-01-03-0440-02"
+        },
+        {
+          "title": "スキー・ジャンプ女子W杯、丸山希が今季2勝目　インスブルックで優勝、伊藤有希は6位",
+          "summary": "スキー・ジャンプの女子ワールドカップ（W杯）は2日、オーストリアのインスブルックで個人戦が行われ、丸山希（北野建設）が合計234.2点で優勝しました。今季2勝目で、W杯通算8勝目です。丸山は1回目に126メートルを飛んで首位に立ち、2回目も121.5メートルをそろえました。国際スキー・スノーボード連盟（FIS）によると、2位は中国の曽萍、3位はスロベニアのニカ・プレブツでした。\n\nこの大会は女子で初めて開かれているジャンプ週間（4戦の合計点で争う）の第3戦で、丸山は総合2位につけ、首位のプレブツとの差は3.2点です。日本勢は伊藤有希が6位、高梨沙羅が17位でした。最終戦は5日にオーストリアのビショフスホーフェンで行われます。",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074950"
+            },
+            {
+              "name": "FIS",
+              "url": "https://www.fis-ski.com/ski-jumping/news/2026-27/maruyama-triumphs-in-innsbruck-and-closes-in-on-four-hills-leader-prevc"
+            }
+          ],
+          "publishedAt": "2027-01-03T04:13:00+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "imageUrl": "https://assets.fis-ski.com/f/252177/4000x2666/20b88ba43c/270102tmi00458.jpg",
+          "id": "2027-01-03-0440-03"
+        }
+      ]
+    },
     {
       "id": "2027-01-03-0400",
       "edition": "update",
@@ -7480,48 +7564,6 @@
       ]
     },
     {
-      "id": "2026-12-31-0403",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-31T04:03:33+09:00",
-      "markets": "",
-      "highlight": "マスク氏、テスラがAnthropicと長期利用契約を締結と説明　Claudeの利用制限は数日で解除",
-      "articles": [
-        {
-          "id": "2026-12-31-0403-01",
-          "title": "マスク氏、テスラがAnthropicと長期利用契約を締結と説明　Claudeの利用制限は数日で解除",
-          "summary": "米テスラのイーロン・マスクCEOは30日、先週AnthropicとAIの長期利用契約を結んだと明らかにした。Business Insiderによると、マスク氏はXへの投稿で、両社間の問題を受けてSpaceXとテスラのAnthropic製品へのアクセスを一時停止したものの、数日で復旧させたと説明した。\n\nこれに先立ち、米紙ニューヨーク・タイムズはSpaceXの技術者がGrokの学習にAnthropicのAIを無断で利用していたと報じたが、ロイターは報道時点で両社から回答を得ていなかった。マスク氏の説明では今回の問題は解決済みだが、学習への利用を巡る報道の詳細は確認されていない。Anthropicは上場関連の届出書で、別途SpaceXの計算資源に2029年まで最大1205億ドルを支払う契約を開示している。",
-          "sources": [
-            {
-              "name": "Business Insider",
-              "url": "https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
-            },
-            {
-              "name": "Anthropic（SEC届出書）",
-              "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
-            }
-          ],
-          "publishedAt": "2026-12-31T03:48:25+09:00",
-          "topics": [
-            "ai"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Meet_the_new_boss..._Same_as_the_News_boss..._The_Elon_Musk_Twitter_Interview_at_TED_2022_%2852004185747%29.jpg",
-          "imageCredit": {
-            "author": "Steve Jurvetson",
-            "license": "CC BY 2.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(52004185747).jpg",
-            "caption": "資料写真：2022年4月14日、TEDでのイーロン・マスク氏（右）。無加工。"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7726,7 +7768,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルによる対イラン攻撃の再開を受け、イランと湾岸諸国で被害や交通・港湾業務の混乱が生じています。トランプ米大統領は2日、イラン最高指導者モジタバ・ハメネイ師が死亡したと表明しましたが、イラン側はこれまで否定し、独立した確認は得られていません。カタールでは安全確保のため在宅勤務と遠隔授業への切り替えが発表されました。",
+      "summary": "米国とイスラエルによる対イラン攻撃の再開を受け、イランと湾岸諸国で被害や交通・港湾業務の混乱が生じています。トランプ米大統領とイスラエル首相府は2日、イラン最高指導者モジタバ・ハメネイ師を殺害したと表明しましたが、イラン側は確認していません。イスラエル軍はナタンズの核施設を含むイラン全土への新たな攻撃を始め、イラン保健省は国内の死者が216人になったと発表しました。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7735,8 +7777,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 29,
-      "updatedAt": "2027-01-03T02:29:00+09:00"
+      "articleCount": 31,
+      "updatedAt": "2027-01-03T04:14:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
