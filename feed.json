@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T22:40:30+09:00",
+  "updatedAt": "2027-01-02T23:04:27+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,75 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-2304",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T23:04:27+09:00",
+      "markets": "",
+      "highlight": "英バーナム首相、米・イスラエルのイラン攻撃を支持せず　経済圧力と外交を要求",
+      "articles": [
+        {
+          "id": "2027-01-02-2304-01",
+          "title": "英バーナム首相、米・イスラエルのイラン攻撃を支持せず　経済圧力と外交を要求",
+          "summary": "英国のバーナム首相は2日、緊急閣僚会議の後に声明を出し、米国とイスラエルが再開したイランへの攻撃に英国は関与しておらず、支持もしないと表明しました。前夜のトランプ米大統領との電話会談では、軍事行動の代わりに経済的圧力を継続するよう求めたと明らかにしました。\n\n首相はイランによる英国領や同盟国への攻撃を非難し、イランの核兵器保有も認めない立場を改めて示しました。一方、戦闘の拡大が燃料価格や食料品価格、家計の負担に及ぼす影響に懸念を示しました。欧州連合（EU）や湾岸諸国と連携し、早期の紛争終結と外交による解決を目指す方針です。",
+          "publishedAt": "2027-01-02T22:44:00+09:00",
+          "topics": [
+            "diplomacy",
+            "politics"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            },
+            {
+              "name": "The Sun",
+              "url": "https://www.thesun.co.uk/news/41594606/burnham-tells-trump-uk-will-not-back-iran-strikes/"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Official_portrait_of_Andy_Burnham_MP.jpg/1280px-Official_portrait_of_Andy_Burnham_MP.jpg",
+          "imageCredit": {
+            "author": "House of Commons",
+            "license": "CC BY 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Andy_Burnham_MP.jpg",
+            "caption": "資料写真：バーナム氏の英国下院公式肖像（2026年7月13日、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-2304-02",
+          "title": "日航の手荷物システム障害、欠航49便・遅延60便に拡大　1万人超に影響",
+          "summary": "日本航空の羽田空港における手荷物搬送システムの障害で、2日午後8時現在、国内線49便が欠航し、1万221人に影響が出たことが分かりました。60便にも遅れが生じ、欠航と遅延は合わせて109便に上りました。\n\nシステムは午後2時15分に復旧しましたが、午後3時時点と比べ欠航は37便増え、対象は18路線に拡大しました。日航はシステム障害がサイバー攻撃によるものではないことを確認しており、原因の調査を続けています。利用客に最新の運航情報を確認するよう呼びかけています。",
+          "publishedAt": "2027-01-02T21:57:00+09:00",
+          "topics": [
+            "society",
+            "tech"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Aviation Wire",
+              "url": "https://www.aviationwire.jp/archives/357780"
+            },
+            {
+              "name": "日本航空",
+              "url": "https://www.jal.co.jp/jp/ja/other/weather_info_dom/"
+            }
+          ],
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/JA06XJ_Airbus_A359_%28A350-900%29_JAL_Japan_Airlines_At_Tokyo_Haneda_International_Airport.jpg/1280px-JA06XJ_Airbus_A359_%28A350-900%29_JAL_Japan_Airlines_At_Tokyo_Haneda_International_Airport.jpg",
+          "imageCredit": {
+            "author": "やねまか",
+            "license": "CC0 1.0",
+            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JA06XJ_Airbus_A359_(A350-900)_JAL_Japan_Airlines_At_Tokyo_Haneda_International_Airport.jpg",
+            "caption": "資料写真：羽田空港の日本航空エアバスA350-900（2026年8月12日撮影、改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-2240",
       "edition": "update",
@@ -7786,7 +7855,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルによるイランへの攻撃が再開し、イランは湾岸各国への反撃と石油タンカーの接岸禁止を発表しました。サウジアラビアのリヤドでは迎撃したミサイルの破片で12人が死亡し、イラン保健省は国内の死者を少なくとも97人としています。カタールエナジーは港湾業務を止め、日本の外務省は中東8カ国の危険情報を引き上げました。",
+      "summary": "米国とイスラエルは1月2日、イランへの大規模攻撃を再開し、イランによる報復で湾岸諸国にも影響が広がっています。日本政府は中東8カ国の危険情報を引き上げ、カタールなどでは港湾業務が停止し、エネルギー供給や民間航空への影響が懸念されています。英国は攻撃への不関与と不支持を表明し、中国や湾岸諸国なども外交による解決を求めています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7795,8 +7864,8 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 22,
-      "updatedAt": "2027-01-02T22:20:00+09:00"
+      "articleCount": 23,
+      "updatedAt": "2027-01-02T22:44:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
