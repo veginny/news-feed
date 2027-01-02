@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T10:00:24+09:00",
+  "updatedAt": "2027-01-02T11:08:16+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,144 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1108",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T11:08:16+09:00",
+      "markets": "",
+      "highlight": "イランが米・イスラエルの攻撃に報復　中東各地で警戒、サウジは外交再開を要求",
+      "articles": [
+        {
+          "id": "2027-01-02-1108-01",
+          "title": "イランが米・イスラエルの攻撃に報復　中東各地で警戒、サウジは外交再開を要求",
+          "summary": "米国とイスラエルによる大規模攻撃の再開を受け、イラン側は報復行動を実施したと発表しました。イスラエルでは住民に避難が呼びかけられ、アラブ首長国連邦やイラクでも爆発が報告されています。ヨルダンとクウェートの当局も自国の上空で軍事的な脅威への対応を行ったことを明らかにしました。\n\nサウジアラビア外務省は2日、情勢の悪化に深刻な懸念を表明し、対立を終わらせて外交による解決に戻るよう求めました。カタールとパキスタンの仲介を再開するための条件を整えることも呼びかけています。",
+          "sources": [
+            {
+              "name": "AP通信",
+              "url": "https://apnews.com/article/iran-trump-strikes-war-where-things-stand-3a8d6e7932bd765ac519cd7775c17223"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+            },
+            {
+              "name": "Arab News",
+              "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-calls-for-end-of-escalation-as-us-israel-launch-large-scale-attack-on-iran-3018533"
+            }
+          ],
+          "publishedAt": "2027-01-02T09:19:00+09:00",
+          "topics": [
+            "security",
+            "diplomacy"
+          ],
+          "importance": 3,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Secretary_Rubio_Meets_with_Saudi_Arabia_Foreign_Minister_%2854332312767%29.jpg",
+          "imageCredit": {
+            "author": "Freddie Everett / U.S. Department of State",
+            "license": "Public domain (US government)",
+            "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-DOS",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Saudi_Arabia_Foreign_Minister_(54332312767).jpg",
+            "caption": "資料写真：リヤドで会談したルビオ米国務長官とサウジのファイサル外相（2025年2月17日、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1108-02",
+          "title": "箱根駅伝2区、早大・鈴木琉胤が13人抜きで首位浮上　帝京大が3秒差で追う",
+          "summary": "第103回箱根駅伝の往路2区で、早稲田大の鈴木琉胤選手が14位から13人を抜き、首位で3区にたすきをつなぎました。鈴木選手は1時間06分46秒で区間賞を獲得し、前回の4区に続く2年連続の区間賞となりました。帝京大が3秒差、山梨学院大が7秒差、東洋大が12秒差で続きました。\n\n4連覇を目指す青山学院大はトップと35秒差の7位、國學院大は54秒差の9位で通過しました。早稲田大は出雲・全日本の両大会に続く大学駅伝三冠を狙います。",
+          "sources": [
+            {
+              "name": "月刊陸上競技",
+              "url": "https://www.rikujyokyogi.co.jp/archives/227410"
+            },
+            {
+              "name": "日本テレビ",
+              "url": "https://news.ntv.co.jp/category/sports/0f504809323a46f88dfc1bfab39dfcb2/"
+            },
+            {
+              "name": "箱根駅伝公式",
+              "url": "https://www.hakone-ekiden.jp/topics/f5376216ba9de2425d26c6f7695a0fd36f594c23.html"
+            }
+          ],
+          "publishedAt": "2027-01-02T10:19:37+09:00",
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "storyId": "hakone-ekiden-2027",
+          "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hakone_Ekiden_2023_%2853080595752%29.jpg/1280px-Hakone_Ekiden_2023_%2853080595752%29.jpg",
+          "imageCredit": {
+            "author": "Dick Thomas Johnson",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2023_(53080595752).jpg",
+            "caption": "資料写真：第99回箱根駅伝の走者たち（2023年1月2日撮影、縮小のみ）。"
+          }
+        },
+        {
+          "id": "2027-01-02-1108-03",
+          "title": "福島県で初の「短時間大雪」防災速報　金山町39センチ・西会津町37センチ、6時間で観測",
+          "summary": "福島地方気象台は2日午前9時58分、会津の短時間大雪に関する気象防災速報を発表しました。同日午前9時までの6時間に金山町で39センチ、西会津町で37センチの降雪を観測しました。昨年の制度運用開始以降、福島県内でこの情報が出されたのは初めてです。\n\n強い雪は3日朝まで続く見込みで、会津北部と中部では大規模な交通障害のおそれが高まっています。不要不急の外出を控えるとともに、停電や集落の孤立にも注意が必要です。",
+          "sources": [
+            {
+              "name": "気象庁（国立情報学研究所XMLアーカイブ）",
+              "url": "https://agora.ex.nii.ac.jp/cgi-bin/cps/report_each.pl?id=20270102005806_0_VPFJ50_070000"
+            },
+            {
+              "name": "福島テレビ",
+              "url": "https://www.fukushima-tv.co.jp/localnews/2027/01/2027010200000003.html"
+            },
+            {
+              "name": "テレビ朝日（KBC）",
+              "url": "https://kbc.co.jp/news/detail.php?cat=society&date=0&id=202701021013_0001"
+            }
+          ],
+          "publishedAt": "2027-01-02T09:58:00+09:00",
+          "topics": [
+            "disaster"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tadami_%28201884683%29.jpeg",
+          "imageCredit": {
+            "author": "Jun Imaizumi",
+            "license": "CC BY-SA 3.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadami_(201884683).jpeg",
+            "caption": "資料写真：福島県会津地方、雪の只見線（2017年3月8日撮影、改変なし）。今回の降雪ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-02-1108-04",
+          "title": "皇居で新年一般参賀　天皇陛下、被災者に思い寄せ人々の幸せを祈る",
+          "summary": "皇居で2日、新年恒例の一般参賀が行われました。天皇皇后両陛下は愛子さまや秋篠宮ご夫妻、佳子さま、悠仁さまら皇族方とともに集まった人々にあいさつされました。天皇陛下は昨年の熊本地震や各地の大雨などで今も苦労されている人々を案じ、新年が穏やかな良い年になることを願われました。\n\n上皇ご夫妻は身体への負担を考慮して出席を見合わせられました。宮内庁は午前3回、午後2回の計5回のお出ましを予定しており、参賀者は皇居正門から入場します。",
+          "sources": [
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1181783"
+            },
+            {
+              "name": "宮内庁",
+              "url": "https://www.kunaicho.go.jp/visit/sanga/sanga01.html"
+            }
+          ],
+          "publishedAt": "2027-01-02T10:40:00+09:00",
+          "topics": [
+            "society"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Emperor_Naruhito_20190504a.jpg",
+          "imageCredit": {
+            "author": "江戸村のとくぞう / Wikimedia Commons",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emperor_Naruhito_20190504a.jpg",
+            "caption": "資料写真：即位を祝う一般参賀での天皇陛下（2019年5月4日、改変なし）"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-1000",
       "edition": "update",
@@ -7887,264 +8025,6 @@
       ]
     },
     {
-      "id": "2026-12-30-1106",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T11:06:47+09:00",
-      "markets": "",
-      "highlight": "大阪・生野区の住宅火災で男女2人の死亡確認　残る住人の安否を確認中",
-      "articles": [
-        {
-          "id": "2026-12-30-1106-01",
-          "title": "大阪・生野区の住宅火災で男女2人死亡　もう1人の住人は無事と判明",
-          "summary": "大阪市生野区で30日未明に起きた住宅火災で、火元の住宅から搬送された男女2人の死亡が確認されました。大阪府警は亡くなった2人がこの家に住む70代の夫婦とみて、身元を確認しています。\n\n安否が分からなかった40代の女性は、出火時に外出していたため無事でした。住宅8棟、約500平方メートルが焼け、近所の3歳の男児が煙を吸って病院へ搬送されましたが軽症でした。警察と消防は出火原因を調べています。",
-          "sources": [
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15452786.html"
-            },
-            {
-              "name": "共同通信（チバテレ）",
-              "url": "https://www.chiba-tv.com/plus/detail/2026122370640"
-            },
-            {
-              "name": "テレビ朝日系（KFB）",
-              "url": "https://www.kfb.co.jp/news/article/17173490"
-            }
-          ],
-          "publishedAt": "2026-12-30T09:21:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2
-        },
-        {
-          "id": "2026-12-30-1106-02",
-          "title": "Samsung、CES 2027でゲーミングモニター6機種を公開へ　49型OLEDは最大720Hz",
-          "summary": "Samsung Electronicsは30日、米ラスベガスで1月4日（現地時間）に開く発表会で、2027年型Odysseyゲーミングモニター6機種を披露すると発表しました。49型Odyssey OLED G9は5120×1440の解像度で360Hz、2560×720に切り替えると最大720Hzでの表示に対応します。57型Odyssey Neo G9は7680×2160・240Hzに加えて3840×1080・最大360Hzのモードを備えます。\n\n32型OLED G8は解像度とリフレッシュレートの3つの組み合わせを選択でき、45型OLED G9の2機種ではRazerと協業しました。42型の湾曲OLED G7を含む各モデルの詳細や発売予定は今後明らかになります。",
-          "sources": [
-            {
-              "name": "Samsung Newsroom",
-              "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-ces-2027%EC%84%9C-%EC%B0%A8%EC%84%B8%EB%8C%80-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%AA%A8%EB%8B%88%ED%84%B0-%EC%8B%A0%EC%A0%9C"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/471.htm"
-            },
-            {
-              "name": "Global Economic",
-              "url": "https://m.g-enews.com/article/Economy/2026/12/20261230082951262b90aa72290_1"
-            }
-          ],
-          "publishedAt": "2026-12-30T08:46:00+09:00",
-          "topics": [
-            "tech",
-            "games"
-          ],
-          "importance": 2,
-          "imageUrl": "https://img.kr.news.samsung.com/kr/wp-content/uploads/2026/12/29182338/1-%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-TV-%EB%AA%A8%EB%8B%88%ED%84%B0-CES-2027-%EC%B0%A8%EC%84%B8%EB%8C%80-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4-%EC%8B%A0%EC%A0%9C%ED%92%88-DL.jpg",
-          "imageCredit": {
-            "author": "Samsung Electronics",
-            "license": "公式ニュースルーム提供素材・改変なしで利用可",
-            "sourceUrl": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-ces-2027%EC%84%9C-%EC%B0%A8%EC%84%B8%EB%8C%80-%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4-%EA%B2%8C%EC%9D%B4%EB%B0%8D-%EB%AA%A8%EB%8B%88%ED%84%B0-%EC%8B%A0%EC%A0%9C",
-            "licenseUrl": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EB%89%B4%EC%8A%A4%EB%A3%B8-%EC%BD%98%ED%85%90%EC%B8%A0-%EC%9D%B4%EC%9A%A9%EC%97%90-%EB%8C%80%ED%95%9C-%EC%95%88%EB%82%B4",
-            "caption": "Samsungが公開した57型Odyssey Neo G9（公式製品画像・改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-1106-03",
-          "title": "JR西日本、広島・山口の在来線6路線で運転再開　システム障害で一時見合わせ",
-          "summary": "JR西日本は30日朝、運行管理システムのトラブルで広島県と山口県の在来線6路線の一部区間で運転を見合わせました。山陽線、呉線、可部線、岩徳線、宇部線、山陰線が対象となりました。\n\nシステムが復旧したため、午前8時45分から順次運転を再開しました。年末の帰省時期に重なり、一部の列車に遅れや運休が出ています。JR西日本は最新の運行状況をウェブサイトなどで案内しています。",
-          "sources": [
-            {
-              "name": "JR西日本",
-              "url": "https://dsosc.jriss.jp/signage/traffic.php?area=h_shinkansen&lang=ja"
-            },
-            {
-              "name": "NHK",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99379"
-            },
-            {
-              "name": "FNN",
-              "url": "https://www.fnn.jp/articles/-/1180836"
-            }
-          ],
-          "publishedAt": "2026-12-30T08:50:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/JRW_Series227-0_A48.jpg",
-          "imageCredit": {
-            "author": "MaedaAkihiko",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:JRW_Series227-0_A48.jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "caption": "資料写真：山陽本線を走るJR西日本227系電車（2025年11月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-1106-04",
-          "title": "アジア株、半導体関連が軟調　大納会の日経平均も朝方下落",
-          "summary": "30日午前のアジア株式市場では、前日の米国株の下落を受け、半導体を中心に売りが出ました。ロイターが日本時間10時半ごろに報じた時点で、日本を除くMSCIアジア太平洋株指数は0.55％安、日経平均株価は0.23％安、韓国の総合株価指数は1.3％安でした。GoogleのAIモデルをめぐる情報流出や米国の対中半導体規制の動きが投資家の警戒材料となっています。\n\n外国為替市場ではドルが1ドル＝162円67銭付近で推移しました。米連邦準備制度理事会（FRB）の12月会合の議事要旨公表を控え、米国の金利見通しにも関心が集まっています。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-30/"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261230001551320"
-            },
-            {
-              "name": "共同通信",
-              "url": "https://www.47news.jp/15452242.html"
-            }
-          ],
-          "publishedAt": "2026-12-30T10:30:00+09:00",
-          "topics": [
-            "stocks",
-            "semiconductors"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Outside_Tokyo_Stock_Exchange_%2859463%29.jpg",
-          "imageCredit": {
-            "author": "Syced",
-            "license": "CC0 1.0",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outside_Tokyo_Stock_Exchange_(59463).jpg",
-            "caption": "資料写真：東京証券取引所（2025年12月、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-1045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T10:45:00+09:00",
-      "markets": "30日の東京株式市場（大納会）で日経平均株価は前営業日比191円29銭安の6万564円52銭で取引を始めました。前日のNY市場はダウが25.98ドル安と続落し、ドル円はNY午後3時に1ドル＝162円72銭近辺でした（ロイター・AP）。",
-      "highlight": "フーシ派、サウジのエネルギー施設を攻撃と発表　紅海沿岸7港に退避を警告",
-      "articles": [
-        {
-          "title": "フーシ派、サウジのエネルギー施設を攻撃と発表　紅海沿岸7港に退避を警告",
-          "summary": "イエメンの親イラン武装組織フーシ派は29日夜（日本時間30日未明）、サウジアラビア南部ナジュランとジザンのエネルギー施設や、紅海沿岸ヤンブーの東にある国営石油会社サウジアラムコの送油施設、南西部のアブハ国際空港を攻撃したと発表しました。フーシ派の軍報道官は、ナジュランの貯蔵施設で大規模な火災が起きたと主張しています。サウジ当局は攻撃を確認しておらず、ジザンでは民間防衛当局が危険警報を出した後、状況は平常に戻ったと発表しました。\n\nフーシ派はあわせて、ジッダ、ヤンブー、ジザン、NEOMなど紅海沿岸の7つの港から直ちに退避するよう呼びかけ、海運会社にサウジの港への航海を取りやめるよう求め、従わない船は標的になりうると警告しました。フーシ派はこれを、サウジによるイエメンの港や民間船への攻撃への対応だと説明しています。サウジ主導の連合軍は、民間施設への攻撃を避けるため必要な措置を取っているとしてきました。紅海はペルシャ湾岸の産油国にとってホルムズ海峡を通らない輸出路で、港や海運への影響が焦点です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344746"
-            },
-            {
-              "name": "Geo News（AFP）",
-              "url": "https://www.geo.tv/latest/696998-seven-saudi-ports-under-houthi-threat-after-claimed-strikes-on-energy-facilities"
-            },
-            {
-              "name": "Aju Press",
-              "url": "https://www.ajupress.com/view/20261230082338735"
-            }
-          ],
-          "publishedAt": "2026-12-30T09:12:00+09:00",
-          "topics": [
-            "energy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/1/7/1200x/img_179d956df340a651fe23c712a787924961482.jpg",
-          "id": "2026-12-30-1045-01"
-        },
-        {
-          "title": "ロシア軍、新年の停戦を前にキーウを攻撃　3人けが",
-          "summary": "ウクライナの首都キーウで30日午前0時15分ごろ（日本時間同7時15分ごろ）、ロシア軍の攻撃があり、ドニプロウシキー地区の社会福祉施設の建物が被害を受け、ダルニツィア地区では破片が車庫の施設に落ちました。クリチコ市長によると、市の軍当局は3人のけがを確認しました。キーウ・インディペンデントは弾道ミサイルによる攻撃で、記者が4回の爆発を確認したと伝えています。空襲警報は約1時間後に解除されました。\n\nゼレンスキー大統領は29日、ロシアが年末年始の停戦の前に約70発のミサイルを発射する準備を進めているとの情報があると警告していました。米国の仲介で合意した3回の48時間停戦のうち2回目は、日本時間31日午前6時1分に始まる予定です。キーウ当局は住民に少なくとも3日分の飲料水を備えるよう呼びかけており、停戦前のさらなる攻撃があるかが焦点です。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344758"
-            },
-            {
-              "name": "キーウ・インディペンデント",
-              "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/"
-            },
-            {
-              "name": "AFPBB News",
-              "url": "https://www.afpbb.com/articles/-/3669539"
-            }
-          ],
-          "publishedAt": "2026-12-30T08:18:00+09:00",
-          "topics": [
-            "security",
-            "diplomacy"
-          ],
-          "importance": 2,
-          "imageUrl": "https://afpbb.ismcdn.jp/mwimgs/2/b/1620wm/img_2b1703ccf6117dc33b0c6fb1c56d220691272.jpg",
-          "id": "2026-12-30-1045-02"
-        },
-        {
-          "title": "米FAA、キューバ上空の飛行禁止を東部に縮小　マイアミ発着便は1月1日まで欠航",
-          "summary": "米連邦航空局（FAA）は29日、米国の航空会社にキューバの空域の飛行を禁じていた措置を縮め、サンティアゴデクーバやグアンタナモ湾を含む東部に限る形に改めました。東部の制限は米東部時間30日午後2時（日本時間31日午前4時）まで続きます。FAAは米軍の攻撃を受けて28日未明から飛行を禁じていました。ロイターによると、欧州航空安全機関（EASA）は欧州の航空会社に1月4日までキューバの空域を避けるよう勧告しています。\n\nAP通信によると、29日はハバナのホセ・マルティ国際空港で到着便の65％超、出発便の約80％が欠航しました。マイアミ国際空港は、マイアミとキューバを結ぶ便を1月1日まですべて欠航とし、アメリカン航空は1月2日の運航再開を見込んでいます。キューバ上空は米国とカリブ海・南米を結ぶ主要な空路で、迂回による遅れや燃料費の増加が続くかが注目されます。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344745"
-            },
-            {
-              "name": "azfamily（AP）",
-              "url": "https://www.azfamily.com/2026/12/29/us-eases-some-restrictions-flights-over-cuba-flight-disruptions-persist/"
-            }
-          ],
-          "publishedAt": "2026-12-30T07:51:00+09:00",
-          "topics": [
-            "mobility",
-            "us"
-          ],
-          "importance": 2,
-          "storyId": "us-cuba-tensions-2026",
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/9/1/1200x/img_9127bf692c446c4c37cc3b44b95c9b0956959.jpg",
-          "id": "2026-12-30-1045-03"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-1005",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T10:05:15+09:00",
-      "markets": "",
-      "highlight": "韓国・延世大の編入試験で生成AIを不正利用か　警察が20歳の男の拘束令状を申請",
-      "articles": [
-        {
-          "id": "2026-12-30-1005-01",
-          "title": "韓国・延世大の編入試験で生成AIを不正利用か　警察が20歳の男の拘束令状を申請",
-          "summary": "韓国ソウルの西大門警察署は30日、延世大学の編入学試験で生成AIを使って不正をした疑いがある20歳の男について、業務妨害容疑で24日に拘束令状を申請したと明らかにしました。19日の試験で許可されていない端末を使い、AIが生成した解答を答案に記入した疑いが持たれています。\n\n警察は入試の公平性を損なう重大な事案であり、証拠隠滅の恐れもあると説明しました。検察当局による令状請求前の面談は31日に予定されています。同日に同大学の別の試験会場で発覚した不正行為の疑いについても、警察は捜査を続けています。",
-          "sources": [
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261230002200315"
-            },
-            {
-              "name": "米州中央日報",
-              "url": "https://www.koreadaily.com/article/20261229154633071"
-            }
-          ],
-          "publishedAt": "2026-12-30T08:46:00+09:00",
-          "topics": [
-            "ai",
-            "society"
-          ],
-          "importance": 1,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/20230624_%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80.jpg",
-          "imageCredit": {
-            "author": "Striker9498",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230624_%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90_%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：延世大学中央図書館（2023年6月24日、改変なし）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8347,24 +8227,9 @@
   ],
   "stories": [
     {
-      "id": "iran-us-tensions-2027",
-      "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルがイランへの軍事行動を再開し、トランプ大統領とイスラエル軍が発表しました。英国は駐在職員を一時退避させ、バーナム首相が米大統領に軍事行動以外の選択肢を検討するよう求めています。イランの対応と協議の行方が焦点です。",
-      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
-      "imageCredit": {
-        "author": "Government of the United Kingdom",
-        "license": "Open Government Licence v1.0",
-        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
-        "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
-      },
-      "articleCount": 5,
-      "updatedAt": "2027-01-02T08:31:00+09:00"
-    },
-    {
       "id": "hakone-ekiden-2027",
       "title": "第103回箱根駅伝、往路と復路の行方",
-      "summary": "第103回箱根駅伝が1月2日に始まりました。出雲・全日本を制した早稲田大は大学駅伝三冠、青山学院大は4連覇を目指しており、2日の往路と3日の復路の結果が焦点です。",
+      "summary": "第103回箱根駅伝が1月2日に始まりました。1区は城西大が首位、2区では早稲田大が鈴木琉胤選手の13人抜きで首位に浮上し、帝京大が3秒差で続きました。往路と3日の復路を通じ、早稲田大の大学駅伝三冠と青山学院大の4連覇が注目されています。",
       "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hakone_Ekiden_2023_%2853080595752%29.jpg/1280px-Hakone_Ekiden_2023_%2853080595752%29.jpg",
       "imageCredit": {
         "author": "Dick Thomas Johnson",
@@ -8373,15 +8238,15 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2023_(53080595752).jpg",
         "caption": "資料写真：第99回箱根駅伝の走者たち（2023年1月2日撮影、縮小のみ）。"
       },
-      "articleCount": 1,
-      "updatedAt": "2027-01-02T08:21:00+09:00"
+      "articleCount": 2,
+      "updatedAt": "2027-01-02T10:19:37+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "年末年始の寒波で国内線の欠航や鉄道の運休が相次いでいます。2日朝、福島県会津に大雪警報が出され、金山町で24時間に68センチの降雪を観測しました。北日本や北陸では3日にかけて大雪や猛吹雪による交通障害に警戒が必要です。",
-      "updatedAt": "2027-01-02T07:17:00+09:00",
-      "articleCount": 14,
+      "summary": "年末年始の寒波で大雪や暴風雪が続き、列車の運休や航空便の欠航が相次いでいます。福島地方気象台は2日、会津の短時間大雪について初の気象防災速報を発表し、金山町で6時間に39センチの降雪を観測しました。3日朝にかけて大規模な交通障害に警戒が必要です。",
+      "updatedAt": "2027-01-02T09:58:00+09:00",
+      "articleCount": 15,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
       "imageCredit": {
         "author": "くろふね",
@@ -8390,6 +8255,21 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:冬の白馬駅.jpg",
         "caption": "資料写真：積雪のある長野県白馬村のJR白馬駅（2017年11月25日、改変なし）"
       }
+    },
+    {
+      "id": "iran-us-tensions-2027",
+      "title": "米国とイランの緊張、外交協議の行方",
+      "summary": "米国とイスラエルがイランへの軍事行動を再開し、イラン側も報復を発表しました。中東各地で警戒が広がる中、サウジアラビアは緊張緩和と外交交渉の再開を求めています。",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
+      "imageCredit": {
+        "author": "Government of the United Kingdom",
+        "license": "Open Government Licence v1.0",
+        "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/1/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
+        "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
+      },
+      "articleCount": 6,
+      "updatedAt": "2027-01-02T09:19:00+09:00"
     },
     {
       "id": "ukraine-yearend-ceasefire-2026",
@@ -8427,7 +8307,7 @@
         "caption": "資料写真：G20首脳会議で記者会見するトランプ米大統領（2026年12月15日、改変なし）"
       },
       "updatedAt": "2027-01-02T01:03:00+09:00",
-      "articleCount": 10
+      "articleCount": 9
     },
     {
       "id": "kashmir-gurez-avalanches-2026",
