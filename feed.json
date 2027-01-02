@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-03T03:06:47+09:00",
+  "updatedAt": "2027-01-03T04:00:49+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,76 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-03-0400",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-03T04:00:49+09:00",
+      "markets": "",
+      "highlight": "Steamアワード2026、『バイオハザード レクイエム』が年間最優秀賞とビジュアル賞の2冠",
+      "articles": [
+        {
+          "id": "2027-01-03-0400-01",
+          "title": "Steamアワード2026、『バイオハザード レクイエム』が年間最優秀賞とビジュアル賞の2冠",
+          "summary": "PCゲーム配信サービスSteamを運営するValveは日本時間3日、利用者投票による2026年Steamアワードの受賞作を発表しました。カプコンの『バイオハザード レクイエム』がゲームオブザイヤー賞と優れたビジュアルスタイル賞を獲得しました。\n\n10周年を記念して新設された殿堂入り賞はフロム・ソフトウェアの『ELDEN RING』が受賞しました。携帯型ゲーム機向けのベストゲーム賞は『Palworld』、長期間の更新を評価する賞は『No Man's Sky』が獲得しました。各部門の受賞作には開発元への実物のトロフィーと、Steamストア上のバーチャルトロフィーが授与されます。",
+          "publishedAt": "2027-01-03T03:00:00+09:00",
+          "topics": [
+            "games"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "Steam（Valve公式）",
+              "url": "https://store.steampowered.com/steamawards/2026/?l=english"
+            },
+            {
+              "name": "カプコン（Steam公式ストア）",
+              "url": "https://store.steampowered.com/app/3764200/BIOHAZARD_requiem/?l=japanese"
+            },
+            {
+              "name": "日本ゲーム大賞",
+              "url": "https://awards.cesa.or.jp/year/prize/10.html"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Resident_Evil_Requiem_gameplay.jpg",
+          "imageCredit": {
+            "author": "Capcom France",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resident_Evil_Requiem_gameplay.jpg",
+            "caption": "公式ゲーム映像からの静止画：『バイオハザード レクイエム』（2026年2月12日公開、掲載画像の改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-03-0400-02",
+          "title": "NVIDIA、映像配信端末SHIELD TVの後継機を予告　CESで詳細発表へ",
+          "summary": "米NVIDIAは2日、映像配信端末SHIELD TVの新展開を予告する動画を公開しました。公式動画では後継機を示唆する表現を用い、現地時間5日のCESで行うGeForceの発表に注目するよう呼びかけています。\n\nSHIELD TVは2015年に登場し、2019年のモデル刷新以降、後継ハードウェアは発売されていません。既存機種はAndroid TVを搭載し、映像配信サービスとクラウドゲームなどに対応しています。新機種の具体的な機能や価格、発売日については今回の予告では明らかにされていません。",
+          "publishedAt": "2027-01-03T02:03:29+09:00",
+          "topics": [
+            "tech"
+          ],
+          "importance": 2,
+          "sources": [
+            {
+              "name": "NVIDIA GeForce（公式動画）",
+              "url": "https://www.youtube.com/watch?v=6S1m6w4js30"
+            },
+            {
+              "name": "9to5Google",
+              "url": "https://9to5google.com/2027/01/02/nvidia-officially-confirms-new-shield-tv-2-is-coming-next-week/"
+            }
+          ],
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/NVIDIA_SHIELD_TV_main_console.jpg",
+          "imageCredit": {
+            "author": "之乎",
+            "license": "CC BY-SA 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:NVIDIA_SHIELD_TV_main_console.jpg",
+            "caption": "資料写真：2017年モデルのNVIDIA SHIELD TV（2018年6月25日撮影、改変なし）。予告された新型機ではありません。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-03-0306",
       "edition": "update",
@@ -7447,132 +7517,6 @@
             "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
             "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(52004185747).jpg",
             "caption": "資料写真：2022年4月14日、TEDでのイーロン・マスク氏（右）。無加工。"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-0308",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-31T03:08:20+09:00",
-      "markets": "WTI原油先物は31日01:29 JST、前日比2.69%安の1バレル76.81ドル。",
-      "highlight": "米原油在庫、予想に反して約500万バレル増　原油先物は2%超下落",
-      "articles": [
-        {
-          "id": "2026-12-31-0308-01",
-          "title": "米原油在庫、予想に反して約500万バレル増　原油先物は2%超下落",
-          "summary": "米エネルギー情報局（EIA）が30日に発表した週間統計によると、12月25日までの1週間で商業原油在庫は約500万バレル増え、4億2830万バレルとなりました。ロイターの市場予想は210万バレルの減少でした。製油所の原油処理量が減ったことなどが背景にあります。\n\nガソリン在庫は約46万バレル減少した一方、軽油や暖房油などの留出油在庫は440万バレル増えました。30日のニューヨーク市場では供給への懸念が和らぎ、米WTI原油先物は日本時間31日午前1時29分時点で前日比2.69%安の1バレル76.81ドルとなりました。",
-          "sources": [
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
-            },
-            {
-              "name": "Investing.com",
-              "url": "https://www.investing.com/news/economy-news/eia-us-crude-stocks-rise-gasoline-inventories-fall-5107576"
-            }
-          ],
-          "publishedAt": "2026-12-31T00:30:00+09:00",
-          "topics": [
-            "energy",
-            "us"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Enbridge_tank_farm%2C_Cushing_OK.jpg",
-          "imageCredit": {
-            "author": "Roy Luck",
-            "license": "CC BY 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enbridge_tank_farm,_Cushing_OK.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "caption": "資料写真：米オクラホマ州クッシングの原油貯蔵タンク（2010年4月、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0308-02",
-          "title": "シンガポールのMaybank不正送金、認証システムの不備が原因　当局が調査結果公表",
-          "summary": "シンガポール金融管理局（MAS）とサイバーセキュリティ庁（CSA）は30日、Maybank Singaporeで発生した不正送金の原因が個人向けインターネットバンキングの認証に関する不備だったと発表しました。同行によると、12月24日に不審な取引を検知し、約1160人の顧客に影響が及び、うち138人に計22万7000シンガポールドルの不正送金被害が発生しました。\n\n当局は同行が問題を修正し、被害者への補償を済ませたと説明しています。現在はオンラインバンキングの再開に向けた安全性の確認を進めています。他の主要銀行のインターネット・モバイルバンキングでは同様の不備は確認されていません。",
-          "sources": [
-            {
-              "name": "CNA",
-              "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/government/maybank-singapore-cyberattack-caused-by-authentication-flaws-central-bank-says-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-31T00:25:00+09:00",
-          "topics": [
-            "tech",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Maybank_Singapore.jpg",
-          "imageCredit": {
-            "author": "MikeLynch",
-            "license": "CC BY-SA 3.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maybank_Singapore.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "caption": "資料写真：シンガポールのMaybank（2011年公開、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0308-03",
-          "title": "アングロ・アメリカン、チリ銅鉱山の排水被害に1億ドルの緊急支援　操業停止続く",
-          "summary": "英資源大手アングロ・アメリカンは30日、チリのロスブロンセス銅鉱山からの排水流出で直接被害を受けた住民や農家、企業に対し、1億ドルの緊急支援を行うと発表しました。同鉱山では周辺河川への排水流出を受け、12月19日から操業が停止しています。流出先の河川は首都サンティアゴの飲料水供給にも関わっています。\n\n同社はチリ政府と支援金の迅速な分配方法を協議し、環境・社会・経済面の影響を調べたうえで追加支援を検討します。チリのマス鉱業相は30日、浄水場のマンガン濃度が4日間にわたり基準値を下回り、状況が安定してきたと説明しました。",
-          "sources": [
-            {
-              "name": "アングロ・アメリカン（RNS発表）",
-              "url": "https://www.lse.co.uk/rns/AAL/anglo-american-announces-relief-funding-in-chile-j2d5uogcah1jc9f.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/environment/anglo-american-provide-100-million-relief-funding-after-chile-mine-discharges-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-30T23:30:00+09:00",
-          "topics": [
-            "disaster",
-            "society"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Campamento_minero.JPG",
-          "imageCredit": {
-            "author": "ErwinWoenckhaus",
-            "license": "CC BY-SA 3.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campamento_minero.JPG",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-            "caption": "資料写真：ロスブロンセス鉱山の作業員施設（2014年4月、今回の流出現場ではない、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-31-0308-04",
-          "title": "伊Eniの蓄電池工場、3億8500万ユーロの公的支援審査完了　年間8GWhの生産能力目指す",
-          "summary": "イタリアのエネルギー大手EniとSeri Industrial系企業の合弁会社Eni Storage Systemsは30日、南部ブリンディジで建設する蓄電池工場について、政府投資機関Invitaliaの審査が完了したと発表しました。正式な手続きなどを条件に、公的支援は総額3億8500万ユーロで、うち2億8570万ユーロが補助金、9930万ユーロが低利融資となります。\n\nプロジェクト全体の投資額は8億1200万ユーロで、同工場はリチウムイオン電池のセルやモジュール、定置型蓄電システムを生産する計画です。7月に建設を開始しており、セルの年間生産能力は約8ギガワット時を目指します。",
-          "sources": [
-            {
-              "name": "Eni（公式発表）",
-              "url": "https://www.eni.com/it-IT/media/comunicati-stampa/2026/12/eni-storage-systems-ita.html"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/business/energy/eni-jv-secures-385-million-state-incentives-italy-battery-plant-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-31T00:45:00+09:00",
-          "topics": [
-            "energy",
-            "tech"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/IV_Palazzo_Uffici_dell%27ENI_in_via_Martiri_di_Cefalonia_a_San_Donato_Milanese_%28dicembre_2022%29.jpg",
-          "imageCredit": {
-            "author": "Marcuscalabresus",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:IV_Palazzo_Uffici_dell%27ENI_in_via_Martiri_di_Cefalonia_a_San_Donato_Milanese_(dicembre_2022).jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：イタリアのサンドナート・ミラネーゼにあるEniのオフィス（2022年12月、改変なし）"
           }
         }
       ]
