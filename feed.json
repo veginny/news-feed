@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T20:41:19+09:00",
+  "updatedAt": "2027-01-02T21:06:18+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,143 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-2106",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T21:06:18+09:00",
+      "markets": "",
+      "highlight": "IAEA、イランのイスファハン核施設に関する被害報告を確認　施設外の放射線量上昇は報告なし",
+      "articles": [
+        {
+          "id": "2027-01-02-2106-01",
+          "title": "IAEA、イランのイスファハン核施設に関する被害報告を確認　施設外の放射線量上昇は報告なし",
+          "summary": "国際原子力機関（IAEA）は2日、イラン側からイスファハンの核施設が攻撃を受けたとの通知を受け取ったと明らかにしました。イラン原子力規制当局が提出した報告によると、施設外で放射線量が上がったとの情報はありません。報告書には一般市民や職員の過剰被ばくも確認されていないと記載されています。\n\n同日にはフォルドゥ核施設についても被害の通知がありました。施設の状況や放射線量に関する情報の確認が引き続き重要になります。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/world/middle-east/iaea-says-irans-isfahan-nuclear-complex-was-hit-in-attacks-2027-01-02/"
+            },
+            {
+              "name": "IAEA（イラン原子力規制当局の報告）",
+              "url": "https://www-news.iaea.org/ErfView.aspx?mId=558ca534-b6cb-448a-88c1-b7be6835e491"
+            }
+          ],
+          "publishedAt": "2027-01-02T20:27:00+09:00",
+          "topics": [
+            "security",
+            "energy",
+            "diplomacy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Vienna_International_Center.jpg",
+          "imageCredit": {
+            "author": "Rodolfo Quevenco / IAEA",
+            "license": "CC BY-SA 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vienna_International_Center.jpg",
+            "caption": "資料写真：ウィーンのIAEA本部が入る国際センター（2010年6月9日、改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-2106-02",
+          "title": "北日本と北陸で大雪続く　十日町で6時間に23センチ、帰省の交通に影響",
+          "summary": "強い冬型の気圧配置が続く2日、午後6時までの6時間に新潟県十日町で23センチ、福島県只見で20センチの降雪が観測されました。雪の影響で日本航空は62便、全日空は36便の欠航を決め、午後3時までに約9千人に影響が出ています。\n\n気象庁は3日夕方までの24時間に東北と北陸で最大80センチの雪が降る可能性があるとしています。帰省先から戻る人が増える時期と重なるため、道路の凍結や吹きだまり、最新の運行情報に注意が必要です。",
+          "sources": [
+            {
+              "name": "tbc東北放送",
+              "url": "https://newsdig.tbs.co.jp/articles/tbc/3192995?display=1"
+            },
+            {
+              "name": "ライブドアニュース（共同通信）",
+              "url": "https://news.livedoor.com/article/detail/33203819/"
+            },
+            {
+              "name": "FNN",
+              "url": "https://www.fnn.jp/articles/-/1181831"
+            }
+          ],
+          "publishedAt": "2027-01-02T18:41:00+09:00",
+          "topics": [
+            "disaster",
+            "society"
+          ],
+          "importance": 2,
+          "storyId": "japan-yearend-snow-2026",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/December_2022_in_New_Chitose_Airport_01.jpg",
+          "imageCredit": {
+            "author": "ノボホショコロトソ",
+            "license": "CC BY 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:December_2022_in_New_Chitose_Airport_01.jpg",
+            "caption": "資料写真：2022年12月23日、雪の新千歳空港（改変なし）。今回の降雪ではありません。"
+          }
+        },
+        {
+          "id": "2027-01-02-2106-03",
+          "title": "インドのモディ首相、中東情勢で安全保障会議　自国民保護とエネルギー供給を優先",
+          "summary": "インド政府は2日、モディ首相が閣僚安全保障委員会を開き、中東での戦闘再開に伴う影響を協議したと発表しました。中東に滞在する国民や船員の安全を最優先とし、各国の在外公館は24時間体制の支援を開始しました。\n\n会議では世界のエネルギー供給や海上輸送、貿易が混乱する可能性についても検討しました。モディ氏は調達先の多様化や供給網の強化など、これまでの対応を活用するよう求めました。短期の混乱への備えに加え、長期的なエネルギー自立も進める方針です。",
+          "sources": [
+            {
+              "name": "インド政府報道情報局",
+              "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PMO=3&PRID=2358487&lang=1&reg=1"
+            },
+            {
+              "name": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/india-stands-ready-to-contribute-to-restoring-peace-pm-modi-urges-restraint-as-middle-east-conflict-flares-up-again-to-hold-security-meeting/articleshow/137241569.cms"
+            },
+            {
+              "name": "Zee News（IANS）",
+              "url": "https://english.zeenews.com/india/article-pm-modi-chairs-ccs-meeting-reviews-west-asia-crisis-prioritises-safety-of-indians-and-energy-security-3166516"
+            }
+          ],
+          "publishedAt": "2027-01-02T18:41:00+09:00",
+          "topics": [
+            "diplomacy",
+            "energy"
+          ],
+          "importance": 2,
+          "storyId": "iran-us-tensions-2027",
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Narendra_Modi_Prime_Minister_of_India_at_the_White_House_in_Washington%2C_D.C._on_13_February_2025.jpg",
+          "imageCredit": {
+            "author": "Daniel Torok / The White House",
+            "license": "Public domain（米国政府著作物）",
+            "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Prime_Minister_of_India_at_the_White_House_in_Washington,_D.C._on_13_February_2025.jpg",
+            "caption": "資料写真：モディ首相（2025年2月13日、ホワイトハウス。Commons掲載時にトリミング、配信時の追加改変なし）。"
+          }
+        },
+        {
+          "id": "2027-01-02-2106-04",
+          "title": "英イプスウィッチ、ベニテス氏を新監督に任命　2029年夏まで契約",
+          "summary": "イングランド・プレミアリーグのイプスウィッチ・タウンは2日、ラファエル・ベニテス氏の監督就任を発表しました。契約は2028-29年シーズン終了までです。ベニテス氏はリバプールなどを率い、2005年にはUEFAチャンピオンズリーグを制しました。\n\nイプスウィッチは18試合を終えて勝ち点13の最下位で、残留圏まで3ポイント差です。ベニテス氏はアーセナル戦を観戦し、6日のコベントリー戦から指揮を執る予定です。",
+          "sources": [
+            {
+              "name": "ロイター",
+              "url": "https://www.reuters.com/sports/soccer/ipswich-appoint-benitez-new-manager-2027-01-02/"
+            },
+            {
+              "name": "talkSPORT",
+              "url": "https://talksport.com/football/4796917/rafael-benitez-ipswich-next-manager-premier-league/"
+            }
+          ],
+          "publishedAt": "2027-01-02T20:12:00+09:00",
+          "topics": [
+            "soccer"
+          ],
+          "importance": 2,
+          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Rafa_Benitez_2013.jpg",
+          "imageCredit": {
+            "author": "Ronnie Macdonald",
+            "license": "CC BY 2.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rafa_Benitez_2013.jpg",
+            "caption": "資料写真：2013年8月4日のエミレーツ杯でのラファエル・ベニテス氏（改変なし）。"
+          }
+        }
+      ]
+    },
     {
       "id": "2027-01-02-2041",
       "edition": "update",
@@ -7463,239 +7600,6 @@
       ]
     },
     {
-      "id": "2026-12-30-2100",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T21:00:10+09:00",
-      "markets": "",
-      "highlight": "ByteDance、動画生成AI「Seedance」の年換算収益45億ドル報道を否定",
-      "articles": [
-        {
-          "id": "2026-12-30-2100-01",
-          "title": "ByteDance、動画生成AI「Seedance」の年換算収益45億ドル報道を否定",
-          "summary": "中国のByteDanceは30日、動画生成AI「Seedance」の年換算経常収益（ARR）が45億ドル近くに達したとする報道について、実際の数値とは大きく異なると否定しました。中国の経済メディア「晚点 LatePost」は、2026年後半にARRが一時その水準に達した後、減少したと報じていました。\n\nByteDanceはまた、最近調達した中国製の計算資源をSeedanceの推論には使っておらず、主に旧世代の半導体を活用していると説明しました。同社は12月16日のイベントでも、以前に検索・推薦向けに設計した半導体を動画生成に再活用していることを明らかにしています。今回の回答では実際のSeedanceのARRは示されませんでした。",
-          "publishedAt": "2026-12-30T19:31:00+09:00",
-          "topics": [
-            "ai",
-            "china"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "第一財経",
-              "url": "https://www.yicai.com/brief/103514028.html"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/050/001.htm"
-            },
-            {
-              "name": "AASTOCKS",
-              "url": "https://www.aastocks.com/en/(Z('ontesting='zzzzz%600784983948%60'))/mobile/News.aspx?NewsID=NOW.1561565&NewsSource=HK6&NewsType="
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/In%C2%B7Do_Mansion_%2820220411152216%29.jpg",
-          "imageCredit": {
-            "author": "N509FZ",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:In%C2%B7Do_Mansion_%2820220411152216%29.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：北京のByteDance旧本社ビル（2022年4月11日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2100-02",
-          "title": "東北新幹線、異音で一時運転見合わせ　45本が遅れ約2万6000人に影響",
-          "summary": "30日、東北新幹線の仙台発東京行き「やまびこ146号」が白石蔵王―福島間で異音を確認し、停車しました。JR東日本は東京―盛岡間の上下線で運転を一時見合わせ、車両の点検を行いました。\n\n点検では異常が確認されず、午後5時5分に全線で運転を再開しました。JR東日本によると、45本の列車が最大75分遅れ、帰省客など約2万6000人に影響が出ました。同社は異音の原因を調べています。",
-          "publishedAt": "2026-12-30T19:01:00+09:00",
-          "topics": [
-            "mobility",
-            "society"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "共同通信（熊本日日新聞）",
-              "url": "https://kumanichi.com/articles/2074388"
-            },
-            {
-              "name": "テレビ朝日（KAB）",
-              "url": "https://www.kab.co.jp/news/article/17173405"
-            },
-            {
-              "name": "福島テレビ（FNN）",
-              "url": "https://www.fnn.jp/articles/-/1180994"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Series-E5-U6_Yamabiko-Tsubasa-124.jpg",
-          "imageCredit": {
-            "author": "MaedaAkihiko",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Series-E5-U6_Yamabiko-Tsubasa-124.jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "caption": "資料写真：大宮駅に進入する東北新幹線「やまびこ124号」（2025年5月7日、改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2100-03",
-          "title": "ユーロ圏の企業向け銀行融資、11月の新規貸出増加　M3の伸びは2.9%に鈍化",
-          "summary": "欧州中央銀行（ECB）が30日公表した11月の金融統計によると、ユーロ圏の非金融企業向け融資残高は前年同月比4.8%増と、10月の4.5%増から伸びが加速しました。ウォール・ストリート・ジャーナルによれば、企業向けの新規貸出額は10月の170億ユーロから310億ユーロに増えました。\n\n一方、家計向け融資残高は前年比3.0%増と、前月の3.1%増から小幅に減速しました。現金や預金などを含む広義のマネーサプライ（M3）の伸び率も3.6%から2.9%に低下しました。ECBがインフレ抑制のため利上げを進めるなか、企業向けと家計向けの融資で異なる動きが見られます。",
-          "publishedAt": "2026-12-30T19:06:00+09:00",
-          "topics": [
-            "rates_fx"
-          ],
-          "importance": 2,
-          "sources": [
-            {
-              "name": "欧州中央銀行（ECB）",
-              "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html"
-            },
-            {
-              "name": "ウォール・ストリート・ジャーナル",
-              "url": "https://www.wsj.com/economy/global/new-bank-lending-to-eurozone-businesses-jumped-in-november-575ad6d8"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/EZB-Geb%C3%A4ude_in_Frankfurt_%28Main%29.jpg",
-          "imageCredit": {
-            "author": "Sfintu1（画像補正：Dontworry）",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:EZB-Geb%C3%A4ude_in_Frankfurt_%28Main%29.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：フランクフルトの欧州中央銀行本部（2015年6月14日、掲載画像に追加の改変なし）"
-          }
-        },
-        {
-          "id": "2026-12-30-2100-04",
-          "title": "JR東日本、年始の強風・大雪で新幹線5路線に運休や遅れの可能性",
-          "summary": "JR東日本は30日、年始の強風や大雪の予報を受け、1月1日から2日にかけて東北、上越、北陸、山形、秋田の各新幹線で遅れや運休が発生する可能性があると明らかにしました。各路線で昼ごろから終日にかけて影響が出るおそれがあります。\n\n奥羽本線や磐越西線など在来線についても運行への影響が見込まれています。気象庁は、日本付近で強い冬型の気圧配置となり、三が日には北日本から西日本にかけて大雪や暴風となるおそれがあるとしています。年始の帰省先からの移動に際しては、最新の気象情報や運行情報の確認が必要です。",
-          "publishedAt": "2026-12-30T18:46:00+09:00",
-          "topics": [
-            "disaster",
-            "mobility"
-          ],
-          "importance": 2,
-          "storyId": "japan-yearend-snow-2026",
-          "sources": [
-            {
-              "name": "TBS",
-              "url": "https://newsdig.tbs.co.jp/articles/-/3190814?display=1"
-            },
-            {
-              "name": "JR東日本（東北エリア）",
-              "url": "https://traininfo.jreast.co.jp/train_info/tohoku.aspx?wptouch_preview_theme=enabled"
-            },
-            {
-              "name": "共同通信（埼玉新聞）",
-              "url": "https://www.saitama-np.co.jp/index.php/articles/230034"
-            }
-          ],
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/E5_series_U34_train_set_at_Shin-Hakodate-Hokuto_20260120.jpg",
-          "imageCredit": {
-            "author": "掬茶",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:E5_series_U34_train_set_at_Shin-Hakodate-Hokuto_20260120.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "資料写真：冬の新函館北斗駅に到着した「はやて93号」（2026年1月18日、改変なし）"
-          }
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-2045",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T20:45:00+09:00",
-      "markets": "30日の大納会で日経平均は304円65銭高の6万1060円46銭で取引を終え、2026年の上昇幅は過去最大となりました。円相場は1ドル＝162円台で推移しています。",
-      "highlight": "三井住友FG、インドのイエス銀行を子会社化へ　出資比率を62％以上に",
-      "articles": [
-        {
-          "title": "三井住友FG、インドのイエス銀行を子会社化へ　出資比率を62％以上に",
-          "summary": "三井住友フィナンシャルグループ（FG）は30日、傘下の三井住友銀行を通じてインドの民間銀行イエス銀行に追加出資し、子会社化すると発表しました。ロイターによると、出資比率を現在の24.9％から62％以上に引き上げ、イエス銀行が行う約8700億円規模の増資の引き受けと株式公開買い付け（TOB）を実施します。三井住友銀行のインド国内の支店をイエス銀行に統合する対価として、約2750億円相当の新株も取得し、買収完了は2027年中を見込んでいます。\n\nANI通信によると、イエス銀行の取締役会は同日、この出資案を承認しました。新株の引き受けとTOBの価格はいずれも1株22.10ルピーで、TOBは拡大後の発行済み株式の最大26％が対象です。統合するのはニューデリーなど4支店で、2027年1月23日の臨時株主総会のほか、インド準備銀行やインド政府、日本の金融庁などの承認が必要です。三井住友FGは27日に子会社化を検討していると報じられていました。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344786"
-            },
-            {
-              "name": "Devdiscourse（ANI）",
-              "url": "https://www.devdiscourse.com/article/business/4027024-yes-bank-board-approves-up-to-rs-53180-crore-investment-by-japans-smbc-targets-62-stake"
-            }
-          ],
-          "publishedAt": "2026-12-30T19:06:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/3/c/1200x/img_3c28ca5b94edfec18cbc3d43a7a0522a67700.jpg",
-          "id": "2026-12-30-2045-01"
-        },
-        {
-          "title": "トルコ、ロシア製防空システムS-400の国外移送を発表　米F-35調達へ道",
-          "summary": "トルコ国防省は30日、ロシアから調達した防空システムS-400がトルコ国外に移送されたと発表しました。トルコのメディアによると、ギュレル国防相がヘグセス米国防長官に書簡でこれを伝え、詳しい説明は翌日の定例記者説明で行うとしています。移送先は明らかにされていません。\n\nロイターによると、米国は2019年にトルコをF-35戦闘機の共同開発計画から外し、2020年には制裁を科しており、米国の法律ではトルコがロシア製ミサイルを保有する限りF-35の購入は認められません。売却には、トルコがS-400をもはや保有していないとルビオ国務長官が議会に証明する必要があります。エルドアン大統領らは移送先としてインドネシアが有力だと示唆していましたが、インドネシアは購入計画を繰り返し否定しています。",
-          "sources": [
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344783"
-            },
-            {
-              "name": "CNBC-e",
-              "url": "https://www.cnbce.com/haberler/msb-acikladi-s-400-hava-savunma-sistemleri-turkiyeden-ayrildi-h45117"
-            }
-          ],
-          "publishedAt": "2026-12-30T16:50:00+09:00",
-          "topics": [
-            "diplomacy",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/b/6/1200x/img_b60d1924d94f8510edf876f73cde2e0969091.jpg",
-          "id": "2026-12-30-2045-02"
-        },
-        {
-          "title": "日本郵政、楽天G株の下落で718億円の損失計上へ　通期予想は据え置き",
-          "summary": "日本郵政は30日、保有する楽天グループ株の値下がりを受け、2026年4〜12月期の連結決算で718億円の損失を計上すると発表しました。共同通信によると、株価が回復すれば通期では損失を計上せずに済む可能性があるとして、2027年3月期の連結純利益予想3800億円は据え置きました。\n\n日本郵政は2021年3月に楽天と資本業務提携を結び、1株あたり約1145円で1500億円を出資しました。楽天株の30日の終値は600円で、ロイターによると日本郵政は2026年6月末時点で楽天株の6.01％を持つ大株主です。楽天は携帯電話事業の赤字が続いています。",
-          "sources": [
-            {
-              "name": "OANDA（共同）",
-              "url": "https://www.oanda.jp/lab-education/market_news/kn_2026123001000939/"
-            },
-            {
-              "name": "ニューズウィーク日本版（ロイター）",
-              "url": "https://www.newsweekjapan.jp/articles/-/344784"
-            }
-          ],
-          "publishedAt": "2026-12-30T18:50:00+09:00",
-          "topics": [
-            "stocks"
-          ],
-          "importance": 1,
-          "imageUrl": "https://newsweekjapan.ismcdn.jp/mwimgs/0/2/1200x/img_0241c43511a10e940113949c5991a89143143.jpg",
-          "id": "2026-12-30-2045-03"
-        },
-        {
-          "title": "全日本総合バドミントン、宮崎友花が2年ぶり2回目の優勝　女子シングルス",
-          "summary": "バドミントンの全日本総合選手権は30日に各種目の決勝が行われ、女子シングルスは20歳の宮崎友花選手（ACT SAIKYO）が2年ぶり2回目の優勝を果たしました。決勝の相手は柳井商工の後輩の松本紗季選手で、松本選手が試合中のけがで棄権しました。\n\n宮崎選手は試合後、相手のけがには複雑な思いがあるとしながら、優勝はうれしいと話しました。今大会は初めて15点制で行われ、宮崎選手は来年に向けて、海外ツアーで今年越えられなかったベスト4の壁を越えたいと述べました。",
-          "sources": [
-            {
-              "name": "バドミントン・マガジン（バドスピ）",
-              "url": "https://www.badspi.jp/202612301314/"
-            },
-            {
-              "name": "NHKニュース",
-              "url": "https://news.web.nhk/newsweb/na/nd-20261230de99485"
-            }
-          ],
-          "publishedAt": "2026-12-30T17:25:00+09:00",
-          "topics": [
-            "sports"
-          ],
-          "importance": 1,
-          "imageUrl": "https://www.badspi.jp/wp-content/uploads/2026/12/bad786EF3434A9AFCABD72C50A5484C27B386BA8E0A.jpg",
-          "id": "2026-12-30-2045-04"
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -7900,7 +7804,7 @@
     {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
-      "summary": "米国とイスラエルがイランへの攻撃を再開し、イランは湾岸各国への反撃と石油タンカーの接岸禁止を発表しました。リヤドとバグダッドの米大使館も無人機攻撃を受け、IAEAはフォルドゥ核施設が攻撃されたとの通知を確認しました。日本政府は邦人保護を進め、中国は軍事行動の即時停止を求めています。",
+      "summary": "米国とイスラエルによるイランへの攻撃が再開し、イランは湾岸各国への反撃と石油タンカーの接岸禁止を発表しました。国際原子力機関はフォルドゥとイスファハンの核施設に関する被害の通知を受け、施設外の放射線量の上昇は報告されていません。日本とインドは自国民保護やエネルギー供給への備えを進めています。",
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/British_Embassy_Tehran.jpg",
       "imageCredit": {
         "author": "Government of the United Kingdom",
@@ -7909,14 +7813,14 @@
         "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Embassy_Tehran.jpg",
         "caption": "資料写真：テヘランの英国大使館（2014年6月17日、改変なし）。"
       },
-      "articleCount": 17,
-      "updatedAt": "2027-01-02T18:09:00+09:00"
+      "articleCount": 19,
+      "updatedAt": "2027-01-02T20:27:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
       "title": "年末の寒波と広がる大雪警報",
-      "summary": "強い冬型の気圧配置で北日本から東日本の日本海側を中心に大雪が続いています。福島県では磐越道と国道49号の通行止めが解除されましたが、北海道はJR400本超が運休し、函館市電は全線運転を見合わせるなどUターンの交通に影響が広がっています。",
-      "updatedAt": "2027-01-02T14:00:00+09:00",
+      "summary": "強い冬型の気圧配置で北日本から東日本の日本海側を中心に大雪が続いています。北海道で鉄道の運休が相次いだほか、2日は日本航空と全日空で少なくとも98便が欠航し、帰省先から戻る人に影響しています。気象庁は3日夕方まで東北・北陸で最大80センチの降雪を予想し、引き続き交通障害への警戒を呼びかけています。",
+      "updatedAt": "2027-01-02T18:41:00+09:00",
       "articleCount": 16,
       "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%E5%86%AC%E3%81%AE%E7%99%BD%E9%A6%AC%E9%A7%85.jpg",
       "imageCredit": {
