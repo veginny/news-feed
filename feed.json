@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T13:05:25+09:00",
+  "updatedAt": "2027-01-02T14:55:12+09:00",
   "topics": [
     {
       "id": "ai",
@@ -134,6 +134,82 @@
     }
   ],
   "editions": [
+    {
+      "id": "2027-01-02-1455",
+      "edition": "update",
+      "title": "ニュース更新",
+      "publishedAt": "2027-01-02T14:55:00+09:00",
+      "markets": "東京市場は年始休場で、4日に大発会を迎えます。",
+      "highlight": "箱根駅伝往路、早稲田大が19年ぶり14度目の優勝　5区工藤慎作が逆転",
+      "articles": [
+        {
+          "title": "箱根駅伝往路、早稲田大が19年ぶり14度目の優勝　5区工藤慎作が逆転",
+          "summary": "第103回箱根駅伝は2日、東京・大手町から神奈川・箱根町芦ノ湖までの往路5区間107.5キロが行われ、早稲田大が5時間29分30秒（速報値）で2008年以来19年ぶり14度目の往路優勝を果たしました。首位と1分26秒差の4位でたすきを受けた5区の工藤慎作選手（4年）が1時間10分24秒で区間賞を取り、15.8キロ付近で首位の中央大を抜いて逆転しました。\n\n2位は1分15秒差の中央大（5時間30分45秒）、3位は國學院大で、総合4連覇を狙う青山学院大は首位と2分39秒差の5位でした。早稲田大は出雲駅伝と全日本大学駅伝を制しており、3日8時スタートの復路で2010年度以来となる学生駅伝3冠と総合優勝を目指します。",
+          "publishedAt": "2027-01-02T13:30:15+09:00",
+          "sources": [
+            {
+              "name": "月陸Online",
+              "url": "https://www.rikujyokyogi.co.jp/archives/227573"
+            },
+            {
+              "name": "月陸Online",
+              "url": "https://www.rikujyokyogi.co.jp/archives/227636"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://www.daily.co.jp/general/2027/01/02/0021192934.shtml"
+            }
+          ],
+          "topics": [
+            "sports"
+          ],
+          "importance": 2,
+          "storyId": "hakone-ekiden-2027",
+          "imageUrl": "https://www.rikujyokyogi.co.jp/wp-content/uploads/2027/01/227f09cb9c8d7abef0aa10ed34cbfd70.jpg",
+          "id": "2027-01-02-1455-01"
+        },
+        {
+          "title": "NHK紅白歌合戦、第2部の視聴率40.5%　6年ぶりに40%台を回復",
+          "summary": "2026年12月31日に放送された第77回NHK紅白歌合戦の第2部（午後9時から11時45分）の関東地区の平均世帯視聴率が40.5%だったことが、2日発表されたビデオリサーチの調べで分かりました。前年の35.2%から5.3ポイント上がり、40%台は2020年以来6年ぶりです。第1部（午後7時20分から8時55分）は36.1%でした。\n\n関西地区は第1部が35.7%、第2部が41.1%でした。第2部の視聴率は過去最低だった2023年の31.8%から回復が続いています。今回はデビュー50周年のピンク・レディーがメドレーを披露し、白組が優勝しました。",
+          "publishedAt": "2027-01-02T14:23:00+09:00",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074839"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://www.daily.co.jp/gossip/2027/01/02/0021192792.shtml"
+            }
+          ],
+          "topics": [
+            "culture"
+          ],
+          "importance": 2,
+          "id": "2027-01-02-1455-02"
+        },
+        {
+          "title": "全国大学ラグビー準決勝、帝京大が早大に逆転勝ち　2年ぶりの決勝へ",
+          "summary": "第63回全国大学ラグビー選手権の準決勝が2日、東京・MUFGスタジアム（国立競技場）で行われ、帝京大が早稲田大を31-8で破り、2年ぶりに決勝進出を決めました。早大が前半に8-0とリードしましたが、帝京大は前半36分のトライとゴールで1点差に迫り、後半8分のペナルティーゴールで逆転しました。\n\n帝京大はその後も3トライを重ね、後半は早大を無得点に抑えました。決勝は1月10日に行われ、2連覇を目指す明治大と京都産業大の準決勝の勝者と対戦します。",
+          "publishedAt": "2027-01-02T14:28:00+09:00",
+          "sources": [
+            {
+              "name": "熊本日日新聞（共同）",
+              "url": "https://kumanichi.com/articles/2074840"
+            },
+            {
+              "name": "デイリースポーツ",
+              "url": "https://www.daily.co.jp/general/2027/01/02/0021193147.shtml"
+            }
+          ],
+          "topics": [
+            "sports"
+          ],
+          "importance": 1,
+          "id": "2027-01-02-1455-03"
+        }
+      ]
+    },
     {
       "id": "2027-01-02-1305",
       "edition": "update",
@@ -7806,146 +7882,6 @@
       ]
     },
     {
-      "id": "2026-12-30-1403",
-      "edition": "update",
-      "title": "ニュース更新",
-      "publishedAt": "2026-12-30T14:03:14+09:00",
-      "markets": "",
-      "highlight": "アリババ、新世代音声AI「Qwen-Audio-4」発表　リアルタイム会話・合成・認識の3モデル",
-      "articles": [
-        {
-          "id": "2026-12-30-1403-01",
-          "title": "アリババ、新世代音声AI「Qwen-Audio-4」発表　リアルタイム会話・合成・認識の3モデル",
-          "summary": "中国のアリババグループは30日、新しい音声AIモデル群「Qwen-Audio-4」を発表しました。リアルタイム音声対話のLive、音声合成のTTS、音声認識のASRの3モデルを用意し、APIで提供します。Liveは聞き取りと発話を並行して行う双方向の会話に対応し、会話を続けながらタスクを実行できます。\n\nTTSは138言語に対応し、ASRの認識対象は153言語に拡大したと報じられています。同社はモデルの追加学習の一部に、自社開発のAI半導体「真武810」を使用しました。",
-          "sources": [
-            {
-              "name": "証券時報",
-              "url": "https://www.stcn.com/article/detail/4401369.html"
-            },
-            {
-              "name": "財聯社",
-              "url": "https://www.cls.cn/detail/2576688"
-            },
-            {
-              "name": "IT之家",
-              "url": "https://www.ithome.com/1/049/656.htm"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:36:00+09:00",
-          "topics": [
-            "ai",
-            "semiconductors",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/TaobaoCity_Alibaba_Xixi_Park.jpg",
-          "imageCredit": {
-            "author": "Danielinblue",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:TaobaoCity_Alibaba_Xixi_Park.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "中国・杭州のアリババ本社（2014年7月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1403-02",
-          "title": "韓国公正取引委、Naver系の暗号資産取引所Upbit運営会社買収を不承認",
-          "summary": "韓国の公正取引委員会は30日、インターネット大手Naverの金融子会社Naver FinancialによるDunamuの買収を認めないと発表しました。Dunamuは韓国最大の暗号資産取引所Upbitを運営し、2025年に発表された株式交換による買収計画では同社の評価額を15兆1000億ウォンとしていました。\n\n委員会は、検索、決済、暗号資産取引の利用者やデータを統合することで競合企業が排除されるおそれがあると判断しました。将来のウォン建てステーブルコイン市場で両社が優位な地位を確立する可能性についても懸念を示しました。Naverなど3社は決定に遺憾の意を表明し、事業への影響を抑えるため対応を検討するとしています。",
-          "sources": [
-            {
-              "name": "韓国公正取引委員会",
-              "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795998&pWise=sub&pWiseSub=C1"
-            },
-            {
-              "name": "聯合ニュース",
-              "url": "https://en.yna.co.kr/view/AEN20261230003551320"
-            },
-            {
-              "name": "ロイター",
-              "url": "https://www.reuters.com/legal/litigation/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-2026-12-30/"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:00:00+09:00",
-          "topics": [
-            "tech",
-            "crypto"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Korea_Fair_Trade_Commission%28South_Korea%29.JPG",
-          "imageCredit": {
-            "author": "Minseong Kim",
-            "license": "CC BY-SA 4.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korea_Fair_Trade_Commission(South_Korea).JPG",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "韓国公正取引委員会（2014年12月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1403-03",
-          "title": "Coinbase、入金処理の不具合悪用で8750万ドルの損失　顧客資産に影響なし",
-          "summary": "米暗号資産取引所Coinbaseは29日付の報告で、25日に発生した不正な取引による自社資金の損失を約8750万ドルと見積もりました。ソラナ（Solana）ネットワーク上の入金処理の不具合が悪用されたもので、顧客の資産やアカウントへの影響はなく、社内システムへの不正侵入も確認されていないと説明しました。\n\n同社は不具合を修正して対象のアカウントを停止し、関連業界団体や他の取引所にも情報を提供しています。追加の検証機能なども導入し、法執行機関と協力して関係者の追及と資金の回収を進める方針です。損失額は9月末時点の同社の現金・現金同等物の約1%に相当します。",
-          "sources": [
-            {
-              "name": "Coinbase",
-              "url": "https://www.coinbase.com/blog/update-on-our-december-25-2026-incident"
-            },
-            {
-              "name": "Cointelegraph",
-              "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit"
-            }
-          ],
-          "publishedAt": "2026-12-30T12:00:25+09:00",
-          "topics": [
-            "crypto",
-            "security"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Brian_Armstrong_-_TechCrunch_Disrupt_2018_02.jpg",
-          "imageCredit": {
-            "author": "TechCrunch",
-            "license": "CC BY 2.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brian_Armstrong_-_TechCrunch_Disrupt_2018_02.jpg",
-            "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-            "caption": "Coinbaseのブライアン・アームストロングCEO（2018年9月、資料写真）"
-          }
-        },
-        {
-          "id": "2026-12-30-1403-04",
-          "title": "ファーウェイ、2026年売上高1兆元超の見通し　HarmonyOS搭載スマホ・PCなど1億台超",
-          "summary": "中国通信機器大手ファーウェイの徐直軍・輪番会長は30日の年末メッセージで、2026年の売上高は過去最高となる1兆元を超える見通しを示しました。同社の2025年の売上高は8809億元でした。独自OS「HarmonyOS」を搭載するスマートフォン、タブレット、PCの台数は1億台を超えたと明らかにしました。\n\nAI半導体「Ascend 950」シリーズもモデル開発企業などへの本格展開が始まったと説明しています。2027年はAI向け計算基盤の競争力強化と供給面の課題解消に資源を集中させ、先端半導体の供給制約に備える方針です。",
-          "sources": [
-            {
-              "name": "第一財経",
-              "url": "https://www.yicai.com/news/103513119.html"
-            },
-            {
-              "name": "澎湃新聞",
-              "url": "https://m.thepaper.cn/newsDetail_forward_34812784"
-            },
-            {
-              "name": "中国基金報",
-              "url": "https://www.chnfund.com/article/AR37508143-ee8d-0d0b-9517-3a25d7085c8d"
-            }
-          ],
-          "publishedAt": "2026-12-30T11:15:03+09:00",
-          "topics": [
-            "tech",
-            "semiconductors",
-            "china"
-          ],
-          "importance": 2,
-          "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/HuaweiShenzhen3.jpg",
-          "imageCredit": {
-            "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
-            "license": "CC0 1.0",
-            "sourceUrl": "https://commons.wikimedia.org/wiki/File:HuaweiShenzhen3.jpg",
-            "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "caption": "中国・深圳のファーウェイ社屋（2017年11月、資料写真）"
-          }
-        }
-      ]
-    },
-    {
       "id": "2026-12-10-morning",
       "edition": "morning",
       "title": "朝のニュースダイジェスト",
@@ -8148,6 +8084,21 @@
   ],
   "stories": [
     {
+      "id": "hakone-ekiden-2027",
+      "title": "第103回箱根駅伝、往路と復路の行方",
+      "summary": "第103回箱根駅伝の往路は、5区で逆転した早稲田大が19年ぶりに優勝し、中央大が1分15秒差の2位、國學院大が3位、4連覇を狙う青山学院大は2分39秒差の5位でした。3日の復路で、早大の学生駅伝3冠と総合優勝がかかります。",
+      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hakone_Ekiden_2023_%2853080595752%29.jpg/1280px-Hakone_Ekiden_2023_%2853080595752%29.jpg",
+      "imageCredit": {
+        "author": "Dick Thomas Johnson",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2023_(53080595752).jpg",
+        "caption": "資料写真：第99回箱根駅伝の走者たち（2023年1月2日撮影、縮小のみ）。"
+      },
+      "articleCount": 4,
+      "updatedAt": "2027-01-02T13:30:15+09:00"
+    },
+    {
       "id": "iran-us-tensions-2027",
       "title": "米国とイランの緊張、外交協議の行方",
       "summary": "米国とイスラエルがイランへの大規模攻撃を再開し、イラン側は報復を発表しました。イラン国営メディアは元核交渉責任者ジャリリ氏の死亡を伝え、サウジアラビアは自国への攻撃を非難して対抗措置の権利を留保すると表明し、外交的解決を求める動きも続いています。",
@@ -8161,21 +8112,6 @@
       },
       "articleCount": 9,
       "updatedAt": "2027-01-02T12:24:00+09:00"
-    },
-    {
-      "id": "hakone-ekiden-2027",
-      "title": "第103回箱根駅伝、往路と復路の行方",
-      "summary": "第103回箱根駅伝が2日に開幕し、往路4区終了時点では中央大が首位、青山学院大が1分12秒差の2位、帝京大と早稲田大が続きます。往路最終5区の山上りと3日の復路で、早大の大学駅伝三冠や青学大の4連覇が焦点です。",
-      "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Hakone_Ekiden_2023_%2853080595752%29.jpg/1280px-Hakone_Ekiden_2023_%2853080595752%29.jpg",
-      "imageCredit": {
-        "author": "Dick Thomas Johnson",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakone_Ekiden_2023_(53080595752).jpg",
-        "caption": "資料写真：第99回箱根駅伝の走者たち（2023年1月2日撮影、縮小のみ）。"
-      },
-      "articleCount": 3,
-      "updatedAt": "2027-01-02T12:18:00+09:00"
     },
     {
       "id": "japan-yearend-snow-2026",
